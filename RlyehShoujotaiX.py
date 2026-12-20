@@ -31,7 +31,7 @@ console = Console()
 VERSION_API_URL = "https://api.cthulhu-rog.net/api/asset_bundle/version"
 BASE_URL = "https://assets.cthulhu-rog.net/assetbundles/production"
 PLATFORM_DIR = "android_r18"
-MAX_THREADS = 16
+MAX_THREADS = 128
 DEFAULT_OUTPUT_DIR = "Assets"
 
 

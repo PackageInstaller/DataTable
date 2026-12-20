@@ -1,0 +1,59 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": -7307118101503395389
+    },
+    "m_Name": "rogue_event_exceed_effect_data",
+    "records": [
+        {
+            "event_id": 20,
+            "tiers": [
+                {
+                    "theme_id": 1,
+                    "point_rate": 5,
+                    "top_message": "入力例)エクシード成功数1毎に獲得できるチャレンジポイントが<color=#ffd700>5%</color>上昇します。<br>11/6メンテ開始時まで"
+                },
+                {
+                    "theme_id": 2,
+                    "point_rate": 5,
+                    "top_message": "入力例)エクシード成功数1毎に獲得できるチャレンジポイントが<color=#ffd700>5%</color>上昇します。<br>11/6メンテ開始時まで"
+                }
+            ]
+        },
+        {
+            "event_id": 21,
+            "tiers": [
+                {
+                    "theme_id": 1,
+                    "point_rate": 5,
+                    "top_message": "入力例)エクシード成功数1毎に獲得できるチャレンジポイントが<color=#ffd700>5%</color>上昇します。<br>11/6メンテ開始時まで"
+                }
+            ]
+        },
+        {
+            "event_id": 22,
+            "tiers": [
+                {
+                    "theme_id": 1,
+                    "point_rate": 5,
+                    "top_message": "入力例)エクシード成功数1毎に獲得できるチャレンジポイントが<color=#ffd700>5%</color>上昇します。<br>11/6メンテ開始時まで"
+                }
+            ]
+        },
+        {
+            "event_id": 23,
+            "tiers": [
+                {
+                    "theme_id": 1,
+                    "point_rate": 5,
+                    "top_message": "入力例)エクシード成功数1毎に獲得できるチャレンジポイントが<color=#ffd700>5%</color>上昇します。<br>11/6メンテ開始時まで"
+                }
+            ]
+        }
+    ]
+}

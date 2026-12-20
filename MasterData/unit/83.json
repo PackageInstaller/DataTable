@@ -1,0 +1,47 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 8749558134474684697
+    },
+    "m_Name": "83",
+    "id": 83,
+    "charaName": "シリウス３",
+    "kana": "しりうす",
+    "element": 2,
+    "life": 130,
+    "power": 130,
+    "defense": 119,
+    "magicDefense": 126,
+    "receiveRange": 80,
+    "gender": 1,
+    "tribe": 1,
+    "traitIds": [],
+    "receiveType": 1,
+    "drawSize": 21,
+    "effect": 10004,
+    "resource": 10095,
+    "picture": 83,
+    "drawOrder": 0,
+    "isRangedMeleeAttack": 1,
+    "subAttack": 0,
+    "abilityIds": [],
+    "type": 1,
+    "rarityId": 21330,
+    "classId": 11010,
+    "missile": 0,
+    "moveAction": 1,
+    "normalSkillIds": [
+        83
+    ],
+    "specialSkillIds": [
+        0
+    ],
+    "faction": 4,
+    "likeLargeGiftName": "l_f1",
+    "accuracyRate": 0
+}

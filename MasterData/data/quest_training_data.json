@@ -37,7 +37,7 @@
                     "activeData": []
                 }
             ],
-            "trainingText": "敵の攻撃力50％アップ"
+            "trainingText": "敵の攻撃力50％上昇"
         },
         {
             "trainingId": 4,
@@ -87,7 +87,7 @@
                     "activeData": []
                 }
             ],
-            "trainingText": "敵の物防魔防50％アップ"
+            "trainingText": "敵の物防魔防50％上昇"
         },
         {
             "trainingId": 5,
@@ -116,7 +116,7 @@
                     "activeData": []
                 }
             ],
-            "trainingText": "敵の耐久力100％アップ"
+            "trainingText": "敵の耐久力100％上昇"
         },
         {
             "trainingId": 6,
@@ -145,7 +145,7 @@
                     "activeData": []
                 }
             ],
-            "trainingText": "敵の移動速度100％アップ"
+            "trainingText": "敵の移動速度100％上昇"
         },
         {
             "trainingId": 25,
@@ -174,7 +174,7 @@
                     "activeData": []
                 }
             ],
-            "trainingText": "敵の魔法防御50％アップ"
+            "trainingText": "敵の魔法防御50％上昇"
         },
         {
             "trainingId": 32,
@@ -273,7 +273,7 @@
                     ]
                 }
             ],
-            "trainingText": "味方が与える物理ダメージ20%アップ"
+            "trainingText": "味方が与える物理ダメージ20%上昇"
         },
         {
             "trainingId": 34,
@@ -343,7 +343,7 @@
                     ]
                 }
             ],
-            "trainingText": "味方が与える魔法ダメージ20%アップ"
+            "trainingText": "味方が与える魔法ダメージ20%上昇"
         },
         {
             "trainingId": 35,
@@ -413,7 +413,7 @@
                     ]
                 }
             ],
-            "trainingText": "敵が与える魔法ダメージ20％アップ"
+            "trainingText": "敵が与える魔法ダメージ20％上昇"
         },
         {
             "trainingId": 36,
@@ -662,7 +662,7 @@
                     ]
                 }
             ],
-            "trainingText": "火属性以外の味方の与ダメージ50%ダウン・被ダメージ50%増加"
+            "trainingText": "火属性以外の味方の与ダメージ50%減少・被ダメージ50%増加"
         },
         {
             "trainingId": 59,
@@ -761,7 +761,7 @@
                     ]
                 }
             ],
-            "trainingText": "味方が与える物理ダメージ50%ダウン"
+            "trainingText": "味方が与える物理ダメージ50%減少"
         },
         {
             "trainingId": 63,
@@ -831,7 +831,7 @@
                     ]
                 }
             ],
-            "trainingText": "味方が与える魔法ダメージ50%ダウン"
+            "trainingText": "味方が与える魔法ダメージ50%減少"
         },
         {
             "trainingId": 64,
@@ -901,7 +901,7 @@
                     ]
                 }
             ],
-            "trainingText": "味方が与えるメージ30%ダウン"
+            "trainingText": "味方が与えるメージ30%減少"
         },
         {
             "trainingId": 132,
@@ -1388,7 +1388,7 @@
                     "activeData": []
                 }
             ],
-            "trainingText": "敵の物理&魔法防御60%上昇"
+            "trainingText": "敵の物理&魔法防御力60%上昇"
         },
         {
             "trainingId": 147,
@@ -1438,7 +1438,7 @@
                     "activeData": []
                 }
             ],
-            "trainingText": "敵の物理&魔法防御70%上昇"
+            "trainingText": "敵の物理&魔法防御力70%上昇"
         },
         {
             "trainingId": 148,
@@ -1488,7 +1488,7 @@
                     "activeData": []
                 }
             ],
-            "trainingText": "敵の物理&魔法防御80%上昇"
+            "trainingText": "敵の物理&魔法防御力80%上昇"
         },
         {
             "trainingId": 149,
@@ -1538,7 +1538,7 @@
                     "activeData": []
                 }
             ],
-            "trainingText": "敵の物理&魔法防御90%上昇"
+            "trainingText": "敵の物理&魔法防御力90%上昇"
         },
         {
             "trainingId": 150,
@@ -1588,7 +1588,7 @@
                     "activeData": []
                 }
             ],
-            "trainingText": "敵の物理&魔法防御100%上昇"
+            "trainingText": "敵の物理&魔法防御力100%上昇"
         },
         {
             "trainingId": 151,
@@ -2217,7 +2217,7 @@
                     "activeData": []
                 }
             ],
-            "trainingText": "敵の耐久力110％アップ"
+            "trainingText": "敵の耐久力110％上昇"
         },
         {
             "trainingId": 167,
@@ -2414,7 +2414,7 @@
                     "activeData": []
                 }
             ],
-            "trainingText": "敵の物理&魔法防御150%上昇"
+            "trainingText": "敵の物理&魔法防御力150%上昇"
         },
         {
             "trainingId": 172,
@@ -2572,13 +2572,55 @@
                     "activeData": []
                 }
             ],
-            "trainingText": "敵の耐久力150％アップ"
+            "trainingText": "敵の耐久力150％上昇"
         },
         {
             "trainingId": 176,
             "start": -1,
             "duration": -1,
             "talentList": [
+                {
+                    "talentId": 908,
+                    "param": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 6,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 911,
+                    "param": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 6,
+                    "triggerData": [],
+                    "activeData": []
+                },
                 {
                     "talentId": 919,
                     "param": [
@@ -2701,7 +2743,183 @@
                     "activeData": []
                 }
             ],
-            "trainingText": "敵の物理&魔法防御200%上昇"
+            "trainingText": "敵の物理&魔法防御力200%上昇"
+        },
+        {
+            "trainingId": 179,
+            "start": -1,
+            "duration": -1,
+            "talentList": [
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                20
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 1014,
+                            "num": [
+                                4
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "trainingText": "ケイオス勢力の攻撃力20%上昇"
+        },
+        {
+            "trainingId": 180,
+            "start": -1,
+            "duration": -1,
+            "talentList": [
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                150
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 6,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "trainingText": "敵の攻撃力150%上昇"
+        },
+        {
+            "trainingId": 181,
+            "start": -1,
+            "duration": -1,
+            "talentList": [
+                {
+                    "talentId": 1,
+                    "param": [
+                        {
+                            "num": [
+                                200
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 6,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "trainingText": "敵の耐久力200％上昇"
+        },
+        {
+            "trainingId": 182,
+            "start": -1,
+            "duration": -1,
+            "talentList": [
+                {
+                    "talentId": 1,
+                    "param": [
+                        {
+                            "num": [
+                                300
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 6,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "trainingText": "敵の耐久力300％上昇"
+        },
+        {
+            "trainingId": 183,
+            "start": -1,
+            "duration": -1,
+            "talentList": [
+                {
+                    "talentId": 7,
+                    "param": [
+                        {
+                            "num": [
+                                50
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                100
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 6,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "trainingText": "味方の攻撃力50%減少、敵の攻撃力100%上昇"
         },
         {
             "trainingId": 300,
@@ -2810,7 +3028,7 @@
                     ]
                 }
             ],
-            "trainingText": "火属性の味方の与ダメージ70%ダウン"
+            "trainingText": "火属性の味方の与ダメージ70%減少"
         },
         {
             "trainingId": 302,
@@ -2890,7 +3108,7 @@
                     ]
                 }
             ],
-            "trainingText": "水属性の味方の与ダメージ70%ダウン"
+            "trainingText": "水属性の味方の与ダメージ70%減少"
         },
         {
             "trainingId": 303,
@@ -2970,7 +3188,7 @@
                     ]
                 }
             ],
-            "trainingText": "土属性の味方の与ダメージ70%ダウン"
+            "trainingText": "土属性の味方の与ダメージ70%減少"
         },
         {
             "trainingId": 304,
@@ -3562,6 +3780,262 @@
                 }
             ],
             "trainingText": "敵のすべての状態異常の耐性が「90」に変動"
+        },
+        {
+            "trainingId": 307,
+            "start": -1,
+            "duration": -1,
+            "talentList": [
+                {
+                    "talentId": 1,
+                    "param": [
+                        {
+                            "num": [
+                                25
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 1008,
+                            "num": [
+                                88
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                25
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 1008,
+                            "num": [
+                                88
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 1,
+                    "param": [
+                        {
+                            "num": [
+                                25
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 1008,
+                            "num": [
+                                89
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                25
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 1008,
+                            "num": [
+                                89
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 1,
+                    "param": [
+                        {
+                            "num": [
+                                25
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 1008,
+                            "num": [
+                                90
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                25
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 1008,
+                            "num": [
+                                90
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 1,
+                    "param": [
+                        {
+                            "num": [
+                                25
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 1008,
+                            "num": [
+                                91
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                25
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 1008,
+                            "num": [
+                                91
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "trainingText": "溟宵ヴァイスの耐久力と攻撃力が25%上昇"
         },
         {
             "trainingId": 1000,
@@ -4210,6 +4684,135 @@
                 }
             ],
             "trainingText": "<color=#ed0707>一定時間毎にドリームタイムが発生する</color>"
+        },
+        {
+            "trainingId": 9991,
+            "start": -1,
+            "duration": -1,
+            "talentList": [
+                {
+                    "talentId": 7,
+                    "param": [
+                        {
+                            "num": [
+                                20
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "trainingText": "<color=#ed0707>ボスエネミー出現（万象の門 降臨）</color>"
+        },
+        {
+            "trainingId": 9990,
+            "start": -1,
+            "duration": -1,
+            "talentList": [
+                {
+                    "talentId": 7,
+                    "param": [
+                        {
+                            "num": [
+                                20
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 12,
+                    "param": [
+                        {
+                            "num": [
+                                20
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 17,
+                    "param": [
+                        {
+                            "num": [
+                                20
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "trainingText": "<color=#ed0707>ボスエネミー出現（全能神ゼウス 降臨）</color>"
+        },
+        {
+            "trainingId": 9989,
+            "start": -1,
+            "duration": -1,
+            "talentList": [
+                {
+                    "talentId": 3,
+                    "param": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 0,
+                    "range": 0,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "trainingText": "<color=#00bfff>「万象の門――すべての門は、ひとつに通ず。」\r\n</color>"
         }
     ]
 }

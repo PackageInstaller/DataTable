@@ -377,6 +377,98 @@
                 ]
             },
             "show_confirm": 0
+        },
+        {
+            "id": 9000501,
+            "story_category": 7,
+            "story_id": 40005,
+            "title": "ヨグ=ソトース：手記１",
+            "chapter_name": "character",
+            "scenario_name": "10002A1_Nml",
+            "next_id": 0,
+            "next_view_id": 9000502,
+            "view_priority": 0,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 50
+                    }
+                ]
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 9000502,
+            "story_category": 7,
+            "story_id": 40005,
+            "title": "ヨグ=ソトース：手記２",
+            "chapter_name": "character",
+            "scenario_name": "10002A1_Nml",
+            "next_id": 0,
+            "next_view_id": 9000503,
+            "view_priority": 0,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 50
+                    }
+                ]
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 9000503,
+            "story_category": 7,
+            "story_id": 40005,
+            "title": "ヨグ=ソトース：手記３",
+            "chapter_name": "character",
+            "scenario_name": "10002A1_Nml",
+            "next_id": 0,
+            "next_view_id": 9000504,
+            "view_priority": 0,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 50
+                    }
+                ]
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 9000504,
+            "story_category": 7,
+            "story_id": 40005,
+            "title": "ヨグ=ソトース：手記４",
+            "chapter_name": "character",
+            "scenario_name": "10002A1_Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 0,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 50
+                    }
+                ]
+            },
+            "show_confirm": 0
         }
     ]
 }

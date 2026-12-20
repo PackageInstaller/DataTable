@@ -31,6 +31,8 @@
             "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900006
             ]
@@ -56,6 +58,8 @@
             "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900006
             ]
@@ -81,6 +85,35 @@
             "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": [
+                900005
+            ]
+        },
+        {
+            "damageFieldId": 410002,
+            "activeTime": 63,
+            "damageDuration": 15,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 0,
+            "damageFixed": 100,
+            "sortConfig": 23,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 250,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 10169,
+            "hitType": 3,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900005
             ]
@@ -106,6 +139,8 @@
             "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900007
             ]
@@ -131,6 +166,8 @@
             "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900008
             ]
@@ -156,6 +193,8 @@
             "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900008
             ]
@@ -181,6 +220,8 @@
             "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900008
             ]
@@ -206,6 +247,8 @@
             "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900008
             ]
@@ -231,6 +274,8 @@
             "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900008
             ]
@@ -256,6 +301,8 @@
             "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900008
             ]
@@ -281,6 +328,8 @@
             "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900008
             ]
@@ -306,6 +355,8 @@
             "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900008
             ]
@@ -331,6 +382,8 @@
             "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900008
             ]
@@ -356,37 +409,68 @@
             "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900008
             ]
         },
         {
-            "damageFieldId": 49,
-            "activeTime": 453,
-            "damageDuration": 30,
+            "damageFieldId": 400014,
+            "activeTime": 183,
+            "damageDuration": 60,
             "posX": 0.0,
             "posY": 0.0,
             "posZ": 0.0,
-            "damageRate": 100,
-            "damageFixed": 0,
+            "damageRate": 0,
+            "damageFixed": 400,
             "sortConfig": 0,
             "targetType": 3,
             "range": 1,
             "shape": 1,
-            "attackRange": 300,
+            "attackRange": 250,
             "attackBreadth": 0,
             "attackRotate": 0,
             "damageEffect": 0,
-            "fieldEffect": 100123,
-            "hitType": 2,
+            "fieldEffect": 10179,
+            "hitType": 3,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
-                900001
+                900016
             ]
         },
         {
-            "damageFieldId": 50,
+            "damageFieldId": 400015,
+            "activeTime": 153,
+            "damageDuration": 30,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 0,
+            "damageFixed": 400,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 250,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 10205,
+            "hitType": 3,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": [
+                900007
+            ]
+        },
+        {
+            "damageFieldId": 49,
             "activeTime": 453,
             "damageDuration": 30,
             "posX": 0.0,
@@ -406,12 +490,14 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900001
             ]
         },
         {
-            "damageFieldId": 51,
+            "damageFieldId": 50,
             "activeTime": 453,
             "damageDuration": 30,
             "posX": 0.0,
@@ -431,6 +517,35 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": [
+                900001
+            ]
+        },
+        {
+            "damageFieldId": 51,
+            "activeTime": 453,
+            "damageDuration": 30,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 250,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 300,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 100123,
+            "hitType": 2,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900001
             ]
@@ -456,6 +571,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900001
             ]
@@ -481,6 +598,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900001
             ]
@@ -506,6 +625,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900001
             ]
@@ -531,6 +652,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900002
             ]
@@ -556,6 +679,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900003
             ]
@@ -581,6 +706,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900004
             ]
@@ -606,6 +733,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": []
         },
         {
@@ -629,6 +758,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": []
         },
         {
@@ -652,6 +783,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": []
         },
         {
@@ -675,6 +808,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": []
         },
         {
@@ -698,6 +833,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900009
             ]
@@ -723,6 +860,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900009
             ]
@@ -748,6 +887,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900009
             ]
@@ -773,6 +914,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900010
             ]
@@ -798,6 +941,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900011
             ]
@@ -823,6 +968,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900012
             ]
@@ -848,6 +995,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900013
             ]
@@ -873,6 +1022,8 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900014
             ]
@@ -898,8 +1049,401 @@
             "hitType": 2,
             "drawSize": 0,
             "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
             "abilityIds": [
                 900015
+            ]
+        },
+        {
+            "damageFieldId": 71,
+            "activeTime": 93,
+            "damageDuration": 30,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 300,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 150,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 100044,
+            "hitType": 2,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": []
+        },
+        {
+            "damageFieldId": 72,
+            "activeTime": 48,
+            "damageDuration": 15,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 50,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 115,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 1000044,
+            "hitType": 2,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": []
+        },
+        {
+            "damageFieldId": 73,
+            "activeTime": 48,
+            "damageDuration": 15,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 100,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 115,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 1000044,
+            "hitType": 2,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": []
+        },
+        {
+            "damageFieldId": 74,
+            "activeTime": 48,
+            "damageDuration": 15,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 150,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 115,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 1000044,
+            "hitType": 2,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": []
+        },
+        {
+            "damageFieldId": 75,
+            "activeTime": 93,
+            "damageDuration": 30,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 100,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 150,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 10171,
+            "hitType": 2,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": [
+                900017
+            ]
+        },
+        {
+            "damageFieldId": 76,
+            "activeTime": 93,
+            "damageDuration": 30,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 200,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 150,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 10171,
+            "hitType": 2,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": [
+                900017
+            ]
+        },
+        {
+            "damageFieldId": 77,
+            "activeTime": 93,
+            "damageDuration": 30,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 300,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 150,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 10171,
+            "hitType": 2,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": [
+                900017
+            ]
+        },
+        {
+            "damageFieldId": 78,
+            "activeTime": 303,
+            "damageDuration": 30,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 100,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 200,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 10177,
+            "hitType": 1,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": [
+                900018
+            ]
+        },
+        {
+            "damageFieldId": 79,
+            "activeTime": 303,
+            "damageDuration": 30,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 200,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 200,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 10177,
+            "hitType": 1,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": [
+                900019
+            ]
+        },
+        {
+            "damageFieldId": 80,
+            "activeTime": 303,
+            "damageDuration": 30,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 300,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 200,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 10177,
+            "hitType": 1,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": [
+                900020
+            ]
+        },
+        {
+            "damageFieldId": 81,
+            "activeTime": 153,
+            "damageDuration": 30,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 0,
+            "damageFixed": 100,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 200,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 10122,
+            "hitType": 3,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": [
+                900021
+            ]
+        },
+        {
+            "damageFieldId": 82,
+            "activeTime": 303,
+            "damageDuration": 15,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 200,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 250,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 10190,
+            "hitType": 2,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 30,
+            "pullSpeed": 900,
+            "abilityIds": []
+        },
+        {
+            "damageFieldId": 83,
+            "activeTime": 303,
+            "damageDuration": 15,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 250,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 250,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 10190,
+            "hitType": 2,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 30,
+            "pullSpeed": 900,
+            "abilityIds": []
+        },
+        {
+            "damageFieldId": 84,
+            "activeTime": 303,
+            "damageDuration": 15,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 300,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 250,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 10190,
+            "hitType": 2,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 30,
+            "pullSpeed": 900,
+            "abilityIds": []
+        },
+        {
+            "damageFieldId": 85,
+            "activeTime": 93,
+            "damageDuration": 30,
+            "posX": 0.0,
+            "posY": 0.0,
+            "posZ": 0.0,
+            "damageRate": 100,
+            "damageFixed": 0,
+            "sortConfig": 0,
+            "targetType": 3,
+            "range": 1,
+            "shape": 1,
+            "attackRange": 250,
+            "attackBreadth": 0,
+            "attackRotate": 0,
+            "damageEffect": 0,
+            "fieldEffect": 10193,
+            "hitType": 3,
+            "drawSize": 0,
+            "ignoreCritical": 0,
+            "pullDuration": 0,
+            "pullSpeed": 0,
+            "abilityIds": [
+                900022
             ]
         }
     ]

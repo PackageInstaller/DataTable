@@ -275,12 +275,44 @@
             "sort_priority": 110004
         },
         {
+            "item_id": "item.unit_skin.22_1",
+            "display_name": "クラムジー・クッキング",
+            "rarity": 1397969457,
+            "val_cap": 1,
+            "text": "見た目を変更するコスチューム",
+            "sort_priority": 110005
+        },
+        {
+            "item_id": "item.unit_skin.26_1",
+            "display_name": "ナイトメア・ビカム・ピュリティ",
+            "rarity": 1397969457,
+            "val_cap": 1,
+            "text": "見た目を変更するコスチューム",
+            "sort_priority": 110006
+        },
+        {
             "item_id": "item.bom_skin.40001_1",
             "display_name": "エルダークトゥルフ",
             "rarity": 1397969457,
             "val_cap": 1,
             "text": "見た目を変更するコスチューム",
             "sort_priority": 120000
+        },
+        {
+            "item_id": "item.bom_skin.40002_1",
+            "display_name": "エルダーハスター",
+            "rarity": 1397969457,
+            "val_cap": 1,
+            "text": "見た目を変更するコスチューム",
+            "sort_priority": 120001
+        },
+        {
+            "item_id": "item.bom_skin.40003_1",
+            "display_name": "エルダークトゥグア",
+            "rarity": 1397969457,
+            "val_cap": 1,
+            "text": "見た目を変更するコスチューム",
+            "sort_priority": 120003
         },
         {
             "item_id": "item.engraving.break",
@@ -385,6 +417,14 @@
             "val_cap": 99999999,
             "text": "【蝶舞】の刻印をユニットに刻むことができる\r\n攻撃力+4%～20%、回避率+4%～20%（最大レベル）",
             "sort_priority": 41300
+        },
+        {
+            "item_id": "item.engraving.imaginary",
+            "display_name": "刻印の霊譜【虚突】",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "【虚突】の刻印をユニットに刻むことができる\r\n貫通率+4%～20%、会心率+3%～15%（最大レベル）",
+            "sort_priority": 41400
         },
         {
             "item_id": "item.engraving_exp.common_r",
@@ -665,6 +705,198 @@
             "val_cap": 99999999,
             "text": "以下の☆3キャラクターの中から一体を選択して入手可能\r\n\r\n<対象キャラクター>\r\n・ポポロット\r\n・ユラナ・ゾッタ",
             "sort_priority": 90006
+        },
+        {
+            "item_id": "item.select_unit.arena20260907_ticket",
+            "display_name": "☆3選択券（シーズン9/7）",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "以下の☆3キャラクターの中から一体を選択して入手可能\r\n\r\n<対象キャラクター>\r\n・シェルン\r\n・カルヴァレーナ",
+            "sort_priority": 90007
+        },
+        {
+            "item_id": "item.select_unit.nor_ios_release_ticket",
+            "display_name": "☆3選択券（iOS版GS記念）",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "2026/6/26までに実装された☆3キャラクターの中から一体を選択して入手可能\r\n※☆3シャーマン、コラボを含む期間限定、パック限定のキャラクターは対象外です",
+            "sort_priority": 90008
+        },
+        {
+            "item_id": "item.select_unit.arena20260914_ticket",
+            "display_name": "☆3選択券（シーズン9/14）",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "以下の☆3キャラクターの中から一体を選択して入手可能\r\n\r\n<対象キャラクター>\r\n・ミューゼ\r\n・ディオネ",
+            "sort_priority": 90009
+        },
+        {
+            "item_id": "item.select_unit.arena20260921_ticket",
+            "display_name": "☆3選択券（シーズン9/21）",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "以下の☆3キャラクターの中から一体を選択して入手可能\r\n\r\n<対象キャラクター>\r\n・フーシャ\r\n・エレノワール",
+            "sort_priority": 90010
+        },
+        {
+            "item_id": "item.lottery_fragment.td_faction_1_SSR",
+            "display_name": "☆3全能因子(TDやろうぜ)",
+            "rarity": 1397969457,
+            "val_cap": 99999999,
+            "text": "60個集めることで、対象の☆3キャラクターを\r\n抽選で入手可能\r\n\r\n<排出対象>\r\n2026/9/18メンテナンス前までに登場した\r\nTDコラボキャラクターを含む☆3キャラクター\r\n※☆3シャーマンは対象外です。\r\n※TDコラボを除く期間限定キャラクターは対象外です",
+            "sort_priority": 12002
+        },
+        {
+            "item_id": "item.lottery_fragment.td_faction_1_nor",
+            "display_name": "ランダム因子(TDやろうぜ)",
+            "rarity": 17201,
+            "val_cap": 99999999,
+            "text": "60個集めることで、対象の☆1～☆3キャラクターを\r\n抽選で入手可能\r\n\r\n<排出対象>\r\n2026/9/18メンテナンス前までに登場した\r\nTDコラボキャラクターを含む☆1～☆3キャラクター\r\n※レアリティにより排出確率が異なります\r\n※☆3シャーマンは対象外です。\r\n※TDコラボを除く期間限定キャラクターは対象外です",
+            "sort_priority": 12003
+        },
+        {
+            "item_id": "item.select_unit.arena20260928_ticket",
+            "display_name": "☆3選択券（シーズン9/28）",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "以下の☆3キャラクターの中から一体を選択して入手可能\r\n\r\n<対象キャラクター>\r\n・シゼル＝メ\r\n・ゼラニュート",
+            "sort_priority": 90011
+        },
+        {
+            "item_id": "item.select_unit.shaman0925_ticket",
+            "display_name": "選択券(メイ=ユル、エカ・インティ)",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "以下の☆3キャラクターの中から一体を選択して入手可能\r\n\r\n<対象キャラクター>\r\n・メイ=ユル\r\n・エカ・インティ",
+            "sort_priority": 90012
+        },
+        {
+            "item_id": "item.select_unit.fes20260925_ticket",
+            "display_name": "☆3選択券（邪神祭2）",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "2026/7/17までに実装された☆3キャラクターの中から一体を選択して入手可能\r\n※☆3シャーマン、コラボを含む期間限定、パック限定のキャラクターは対象外です",
+            "sort_priority": 90013
+        },
+        {
+            "item_id": "item.lottery_fragment.unit_faction_1_fes20260925_SSR",
+            "display_name": "厳選☆3因子",
+            "rarity": 1397969457,
+            "val_cap": 99999999,
+            "text": "60個集めることで、2026/3/21～2026/7/17までの期間に新しく登場した☆3キャラクターを抽選で入手可能\r\n※☆3シャーマン、コラボを含む期間限定、パック限定のキャラクターは対象外です",
+            "sort_priority": 12004
+        },
+        {
+            "item_id": "item.select_unit.arena20261005_ticket",
+            "display_name": "☆3選択券（シーズン10/5）",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "以下の☆3キャラクターの中から一体を選択して入手可能\r\n\r\n<対象キャラクター>\r\n・キャピノラ\r\n・マッドシーカー",
+            "sort_priority": 90014
+        },
+        {
+            "item_id": "item.select_unit.arena20261012_ticket",
+            "display_name": "☆3選択券（シーズン10/12）",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "以下の☆3キャラクターの中から一体を選択して入手可能\r\n\r\n<対象キャラクター>\r\n・リヴァシー\r\n・ク＝ルヴィ",
+            "sort_priority": 90015
+        },
+        {
+            "item_id": "item.select_unit.nor_meisho2026_ticket1",
+            "display_name": "☆3選択券（溟宵2026）",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "以下の☆3キャラクターの中から一体を選択して入手可能\r\n\r\n<対象キャラクター>\r\n・[闇惑]モネモネ\r\n・[饗騒]ユラナ・ゾッタ\r\n・[蠢契]イヴ・メサイア",
+            "sort_priority": 90016
+        },
+        {
+            "item_id": "item.select_unit.arena20261019_ticket",
+            "display_name": "☆3選択券（シーズン10/19）",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "以下の☆3キャラクターの中から一体を選択して入手可能\r\n\r\n<対象キャラクター>\r\n・ポーラシェンテ\r\n・ルナリス",
+            "sort_priority": 90017
+        },
+        {
+            "item_id": "item.lottery_fragment.unit_faction_1_tower20261016_SSR",
+            "display_name": "☆3全能因子（高層追加10/16）",
+            "rarity": 1397969457,
+            "val_cap": 99999999,
+            "text": "60個集めることで、2026/6/12までに実装された☆3キャラクターの中から一体を抽選で入手可能\r\n※☆3シャーマン、コラボを含む期間限定、パック限定のキャラクターは対象外です",
+            "sort_priority": 12005
+        },
+        {
+            "item_id": "item.lottery_fragment.unit_faction_1_tower20261030_SSR",
+            "display_name": "☆3全能因子（高層追加10/30）",
+            "rarity": 1397969457,
+            "val_cap": 99999999,
+            "text": "60個集めることで、2026/6/12までに実装された☆3キャラクターの中から一体を抽選で入手可能\r\n※☆3シャーマン、コラボを含む期間限定、パック限定のキャラクターは対象外です",
+            "sort_priority": 12006
+        },
+        {
+            "item_id": "item.lottery_fragment.unit_faction_1_release200days_SSR",
+            "display_name": "☆3全能因子（リリース200日）",
+            "rarity": 1397969457,
+            "val_cap": 99999999,
+            "text": "60個集めることで、2026/8/21までに実装された☆3キャラクターの中から一体を抽選で入手可能\r\n※☆3シャーマン、コラボを含む期間限定、パック限定のキャラクターは対象外です",
+            "sort_priority": 12007
+        },
+        {
+            "item_id": "item.select_unit.beginnersupport_20261120",
+            "display_name": "☆3選択券（新継承者応援）",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "2026/8/28までに実装された☆3キャラクターの中から一体を選択して入手可能\r\n※☆3シャーマン、コラボを含む期間限定、パック限定のキャラクターは対象外です",
+            "sort_priority": 90018
+        },
+        {
+            "item_id": "item.select_unit.8thtdfes",
+            "display_name": "☆3選択券（第八回超TD祭り）",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "以下の☆3キャラクターの中から一体を選択して入手可能\r\n\r\n<対象キャラクター>\r\n・幻影都市カルコサ\r\n・【チュパカブラ娘】チュピナ\r\n・フィネス",
+            "sort_priority": 90019
+        },
+        {
+            "item_id": "item.lottery_fragment.unit_faction_1_games15thanniversary",
+            "display_name": "☆3全能因子（GAMES15周年）",
+            "rarity": 1397969457,
+            "val_cap": 99999999,
+            "text": "60個集めることで、2026/9/18までに実装された☆3キャラクターの中から一体を抽選で入手可能\r\n※☆3シャーマン、コラボを含む期間限定、パック限定のキャラクターは対象外です",
+            "sort_priority": 12007
+        },
+        {
+            "item_id": "item.lottery_fragment.unit_faction_1_202611",
+            "display_name": "ランダム因子(☆3確率2倍)",
+            "rarity": 17201,
+            "val_cap": 99999999,
+            "text": "60個集めることで、対象の☆1～☆3キャラクターを\r\n抽選で入手可能\r\n☆3確率2倍！\r\n\r\n<排出対象>\r\n2026/11/27メンテナンス前までに登場した\r\n☆1～☆3キャラクター\r\n※レアリティにより排出確率が異なります\r\n※☆3シャーマン、コラボを含む期間限定、パック限定のキャラクターは対象外です",
+            "sort_priority": 12008
+        },
+        {
+            "item_id": "item.lottery_fragment.unit_faction_1_games15thanniversary2",
+            "display_name": "☆3全能因子（GAMES15周年B）",
+            "rarity": 1397969457,
+            "val_cap": 99999999,
+            "text": "60個集めることで、2026/9/18までに実装された☆3キャラクターの中から一体を抽選で入手可能\r\n※☆3シャーマン、コラボを含む期間限定、パック限定のキャラクター、2026/8/28に実装されたムスクーマは対象外です",
+            "sort_priority": 12007
+        },
+        {
+            "item_id": "item.select_unit.fes20261217_ticket",
+            "display_name": "☆3選択券（邪神祭3）",
+            "rarity": 21041,
+            "val_cap": 99999999,
+            "text": "2026/10/2までに実装された☆3キャラクターの中から一体を選択して入手可能\r\n※☆3シャーマン、コラボを含む期間限定、パック限定のキャラクターは対象外です",
+            "sort_priority": 90020
+        },
+        {
+            "item_id": "item.lottery_fragment.unit_faction_1_fes20261217_SSR",
+            "display_name": "厳選☆3因子2",
+            "rarity": 1397969457,
+            "val_cap": 99999999,
+            "text": "60個集めることで、2026/3/21～2026/10/2までの期間に新しく登場した☆3キャラクターを抽選で入手可能\r\n※☆3シャーマン、コラボを含む期間限定、パック限定のキャラクターは対象外です",
+            "sort_priority": 12008
         }
     ]
 }

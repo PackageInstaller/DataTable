@@ -45,6 +45,42 @@
             "referenceType": 52,
             "attackType": 2,
             "playEffectId": 0
+        },
+        {
+            "dotDamageId": 5,
+            "value": 50,
+            "activeTime": 63,
+            "damageDuration": 30,
+            "referenceType": 52,
+            "attackType": 2,
+            "playEffectId": 0
+        },
+        {
+            "dotDamageId": 6,
+            "value": 30,
+            "activeTime": 63,
+            "damageDuration": 30,
+            "referenceType": 52,
+            "attackType": 3,
+            "playEffectId": 0
+        },
+        {
+            "dotDamageId": 7,
+            "value": 30,
+            "activeTime": 93,
+            "damageDuration": 30,
+            "referenceType": 52,
+            "attackType": 2,
+            "playEffectId": 0
+        },
+        {
+            "dotDamageId": 8,
+            "value": 50,
+            "activeTime": 93,
+            "damageDuration": 30,
+            "referenceType": 52,
+            "attackType": 2,
+            "playEffectId": 0
         }
     ]
 }

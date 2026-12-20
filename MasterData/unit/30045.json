@@ -17,7 +17,7 @@
     "power": 100,
     "defense": 100,
     "magicDefense": 100,
-    "receiveRange": 30,
+    "receiveRange": 200,
     "gender": 3,
     "tribe": 30045,
     "traitIds": [],
@@ -44,5 +44,6 @@
         0
     ],
     "faction": 5,
-    "likeLargeGiftName": ""
+    "likeLargeGiftName": "",
+    "accuracyRate": 0
 }

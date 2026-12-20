@@ -492,6 +492,102 @@
                             ]
                         }
                     }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 31,
+                        "Req": 106005,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "gold_2h",
+                                    "m_count": 6
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 32,
+                        "Req": 106010,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_2h",
+                                    "m_count": 6
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 33,
+                        "Req": 106015,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_threshold_2h",
+                                    "m_count": 6
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 34,
+                        "Req": 106020,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "growth_2h",
+                                    "m_count": 6
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 35,
+                        "Req": 106025,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.select_equipbox.grade_4",
+                                    "m_count": 4
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 36,
+                        "Req": 106030,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 300
+                                }
+                            ]
+                        }
+                    }
                 }
             ]
         },
@@ -1505,6 +1601,720 @@
                             ]
                         }
                     }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 24,
+                        "Req": 25000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 25
+                                },
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_1h",
+                                    "m_count": 26
+                                },
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 15
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.r",
+                                    "m_count": 20
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.sr",
+                                    "m_count": 16
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.ssr",
+                                    "m_count": 7
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 4
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 25,
+                        "Req": 50000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 25
+                                },
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_1h",
+                                    "m_count": 27
+                                },
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 16
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.r",
+                                    "m_count": 20
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.sr",
+                                    "m_count": 16
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.ssr",
+                                    "m_count": 7
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 4
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 26,
+                        "Req": 75000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 25
+                                },
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_1h",
+                                    "m_count": 28
+                                },
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 17
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.r",
+                                    "m_count": 20
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.sr",
+                                    "m_count": 16
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.ssr",
+                                    "m_count": 7
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 4
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 27,
+                        "Req": 100000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 30
+                                },
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_1h",
+                                    "m_count": 29
+                                },
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 18
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.r",
+                                    "m_count": 22
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.sr",
+                                    "m_count": 18
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.ssr",
+                                    "m_count": 8
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 5
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 3
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 28,
+                        "Req": 125000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 30
+                                },
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_1h",
+                                    "m_count": 30
+                                },
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 19
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.r",
+                                    "m_count": 22
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.sr",
+                                    "m_count": 18
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.ssr",
+                                    "m_count": 8
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 5
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 3
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 29,
+                        "Req": 150000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 30
+                                },
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_1h",
+                                    "m_count": 31
+                                },
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 20
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.r",
+                                    "m_count": 22
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.sr",
+                                    "m_count": 18
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.ssr",
+                                    "m_count": 8
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 5
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 3
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 30,
+                        "Req": 175000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 35
+                                },
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_1h",
+                                    "m_count": 32
+                                },
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 21
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.r",
+                                    "m_count": 22
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.sr",
+                                    "m_count": 18
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.ssr",
+                                    "m_count": 8
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 5
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 3
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 31,
+                        "Req": 200000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 35
+                                },
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_1h",
+                                    "m_count": 33
+                                },
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 22
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.r",
+                                    "m_count": 22
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.sr",
+                                    "m_count": 18
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.ssr",
+                                    "m_count": 8
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 5
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 3
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 32,
+                        "Req": 250000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 35
+                                },
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_1h",
+                                    "m_count": 34
+                                },
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 23
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.r",
+                                    "m_count": 23
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.sr",
+                                    "m_count": 19
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.ssr",
+                                    "m_count": 9
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 5
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 3
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 33,
+                        "Req": 300000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 40
+                                },
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_1h",
+                                    "m_count": 35
+                                },
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 24
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.r",
+                                    "m_count": 23
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.sr",
+                                    "m_count": 19
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.ssr",
+                                    "m_count": 9
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 5
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 3
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 34,
+                        "Req": 350000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 40
+                                },
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_1h",
+                                    "m_count": 36
+                                },
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 25
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.r",
+                                    "m_count": 23
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.sr",
+                                    "m_count": 19
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.ssr",
+                                    "m_count": 9
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 5
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 3
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 35,
+                        "Req": 400000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 40
+                                },
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_1h",
+                                    "m_count": 37
+                                },
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 26
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.r",
+                                    "m_count": 24
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.sr",
+                                    "m_count": 20
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.ssr",
+                                    "m_count": 10
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 6
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 3
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 36,
+                        "Req": 450000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 40
+                                },
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_1h",
+                                    "m_count": 38
+                                },
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 27
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.r",
+                                    "m_count": 24
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.sr",
+                                    "m_count": 20
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.ssr",
+                                    "m_count": 10
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 6
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 3
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 37,
+                        "Req": 500000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 45
+                                },
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_1h",
+                                    "m_count": 39
+                                },
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 28
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.r",
+                                    "m_count": 24
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.sr",
+                                    "m_count": 20
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.ssr",
+                                    "m_count": 10
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 6
+                                },
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 3
+                                }
+                            ]
+                        }
+                    }
                 }
             ]
         },
@@ -2050,6 +2860,54 @@
                             ]
                         }
                     }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 11,
+                        "Req": 30000000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_1",
+                                    "m_count": 8
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 12,
+                        "Req": 40000000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 13,
+                        "Req": 50000000000,
+                        "Message": "",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.bom_skill_material.descend_2",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
                 }
             ]
         },
@@ -2384,7 +3242,7 @@
                 {
                     "TierRewardData": {
                         "Tier": 11,
-                        "Req": 5000000,
+                        "Req": 2500000,
                         "Message": "",
                         "RewardList": {
                             "m_rewards": [
@@ -2400,7 +3258,7 @@
                 {
                     "TierRewardData": {
                         "Tier": 12,
-                        "Req": 10000000,
+                        "Req": 5000000,
                         "Message": "",
                         "RewardList": {
                             "m_rewards": [
@@ -2416,7 +3274,7 @@
                 {
                     "TierRewardData": {
                         "Tier": 13,
-                        "Req": 20000000,
+                        "Req": 7500000,
                         "Message": "",
                         "RewardList": {
                             "m_rewards": [
@@ -2432,7 +3290,7 @@
                 {
                     "TierRewardData": {
                         "Tier": 14,
-                        "Req": 30000000,
+                        "Req": 10000000,
                         "Message": "",
                         "RewardList": {
                             "m_rewards": [
@@ -2448,7 +3306,7 @@
                 {
                     "TierRewardData": {
                         "Tier": 15,
-                        "Req": 40000000,
+                        "Req": 20000000,
                         "Message": "",
                         "RewardList": {
                             "m_rewards": [
@@ -2464,7 +3322,7 @@
                 {
                     "TierRewardData": {
                         "Tier": 16,
-                        "Req": 50000000,
+                        "Req": 30000000,
                         "Message": "",
                         "RewardList": {
                             "m_rewards": [
@@ -2689,6 +3547,134 @@
                             ]
                         }
                     }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 14,
+                        "Req": 3250000,
+                        "Message": "サーバー内で初めて総合戦力が\r\n{0}以上に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 30
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 15,
+                        "Req": 3500000,
+                        "Message": "サーバー内で初めて総合戦力が\r\n{0}以上に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 30
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 16,
+                        "Req": 3750000,
+                        "Message": "サーバー内で初めて総合戦力が\r\n{0}以上に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 30
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 17,
+                        "Req": 4000000,
+                        "Message": "サーバー内で初めて総合戦力が\r\n{0}以上に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 30
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 18,
+                        "Req": 4250000,
+                        "Message": "サーバー内で初めて総合戦力が\r\n{0}以上に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 30
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 19,
+                        "Req": 4500000,
+                        "Message": "サーバー内で初めて総合戦力が\r\n{0}以上に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 30
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 20,
+                        "Req": 4750000,
+                        "Message": "サーバー内で初めて総合戦力が\r\n{0}以上に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 30
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 21,
+                        "Req": 5000000,
+                        "Message": "サーバー内で初めて総合戦力が\r\n{0}以上に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 30
+                                }
+                            ]
+                        }
+                    }
                 }
             ]
         },
@@ -2844,6 +3830,38 @@
                         "Tier": 10,
                         "Req": 105030,
                         "Message": "サーバー内で初めてメインストーリー5-30をクリア",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 100
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 11,
+                        "Req": 106015,
+                        "Message": "サーバー内で初めてメインストーリー6-15をクリア",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 100
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 12,
+                        "Req": 106030,
+                        "Message": "サーバー内で初めてメインストーリー6-30をクリア",
                         "RewardList": {
                             "m_rewards": [
                                 {
@@ -3137,6 +4155,54 @@
                         "Tier": 18,
                         "Req": 500900,
                         "Message": "サーバー内で初めて900階をクリア",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 30
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 19,
+                        "Req": 500950,
+                        "Message": "サーバー内で初めて950階をクリア",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 30
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 20,
+                        "Req": 501000,
+                        "Message": "サーバー内で初めて1000階をクリア",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 30
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 21,
+                        "Req": 501050,
+                        "Message": "サーバー内で初めて1050階をクリア",
                         "RewardList": {
                             "m_rewards": [
                                 {
@@ -4101,6 +5167,422 @@
                     "TierRewardData": {
                         "Tier": 60,
                         "Req": 100000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 61,
+                        "Req": 105000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 62,
+                        "Req": 110000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 63,
+                        "Req": 115000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 64,
+                        "Req": 120000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 65,
+                        "Req": 125000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 66,
+                        "Req": 130000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 67,
+                        "Req": 135000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 68,
+                        "Req": 140000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 69,
+                        "Req": 145000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 70,
+                        "Req": 150000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 71,
+                        "Req": 155000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 72,
+                        "Req": 160000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 73,
+                        "Req": 165000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 74,
+                        "Req": 170000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 75,
+                        "Req": 175000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 76,
+                        "Req": 180000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 77,
+                        "Req": 185000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 78,
+                        "Req": 190000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 79,
+                        "Req": 195000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 80,
+                        "Req": 200000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 81,
+                        "Req": 250000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 82,
+                        "Req": 300000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 83,
+                        "Req": 350000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 84,
+                        "Req": 400000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 85,
+                        "Req": 450000000,
+                        "Message": "サーバー内でダメージが初めて{0}に到達",
+                        "RewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "point",
+                                    "m_walletName": "free_coin",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "TierRewardData": {
+                        "Tier": 86,
+                        "Req": 500000000,
                         "Message": "サーバー内でダメージが初めて{0}に到達",
                         "RewardList": {
                             "m_rewards": [

@@ -1051,6 +1051,11 @@
             "message": "オーバースキルの自動発動"
         },
         {
+            "id": "GAME_TITLE_R18",
+            "title": "",
+            "message": "邪神戦記ルルイエ少女隊 X"
+        },
+        {
             "id": "LOGIN_BONUS_CHECK",
             "title": "",
             "message": "原石をあと<space=1em>{0}<space=1em>使用すると\r\n<size=25>{1}</size>\r\n<line-height=60%>※原石の仕様数は当月１日午前４時から\r\n翌月１日午前３時59分までの数です。"
@@ -2134,6 +2139,11 @@
             "id": "DECK_DEFAULT_AUTO_SELECT",
             "title": "",
             "message": "おまかせ編成"
+        },
+        {
+            "id": "UNIT_CRITICAL_RATE_LIMIT",
+            "title": "",
+            "message": "会心率上限"
         },
         {
             "id": "SHOP_COMMMA_NUMBER",
@@ -4766,6 +4776,11 @@
             "message": "時間停止無効"
         },
         {
+            "id": "BUFF_TEXT_CRITICAL_RATE_LIMIT",
+            "title": "",
+            "message": "会心率上限＋{0}"
+        },
+        {
             "id": "TOAST_GET_TREASURE",
             "title": "",
             "message": "{0} 獲得!"
@@ -5533,7 +5548,7 @@
         {
             "id": "MYPAGE_GUILD_BUTTON",
             "title": "",
-            "message": "???"
+            "message": "ギルド"
         },
         {
             "id": "SUB_SKILL_COMBINE_CONFIRM",

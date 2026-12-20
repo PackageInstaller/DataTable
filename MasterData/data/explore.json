@@ -2754,6 +2754,411 @@
                     "m_probability": 6
                 }
             ]
+        },
+        {
+            "id": 62,
+            "rank": 10,
+            "name": "戦闘訓練を実施する",
+            "reward_category": "point",
+            "reward_name": "gold",
+            "RarityDatas": [
+                {
+                    "m_rarity": 1,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 2,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 3,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 4,
+                    "m_rewardNum": 1200,
+                    "m_exploreTime": 6,
+                    "m_probability": 36
+                },
+                {
+                    "m_rarity": 5,
+                    "m_rewardNum": 1400,
+                    "m_exploreTime": 8,
+                    "m_probability": 35
+                },
+                {
+                    "m_rarity": 6,
+                    "m_rewardNum": 1600,
+                    "m_exploreTime": 10,
+                    "m_probability": 35
+                }
+            ]
+        },
+        {
+            "id": 63,
+            "rank": 10,
+            "name": "神殿を清める",
+            "reward_category": "item",
+            "reward_name": "item.unit_exp.common_item",
+            "RarityDatas": [
+                {
+                    "m_rarity": 1,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 2,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 3,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 4,
+                    "m_rewardNum": 3600,
+                    "m_exploreTime": 6,
+                    "m_probability": 27
+                },
+                {
+                    "m_rarity": 5,
+                    "m_rewardNum": 4000,
+                    "m_exploreTime": 8,
+                    "m_probability": 27
+                },
+                {
+                    "m_rarity": 6,
+                    "m_rewardNum": 4600,
+                    "m_exploreTime": 10,
+                    "m_probability": 27
+                }
+            ]
+        },
+        {
+            "id": 64,
+            "rank": 10,
+            "name": "邪神様に供物を献上する",
+            "reward_category": "item",
+            "reward_name": "item.unit_exp.threshold_item",
+            "RarityDatas": [
+                {
+                    "m_rarity": 1,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 2,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 3,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 4,
+                    "m_rewardNum": 150,
+                    "m_exploreTime": 6,
+                    "m_probability": 14
+                },
+                {
+                    "m_rarity": 5,
+                    "m_rewardNum": 170,
+                    "m_exploreTime": 8,
+                    "m_probability": 14
+                },
+                {
+                    "m_rarity": 6,
+                    "m_rewardNum": 190,
+                    "m_exploreTime": 10,
+                    "m_probability": 14
+                }
+            ]
+        },
+        {
+            "id": 65,
+            "rank": 10,
+            "name": "儀式の準備を行う",
+            "reward_category": "item",
+            "reward_name": "item.lottery_fragment.unit_faction_R",
+            "RarityDatas": [
+                {
+                    "m_rarity": 1,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 2,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 3,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 4,
+                    "m_rewardNum": 3,
+                    "m_exploreTime": 6,
+                    "m_probability": 10
+                },
+                {
+                    "m_rarity": 5,
+                    "m_rewardNum": 5,
+                    "m_exploreTime": 8,
+                    "m_probability": 10
+                },
+                {
+                    "m_rarity": 6,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                }
+            ]
+        },
+        {
+            "id": 66,
+            "rank": 10,
+            "name": "投薬実験を行う",
+            "reward_category": "material_bag",
+            "reward_name": "growth_1h",
+            "RarityDatas": [
+                {
+                    "m_rarity": 1,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 2,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 3,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 4,
+                    "m_rewardNum": 1,
+                    "m_exploreTime": 6,
+                    "m_probability": 7
+                },
+                {
+                    "m_rarity": 5,
+                    "m_rewardNum": 2,
+                    "m_exploreTime": 8,
+                    "m_probability": 7
+                },
+                {
+                    "m_rarity": 6,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                }
+            ]
+        },
+        {
+            "id": 67,
+            "rank": 10,
+            "name": "アーティファクト研究を行う",
+            "reward_category": "point",
+            "reward_name": "free_coin",
+            "RarityDatas": [
+                {
+                    "m_rarity": 1,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 2,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 3,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 4,
+                    "m_rewardNum": 20,
+                    "m_exploreTime": 6,
+                    "m_probability": 5
+                },
+                {
+                    "m_rarity": 5,
+                    "m_rewardNum": 30,
+                    "m_exploreTime": 8,
+                    "m_probability": 5
+                },
+                {
+                    "m_rarity": 6,
+                    "m_rewardNum": 40,
+                    "m_exploreTime": 10,
+                    "m_probability": 5
+                }
+            ]
+        },
+        {
+            "id": 68,
+            "rank": 10,
+            "name": "邪神様の怒りを鎮める",
+            "reward_category": "ticket",
+            "reward_name": "gacha_common",
+            "RarityDatas": [
+                {
+                    "m_rarity": 1,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 2,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 3,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 4,
+                    "m_rewardNum": 1,
+                    "m_exploreTime": 6,
+                    "m_probability": 1
+                },
+                {
+                    "m_rarity": 5,
+                    "m_rewardNum": 1,
+                    "m_exploreTime": 6,
+                    "m_probability": 2
+                },
+                {
+                    "m_rarity": 6,
+                    "m_rewardNum": 2,
+                    "m_exploreTime": 10,
+                    "m_probability": 3
+                }
+            ]
+        },
+        {
+            "id": 69,
+            "rank": 10,
+            "name": "崇高な儀式の準備を行う",
+            "reward_category": "item",
+            "reward_name": "item.lottery_fragment.unit_faction_SR",
+            "RarityDatas": [
+                {
+                    "m_rarity": 1,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 2,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 3,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 4,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 5,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 6,
+                    "m_rewardNum": 5,
+                    "m_exploreTime": 10,
+                    "m_probability": 10
+                }
+            ]
+        },
+        {
+            "id": 70,
+            "rank": 10,
+            "name": "より強力な投薬実験を行う",
+            "reward_category": "material_bag",
+            "reward_name": "growth_2h",
+            "RarityDatas": [
+                {
+                    "m_rarity": 1,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 2,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 3,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 4,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 5,
+                    "m_rewardNum": 0,
+                    "m_exploreTime": 0,
+                    "m_probability": 0
+                },
+                {
+                    "m_rarity": 6,
+                    "m_rewardNum": 2,
+                    "m_exploreTime": 10,
+                    "m_probability": 6
+                }
+            ]
         }
     ]
 }

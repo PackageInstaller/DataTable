@@ -78,7 +78,7 @@
             "start_dt": "",
             "end_dt": "",
             "next_update_text": "",
-            "skip_artifact_table_id": 0
+            "skip_artifact_table_id": 1002
         },
         {
             "id": 3,
@@ -138,7 +138,38 @@
             "need_quest_id": 0,
             "mission_collective": 10004,
             "start_dt": "",
-            "end_dt": "2026/9/18 11:00:00",
+            "end_dt": "",
+            "next_update_text": "",
+            "skip_artifact_table_id": 0
+        },
+        {
+            "id": 5,
+            "name": "アルターエゴイストの戯事",
+            "text": "継承者らは、ルルイエ郊外の戦場に似た偽空間で目を覚ます。\r\nそこはカミ・ゼウスが造り出した、戯れの遊戯盤の上だった。\r\nルールすらわからない盤面に立たされた面々は、\r\nかの者の愉悦と消閑を満たすための矮小なる駒となる。\r\n命がけで帰還を目指す一行の頭上では、雷鳴を抱く鷲が啼く――。",
+            "recommend_bom_id": 0,
+            "starter_relics": [
+                {
+                    "Id": 1,
+                    "Lv": 1
+                },
+                {
+                    "Id": 2,
+                    "Lv": 1
+                },
+                {
+                    "Id": 3,
+                    "Lv": 1
+                },
+                {
+                    "Id": 4,
+                    "Lv": 1
+                }
+            ],
+            "need_theme_id": 0,
+            "need_quest_id": 0,
+            "mission_collective": 10005,
+            "start_dt": "",
+            "end_dt": "",
             "next_update_text": "",
             "skip_artifact_table_id": 0
         }

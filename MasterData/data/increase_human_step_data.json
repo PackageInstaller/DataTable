@@ -1,0 +1,88 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 7832325061484333318
+    },
+    "m_Name": "increase_human_step_data",
+    "records": [
+        {
+            "Step": 1,
+            "NumberFactor": 1,
+            "RankCount": 7,
+            "RoundCount": 3,
+            "MulliganCount": 1,
+            "m_summonHumanityRanks": [
+                1
+            ],
+            "m_summonHumanityRanksLength": 1,
+            "m_addEventIds": [],
+            "m_addEventIdsLength": 0
+        },
+        {
+            "Step": 2,
+            "NumberFactor": 1000,
+            "RankCount": 7,
+            "RoundCount": 3,
+            "MulliganCount": 1,
+            "m_summonHumanityRanks": [
+                1
+            ],
+            "m_summonHumanityRanksLength": 1,
+            "m_addEventIds": [
+                1010,
+                1020,
+                1030,
+                1040,
+                1050,
+                1060
+            ],
+            "m_addEventIdsLength": 6
+        },
+        {
+            "Step": 3,
+            "NumberFactor": 1000000,
+            "RankCount": 7,
+            "RoundCount": 3,
+            "MulliganCount": 1,
+            "m_summonHumanityRanks": [
+                1
+            ],
+            "m_summonHumanityRanksLength": 1,
+            "m_addEventIds": [
+                1030,
+                1040,
+                1050,
+                1070,
+                1080,
+                1090
+            ],
+            "m_addEventIdsLength": 6
+        },
+        {
+            "Step": 4,
+            "NumberFactor": 1000000000,
+            "RankCount": 3,
+            "RoundCount": 1,
+            "MulliganCount": 1,
+            "m_summonHumanityRanks": [
+                1
+            ],
+            "m_summonHumanityRanksLength": 1,
+            "m_addEventIds": [
+                1020,
+                1030,
+                1040,
+                1050,
+                1080,
+                1090,
+                1100
+            ],
+            "m_addEventIdsLength": 7
+        }
+    ]
+}

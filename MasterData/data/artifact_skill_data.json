@@ -232,7 +232,7 @@
         },
         {
             "id": 9,
-            "rarity": 17201,
+            "rarity": 5460529,
             "name": "帝国騎士の手甲",
             "kana": "",
             "text": "会心率+15%",
@@ -3258,7 +3258,7 @@
             "rarity": 17201,
             "name": "水神クタアト",
             "kana": "",
-            "text": "水属性のヴァイスの最大耐久と攻撃力+4％\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "text": "水属性の味方全ての最大耐久と攻撃力+4％\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
             "maxLevel": 1,
             "recipeId": 0,
             "skipend": 0,
@@ -3343,7 +3343,7 @@
             "rarity": 21041,
             "name": "水神クタアト",
             "kana": "",
-            "text": "水属性のヴァイスの最大耐久と攻撃力+7％\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "text": "水属性の味方全ての最大耐久と攻撃力+7％\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
             "maxLevel": 1,
             "recipeId": 0,
             "skipend": 0,
@@ -3428,7 +3428,7 @@
             "rarity": 5460529,
             "name": "水神クタアト",
             "kana": "",
-            "text": "水属性のヴァイスの最大耐久と攻撃力+10％\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "text": "水属性の味方全ての最大耐久と攻撃力+10％\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
             "maxLevel": 1,
             "recipeId": 0,
             "skipend": 0,
@@ -4445,6 +4445,2940 @@
             "needQuestId": 0
         },
         {
+            "id": 79,
+            "rarity": 17201,
+            "name": "輝くトラペゾヘドロン",
+            "kana": "",
+            "text": "貫通率+20%、攻撃力+5%\r\n敵撃破時、攻撃力+5%(最大5回)\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 86,
+                    "param": [
+                        {
+                            "num": [
+                                20
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 18,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 40002,
+                            "num": [
+                                5
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "seriesId": 79,
+            "grade": 1,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "不気味な小箱に収められた宝石\r\n見つめていると脳裏に不思議な光景が浮かび上がってくる",
+            "acquireLocationText": "不明",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
+            "id": 80,
+            "rarity": 21041,
+            "name": "輝くトラペゾヘドロン",
+            "kana": "",
+            "text": "貫通率+20%、攻撃力+5%\r\n敵撃破時、攻撃力+5%(最大5回)\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 86,
+                    "param": [
+                        {
+                            "num": [
+                                20
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 18,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 40002,
+                            "num": [
+                                5
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "seriesId": 79,
+            "grade": 2,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "不気味な小箱に収められた宝石\r\n見つめていると脳裏に不思議な光景が浮かび上がってくる",
+            "acquireLocationText": "不明",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
+            "id": 81,
+            "rarity": 5460529,
+            "name": "輝くトラペゾヘドロン",
+            "kana": "",
+            "text": "貫通率+20%、攻撃力+5%\r\n敵撃破時、攻撃力+5%(最大5回)\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 86,
+                    "param": [
+                        {
+                            "num": [
+                                20
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 18,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 40002,
+                            "num": [
+                                5
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "seriesId": 79,
+            "grade": 3,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "不気味な小箱に収められた宝石\r\n見つめていると脳裏に不思議な光景が浮かび上がってくる",
+            "acquireLocationText": "不明",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
+            "id": 82,
+            "rarity": 17201,
+            "name": "エイボンの指輪",
+            "kana": "",
+            "text": "魔法攻撃の与ダメージ+10%\r\n状態異常耐性+15（スタン/石化/毒/火傷/凍結/暗闇/狂気/恐怖/即死）\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 8,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 400,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 404,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 408,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 414,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 416,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 418,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 420,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 422,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 424,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 82,
+            "grade": 1,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "紫色の宝石がはめこまれた指輪\r\n魔法の力を高める",
+            "acquireLocationText": "不明",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
+            "id": 83,
+            "rarity": 21041,
+            "name": "エイボンの指輪",
+            "kana": "",
+            "text": "魔法攻撃の与ダメージ+10%\r\n状態異常耐性+15（スタン/石化/毒/火傷/凍結/暗闇/狂気/恐怖/即死）\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 8,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 400,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 404,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 408,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 414,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 416,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 418,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 420,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 422,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 424,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 82,
+            "grade": 2,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "紫色の宝石がはめこまれた指輪\r\n魔法の力を高める",
+            "acquireLocationText": "不明",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
+            "id": 84,
+            "rarity": 5460529,
+            "name": "エイボンの指輪",
+            "kana": "",
+            "text": "魔法攻撃の与ダメージ+10%\r\n状態異常耐性+15（スタン/石化/毒/火傷/凍結/暗闇/狂気/恐怖/即死）\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 8,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 400,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 404,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 408,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 414,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 416,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 418,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 420,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 422,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 424,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 82,
+            "grade": 3,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "紫色の宝石がはめこまれた指輪\r\n魔法の力を高める",
+            "acquireLocationText": "不明",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
+            "id": 85,
+            "rarity": 17201,
+            "name": "ド・マリニーの掛け時計",
+            "kana": "",
+            "text": "攻撃速度+10%(同効果は重複しない)\r\n毒と火傷状態の敵への与ダメージがそれぞれ+15%\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 26,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 4,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 30,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 4,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 29,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "seriesId": 85,
+            "grade": 1,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "歪んだ針が4本ついた奇妙な掛け時計\r\n時計としての役割は果たしていないようだ",
+            "acquireLocationText": "不明",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
+            "id": 86,
+            "rarity": 21041,
+            "name": "ド・マリニーの掛け時計",
+            "kana": "",
+            "text": "攻撃速度+10%(同効果は重複しない)\r\n毒と火傷状態の敵への与ダメージがそれぞれ+15%\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 26,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 4,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 30,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 4,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 29,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "seriesId": 85,
+            "grade": 2,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "歪んだ針が4本ついた奇妙な掛け時計\r\n時計としての役割は果たしていないようだ",
+            "acquireLocationText": "不明",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
+            "id": 87,
+            "rarity": 5460529,
+            "name": "ド・マリニーの掛け時計",
+            "kana": "",
+            "text": "攻撃速度+10%(同効果は重複しない)\r\n毒と火傷状態の敵への与ダメージがそれぞれ+15%\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 26,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 4,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 30,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 4,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 29,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "seriesId": 85,
+            "grade": 3,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "歪んだ針が4本ついた奇妙な掛け時計\r\n時計としての役割は果たしていないようだ",
+            "acquireLocationText": "不明",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
+            "id": 88,
+            "rarity": 17201,
+            "name": "ダゴンの邪神像",
+            "kana": "",
+            "text": "会心率+6%\r\nルルイエ勢力が装備時に与ダメージ+6%\r\n前衛が装備時ダゴンの化身を付与\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1012,
+                    "param": [
+                        {
+                            "num": [
+                                34003
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 3,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                },
+                {
+                    "talentId": 78,
+                    "param": [
+                        {
+                            "num": [
+                                6
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                6
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 1014,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 88,
+            "grade": 1,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 3,
+            "flavorText": "深海の闇に使え奉仕する種族を象った石像\r\n呼び声に応じて化身が出現する",
+            "acquireLocationText": "不明",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
+            "id": 89,
+            "rarity": 21041,
+            "name": "ダゴンの邪神像",
+            "kana": "",
+            "text": "会心率+8%\r\nルルイエ勢力が装備時に与ダメージ+8%\r\n前衛が装備時ダゴンの化身を付与\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1012,
+                    "param": [
+                        {
+                            "num": [
+                                34003
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 3,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                },
+                {
+                    "talentId": 78,
+                    "param": [
+                        {
+                            "num": [
+                                8
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                8
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 1014,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 88,
+            "grade": 2,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 3,
+            "flavorText": "深海の闇に使え奉仕する種族を象った石像\r\n呼び声に応じて化身が出現する",
+            "acquireLocationText": "不明",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
+            "id": 90,
+            "rarity": 5460529,
+            "name": "ダゴンの邪神像",
+            "kana": "",
+            "text": "会心率+10%\r\nルルイエ勢力が装備時に与ダメージ+10%\r\n前衛が装備時ダゴンの化身を付与\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1012,
+                    "param": [
+                        {
+                            "num": [
+                                34003
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 3,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                },
+                {
+                    "talentId": 78,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 1014,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 88,
+            "grade": 3,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 3,
+            "flavorText": "深海の闇に使え奉仕する種族を象った石像\r\n呼び声に応じて化身が出現する",
+            "acquireLocationText": "シークレットメダル交換所で入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
+            "id": 91,
+            "rarity": 17201,
+            "name": "帝国騎士の兜",
+            "kana": "",
+            "text": "最大耐久+2%\r\n状態異常耐性+5（スタン/石化/毒/火傷/凍結/暗闇/狂気/恐怖/即死）",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1,
+                    "param": [
+                        {
+                            "num": [
+                                2
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 400,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 404,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 408,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 414,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 416,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 418,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 420,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 422,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 424,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 91,
+            "grade": 1,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 2,
+            "flavorText": "失われた帝国の戦士が身に着けたと伝わる兜\r\n身に着けたものを災いから守る",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 0
+        },
+        {
+            "id": 92,
+            "rarity": 21041,
+            "name": "帝国騎士の兜",
+            "kana": "",
+            "text": "最大耐久+4%\r\n状態異常耐性+10（スタン/石化/毒/火傷/凍結/暗闇/狂気/恐怖/即死）",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1,
+                    "param": [
+                        {
+                            "num": [
+                                4
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 400,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 404,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 408,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 414,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 416,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 418,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 420,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 422,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 424,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 91,
+            "grade": 2,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 2,
+            "flavorText": "失われた帝国の戦士が身に着けたと伝わる兜\r\n身に着けたものを災いから守る",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 0
+        },
+        {
+            "id": 93,
+            "rarity": 5460529,
+            "name": "帝国騎士の兜",
+            "kana": "",
+            "text": "最大耐久+6%\r\n状態異常耐性+15（スタン/石化/毒/火傷/凍結/暗闇/狂気/恐怖/即死）",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1,
+                    "param": [
+                        {
+                            "num": [
+                                6
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 400,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 404,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 408,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 414,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 416,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 418,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 420,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 422,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 424,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 91,
+            "grade": 3,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 2,
+            "flavorText": "失われた帝国の戦士が身に着けたと伝わる兜\r\n身に着けたものを災いから守る",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 0
+        },
+        {
+            "id": 94,
+            "rarity": 17201,
+            "name": "儀式用ナイフ",
+            "kana": "",
+            "text": "オーバースキル発動中攻撃力+6%",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                6
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 2024,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 94,
+            "grade": 1,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "儀式に使われるナイフ\r\n刀身に呪文が刻まれている",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 0
+        },
+        {
+            "id": 95,
+            "rarity": 21041,
+            "name": "儀式用ナイフ",
+            "kana": "",
+            "text": "オーバースキル発動中攻撃力+12%",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                12
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 2024,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 94,
+            "grade": 2,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "儀式に使われるナイフ\r\n刀身に呪文が刻まれている",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 0
+        },
+        {
+            "id": 96,
+            "rarity": 5460529,
+            "name": "儀式用ナイフ",
+            "kana": "",
+            "text": "オーバースキル発動中攻撃力+18%",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                18
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 2024,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 94,
+            "grade": 3,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "儀式に使われるナイフ\r\n刀身に呪文が刻まれている",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 0
+        },
+        {
+            "id": 97,
+            "rarity": 17201,
+            "name": "水晶玉",
+            "kana": "",
+            "text": "戦闘開始時最大耐久3%分のバリアを付与(前衛のみ、同効果は重複しない)",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1042,
+                    "param": [
+                        {
+                            "num": [
+                                101
+                            ]
+                        },
+                        {
+                            "num": [
+                                3
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 97,
+            "grade": 1,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 2,
+            "flavorText": "占いに使われる道具\r\n未来の光景を浮かび上がらせる",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 0
+        },
+        {
+            "id": 98,
+            "rarity": 21041,
+            "name": "水晶玉",
+            "kana": "",
+            "text": "戦闘開始時最大耐久6%分のバリアを付与(前衛のみ、同効果は重複しない)",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1042,
+                    "param": [
+                        {
+                            "num": [
+                                101
+                            ]
+                        },
+                        {
+                            "num": [
+                                6
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 97,
+            "grade": 2,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 2,
+            "flavorText": "占いに使われる道具\r\n未来の光景を浮かび上がらせる",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 0
+        },
+        {
+            "id": 99,
+            "rarity": 5460529,
+            "name": "水晶玉",
+            "kana": "",
+            "text": "戦闘開始時最大耐久9%分のバリアを付与(前衛のみ、同効果は重複しない)",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1042,
+                    "param": [
+                        {
+                            "num": [
+                                101
+                            ]
+                        },
+                        {
+                            "num": [
+                                9
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 97,
+            "grade": 3,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 2,
+            "flavorText": "占いに使われる道具\r\n未来の光景を浮かび上がらせる",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 0
+        },
+        {
+            "id": 100,
+            "rarity": 17201,
+            "name": "ムナールの星石",
+            "kana": "",
+            "text": "物理防御、魔法防御+5%、被ダメージ-3%\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 11,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 16,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1006,
+                    "param": [
+                        {
+                            "num": [
+                                3
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 3,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 100,
+            "grade": 1,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 2,
+            "flavorText": "印が刻まれた中心から炎が揺らめき続ける不思議な石\r\n悪しき者を退ける力を持つ",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
+            "id": 101,
+            "rarity": 21041,
+            "name": "ムナールの星石",
+            "kana": "",
+            "text": "物理防御、魔法防御+10%、被ダメージ-6%\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 11,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 16,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1006,
+                    "param": [
+                        {
+                            "num": [
+                                6
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 3,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 100,
+            "grade": 2,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 2,
+            "flavorText": "印が刻まれた中心から炎が揺らめき続ける不思議な石\r\n悪しき者を退ける力を持つ",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
+            "id": 102,
+            "rarity": 5460529,
+            "name": "ムナールの星石",
+            "kana": "",
+            "text": "物理防御、魔法防御+15%、被ダメージ-9%\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 11,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 16,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1006,
+                    "param": [
+                        {
+                            "num": [
+                                9
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 3,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 100,
+            "grade": 3,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 2,
+            "flavorText": "印が刻まれた中心から炎が揺らめき続ける不思議な石\r\n悪しき者を退ける力を持つ",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 0
+        },
+        {
             "id": 10000,
             "rarity": 5460529,
             "name": "銀の剣",
@@ -5053,6 +7987,1106 @@
             "canBeUnknown": 0,
             "isUnique": 1,
             "needQuestId": 900031
+        },
+        {
+            "id": 10080,
+            "rarity": 5460529,
+            "name": "時蝕者の塵",
+            "kana": "",
+            "text": "5秒ごとに最大耐久の7%分の耐久を回復、被ダメージ-5%（前衛のみ）",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1021,
+                    "param": [
+                        {
+                            "num": [
+                                7
+                            ]
+                        },
+                        {
+                            "num": [
+                                101
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 2001,
+                            "num": [
+                                150
+                            ],
+                            "option": [
+                                "%"
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1006,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 3,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 25,
+            "grade": 4,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 2,
+            "flavorText": "ある存在が消え去った後に残った塵",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 900041
+        },
+        {
+            "id": 10090,
+            "rarity": 5460529,
+            "name": "ネクロノミコン写本",
+            "kana": "",
+            "text": "攻撃力、最大耐久、物理防御、魔法防御+12％、会心率、会心ダメージ率+6%",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1,
+                    "param": [
+                        {
+                            "num": [
+                                12
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                12
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 11,
+                    "param": [
+                        {
+                            "num": [
+                                12
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 16,
+                    "param": [
+                        {
+                            "num": [
+                                12
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 78,
+                    "param": [
+                        {
+                            "num": [
+                                6
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 80,
+                    "param": [
+                        {
+                            "num": [
+                                6
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 28,
+            "grade": 4,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "写本でも恐るべき力を秘めている",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 900041
+        },
+        {
+            "id": 10100,
+            "rarity": 5460529,
+            "name": "炎の精",
+            "kana": "",
+            "text": "火傷に対する耐性+30、攻撃力+5％、火傷状態の敵に対して与ダメージ+20％",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 414,
+                    "param": [
+                        {
+                            "num": [
+                                30
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                20
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 4,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 30,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 31,
+            "grade": 4,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "炎の精を瓶に閉じ込めたもの\r\nほのかに暖かく、ランタンの代わりにもなる",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 900051
+        },
+        {
+            "id": 10110,
+            "rarity": 5460529,
+            "name": "腐食の毒薬",
+            "kana": "",
+            "text": "回復率-75%\r\n与ダメージ+20%、現在耐久が80%以上の場合、与ダメージ+5%（前衛のみ）",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                20
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 3,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                },
+                {
+                    "talentId": 89,
+                    "param": [
+                        {
+                            "num": [
+                                75
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 3,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        },
+                        {
+                            "type": 2000,
+                            "num": [
+                                80
+                            ],
+                            "option": [
+                                ">="
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 34,
+            "grade": 4,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "どんなものでも腐食させる強力な毒",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 900051
+        },
+        {
+            "id": 10120,
+            "rarity": 5460529,
+            "name": "バルザイの偃月刀",
+            "kana": "",
+            "text": "会心率+20%\r\n会心ダメージ率+25%、会心時1秒間会心ダメージ率+5%\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 78,
+                    "param": [
+                        {
+                            "num": [
+                                20
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 80,
+                    "param": [
+                        {
+                            "num": [
+                                25
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1004,
+                    "param": [
+                        {
+                            "num": [
+                                1
+                            ]
+                        },
+                        {
+                            "num": [
+                                30
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 20,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 80,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 40000,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 58,
+            "grade": 4,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "刀身に呪文の刻まれた剣",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 900061
+        },
+        {
+            "id": 10130,
+            "rarity": 5460529,
+            "name": "帝国騎士の鎧",
+            "kana": "",
+            "text": "物理防御+20％\r\n現在耐久が50%以下の場合、さらに+15%（前衛のみ）",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 11,
+                    "param": [
+                        {
+                            "num": [
+                                20
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 11,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 3,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        },
+                        {
+                            "type": 2000,
+                            "num": [
+                                50
+                            ],
+                            "option": [
+                                "<="
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 22,
+            "grade": 4,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 2,
+            "flavorText": "失われた帝国の守護者が身に着けた精鋼の鎧\r\n身を包む者の防御力を高める",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 900071
+        },
+        {
+            "id": 10140,
+            "rarity": 5460529,
+            "name": "妖星の刀",
+            "kana": "",
+            "text": "貫通率+25％\r\n与ダメージ+5%",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 86,
+                    "param": [
+                        {
+                            "num": [
+                                25
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                5
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 37,
+            "grade": 4,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "妖星の欠片から作られた刀",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 900071
+        },
+        {
+            "id": 10150,
+            "rarity": 5460529,
+            "name": "銀の腕輪",
+            "kana": "",
+            "text": "物理防御、魔法防御+16％\r\n移動速度+10%",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 11,
+                    "param": [
+                        {
+                            "num": [
+                                16
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 16,
+                    "param": [
+                        {
+                            "num": [
+                                16
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 21,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "seriesId": 40,
+            "grade": 4,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 2,
+            "flavorText": "銀でできた腕輪\r\n不思議な力を秘めている",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 900081
+        },
+        {
+            "id": 10160,
+            "rarity": 5460529,
+            "name": "太古の魔力水晶",
+            "kana": "",
+            "text": "魔法攻撃の与ダメージ+10%\r\n攻撃時、1秒間対象の魔法防御-15%",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1005,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 8,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "talentId": 17,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        },
+                        {
+                            "num": [
+                                30
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 4,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 8,
+                            "num": [
+                                1,
+                                1
+                            ],
+                            "option": [
+                                "",
+                                ""
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "seriesId": 43,
+            "grade": 4,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 1,
+            "flavorText": "長い年月を経て魔力が結晶化したもの",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 0,
+            "needQuestId": 900081
+        },
+        {
+            "id": 10170,
+            "rarity": 5460529,
+            "name": "色あせた光輪",
+            "kana": "",
+            "text": "最大耐久+20％、5秒ごとに最大耐久の6%分の耐久を回復\r\nさらに10秒ごとに味方前衛の耐久を最大耐久の2%分回復\r\n<color=#ffa500>チーム内に一つまでしか装備できません</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 1,
+                    "param": [
+                        {
+                            "num": [
+                                20
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1021,
+                    "param": [
+                        {
+                            "num": [
+                                6
+                            ]
+                        },
+                        {
+                            "num": [
+                                101
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 2001,
+                            "num": [
+                                150
+                            ],
+                            "option": [
+                                "%"
+                            ]
+                        }
+                    ],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1004,
+                    "param": [
+                        {
+                            "num": [
+                                1
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 27,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1021,
+                    "param": [
+                        {
+                            "num": [
+                                2
+                            ]
+                        },
+                        {
+                            "num": [
+                                101
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 1,
+                    "triggerData": [
+                        {
+                            "type": 40000,
+                            "num": [
+                                1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        },
+                        {
+                            "type": 2001,
+                            "num": [
+                                300
+                            ],
+                            "option": [
+                                "%"
+                            ]
+                        }
+                    ],
+                    "activeData": [
+                        {
+                            "type": 13,
+                            "num": [
+                                0
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "seriesId": 64,
+            "grade": 4,
+            "restrictionForClass": 0,
+            "restrictionForTribe": 0,
+            "restrictionForElement": 0,
+            "category": 2,
+            "flavorText": "すでに輝きを失っている",
+            "acquireLocationText": "アポカリプスモードで入手可能",
+            "canBeUnknown": 0,
+            "isUnique": 1,
+            "needQuestId": 900091
         }
     ]
 }

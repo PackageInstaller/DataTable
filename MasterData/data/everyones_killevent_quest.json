@@ -9,5 +9,26 @@
         "m_PathID": -822376558523621819
     },
     "m_Name": "everyones_killevent_quest",
-    "records": []
+    "records": [
+        {
+            "id": 1,
+            "questId": 701120,
+            "maxTarget": 100
+        },
+        {
+            "id": 2,
+            "questId": 701121,
+            "maxTarget": 300
+        },
+        {
+            "id": 3,
+            "questId": 701122,
+            "maxTarget": 500
+        },
+        {
+            "id": 4,
+            "questId": 701123,
+            "maxTarget": 600
+        }
+    ]
 }

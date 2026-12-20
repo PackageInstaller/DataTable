@@ -632,6 +632,2003 @@
                     }
                 }
             ]
+        },
+        {
+            "TableId": 100101,
+            "Datas": [
+                {
+                    "lineData": {
+                        "id": 39,
+                        "lineType": 1,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "gold_8h",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 40,
+                        "lineType": 1,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_8h",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 41,
+                        "lineType": 1,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_threshold_8h",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 42,
+                        "lineType": 1,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.ticket.quest_skip",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 43,
+                        "lineType": 1,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 44,
+                        "lineType": 2,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "gold_8h",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 45,
+                        "lineType": 2,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_exp_8h",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 46,
+                        "lineType": 2,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "unit_threshold_8h",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 47,
+                        "lineType": 2,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.ticket.quest_skip",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 48,
+                        "lineType": 2,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 49,
+                        "lineType": 3,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.lottery_fragment.unit_faction_SSR",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 50,
+                        "lineType": 4,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_mutate.common",
+                                    "m_count": 3
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "TableId": 100102,
+            "Datas": [
+                {
+                    "lineData": {
+                        "id": 51,
+                        "lineType": 1,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 52,
+                        "lineType": 1,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 53,
+                        "lineType": 1,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 20
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 54,
+                        "lineType": 1,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 55,
+                        "lineType": 1,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "unit",
+                                    "m_walletName": "99",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 56,
+                        "lineType": 2,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 57,
+                        "lineType": 2,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 58,
+                        "lineType": 2,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 20
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 59,
+                        "lineType": 2,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 60,
+                        "lineType": 2,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "unit",
+                                    "m_walletName": "99",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 61,
+                        "lineType": 3,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.lottery_fragment.unit_faction_SSR",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 62,
+                        "lineType": 4,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "unit",
+                                    "m_walletName": "99",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "TableId": 100103,
+            "Datas": [
+                {
+                    "lineData": {
+                        "id": 63,
+                        "lineType": 1,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 64,
+                        "lineType": 1,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 65,
+                        "lineType": 1,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 20
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 66,
+                        "lineType": 1,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 67,
+                        "lineType": 1,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "unit",
+                                    "m_walletName": "99",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 68,
+                        "lineType": 1,
+                        "lineIndex": 5,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "unit",
+                                    "m_walletName": "99",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 69,
+                        "lineType": 2,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 70,
+                        "lineType": 2,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 50
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 71,
+                        "lineType": 2,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 20
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 72,
+                        "lineType": 2,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 73,
+                        "lineType": 2,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "unit",
+                                    "m_walletName": "99",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 74,
+                        "lineType": 2,
+                        "lineIndex": 5,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "unit",
+                                    "m_walletName": "99",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 75,
+                        "lineType": 3,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.lottery_fragment.unit_faction_SSR",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 76,
+                        "lineType": 4,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.ex_af_synth.alt",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "TableId": 100104,
+            "Datas": [
+                {
+                    "lineData": {
+                        "id": 77,
+                        "lineType": 1,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 78,
+                        "lineType": 1,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 79,
+                        "lineType": 1,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 80,
+                        "lineType": 1,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 81,
+                        "lineType": 1,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 82,
+                        "lineType": 1,
+                        "lineIndex": 5,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "s_f",
+                                    "m_count": 15
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 83,
+                        "lineType": 2,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 84,
+                        "lineType": 2,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 85,
+                        "lineType": 2,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 86,
+                        "lineType": 2,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 87,
+                        "lineType": 2,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 88,
+                        "lineType": 2,
+                        "lineIndex": 5,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "s_f",
+                                    "m_count": 15
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 89,
+                        "lineType": 3,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.lottery_fragment.unit_faction_SR",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 90,
+                        "lineType": 4,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "growth_4h",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "TableId": 100105,
+            "Datas": [
+                {
+                    "lineData": {
+                        "id": 91,
+                        "lineType": 1,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 92,
+                        "lineType": 1,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 93,
+                        "lineType": 1,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 94,
+                        "lineType": 1,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 95,
+                        "lineType": 1,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 96,
+                        "lineType": 1,
+                        "lineIndex": 5,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "s_f",
+                                    "m_count": 15
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 97,
+                        "lineType": 2,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 98,
+                        "lineType": 2,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 99,
+                        "lineType": 2,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 100,
+                        "lineType": 2,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 101,
+                        "lineType": 2,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 102,
+                        "lineType": 2,
+                        "lineIndex": 5,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "s_f",
+                                    "m_count": 15
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 103,
+                        "lineType": 3,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.lottery_fragment.unit_faction_SR",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 104,
+                        "lineType": 4,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "growth_4h",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "TableId": 100106,
+            "Datas": [
+                {
+                    "lineData": {
+                        "id": 105,
+                        "lineType": 1,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 106,
+                        "lineType": 1,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 107,
+                        "lineType": 1,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 108,
+                        "lineType": 1,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 109,
+                        "lineType": 1,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 110,
+                        "lineType": 1,
+                        "lineIndex": 5,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "s_f",
+                                    "m_count": 15
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 111,
+                        "lineType": 2,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 112,
+                        "lineType": 2,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 113,
+                        "lineType": 2,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 114,
+                        "lineType": 2,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 115,
+                        "lineType": 2,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 116,
+                        "lineType": 2,
+                        "lineIndex": 5,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "s_f",
+                                    "m_count": 15
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 117,
+                        "lineType": 3,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.lottery_fragment.unit_faction_SR",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 118,
+                        "lineType": 4,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "growth_4h",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "TableId": 100107,
+            "Datas": [
+                {
+                    "lineData": {
+                        "id": 119,
+                        "lineType": 1,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 120,
+                        "lineType": 1,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 121,
+                        "lineType": 1,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 122,
+                        "lineType": 1,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 123,
+                        "lineType": 1,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 124,
+                        "lineType": 1,
+                        "lineIndex": 5,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "s_f",
+                                    "m_count": 15
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 125,
+                        "lineType": 2,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 126,
+                        "lineType": 2,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 127,
+                        "lineType": 2,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 128,
+                        "lineType": 2,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 129,
+                        "lineType": 2,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 130,
+                        "lineType": 2,
+                        "lineIndex": 5,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "s_f",
+                                    "m_count": 15
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 131,
+                        "lineType": 3,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.lottery_fragment.unit_faction_SR",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 132,
+                        "lineType": 4,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "growth_4h",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "TableId": 100108,
+            "Datas": [
+                {
+                    "lineData": {
+                        "id": 133,
+                        "lineType": 1,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 134,
+                        "lineType": 1,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 135,
+                        "lineType": 1,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 136,
+                        "lineType": 1,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 137,
+                        "lineType": 1,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 138,
+                        "lineType": 1,
+                        "lineIndex": 5,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "s_f",
+                                    "m_count": 15
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 139,
+                        "lineType": 2,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 140,
+                        "lineType": 2,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 141,
+                        "lineType": 2,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 142,
+                        "lineType": 2,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 143,
+                        "lineType": 2,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 144,
+                        "lineType": 2,
+                        "lineIndex": 5,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "s_f",
+                                    "m_count": 15
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 145,
+                        "lineType": 3,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.lottery_fragment.unit_faction_SR",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 146,
+                        "lineType": 4,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "growth_4h",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "TableId": 100109,
+            "Datas": [
+                {
+                    "lineData": {
+                        "id": 147,
+                        "lineType": 1,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 148,
+                        "lineType": 1,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 149,
+                        "lineType": 1,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 150,
+                        "lineType": 1,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 151,
+                        "lineType": 1,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 152,
+                        "lineType": 1,
+                        "lineIndex": 5,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "s_f",
+                                    "m_count": 15
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 153,
+                        "lineType": 2,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "l_f1",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 154,
+                        "lineType": 2,
+                        "lineIndex": 1,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_r",
+                                    "m_count": 5
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 155,
+                        "lineType": 2,
+                        "lineIndex": 2,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_sr",
+                                    "m_count": 2
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 156,
+                        "lineType": 2,
+                        "lineIndex": 3,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.engraving_exp.common_ssr",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 157,
+                        "lineType": 2,
+                        "lineIndex": 4,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "m_f",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 158,
+                        "lineType": 2,
+                        "lineIndex": 5,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "ugift",
+                                    "m_walletName": "s_f",
+                                    "m_count": 15
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 159,
+                        "lineType": 3,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.lottery_fragment.unit_faction_SR",
+                                    "m_count": 10
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "lineData": {
+                        "id": 160,
+                        "lineType": 4,
+                        "lineIndex": 0,
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "growth_4h",
+                                    "m_count": 1
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
         }
     ]
 }

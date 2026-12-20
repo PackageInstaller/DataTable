@@ -18,6 +18,24 @@
             "totalDamageRewardTableId": 1,
             "serverRankingTableId": 101,
             "attributeId": 3
+        },
+        {
+            "id": 2,
+            "questId": 421002,
+            "bossResourceId": "fes_boss_2",
+            "challengeRewardTableId": 1,
+            "totalDamageRewardTableId": 1,
+            "serverRankingTableId": 102,
+            "attributeId": 4
+        },
+        {
+            "id": 3,
+            "questId": 421003,
+            "bossResourceId": "fes_boss_3",
+            "challengeRewardTableId": 1,
+            "totalDamageRewardTableId": 1,
+            "serverRankingTableId": 103,
+            "attributeId": 2
         }
     ]
 }

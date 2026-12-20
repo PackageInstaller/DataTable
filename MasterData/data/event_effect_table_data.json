@@ -204,22 +204,161 @@
             ]
         },
         {
-            "category": 100,
-            "eventId": 4,
+            "category": 2,
+            "eventId": 13,
             "effectDatas": [
                 {
-                    "effectType": 3,
+                    "effectType": 2,
+                    "targetDatas": [
+                        {
+                            "effectValue": 40,
+                            "targetUnitIds": [
+                                80
+                            ]
+                        },
+                        {
+                            "effectValue": 10,
+                            "targetUnitIds": [
+                                22
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "category": 1,
+            "eventId": 14,
+            "effectDatas": [
+                {
+                    "effectType": 1,
+                    "targetDatas": [
+                        {
+                            "effectValue": 50,
+                            "targetUnitIds": [
+                                81
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "category": 1,
+            "eventId": 16,
+            "effectDatas": [
+                {
+                    "effectType": 1,
                     "targetDatas": [
                         {
                             "effectValue": 30,
                             "targetUnitIds": [
-                                78
+                                86
                             ]
                         },
                         {
                             "effectValue": 70,
                             "targetUnitIds": [
-                                77
+                                84,
+                                87
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "category": 1,
+            "eventId": 19,
+            "effectDatas": [
+                {
+                    "effectType": 1,
+                    "targetDatas": [
+                        {
+                            "effectValue": 70,
+                            "targetUnitIds": [
+                                88,
+                                89,
+                                90
+                            ]
+                        },
+                        {
+                            "effectValue": 30,
+                            "targetUnitIds": [
+                                91
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "category": 1,
+            "eventId": 20,
+            "effectDatas": [
+                {
+                    "effectType": 1,
+                    "targetDatas": [
+                        {
+                            "effectValue": 70,
+                            "targetUnitIds": [
+                                95,
+                                97
+                            ]
+                        },
+                        {
+                            "effectValue": 30,
+                            "targetUnitIds": [
+                                96
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "category": 1,
+            "eventId": 22,
+            "effectDatas": [
+                {
+                    "effectType": 1,
+                    "targetDatas": [
+                        {
+                            "effectValue": 70,
+                            "targetUnitIds": [
+                                101,
+                                103,
+                                104,
+                                105
+                            ]
+                        },
+                        {
+                            "effectValue": 30,
+                            "targetUnitIds": [
+                                102
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "category": 1,
+            "eventId": 25,
+            "effectDatas": [
+                {
+                    "effectType": 1,
+                    "targetDatas": [
+                        {
+                            "effectValue": 70,
+                            "targetUnitIds": [
+                                107
+                            ]
+                        },
+                        {
+                            "effectValue": 30,
+                            "targetUnitIds": [
+                                108
                             ]
                         }
                     ]

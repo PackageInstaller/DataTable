@@ -9416,6 +9416,38 @@
             "foldable_tag": 8000
         },
         {
+            "id": 8008,
+            "text": "派遣ランクを10にする",
+            "separated_text": [
+                "派遣ランクを10にする"
+            ],
+            "category": 1,
+            "category_collective": 0,
+            "condition": 108,
+            "target": "",
+            "count": 10,
+            "counterName": "8000",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 30,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 100
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 8000
+        },
+        {
             "id": 9000,
             "text": "アポカリプスモードに1回挑戦する",
             "separated_text": [
@@ -18673,6 +18705,934 @@
             "foldable_tag": 0
         },
         {
+            "id": 30401,
+            "text": "「アルターエゴイストの戯事」を5回クリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」を5回クリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 123,
+            "target": "5",
+            "count": 5,
+            "counterName": "30401",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "unit_threshold_1h",
+                        "m_count": 5
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30402,
+            "text": "「アルターエゴイストの戯事」を10回クリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」を10回クリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 123,
+            "target": "5",
+            "count": 10,
+            "counterName": "30402",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "unit_threshold_1h",
+                        "m_count": 5
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30403,
+            "text": "「アルターエゴイストの戯事」を15回クリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」を15回クリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 123,
+            "target": "5",
+            "count": 15,
+            "counterName": "30403",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "unit_threshold_1h",
+                        "m_count": 5
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30404,
+            "text": "「アルターエゴイストの戯事」を20回クリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」を20回クリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 123,
+            "target": "5",
+            "count": 20,
+            "counterName": "30404",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "unit_threshold_1h",
+                        "m_count": 5
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30405,
+            "text": "「アルターエゴイストの戯事」のノーマルをクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」のノーマルをクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 124,
+            "target": "5",
+            "count": 1,
+            "counterName": "30405",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "ticket",
+                        "m_walletName": "gacha_common_10",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30406,
+            "text": "「アルターエゴイストの戯事」のハードをクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」のハードをクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 125,
+            "target": "5",
+            "count": 1,
+            "counterName": "30406",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "ticket",
+                        "m_walletName": "gacha_common_10",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30407,
+            "text": "「アルターエゴイストの戯事」のエルドリッチをクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」のエルドリッチをクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 126,
+            "target": "5",
+            "count": 1,
+            "counterName": "30407",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "ticket",
+                        "m_walletName": "gacha_common_10",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30408,
+            "text": "「アルターエゴイストの戯事」で金の恩寵を所持してクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」で金の恩寵を所持してクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 137,
+            "target": "5",
+            "count": 1,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "unit_exp_8h",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30409,
+            "text": "「アルターエゴイストの戯事」で金の恩寵を3個以上所持してクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」で金の恩寵を3個以上所持してクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 137,
+            "target": "5",
+            "count": 3,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "gold_8h",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30410,
+            "text": "「アルターエゴイストの戯事」で金の恩寵を5個以上所持してクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」で金の恩寵を5個以上所持してクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 137,
+            "target": "5",
+            "count": 5,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "unit_threshold_8h",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30411,
+            "text": "「アルターエゴイストの戯事」で5種類以上の恩寵を所持してクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」で5種類以上の恩寵を所持してクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 138,
+            "target": "5",
+            "count": 5,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "unit_exp_8h",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30412,
+            "text": "「アルターエゴイストの戯事」で10種類以上の恩寵を所持してクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」で10種類以上の恩寵を所持してクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 138,
+            "target": "5",
+            "count": 10,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "gold_8h",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30413,
+            "text": "「アルターエゴイストの戯事」で15種類以上の恩寵を所持してクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」で15種類以上の恩寵を所持してクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 138,
+            "target": "5",
+            "count": 15,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "unit_threshold_8h",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30414,
+            "text": "「アルターエゴイストの戯事」でエクシード上昇数1以上でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」でエクシード上昇数1以上でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 139,
+            "target": "5",
+            "count": 1,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "unit_exp_8h",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30415,
+            "text": "「アルターエゴイストの戯事」でエクシード上昇数3以上でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」でエクシード上昇数3以上でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 139,
+            "target": "5",
+            "count": 3,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "gold_8h",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30416,
+            "text": "「アルターエゴイストの戯事」でエクシード上昇数5以上でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」でエクシード上昇数5以上でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 139,
+            "target": "5",
+            "count": 5,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "unit_threshold_8h",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30417,
+            "text": "「アルターエゴイストの戯事」でウェポンマスターを2体以上編成した状態でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」でウェポンマスターを2体以上編成した状態でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 129,
+            "target": "5,11001",
+            "count": 2,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 50
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30418,
+            "text": "「アルターエゴイストの戯事」でバーサーカーを2体以上編成した状態でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」でバーサーカーを2体以上編成した状態でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 129,
+            "target": "5,11010",
+            "count": 2,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 50
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30419,
+            "text": "「アルターエゴイストの戯事」でヘビーシールダーを2体以上編成した状態でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」でヘビーシールダーを2体以上編成した状態でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 129,
+            "target": "5,11020",
+            "count": 2,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 50
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30420,
+            "text": "「アルターエゴイストの戯事」でファランクスを2体以上編成した状態でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」でファランクスを2体以上編成した状態でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 129,
+            "target": "5,11030",
+            "count": 2,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 50
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30421,
+            "text": "「アルターエゴイストの戯事」でレンジャーを2体以上編成した状態でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」でレンジャーを2体以上編成した状態でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 129,
+            "target": "5,11040",
+            "count": 2,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 50
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30422,
+            "text": "「アルターエゴイストの戯事」でオートマトンを2体以上編成した状態でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」でオートマトンを2体以上編成した状態でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 129,
+            "target": "5,11050",
+            "count": 2,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 50
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30423,
+            "text": "「アルターエゴイストの戯事」でアーチャーを3体以上編成した状態でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」でアーチャーを3体以上編成した状態でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 129,
+            "target": "5,12001",
+            "count": 3,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 50
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30424,
+            "text": "「アルターエゴイストの戯事」でガンナーを3体以上編成した状態でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」でガンナーを3体以上編成した状態でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 129,
+            "target": "5,12010",
+            "count": 3,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 50
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30425,
+            "text": "「アルターエゴイストの戯事」でウィッチを3体以上編成した状態でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」でウィッチを3体以上編成した状態でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 129,
+            "target": "5,12020",
+            "count": 3,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 50
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30426,
+            "text": "「アルターエゴイストの戯事」でアークメイジを3体以上編成した状態でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」でアークメイジを3体以上編成した状態でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 129,
+            "target": "5,12030",
+            "count": 3,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "free_coin",
+                        "m_count": 50
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30427,
+            "text": "「アルターエゴイストの戯事」で★ヴァイスのみを編成した状態でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」で★ヴァイスのみを編成した状態でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 130,
+            "target": "5,R",
+            "count": 1,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "unit_exp_8h",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30428,
+            "text": "「アルターエゴイストの戯事」で★★ヴァイスのみを編成した状態でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」で★★ヴァイスのみを編成した状態でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 130,
+            "target": "5,HR",
+            "count": 1,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "gold_8h",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 30429,
+            "text": "「アルターエゴイストの戯事」で★★★ヴァイスのみを編成した状態でクリア",
+            "separated_text": [
+                "「アルターエゴイストの戯事」で★★★ヴァイスのみを編成した状態でクリア"
+            ],
+            "category": 1,
+            "category_collective": 10005,
+            "condition": 130,
+            "target": "5,SR",
+            "count": 1,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 24,
+            "transition_value": 5,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "material_bag",
+                        "m_walletName": "unit_threshold_8h",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
             "id": 60001,
             "text": "本日継承者メダル累計100獲得",
             "separated_text": [
@@ -18760,6 +19720,1028 @@
                         "m_walletCategory": "point",
                         "m_walletName": "free_coin",
                         "m_count": 600
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50001,
+            "text": "一回の戦闘でボスに100000ダメージ以上与える",
+            "separated_text": [
+                "一回の戦闘でボスに100000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 144,
+            "target": "",
+            "count": 100000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 1000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 50001
+        },
+        {
+            "id": 50002,
+            "text": "一回の戦闘でボスに500000ダメージ以上与える",
+            "separated_text": [
+                "一回の戦闘でボスに500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 144,
+            "target": "",
+            "count": 500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 2000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 50001
+        },
+        {
+            "id": 50003,
+            "text": "一回の戦闘でボスに1000000ダメージ以上与える",
+            "separated_text": [
+                "一回の戦闘でボスに1000000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 144,
+            "target": "",
+            "count": 1000000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 50001
+        },
+        {
+            "id": 50004,
+            "text": "一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 144,
+            "target": "",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 4000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 50001
+        },
+        {
+            "id": 50005,
+            "text": "一回の戦闘でボスに5000000ダメージ以上与える",
+            "separated_text": [
+                "一回の戦闘でボスに5000000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 144,
+            "target": "",
+            "count": 5000000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 5000
+                    },
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.level_link.unlock_frame_item",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 50001
+        },
+        {
+            "id": 50006,
+            "text": "火属性のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "火属性のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 145,
+            "target": "2",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50007,
+            "text": "水属性のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "水属性のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 145,
+            "target": "3",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50008,
+            "text": "風属性のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "風属性のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 145,
+            "target": "4",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50009,
+            "text": "土属性のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "土属性のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 145,
+            "target": "5",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50010,
+            "text": "ルルイエ勢力のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "ルルイエ勢力のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 146,
+            "target": "1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 7000
+                    },
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.level_link.unlock_frame_item",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50011,
+            "text": "カルコサ勢力のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "カルコサ勢力のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 146,
+            "target": "2",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 7000
+                    },
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.level_link.unlock_frame_item",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50012,
+            "text": "アーカム勢力のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "アーカム勢力のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 146,
+            "target": "3",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 7000
+                    },
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.level_link.unlock_frame_item",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50013,
+            "text": "ケイオス勢力のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "ケイオス勢力のヴァイスのみを編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 146,
+            "target": "4",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 7000
+                    },
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.level_link.unlock_frame_item",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50014,
+            "text": "ウェポンマスターのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "ウェポンマスターのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 147,
+            "target": "11001,1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50015,
+            "text": "バーサーカーのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "バーサーカーのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 147,
+            "target": "11010,1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50016,
+            "text": "ヘビーシールダーのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "ヘビーシールダーのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 147,
+            "target": "11020,1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50017,
+            "text": "ファランクスのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "ファランクスのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 147,
+            "target": "11030,1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50018,
+            "text": "レンジャーのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "レンジャーのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 147,
+            "target": "11040,1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50019,
+            "text": "オートマトンのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "オートマトンのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 147,
+            "target": "11050,1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50020,
+            "text": "アーチャーのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "アーチャーのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 147,
+            "target": "12001,1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50021,
+            "text": "ガンナーのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "ガンナーのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 147,
+            "target": "12010,1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50022,
+            "text": "ウィッチのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "ウィッチのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 147,
+            "target": "12020,1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50023,
+            "text": "アークメイジのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "アークメイジのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 147,
+            "target": "12030,1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50024,
+            "text": "ヒーラーのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "ヒーラーのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 147,
+            "target": "12040,1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50025,
+            "text": "シャーマンのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "シャーマンのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 147,
+            "target": "12050,1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50026,
+            "text": "エンチャンターのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "エンチャンターのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 147,
+            "target": "12060,1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50027,
+            "text": "デバッファーのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える",
+            "separated_text": [
+                "デバッファーのヴァイスを1名以上編成して、一回の戦闘でボスに2500000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 147,
+            "target": "12070,1",
+            "count": 2500000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 3000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50028,
+            "text": "★2以下のみのヴァイスを編成して、一回の戦闘でボスに1000000ダメージ以上与える",
+            "separated_text": [
+                "★2以下のみのヴァイスを編成して、一回の戦闘でボスに1000000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 148,
+            "target": "",
+            "count": 1000000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 5000
+                    },
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.level_link.unlock_frame_item",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50029,
+            "text": "★3ヴァイスを2名以上編成して、一回の戦闘でボスに1000000ダメージ以上与える",
+            "separated_text": [
+                "★3ヴァイスを2名以上編成して、一回の戦闘でボスに1000000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 149,
+            "target": "SR,2",
+            "count": 1000000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 2000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50030,
+            "text": "★2ヴァイスを2名以上編成して、一回の戦闘でボスに1000000ダメージ以上与える",
+            "separated_text": [
+                "★2ヴァイスを2名以上編成して、一回の戦闘でボスに1000000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 149,
+            "target": "HR,2",
+            "count": 1000000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 2000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 0
+        },
+        {
+            "id": 50031,
+            "text": "★1ヴァイスを2名以上編成して、一回の戦闘でボスに1000000ダメージ以上与える",
+            "separated_text": [
+                "★1ヴァイスを2名以上編成して、一回の戦闘でボスに1000000ダメージ以上与える"
+            ],
+            "category": 1,
+            "category_collective": 20001,
+            "condition": 149,
+            "target": "R,2",
+            "count": 1000000,
+            "counterName": "",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "",
+            "endDate": "",
+            "transition": 36,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "point",
+                        "m_walletName": "guild_coin",
+                        "m_count": 2000
                     }
                 ]
             },
@@ -23210,6 +25192,1151 @@
             "foldable_tag": 0
         },
         {
+            "id": 100100,
+            "text": "闘技場に5回挑戦する",
+            "separated_text": [
+                "闘技場に5回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 106,
+            "target": "",
+            "count": 5,
+            "counterName": "100100",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 29,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100100
+        },
+        {
+            "id": 100101,
+            "text": "闘技場に10回挑戦する",
+            "separated_text": [
+                "闘技場に10回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 106,
+            "target": "",
+            "count": 10,
+            "counterName": "100100",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 29,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100100
+        },
+        {
+            "id": 100102,
+            "text": "闘技場に15回挑戦する",
+            "separated_text": [
+                "闘技場に15回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 106,
+            "target": "",
+            "count": 15,
+            "counterName": "100100",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 29,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100100
+        },
+        {
+            "id": 100103,
+            "text": "メインストーリーを5回クリア",
+            "separated_text": [
+                "メインストーリーを5回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "ノーマルストーリー",
+            "count": 5,
+            "counterName": "100103",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100103
+        },
+        {
+            "id": 100104,
+            "text": "メインストーリーを10回クリア",
+            "separated_text": [
+                "メインストーリーを10回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "ノーマルストーリー",
+            "count": 10,
+            "counterName": "100103",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100103
+        },
+        {
+            "id": 100105,
+            "text": "メインストーリーを15回クリア",
+            "separated_text": [
+                "メインストーリーを15回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "ノーマルストーリー",
+            "count": 15,
+            "counterName": "100103",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100103
+        },
+        {
+            "id": 100106,
+            "text": "メインストーリーを20回クリア",
+            "separated_text": [
+                "メインストーリーを20回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "ノーマルストーリー",
+            "count": 20,
+            "counterName": "100103",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100103
+        },
+        {
+            "id": 100107,
+            "text": "メインストーリーを25回クリア",
+            "separated_text": [
+                "メインストーリーを25回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "ノーマルストーリー",
+            "count": 25,
+            "counterName": "100103",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100103
+        },
+        {
+            "id": 100108,
+            "text": "派遣を5回実行する",
+            "separated_text": [
+                "派遣を5回実行する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 107,
+            "target": "",
+            "count": 5,
+            "counterName": "100108",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 30,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100108
+        },
+        {
+            "id": 100109,
+            "text": "派遣を10回実行する",
+            "separated_text": [
+                "派遣を10回実行する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 107,
+            "target": "",
+            "count": 10,
+            "counterName": "100108",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 30,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100108
+        },
+        {
+            "id": 100110,
+            "text": "派遣を15回実行する",
+            "separated_text": [
+                "派遣を15回実行する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 107,
+            "target": "",
+            "count": 15,
+            "counterName": "100108",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 30,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100108
+        },
+        {
+            "id": 100111,
+            "text": "高速バトルを1回行う",
+            "separated_text": [
+                "高速バトルを1回行う"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 103,
+            "target": "",
+            "count": 1,
+            "counterName": "100111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100111
+        },
+        {
+            "id": 100112,
+            "text": "高速バトルを2回行う",
+            "separated_text": [
+                "高速バトルを2回行う"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 103,
+            "target": "",
+            "count": 2,
+            "counterName": "100111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100111
+        },
+        {
+            "id": 100113,
+            "text": "高速バトルを3回行う",
+            "separated_text": [
+                "高速バトルを3回行う"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 103,
+            "target": "",
+            "count": 3,
+            "counterName": "100111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100111
+        },
+        {
+            "id": 100114,
+            "text": "高速バトルを4回行う",
+            "separated_text": [
+                "高速バトルを4回行う"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 103,
+            "target": "",
+            "count": 4,
+            "counterName": "100111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100111
+        },
+        {
+            "id": 100115,
+            "text": "高速バトルを5回行う",
+            "separated_text": [
+                "高速バトルを5回行う"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 103,
+            "target": "",
+            "count": 5,
+            "counterName": "100111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100111
+        },
+        {
+            "id": 100116,
+            "text": "残響シアターを5回クリア",
+            "separated_text": [
+                "残響シアターを5回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "特殊クエスト",
+            "count": 5,
+            "counterName": "100116",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 28,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100116
+        },
+        {
+            "id": 100117,
+            "text": "残響シアターを10回クリア",
+            "separated_text": [
+                "残響シアターを10回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "特殊クエスト",
+            "count": 10,
+            "counterName": "100116",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 28,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100116
+        },
+        {
+            "id": 100118,
+            "text": "残響シアターを15回クリア",
+            "separated_text": [
+                "残響シアターを15回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "特殊クエスト",
+            "count": 15,
+            "counterName": "100116",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 28,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100116
+        },
+        {
+            "id": 100119,
+            "text": "試練の祭壇を3回クリア",
+            "separated_text": [
+                "試練の祭壇を3回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "討伐クエスト",
+            "count": 3,
+            "counterName": "100119",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 26,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100119
+        },
+        {
+            "id": 100120,
+            "text": "試練の祭壇を6回クリア",
+            "separated_text": [
+                "試練の祭壇を6回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "討伐クエスト",
+            "count": 6,
+            "counterName": "100119",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 26,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100119
+        },
+        {
+            "id": 100121,
+            "text": "試練の祭壇を9回クリア",
+            "separated_text": [
+                "試練の祭壇を9回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "討伐クエスト",
+            "count": 9,
+            "counterName": "100119",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 26,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100119
+        },
+        {
+            "id": 100122,
+            "text": "放置報酬を1回受取る",
+            "separated_text": [
+                "放置報酬を1回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 1,
+            "counterName": "100122",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100122
+        },
+        {
+            "id": 100123,
+            "text": "放置報酬を2回受取る",
+            "separated_text": [
+                "放置報酬を2回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 2,
+            "counterName": "100122",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100122
+        },
+        {
+            "id": 100124,
+            "text": "放置報酬を3回受取る",
+            "separated_text": [
+                "放置報酬を3回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 3,
+            "counterName": "100122",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100122
+        },
+        {
+            "id": 100125,
+            "text": "放置報酬を4回受取る",
+            "separated_text": [
+                "放置報酬を4回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 4,
+            "counterName": "100122",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100122
+        },
+        {
+            "id": 100126,
+            "text": "放置報酬を5回受取る",
+            "separated_text": [
+                "放置報酬を5回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 5,
+            "counterName": "100122",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100122
+        },
+        {
+            "id": 100127,
+            "text": "ミニゲームに1回挑戦する",
+            "separated_text": [
+                "ミニゲームに1回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 142,
+            "target": "",
+            "count": 1,
+            "counterName": "100127",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 35,
+            "transition_value": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100127
+        },
+        {
+            "id": 100128,
+            "text": "ミニゲームに3回挑戦する",
+            "separated_text": [
+                "ミニゲームに3回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 142,
+            "target": "",
+            "count": 3,
+            "counterName": "100127",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 35,
+            "transition_value": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100127
+        },
+        {
+            "id": 100129,
+            "text": "ミニゲームに5回挑戦する",
+            "separated_text": [
+                "ミニゲームに5回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 142,
+            "target": "",
+            "count": 5,
+            "counterName": "100127",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 35,
+            "transition_value": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 4
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 100127
+        },
+        {
+            "id": 100130,
+            "text": "【期間限定】メインストーリーに3回挑戦する",
+            "separated_text": [
+                "【期間限定】メインストーリーに3回挑戦する"
+            ],
+            "category": 2,
+            "category_collective": 0,
+            "condition": 112,
+            "target": "ノーマルストーリー",
+            "count": 3,
+            "counterName": "100130",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "mission",
+                        "m_walletName": "activity.1",
+                        "m_count": 10
+                    },
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 1,
+            "foldable_tag": 0
+        },
+        {
+            "id": 100131,
+            "text": "【期間限定】闘技場に3回挑戦する",
+            "separated_text": [
+                "【期間限定】闘技場に3回挑戦する"
+            ],
+            "category": 2,
+            "category_collective": 0,
+            "condition": 106,
+            "target": "",
+            "count": 3,
+            "counterName": "100131",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 29,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "mission",
+                        "m_walletName": "activity.1",
+                        "m_count": 10
+                    },
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 2,
+            "foldable_tag": 0
+        },
+        {
+            "id": 100132,
+            "text": "【期間限定】派遣を3回実行する",
+            "separated_text": [
+                "【期間限定】派遣を3回実行する"
+            ],
+            "category": 2,
+            "category_collective": 0,
+            "condition": 107,
+            "target": "",
+            "count": 3,
+            "counterName": "100132",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 30,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "mission",
+                        "m_walletName": "activity.1",
+                        "m_count": 10
+                    },
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 3,
+            "foldable_tag": 0
+        },
+        {
+            "id": 100133,
+            "text": "【期間限定】試練の祭壇に3回挑戦する",
+            "separated_text": [
+                "【期間限定】試練の祭壇に3回挑戦する"
+            ],
+            "category": 2,
+            "category_collective": 0,
+            "condition": 112,
+            "target": "討伐クエスト",
+            "count": 3,
+            "counterName": "100133",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 26,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "mission",
+                        "m_walletName": "activity.1",
+                        "m_count": 10
+                    },
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 4,
+            "foldable_tag": 0
+        },
+        {
+            "id": 100134,
+            "text": "【期間限定】残響シアターを3回クリア",
+            "separated_text": [
+                "【期間限定】残響シアターを3回クリア"
+            ],
+            "category": 2,
+            "category_collective": 0,
+            "condition": 112,
+            "target": "特殊クエスト",
+            "count": 3,
+            "counterName": "100134",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/11/20 11:00",
+            "endDate": "2026/12/03 11:00",
+            "transition": 28,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "mission",
+                        "m_walletName": "activity.1",
+                        "m_count": 10
+                    },
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "bingo_ticket",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 5,
+            "foldable_tag": 0
+        },
+        {
             "id": 900001,
             "text": "真・海冥の試練に1回挑戦",
             "separated_text": [
@@ -24008,6 +27135,1606 @@
             "sendInboxMessage": "",
             "sort_priority": 0,
             "foldable_tag": 900021
+        },
+        {
+            "id": 900101,
+            "text": "真・黄王の試練に1回挑戦",
+            "separated_text": [
+                "真・黄王の試練に1回挑戦"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 112,
+            "target": "邪神クエスト",
+            "count": 1,
+            "counterName": "900101",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 10,
+            "transition_value": 17,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.bom_skin.40002_1",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900101
+        },
+        {
+            "id": 900102,
+            "text": "真・黄王の試練に2回挑戦",
+            "separated_text": [
+                "真・黄王の試練に2回挑戦"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 112,
+            "target": "邪神クエスト",
+            "count": 2,
+            "counterName": "900101",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 10,
+            "transition_value": 17,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "pt_ev20260925",
+                        "m_count": 1000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900101
+        },
+        {
+            "id": 900103,
+            "text": "真・黄王の試練に3回挑戦",
+            "separated_text": [
+                "真・黄王の試練に3回挑戦"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 112,
+            "target": "邪神クエスト",
+            "count": 3,
+            "counterName": "900101",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 10,
+            "transition_value": 17,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "pt_ev20260925",
+                        "m_count": 1000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900101
+        },
+        {
+            "id": 900104,
+            "text": "真・黄王の試練に4回挑戦",
+            "separated_text": [
+                "真・黄王の試練に4回挑戦"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 112,
+            "target": "邪神クエスト",
+            "count": 4,
+            "counterName": "900101",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 10,
+            "transition_value": 17,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "pt_ev20260925",
+                        "m_count": 1000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900101
+        },
+        {
+            "id": 900105,
+            "text": "真・黄王の試練に5回挑戦",
+            "separated_text": [
+                "真・黄王の試練に5回挑戦"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 112,
+            "target": "邪神クエスト",
+            "count": 5,
+            "counterName": "900101",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 10,
+            "transition_value": 17,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.lottery_potential.crystal_sr",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900101
+        },
+        {
+            "id": 900106,
+            "text": "イベントクエストを5回クリア",
+            "separated_text": [
+                "イベントクエストを5回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "イベント",
+            "count": 5,
+            "counterName": "900106",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 10,
+            "transition_value": 16,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "ticket",
+                        "m_walletName": "gacha_common_10",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900106
+        },
+        {
+            "id": 900107,
+            "text": "イベントクエストを15回クリア",
+            "separated_text": [
+                "イベントクエストを15回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "イベント",
+            "count": 15,
+            "counterName": "900106",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 10,
+            "transition_value": 16,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "ticket",
+                        "m_walletName": "gacha_common_10",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900106
+        },
+        {
+            "id": 900108,
+            "text": "イベントクエストを25回クリア",
+            "separated_text": [
+                "イベントクエストを25回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "イベント",
+            "count": 25,
+            "counterName": "900106",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 10,
+            "transition_value": 16,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "ticket",
+                        "m_walletName": "gacha_common_10",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900106
+        },
+        {
+            "id": 900109,
+            "text": "イベントクエストを35回クリア",
+            "separated_text": [
+                "イベントクエストを35回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "イベント",
+            "count": 35,
+            "counterName": "900106",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 10,
+            "transition_value": 16,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "ticket",
+                        "m_walletName": "gacha_common_10",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900106
+        },
+        {
+            "id": 900110,
+            "text": "イベントクエストを50回クリア",
+            "separated_text": [
+                "イベントクエストを50回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "イベント",
+            "count": 50,
+            "counterName": "900106",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 10,
+            "transition_value": 16,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "ticket",
+                        "m_walletName": "gacha_common_10",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900106
+        },
+        {
+            "id": 900111,
+            "text": "放置報酬を1回受取る",
+            "separated_text": [
+                "放置報酬を1回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 1,
+            "counterName": "900111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900112,
+            "text": "放置報酬を2回受取る",
+            "separated_text": [
+                "放置報酬を2回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 2,
+            "counterName": "900111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900113,
+            "text": "放置報酬を3回受取る",
+            "separated_text": [
+                "放置報酬を3回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 3,
+            "counterName": "900111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900114,
+            "text": "放置報酬を4回受取る",
+            "separated_text": [
+                "放置報酬を4回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 4,
+            "counterName": "900111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900115,
+            "text": "放置報酬を5回受取る",
+            "separated_text": [
+                "放置報酬を5回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 5,
+            "counterName": "900111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900116,
+            "text": "放置報酬を6回受取る",
+            "separated_text": [
+                "放置報酬を6回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 6,
+            "counterName": "900111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900117,
+            "text": "放置報酬を7回受取る",
+            "separated_text": [
+                "放置報酬を7回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 7,
+            "counterName": "900111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900118,
+            "text": "放置報酬を8回受取る",
+            "separated_text": [
+                "放置報酬を8回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 8,
+            "counterName": "900111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900119,
+            "text": "放置報酬を9回受取る",
+            "separated_text": [
+                "放置報酬を9回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 9,
+            "counterName": "900111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900120,
+            "text": "放置報酬を10回受取る",
+            "separated_text": [
+                "放置報酬を10回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 10,
+            "counterName": "900111",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900121,
+            "text": "ミニゲームに1回挑戦する",
+            "separated_text": [
+                "ミニゲームに1回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 142,
+            "target": "",
+            "count": 1,
+            "counterName": "900121",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 35,
+            "transition_value": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.engraving_mutate.common",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900121
+        },
+        {
+            "id": 900122,
+            "text": "ミニゲームに3回挑戦する",
+            "separated_text": [
+                "ミニゲームに3回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 142,
+            "target": "",
+            "count": 3,
+            "counterName": "900121",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 35,
+            "transition_value": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.engraving_mutate.common",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900121
+        },
+        {
+            "id": 900123,
+            "text": "ミニゲームに5回挑戦する",
+            "separated_text": [
+                "ミニゲームに5回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 142,
+            "target": "",
+            "count": 5,
+            "counterName": "900121",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 35,
+            "transition_value": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.engraving_mutate.common",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900121
+        },
+        {
+            "id": 900124,
+            "text": "ミニゲームに7回挑戦する",
+            "separated_text": [
+                "ミニゲームに7回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 142,
+            "target": "",
+            "count": 7,
+            "counterName": "900121",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 35,
+            "transition_value": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.engraving_mutate.common",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900121
+        },
+        {
+            "id": 900125,
+            "text": "ミニゲームに10回挑戦する",
+            "separated_text": [
+                "ミニゲームに10回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 142,
+            "target": "",
+            "count": 10,
+            "counterName": "900121",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/9/25 12:00",
+            "endDate": "2026/10/9 11:00",
+            "transition": 35,
+            "transition_value": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.engraving_mutate_lock.common",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900121
+        },
+        {
+            "id": 900201,
+            "text": "真・灼熱の試練に1回挑戦",
+            "separated_text": [
+                "真・灼熱の試練に1回挑戦"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 112,
+            "target": "邪神クエスト",
+            "count": 1,
+            "counterName": "900201",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 10,
+            "transition_value": 26,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.bom_skin.40003_1",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900101
+        },
+        {
+            "id": 900202,
+            "text": "真・灼熱の試練に2回挑戦",
+            "separated_text": [
+                "真・灼熱の試練に2回挑戦"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 112,
+            "target": "邪神クエスト",
+            "count": 2,
+            "counterName": "900201",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 10,
+            "transition_value": 26,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "pt_ev20261217",
+                        "m_count": 1000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900101
+        },
+        {
+            "id": 900203,
+            "text": "真・灼熱の試練に3回挑戦",
+            "separated_text": [
+                "真・灼熱の試練に3回挑戦"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 112,
+            "target": "邪神クエスト",
+            "count": 3,
+            "counterName": "900201",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 10,
+            "transition_value": 26,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "pt_ev20261217",
+                        "m_count": 1000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900101
+        },
+        {
+            "id": 900204,
+            "text": "真・灼熱の試練に4回挑戦",
+            "separated_text": [
+                "真・灼熱の試練に4回挑戦"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 112,
+            "target": "邪神クエスト",
+            "count": 4,
+            "counterName": "900201",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 10,
+            "transition_value": 26,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "event",
+                        "m_walletName": "pt_ev20261217",
+                        "m_count": 1000
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900101
+        },
+        {
+            "id": 900205,
+            "text": "真・灼熱の試練に5回挑戦",
+            "separated_text": [
+                "真・灼熱の試練に5回挑戦"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 112,
+            "target": "邪神クエスト",
+            "count": 5,
+            "counterName": "900201",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 10,
+            "transition_value": 26,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.lottery_potential.crystal_sr",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900101
+        },
+        {
+            "id": 900206,
+            "text": "イベントクエストを5回クリア",
+            "separated_text": [
+                "イベントクエストを5回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "イベント",
+            "count": 5,
+            "counterName": "900206",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 10,
+            "transition_value": 25,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "ticket",
+                        "m_walletName": "gacha_common_10",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900106
+        },
+        {
+            "id": 900207,
+            "text": "イベントクエストを15回クリア",
+            "separated_text": [
+                "イベントクエストを15回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "イベント",
+            "count": 15,
+            "counterName": "900206",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 10,
+            "transition_value": 25,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "ticket",
+                        "m_walletName": "gacha_common_10",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900106
+        },
+        {
+            "id": 900208,
+            "text": "イベントクエストを25回クリア",
+            "separated_text": [
+                "イベントクエストを25回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "イベント",
+            "count": 25,
+            "counterName": "900206",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 10,
+            "transition_value": 25,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "ticket",
+                        "m_walletName": "gacha_common_10",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900106
+        },
+        {
+            "id": 900209,
+            "text": "イベントクエストを35回クリア",
+            "separated_text": [
+                "イベントクエストを35回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "イベント",
+            "count": 35,
+            "counterName": "900206",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 10,
+            "transition_value": 25,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "ticket",
+                        "m_walletName": "gacha_common_10",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900106
+        },
+        {
+            "id": 900210,
+            "text": "イベントクエストを50回クリア",
+            "separated_text": [
+                "イベントクエストを50回クリア"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 4,
+            "target": "イベント",
+            "count": 50,
+            "counterName": "900206",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 10,
+            "transition_value": 25,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "ticket",
+                        "m_walletName": "gacha_common_10",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900106
+        },
+        {
+            "id": 900211,
+            "text": "放置報酬を1回受取る",
+            "separated_text": [
+                "放置報酬を1回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 1,
+            "counterName": "900211",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900212,
+            "text": "放置報酬を2回受取る",
+            "separated_text": [
+                "放置報酬を2回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 2,
+            "counterName": "900211",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900213,
+            "text": "放置報酬を3回受取る",
+            "separated_text": [
+                "放置報酬を3回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 3,
+            "counterName": "900211",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900214,
+            "text": "放置報酬を4回受取る",
+            "separated_text": [
+                "放置報酬を4回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 4,
+            "counterName": "900211",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900215,
+            "text": "放置報酬を5回受取る",
+            "separated_text": [
+                "放置報酬を5回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 5,
+            "counterName": "900211",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900216,
+            "text": "放置報酬を6回受取る",
+            "separated_text": [
+                "放置報酬を6回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 6,
+            "counterName": "900211",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900217,
+            "text": "放置報酬を7回受取る",
+            "separated_text": [
+                "放置報酬を7回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 7,
+            "counterName": "900211",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900218,
+            "text": "放置報酬を8回受取る",
+            "separated_text": [
+                "放置報酬を8回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 8,
+            "counterName": "900211",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900219,
+            "text": "放置報酬を9回受取る",
+            "separated_text": [
+                "放置報酬を9回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 9,
+            "counterName": "900211",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900220,
+            "text": "放置報酬を10回受取る",
+            "separated_text": [
+                "放置報酬を10回受取る"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 104,
+            "target": "",
+            "count": 10,
+            "counterName": "900211",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 7,
+            "transition_value": 1,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.ticket.quest_skip",
+                        "m_count": 3
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900111
+        },
+        {
+            "id": 900221,
+            "text": "ミニゲームに1回挑戦する",
+            "separated_text": [
+                "ミニゲームに1回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 142,
+            "target": "",
+            "count": 1,
+            "counterName": "900221",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 35,
+            "transition_value": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.engraving_mutate.common",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900121
+        },
+        {
+            "id": 900222,
+            "text": "ミニゲームに3回挑戦する",
+            "separated_text": [
+                "ミニゲームに3回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 142,
+            "target": "",
+            "count": 3,
+            "counterName": "900221",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 35,
+            "transition_value": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.engraving_mutate.common",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900121
+        },
+        {
+            "id": 900223,
+            "text": "ミニゲームに5回挑戦する",
+            "separated_text": [
+                "ミニゲームに5回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 142,
+            "target": "",
+            "count": 5,
+            "counterName": "900221",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 35,
+            "transition_value": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.engraving_mutate.common",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900121
+        },
+        {
+            "id": 900224,
+            "text": "ミニゲームに7回挑戦する",
+            "separated_text": [
+                "ミニゲームに7回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 142,
+            "target": "",
+            "count": 7,
+            "counterName": "900221",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 35,
+            "transition_value": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.engraving_mutate.common",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900121
+        },
+        {
+            "id": 900225,
+            "text": "ミニゲームに10回挑戦する",
+            "separated_text": [
+                "ミニゲームに10回挑戦する"
+            ],
+            "category": 14,
+            "category_collective": 0,
+            "condition": 142,
+            "target": "",
+            "count": 10,
+            "counterName": "900221",
+            "loop": 0,
+            "disclosureMission": 0,
+            "startDate": "2026/12/17 12:00",
+            "endDate": "2026/12/28 10:00",
+            "transition": 35,
+            "transition_value": 0,
+            "rewardtable": {
+                "m_rewards": [
+                    {
+                        "m_walletCategory": "item",
+                        "m_walletName": "item.engraving_mutate_lock.common",
+                        "m_count": 1
+                    }
+                ]
+            },
+            "sendInbox": 0,
+            "sendInboxMessage": "",
+            "sort_priority": 0,
+            "foldable_tag": 900121
         }
     ]
 }

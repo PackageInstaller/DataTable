@@ -1,0 +1,49 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 8749558134474684697
+    },
+    "m_Name": "30099",
+    "id": 30099,
+    "charaName": "紙片の兵隊（遠隔）",
+    "kana": "トークン",
+    "element": 2,
+    "life": 110,
+    "power": 150,
+    "defense": 120,
+    "magicDefense": 120,
+    "receiveRange": 30,
+    "gender": 3,
+    "tribe": 30099,
+    "traitIds": [],
+    "receiveType": 1,
+    "drawSize": 25,
+    "effect": 0,
+    "resource": 31145,
+    "picture": 999999,
+    "drawOrder": 0,
+    "isRangedMeleeAttack": 0,
+    "subAttack": 0,
+    "abilityIds": [
+        30098
+    ],
+    "type": 2,
+    "rarityId": 1853849455,
+    "classId": 30099,
+    "missile": 30029,
+    "moveAction": 1,
+    "normalSkillIds": [
+        0
+    ],
+    "specialSkillIds": [
+        0
+    ],
+    "faction": 3,
+    "likeLargeGiftName": "",
+    "accuracyRate": 0
+}

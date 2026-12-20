@@ -39,7 +39,7 @@
     "attackCount": 1,
     "sortConfig": 4,
     "filterConfig": 1,
-    "chasingConfig1": 4,
+    "chasingConfig1": 3,
     "chasingConfig2": 1,
     "targetType": 3,
     "missile": 0,
@@ -68,5 +68,7 @@
     "invalidDamageReaction": 0,
     "directionLock": 0,
     "skin": 0,
-    "threatRank": 2
+    "threatRank": 2,
+    "isSeparateSd": 0,
+    "accuracyRate": 0
 }

@@ -297,6 +297,134 @@
             "IconId": 1
         },
         {
+            "id": 10022,
+            "rarity": 0,
+            "name": "魅惑のケーキ",
+            "kana": "",
+            "text": "<color=#ffa500>通常回復時、対象の攻撃力が5秒間+[0,0,0]%上昇</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 6,
+                    "param": [
+                        {
+                            "num": [
+                                20
+                            ]
+                        },
+                        {
+                            "num": [
+                                150
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        },
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 2,
+                    "range": 4,
+                    "triggerData": [
+                        {
+                            "type": 2024,
+                            "num": [
+                                0
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        },
+                        {
+                            "type": 2022,
+                            "num": [
+                                0
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ],
+                    "activeData": [
+                        {
+                            "type": 12,
+                            "num": [
+                                0
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "IconId": 4
+        },
+        {
+            "id": 10026,
+            "rarity": 0,
+            "name": "明ける悪夢",
+            "kana": "",
+            "text": "攻撃速度+15\r\n<color=#ffa500>所持時、味方全ての耐久+3%</color=#ffa500>",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 28,
+                    "param": [
+                        {
+                            "num": [
+                                15
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 26,
+                    "range": 1,
+                    "triggerData": [],
+                    "activeData": []
+                },
+                {
+                    "talentId": 1,
+                    "param": [
+                        {
+                            "num": [
+                                3
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 28,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": []
+                }
+            ],
+            "IconId": 4
+        },
+        {
             "id": 10032,
             "rarity": 0,
             "name": "水晶のアクセサリー",
@@ -506,13 +634,101 @@
                         }
                     ],
                     "timing": 1,
-                    "range": 29,
+                    "range": 3,
                     "triggerData": [],
                     "activeData": [
                         {
                             "type": 1014,
                             "num": [
                                 1
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "IconId": 0
+        },
+        {
+            "id": 41002,
+            "rarity": 0,
+            "name": "黒き天からの召雷",
+            "kana": "",
+            "text": "編成時、カルコサ勢力の魔法防御力+10%",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 16,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 1014,
+                            "num": [
+                                2
+                            ],
+                            "option": [
+                                ""
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "IconId": 0
+        },
+        {
+            "id": 41003,
+            "rarity": 0,
+            "name": "獄炎の砲天撃",
+            "kana": "",
+            "text": "編成時、アーカム勢力の物理防御力+10%",
+            "maxLevel": 1,
+            "recipeId": 0,
+            "skipend": 0,
+            "talentList": [
+                {
+                    "talentId": 11,
+                    "param": [
+                        {
+                            "num": [
+                                10
+                            ]
+                        }
+                    ],
+                    "maxParam": [
+                        {
+                            "num": [
+                                0
+                            ]
+                        }
+                    ],
+                    "timing": 1,
+                    "range": 3,
+                    "triggerData": [],
+                    "activeData": [
+                        {
+                            "type": 1014,
+                            "num": [
+                                3
                             ],
                             "option": [
                                 ""

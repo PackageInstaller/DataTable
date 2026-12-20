@@ -119,6 +119,27 @@
             ]
         },
         {
+            "table_id": 5,
+            "items": [
+                {
+                    "artifact_id": 91,
+                    "odds": 10
+                },
+                {
+                    "artifact_id": 94,
+                    "odds": 10
+                },
+                {
+                    "artifact_id": 97,
+                    "odds": 10
+                },
+                {
+                    "artifact_id": 100,
+                    "odds": 5
+                }
+            ]
+        },
+        {
             "table_id": 1001,
             "items": [
                 {
@@ -156,6 +177,31 @@
                 {
                     "artifact_id": 55,
                     "odds": 10
+                }
+            ]
+        },
+        {
+            "table_id": 1002,
+            "items": [
+                {
+                    "artifact_id": 25,
+                    "odds": 10
+                },
+                {
+                    "artifact_id": 28,
+                    "odds": 10
+                },
+                {
+                    "artifact_id": 31,
+                    "odds": 10
+                },
+                {
+                    "artifact_id": 34,
+                    "odds": 10
+                },
+                {
+                    "artifact_id": 58,
+                    "odds": 5
                 }
             ]
         }

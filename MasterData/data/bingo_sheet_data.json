@@ -68,6 +68,173 @@
                     }
                 }
             ]
+        },
+        {
+            "BingoId": 2,
+            "Datas": [
+                {
+                    "sheetData": {
+                        "no": 1,
+                        "lineTableId": 100101,
+                        "startTime": "2026/11/20 11:00:00",
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "unit",
+                                    "m_walletName": "99",
+                                    "m_count": 1
+                                }
+                            ]
+                        },
+                        "sheetType": 1,
+                        "lineCellCount": 5
+                    }
+                },
+                {
+                    "sheetData": {
+                        "no": 2,
+                        "lineTableId": 100102,
+                        "startTime": "2026/11/20 11:00:00",
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.lottery_potential.crystal_sr",
+                                    "m_count": 1
+                                }
+                            ]
+                        },
+                        "sheetType": 1,
+                        "lineCellCount": 5
+                    }
+                },
+                {
+                    "sheetData": {
+                        "no": 3,
+                        "lineTableId": 100103,
+                        "startTime": "2026/11/27 11:00:00",
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "item",
+                                    "m_walletName": "item.select_potential.crystal_sr",
+                                    "m_count": 1
+                                }
+                            ]
+                        },
+                        "sheetType": 2,
+                        "lineCellCount": 6
+                    }
+                },
+                {
+                    "sheetData": {
+                        "no": 4,
+                        "lineTableId": 100104,
+                        "startTime": "2026/11/27 11:00:00",
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "growth_16h",
+                                    "m_count": 1
+                                }
+                            ]
+                        },
+                        "sheetType": 2,
+                        "lineCellCount": 6
+                    }
+                },
+                {
+                    "sheetData": {
+                        "no": 5,
+                        "lineTableId": 100105,
+                        "startTime": "2026/11/27 11:00:00",
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "growth_16h",
+                                    "m_count": 1
+                                }
+                            ]
+                        },
+                        "sheetType": 2,
+                        "lineCellCount": 6
+                    }
+                },
+                {
+                    "sheetData": {
+                        "no": 6,
+                        "lineTableId": 100106,
+                        "startTime": "2026/11/27 11:00:00",
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "growth_16h",
+                                    "m_count": 1
+                                }
+                            ]
+                        },
+                        "sheetType": 2,
+                        "lineCellCount": 6
+                    }
+                },
+                {
+                    "sheetData": {
+                        "no": 7,
+                        "lineTableId": 100107,
+                        "startTime": "2026/11/27 11:00:00",
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "growth_16h",
+                                    "m_count": 1
+                                }
+                            ]
+                        },
+                        "sheetType": 2,
+                        "lineCellCount": 6
+                    }
+                },
+                {
+                    "sheetData": {
+                        "no": 8,
+                        "lineTableId": 100108,
+                        "startTime": "2026/11/27 11:00:00",
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "growth_16h",
+                                    "m_count": 1
+                                }
+                            ]
+                        },
+                        "sheetType": 2,
+                        "lineCellCount": 6
+                    }
+                },
+                {
+                    "sheetData": {
+                        "no": 9,
+                        "lineTableId": 100109,
+                        "startTime": "2026/11/27 11:00:00",
+                        "rewardList": {
+                            "m_rewards": [
+                                {
+                                    "m_walletCategory": "material_bag",
+                                    "m_walletName": "growth_16h",
+                                    "m_count": 1
+                                }
+                            ]
+                        },
+                        "sheetType": 2,
+                        "lineCellCount": 6
+                    }
+                }
+            ]
         }
     ]
 }

@@ -65,6 +65,15 @@
             "ref_id": 0
         },
         {
+            "id": 10006,
+            "quest_category": 1,
+            "title": "第6章",
+            "name": "虹霓、ひと繋がりの宇宙",
+            "bg_resources": "chapter_6",
+            "sort_priority": 0,
+            "ref_id": 0
+        },
+        {
             "id": 60101,
             "quest_category": 13,
             "title": "第1章",
@@ -173,6 +182,78 @@
             "ref_id": 3
         },
         {
+            "id": 60401,
+            "quest_category": 13,
+            "title": "第1章",
+            "name": "しゃーはお空を飛びたいのだ",
+            "bg_resources": "thumbnail_4_1",
+            "sort_priority": 0,
+            "ref_id": 4
+        },
+        {
+            "id": 60402,
+            "quest_category": 13,
+            "title": "第2章",
+            "name": "ひこーきのモトを集めるのだ",
+            "bg_resources": "thumbnail_4_2",
+            "sort_priority": 0,
+            "ref_id": 4
+        },
+        {
+            "id": 60403,
+            "quest_category": 13,
+            "title": "第3章",
+            "name": "どろどろって何なのだ？",
+            "bg_resources": "thumbnail_4_3",
+            "sort_priority": 0,
+            "ref_id": 4
+        },
+        {
+            "id": 60404,
+            "quest_category": 13,
+            "title": "第4章",
+            "name": "お空に向かって走るのだ",
+            "bg_resources": "thumbnail_4_4",
+            "sort_priority": 0,
+            "ref_id": 4
+        },
+        {
+            "id": 60501,
+            "quest_category": 13,
+            "title": "第1章",
+            "name": "マッドサイエンティストのスランプ",
+            "bg_resources": "thumbnail_5_1",
+            "sort_priority": 0,
+            "ref_id": 5
+        },
+        {
+            "id": 60502,
+            "quest_category": 13,
+            "title": "第2章",
+            "name": "イマジネーションの翼でフライアウェイ",
+            "bg_resources": "thumbnail_5_2",
+            "sort_priority": 0,
+            "ref_id": 5
+        },
+        {
+            "id": 60503,
+            "quest_category": 13,
+            "title": "第3章",
+            "name": "静寂と喧騒、そして透明",
+            "bg_resources": "thumbnail_5_3",
+            "sort_priority": 0,
+            "ref_id": 5
+        },
+        {
+            "id": 60504,
+            "quest_category": 13,
+            "title": "第4章",
+            "name": "ふたり、混ざり合う『色』",
+            "bg_resources": "thumbnail_5_4",
+            "sort_priority": 0,
+            "ref_id": 5
+        },
+        {
             "id": 100000,
             "quest_category": 4,
             "title": "ストレンジオブムー",
@@ -249,6 +330,96 @@
             "quest_category": 4,
             "title": "無限∞世界遊離",
             "name": "キャプテン・シャーリーと伝説のお宝",
+            "bg_resources": "chapter1",
+            "sort_priority": 0,
+            "ref_id": 0
+        },
+        {
+            "id": 100009,
+            "quest_category": 4,
+            "title": "無限∞世界遊離",
+            "name": "雲の国とおかしな革命",
+            "bg_resources": "chapter1",
+            "sort_priority": 0,
+            "ref_id": 0
+        },
+        {
+            "id": 100010,
+            "quest_category": 4,
+            "title": "超ＴＤやろうぜ！",
+            "name": "超次元からの観測者",
+            "bg_resources": "chapter1",
+            "sort_priority": 0,
+            "ref_id": 0
+        },
+        {
+            "id": 100011,
+            "quest_category": 4,
+            "title": "アルデバランの意思",
+            "name": "ふたつの月が重なる日",
+            "bg_resources": "chapter1",
+            "sort_priority": 0,
+            "ref_id": 0
+        },
+        {
+            "id": 100012,
+            "quest_category": 4,
+            "title": "広域戦闘",
+            "name": "海冥の軍勢",
+            "bg_resources": "chapter1",
+            "sort_priority": 0,
+            "ref_id": 0
+        },
+        {
+            "id": 100013,
+            "quest_category": 4,
+            "title": "溟宵輝祭　",
+            "name": "深緑に燃ゆるパレード",
+            "bg_resources": "chapter1",
+            "sort_priority": 0,
+            "ref_id": 0
+        },
+        {
+            "id": 100014,
+            "quest_category": 4,
+            "title": "ストレンジオブムー",
+            "name": "奇々怪々グルメ道中",
+            "bg_resources": "chapter1",
+            "sort_priority": 0,
+            "ref_id": 0
+        },
+        {
+            "id": 100015,
+            "quest_category": 4,
+            "title": "ナイトメア・トゥルー・クリスマス",
+            "name": "黒い月と名状しがたき聖夜",
+            "bg_resources": "chapter1",
+            "sort_priority": 0,
+            "ref_id": 0
+        },
+        {
+            "id": 100016,
+            "quest_category": 4,
+            "title": "超TD祭り Happy Holy Night",
+            "name": "全TDで大討伐",
+            "bg_resources": "chapter1",
+            "sort_priority": 0,
+            "ref_id": 0
+        },
+        {
+            "id": 100017,
+            "quest_category": 4,
+            "title": "多元なる双炎",
+            "name": "紅蓮の空と彼方の泡沫",
+            "bg_resources": "chapter1",
+            "sort_priority": 0,
+            "ref_id": 0
+        },
+        {
+            "id": 100018,
+            "quest_category": 4,
+            "title": "広域戦闘",
+            "name": "混沌の軍勢",
             "bg_resources": "chapter1",
             "sort_priority": 0,
             "ref_id": 0

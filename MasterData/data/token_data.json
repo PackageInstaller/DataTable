@@ -661,6 +661,344 @@
             "isPlayVoice": 0
         },
         {
+            "id": 30082,
+            "name": "大海の妖精",
+            "category": 2,
+            "summonUnitId": 30082,
+            "enchantBone": 5,
+            "time": 450,
+            "summonNum": 7,
+            "simultaneous": 99,
+            "uniqueToken": 1,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": -0.5,
+                "y": 0.05999999865889549,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 30084,
+            "name": "邪悪なる死のカラス",
+            "category": 2,
+            "summonUnitId": 30084,
+            "enchantBone": 5,
+            "time": -1,
+            "summonNum": 1,
+            "simultaneous": 1,
+            "uniqueToken": 1,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": -0.6000000238418579,
+                "y": 0.30000001192092896,
+                "z": 0.10000000149011612
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 30086,
+            "name": "青鳥",
+            "category": 2,
+            "summonUnitId": 30086,
+            "enchantBone": 5,
+            "time": 300,
+            "summonNum": 1,
+            "simultaneous": 99,
+            "uniqueToken": 1,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": -0.5,
+                "y": 0.05999999865889549,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 31086,
+            "name": "青鳥",
+            "category": 2,
+            "summonUnitId": 30086,
+            "enchantBone": 5,
+            "time": 300,
+            "summonNum": 2,
+            "simultaneous": 99,
+            "uniqueToken": 1,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": -0.5,
+                "y": 0.05999999865889549,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 32086,
+            "name": "青鳥",
+            "category": 2,
+            "summonUnitId": 30086,
+            "enchantBone": 5,
+            "time": 300,
+            "summonNum": 1,
+            "simultaneous": 99,
+            "uniqueToken": 1,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": -0.5,
+                "y": 0.05999999865889549,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 33086,
+            "name": "青鳥",
+            "category": 2,
+            "summonUnitId": 30086,
+            "enchantBone": 5,
+            "time": 450,
+            "summonNum": 1,
+            "simultaneous": 99,
+            "uniqueToken": 1,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": -0.5,
+                "y": 0.05999999865889549,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 34086,
+            "name": "青鳥",
+            "category": 2,
+            "summonUnitId": 30086,
+            "enchantBone": 5,
+            "time": 600,
+            "summonNum": 1,
+            "simultaneous": 99,
+            "uniqueToken": 1,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": -0.5,
+                "y": 0.05999999865889549,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 30094,
+            "name": "水晶の蛸足",
+            "category": 3,
+            "summonUnitId": 30094,
+            "enchantBone": 0,
+            "time": 600,
+            "summonNum": 1,
+            "simultaneous": 1,
+            "uniqueToken": 0,
+            "directionLock": 1,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 30097,
+            "name": "ポリポイド",
+            "category": 2,
+            "summonUnitId": 30097,
+            "enchantBone": 5,
+            "time": -1,
+            "summonNum": 1,
+            "simultaneous": 1,
+            "uniqueToken": 1,
+            "directionLock": 0,
+            "damageType": 6,
+            "isAttack": 1,
+            "offset": {
+                "x": -0.30000001192092896,
+                "y": 0.6000000238418579,
+                "z": 0.10000000149011612
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 30098,
+            "name": "紙片の兵隊（近接）",
+            "category": 1,
+            "summonUnitId": 30098,
+            "enchantBone": 0,
+            "time": 600,
+            "summonNum": 3,
+            "simultaneous": 1,
+            "uniqueToken": 0,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 31098,
+            "name": "紙片の兵隊（近接）",
+            "category": 1,
+            "summonUnitId": 30098,
+            "enchantBone": 0,
+            "time": 600,
+            "summonNum": 2,
+            "simultaneous": 1,
+            "uniqueToken": 0,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 32098,
+            "name": "紙片の兵隊（近接）",
+            "category": 1,
+            "summonUnitId": 30098,
+            "enchantBone": 0,
+            "time": 600,
+            "summonNum": 3,
+            "simultaneous": 1,
+            "uniqueToken": 0,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 30099,
+            "name": "紙片の兵隊（遠隔）",
+            "category": 1,
+            "summonUnitId": 30099,
+            "enchantBone": 0,
+            "time": 300,
+            "summonNum": 2,
+            "simultaneous": 1,
+            "uniqueToken": 0,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
             "id": 34001,
             "name": "ゆるクトゥルフ",
             "category": 2,
@@ -739,6 +1077,32 @@
             "isPlayVoice": 0
         },
         {
+            "id": 34003,
+            "name": "ゆるダゴン",
+            "category": 2,
+            "summonUnitId": 34003,
+            "enchantBone": 5,
+            "time": -1,
+            "summonNum": 1,
+            "simultaneous": 1,
+            "uniqueToken": 0,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": -0.10000000149011612,
+                "y": 1.2000000476837158,
+                "z": 0.10000000149011612
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
             "id": 39001,
             "name": "クトゥグァ砲台L",
             "category": 2,
@@ -769,6 +1133,58 @@
             "name": "クトゥグァ砲台R",
             "category": 2,
             "summonUnitId": 39002,
+            "enchantBone": 5,
+            "time": 900,
+            "summonNum": 1,
+            "simultaneous": 1,
+            "uniqueToken": 0,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": 0.5,
+                "y": 2.0,
+                "z": 1.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 39003,
+            "name": "クトゥグァ砲台L",
+            "category": 2,
+            "summonUnitId": 39003,
+            "enchantBone": 5,
+            "time": 900,
+            "summonNum": 1,
+            "simultaneous": 1,
+            "uniqueToken": 0,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": 0.5,
+                "y": 3.5,
+                "z": -5.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 1,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 39004,
+            "name": "クトゥグァ砲台R",
+            "category": 2,
+            "summonUnitId": 39004,
             "enchantBone": 5,
             "time": 900,
             "summonNum": 1,
@@ -1133,6 +1549,58 @@
             "name": "猫型スライム",
             "category": 2,
             "summonUnitId": 20050,
+            "enchantBone": 5,
+            "time": -1,
+            "summonNum": 1,
+            "simultaneous": 1,
+            "uniqueToken": 0,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": -0.5,
+                "y": 0.05999999865889549,
+                "z": 1.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 0,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 20080,
+            "name": "悪魔の黒鉄",
+            "category": 2,
+            "summonUnitId": 20080,
+            "enchantBone": 5,
+            "time": -1,
+            "summonNum": 1,
+            "simultaneous": 1,
+            "uniqueToken": 0,
+            "directionLock": 0,
+            "damageType": 0,
+            "isAttack": 1,
+            "offset": {
+                "x": -0.5,
+                "y": 0.05999999865889549,
+                "z": 1.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "isAppearAnim": 0,
+            "isPlayVoice": 0
+        },
+        {
+            "id": 20088,
+            "name": "紫の幽霊",
+            "category": 2,
+            "summonUnitId": 20088,
             "enchantBone": 5,
             "time": -1,
             "summonNum": 1,

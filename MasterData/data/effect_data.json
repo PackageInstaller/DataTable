@@ -71,6 +71,16 @@
             "damageDelay": 0
         },
         {
+            "effectId": 30010,
+            "effect": "ef_30010",
+            "se": 0,
+            "targetBone": 2,
+            "attach": 1,
+            "drawSize": 115,
+            "preload": 1,
+            "damageDelay": 0
+        },
+        {
             "effectId": 30005,
             "effect": "ef_30005",
             "se": 0,
@@ -236,7 +246,7 @@
             "se": 20027,
             "targetBone": 2,
             "attach": 0,
-            "drawSize": 200,
+            "drawSize": 300,
             "preload": 0,
             "damageDelay": 0
         },
@@ -481,6 +491,16 @@
             "damageDelay": 0
         },
         {
+            "effectId": 100033,
+            "effect": "ef_10033",
+            "se": 20031,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 150,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
             "effectId": 10034,
             "effect": "ef_10034",
             "se": 20031,
@@ -617,6 +637,16 @@
             "targetBone": 2,
             "attach": 1,
             "drawSize": 35,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 1000044,
+            "effect": "ef_10044",
+            "se": 20014,
+            "targetBone": 2,
+            "attach": 1,
+            "drawSize": 25,
             "preload": 0,
             "damageDelay": 0
         },
@@ -1501,6 +1531,16 @@
             "damageDelay": 0
         },
         {
+            "effectId": 100128,
+            "effect": "ef_10128",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 0,
+            "drawSize": 50,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
             "effectId": 10129,
             "effect": "ef_10129",
             "se": 20023,
@@ -1756,7 +1796,7 @@
             "se": 0,
             "targetBone": 3,
             "attach": 1,
-            "drawSize": 100,
+            "drawSize": 80,
             "preload": 0,
             "damageDelay": 0
         },
@@ -1916,7 +1956,7 @@
             "se": 0,
             "targetBone": 3,
             "attach": 1,
-            "drawSize": 100,
+            "drawSize": 200,
             "preload": 0,
             "damageDelay": 0
         },
@@ -1926,7 +1966,297 @@
             "se": 0,
             "targetBone": 3,
             "attach": 1,
+            "drawSize": 300,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10171,
+            "effect": "ef_10171",
+            "se": 20027,
+            "targetBone": 2,
+            "attach": 1,
+            "drawSize": 20,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10172,
+            "effect": "ef_10172",
+            "se": 20028,
+            "targetBone": 3,
+            "attach": 1,
             "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10173,
+            "effect": "ef_10173",
+            "se": 20005,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10174,
+            "effect": "ef_10174",
+            "se": 20009,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10175,
+            "effect": "ef_10175",
+            "se": 20005,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10176,
+            "effect": "ef_10176",
+            "se": 20012,
+            "targetBone": 2,
+            "attach": 1,
+            "drawSize": 80,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10177,
+            "effect": "ef_10177",
+            "se": 0,
+            "targetBone": 2,
+            "attach": 1,
+            "drawSize": 40,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10178,
+            "effect": "ef_10178",
+            "se": 20013,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10179,
+            "effect": "ef_10179",
+            "se": 0,
+            "targetBone": 2,
+            "attach": 1,
+            "drawSize": 25,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10180,
+            "effect": "ef_10180",
+            "se": 20006,
+            "targetBone": 2,
+            "attach": 1,
+            "drawSize": 200,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10181,
+            "effect": "ef_10181",
+            "se": 20019,
+            "targetBone": 2,
+            "attach": 1,
+            "drawSize": 130,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10182,
+            "effect": "ef_10182",
+            "se": 20023,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10183,
+            "effect": "ef_10183",
+            "se": 20002,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10184,
+            "effect": "ef_10184",
+            "se": 20029,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10185,
+            "effect": "ef_10185",
+            "se": 20029,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10186,
+            "effect": "ef_10186",
+            "se": 20029,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10187,
+            "effect": "ef_10187",
+            "se": 20029,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10188,
+            "effect": "ef_10188",
+            "se": 20029,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10189,
+            "effect": "ef_10189",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10190,
+            "effect": "ef_10190",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10191,
+            "effect": "ef_10191",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10192,
+            "effect": "ef_10192",
+            "se": 20026,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10193,
+            "effect": "ef_10193",
+            "se": 20013,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10194,
+            "effect": "ef_10194",
+            "se": 20010,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10195,
+            "effect": "ef_10195",
+            "se": 20011,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 25
+        },
+        {
+            "effectId": 10196,
+            "effect": "ef_10196",
+            "se": 20001,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10197,
+            "effect": "ef_10197",
+            "se": 20011,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10204,
+            "effect": "ef_10204",
+            "se": 20008,
+            "targetBone": 2,
+            "attach": 0,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 10205,
+            "effect": "ef_10205",
+            "se": 20009,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 300,
             "preload": 0,
             "damageDelay": 0
         },
@@ -2846,13 +3176,163 @@
             "se": 0,
             "targetBone": 3,
             "attach": 1,
-            "drawSize": 100,
+            "drawSize": 200,
             "preload": 0,
             "damageDelay": 0
         },
         {
             "effectId": 20094,
             "effect": "ef_20094",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20095,
+            "effect": "ef_20095",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 200,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20096,
+            "effect": "ef_20096",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20097,
+            "effect": "ef_20097",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 200,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20098,
+            "effect": "ef_20098",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20099,
+            "effect": "ef_20099",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20100,
+            "effect": "ef_20100",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20101,
+            "effect": "ef_20101",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20102,
+            "effect": "ef_20102",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20103,
+            "effect": "ef_20103",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20104,
+            "effect": "ef_20104",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20105,
+            "effect": "ef_20105",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20106,
+            "effect": "ef_20106",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20107,
+            "effect": "ef_20107",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20113,
+            "effect": "ef_20113",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 20116,
+            "effect": "ef_20116",
             "se": 0,
             "targetBone": 3,
             "attach": 1,
@@ -2897,6 +3377,46 @@
             "targetBone": 3,
             "attach": 1,
             "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 40005,
+            "effect": "ef_40005",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 60,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 40006,
+            "effect": "ef_40006",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 60,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 40007,
+            "effect": "ef_40007",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 60,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 40008,
+            "effect": "ef_40008",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 60,
             "preload": 0,
             "damageDelay": 0
         },
@@ -3093,6 +3613,106 @@
         {
             "effectId": 40027,
             "effect": "ef_40027",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 40028,
+            "effect": "ef_40028",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 40029,
+            "effect": "ef_40029",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 80,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 40030,
+            "effect": "ef_40030",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 40031,
+            "effect": "ef_40031",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 40032,
+            "effect": "ef_40032",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 40033,
+            "effect": "ef_40033",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 40034,
+            "effect": "ef_40034",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 40035,
+            "effect": "ef_40035",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 40036,
+            "effect": "ef_40036",
+            "se": 0,
+            "targetBone": 3,
+            "attach": 1,
+            "drawSize": 100,
+            "preload": 0,
+            "damageDelay": 0
+        },
+        {
+            "effectId": 40037,
+            "effect": "ef_40037",
             "se": 0,
             "targetBone": 3,
             "attach": 1,

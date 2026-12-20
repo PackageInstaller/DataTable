@@ -1,0 +1,49 @@
+{
+    "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 0
+    },
+    "m_Enabled": 1,
+    "m_Script": {
+        "m_FileID": 0,
+        "m_PathID": 8749558134474684697
+    },
+    "m_Name": "40005",
+    "id": 40005,
+    "charaName": "万象の門 ヨグ=ソトース",
+    "kana": "ばんしょうのもん よぐ＝そとーす",
+    "element": 1,
+    "life": 100,
+    "power": 100,
+    "defense": 0,
+    "magicDefense": 0,
+    "receiveRange": 40,
+    "gender": 3,
+    "tribe": 0,
+    "traitIds": [],
+    "receiveType": 1,
+    "drawSize": 35,
+    "effect": 0,
+    "resource": 40011,
+    "picture": 40005,
+    "drawOrder": 0,
+    "isRangedMeleeAttack": 0,
+    "subAttack": 0,
+    "abilityIds": [
+        29014
+    ],
+    "type": 2,
+    "rarityId": 21330,
+    "classId": 40000,
+    "missile": 0,
+    "moveAction": 0,
+    "normalSkillIds": [
+        40005
+    ],
+    "specialSkillIds": [
+        40005
+    ],
+    "faction": 4,
+    "likeLargeGiftName": "",
+    "accuracyRate": 0
+}

@@ -1233,6 +1233,992 @@
                 "m_rewards": []
             },
             "show_confirm": 0
+        },
+        {
+            "id": 73,
+            "story_category": 2,
+            "story_id": 800201,
+            "title": "雲の国とおかしな革命　第1話　前",
+            "chapter_name": "event",
+            "scenario_name": "700801Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 1,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 74,
+            "story_category": 2,
+            "story_id": 800201,
+            "title": "雲の国とおかしな革命　第1話　後",
+            "chapter_name": "event",
+            "scenario_name": "700802Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 2,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 75,
+            "story_category": 2,
+            "story_id": 800202,
+            "title": "雲の国とおかしな革命　第2話　前",
+            "chapter_name": "event",
+            "scenario_name": "700803Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 3,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 76,
+            "story_category": 2,
+            "story_id": 800202,
+            "title": "雲の国とおかしな革命　第2話　後",
+            "chapter_name": "event",
+            "scenario_name": "700804Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 4,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 77,
+            "story_category": 2,
+            "story_id": 800203,
+            "title": "雲の国とおかしな革命　第3話　前",
+            "chapter_name": "event",
+            "scenario_name": "700805Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 5,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 78,
+            "story_category": 2,
+            "story_id": 800203,
+            "title": "雲の国とおかしな革命　第3話　後",
+            "chapter_name": "event",
+            "scenario_name": "700806Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 6,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 79,
+            "story_category": 2,
+            "story_id": 700701,
+            "title": "超次元からの観測者　第1話　前",
+            "chapter_name": "event",
+            "scenario_name": "700901Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 1,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 80,
+            "story_category": 2,
+            "story_id": 700701,
+            "title": "超次元からの観測者　第1話　後",
+            "chapter_name": "event",
+            "scenario_name": "700902Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 2,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 81,
+            "story_category": 2,
+            "story_id": 700702,
+            "title": "超次元からの観測者　第2話　前",
+            "chapter_name": "event",
+            "scenario_name": "700903Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 3,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 82,
+            "story_category": 2,
+            "story_id": 700702,
+            "title": "超次元からの観測者　第2話　後",
+            "chapter_name": "event",
+            "scenario_name": "700904Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 4,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 83,
+            "story_category": 2,
+            "story_id": 700703,
+            "title": "超次元からの観測者　第3話　前",
+            "chapter_name": "event",
+            "scenario_name": "700905Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 5,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 84,
+            "story_category": 2,
+            "story_id": 700703,
+            "title": "超次元からの観測者　第3話　後",
+            "chapter_name": "event",
+            "scenario_name": "700906Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 6,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 85,
+            "story_category": 2,
+            "story_id": 700801,
+            "title": "ふたつの月が重なる日　第1話　前",
+            "chapter_name": "event",
+            "scenario_name": "701001Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 1,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 86,
+            "story_category": 2,
+            "story_id": 700801,
+            "title": "ふたつの月が重なる日　第1話　後",
+            "chapter_name": "event",
+            "scenario_name": "701002Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 2,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 87,
+            "story_category": 2,
+            "story_id": 700804,
+            "title": "ふたつの月が重なる日　第2話　前",
+            "chapter_name": "event",
+            "scenario_name": "701003Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 3,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 88,
+            "story_category": 2,
+            "story_id": 700804,
+            "title": "ふたつの月が重なる日　第2話　後",
+            "chapter_name": "event",
+            "scenario_name": "701004Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 4,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 89,
+            "story_category": 2,
+            "story_id": 700805,
+            "title": "ふたつの月が重なる日　第3話　前",
+            "chapter_name": "event",
+            "scenario_name": "701005Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 5,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 90,
+            "story_category": 2,
+            "story_id": 700805,
+            "title": "ふたつの月が重なる日　第3話　後",
+            "chapter_name": "event",
+            "scenario_name": "701006Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 6,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 91,
+            "story_category": 2,
+            "story_id": 700808,
+            "title": "ふたつの月が重なる日　第4話　前",
+            "chapter_name": "event",
+            "scenario_name": "701007Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 7,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 92,
+            "story_category": 2,
+            "story_id": 700808,
+            "title": "ふたつの月が重なる日　第4話　後",
+            "chapter_name": "event",
+            "scenario_name": "701008Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 8,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 93,
+            "story_category": 2,
+            "story_id": 700901,
+            "title": "深緑に燃ゆるパレード　第1話　前",
+            "chapter_name": "event",
+            "scenario_name": "701101Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 1,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 94,
+            "story_category": 2,
+            "story_id": 700901,
+            "title": "深緑に燃ゆるパレード　第1話　後",
+            "chapter_name": "event",
+            "scenario_name": "701102Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 2,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 95,
+            "story_category": 2,
+            "story_id": 700904,
+            "title": "深緑に燃ゆるパレード　第2話　前",
+            "chapter_name": "event",
+            "scenario_name": "701103Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 3,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 96,
+            "story_category": 2,
+            "story_id": 700904,
+            "title": "深緑に燃ゆるパレード　第2話　後",
+            "chapter_name": "event",
+            "scenario_name": "701104Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 4,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 97,
+            "story_category": 2,
+            "story_id": 700905,
+            "title": "深緑に燃ゆるパレード　第3話　前",
+            "chapter_name": "event",
+            "scenario_name": "701105Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 5,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 98,
+            "story_category": 2,
+            "story_id": 700905,
+            "title": "深緑に燃ゆるパレード　第3話　後",
+            "chapter_name": "event",
+            "scenario_name": "701106Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 6,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 99,
+            "story_category": 2,
+            "story_id": 700908,
+            "title": "深緑に燃ゆるパレード　第4話　前",
+            "chapter_name": "event",
+            "scenario_name": "701107Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 7,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 100,
+            "story_category": 2,
+            "story_id": 700908,
+            "title": "深緑に燃ゆるパレード　第4話　後",
+            "chapter_name": "event",
+            "scenario_name": "701108Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 8,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 101,
+            "story_category": 2,
+            "story_id": 701001,
+            "title": "奇々怪々グルメ道中　第1話　前",
+            "chapter_name": "event",
+            "scenario_name": "701201Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 1,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 102,
+            "story_category": 2,
+            "story_id": 701001,
+            "title": "奇々怪々グルメ道中　第1話　後",
+            "chapter_name": "event",
+            "scenario_name": "701202Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 2,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 103,
+            "story_category": 2,
+            "story_id": 701004,
+            "title": "奇々怪々グルメ道中　第2話　前",
+            "chapter_name": "event",
+            "scenario_name": "701203Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 3,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 104,
+            "story_category": 2,
+            "story_id": 701004,
+            "title": "奇々怪々グルメ道中　第2話　後",
+            "chapter_name": "event",
+            "scenario_name": "701204Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 4,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 105,
+            "story_category": 2,
+            "story_id": 701005,
+            "title": "奇々怪々グルメ道中　第3話　前",
+            "chapter_name": "event",
+            "scenario_name": "701205Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 5,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 106,
+            "story_category": 2,
+            "story_id": 701005,
+            "title": "奇々怪々グルメ道中　第3話　後",
+            "chapter_name": "event",
+            "scenario_name": "701206Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 6,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 107,
+            "story_category": 2,
+            "story_id": 701008,
+            "title": "奇々怪々グルメ道中　第4話　前",
+            "chapter_name": "event",
+            "scenario_name": "701207Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 7,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 108,
+            "story_category": 2,
+            "story_id": 701008,
+            "title": "奇々怪々グルメ道中　第4話　後",
+            "chapter_name": "event",
+            "scenario_name": "701208Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 8,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 109,
+            "story_category": 2,
+            "story_id": 701101,
+            "title": "黒い月と名状しがたき聖夜　第1話　前",
+            "chapter_name": "event",
+            "scenario_name": "900101Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 1,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 110,
+            "story_category": 2,
+            "story_id": 701101,
+            "title": "黒い月と名状しがたき聖夜　第1話　後",
+            "chapter_name": "event",
+            "scenario_name": "900102Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 2,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 111,
+            "story_category": 2,
+            "story_id": 701102,
+            "title": "黒い月と名状しがたき聖夜　第2話　前",
+            "chapter_name": "event",
+            "scenario_name": "900103Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 3,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 112,
+            "story_category": 2,
+            "story_id": 701102,
+            "title": "黒い月と名状しがたき聖夜　第2話　後",
+            "chapter_name": "event",
+            "scenario_name": "900104Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 4,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 113,
+            "story_category": 2,
+            "story_id": 701103,
+            "title": "黒い月と名状しがたき聖夜　第3話　前",
+            "chapter_name": "event",
+            "scenario_name": "900105Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 5,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 114,
+            "story_category": 2,
+            "story_id": 701103,
+            "title": "黒い月と名状しがたき聖夜　第3話　後",
+            "chapter_name": "event",
+            "scenario_name": "900106Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 6,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 115,
+            "story_category": 2,
+            "story_id": 701104,
+            "title": "黒い月と名状しがたき聖夜　第4話　前",
+            "chapter_name": "event",
+            "scenario_name": "900107Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 7,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 116,
+            "story_category": 2,
+            "story_id": 701104,
+            "title": "黒い月と名状しがたき聖夜　第4話　後",
+            "chapter_name": "event",
+            "scenario_name": "900108Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 8,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 117,
+            "story_category": 2,
+            "story_id": 701120,
+            "title": "黒い月と名状しがたき聖夜　第5話　前",
+            "chapter_name": "event",
+            "scenario_name": "900109Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 9,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 118,
+            "story_category": 2,
+            "story_id": 701120,
+            "title": "黒い月と名状しがたき聖夜　第5話　後",
+            "chapter_name": "event",
+            "scenario_name": "900110Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 10,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 119,
+            "story_category": 2,
+            "story_id": 701121,
+            "title": "黒い月と名状しがたき聖夜　第6話　前",
+            "chapter_name": "event",
+            "scenario_name": "900111Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 11,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 120,
+            "story_category": 2,
+            "story_id": 701121,
+            "title": "黒い月と名状しがたき聖夜　第6話　後",
+            "chapter_name": "event",
+            "scenario_name": "900112Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 12,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 121,
+            "story_category": 2,
+            "story_id": 701122,
+            "title": "黒い月と名状しがたき聖夜　第7話　前",
+            "chapter_name": "event",
+            "scenario_name": "900113Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 13,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 122,
+            "story_category": 2,
+            "story_id": 701122,
+            "title": "黒い月と名状しがたき聖夜　第7話　後",
+            "chapter_name": "event",
+            "scenario_name": "900114Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 14,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 123,
+            "story_category": 2,
+            "story_id": 701201,
+            "title": "紅蓮の空と彼方の泡沫　第1話　前",
+            "chapter_name": "event",
+            "scenario_name": "701301Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 1,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 124,
+            "story_category": 2,
+            "story_id": 701201,
+            "title": "紅蓮の空と彼方の泡沫　第1話　後",
+            "chapter_name": "event",
+            "scenario_name": "701302Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 2,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 125,
+            "story_category": 2,
+            "story_id": 701204,
+            "title": "紅蓮の空と彼方の泡沫　第2話　前",
+            "chapter_name": "event",
+            "scenario_name": "701303Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 3,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 126,
+            "story_category": 2,
+            "story_id": 701204,
+            "title": "紅蓮の空と彼方の泡沫　第2話　後",
+            "chapter_name": "event",
+            "scenario_name": "701304Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 4,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 127,
+            "story_category": 2,
+            "story_id": 701205,
+            "title": "紅蓮の空と彼方の泡沫　第3話　前",
+            "chapter_name": "event",
+            "scenario_name": "701305Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 5,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 128,
+            "story_category": 2,
+            "story_id": 701205,
+            "title": "紅蓮の空と彼方の泡沫　第3話　後",
+            "chapter_name": "event",
+            "scenario_name": "701306Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 6,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 129,
+            "story_category": 2,
+            "story_id": 701208,
+            "title": "紅蓮の空と彼方の泡沫　第4話　前",
+            "chapter_name": "event",
+            "scenario_name": "701307Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 7,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
+        },
+        {
+            "id": 130,
+            "story_category": 2,
+            "story_id": 701208,
+            "title": "紅蓮の空と彼方の泡沫　第4話　後",
+            "chapter_name": "event",
+            "scenario_name": "701308Nml",
+            "next_id": 0,
+            "next_view_id": 0,
+            "view_priority": 8,
+            "r18": 0,
+            "always": 0,
+            "rewardtable": {
+                "m_rewards": []
+            },
+            "show_confirm": 0
         }
     ]
 }

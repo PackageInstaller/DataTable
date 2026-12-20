@@ -15,7 +15,7 @@
     "element": 1,
     "life": 2000,
     "power": 700,
-    "defense": 300,
+    "defense": 400,
     "magicDefense": 800,
     "receiveRange": 120,
     "gender": 3,
@@ -66,5 +66,7 @@
     "invalidDamageReaction": 0,
     "directionLock": 0,
     "skin": 0,
-    "threatRank": 0
+    "threatRank": 0,
+    "isSeparateSd": 0,
+    "accuracyRate": 0
 }

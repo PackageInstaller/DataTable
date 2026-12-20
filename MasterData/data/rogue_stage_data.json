@@ -413,6 +413,107 @@
                     "entrySkitId": 0
                 }
             ]
+        },
+        {
+            "theme_id": 5,
+            "stages": [
+                {
+                    "stage_no": 1,
+                    "name": "ステージ1/5",
+                    "text": "ルルイエの戦場に似た偽空間で目を覚ました継承者たち。\r\nそこは、カミ・ゼウスが生み出した命がけの遊戯盤の上だった。",
+                    "logo_image": "Theme_1/stage_logo_1",
+                    "still_no": 10,
+                    "event_table": 21,
+                    "shop_chara_id": 1,
+                    "shop_relic_min": 2,
+                    "shop_relic_max": 3,
+                    "shop_slot_min": 3,
+                    "shop_slot_max": 4,
+                    "shop_relic_table": 1004,
+                    "shop_artifact_table": 2004,
+                    "entrySkitId": 34
+                },
+                {
+                    "stage_no": 2,
+                    "name": "ステージ2/5",
+                    "text": "ゼウスの圧倒的な力と存在感を前に、畏れおののくヴァイスたち。\r\nしかし、生きて元の世界に帰還するためには、戯事のルールを解き明かし、\r\nかの者に勝利するほかなかった。",
+                    "logo_image": "Theme_1/stage_logo_1",
+                    "still_no": 10,
+                    "event_table": 21,
+                    "shop_chara_id": 1,
+                    "shop_relic_min": 2,
+                    "shop_relic_max": 3,
+                    "shop_slot_min": 3,
+                    "shop_slot_max": 4,
+                    "shop_relic_table": 1004,
+                    "shop_artifact_table": 2004,
+                    "entrySkitId": 35
+                },
+                {
+                    "stage_no": 3,
+                    "name": "ステージ3/5",
+                    "text": "少しずつ戯事のルールを解き明かしてゆく継承者たち。\r\nその頭上に雷鳴を抱いた鷲が啼いたとき、彼らは自らがこの偽空間に捕らわれた時のことを思い出す。",
+                    "logo_image": "Theme_1/stage_logo_1",
+                    "still_no": 10,
+                    "event_table": 21,
+                    "shop_chara_id": 1,
+                    "shop_relic_min": 2,
+                    "shop_relic_max": 3,
+                    "shop_slot_min": 4,
+                    "shop_slot_max": 5,
+                    "shop_relic_table": 1004,
+                    "shop_artifact_table": 2004,
+                    "entrySkitId": 36
+                },
+                {
+                    "stage_no": 4,
+                    "name": "ステージ4/5",
+                    "text": "戯事に勝利するためには、プレイヤーたる鷲を倒さなくてはならない。\r\nしかし焦燥を煽るように、ゼウスの手の中で雷霆（ケラウノス）が輝きを放つ。",
+                    "logo_image": "Theme_1/stage_logo_1",
+                    "still_no": 10,
+                    "event_table": 21,
+                    "shop_chara_id": 1,
+                    "shop_relic_min": 2,
+                    "shop_relic_max": 3,
+                    "shop_slot_min": 4,
+                    "shop_slot_max": 5,
+                    "shop_relic_table": 1004,
+                    "shop_artifact_table": 2004,
+                    "entrySkitId": 37
+                },
+                {
+                    "stage_no": 5,
+                    "name": "ステージ5/5",
+                    "text": "この戯事が、古のギリシア遊戯であると見抜いた継承者。\r\n勝利条件を理解したものの、その道筋はいまだ見えず。\r\n雷霆がすべてを消し去る前に、詰みの一手を指すことはできるのか……？",
+                    "logo_image": "Theme_1/stage_logo_1",
+                    "still_no": 10,
+                    "event_table": 21,
+                    "shop_chara_id": 1,
+                    "shop_relic_min": 2,
+                    "shop_relic_max": 3,
+                    "shop_slot_min": 4,
+                    "shop_slot_max": 5,
+                    "shop_relic_table": 1004,
+                    "shop_artifact_table": 2004,
+                    "entrySkitId": 38
+                },
+                {
+                    "stage_no": 6,
+                    "name": "ステージ6/6",
+                    "text": "この戯事が、古のギリシア遊戯であると見抜いた継承者。\r\n勝利条件を理解したものの、その道筋はいまだ見えず。\r\n雷霆がすべてを消し去る前に、詰みの一手を指すことはできるのか……？",
+                    "logo_image": "Theme_1/stage_logo_1",
+                    "still_no": 10,
+                    "event_table": 21,
+                    "shop_chara_id": 1,
+                    "shop_relic_min": 2,
+                    "shop_relic_max": 3,
+                    "shop_slot_min": 4,
+                    "shop_slot_max": 5,
+                    "shop_relic_table": 1004,
+                    "shop_artifact_table": 2004,
+                    "entrySkitId": 0
+                }
+            ]
         }
     ]
 }
