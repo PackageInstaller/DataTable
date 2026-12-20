@@ -42,6 +42,17 @@
         "buffType": 21,
         "buffParam": 200
       }
+    },
+    {
+      "id": 100,
+      "secret_category_id": 100,
+      "duration": 600,
+      "score_multiplier": 2,
+      "entry_id": 100,
+      "buffParam": {
+        "buffType": 0,
+        "buffParam": 0
+      }
     }
   ]
 }

@@ -1,0 +1,32 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8852043571446220553
+  },
+  "m_Name": "barrier_data",
+  "table": [
+    {
+      "barrierId": 1,
+      "type": 0,
+      "param": 450000,
+      "timeLimitFrame": 450,
+      "timeLimitStartWaitFrame": 30,
+      "timeLimitTimeoutWaitFrame": 15,
+      "targetAttribute": 3
+    },
+    {
+      "barrierId": 2,
+      "type": 0,
+      "param": 600000,
+      "timeLimitFrame": 450,
+      "timeLimitStartWaitFrame": 30,
+      "timeLimitTimeoutWaitFrame": 15,
+      "targetAttribute": 3
+    }
+  ]
+}

@@ -684,6 +684,18 @@
     },
     {
       "id": 57,
+      "effectId": 100325,
+      "effect": "ef_10032",
+      "se": 20101,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 500,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 58,
       "effectId": 10033,
       "effect": "ef_10033",
       "se": 20201,
@@ -695,7 +707,7 @@
       "priority": 0
     },
     {
-      "id": 58,
+      "id": 59,
       "effectId": 100332,
       "effect": "ef_10033",
       "se": 20201,
@@ -707,7 +719,7 @@
       "priority": 0
     },
     {
-      "id": 59,
+      "id": 60,
       "effectId": 100333,
       "effect": "ef_10033",
       "se": 20201,
@@ -719,7 +731,7 @@
       "priority": 0
     },
     {
-      "id": 60,
+      "id": 61,
       "effectId": 10034,
       "effect": "ef_10034",
       "se": 20601,
@@ -731,7 +743,7 @@
       "priority": 0
     },
     {
-      "id": 61,
+      "id": 62,
       "effectId": 100342,
       "effect": "ef_10034",
       "se": 20601,
@@ -743,7 +755,7 @@
       "priority": 0
     },
     {
-      "id": 62,
+      "id": 63,
       "effectId": 10035,
       "effect": "ef_10035",
       "se": 21203,
@@ -755,7 +767,7 @@
       "priority": 0
     },
     {
-      "id": 63,
+      "id": 64,
       "effectId": 100352,
       "effect": "ef_10035",
       "se": 21203,
@@ -767,7 +779,7 @@
       "priority": 0
     },
     {
-      "id": 64,
+      "id": 65,
       "effectId": 10036,
       "effect": "ef_10036",
       "se": 21203,
@@ -779,7 +791,7 @@
       "priority": 0
     },
     {
-      "id": 65,
+      "id": 66,
       "effectId": 100361,
       "effect": "ef_10036",
       "se": 21203,
@@ -791,7 +803,7 @@
       "priority": 0
     },
     {
-      "id": 66,
+      "id": 67,
       "effectId": 10037,
       "effect": "ef_10037",
       "se": 20803,
@@ -803,7 +815,7 @@
       "priority": 0
     },
     {
-      "id": 67,
+      "id": 68,
       "effectId": 10039,
       "effect": "ef_10039",
       "se": 20401,
@@ -815,7 +827,7 @@
       "priority": 0
     },
     {
-      "id": 68,
+      "id": 69,
       "effectId": 100392,
       "effect": "ef_10039",
       "se": 20401,
@@ -827,7 +839,7 @@
       "priority": 0
     },
     {
-      "id": 69,
+      "id": 70,
       "effectId": 10040,
       "effect": "ef_10040",
       "se": 21205,
@@ -839,7 +851,7 @@
       "priority": 0
     },
     {
-      "id": 70,
+      "id": 71,
       "effectId": 10041,
       "effect": "ef_10041",
       "se": 10101,
@@ -851,7 +863,7 @@
       "priority": 0
     },
     {
-      "id": 71,
+      "id": 72,
       "effectId": 10042,
       "effect": "ef_10042",
       "se": 21204,
@@ -863,7 +875,7 @@
       "priority": 0
     },
     {
-      "id": 72,
+      "id": 73,
       "effectId": 10043,
       "effect": "ef_10043",
       "se": 0,
@@ -875,7 +887,7 @@
       "priority": 0
     },
     {
-      "id": 73,
+      "id": 74,
       "effectId": 10044,
       "effect": "ef_10044",
       "se": 20104,
@@ -887,7 +899,7 @@
       "priority": 0
     },
     {
-      "id": 74,
+      "id": 75,
       "effectId": 10046,
       "effect": "ef_10046",
       "se": 21201,
@@ -899,7 +911,7 @@
       "priority": 0
     },
     {
-      "id": 75,
+      "id": 76,
       "effectId": 10047,
       "effect": "ef_10047",
       "se": 21201,
@@ -911,7 +923,7 @@
       "priority": 0
     },
     {
-      "id": 76,
+      "id": 77,
       "effectId": 100472,
       "effect": "ef_10047",
       "se": 21201,
@@ -923,7 +935,7 @@
       "priority": 0
     },
     {
-      "id": 77,
+      "id": 78,
       "effectId": 10050,
       "effect": "ef_10050",
       "se": 0,
@@ -935,7 +947,7 @@
       "priority": 0
     },
     {
-      "id": 78,
+      "id": 79,
       "effectId": 100502,
       "effect": "ef_10050",
       "se": 0,
@@ -947,7 +959,7 @@
       "priority": 0
     },
     {
-      "id": 79,
+      "id": 80,
       "effectId": 10051,
       "effect": "ef_10051",
       "se": 0,
@@ -959,7 +971,7 @@
       "priority": 0
     },
     {
-      "id": 80,
+      "id": 81,
       "effectId": 10052,
       "effect": "ef_10052",
       "se": 20701,
@@ -971,7 +983,7 @@
       "priority": 0
     },
     {
-      "id": 81,
+      "id": 82,
       "effectId": 10053,
       "effect": "ef_10053",
       "se": 21001,
@@ -983,7 +995,7 @@
       "priority": 0
     },
     {
-      "id": 82,
+      "id": 83,
       "effectId": 10054,
       "effect": "ef_10054",
       "se": 20904,
@@ -995,7 +1007,7 @@
       "priority": 0
     },
     {
-      "id": 83,
+      "id": 84,
       "effectId": 10055,
       "effect": "ef_10055",
       "se": 0,
@@ -1007,7 +1019,7 @@
       "priority": 0
     },
     {
-      "id": 84,
+      "id": 85,
       "effectId": 10056,
       "effect": "ef_10056",
       "se": 20302,
@@ -1019,7 +1031,7 @@
       "priority": 0
     },
     {
-      "id": 85,
+      "id": 86,
       "effectId": 100561,
       "effect": "ef_10056",
       "se": 20302,
@@ -1031,7 +1043,7 @@
       "priority": 0
     },
     {
-      "id": 86,
+      "id": 87,
       "effectId": 100562,
       "effect": "ef_10056",
       "se": 20302,
@@ -1043,7 +1055,7 @@
       "priority": 0
     },
     {
-      "id": 87,
+      "id": 88,
       "effectId": 100562,
       "effect": "ef_10056",
       "se": 20301,
@@ -1055,7 +1067,7 @@
       "priority": 0
     },
     {
-      "id": 88,
+      "id": 89,
       "effectId": 100563,
       "effect": "ef_10056",
       "se": 20301,
@@ -1067,7 +1079,7 @@
       "priority": 0
     },
     {
-      "id": 89,
+      "id": 90,
       "effectId": 10057,
       "effect": "ef_10057",
       "se": 0,
@@ -1079,7 +1091,7 @@
       "priority": 0
     },
     {
-      "id": 90,
+      "id": 91,
       "effectId": 10058,
       "effect": "ef_10058",
       "se": 20701,
@@ -1091,7 +1103,7 @@
       "priority": 0
     },
     {
-      "id": 91,
+      "id": 92,
       "effectId": 10059,
       "effect": "ef_10059",
       "se": 20701,
@@ -1103,7 +1115,7 @@
       "priority": 0
     },
     {
-      "id": 92,
+      "id": 93,
       "effectId": 10065,
       "effect": "ef_10065",
       "se": 0,
@@ -1115,7 +1127,7 @@
       "priority": 0
     },
     {
-      "id": 93,
+      "id": 94,
       "effectId": 10066,
       "effect": "ef_10066",
       "se": 10201,
@@ -1127,7 +1139,7 @@
       "priority": 0
     },
     {
-      "id": 94,
+      "id": 95,
       "effectId": 10068,
       "effect": "ef_10068",
       "se": 20202,
@@ -1139,7 +1151,7 @@
       "priority": 0
     },
     {
-      "id": 95,
+      "id": 96,
       "effectId": 10069,
       "effect": "ef_10069",
       "se": 20501,
@@ -1151,7 +1163,7 @@
       "priority": 0
     },
     {
-      "id": 96,
+      "id": 97,
       "effectId": 10070,
       "effect": "ef_10070",
       "se": 20502,
@@ -1163,7 +1175,7 @@
       "priority": 0
     },
     {
-      "id": 97,
+      "id": 98,
       "effectId": 10070,
       "effect": "ef_10070",
       "se": 20501,
@@ -1175,7 +1187,7 @@
       "priority": 0
     },
     {
-      "id": 98,
+      "id": 99,
       "effectId": 100701,
       "effect": "ef_10070",
       "se": 20501,
@@ -1187,7 +1199,7 @@
       "priority": 0
     },
     {
-      "id": 99,
+      "id": 100,
       "effectId": 10071,
       "effect": "ef_10071",
       "se": 20403,
@@ -1199,7 +1211,7 @@
       "priority": 0
     },
     {
-      "id": 100,
+      "id": 101,
       "effectId": 10072,
       "effect": "ef_10072",
       "se": 0,
@@ -1211,7 +1223,7 @@
       "priority": 0
     },
     {
-      "id": 101,
+      "id": 102,
       "effectId": 10073,
       "effect": "ef_10073",
       "se": 21001,
@@ -1223,7 +1235,7 @@
       "priority": 0
     },
     {
-      "id": 102,
+      "id": 103,
       "effectId": 10075,
       "effect": "ef_10075",
       "se": 20802,
@@ -1235,7 +1247,7 @@
       "priority": 0
     },
     {
-      "id": 103,
+      "id": 104,
       "effectId": 10076,
       "effect": "ef_10076",
       "se": 20401,
@@ -1247,7 +1259,7 @@
       "priority": 0
     },
     {
-      "id": 104,
+      "id": 105,
       "effectId": 10077,
       "effect": "ef_10077",
       "se": 20302,
@@ -1259,7 +1271,7 @@
       "priority": 0
     },
     {
-      "id": 105,
+      "id": 106,
       "effectId": 10078,
       "effect": "ef_10078",
       "se": 20302,
@@ -1271,7 +1283,7 @@
       "priority": 0
     },
     {
-      "id": 106,
+      "id": 107,
       "effectId": 10079,
       "effect": "ef_10079",
       "se": 20302,
@@ -1283,7 +1295,7 @@
       "priority": 0
     },
     {
-      "id": 107,
+      "id": 108,
       "effectId": 10087,
       "effect": "ef_10087",
       "se": 20301,
@@ -1295,19 +1307,19 @@
       "priority": 0
     },
     {
-      "id": 108,
+      "id": 109,
       "effectId": 10088,
       "effect": "ef_10088",
       "se": 70202,
       "targetBone": 3,
       "attach": 0,
-      "drawSize": 100,
+      "drawSize": 80,
       "preload": 0,
       "damageDelay": 0,
       "priority": 0
     },
     {
-      "id": 109,
+      "id": 110,
       "effectId": 10089,
       "effect": "ef_10089",
       "se": 21203,
@@ -1319,7 +1331,7 @@
       "priority": 0
     },
     {
-      "id": 110,
+      "id": 111,
       "effectId": 10090,
       "effect": "ef_10090",
       "se": 21203,
@@ -1331,7 +1343,7 @@
       "priority": 0
     },
     {
-      "id": 111,
+      "id": 112,
       "effectId": 20001,
       "effect": "ef_20001",
       "se": 0,
@@ -1343,7 +1355,7 @@
       "priority": 0
     },
     {
-      "id": 112,
+      "id": 113,
       "effectId": 20002,
       "effect": "ef_20002",
       "se": 0,
@@ -1355,7 +1367,7 @@
       "priority": 0
     },
     {
-      "id": 113,
+      "id": 114,
       "effectId": 20003,
       "effect": "ef_20003",
       "se": 0,
@@ -1367,7 +1379,7 @@
       "priority": 0
     },
     {
-      "id": 114,
+      "id": 115,
       "effectId": 20004,
       "effect": "ef_20004",
       "se": 0,
@@ -1379,7 +1391,7 @@
       "priority": 0
     },
     {
-      "id": 115,
+      "id": 116,
       "effectId": 20005,
       "effect": "ef_20005",
       "se": 0,
@@ -1391,7 +1403,7 @@
       "priority": 0
     },
     {
-      "id": 116,
+      "id": 117,
       "effectId": 20007,
       "effect": "ef_20007",
       "se": 71301,
@@ -1403,7 +1415,7 @@
       "priority": 0
     },
     {
-      "id": 117,
+      "id": 118,
       "effectId": 20008,
       "effect": "ef_20008",
       "se": 71301,
@@ -1415,7 +1427,7 @@
       "priority": 0
     },
     {
-      "id": 118,
+      "id": 119,
       "effectId": 20009,
       "effect": "ef_20009",
       "se": 0,
@@ -1427,7 +1439,7 @@
       "priority": 0
     },
     {
-      "id": 119,
+      "id": 120,
       "effectId": 20010,
       "effect": "ef_20010",
       "se": 0,
@@ -1439,7 +1451,7 @@
       "priority": 0
     },
     {
-      "id": 120,
+      "id": 121,
       "effectId": 20011,
       "effect": "ef_20011",
       "se": 0,
@@ -1451,7 +1463,7 @@
       "priority": 0
     },
     {
-      "id": 121,
+      "id": 122,
       "effectId": 20012,
       "effect": "ef_20012",
       "se": 0,
@@ -1463,7 +1475,7 @@
       "priority": 0
     },
     {
-      "id": 122,
+      "id": 123,
       "effectId": 20013,
       "effect": "ef_20013",
       "se": 0,
@@ -1475,7 +1487,7 @@
       "priority": 0
     },
     {
-      "id": 123,
+      "id": 124,
       "effectId": 20014,
       "effect": "ef_20014",
       "se": 0,
@@ -1487,7 +1499,7 @@
       "priority": 0
     },
     {
-      "id": 124,
+      "id": 125,
       "effectId": 20015,
       "effect": "ef_20015",
       "se": 0,
@@ -1499,7 +1511,7 @@
       "priority": 0
     },
     {
-      "id": 125,
+      "id": 126,
       "effectId": 20016,
       "effect": "ef_20016",
       "se": 0,
@@ -1511,7 +1523,7 @@
       "priority": 0
     },
     {
-      "id": 126,
+      "id": 127,
       "effectId": 20017,
       "effect": "ef_20017",
       "se": 20303,
@@ -1523,7 +1535,7 @@
       "priority": 0
     },
     {
-      "id": 127,
+      "id": 128,
       "effectId": 20018,
       "effect": "ef_20018",
       "se": 0,
@@ -1535,7 +1547,7 @@
       "priority": 0
     },
     {
-      "id": 128,
+      "id": 129,
       "effectId": 20019,
       "effect": "ef_20019",
       "se": 0,
@@ -1547,7 +1559,7 @@
       "priority": 0
     },
     {
-      "id": 129,
+      "id": 130,
       "effectId": 20020,
       "effect": "ef_20020",
       "se": 20301,
@@ -1559,7 +1571,7 @@
       "priority": 0
     },
     {
-      "id": 130,
+      "id": 131,
       "effectId": 20021,
       "effect": "ef_20021",
       "se": 21101,
@@ -1571,7 +1583,7 @@
       "priority": 0
     },
     {
-      "id": 131,
+      "id": 132,
       "effectId": 20022,
       "effect": "ef_20022",
       "se": 0,
@@ -1583,7 +1595,7 @@
       "priority": 0
     },
     {
-      "id": 132,
+      "id": 133,
       "effectId": 20023,
       "effect": "ef_20023",
       "se": 20701,
@@ -1595,7 +1607,7 @@
       "priority": 0
     },
     {
-      "id": 133,
+      "id": 134,
       "effectId": 20024,
       "effect": "ef_20024",
       "se": 0,
@@ -1607,7 +1619,7 @@
       "priority": 0
     },
     {
-      "id": 134,
+      "id": 135,
       "effectId": 20025,
       "effect": "ef_20025",
       "se": 0,
@@ -1619,7 +1631,7 @@
       "priority": 0
     },
     {
-      "id": 135,
+      "id": 136,
       "effectId": 20026,
       "effect": "ef_20026",
       "se": 20601,
@@ -1631,7 +1643,7 @@
       "priority": 0
     },
     {
-      "id": 136,
+      "id": 137,
       "effectId": 20027,
       "effect": "ef_20027",
       "se": 0,
@@ -1643,7 +1655,7 @@
       "priority": 0
     },
     {
-      "id": 137,
+      "id": 138,
       "effectId": 20028,
       "effect": "ef_20028",
       "se": 20302,
@@ -1655,7 +1667,7 @@
       "priority": 0
     },
     {
-      "id": 138,
+      "id": 139,
       "effectId": 20030,
       "effect": "ef_20030",
       "se": 0,
@@ -1667,7 +1679,7 @@
       "priority": 0
     },
     {
-      "id": 139,
+      "id": 140,
       "effectId": 20031,
       "effect": "ef_20031",
       "se": 0,
@@ -1679,7 +1691,7 @@
       "priority": 0
     },
     {
-      "id": 140,
+      "id": 141,
       "effectId": 20034,
       "effect": "ef_20034",
       "se": 71301,
@@ -1691,7 +1703,7 @@
       "priority": 0
     },
     {
-      "id": 141,
+      "id": 142,
       "effectId": 20035,
       "effect": "ef_20035",
       "se": 20601,
@@ -1703,7 +1715,7 @@
       "priority": 0
     },
     {
-      "id": 142,
+      "id": 143,
       "effectId": 20036,
       "effect": "ef_20036",
       "se": 20701,
@@ -1715,7 +1727,7 @@
       "priority": 0
     },
     {
-      "id": 143,
+      "id": 144,
       "effectId": 20037,
       "effect": "ef_20037",
       "se": 20701,
@@ -1727,7 +1739,7 @@
       "priority": 0
     },
     {
-      "id": 144,
+      "id": 145,
       "effectId": 20038,
       "effect": "ef_20038",
       "se": 10101,
@@ -1739,7 +1751,7 @@
       "priority": 0
     },
     {
-      "id": 145,
+      "id": 146,
       "effectId": 20039,
       "effect": "ef_20039",
       "se": 0,
@@ -1751,7 +1763,7 @@
       "priority": 0
     },
     {
-      "id": 146,
+      "id": 147,
       "effectId": 20040,
       "effect": "ef_20040",
       "se": 0,
@@ -1763,7 +1775,7 @@
       "priority": 0
     },
     {
-      "id": 147,
+      "id": 148,
       "effectId": 20041,
       "effect": "ef_20041",
       "se": 0,
@@ -1775,7 +1787,7 @@
       "priority": 0
     },
     {
-      "id": 148,
+      "id": 149,
       "effectId": 20042,
       "effect": "ef_20042",
       "se": 0,
@@ -1787,7 +1799,7 @@
       "priority": 0
     },
     {
-      "id": 149,
+      "id": 150,
       "effectId": 20043,
       "effect": "ef_20043",
       "se": 0,
@@ -1799,7 +1811,7 @@
       "priority": 0
     },
     {
-      "id": 150,
+      "id": 151,
       "effectId": 20044,
       "effect": "ef_20044",
       "se": 0,
@@ -1811,7 +1823,7 @@
       "priority": 0
     },
     {
-      "id": 151,
+      "id": 152,
       "effectId": 20045,
       "effect": "ef_20045",
       "se": 0,
@@ -1823,7 +1835,7 @@
       "priority": 0
     },
     {
-      "id": 152,
+      "id": 153,
       "effectId": 20046,
       "effect": "ef_20046",
       "se": 0,
@@ -1835,7 +1847,7 @@
       "priority": 0
     },
     {
-      "id": 153,
+      "id": 154,
       "effectId": 20047,
       "effect": "ef_20047",
       "se": 0,
@@ -1847,7 +1859,7 @@
       "priority": 0
     },
     {
-      "id": 154,
+      "id": 155,
       "effectId": 20048,
       "effect": "ef_20048",
       "se": 20603,
@@ -1859,7 +1871,7 @@
       "priority": 0
     },
     {
-      "id": 155,
+      "id": 156,
       "effectId": 20049,
       "effect": "ef_20049",
       "se": 0,
@@ -1871,7 +1883,7 @@
       "priority": 0
     },
     {
-      "id": 156,
+      "id": 157,
       "effectId": 20050,
       "effect": "ef_20050",
       "se": 0,
@@ -1883,7 +1895,7 @@
       "priority": 0
     },
     {
-      "id": 157,
+      "id": 158,
       "effectId": 20051,
       "effect": "ef_20051",
       "se": 0,
@@ -1895,7 +1907,7 @@
       "priority": 0
     },
     {
-      "id": 158,
+      "id": 159,
       "effectId": 30001,
       "effect": "ef_30001",
       "se": 20901,
@@ -1907,7 +1919,7 @@
       "priority": 0
     },
     {
-      "id": 159,
+      "id": 160,
       "effectId": 30002,
       "effect": "ef_30002",
       "se": 20901,
@@ -1919,7 +1931,7 @@
       "priority": 0
     },
     {
-      "id": 160,
+      "id": 161,
       "effectId": 30003,
       "effect": "ef_30003",
       "se": 0,
@@ -1931,7 +1943,7 @@
       "priority": 0
     },
     {
-      "id": 161,
+      "id": 162,
       "effectId": 30004,
       "effect": "ef_30004",
       "se": 0,
@@ -1943,7 +1955,7 @@
       "priority": 0
     },
     {
-      "id": 162,
+      "id": 163,
       "effectId": 30005,
       "effect": "ef_30005",
       "se": 0,
@@ -1955,7 +1967,7 @@
       "priority": 0
     },
     {
-      "id": 163,
+      "id": 164,
       "effectId": 30006,
       "effect": "ef_30006",
       "se": 0,
@@ -1967,7 +1979,7 @@
       "priority": 0
     },
     {
-      "id": 164,
+      "id": 165,
       "effectId": 300062,
       "effect": "ef_30006",
       "se": 71102,
@@ -1979,7 +1991,7 @@
       "priority": 0
     },
     {
-      "id": 165,
+      "id": 166,
       "effectId": 300063,
       "effect": "ef_30006",
       "se": 71102,
@@ -1991,7 +2003,7 @@
       "priority": 0
     },
     {
-      "id": 166,
+      "id": 167,
       "effectId": 90001,
       "effect": "ef_90001",
       "se": 10101,
@@ -2003,7 +2015,7 @@
       "priority": 0
     },
     {
-      "id": 167,
+      "id": 168,
       "effectId": 90001,
       "effect": "ef_90001_C1",
       "se": 0,
@@ -2015,7 +2027,7 @@
       "priority": 0
     },
     {
-      "id": 168,
+      "id": 169,
       "effectId": 90001,
       "effect": "ef_90001_R1",
       "se": 0,
@@ -2027,7 +2039,7 @@
       "priority": 0
     },
     {
-      "id": 169,
+      "id": 170,
       "effectId": 90001,
       "effect": "ef_90001_SR1",
       "se": 0,
@@ -2039,7 +2051,7 @@
       "priority": 0
     },
     {
-      "id": 170,
+      "id": 171,
       "effectId": 90001,
       "effect": "ef_90001_SSR1",
       "se": 0,
@@ -2051,7 +2063,7 @@
       "priority": 0
     },
     {
-      "id": 171,
+      "id": 172,
       "effectId": 90002,
       "effect": "ef_90002",
       "se": 60104,
@@ -2063,7 +2075,7 @@
       "priority": 0
     },
     {
-      "id": 172,
+      "id": 173,
       "effectId": 90010,
       "effect": "ef_90010",
       "se": 0,
@@ -2075,7 +2087,7 @@
       "priority": 0
     },
     {
-      "id": 173,
+      "id": 174,
       "effectId": 90011,
       "effect": "ef_90011",
       "se": 0,
@@ -2087,7 +2099,7 @@
       "priority": 0
     },
     {
-      "id": 174,
+      "id": 175,
       "effectId": 90012,
       "effect": "ef_90012",
       "se": 0,
@@ -2099,7 +2111,7 @@
       "priority": 0
     },
     {
-      "id": 175,
+      "id": 176,
       "effectId": 90013,
       "effect": "ef_90013",
       "se": 20904,
@@ -2111,7 +2123,7 @@
       "priority": 0
     },
     {
-      "id": 176,
+      "id": 177,
       "effectId": 90015,
       "effect": "ef_90015",
       "se": 60104,
@@ -2123,7 +2135,7 @@
       "priority": 0
     },
     {
-      "id": 177,
+      "id": 178,
       "effectId": 20054,
       "effect": "ef_20054",
       "se": 71301,
@@ -2135,7 +2147,7 @@
       "priority": 0
     },
     {
-      "id": 178,
+      "id": 179,
       "effectId": 20055,
       "effect": "ef_20055",
       "se": 71102,
@@ -2147,7 +2159,7 @@
       "priority": 0
     },
     {
-      "id": 179,
+      "id": 180,
       "effectId": 20052,
       "effect": "ef_20052",
       "se": 0,
@@ -2159,7 +2171,7 @@
       "priority": 0
     },
     {
-      "id": 180,
+      "id": 181,
       "effectId": 20053,
       "effect": "ef_20053",
       "se": 0,
@@ -2171,7 +2183,7 @@
       "priority": 0
     },
     {
-      "id": 181,
+      "id": 182,
       "effectId": 10091,
       "effect": "ef_10091",
       "se": 0,
@@ -2183,7 +2195,7 @@
       "priority": 0
     },
     {
-      "id": 182,
+      "id": 183,
       "effectId": 20054,
       "effect": "ef_20030",
       "se": 20301,
@@ -2195,7 +2207,7 @@
       "priority": 0
     },
     {
-      "id": 183,
+      "id": 184,
       "effectId": 20058,
       "effect": "ef_20058",
       "se": 71301,
@@ -2207,7 +2219,7 @@
       "priority": 0
     },
     {
-      "id": 184,
+      "id": 185,
       "effectId": 20059,
       "effect": "ef_20059",
       "se": 0,
@@ -2219,7 +2231,7 @@
       "priority": 0
     },
     {
-      "id": 185,
+      "id": 186,
       "effectId": 10093,
       "effect": "ef_10093",
       "se": 20904,
@@ -2231,7 +2243,7 @@
       "priority": 0
     },
     {
-      "id": 186,
+      "id": 187,
       "effectId": 10080,
       "effect": "ef_10080",
       "se": 0,
@@ -2243,7 +2255,7 @@
       "priority": 0
     },
     {
-      "id": 187,
+      "id": 188,
       "effectId": 30015,
       "effect": "ef_30015",
       "se": 0,
@@ -2255,7 +2267,7 @@
       "priority": 0
     },
     {
-      "id": 188,
+      "id": 189,
       "effectId": 30016,
       "effect": "ef_30016",
       "se": 0,
@@ -2267,7 +2279,7 @@
       "priority": 0
     },
     {
-      "id": 189,
+      "id": 190,
       "effectId": 20060,
       "effect": "ef_20060",
       "se": 0,
@@ -2279,7 +2291,7 @@
       "priority": 0
     },
     {
-      "id": 190,
+      "id": 191,
       "effectId": 20061,
       "effect": "ef_20061",
       "se": 0,
@@ -2291,7 +2303,7 @@
       "priority": 0
     },
     {
-      "id": 191,
+      "id": 192,
       "effectId": 100303,
       "effect": "ef_10030",
       "se": 0,
@@ -2303,7 +2315,7 @@
       "priority": 0
     },
     {
-      "id": 192,
+      "id": 193,
       "effectId": 20063,
       "effect": "ef_20063",
       "se": 0,
@@ -2315,7 +2327,7 @@
       "priority": 0
     },
     {
-      "id": 193,
+      "id": 194,
       "effectId": 20062,
       "effect": "ef_20062",
       "se": 0,
@@ -2327,7 +2339,7 @@
       "priority": 0
     },
     {
-      "id": 194,
+      "id": 195,
       "effectId": 10084,
       "effect": "ef_10084",
       "se": 20301,
@@ -2339,7 +2351,7 @@
       "priority": 0
     },
     {
-      "id": 195,
+      "id": 196,
       "effectId": 20065,
       "effect": "ef_20065",
       "se": 71102,
@@ -2351,7 +2363,7 @@
       "priority": 0
     },
     {
-      "id": 196,
+      "id": 197,
       "effectId": 10081,
       "effect": "ef_10081",
       "se": 20603,
@@ -2363,7 +2375,7 @@
       "priority": 0
     },
     {
-      "id": 197,
+      "id": 198,
       "effectId": 20064,
       "effect": "ef_20064",
       "se": 0,
@@ -2375,7 +2387,7 @@
       "priority": 0
     },
     {
-      "id": 198,
+      "id": 199,
       "effectId": 10083,
       "effect": "ef_10083",
       "se": 20301,
@@ -2387,7 +2399,7 @@
       "priority": 0
     },
     {
-      "id": 199,
+      "id": 200,
       "effectId": 10095,
       "effect": "ef_10095",
       "se": 0,
@@ -2399,7 +2411,7 @@
       "priority": 0
     },
     {
-      "id": 200,
+      "id": 201,
       "effectId": 100951,
       "effect": "ef_10095",
       "se": 20202,
@@ -2411,7 +2423,7 @@
       "priority": 0
     },
     {
-      "id": 201,
+      "id": 202,
       "effectId": 200021,
       "effect": "ef_20002",
       "se": 0,
@@ -2423,7 +2435,7 @@
       "priority": 0
     },
     {
-      "id": 202,
+      "id": 203,
       "effectId": 10096,
       "effect": "ef_10096",
       "se": 0,
@@ -2435,7 +2447,7 @@
       "priority": 0
     },
     {
-      "id": 203,
+      "id": 204,
       "effectId": 100961,
       "effect": "ef_10096",
       "se": 0,
@@ -2447,7 +2459,7 @@
       "priority": 0
     },
     {
-      "id": 204,
+      "id": 205,
       "effectId": 20066,
       "effect": "ef_20066",
       "se": 71301,
@@ -2459,7 +2471,7 @@
       "priority": 0
     },
     {
-      "id": 205,
+      "id": 206,
       "effectId": 100393,
       "effect": "ef_10039",
       "se": 20401,
@@ -2471,7 +2483,7 @@
       "priority": 0
     },
     {
-      "id": 206,
+      "id": 207,
       "effectId": 20067,
       "effect": "ef_20067",
       "se": 71102,
@@ -2483,7 +2495,7 @@
       "priority": 0
     },
     {
-      "id": 207,
+      "id": 208,
       "effectId": 20068,
       "effect": "ef_20068",
       "se": 71102,
@@ -2495,7 +2507,7 @@
       "priority": 0
     },
     {
-      "id": 208,
+      "id": 209,
       "effectId": 20070,
       "effect": "ef_20070",
       "se": 71102,
@@ -2507,7 +2519,7 @@
       "priority": 0
     },
     {
-      "id": 209,
+      "id": 210,
       "effectId": 20071,
       "effect": "ef_20071",
       "se": 0,
@@ -2519,7 +2531,7 @@
       "priority": 0
     },
     {
-      "id": 210,
+      "id": 211,
       "effectId": 20072,
       "effect": "ef_20072",
       "se": 0,
@@ -2531,7 +2543,7 @@
       "priority": 0
     },
     {
-      "id": 211,
+      "id": 212,
       "effectId": 100243,
       "effect": "ef_10024",
       "se": 20701,
@@ -2543,7 +2555,7 @@
       "priority": 0
     },
     {
-      "id": 212,
+      "id": 213,
       "effectId": 10099,
       "effect": "ef_10099",
       "se": 0,
@@ -2555,7 +2567,7 @@
       "priority": 0
     },
     {
-      "id": 213,
+      "id": 214,
       "effectId": 20075,
       "effect": "ef_20075",
       "se": 71302,
@@ -2567,7 +2579,7 @@
       "priority": 0
     },
     {
-      "id": 214,
+      "id": 215,
       "effectId": 20069,
       "effect": "ef_20069",
       "se": 0,
@@ -2579,7 +2591,7 @@
       "priority": 0
     },
     {
-      "id": 215,
+      "id": 216,
       "effectId": 20073,
       "effect": "ef_20073",
       "se": 0,
@@ -2591,7 +2603,7 @@
       "priority": 0
     },
     {
-      "id": 216,
+      "id": 217,
       "effectId": 20074,
       "effect": "ef_20074",
       "se": 71101,
@@ -2603,7 +2615,7 @@
       "priority": 0
     },
     {
-      "id": 217,
+      "id": 218,
       "effectId": 10094,
       "effect": "ef_10094",
       "se": 0,
@@ -2615,7 +2627,7 @@
       "priority": 0
     },
     {
-      "id": 218,
+      "id": 219,
       "effectId": 900021,
       "effect": "ef_90002",
       "se": 60104,
@@ -2627,7 +2639,7 @@
       "priority": 0
     },
     {
-      "id": 219,
+      "id": 220,
       "effectId": 20079,
       "effect": "ef_20079",
       "se": 20402,
@@ -2639,7 +2651,7 @@
       "priority": 0
     },
     {
-      "id": 220,
+      "id": 221,
       "effectId": 10106,
       "effect": "ef_10106",
       "se": 20401,
@@ -2651,7 +2663,7 @@
       "priority": 0
     },
     {
-      "id": 221,
+      "id": 222,
       "effectId": 10102,
       "effect": "ef_10102",
       "se": 0,
@@ -2663,7 +2675,7 @@
       "priority": 0
     },
     {
-      "id": 222,
+      "id": 223,
       "effectId": 10103,
       "effect": "ef_10103",
       "se": 0,
@@ -2675,7 +2687,7 @@
       "priority": 0
     },
     {
-      "id": 223,
+      "id": 224,
       "effectId": 20077,
       "effect": "ef_20077",
       "se": 20201,
@@ -2687,7 +2699,7 @@
       "priority": 0
     },
     {
-      "id": 224,
+      "id": 225,
       "effectId": 20078,
       "effect": "ef_20078",
       "se": 0,
@@ -2699,7 +2711,7 @@
       "priority": 0
     },
     {
-      "id": 225,
+      "id": 226,
       "effectId": 10101,
       "effect": "ef_10101",
       "se": 20201,
@@ -2711,7 +2723,7 @@
       "priority": 0
     },
     {
-      "id": 226,
+      "id": 227,
       "effectId": 20076,
       "effect": "ef_20076",
       "se": 21101,
@@ -2723,7 +2735,7 @@
       "priority": 0
     },
     {
-      "id": 227,
+      "id": 228,
       "effectId": 10109,
       "effect": "ef_10109",
       "se": 20801,
@@ -2735,7 +2747,7 @@
       "priority": 0
     },
     {
-      "id": 228,
+      "id": 229,
       "effectId": 20081,
       "effect": "ef_20081",
       "se": 71102,
@@ -2747,7 +2759,7 @@
       "priority": 0
     },
     {
-      "id": 229,
+      "id": 230,
       "effectId": 20082,
       "effect": "ef_20082",
       "se": 20401,
@@ -2759,7 +2771,7 @@
       "priority": 0
     },
     {
-      "id": 230,
+      "id": 231,
       "effectId": 10115,
       "effect": "ef_10115",
       "se": 10101,
@@ -2771,7 +2783,7 @@
       "priority": 0
     },
     {
-      "id": 231,
+      "id": 232,
       "effectId": 10116,
       "effect": "ef_10116",
       "se": 10301,
@@ -2783,7 +2795,7 @@
       "priority": 0
     },
     {
-      "id": 232,
+      "id": 233,
       "effectId": 10117,
       "effect": "ef_10117",
       "se": 21201,
@@ -2795,7 +2807,7 @@
       "priority": 0
     },
     {
-      "id": 233,
+      "id": 234,
       "effectId": 20083,
       "effect": "ef_20083",
       "se": 0,
@@ -2807,7 +2819,7 @@
       "priority": 0
     },
     {
-      "id": 234,
+      "id": 235,
       "effectId": 10114,
       "effect": "ef_10114",
       "se": 0,
@@ -2819,7 +2831,7 @@
       "priority": 0
     },
     {
-      "id": 235,
+      "id": 236,
       "effectId": 20080,
       "effect": "ef_20080",
       "se": 20101,
@@ -2831,7 +2843,7 @@
       "priority": 0
     },
     {
-      "id": 236,
+      "id": 237,
       "effectId": 10111,
       "effect": "ef_10111",
       "se": 0,
@@ -2843,7 +2855,7 @@
       "priority": 0
     },
     {
-      "id": 237,
+      "id": 238,
       "effectId": 10112,
       "effect": "ef_10112",
       "se": 0,
@@ -2855,7 +2867,7 @@
       "priority": 0
     },
     {
-      "id": 238,
+      "id": 239,
       "effectId": 10113,
       "effect": "ef_10113",
       "se": 0,
@@ -2867,7 +2879,7 @@
       "priority": 0
     },
     {
-      "id": 239,
+      "id": 240,
       "effectId": 20084,
       "effect": "ef_20084",
       "se": 20402,
@@ -2879,7 +2891,7 @@
       "priority": 0
     },
     {
-      "id": 240,
+      "id": 241,
       "effectId": 10118,
       "effect": "ef_10118",
       "se": 10201,
@@ -2891,7 +2903,7 @@
       "priority": 0
     },
     {
-      "id": 241,
+      "id": 242,
       "effectId": 20085,
       "effect": "ef_20085",
       "se": 20303,
@@ -2903,7 +2915,7 @@
       "priority": 0
     },
     {
-      "id": 242,
+      "id": 243,
       "effectId": 20086,
       "effect": "ef_20086",
       "se": 20303,
@@ -2915,7 +2927,7 @@
       "priority": 0
     },
     {
-      "id": 243,
+      "id": 244,
       "effectId": 20087,
       "effect": "ef_20087",
       "se": 0,
@@ -2927,7 +2939,7 @@
       "priority": 0
     },
     {
-      "id": 244,
+      "id": 245,
       "effectId": 20088,
       "effect": "ef_20088",
       "se": 0,
@@ -2939,7 +2951,7 @@
       "priority": 0
     },
     {
-      "id": 245,
+      "id": 246,
       "effectId": 10129,
       "effect": "ef_10129",
       "se": 20202,
@@ -2951,7 +2963,7 @@
       "priority": 0
     },
     {
-      "id": 246,
+      "id": 247,
       "effectId": 10130,
       "effect": "ef_10130",
       "se": 20201,
@@ -2963,7 +2975,7 @@
       "priority": 0
     },
     {
-      "id": 247,
+      "id": 248,
       "effectId": 90016,
       "effect": "ef_90016",
       "se": 20904,
@@ -2975,7 +2987,7 @@
       "priority": 0
     },
     {
-      "id": 248,
+      "id": 249,
       "effectId": 20090,
       "effect": "ef_20090",
       "se": 0,
@@ -2987,7 +2999,7 @@
       "priority": 0
     },
     {
-      "id": 249,
+      "id": 250,
       "effectId": 20089,
       "effect": "ef_20089",
       "se": 0,
@@ -2999,7 +3011,7 @@
       "priority": 0
     },
     {
-      "id": 250,
+      "id": 251,
       "effectId": 10131,
       "effect": "ef_10131",
       "se": 21001,
@@ -3011,7 +3023,7 @@
       "priority": 0
     },
     {
-      "id": 251,
+      "id": 252,
       "effectId": 100251,
       "effect": "ef_10025",
       "se": 20402,
@@ -3023,7 +3035,7 @@
       "priority": 0
     },
     {
-      "id": 252,
+      "id": 253,
       "effectId": 20091,
       "effect": "ef_20091",
       "se": 71101,
@@ -3035,7 +3047,7 @@
       "priority": 0
     },
     {
-      "id": 253,
+      "id": 254,
       "effectId": 10133,
       "effect": "ef_10133",
       "se": 0,
@@ -3047,7 +3059,7 @@
       "priority": 0
     },
     {
-      "id": 254,
+      "id": 255,
       "effectId": 10132,
       "effect": "ef_10132",
       "se": 71102,
@@ -3059,7 +3071,7 @@
       "priority": 0
     },
     {
-      "id": 255,
+      "id": 256,
       "effectId": 20094,
       "effect": "ef_20094",
       "se": 0,
@@ -3071,7 +3083,7 @@
       "priority": 0
     },
     {
-      "id": 256,
+      "id": 257,
       "effectId": 10134,
       "effect": "ef_10134",
       "se": 21203,
@@ -3083,7 +3095,7 @@
       "priority": 0
     },
     {
-      "id": 257,
+      "id": 258,
       "effectId": 20095,
       "effect": "ef_20095",
       "se": 0,
@@ -3095,7 +3107,7 @@
       "priority": 0
     },
     {
-      "id": 258,
+      "id": 259,
       "effectId": 20096,
       "effect": "ef_20096",
       "se": 0,
@@ -3107,7 +3119,7 @@
       "priority": 0
     },
     {
-      "id": 259,
+      "id": 260,
       "effectId": 20097,
       "effect": "ef_20097",
       "se": 0,
@@ -3119,7 +3131,7 @@
       "priority": 0
     },
     {
-      "id": 260,
+      "id": 261,
       "effectId": 20098,
       "effect": "ef_20098",
       "se": 21101,
@@ -3131,7 +3143,7 @@
       "priority": 0
     },
     {
-      "id": 261,
+      "id": 262,
       "effectId": 10135,
       "effect": "ef_10135",
       "se": 0,
@@ -3143,7 +3155,7 @@
       "priority": 0
     },
     {
-      "id": 262,
+      "id": 263,
       "effectId": 20093,
       "effect": "ef_20093",
       "se": 10101,
@@ -3155,7 +3167,7 @@
       "priority": 0
     },
     {
-      "id": 263,
+      "id": 264,
       "effectId": 20099,
       "effect": "ef_20099",
       "se": 10101,
@@ -3167,7 +3179,7 @@
       "priority": 0
     },
     {
-      "id": 264,
+      "id": 265,
       "effectId": 10136,
       "effect": "ef_10136",
       "se": 0,
@@ -3179,7 +3191,7 @@
       "priority": 0
     },
     {
-      "id": 265,
+      "id": 266,
       "effectId": 10137,
       "effect": "ef_10137",
       "se": 0,
@@ -3191,7 +3203,7 @@
       "priority": 0
     },
     {
-      "id": 266,
+      "id": 267,
       "effectId": 10138,
       "effect": "ef_10138",
       "se": 0,
@@ -3203,7 +3215,7 @@
       "priority": 0
     },
     {
-      "id": 267,
+      "id": 268,
       "effectId": 20100,
       "effect": "ef_20100",
       "se": 71301,
@@ -3215,7 +3227,7 @@
       "priority": 0
     },
     {
-      "id": 268,
+      "id": 269,
       "effectId": 10139,
       "effect": "ef_10139",
       "se": 10101,
@@ -3227,7 +3239,7 @@
       "priority": 0
     },
     {
-      "id": 269,
+      "id": 270,
       "effectId": 20101,
       "effect": "ef_20101",
       "se": 71304,
@@ -3239,7 +3251,7 @@
       "priority": 0
     },
     {
-      "id": 270,
+      "id": 271,
       "effectId": 10140,
       "effect": "ef_10140",
       "se": 20801,
@@ -3251,7 +3263,7 @@
       "priority": 0
     },
     {
-      "id": 271,
+      "id": 272,
       "effectId": 20092,
       "effect": "ef_20092",
       "se": 20601,
@@ -3263,7 +3275,7 @@
       "priority": 0
     },
     {
-      "id": 272,
+      "id": 273,
       "effectId": 20105,
       "effect": "ef_20105",
       "se": 71304,
@@ -3275,7 +3287,7 @@
       "priority": 0
     },
     {
-      "id": 273,
+      "id": 274,
       "effectId": 20103,
       "effect": "ef_20103",
       "se": 71304,
@@ -3287,7 +3299,7 @@
       "priority": 0
     },
     {
-      "id": 274,
+      "id": 275,
       "effectId": 20104,
       "effect": "ef_20104",
       "se": 20801,
@@ -3299,7 +3311,7 @@
       "priority": 0
     },
     {
-      "id": 275,
+      "id": 276,
       "effectId": 10142,
       "effect": "ef_10142",
       "se": 20803,
@@ -3311,7 +3323,7 @@
       "priority": 0
     },
     {
-      "id": 276,
+      "id": 277,
       "effectId": 10143,
       "effect": "ef_10143",
       "se": 20801,
@@ -3323,7 +3335,7 @@
       "priority": 0
     },
     {
-      "id": 277,
+      "id": 278,
       "effectId": 10141,
       "effect": "ef_10141",
       "se": 0,
@@ -3335,7 +3347,7 @@
       "priority": 0
     },
     {
-      "id": 278,
+      "id": 279,
       "effectId": 20102,
       "effect": "ef_20102",
       "se": 20101,
@@ -3347,7 +3359,7 @@
       "priority": 0
     },
     {
-      "id": 279,
+      "id": 280,
       "effectId": 10147,
       "effect": "ef_10147",
       "se": 20301,
@@ -3359,7 +3371,7 @@
       "priority": 0
     },
     {
-      "id": 280,
+      "id": 281,
       "effectId": 20110,
       "effect": "ef_20110",
       "se": 0,
@@ -3371,7 +3383,7 @@
       "priority": 0
     },
     {
-      "id": 281,
+      "id": 282,
       "effectId": 1003600,
       "effect": "ef_10036",
       "se": 21203,
@@ -3383,7 +3395,7 @@
       "priority": 0
     },
     {
-      "id": 282,
+      "id": 283,
       "effectId": 20106,
       "effect": "ef_20106",
       "se": 71301,
@@ -3395,7 +3407,7 @@
       "priority": 0
     },
     {
-      "id": 283,
+      "id": 284,
       "effectId": 20107,
       "effect": "ef_20107",
       "se": 71301,
@@ -3407,7 +3419,7 @@
       "priority": 0
     },
     {
-      "id": 284,
+      "id": 285,
       "effectId": 20108,
       "effect": "ef_20108",
       "se": 71301,
@@ -3419,7 +3431,7 @@
       "priority": 0
     },
     {
-      "id": 285,
+      "id": 286,
       "effectId": 10144,
       "effect": "ef_10144",
       "se": 10201,
@@ -3431,7 +3443,7 @@
       "priority": 0
     },
     {
-      "id": 286,
+      "id": 287,
       "effectId": 20109,
       "effect": "ef_20109",
       "se": 71301,
@@ -3443,7 +3455,7 @@
       "priority": 0
     },
     {
-      "id": 287,
+      "id": 288,
       "effectId": 10145,
       "effect": "ef_10145",
       "se": 20104,
@@ -3455,7 +3467,7 @@
       "priority": 0
     },
     {
-      "id": 288,
+      "id": 289,
       "effectId": 20111,
       "effect": "ef_20111",
       "se": 0,
@@ -3467,7 +3479,7 @@
       "priority": 0
     },
     {
-      "id": 289,
+      "id": 290,
       "effectId": 10146,
       "effect": "ef_10146",
       "se": 0,
@@ -3479,7 +3491,7 @@
       "priority": 0
     },
     {
-      "id": 290,
+      "id": 291,
       "effectId": 20113,
       "effect": "ef_20113",
       "se": 71101,
@@ -3491,7 +3503,7 @@
       "priority": 0
     },
     {
-      "id": 291,
+      "id": 292,
       "effectId": 10151,
       "effect": "ef_10151",
       "se": 10301,
@@ -3503,7 +3515,7 @@
       "priority": 0
     },
     {
-      "id": 292,
+      "id": 293,
       "effectId": 10152,
       "effect": "ef_10152",
       "se": 21201,
@@ -3515,7 +3527,7 @@
       "priority": 0
     },
     {
-      "id": 293,
+      "id": 294,
       "effectId": 20112,
       "effect": "ef_20112",
       "se": 0,
@@ -3527,7 +3539,7 @@
       "priority": 0
     },
     {
-      "id": 294,
+      "id": 295,
       "effectId": 20115,
       "effect": "ef_20115",
       "se": 0,
@@ -3539,7 +3551,7 @@
       "priority": 0
     },
     {
-      "id": 295,
+      "id": 296,
       "effectId": 10154,
       "effect": "ef_10154",
       "se": 20701,
@@ -3551,7 +3563,7 @@
       "priority": 0
     },
     {
-      "id": 296,
+      "id": 297,
       "effectId": 20116,
       "effect": "ef_20116",
       "se": 0,
@@ -3563,7 +3575,7 @@
       "priority": 0
     },
     {
-      "id": 297,
+      "id": 298,
       "effectId": 10155,
       "effect": "ef_10155",
       "se": 20701,
@@ -3575,7 +3587,7 @@
       "priority": 0
     },
     {
-      "id": 298,
+      "id": 299,
       "effectId": 20117,
       "effect": "ef_20117",
       "se": 20401,
@@ -3587,7 +3599,7 @@
       "priority": 0
     },
     {
-      "id": 299,
+      "id": 300,
       "effectId": 10150,
       "effect": "ef_10150",
       "se": 0,
@@ -3599,7 +3611,7 @@
       "priority": 0
     },
     {
-      "id": 300,
+      "id": 301,
       "effectId": 101500,
       "effect": "ef_10150",
       "se": 0,
@@ -3611,7 +3623,7 @@
       "priority": 0
     },
     {
-      "id": 301,
+      "id": 302,
       "effectId": 10158,
       "effect": "ef_10158",
       "se": 20802,
@@ -3623,7 +3635,7 @@
       "priority": 0
     },
     {
-      "id": 302,
+      "id": 303,
       "effectId": 20119,
       "effect": "ef_20119",
       "se": 71102,
@@ -3635,7 +3647,7 @@
       "priority": 0
     },
     {
-      "id": 303,
+      "id": 304,
       "effectId": 10159,
       "effect": "ef_10159",
       "se": 20602,
@@ -3647,7 +3659,7 @@
       "priority": 0
     },
     {
-      "id": 304,
+      "id": 305,
       "effectId": 101590,
       "effect": "ef_10159",
       "se": 20602,
@@ -3659,7 +3671,7 @@
       "priority": 0
     },
     {
-      "id": 305,
+      "id": 306,
       "effectId": 10156,
       "effect": "ef_10156",
       "se": 21002,
@@ -3671,7 +3683,7 @@
       "priority": 0
     },
     {
-      "id": 306,
+      "id": 307,
       "effectId": 10157,
       "effect": "ef_10157",
       "se": 21001,
@@ -3683,7 +3695,7 @@
       "priority": 0
     },
     {
-      "id": 307,
+      "id": 308,
       "effectId": 20114,
       "effect": "ef_20114",
       "se": 71301,
@@ -3695,7 +3707,7 @@
       "priority": 0
     },
     {
-      "id": 308,
+      "id": 309,
       "effectId": 20121,
       "effect": "ef_20121",
       "se": 71301,
@@ -3707,7 +3719,7 @@
       "priority": 0
     },
     {
-      "id": 309,
+      "id": 310,
       "effectId": 10160,
       "effect": "ef_10160",
       "se": 20301,
@@ -3719,7 +3731,7 @@
       "priority": 0
     },
     {
-      "id": 310,
+      "id": 311,
       "effectId": 20122,
       "effect": "ef_20122",
       "se": 71102,
@@ -3731,7 +3743,7 @@
       "priority": 0
     },
     {
-      "id": 311,
+      "id": 312,
       "effectId": 20120,
       "effect": "ef_20120",
       "se": 0,
@@ -3743,7 +3755,7 @@
       "priority": 0
     },
     {
-      "id": 312,
+      "id": 313,
       "effectId": 10161,
       "effect": "ef_10161",
       "se": 20301,
@@ -3755,7 +3767,7 @@
       "priority": 0
     },
     {
-      "id": 313,
+      "id": 314,
       "effectId": 101471,
       "effect": "ef_10147",
       "se": 0,
@@ -3767,7 +3779,7 @@
       "priority": 0
     },
     {
-      "id": 314,
+      "id": 315,
       "effectId": 20123,
       "effect": "ef_20123",
       "se": 71102,
@@ -3779,7 +3791,7 @@
       "priority": 0
     },
     {
-      "id": 315,
+      "id": 316,
       "effectId": 20124,
       "effect": "ef_20124",
       "se": 0,
@@ -3791,7 +3803,7 @@
       "priority": 0
     },
     {
-      "id": 316,
+      "id": 317,
       "effectId": 20125,
       "effect": "ef_20125",
       "se": 0,
@@ -3803,7 +3815,7 @@
       "priority": 0
     },
     {
-      "id": 317,
+      "id": 318,
       "effectId": 10162,
       "effect": "ef_10162",
       "se": 0,
@@ -3815,7 +3827,7 @@
       "priority": 0
     },
     {
-      "id": 318,
+      "id": 319,
       "effectId": 10163,
       "effect": "ef_10163",
       "se": 0,
@@ -3827,7 +3839,7 @@
       "priority": 0
     },
     {
-      "id": 319,
+      "id": 320,
       "effectId": 20127,
       "effect": "ef_20127",
       "se": 0,
@@ -3839,7 +3851,7 @@
       "priority": 0
     },
     {
-      "id": 320,
+      "id": 321,
       "effectId": 10164,
       "effect": "ef_10164",
       "se": 20801,
@@ -3851,7 +3863,7 @@
       "priority": 0
     },
     {
-      "id": 321,
+      "id": 322,
       "effectId": 20128,
       "effect": "ef_20128",
       "se": 0,
@@ -3863,7 +3875,7 @@
       "priority": 0
     },
     {
-      "id": 322,
+      "id": 323,
       "effectId": 10166,
       "effect": "ef_10166",
       "se": 0,
@@ -3875,7 +3887,7 @@
       "priority": 0
     },
     {
-      "id": 323,
+      "id": 324,
       "effectId": 20129,
       "effect": "ef_20129",
       "se": 0,
@@ -3887,7 +3899,7 @@
       "priority": 0
     },
     {
-      "id": 324,
+      "id": 325,
       "effectId": 10167,
       "effect": "ef_10167",
       "se": 21001,
@@ -3899,7 +3911,7 @@
       "priority": 0
     },
     {
-      "id": 325,
+      "id": 326,
       "effectId": 20130,
       "effect": "ef_20130",
       "se": 71301,
@@ -3911,7 +3923,7 @@
       "priority": 0
     },
     {
-      "id": 326,
+      "id": 327,
       "effectId": 10169,
       "effect": "ef_10169",
       "se": 21203,
@@ -3923,7 +3935,7 @@
       "priority": 0
     },
     {
-      "id": 327,
+      "id": 328,
       "effectId": 20032,
       "effect": "ef_20032",
       "se": 20601,
@@ -3935,7 +3947,7 @@
       "priority": 0
     },
     {
-      "id": 328,
+      "id": 329,
       "effectId": 20033,
       "effect": "ef_20033",
       "se": 20602,
@@ -3947,7 +3959,7 @@
       "priority": 0
     },
     {
-      "id": 329,
+      "id": 330,
       "effectId": 10168,
       "effect": "ef_10168",
       "se": 0,
@@ -3959,7 +3971,7 @@
       "priority": 0
     },
     {
-      "id": 330,
+      "id": 331,
       "effectId": 1005601,
       "effect": "ef_10056",
       "se": 20302,
@@ -3971,7 +3983,7 @@
       "priority": 0
     },
     {
-      "id": 331,
+      "id": 332,
       "effectId": 10170,
       "effect": "ef_10170",
       "se": 21001,
@@ -3983,7 +3995,7 @@
       "priority": 0
     },
     {
-      "id": 332,
+      "id": 333,
       "effectId": 20132,
       "effect": "ef_20132",
       "se": 0,
@@ -3995,7 +4007,7 @@
       "priority": 0
     },
     {
-      "id": 333,
+      "id": 334,
       "effectId": 20131,
       "effect": "ef_20134",
       "se": 0,
@@ -4007,7 +4019,7 @@
       "priority": 0
     },
     {
-      "id": 334,
+      "id": 335,
       "effectId": 20134,
       "effect": "ef_20134",
       "se": 71301,
@@ -4019,7 +4031,7 @@
       "priority": 0
     },
     {
-      "id": 335,
+      "id": 336,
       "effectId": 10181,
       "effect": "ef_10181",
       "se": 20904,
@@ -4031,7 +4043,7 @@
       "priority": 0
     },
     {
-      "id": 336,
+      "id": 337,
       "effectId": 10182,
       "effect": "ef_10182",
       "se": 20201,
@@ -4043,7 +4055,7 @@
       "priority": 0
     },
     {
-      "id": 337,
+      "id": 338,
       "effectId": 10183,
       "effect": "ef_10183",
       "se": 20701,
@@ -4055,7 +4067,7 @@
       "priority": 0
     },
     {
-      "id": 338,
+      "id": 339,
       "effectId": 10180,
       "effect": "ef_10180",
       "se": 20901,
@@ -4067,7 +4079,7 @@
       "priority": 0
     },
     {
-      "id": 339,
+      "id": 340,
       "effectId": 10184,
       "effect": "ef_10184",
       "se": 0,
@@ -4079,7 +4091,7 @@
       "priority": 0
     },
     {
-      "id": 340,
+      "id": 341,
       "effectId": 10171,
       "effect": "ef_10171",
       "se": 0,
@@ -4091,7 +4103,7 @@
       "priority": 0
     },
     {
-      "id": 341,
+      "id": 342,
       "effectId": 10172,
       "effect": "ef_10172",
       "se": 0,
@@ -4103,7 +4115,7 @@
       "priority": 0
     },
     {
-      "id": 342,
+      "id": 343,
       "effectId": 10173,
       "effect": "ef_10173",
       "se": 0,
@@ -4115,7 +4127,7 @@
       "priority": 0
     },
     {
-      "id": 343,
+      "id": 344,
       "effectId": 10174,
       "effect": "ef_10174",
       "se": 0,
@@ -4127,7 +4139,7 @@
       "priority": 0
     },
     {
-      "id": 344,
+      "id": 345,
       "effectId": 10175,
       "effect": "ef_10175",
       "se": 0,
@@ -4139,7 +4151,7 @@
       "priority": 0
     },
     {
-      "id": 345,
+      "id": 346,
       "effectId": 10176,
       "effect": "ef_10176",
       "se": 0,
@@ -4151,7 +4163,7 @@
       "priority": 0
     },
     {
-      "id": 346,
+      "id": 347,
       "effectId": 10177,
       "effect": "ef_10177",
       "se": 0,
@@ -4163,7 +4175,7 @@
       "priority": 0
     },
     {
-      "id": 347,
+      "id": 348,
       "effectId": 10178,
       "effect": "ef_10178",
       "se": 0,
@@ -4175,7 +4187,7 @@
       "priority": 0
     },
     {
-      "id": 348,
+      "id": 349,
       "effectId": 10179,
       "effect": "ef_10179",
       "se": 0,
@@ -4187,7 +4199,7 @@
       "priority": 0
     },
     {
-      "id": 349,
+      "id": 350,
       "effectId": 20135,
       "effect": "ef_20135",
       "se": 0,
@@ -4199,7 +4211,7 @@
       "priority": 0
     },
     {
-      "id": 350,
+      "id": 351,
       "effectId": 20136,
       "effect": "ef_20136",
       "se": 21001,
@@ -4211,7 +4223,7 @@
       "priority": 0
     },
     {
-      "id": 351,
+      "id": 352,
       "effectId": 20139,
       "effect": "ef_20139",
       "se": 20201,
@@ -4223,7 +4235,7 @@
       "priority": 0
     },
     {
-      "id": 352,
+      "id": 353,
       "effectId": 10171,
       "effect": "ef_10171",
       "se": 0,
@@ -4235,7 +4247,7 @@
       "priority": 0
     },
     {
-      "id": 353,
+      "id": 354,
       "effectId": 10172,
       "effect": "ef_10172",
       "se": 0,
@@ -4247,7 +4259,7 @@
       "priority": 0
     },
     {
-      "id": 354,
+      "id": 355,
       "effectId": 10173,
       "effect": "ef_10173",
       "se": 0,
@@ -4259,7 +4271,7 @@
       "priority": 0
     },
     {
-      "id": 355,
+      "id": 356,
       "effectId": 10174,
       "effect": "ef_10174",
       "se": 0,
@@ -4271,7 +4283,7 @@
       "priority": 0
     },
     {
-      "id": 356,
+      "id": 357,
       "effectId": 10175,
       "effect": "ef_10175",
       "se": 0,
@@ -4283,7 +4295,7 @@
       "priority": 0
     },
     {
-      "id": 357,
+      "id": 358,
       "effectId": 10176,
       "effect": "ef_10176",
       "se": 0,
@@ -4295,7 +4307,7 @@
       "priority": 0
     },
     {
-      "id": 358,
+      "id": 359,
       "effectId": 10177,
       "effect": "ef_10177",
       "se": 0,
@@ -4307,7 +4319,7 @@
       "priority": 0
     },
     {
-      "id": 359,
+      "id": 360,
       "effectId": 10178,
       "effect": "ef_10178",
       "se": 0,
@@ -4319,7 +4331,7 @@
       "priority": 0
     },
     {
-      "id": 360,
+      "id": 361,
       "effectId": 10179,
       "effect": "ef_10179",
       "se": 0,
@@ -4331,7 +4343,7 @@
       "priority": 0
     },
     {
-      "id": 361,
+      "id": 362,
       "effectId": 20138,
       "effect": "ef_20138",
       "se": 0,
@@ -4343,7 +4355,7 @@
       "priority": 0
     },
     {
-      "id": 362,
+      "id": 363,
       "effectId": 10185,
       "effect": "ef_10185",
       "se": 20701,
@@ -4355,7 +4367,7 @@
       "priority": 0
     },
     {
-      "id": 363,
+      "id": 364,
       "effectId": 101850,
       "effect": "ef_10185",
       "se": 20701,
@@ -4367,7 +4379,7 @@
       "priority": 0
     },
     {
-      "id": 364,
+      "id": 365,
       "effectId": 10186,
       "effect": "ef_10186",
       "se": 20201,
@@ -4379,7 +4391,7 @@
       "priority": 0
     },
     {
-      "id": 365,
+      "id": 366,
       "effectId": 10187,
       "effect": "ef_10187",
       "se": 20201,
@@ -4391,7 +4403,7 @@
       "priority": 0
     },
     {
-      "id": 366,
+      "id": 367,
       "effectId": 20140,
       "effect": "ef_20140",
       "se": 71302,
@@ -4403,7 +4415,7 @@
       "priority": 0
     },
     {
-      "id": 367,
+      "id": 368,
       "effectId": 1000502,
       "effect": "ef_10050",
       "se": 0,
@@ -4415,7 +4427,7 @@
       "priority": 0
     },
     {
-      "id": 368,
+      "id": 369,
       "effectId": 10188,
       "effect": "ef_10188",
       "se": 21203,
@@ -4427,7 +4439,7 @@
       "priority": 0
     },
     {
-      "id": 369,
+      "id": 370,
       "effectId": 20143,
       "effect": "ef_20143",
       "se": 71301,
@@ -4439,7 +4451,7 @@
       "priority": 0
     },
     {
-      "id": 370,
+      "id": 371,
       "effectId": 20137,
       "effect": "ef_20137",
       "se": 20303,
@@ -4451,7 +4463,7 @@
       "priority": 0
     },
     {
-      "id": 371,
+      "id": 372,
       "effectId": 10189,
       "effect": "ef_10189",
       "se": 20904,
@@ -4463,7 +4475,7 @@
       "priority": 0
     },
     {
-      "id": 372,
+      "id": 373,
       "effectId": 20141,
       "effect": "ef_20141",
       "se": 0,
@@ -4475,7 +4487,7 @@
       "priority": 0
     },
     {
-      "id": 373,
+      "id": 374,
       "effectId": 10190,
       "effect": "ef_10190",
       "se": 20501,
@@ -4487,7 +4499,7 @@
       "priority": 0
     },
     {
-      "id": 374,
+      "id": 375,
       "effectId": 20142,
       "effect": "ef_20142",
       "se": 0,
@@ -4499,7 +4511,7 @@
       "priority": 0
     },
     {
-      "id": 375,
+      "id": 376,
       "effectId": 10191,
       "effect": "ef_10191",
       "se": 10101,
@@ -4511,7 +4523,7 @@
       "priority": 0
     },
     {
-      "id": 376,
+      "id": 377,
       "effectId": 10192,
       "effect": "ef_10192",
       "se": 10201,
@@ -4523,7 +4535,7 @@
       "priority": 0
     },
     {
-      "id": 377,
+      "id": 378,
       "effectId": 1003100,
       "effect": "ef_10031",
       "se": 20402,
@@ -4535,7 +4547,7 @@
       "priority": 0
     },
     {
-      "id": 378,
+      "id": 379,
       "effectId": 10193,
       "effect": "ef_10193",
       "se": 0,
@@ -4547,7 +4559,7 @@
       "priority": 0
     },
     {
-      "id": 379,
+      "id": 380,
       "effectId": 20144,
       "effect": "ef_20144",
       "se": 21001,
@@ -4559,7 +4571,7 @@
       "priority": 0
     },
     {
-      "id": 380,
+      "id": 381,
       "effectId": 20145,
       "effect": "ef_20145",
       "se": 0,
@@ -4571,7 +4583,7 @@
       "priority": 0
     },
     {
-      "id": 381,
+      "id": 382,
       "effectId": 10197,
       "effect": "ef_10197",
       "se": 20901,
@@ -4583,7 +4595,7 @@
       "priority": 2
     },
     {
-      "id": 382,
+      "id": 383,
       "effectId": 10194,
       "effect": "ef_10194",
       "se": 10101,
@@ -4595,7 +4607,7 @@
       "priority": 0
     },
     {
-      "id": 383,
+      "id": 384,
       "effectId": 10195,
       "effect": "ef_10195",
       "se": 20303,
@@ -4607,7 +4619,7 @@
       "priority": 0
     },
     {
-      "id": 384,
+      "id": 385,
       "effectId": 10196,
       "effect": "ef_10196",
       "se": 0,
@@ -4619,7 +4631,7 @@
       "priority": 0
     },
     {
-      "id": 385,
+      "id": 386,
       "effectId": 20146,
       "effect": "ef_20146",
       "se": 0,
@@ -4631,7 +4643,7 @@
       "priority": 0
     },
     {
-      "id": 386,
+      "id": 387,
       "effectId": 10204,
       "effect": "ef_10204",
       "se": 10101,
@@ -4655,7 +4667,7 @@
       "priority": 0
     },
     {
-      "id": 388,
+      "id": 389,
       "effectId": 1007101,
       "effect": "ef_10071",
       "se": 20403,
@@ -4667,7 +4679,7 @@
       "priority": 0
     },
     {
-      "id": 389,
+      "id": 390,
       "effectId": 20148,
       "effect": "ef_20148",
       "se": 10101,
@@ -4679,7 +4691,7 @@
       "priority": 0
     },
     {
-      "id": 390,
+      "id": 391,
       "effectId": 10198,
       "effect": "ef_10198",
       "se": 21001,
@@ -4691,7 +4703,7 @@
       "priority": 0
     },
     {
-      "id": 391,
+      "id": 392,
       "effectId": 10205,
       "effect": "ef_10205",
       "se": 20301,
@@ -4703,7 +4715,7 @@
       "priority": 0
     },
     {
-      "id": 392,
+      "id": 393,
       "effectId": 10206,
       "effect": "ef_10206",
       "se": 20901,
@@ -4715,7 +4727,7 @@
       "priority": 0
     },
     {
-      "id": 393,
+      "id": 394,
       "effectId": 101011,
       "effect": "ef_20050",
       "se": 20302,
@@ -4727,7 +4739,7 @@
       "priority": 0
     },
     {
-      "id": 394,
+      "id": 395,
       "effectId": 101012,
       "effect": "ef_10101",
       "se": 20302,
@@ -4739,7 +4751,7 @@
       "priority": 0
     },
     {
-      "id": 395,
+      "id": 396,
       "effectId": 90017,
       "effect": "ef_90017",
       "se": 0,
@@ -4751,7 +4763,7 @@
       "priority": 0
     },
     {
-      "id": 396,
+      "id": 397,
       "effectId": 100564,
       "effect": "ef_20050",
       "se": 20302,
@@ -4763,7 +4775,7 @@
       "priority": 0
     },
     {
-      "id": 397,
+      "id": 398,
       "effectId": 100565,
       "effect": "ef_10056",
       "se": 20302,
@@ -4775,7 +4787,7 @@
       "priority": 0
     },
     {
-      "id": 398,
+      "id": 399,
       "effectId": 20149,
       "effect": "ef_20149",
       "se": 0,
@@ -4787,7 +4799,7 @@
       "priority": 0
     },
     {
-      "id": 399,
+      "id": 400,
       "effectId": 10209,
       "effect": "ef_10209",
       "se": 0,
@@ -4799,7 +4811,7 @@
       "priority": 0
     },
     {
-      "id": 400,
+      "id": 401,
       "effectId": 10208,
       "effect": "ef_10208",
       "se": 20901,
@@ -4811,7 +4823,7 @@
       "priority": 0
     },
     {
-      "id": 401,
+      "id": 402,
       "effectId": 10210,
       "effect": "ef_10210",
       "se": 20302,
@@ -4823,7 +4835,7 @@
       "priority": 0
     },
     {
-      "id": 402,
+      "id": 403,
       "effectId": 20154,
       "effect": "ef_20154",
       "se": 0,
@@ -4835,7 +4847,7 @@
       "priority": 0
     },
     {
-      "id": 403,
+      "id": 404,
       "effectId": 20153,
       "effect": "ef_20153",
       "se": 0,
@@ -4847,7 +4859,7 @@
       "priority": 0
     },
     {
-      "id": 404,
+      "id": 405,
       "effectId": 10211,
       "effect": "ef_10211",
       "se": 10101,
@@ -4859,7 +4871,7 @@
       "priority": 0
     },
     {
-      "id": 405,
+      "id": 406,
       "effectId": 10212,
       "effect": "ef_10212",
       "se": 10101,
@@ -4871,7 +4883,7 @@
       "priority": 0
     },
     {
-      "id": 406,
+      "id": 407,
       "effectId": 20156,
       "effect": "ef_20156",
       "se": 10101,
@@ -4883,7 +4895,7 @@
       "priority": 0
     },
     {
-      "id": 407,
+      "id": 408,
       "effectId": 10214,
       "effect": "ef_10214",
       "se": 10301,
@@ -4895,7 +4907,7 @@
       "priority": 0
     },
     {
-      "id": 408,
+      "id": 409,
       "effectId": 10215,
       "effect": "ef_10215",
       "se": 10101,
@@ -4907,7 +4919,7 @@
       "priority": 0
     },
     {
-      "id": 409,
+      "id": 410,
       "effectId": 10216,
       "effect": "ef_10216",
       "se": 10101,
@@ -4919,7 +4931,7 @@
       "priority": 0
     },
     {
-      "id": 410,
+      "id": 411,
       "effectId": 10217,
       "effect": "ef_10217",
       "se": 10301,
@@ -4931,7 +4943,7 @@
       "priority": 0
     },
     {
-      "id": 411,
+      "id": 412,
       "effectId": 10218,
       "effect": "ef_10218",
       "se": 20801,
@@ -4943,7 +4955,7 @@
       "priority": 0
     },
     {
-      "id": 412,
+      "id": 413,
       "effectId": 10219,
       "effect": "ef_10219",
       "se": 21001,
@@ -4955,7 +4967,7 @@
       "priority": 0
     },
     {
-      "id": 413,
+      "id": 414,
       "effectId": 20155,
       "effect": "ef_20155",
       "se": 21001,
@@ -4967,7 +4979,7 @@
       "priority": 0
     },
     {
-      "id": 414,
+      "id": 415,
       "effectId": 20157,
       "effect": "ef_20157",
       "se": 71303,
@@ -4979,7 +4991,7 @@
       "priority": 0
     },
     {
-      "id": 415,
+      "id": 416,
       "effectId": 20158,
       "effect": "ef_20158",
       "se": 71301,
@@ -4991,7 +5003,7 @@
       "priority": 0
     },
     {
-      "id": 416,
+      "id": 417,
       "effectId": 20159,
       "effect": "ef_20159",
       "se": 10101,
@@ -5003,7 +5015,7 @@
       "priority": 0
     },
     {
-      "id": 417,
+      "id": 418,
       "effectId": 20160,
       "effect": "ef_20160",
       "se": 21001,
@@ -5015,7 +5027,7 @@
       "priority": 0
     },
     {
-      "id": 418,
+      "id": 419,
       "effectId": 30017,
       "effect": "ef_30017",
       "se": 20902,
@@ -5027,7 +5039,7 @@
       "priority": 0
     },
     {
-      "id": 419,
+      "id": 420,
       "effectId": 20161,
       "effect": "ef_20161",
       "se": 0,
@@ -5039,7 +5051,7 @@
       "priority": 0
     },
     {
-      "id": 420,
+      "id": 421,
       "effectId": 10223,
       "effect": "ef_10223",
       "se": 20502,
@@ -5051,7 +5063,7 @@
       "priority": 2
     },
     {
-      "id": 421,
+      "id": 422,
       "effectId": 10228,
       "effect": "ef_10228",
       "se": 20801,
@@ -5063,7 +5075,7 @@
       "priority": 0
     },
     {
-      "id": 422,
+      "id": 423,
       "effectId": 20162,
       "effect": "ef_20162",
       "se": 10101,
@@ -5075,7 +5087,7 @@
       "priority": 0
     },
     {
-      "id": 423,
+      "id": 424,
       "effectId": 10227,
       "effect": "ef_10227",
       "se": 0,
@@ -5087,7 +5099,7 @@
       "priority": 2
     },
     {
-      "id": 424,
+      "id": 425,
       "effectId": 10230,
       "effect": "ef_10024",
       "se": 20701,
@@ -5099,7 +5111,7 @@
       "priority": 0
     },
     {
-      "id": 425,
+      "id": 426,
       "effectId": 10213,
       "effect": "ef_10213",
       "se": 21001,
@@ -5111,7 +5123,7 @@
       "priority": 0
     },
     {
-      "id": 426,
+      "id": 427,
       "effectId": 1007102,
       "effect": "ef_10071",
       "se": 20403,
@@ -5123,7 +5135,7 @@
       "priority": 0
     },
     {
-      "id": 427,
+      "id": 428,
       "effectId": 10229,
       "effect": "ef_10229",
       "se": 20401,
@@ -5135,7 +5147,7 @@
       "priority": 2
     },
     {
-      "id": 428,
+      "id": 429,
       "effectId": 20163,
       "effect": "ef_20163",
       "se": 0,
@@ -5147,7 +5159,7 @@
       "priority": 0
     },
     {
-      "id": 429,
+      "id": 430,
       "effectId": 1007103,
       "effect": "ef_10071",
       "se": 20403,
@@ -5159,7 +5171,7 @@
       "priority": 2
     },
     {
-      "id": 430,
+      "id": 431,
       "effectId": 10235,
       "effect": "ef_10235",
       "se": 20603,
@@ -5171,7 +5183,7 @@
       "priority": 0
     },
     {
-      "id": 431,
+      "id": 432,
       "effectId": 100390,
       "effect": "ef_10039",
       "se": 20401,
@@ -5183,7 +5195,7 @@
       "priority": 0
     },
     {
-      "id": 432,
+      "id": 433,
       "effectId": 100340,
       "effect": "ef_10034",
       "se": 20601,
@@ -5195,7 +5207,7 @@
       "priority": 1
     },
     {
-      "id": 433,
+      "id": 434,
       "effectId": 10236,
       "effect": "ef_10236",
       "se": 20801,
@@ -5207,7 +5219,7 @@
       "priority": 0
     },
     {
-      "id": 434,
+      "id": 435,
       "effectId": 10237,
       "effect": "ef_10237",
       "se": 21002,
@@ -5219,7 +5231,7 @@
       "priority": 1
     },
     {
-      "id": 435,
+      "id": 436,
       "effectId": 20164,
       "effect": "ef_20164",
       "se": 0,
@@ -5231,7 +5243,7 @@
       "priority": 0
     },
     {
-      "id": 436,
+      "id": 437,
       "effectId": 10231,
       "effect": "ef_10231",
       "se": 21001,
@@ -5243,7 +5255,7 @@
       "priority": 0
     },
     {
-      "id": 437,
+      "id": 438,
       "effectId": 10234,
       "effect": "ef_10234",
       "se": 0,
@@ -5255,7 +5267,7 @@
       "priority": 0
     },
     {
-      "id": 438,
+      "id": 439,
       "effectId": 20165,
       "effect": "ef_20165",
       "se": 0,
@@ -5267,7 +5279,7 @@
       "priority": 0
     },
     {
-      "id": 439,
+      "id": 440,
       "effectId": 10232,
       "effect": "ef_10232",
       "se": 20501,
@@ -5279,7 +5291,7 @@
       "priority": 2
     },
     {
-      "id": 440,
+      "id": 441,
       "effectId": 10233,
       "effect": "ef_10233",
       "se": 0,
@@ -5291,7 +5303,7 @@
       "priority": 0
     },
     {
-      "id": 441,
+      "id": 442,
       "effectId": 10220,
       "effect": "ef_10220",
       "se": 0,
@@ -5303,7 +5315,7 @@
       "priority": 0
     },
     {
-      "id": 442,
+      "id": 443,
       "effectId": 10221,
       "effect": "ef_10221",
       "se": 0,
@@ -5315,7 +5327,7 @@
       "priority": 0
     },
     {
-      "id": 443,
+      "id": 444,
       "effectId": 10222,
       "effect": "ef_10222",
       "se": 0,
@@ -5327,7 +5339,7 @@
       "priority": 0
     },
     {
-      "id": 444,
+      "id": 445,
       "effectId": 10182,
       "effect": "ef_10182",
       "se": 20201,
@@ -5339,7 +5351,7 @@
       "priority": 0
     },
     {
-      "id": 445,
+      "id": 446,
       "effectId": 10183,
       "effect": "ef_10183",
       "se": 20701,
@@ -5351,7 +5363,7 @@
       "priority": 0
     },
     {
-      "id": 446,
+      "id": 447,
       "effectId": 10240,
       "effect": "ef_10240",
       "se": 0,
@@ -5363,7 +5375,7 @@
       "priority": 2
     },
     {
-      "id": 447,
+      "id": 448,
       "effectId": 10241,
       "effect": "ef_10241",
       "se": 10101,
@@ -5375,7 +5387,7 @@
       "priority": 0
     },
     {
-      "id": 448,
+      "id": 449,
       "effectId": 10226,
       "effect": "ef_10226",
       "se": 50102,
@@ -5387,7 +5399,7 @@
       "priority": 1
     },
     {
-      "id": 449,
+      "id": 450,
       "effectId": 10225,
       "effect": "ef_10225",
       "se": 10201,
@@ -5399,7 +5411,7 @@
       "priority": 0
     },
     {
-      "id": 450,
+      "id": 451,
       "effectId": 10224,
       "effect": "ef_10224",
       "se": 20201,
@@ -5411,7 +5423,7 @@
       "priority": 0
     },
     {
-      "id": 451,
+      "id": 452,
       "effectId": 10242,
       "effect": "ef_10242",
       "se": 0,
@@ -5423,7 +5435,7 @@
       "priority": 2
     },
     {
-      "id": 452,
+      "id": 453,
       "effectId": 10239,
       "effect": "ef_10239",
       "se": 0,
@@ -5435,7 +5447,7 @@
       "priority": 0
     },
     {
-      "id": 453,
+      "id": 454,
       "effectId": 102391,
       "effect": "ef_10239",
       "se": 0,
@@ -5447,7 +5459,7 @@
       "priority": 0
     },
     {
-      "id": 454,
+      "id": 455,
       "effectId": 20170,
       "effect": "ef_20170",
       "se": 0,
@@ -5459,7 +5471,7 @@
       "priority": 0
     },
     {
-      "id": 455,
+      "id": 456,
       "effectId": 20171,
       "effect": "ef_20171",
       "se": 0,
@@ -5471,7 +5483,7 @@
       "priority": 0
     },
     {
-      "id": 456,
+      "id": 457,
       "effectId": 20172,
       "effect": "ef_20172",
       "se": 21101,
@@ -5483,7 +5495,7 @@
       "priority": 0
     },
     {
-      "id": 457,
+      "id": 458,
       "effectId": 101470,
       "effect": "ef_10147",
       "se": 20301,
@@ -5495,7 +5507,7 @@
       "priority": 0
     },
     {
-      "id": 458,
+      "id": 459,
       "effectId": 10049,
       "effect": "ef_10049",
       "se": 0,
@@ -5507,7 +5519,7 @@
       "priority": 0
     },
     {
-      "id": 459,
+      "id": 460,
       "effectId": 102240,
       "effect": "ef_10224",
       "se": 20904,
@@ -5519,7 +5531,7 @@
       "priority": 0
     },
     {
-      "id": 460,
+      "id": 461,
       "effectId": 10243,
       "effect": "ef_10243",
       "se": 20702,
@@ -5531,7 +5543,7 @@
       "priority": 0
     },
     {
-      "id": 461,
+      "id": 462,
       "effectId": 101472,
       "effect": "ef_10147",
       "se": 20301,
@@ -5543,7 +5555,7 @@
       "priority": 1
     },
     {
-      "id": 462,
+      "id": 463,
       "effectId": 10244,
       "effect": "ef_10244",
       "se": 20801,
@@ -5555,7 +5567,7 @@
       "priority": 0
     },
     {
-      "id": 463,
+      "id": 464,
       "effectId": 10245,
       "effect": "ef_10022",
       "se": 20802,
@@ -5567,7 +5579,7 @@
       "priority": 0
     },
     {
-      "id": 464,
+      "id": 465,
       "effectId": 10246,
       "effect": "ef_10075",
       "se": 10301,
@@ -5579,7 +5591,7 @@
       "priority": 0
     },
     {
-      "id": 465,
+      "id": 466,
       "effectId": 20173,
       "effect": "ef_20173",
       "se": 0,
@@ -5591,7 +5603,7 @@
       "priority": 0
     },
     {
-      "id": 466,
+      "id": 467,
       "effectId": 20168,
       "effect": "ef_20168",
       "se": 0,
@@ -5603,7 +5615,7 @@
       "priority": 0
     },
     {
-      "id": 467,
+      "id": 468,
       "effectId": 10238,
       "effect": "ef_10238",
       "se": 20401,
@@ -5615,7 +5627,7 @@
       "priority": 0
     },
     {
-      "id": 468,
+      "id": 469,
       "effectId": 102381,
       "effect": "ef_10238",
       "se": 20401,
@@ -5627,7 +5639,7 @@
       "priority": 0
     },
     {
-      "id": 469,
+      "id": 470,
       "effectId": 20174,
       "effect": "ef_20174",
       "se": 0,
@@ -5639,7 +5651,7 @@
       "priority": 0
     },
     {
-      "id": 470,
+      "id": 471,
       "effectId": 20175,
       "effect": "ef_20175",
       "se": 0,
@@ -5651,7 +5663,7 @@
       "priority": 0
     },
     {
-      "id": 471,
+      "id": 472,
       "effectId": 1024500,
       "effect": "ef_10245",
       "se": 20701,
@@ -5663,7 +5675,7 @@
       "priority": 1
     },
     {
-      "id": 472,
+      "id": 473,
       "effectId": 1024600,
       "effect": "ef_10246",
       "se": 20904,
@@ -5675,7 +5687,19 @@
       "priority": 0
     },
     {
-      "id": 473,
+      "id": 474,
+      "effectId": 1024601,
+      "effect": "ef_10246",
+      "se": 20904,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 500,
+      "preload": 0,
+      "damageDelay": 15,
+      "priority": 0
+    },
+    {
+      "id": 475,
       "effectId": 100791,
       "effect": "ef_10079",
       "se": 20302,
@@ -5687,7 +5711,7 @@
       "priority": 0
     },
     {
-      "id": 474,
+      "id": 476,
       "effectId": 10248,
       "effect": "ef_10248",
       "se": 20701,
@@ -5699,7 +5723,7 @@
       "priority": 0
     },
     {
-      "id": 475,
+      "id": 477,
       "effectId": 20178,
       "effect": "ef_20178",
       "se": 0,
@@ -5711,7 +5735,7 @@
       "priority": 0
     },
     {
-      "id": 476,
+      "id": 478,
       "effectId": 20179,
       "effect": "ef_20179",
       "se": 20201,
@@ -5723,7 +5747,7 @@
       "priority": 0
     },
     {
-      "id": 477,
+      "id": 479,
       "effectId": 20177,
       "effect": "ef_20177",
       "se": 71102,
@@ -5735,7 +5759,7 @@
       "priority": 0
     },
     {
-      "id": 478,
+      "id": 480,
       "effectId": 1014700,
       "effect": "ef_10147",
       "se": 20301,
@@ -5747,7 +5771,7 @@
       "priority": 0
     },
     {
-      "id": 479,
+      "id": 481,
       "effectId": 10251,
       "effect": "ef_10251",
       "se": 21001,
@@ -5759,7 +5783,7 @@
       "priority": 2
     },
     {
-      "id": 480,
+      "id": 482,
       "effectId": 102510,
       "effect": "ef_10251",
       "se": 21001,
@@ -5771,7 +5795,7 @@
       "priority": 2
     },
     {
-      "id": 481,
+      "id": 483,
       "effectId": 10252,
       "effect": "ef_10252",
       "se": 0,
@@ -5783,7 +5807,7 @@
       "priority": 0
     },
     {
-      "id": 482,
+      "id": 484,
       "effectId": 20176,
       "effect": "ef_20176",
       "se": 0,
@@ -5795,7 +5819,7 @@
       "priority": 0
     },
     {
-      "id": 483,
+      "id": 485,
       "effectId": 10247,
       "effect": "ef_10247",
       "se": 20302,
@@ -5807,7 +5831,7 @@
       "priority": 0
     },
     {
-      "id": 484,
+      "id": 486,
       "effectId": 20056,
       "effect": "ef_20056",
       "se": 10101,
@@ -5819,7 +5843,7 @@
       "priority": 0
     },
     {
-      "id": 485,
+      "id": 487,
       "effectId": 20181,
       "effect": "ef_20181",
       "se": 0,
@@ -5831,7 +5855,7 @@
       "priority": 0
     },
     {
-      "id": 486,
+      "id": 488,
       "effectId": 10253,
       "effect": "ef_10253",
       "se": 21001,
@@ -5843,7 +5867,7 @@
       "priority": 0
     },
     {
-      "id": 487,
+      "id": 489,
       "effectId": 20182,
       "effect": "ef_20182",
       "se": 0,
@@ -5855,7 +5879,7 @@
       "priority": 0
     },
     {
-      "id": 488,
+      "id": 490,
       "effectId": 10254,
       "effect": "ef_10254",
       "se": 10201,
@@ -5867,7 +5891,7 @@
       "priority": 0
     },
     {
-      "id": 489,
+      "id": 491,
       "effectId": 20183,
       "effect": "ef_20183",
       "se": 0,
@@ -5879,7 +5903,7 @@
       "priority": 0
     },
     {
-      "id": 490,
+      "id": 492,
       "effectId": 20184,
       "effect": "ef_20184",
       "se": 0,
@@ -5891,7 +5915,7 @@
       "priority": 0
     },
     {
-      "id": 491,
+      "id": 493,
       "effectId": 10255,
       "effect": "ef_10255",
       "se": 10101,
@@ -5903,7 +5927,7 @@
       "priority": 0
     },
     {
-      "id": 492,
+      "id": 494,
       "effectId": 10256,
       "effect": "ef_10256",
       "se": 10301,
@@ -5915,7 +5939,7 @@
       "priority": 0
     },
     {
-      "id": 493,
+      "id": 495,
       "effectId": 10257,
       "effect": "ef_10257",
       "se": 20904,
@@ -5927,7 +5951,7 @@
       "priority": 0
     },
     {
-      "id": 494,
+      "id": 496,
       "effectId": 10258,
       "effect": "ef_10258",
       "se": 20904,
@@ -5939,7 +5963,7 @@
       "priority": 0
     },
     {
-      "id": 495,
+      "id": 497,
       "effectId": 10259,
       "effect": "ef_10259",
       "se": 10101,
@@ -5951,7 +5975,7 @@
       "priority": 0
     },
     {
-      "id": 496,
+      "id": 498,
       "effectId": 10262,
       "effect": "ef_10262",
       "se": 0,
@@ -5963,7 +5987,7 @@
       "priority": 0
     },
     {
-      "id": 497,
+      "id": 499,
       "effectId": 10263,
       "effect": "ef_10263",
       "se": 0,
@@ -5975,7 +5999,7 @@
       "priority": 2
     },
     {
-      "id": 498,
+      "id": 500,
       "effectId": 10264,
       "effect": "ef_10264",
       "se": 20401,
@@ -5987,7 +6011,7 @@
       "priority": 0
     },
     {
-      "id": 499,
+      "id": 501,
       "effectId": 20186,
       "effect": "ef_20186",
       "se": 20803,
@@ -5999,7 +6023,7 @@
       "priority": 0
     },
     {
-      "id": 500,
+      "id": 502,
       "effectId": 10265,
       "effect": "ef_10265",
       "se": 20801,
@@ -6011,7 +6035,7 @@
       "priority": 0
     },
     {
-      "id": 501,
+      "id": 503,
       "effectId": 20187,
       "effect": "ef_20187",
       "se": 71101,
@@ -6023,7 +6047,7 @@
       "priority": 0
     },
     {
-      "id": 502,
+      "id": 504,
       "effectId": 10249,
       "effect": "ef_10249",
       "se": 20401,
@@ -6035,7 +6059,7 @@
       "priority": 0
     },
     {
-      "id": 503,
+      "id": 505,
       "effectId": 20180,
       "effect": "ef_20180",
       "se": 20401,
@@ -6047,7 +6071,7 @@
       "priority": 0
     },
     {
-      "id": 504,
+      "id": 506,
       "effectId": 102490,
       "effect": "ef_10249",
       "se": 20401,
@@ -6059,7 +6083,7 @@
       "priority": 0
     },
     {
-      "id": 505,
+      "id": 507,
       "effectId": 201800,
       "effect": "ef_20180",
       "se": 20401,
@@ -6071,7 +6095,7 @@
       "priority": 0
     },
     {
-      "id": 506,
+      "id": 508,
       "effectId": 10261,
       "effect": "ef_10261",
       "se": 20601,
@@ -6083,7 +6107,7 @@
       "priority": 0
     },
     {
-      "id": 507,
+      "id": 509,
       "effectId": 20185,
       "effect": "ef_20185",
       "se": 0,
@@ -6095,7 +6119,7 @@
       "priority": 0
     },
     {
-      "id": 508,
+      "id": 510,
       "effectId": 10266,
       "effect": "ef_10266",
       "se": 20602,
@@ -6107,7 +6131,7 @@
       "priority": 0
     },
     {
-      "id": 509,
+      "id": 511,
       "effectId": 1026301,
       "effect": "ef_10263",
       "se": 20403,
@@ -6119,13 +6143,757 @@
       "priority": 1
     },
     {
-      "id": 510,
+      "id": 512,
       "effectId": 300031,
       "effect": "ef_30003",
       "se": 0,
       "targetBone": 2,
       "attach": 1,
       "drawSize": 250,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 513,
+      "effectId": 10260,
+      "effect": "ef_10260",
+      "se": 20601,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 514,
+      "effectId": 20188,
+      "effect": "ef_20188",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 515,
+      "effectId": 20190,
+      "effect": "ef_20190",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 150,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 516,
+      "effectId": 20191,
+      "effect": "ef_20191",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 517,
+      "effectId": 10269,
+      "effect": "ef_10269",
+      "se": 0,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 200,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 518,
+      "effectId": 20189,
+      "effect": "ef_20189",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 519,
+      "effectId": 10267,
+      "effect": "ef_10267",
+      "se": 10301,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 65,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 1
+    },
+    {
+      "id": 520,
+      "effectId": 10268,
+      "effect": "ef_10268",
+      "se": 0,
+      "targetBone": 2,
+      "attach": 0,
+      "drawSize": 30,
+      "preload": 0,
+      "damageDelay": 25,
+      "priority": 1
+    },
+    {
+      "id": 521,
+      "effectId": 101061,
+      "effect": "ef_10106",
+      "se": 20401,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 600,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 522,
+      "effectId": 100341,
+      "effect": "ef_10034",
+      "se": 20601,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 400,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 1
+    },
+    {
+      "id": 523,
+      "effectId": 100250,
+      "effect": "ef_10025",
+      "se": 20402,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 60,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 524,
+      "effectId": 10108,
+      "effect": "ef_10108",
+      "se": 20702,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 60,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 525,
+      "effectId": 102430,
+      "effect": "ef_10243",
+      "se": 20702,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 526,
+      "effectId": 102440,
+      "effect": "ef_10244",
+      "se": 0,
+      "targetBone": 2,
+      "attach": 0,
+      "drawSize": 50,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 527,
+      "effectId": 10274,
+      "effect": "ef_10274",
+      "se": 20702,
+      "targetBone": 2,
+      "attach": 0,
+      "drawSize": 50,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 2
+    },
+    {
+      "id": 528,
+      "effectId": 10275,
+      "effect": "ef_10275",
+      "se": 0,
+      "targetBone": 2,
+      "attach": 0,
+      "drawSize": 50,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 529,
+      "effectId": 20194,
+      "effect": "ef_20194",
+      "se": 71301,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 530,
+      "effectId": 201940,
+      "effect": "ef_20194",
+      "se": 71301,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 50,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 531,
+      "effectId": 10271,
+      "effect": "ef_10271",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 0,
+      "drawSize": 30,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 532,
+      "effectId": 10270,
+      "effect": "ef_10270",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 0,
+      "drawSize": 40,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 533,
+      "effectId": 10276,
+      "effect": "ef_10276",
+      "se": 20802,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 50,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 534,
+      "effectId": 20197,
+      "effect": "ef_20197",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 535,
+      "effectId": 20196,
+      "effect": "ef_20196",
+      "se": 71301,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 536,
+      "effectId": 20198,
+      "effect": "ef_20198",
+      "se": 21102,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 537,
+      "effectId": 20192,
+      "effect": "ef_20192",
+      "se": 0,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 538,
+      "effectId": 10272,
+      "effect": "ef_10272",
+      "se": 20302,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 200,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 539,
+      "effectId": 100710,
+      "effect": "ef_10071",
+      "se": 20401,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 20,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 2
+    },
+    {
+      "id": 540,
+      "effectId": 10273,
+      "effect": "ef_10273",
+      "se": 20901,
+      "targetBone": 3,
+      "attach": 0,
+      "drawSize": 120,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 541,
+      "effectId": 20193,
+      "effect": "ef_20193",
+      "se": 0,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 542,
+      "effectId": 100326,
+      "effect": "ef_10032",
+      "se": 20302,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 500,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 2
+    },
+    {
+      "id": 543,
+      "effectId": 20199,
+      "effect": "ef_20199",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 544,
+      "effectId": 20200,
+      "effect": "ef_20200",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 545,
+      "effectId": 10278,
+      "effect": "ef_10278",
+      "se": 21203,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 60,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 2
+    },
+    {
+      "id": 546,
+      "effectId": 10277,
+      "effect": "ef_10277",
+      "se": 0,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 2
+    },
+    {
+      "id": 547,
+      "effectId": 300160,
+      "effect": "ef_30016",
+      "se": 0,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 130,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 2
+    },
+    {
+      "id": 548,
+      "effectId": 300032,
+      "effect": "ef_30003",
+      "se": 0,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 200,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 549,
+      "effectId": 300010,
+      "effect": "ef_30001",
+      "se": 0,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 130,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 1
+    },
+    {
+      "id": 550,
+      "effectId": 20201,
+      "effect": "ef_20201",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 551,
+      "effectId": 20126,
+      "effect": "ef_20126",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 552,
+      "effectId": 20203,
+      "effect": "ef_20203",
+      "se": 71301,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 553,
+      "effectId": 10280,
+      "effect": "ef_10280",
+      "se": 0,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 350,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 2
+    },
+    {
+      "id": 554,
+      "effectId": 30018,
+      "effect": "ef_30018",
+      "se": 0,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 555,
+      "effectId": 10279,
+      "effect": "ef_10279",
+      "se": 0,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 15,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 2
+    },
+    {
+      "id": 556,
+      "effectId": 1000801,
+      "effect": "ef_10008",
+      "se": 0,
+      "targetBone": 0,
+      "attach": 0,
+      "drawSize": 200,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 557,
+      "effectId": 2000901,
+      "effect": "ef_20009",
+      "se": 0,
+      "targetBone": 0,
+      "attach": 0,
+      "drawSize": 200,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 558,
+      "effectId": 20205,
+      "effect": "ef_20205",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 559,
+      "effectId": 10281,
+      "effect": "ef_10281",
+      "se": 21001,
+      "targetBone": 0,
+      "attach": 0,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 560,
+      "effectId": 100566,
+      "effect": "ef_10056",
+      "se": 20302,
+      "targetBone": 4,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 561,
+      "effectId": 20207,
+      "effect": "ef_20207",
+      "se": 20303,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 562,
+      "effectId": 10282,
+      "effect": "ef_10282",
+      "se": 0,
+      "targetBone": 2,
+      "attach": 0,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 563,
+      "effectId": 20208,
+      "effect": "ef_20208",
+      "se": 21102,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 564,
+      "effectId": 20206,
+      "effect": "ef_20206",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 565,
+      "effectId": 20204,
+      "effect": "ef_20204",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 566,
+      "effectId": 20211,
+      "effect": "ef_20211",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 50,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 567,
+      "effectId": 20212,
+      "effect": "ef_20212",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 568,
+      "effectId": 10283,
+      "effect": "ef_10283",
+      "se": 20301,
+      "targetBone": 3,
+      "attach": 0,
+      "drawSize": 50,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 569,
+      "effectId": 10285,
+      "effect": "ef_10285",
+      "se": 20302,
+      "targetBone": 3,
+      "attach": 0,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 570,
+      "effectId": 10286,
+      "effect": "ef_10286",
+      "se": 20302,
+      "targetBone": 3,
+      "attach": 0,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 571,
+      "effectId": 20213,
+      "effect": "ef_20213",
+      "se": 20303,
+      "targetBone": 2,
+      "attach": 1,
+      "drawSize": 50,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 572,
+      "effectId": 20210,
+      "effect": "ef_20210",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 573,
+      "effectId": 102850,
+      "effect": "ef_10285",
+      "se": 20302,
+      "targetBone": 3,
+      "attach": 0,
+      "drawSize": 30,
+      "preload": 0,
+      "damageDelay": 0,
+      "priority": 0
+    },
+    {
+      "id": 574,
+      "effectId": 20214,
+      "effect": "ef_20214",
+      "se": 0,
+      "targetBone": 3,
+      "attach": 1,
+      "drawSize": 100,
       "preload": 0,
       "damageDelay": 0,
       "priority": 0

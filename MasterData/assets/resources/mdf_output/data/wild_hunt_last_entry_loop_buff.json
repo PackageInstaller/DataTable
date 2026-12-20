@@ -177,6 +177,62 @@
         "buffType": 16,
         "buffParam": 25
       }
+    },
+    {
+      "id": 13,
+      "secret_category_id": 100,
+      "value1": 100,
+      "condition1": 3,
+      "logicalOperator": 0,
+      "value2": 0,
+      "condition2": 0,
+      "text": "敵のHP・攻撃力・物理魔法防御力が増加！",
+      "buffParam": {
+        "buffType": 1,
+        "buffParam": 100
+      }
+    },
+    {
+      "id": 14,
+      "secret_category_id": 100,
+      "value1": 100,
+      "condition1": 3,
+      "logicalOperator": 0,
+      "value2": 0,
+      "condition2": 0,
+      "text": "",
+      "buffParam": {
+        "buffType": 6,
+        "buffParam": 20
+      }
+    },
+    {
+      "id": 15,
+      "secret_category_id": 100,
+      "value1": 100,
+      "condition1": 3,
+      "logicalOperator": 0,
+      "value2": 0,
+      "condition2": 0,
+      "text": "",
+      "buffParam": {
+        "buffType": 11,
+        "buffParam": 20
+      }
+    },
+    {
+      "id": 16,
+      "secret_category_id": 100,
+      "value1": 100,
+      "condition1": 3,
+      "logicalOperator": 0,
+      "value2": 0,
+      "condition2": 0,
+      "text": "",
+      "buffParam": {
+        "buffType": 16,
+        "buffParam": 20
+      }
     }
   ]
 }

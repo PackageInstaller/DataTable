@@ -944,6 +944,171 @@
           "m_count": 1
         }
       ]
+    },
+    {
+      "stage_id": 10017,
+      "name": "ゲシュペンス島巡り（簡単）",
+      "text": "すごろく場 (簡単)説明",
+      "detail_text": "最短マス数：30\r\n開始時の所持サイコロ数：10\r\nイカサマアイテム：各3個ずつ",
+      "my_page_btn": 1,
+      "need_stage_id": 0,
+      "box_message": "ゲシュペンス島巡り（簡単）の報酬",
+      "recommend_level1": 15,
+      "recommend_level2": 30,
+      "recommend_level3": 50,
+      "consumption_category": "event",
+      "consumption_name": "pt_sugoroku260727",
+      "consumption_num": 1,
+      "start_dice_count": 10,
+      "shortest_cell_num": 31,
+      "map_id": 10032,
+      "bonus_map_id": 10033,
+      "bonus_dice_add": 6,
+      "start_date": "1025/07/27 12:00:00",
+      "end_date": "2026/08/10 10:29:59",
+      "close_date": "2026/08/17 10:29:59",
+      "init_items": [
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_1",
+          "m_count": 3
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_2",
+          "m_count": 3
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_3",
+          "m_count": 3
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_4",
+          "m_count": 3
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_5",
+          "m_count": 3
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_6",
+          "m_count": 3
+        }
+      ]
+    },
+    {
+      "stage_id": 10018,
+      "name": "ゲシュペンス島巡り（普通）",
+      "text": "すごろく場 (普通)説明",
+      "detail_text": "最短マス数：42\r\n開始時の所持サイコロ数：12\r\nイカサマアイテム：各2個ずつ",
+      "my_page_btn": 1,
+      "need_stage_id": 0,
+      "box_message": "ゲシュペンス島巡り（普通）の報酬",
+      "recommend_level1": 15,
+      "recommend_level2": 30,
+      "recommend_level3": 50,
+      "consumption_category": "event",
+      "consumption_name": "pt_sugoroku260727",
+      "consumption_num": 1,
+      "start_dice_count": 12,
+      "shortest_cell_num": 43,
+      "map_id": 10034,
+      "bonus_map_id": 10035,
+      "bonus_dice_add": 5,
+      "start_date": "1025/07/27 12:00:00",
+      "end_date": "2026/08/10 10:29:59",
+      "close_date": "2026/08/17 10:29:59",
+      "init_items": [
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_1",
+          "m_count": 2
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_2",
+          "m_count": 2
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_3",
+          "m_count": 2
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_4",
+          "m_count": 2
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_5",
+          "m_count": 2
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_6",
+          "m_count": 2
+        }
+      ]
+    },
+    {
+      "stage_id": 10019,
+      "name": "ゲシュペンス島巡り（難しい）",
+      "text": "すごろく場 (難しい)説明",
+      "detail_text": "最短マス数：50\r\n開始時の所持サイコロ数：15\r\nイカサマアイテム：各1個ずつ\r\n<font=\"FOT-NewRodinProN-EB SDF\" material=\"FOT-NewRodinProN-EB SDF_01\"><color=#88ffff>ボス撃破でサブスキルを獲得！（初回限定）</color></font>",
+      "my_page_btn": 1,
+      "need_stage_id": 0,
+      "box_message": "ゲシュペンス島巡り（難しい）の報酬",
+      "recommend_level1": 15,
+      "recommend_level2": 30,
+      "recommend_level3": 50,
+      "consumption_category": "event",
+      "consumption_name": "pt_sugoroku260727",
+      "consumption_num": 1,
+      "start_dice_count": 15,
+      "shortest_cell_num": 50,
+      "map_id": 10036,
+      "bonus_map_id": 10037,
+      "bonus_dice_add": 4,
+      "start_date": "1025/07/27 12:00:00",
+      "end_date": "2026/08/10 10:29:59",
+      "close_date": "2026/08/17 10:29:59",
+      "init_items": [
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_1",
+          "m_count": 1
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_2",
+          "m_count": 1
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_3",
+          "m_count": 1
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_4",
+          "m_count": 1
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_5",
+          "m_count": 1
+        },
+        {
+          "m_walletCategory": "sugoroku",
+          "m_walletName": "fix_dice_6",
+          "m_count": 1
+        }
+      ]
     }
   ]
 }

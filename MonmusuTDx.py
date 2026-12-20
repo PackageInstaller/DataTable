@@ -21,7 +21,7 @@ from rich.progress import (
     TimeElapsedColumn,
 )
 
-MAX_THREADS = 32
+MAX_THREADS = 128
 ASSETS_ROOT = "Assets"
 TABLES_ROOT = "MasterData"
 ADVSCENE_ROOT = "AdvScene"

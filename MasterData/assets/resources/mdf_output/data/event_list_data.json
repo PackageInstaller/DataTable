@@ -615,7 +615,7 @@
         200000
       ],
       "need_chapter": 1,
-      "shop_id": 0,
+      "shop_id": 2099,
       "open_time": "",
       "close_time": "",
       "event_dataTable_id": 0,
@@ -1103,10 +1103,10 @@
       "need_chapter": 1,
       "shop_id": 0,
       "open_time": "1024/06/10 12:00:00",
-      "close_time": "2026/03/16 11:59:59",
+      "close_time": "2026/09/28 11:59:59",
       "event_dataTable_id": 0,
       "layout": 0,
-      "gacha_id": "pt_event.box.Box20260302"
+      "gacha_id": "pt_event.box.Box20260914"
     },
     {
       "id": 62,
@@ -1139,7 +1139,7 @@
       "need_chapter": 7,
       "shop_id": 0,
       "open_time": "1024/07/01 12:00:00",
-      "close_time": "2024/07/16 11:59:59",
+      "close_time": "2026/12/03 11:59:59",
       "event_dataTable_id": 0,
       "layout": 0,
       "gacha_id": ""
@@ -1337,7 +1337,7 @@
       "need_chapter": 7,
       "shop_id": 0,
       "open_time": "1024/07/01 12:00:00",
-      "close_time": "2024/12/16 11:59:59",
+      "close_time": "2026/12/03 11:59:59",
       "event_dataTable_id": 0,
       "layout": 0,
       "gacha_id": ""
@@ -2152,6 +2152,516 @@
       "open_time": "1026/05/01 12:00:00",
       "close_time": "2026/05/11 11:59:59",
       "event_dataTable_id": 100015,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 120,
+      "tag": "yamamba_event",
+      "event_type": 2,
+      "name": "つかもうぜ！童子の金珠",
+      "resource_id": "Event_000099",
+      "chapter": 100121,
+      "contain_chapters": [
+        100121,
+        100123,
+        100124,
+        100125
+      ],
+      "need_chapter": 1,
+      "shop_id": 2072,
+      "open_time": "1026/04/13 12:00:00",
+      "close_time": "2026/06/01 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 1,
+      "gacha_id": ""
+    },
+    {
+      "id": 121,
+      "tag": "himitu_test5",
+      "event_type": 9,
+      "name": "モンスター娘のひみつ（妖怪）",
+      "resource_id": "Event_secret5",
+      "chapter": 300004,
+      "contain_chapters": [
+        300004
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "",
+      "close_time": "",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 122,
+      "tag": "tyobuku_kinki_event",
+      "event_type": 8,
+      "name": "邪妖調伏戦金鬼",
+      "resource_id": "Event_000100",
+      "chapter": 100122,
+      "contain_chapters": [
+        100122
+      ],
+      "need_chapter": 7,
+      "shop_id": 0,
+      "open_time": "1024/07/01 12:00:00",
+      "close_time": "2026/06/01 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 123,
+      "tag": "wildhuntking_dragon",
+      "event_type": 10,
+      "name": "ワイルドハント王決定戦（ドラゴン）",
+      "resource_id": "Event_wildhunt1",
+      "chapter": 400000,
+      "contain_chapters": [
+        400000
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "",
+      "close_time": "",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 124,
+      "tag": "JB_vojanoi_event",
+      "event_type": 2,
+      "name": "しとしとウェディング",
+      "resource_id": "Event_000101",
+      "chapter": 100126,
+      "contain_chapters": [
+        100126
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "1024/07/01 12:00:00",
+      "close_time": "2026/06/15 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 125,
+      "tag": "himitu_test6",
+      "event_type": 9,
+      "name": "モンスター娘のひみつ（水魔）",
+      "resource_id": "Event_secret6",
+      "chapter": 300005,
+      "contain_chapters": [
+        300005
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "",
+      "close_time": "",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 126,
+      "tag": "26summer_anse_event",
+      "event_type": 2,
+      "name": "スイムスーツ・サバイバーズ",
+      "resource_id": "Event_000102",
+      "chapter": 100127,
+      "contain_chapters": [
+        100127
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "1024/07/01 12:00:00",
+      "close_time": "2026/07/13 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 127,
+      "tag": "basyumu_event",
+      "event_type": 2,
+      "name": "開催！クリエイション・マルシェ",
+      "resource_id": "Event_000103",
+      "chapter": 100128,
+      "contain_chapters": [
+        100128
+      ],
+      "need_chapter": 1,
+      "shop_id": 2081,
+      "open_time": "1026/04/27 12:00:00",
+      "close_time": "2026/07/27 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 128,
+      "tag": "26etezia_summer_event",
+      "event_type": 2,
+      "name": "スイムスーツ・トレジャーハント",
+      "resource_id": "Event_000104",
+      "chapter": 100129,
+      "contain_chapters": [
+        100129
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "1026/04/27 12:00:00",
+      "close_time": "2026/08/10 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 129,
+      "tag": "himitu_test7",
+      "event_type": 9,
+      "name": "モンスター娘のひみつ（アンノウン）",
+      "resource_id": "Event_secret7",
+      "chapter": 300006,
+      "contain_chapters": [
+        300006
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "",
+      "close_time": "",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 130,
+      "tag": "unlock260810_event",
+      "event_type": 3,
+      "name": "第十三回モンスター娘らんちき大乱祭",
+      "resource_id": "Event_000105",
+      "chapter": 100130,
+      "contain_chapters": [
+        100130
+      ],
+      "need_chapter": 1,
+      "shop_id": 800,
+      "open_time": "1025/08/10 12:00:00",
+      "close_time": "2026/08/17 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 131,
+      "tag": "monkue260824_event",
+      "event_type": 2,
+      "name": "とらぶる×ばけーしょん",
+      "resource_id": "Event_000106",
+      "chapter": 100131,
+      "contain_chapters": [
+        100131
+      ],
+      "need_chapter": 1,
+      "shop_id": 2087,
+      "open_time": "1025/08/24 12:00:00",
+      "close_time": "2026/09/07 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 132,
+      "tag": "wildhuntking_undead",
+      "event_type": 10,
+      "name": "ワイルドハント王決定戦（アンデッド）",
+      "resource_id": "Event_wildhunt2",
+      "chapter": 400001,
+      "contain_chapters": [
+        400001
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "",
+      "close_time": "",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 133,
+      "tag": "tdchallenge_tower_event",
+      "event_type": 2,
+      "name": "参上！T.O.W.E.R. typeM！～超TDやろうぜ！～",
+      "resource_id": "Event_000107",
+      "chapter": 100132,
+      "contain_chapters": [
+        100132
+      ],
+      "need_chapter": 1,
+      "shop_id": 2096,
+      "open_time": "1026/09/18 12:00:00",
+      "close_time": "2026/09/28 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 134,
+      "tag": "Thanksgiving_event",
+      "event_type": 2,
+      "name": "犬耳対猫耳！宿命のワンニャン",
+      "resource_id": "Event_000108",
+      "chapter": 100133,
+      "contain_chapters": [
+        100133
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "1026/09/18 12:00:00",
+      "close_time": "2026/10/13 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 135,
+      "tag": "templeoftaboo_event",
+      "event_type": 11,
+      "name": "禁忌の神殿",
+      "resource_id": "Event_temple",
+      "chapter": 500000,
+      "contain_chapters": [
+        500000
+      ],
+      "need_chapter": 1,
+      "shop_id": 2097,
+      "open_time": "",
+      "close_time": "",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 136,
+      "tag": "wildhuntking_demi",
+      "event_type": 10,
+      "name": "ワイルドハント王決定戦（デミ）",
+      "resource_id": "Event_wildhunt3",
+      "chapter": 400002,
+      "contain_chapters": [
+        400002
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "",
+      "close_time": "",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 137,
+      "tag": "26harowinn",
+      "event_type": 2,
+      "name": "トリック・テンタクルズ",
+      "resource_id": "Event_000109",
+      "chapter": 100134,
+      "contain_chapters": [
+        100134
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "1026/10/06 12:00:00",
+      "close_time": "2026/10/26 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 138,
+      "tag": "himitu_test8",
+      "event_type": 9,
+      "name": "モンスター娘のひみつ（魔獣）",
+      "resource_id": "Event_secret8",
+      "chapter": 300007,
+      "contain_chapters": [
+        300007
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "",
+      "close_time": "",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 139,
+      "tag": "26sinkameron",
+      "event_type": 2,
+      "name": "だいたい縦断！ゴールデン・ボール・レース",
+      "resource_id": "Event_000110",
+      "chapter": 100135,
+      "contain_chapters": [
+        100135
+      ],
+      "need_chapter": 1,
+      "shop_id": 2101,
+      "open_time": "1026/10/06 12:00:00",
+      "close_time": "2026/11/09 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 140,
+      "tag": "koumasen_water01_event",
+      "event_type": 8,
+      "name": "降魔戦",
+      "resource_id": "Event_000111",
+      "chapter": 100136,
+      "contain_chapters": [
+        100136
+      ],
+      "need_chapter": 7,
+      "shop_id": 0,
+      "open_time": "1024/10/26 12:00:00",
+      "close_time": "2026/11/09 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 141,
+      "tag": "unlock2601109_event",
+      "event_type": 3,
+      "name": "第十四回モンスター娘らんちき大乱祭",
+      "resource_id": "Event_000112",
+      "chapter": 100137,
+      "contain_chapters": [
+        100137
+      ],
+      "need_chapter": 1,
+      "shop_id": 800,
+      "open_time": "1025/08/10 12:00:00",
+      "close_time": "2026/11/16 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 142,
+      "tag": "oomukade_event",
+      "event_type": 2,
+      "name": "行楽遊覧-孤島浄化譚-",
+      "resource_id": "Event_000113",
+      "chapter": 100138,
+      "contain_chapters": [
+        100138,
+        100139,
+        100140,
+        100141
+      ],
+      "need_chapter": 1,
+      "shop_id": 2106,
+      "open_time": "1026/11/16 12:00:00",
+      "close_time": "2026/12/03 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 1,
+      "gacha_id": ""
+    },
+    {
+      "id": 143,
+      "tag": "26kurisumasu_TDmaturi_event",
+      "event_type": 2,
+      "name": "異世界Xmasハレーション",
+      "resource_id": "Event_000114",
+      "chapter": 100142,
+      "contain_chapters": [
+        100142
+      ],
+      "need_chapter": 1,
+      "shop_id": 2111,
+      "open_time": "1026/12/03 12:00:00",
+      "close_time": "2026/12/17 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 144,
+      "tag": "everyones_kill10_event",
+      "event_type": 4,
+      "name": "全タワーディフェンスで大討伐(復刻)",
+      "resource_id": "Event_100001",
+      "chapter": 100143,
+      "contain_chapters": [
+        100143
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "1026/12/03 11:30:00",
+      "close_time": "2026/12/10 11:59:59",
+      "event_dataTable_id": 100016,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 145,
+      "tag": "Xmas_everyones_kill_event",
+      "event_type": 4,
+      "name": "第8回Xmas全タワーディフェンスで大討伐",
+      "resource_id": "Event_100004",
+      "chapter": 100144,
+      "contain_chapters": [
+        100144
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "1026/12/10 11:30:00",
+      "close_time": "2026/12/17 11:59:59",
+      "event_dataTable_id": 100017,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 146,
+      "tag": "buraunii_event",
+      "event_type": 2,
+      "name": "ゆく年グラン・メナージュ",
+      "resource_id": "Event_000115",
+      "chapter": 100145,
+      "contain_chapters": [
+        100145
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "1026/12/17 12:00:00",
+      "close_time": "2026/12/29 11:59:59",
+      "event_dataTable_id": 0,
+      "layout": 0,
+      "gacha_id": ""
+    },
+    {
+      "id": 147,
+      "tag": "everyones_kill11_event",
+      "event_type": 4,
+      "name": "超TD祭り HALLOWEEN FESTIVAL 全TDで大討伐(復刻)",
+      "resource_id": "Event_100000",
+      "chapter": 100146,
+      "contain_chapters": [
+        100146
+      ],
+      "need_chapter": 1,
+      "shop_id": 0,
+      "open_time": "2026/12/17 12:30:00",
+      "close_time": "2026/12/23 11:59:59",
+      "event_dataTable_id": 100018,
       "layout": 0,
       "gacha_id": ""
     }

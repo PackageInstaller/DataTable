@@ -18731,6 +18731,58 @@
       "shopId": 0
     },
     {
+      "id": 1018507,
+      "story_category": 5,
+      "story_id": "185",
+      "title": "見で見で！",
+      "chapter_name": "character",
+      "scenario_name": "66044A0_Nml",
+      "next_id": 1018508,
+      "next_view_id": 0,
+      "view_priority": 1,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "item",
+      "requireItemName": "item.unit_skin.185_3",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1018508,
+      "story_category": 5,
+      "story_id": "185",
+      "title": "見で見で！",
+      "chapter_name": "character",
+      "scenario_name": "66044A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 2,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
       "id": 1019101,
       "story_category": 4,
       "story_id": "191",
@@ -26358,6 +26410,58 @@
       "next_id": 0,
       "next_view_id": 0,
       "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1024305,
+      "story_category": 5,
+      "story_id": "243",
+      "title": "女神の相談",
+      "chapter_name": "character",
+      "scenario_name": "66062A0_Nml",
+      "next_id": 1024306,
+      "next_view_id": 0,
+      "view_priority": 1,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "item",
+      "requireItemName": "item.unit_skin.243_1",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1024306,
+      "story_category": 5,
+      "story_id": "243",
+      "title": "女神の相談",
+      "chapter_name": "character",
+      "scenario_name": "66062A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 2,
       "r18": 1,
       "always": 1,
       "rewardtable": {
@@ -47207,6 +47311,6142 @@
       "title": "広い世界",
       "chapter_name": "character",
       "scenario_name": "10414B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1043701,
+      "story_category": 4,
+      "story_id": "437",
+      "title": "不気味な声",
+      "chapter_name": "character",
+      "scenario_name": "10437A0_Nml",
+      "next_id": 1043702,
+      "next_view_id": 1043703,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1043702,
+      "story_category": 4,
+      "story_id": "437",
+      "title": "不気味な声",
+      "chapter_name": "character",
+      "scenario_name": "10437A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1043703,
+      "story_category": 4,
+      "story_id": "437",
+      "title": "おばあちゃんとは",
+      "chapter_name": "character",
+      "scenario_name": "10437B0_Nml",
+      "next_id": 1043704,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1043704,
+      "story_category": 4,
+      "story_id": "437",
+      "title": "おばあちゃんとは",
+      "chapter_name": "character",
+      "scenario_name": "10437B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1043801,
+      "story_category": 4,
+      "story_id": "438",
+      "title": "もっと派手になりたいのよ！",
+      "chapter_name": "character",
+      "scenario_name": "10438A0_Nml",
+      "next_id": 1043802,
+      "next_view_id": 1043803,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1043802,
+      "story_category": 4,
+      "story_id": "438",
+      "title": "もっと派手になりたいのよ！",
+      "chapter_name": "character",
+      "scenario_name": "10438A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1043803,
+      "story_category": 4,
+      "story_id": "438",
+      "title": "テーマソングを作りたいのよ！",
+      "chapter_name": "character",
+      "scenario_name": "10438B0_Nml",
+      "next_id": 1043804,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1043804,
+      "story_category": 4,
+      "story_id": "438",
+      "title": "テーマソングを作りたいのよ！",
+      "chapter_name": "character",
+      "scenario_name": "10438B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1043201,
+      "story_category": 4,
+      "story_id": "432",
+      "title": "怪力の巨人娘",
+      "chapter_name": "character",
+      "scenario_name": "10432A0_Nml",
+      "next_id": 1043202,
+      "next_view_id": 1043203,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1043202,
+      "story_category": 4,
+      "story_id": "432",
+      "title": "怪力の巨人娘",
+      "chapter_name": "character",
+      "scenario_name": "10432A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1043203,
+      "story_category": 4,
+      "story_id": "432",
+      "title": "巨大なお山ＶＳ巨大なお尻",
+      "chapter_name": "character",
+      "scenario_name": "10432B0_Nml",
+      "next_id": 1043204,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1043204,
+      "story_category": 4,
+      "story_id": "432",
+      "title": "巨大なお山ＶＳ巨大なお尻",
+      "chapter_name": "character",
+      "scenario_name": "10432B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1043401,
+      "story_category": 4,
+      "story_id": "434",
+      "title": "真実の行方",
+      "chapter_name": "character",
+      "scenario_name": "10434A0_Nml",
+      "next_id": 1043402,
+      "next_view_id": 1043403,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1043402,
+      "story_category": 4,
+      "story_id": "434",
+      "title": "真実の行方",
+      "chapter_name": "character",
+      "scenario_name": "10434A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1043403,
+      "story_category": 4,
+      "story_id": "434",
+      "title": "ふたりのカガミヤさん",
+      "chapter_name": "character",
+      "scenario_name": "10434B0_Nml",
+      "next_id": 1043404,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1043404,
+      "story_category": 4,
+      "story_id": "434",
+      "title": "ふたりのカガミヤさん",
+      "chapter_name": "character",
+      "scenario_name": "10434B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1043901,
+      "story_category": 4,
+      "story_id": "439",
+      "title": "ストーカーのストーカー",
+      "chapter_name": "character",
+      "scenario_name": "10439A0_Nml",
+      "next_id": 1043902,
+      "next_view_id": 1043903,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1043902,
+      "story_category": 4,
+      "story_id": "439",
+      "title": "ストーカーのストーカー",
+      "chapter_name": "character",
+      "scenario_name": "10439A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1043903,
+      "story_category": 4,
+      "story_id": "439",
+      "title": "晴れときどき雨",
+      "chapter_name": "character",
+      "scenario_name": "10439B0_Nml",
+      "next_id": 1043904,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1043904,
+      "story_category": 4,
+      "story_id": "439",
+      "title": "晴れときどき雨",
+      "chapter_name": "character",
+      "scenario_name": "10439B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1043301,
+      "story_category": 4,
+      "story_id": "433",
+      "title": "掃除屋",
+      "chapter_name": "character",
+      "scenario_name": "10433A0_Nml",
+      "next_id": 1043302,
+      "next_view_id": 1043303,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1043302,
+      "story_category": 4,
+      "story_id": "433",
+      "title": "掃除屋",
+      "chapter_name": "character",
+      "scenario_name": "10433A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1043303,
+      "story_category": 4,
+      "story_id": "433",
+      "title": "真剣勝負",
+      "chapter_name": "character",
+      "scenario_name": "10433B0_Nml",
+      "next_id": 1043304,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1043304,
+      "story_category": 4,
+      "story_id": "433",
+      "title": "真剣勝負",
+      "chapter_name": "character",
+      "scenario_name": "10433B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044301,
+      "story_category": 4,
+      "story_id": "443",
+      "title": "ヴォジャノーイ娘の結婚式",
+      "chapter_name": "character",
+      "scenario_name": "10443A0_Nml",
+      "next_id": 1044302,
+      "next_view_id": 1044303,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1044302,
+      "story_category": 4,
+      "story_id": "443",
+      "title": "ヴォジャノーイ娘の結婚式",
+      "chapter_name": "character",
+      "scenario_name": "10443A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044303,
+      "story_category": 4,
+      "story_id": "443",
+      "title": "家庭崩壊の危機！？",
+      "chapter_name": "character",
+      "scenario_name": "10443B0_Nml",
+      "next_id": 1044304,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1044304,
+      "story_category": 4,
+      "story_id": "443",
+      "title": "家庭崩壊の危機！？",
+      "chapter_name": "character",
+      "scenario_name": "10443B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044001,
+      "story_category": 4,
+      "story_id": "440",
+      "title": "白無垢でお散歩",
+      "chapter_name": "character",
+      "scenario_name": "10440A0_Nml",
+      "next_id": 1044002,
+      "next_view_id": 1044003,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1044002,
+      "story_category": 4,
+      "story_id": "440",
+      "title": "白無垢でお散歩",
+      "chapter_name": "character",
+      "scenario_name": "10440A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044003,
+      "story_category": 4,
+      "story_id": "440",
+      "title": "マシラの手料理",
+      "chapter_name": "character",
+      "scenario_name": "10440B0_Nml",
+      "next_id": 1044004,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1044004,
+      "story_category": 4,
+      "story_id": "440",
+      "title": "マシラの手料理",
+      "chapter_name": "character",
+      "scenario_name": "10440B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044201,
+      "story_category": 4,
+      "story_id": "442",
+      "title": "デリバリー花嫁",
+      "chapter_name": "character",
+      "scenario_name": "10442A0_Nml",
+      "next_id": 1044202,
+      "next_view_id": 1044203,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1044202,
+      "story_category": 4,
+      "story_id": "442",
+      "title": "デリバリー花嫁",
+      "chapter_name": "character",
+      "scenario_name": "10442A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044203,
+      "story_category": 4,
+      "story_id": "442",
+      "title": "それのみに没頭した",
+      "chapter_name": "character",
+      "scenario_name": "10442B0_Nml",
+      "next_id": 1044204,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1044204,
+      "story_category": 4,
+      "story_id": "442",
+      "title": "それのみに没頭した",
+      "chapter_name": "character",
+      "scenario_name": "10442B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044101,
+      "story_category": 4,
+      "story_id": "441",
+      "title": "お見送り",
+      "chapter_name": "character",
+      "scenario_name": "10441A0_Nml",
+      "next_id": 1044102,
+      "next_view_id": 1044103,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1044102,
+      "story_category": 4,
+      "story_id": "441",
+      "title": "お見送り",
+      "chapter_name": "character",
+      "scenario_name": "10441A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044103,
+      "story_category": 4,
+      "story_id": "441",
+      "title": "推し活",
+      "chapter_name": "character",
+      "scenario_name": "10441B0_Nml",
+      "next_id": 1044104,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1044104,
+      "story_category": 4,
+      "story_id": "441",
+      "title": "推し活",
+      "chapter_name": "character",
+      "scenario_name": "10441B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044701,
+      "story_category": 4,
+      "story_id": "447",
+      "title": "宇宙戦争勃発！？",
+      "chapter_name": "character",
+      "scenario_name": "10447A0_Nml",
+      "next_id": 1044702,
+      "next_view_id": 1044703,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1044702,
+      "story_category": 4,
+      "story_id": "447",
+      "title": "宇宙戦争勃発！？",
+      "chapter_name": "character",
+      "scenario_name": "10447A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044703,
+      "story_category": 4,
+      "story_id": "447",
+      "title": "ゲーミング・セリンダ",
+      "chapter_name": "character",
+      "scenario_name": "10447B0_Nml",
+      "next_id": 1044704,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1044704,
+      "story_category": 4,
+      "story_id": "447",
+      "title": "ゲーミング・セリンダ",
+      "chapter_name": "character",
+      "scenario_name": "10447B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044601,
+      "story_category": 4,
+      "story_id": "446",
+      "title": "アンセのリサイタル",
+      "chapter_name": "character",
+      "scenario_name": "10446A0_Nml",
+      "next_id": 1044602,
+      "next_view_id": 1044603,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1044602,
+      "story_category": 4,
+      "story_id": "446",
+      "title": "アンセのリサイタル",
+      "chapter_name": "character",
+      "scenario_name": "10446A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044603,
+      "story_category": 4,
+      "story_id": "446",
+      "title": "固結び",
+      "chapter_name": "character",
+      "scenario_name": "10446B0_Nml",
+      "next_id": 1044604,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1044604,
+      "story_category": 4,
+      "story_id": "446",
+      "title": "固結び",
+      "chapter_name": "character",
+      "scenario_name": "10446B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044401,
+      "story_category": 4,
+      "story_id": "444",
+      "title": "人形の使い方",
+      "chapter_name": "character",
+      "scenario_name": "10444A0_Nml",
+      "next_id": 1044402,
+      "next_view_id": 1044403,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1044402,
+      "story_category": 4,
+      "story_id": "444",
+      "title": "人形の使い方",
+      "chapter_name": "character",
+      "scenario_name": "10444A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044403,
+      "story_category": 4,
+      "story_id": "444",
+      "title": "ある日の夕暮れ",
+      "chapter_name": "character",
+      "scenario_name": "10444B0_Nml",
+      "next_id": 1044404,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1044404,
+      "story_category": 4,
+      "story_id": "444",
+      "title": "ある日の夕暮れ",
+      "chapter_name": "character",
+      "scenario_name": "10444B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045201,
+      "story_category": 4,
+      "story_id": "452",
+      "title": "過保護な監視員",
+      "chapter_name": "character",
+      "scenario_name": "10452A0_Nml",
+      "next_id": 1045202,
+      "next_view_id": 1045203,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1045202,
+      "story_category": 4,
+      "story_id": "452",
+      "title": "過保護な監視員",
+      "chapter_name": "character",
+      "scenario_name": "10452A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045203,
+      "story_category": 4,
+      "story_id": "452",
+      "title": "天使の潮流れ",
+      "chapter_name": "character",
+      "scenario_name": "10452B0_Nml",
+      "next_id": 1045204,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1045204,
+      "story_category": 4,
+      "story_id": "452",
+      "title": "天使の潮流れ",
+      "chapter_name": "character",
+      "scenario_name": "10452B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045001,
+      "story_category": 4,
+      "story_id": "450",
+      "title": "深海のハンター",
+      "chapter_name": "character",
+      "scenario_name": "10450A0_Nml",
+      "next_id": 1045002,
+      "next_view_id": 1045003,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1045002,
+      "story_category": 4,
+      "story_id": "450",
+      "title": "深海のハンター",
+      "chapter_name": "character",
+      "scenario_name": "10450A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045003,
+      "story_category": 4,
+      "story_id": "450",
+      "title": "チュパカブラ娘ＶＳ毒シャーク",
+      "chapter_name": "character",
+      "scenario_name": "10450B0_Nml",
+      "next_id": 1045004,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1045004,
+      "story_category": 4,
+      "story_id": "450",
+      "title": "チュパカブラ娘ＶＳ毒シャーク",
+      "chapter_name": "character",
+      "scenario_name": "10450B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1042601,
+      "story_category": 4,
+      "story_id": "426",
+      "title": "チェリー",
+      "chapter_name": "character",
+      "scenario_name": "10426A0_Nml",
+      "next_id": 1042602,
+      "next_view_id": 1042603,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1042602,
+      "story_category": 4,
+      "story_id": "426",
+      "title": "チェリー",
+      "chapter_name": "character",
+      "scenario_name": "10426A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1042603,
+      "story_category": 4,
+      "story_id": "426",
+      "title": "その匂いは",
+      "chapter_name": "character",
+      "scenario_name": "10426B0_Nml",
+      "next_id": 1042604,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1042604,
+      "story_category": 4,
+      "story_id": "426",
+      "title": "その匂いは",
+      "chapter_name": "character",
+      "scenario_name": "10426B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044801,
+      "story_category": 4,
+      "story_id": "448",
+      "title": "あやしい熱",
+      "chapter_name": "character",
+      "scenario_name": "10448A0_Nml",
+      "next_id": 1044802,
+      "next_view_id": 1044803,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1044802,
+      "story_category": 4,
+      "story_id": "448",
+      "title": "あやしい熱",
+      "chapter_name": "character",
+      "scenario_name": "10448A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044803,
+      "story_category": 4,
+      "story_id": "448",
+      "title": "後門の獅子",
+      "chapter_name": "character",
+      "scenario_name": "10448B0_Nml",
+      "next_id": 1044804,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1044804,
+      "story_category": 4,
+      "story_id": "448",
+      "title": "後門の獅子",
+      "chapter_name": "character",
+      "scenario_name": "10448B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1042901,
+      "story_category": 4,
+      "story_id": "429",
+      "title": "青の底の引きこもり",
+      "chapter_name": "character",
+      "scenario_name": "10429A0_Nml",
+      "next_id": 1042902,
+      "next_view_id": 1042903,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1042902,
+      "story_category": 4,
+      "story_id": "429",
+      "title": "青の底の引きこもり",
+      "chapter_name": "character",
+      "scenario_name": "10429A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1042903,
+      "story_category": 4,
+      "story_id": "429",
+      "title": "海をキレイに",
+      "chapter_name": "character",
+      "scenario_name": "10429B0_Nml",
+      "next_id": 1042904,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1042904,
+      "story_category": 4,
+      "story_id": "429",
+      "title": "海をキレイに",
+      "chapter_name": "character",
+      "scenario_name": "10429B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045601,
+      "story_category": 4,
+      "story_id": "456",
+      "title": "海岸警備",
+      "chapter_name": "character",
+      "scenario_name": "10456A0_Nml",
+      "next_id": 1045602,
+      "next_view_id": 1045603,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1045602,
+      "story_category": 4,
+      "story_id": "456",
+      "title": "海岸警備",
+      "chapter_name": "character",
+      "scenario_name": "10456A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045603,
+      "story_category": 4,
+      "story_id": "456",
+      "title": "新妹",
+      "chapter_name": "character",
+      "scenario_name": "10456B0_Nml",
+      "next_id": 1045604,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1045604,
+      "story_category": 4,
+      "story_id": "456",
+      "title": "新妹",
+      "chapter_name": "character",
+      "scenario_name": "10456B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045301,
+      "story_category": 4,
+      "story_id": "453",
+      "title": "清太郎印の逸品",
+      "chapter_name": "character",
+      "scenario_name": "10453A0_Nml",
+      "next_id": 1045302,
+      "next_view_id": 1045303,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1045302,
+      "story_category": 4,
+      "story_id": "453",
+      "title": "清太郎印の逸品",
+      "chapter_name": "character",
+      "scenario_name": "10453A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045303,
+      "story_category": 4,
+      "story_id": "453",
+      "title": "つるつるすべすべ",
+      "chapter_name": "character",
+      "scenario_name": "10453B0_Nml",
+      "next_id": 1045304,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1045304,
+      "story_category": 4,
+      "story_id": "453",
+      "title": "つるつるすべすべ",
+      "chapter_name": "character",
+      "scenario_name": "10453B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044501,
+      "story_category": 4,
+      "story_id": "445",
+      "title": "ブーメラン！",
+      "chapter_name": "character",
+      "scenario_name": "10445A0_Nml",
+      "next_id": 1044502,
+      "next_view_id": 1044503,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1044502,
+      "story_category": 4,
+      "story_id": "445",
+      "title": "ブーメラン！",
+      "chapter_name": "character",
+      "scenario_name": "10445A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044503,
+      "story_category": 4,
+      "story_id": "445",
+      "title": "砂の秘密基地",
+      "chapter_name": "character",
+      "scenario_name": "10445B0_Nml",
+      "next_id": 1044504,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1044504,
+      "story_category": 4,
+      "story_id": "445",
+      "title": "砂の秘密基地",
+      "chapter_name": "character",
+      "scenario_name": "10445B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045101,
+      "story_category": 4,
+      "story_id": "451",
+      "title": "ウスコの絶対幸運領域",
+      "chapter_name": "character",
+      "scenario_name": "10451A0_Nml",
+      "next_id": 1045102,
+      "next_view_id": 1045103,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1045102,
+      "story_category": 4,
+      "story_id": "451",
+      "title": "ウスコの絶対幸運領域",
+      "chapter_name": "character",
+      "scenario_name": "10451A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045103,
+      "story_category": 4,
+      "story_id": "451",
+      "title": "賑やかな海の家",
+      "chapter_name": "character",
+      "scenario_name": "10451B0_Nml",
+      "next_id": 1045104,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1045104,
+      "story_category": 4,
+      "story_id": "451",
+      "title": "賑やかな海の家",
+      "chapter_name": "character",
+      "scenario_name": "10451B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045801,
+      "story_category": 4,
+      "story_id": "458",
+      "title": "善悪の調和",
+      "chapter_name": "character",
+      "scenario_name": "10458A0_Nml",
+      "next_id": 1045802,
+      "next_view_id": 1045803,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1045802,
+      "story_category": 4,
+      "story_id": "458",
+      "title": "善悪の調和",
+      "chapter_name": "character",
+      "scenario_name": "10458A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045803,
+      "story_category": 4,
+      "story_id": "458",
+      "title": "ＺＥＮアクイズ",
+      "chapter_name": "character",
+      "scenario_name": "10458B0_Nml",
+      "next_id": 1045804,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1045804,
+      "story_category": 4,
+      "story_id": "458",
+      "title": "ＺＥＮアクイズ",
+      "chapter_name": "character",
+      "scenario_name": "10458B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046501,
+      "story_category": 4,
+      "story_id": "465",
+      "title": "ネリスの計画",
+      "chapter_name": "character",
+      "scenario_name": "10465A0_Nml",
+      "next_id": 1046502,
+      "next_view_id": 1046503,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1046502,
+      "story_category": 4,
+      "story_id": "465",
+      "title": "ネリスの計画",
+      "chapter_name": "character",
+      "scenario_name": "10465A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046503,
+      "story_category": 4,
+      "story_id": "465",
+      "title": "ネリスの両親",
+      "chapter_name": "character",
+      "scenario_name": "10465B0_Nml",
+      "next_id": 1046504,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1046504,
+      "story_category": 4,
+      "story_id": "465",
+      "title": "ネリスの両親",
+      "chapter_name": "character",
+      "scenario_name": "10465B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046401,
+      "story_category": 4,
+      "story_id": "464",
+      "title": "明けの明星",
+      "chapter_name": "character",
+      "scenario_name": "10464A0_Nml",
+      "next_id": 1046402,
+      "next_view_id": 1046403,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1046402,
+      "story_category": 4,
+      "story_id": "464",
+      "title": "明けの明星",
+      "chapter_name": "character",
+      "scenario_name": "10464A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046403,
+      "story_category": 4,
+      "story_id": "464",
+      "title": "女神の躾け方",
+      "chapter_name": "character",
+      "scenario_name": "10464B0_Nml",
+      "next_id": 1046404,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1046404,
+      "story_category": 4,
+      "story_id": "464",
+      "title": "女神の躾け方",
+      "chapter_name": "character",
+      "scenario_name": "10464B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046601,
+      "story_category": 4,
+      "story_id": "466",
+      "title": "暴虐なる魔王",
+      "chapter_name": "character",
+      "scenario_name": "10466A0_Nml",
+      "next_id": 1046602,
+      "next_view_id": 1046603,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1046602,
+      "story_category": 4,
+      "story_id": "466",
+      "title": "暴虐なる魔王",
+      "chapter_name": "character",
+      "scenario_name": "10466A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046603,
+      "story_category": 4,
+      "story_id": "466",
+      "title": "アリスとアリス",
+      "chapter_name": "character",
+      "scenario_name": "10466B0_Nml",
+      "next_id": 1046604,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1046604,
+      "story_category": 4,
+      "story_id": "466",
+      "title": "アリスとアリス",
+      "chapter_name": "character",
+      "scenario_name": "10466B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046701,
+      "story_category": 4,
+      "story_id": "467",
+      "title": "技術的特異点",
+      "chapter_name": "character",
+      "scenario_name": "10467A0_Nml",
+      "next_id": 1046702,
+      "next_view_id": 1046703,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1046702,
+      "story_category": 4,
+      "story_id": "467",
+      "title": "技術的特異点",
+      "chapter_name": "character",
+      "scenario_name": "10467A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046703,
+      "story_category": 4,
+      "story_id": "467",
+      "title": "アイドルの醍醐味",
+      "chapter_name": "character",
+      "scenario_name": "10467B0_Nml",
+      "next_id": 1046704,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1046704,
+      "story_category": 4,
+      "story_id": "467",
+      "title": "アイドルの醍醐味",
+      "chapter_name": "character",
+      "scenario_name": "10467B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046801,
+      "story_category": 4,
+      "story_id": "468",
+      "title": "体は大人、頭脳は子ども",
+      "chapter_name": "character",
+      "scenario_name": "10468A0_Nml",
+      "next_id": 1046802,
+      "next_view_id": 1046803,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1046802,
+      "story_category": 4,
+      "story_id": "468",
+      "title": "体は大人、頭脳は子ども",
+      "chapter_name": "character",
+      "scenario_name": "10468A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046803,
+      "story_category": 4,
+      "story_id": "468",
+      "title": "ミニの処世術",
+      "chapter_name": "character",
+      "scenario_name": "10468B0_Nml",
+      "next_id": 1046804,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1046804,
+      "story_category": 4,
+      "story_id": "468",
+      "title": "ミニの処世術",
+      "chapter_name": "character",
+      "scenario_name": "10468B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045901,
+      "story_category": 4,
+      "story_id": "459",
+      "title": "超絶！ レイトブレーキキング",
+      "chapter_name": "character",
+      "scenario_name": "10459A0_Nml",
+      "next_id": 1045902,
+      "next_view_id": 1045903,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1045902,
+      "story_category": 4,
+      "story_id": "459",
+      "title": "超絶！ レイトブレーキキング",
+      "chapter_name": "character",
+      "scenario_name": "10459A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045903,
+      "story_category": 4,
+      "story_id": "459",
+      "title": "もう１度走っちゃダメ？",
+      "chapter_name": "character",
+      "scenario_name": "10459B0_Nml",
+      "next_id": 1045904,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1045904,
+      "story_category": 4,
+      "story_id": "459",
+      "title": "もう１度走っちゃダメ？",
+      "chapter_name": "character",
+      "scenario_name": "10459B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045501,
+      "story_category": 4,
+      "story_id": "455",
+      "title": "イチモツ・アンイクイップ",
+      "chapter_name": "character",
+      "scenario_name": "10455A0_Nml",
+      "next_id": 1045502,
+      "next_view_id": 1045503,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1045502,
+      "story_category": 4,
+      "story_id": "455",
+      "title": "イチモツ・アンイクイップ",
+      "chapter_name": "character",
+      "scenario_name": "10455A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045503,
+      "story_category": 4,
+      "story_id": "455",
+      "title": "キンセイガニを求めて",
+      "chapter_name": "character",
+      "scenario_name": "10455B0_Nml",
+      "next_id": 1045504,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1045504,
+      "story_category": 4,
+      "story_id": "455",
+      "title": "キンセイガニを求めて",
+      "chapter_name": "character",
+      "scenario_name": "10455B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046001,
+      "story_category": 4,
+      "story_id": "460",
+      "title": "天才と煙は高みへ昇る",
+      "chapter_name": "character",
+      "scenario_name": "10460A0_Nml",
+      "next_id": 1046002,
+      "next_view_id": 1046003,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1046002,
+      "story_category": 4,
+      "story_id": "460",
+      "title": "天才と煙は高みへ昇る",
+      "chapter_name": "character",
+      "scenario_name": "10460A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046003,
+      "story_category": 4,
+      "story_id": "460",
+      "title": "天才と変態は紙一重",
+      "chapter_name": "character",
+      "scenario_name": "10460B0_Nml",
+      "next_id": 1046004,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1046004,
+      "story_category": 4,
+      "story_id": "460",
+      "title": "天才と変態は紙一重",
+      "chapter_name": "character",
+      "scenario_name": "10460B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044901,
+      "story_category": 4,
+      "story_id": "449",
+      "title": "スケアジャンプ",
+      "chapter_name": "character",
+      "scenario_name": "10449A0_Nml",
+      "next_id": 1044902,
+      "next_view_id": 1044903,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1044902,
+      "story_category": 4,
+      "story_id": "449",
+      "title": "スケアジャンプ",
+      "chapter_name": "character",
+      "scenario_name": "10449A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1044903,
+      "story_category": 4,
+      "story_id": "449",
+      "title": "今度は、悪戯だ！",
+      "chapter_name": "character",
+      "scenario_name": "10449B0_Nml",
+      "next_id": 1044904,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1044904,
+      "story_category": 4,
+      "story_id": "449",
+      "title": "今度は、悪戯だ！",
+      "chapter_name": "character",
+      "scenario_name": "10449B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1040401,
+      "story_category": 4,
+      "story_id": "404",
+      "title": "ヴェルちゃんは観察したい",
+      "chapter_name": "character",
+      "scenario_name": "10404A0_Nml",
+      "next_id": 1040402,
+      "next_view_id": 1040403,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1040402,
+      "story_category": 4,
+      "story_id": "404",
+      "title": "ヴェルちゃんは観察したい",
+      "chapter_name": "character",
+      "scenario_name": "10404A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1040403,
+      "story_category": 4,
+      "story_id": "404",
+      "title": "ご主人ちゃんと一緒に",
+      "chapter_name": "character",
+      "scenario_name": "10404B0_Nml",
+      "next_id": 1040404,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1040404,
+      "story_category": 4,
+      "story_id": "404",
+      "title": "ご主人ちゃんと一緒に",
+      "chapter_name": "character",
+      "scenario_name": "10404B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045701,
+      "story_category": 4,
+      "story_id": "457",
+      "title": "ネッネネと魔法の糸",
+      "chapter_name": "character",
+      "scenario_name": "10457A0_Nml",
+      "next_id": 1045702,
+      "next_view_id": 1045703,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1045702,
+      "story_category": 4,
+      "story_id": "457",
+      "title": "ネッネネと魔法の糸",
+      "chapter_name": "character",
+      "scenario_name": "10457A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045703,
+      "story_category": 4,
+      "story_id": "457",
+      "title": "猫的取引外交",
+      "chapter_name": "character",
+      "scenario_name": "10457B0_Nml",
+      "next_id": 1045704,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1045704,
+      "story_category": 4,
+      "story_id": "457",
+      "title": "猫的取引外交",
+      "chapter_name": "character",
+      "scenario_name": "10457B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1047401,
+      "story_category": 4,
+      "story_id": "474",
+      "title": "エリルの野望",
+      "chapter_name": "character",
+      "scenario_name": "10474A0_Nml",
+      "next_id": 1047402,
+      "next_view_id": 1047403,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1047402,
+      "story_category": 4,
+      "story_id": "474",
+      "title": "エリルの野望",
+      "chapter_name": "character",
+      "scenario_name": "10474A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1047403,
+      "story_category": 4,
+      "story_id": "474",
+      "title": "フェンリル娘エリル　狩猟の流儀",
+      "chapter_name": "character",
+      "scenario_name": "10474B0_Nml",
+      "next_id": 1047404,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1047404,
+      "story_category": 4,
+      "story_id": "474",
+      "title": "フェンリル娘エリル　狩猟の流儀",
+      "chapter_name": "character",
+      "scenario_name": "10474B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045401,
+      "story_category": 4,
+      "story_id": "454",
+      "title": "慈愛の心",
+      "chapter_name": "character",
+      "scenario_name": "10454A0_Nml",
+      "next_id": 1045402,
+      "next_view_id": 1045403,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1045402,
+      "story_category": 4,
+      "story_id": "454",
+      "title": "慈愛の心",
+      "chapter_name": "character",
+      "scenario_name": "10454A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1045403,
+      "story_category": 4,
+      "story_id": "454",
+      "title": "若い頃のママ",
+      "chapter_name": "character",
+      "scenario_name": "10454B0_Nml",
+      "next_id": 1045404,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1045404,
+      "story_category": 4,
+      "story_id": "454",
+      "title": "若い頃のママ",
+      "chapter_name": "character",
+      "scenario_name": "10454B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046201,
+      "story_category": 4,
+      "story_id": "462",
+      "title": "ティアマリアのお気に召すまま",
+      "chapter_name": "character",
+      "scenario_name": "10462A0_Nml",
+      "next_id": 1046202,
+      "next_view_id": 1046203,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1046202,
+      "story_category": 4,
+      "story_id": "462",
+      "title": "ティアマリアのお気に召すまま",
+      "chapter_name": "character",
+      "scenario_name": "10462A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046203,
+      "story_category": 4,
+      "story_id": "462",
+      "title": "ママは何でも知っている",
+      "chapter_name": "character",
+      "scenario_name": "10462B0_Nml",
+      "next_id": 1046204,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1046204,
+      "story_category": 4,
+      "story_id": "462",
+      "title": "ママは何でも知っている",
+      "chapter_name": "character",
+      "scenario_name": "10462B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1047201,
+      "story_category": 4,
+      "story_id": "472",
+      "title": "迷いの森",
+      "chapter_name": "character",
+      "scenario_name": "10472A0_Nml",
+      "next_id": 1047202,
+      "next_view_id": 1047203,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1047202,
+      "story_category": 4,
+      "story_id": "472",
+      "title": "迷いの森",
+      "chapter_name": "character",
+      "scenario_name": "10472A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1047203,
+      "story_category": 4,
+      "story_id": "472",
+      "title": "ねりねりまぜまぜ",
+      "chapter_name": "character",
+      "scenario_name": "10472B0_Nml",
+      "next_id": 1047204,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1047204,
+      "story_category": 4,
+      "story_id": "472",
+      "title": "ねりねりまぜまぜ",
+      "chapter_name": "character",
+      "scenario_name": "10472B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048301,
+      "story_category": 4,
+      "story_id": "483",
+      "title": "お菓子は悪戯より強し？",
+      "chapter_name": "character",
+      "scenario_name": "10483A0_Nml",
+      "next_id": 1048302,
+      "next_view_id": 1048303,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1048302,
+      "story_category": 4,
+      "story_id": "483",
+      "title": "お菓子は悪戯より強し？",
+      "chapter_name": "character",
+      "scenario_name": "10483A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048303,
+      "story_category": 4,
+      "story_id": "483",
+      "title": "消えたハロウィン",
+      "chapter_name": "character",
+      "scenario_name": "10483B0_Nml",
+      "next_id": 1048304,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1048304,
+      "story_category": 4,
+      "story_id": "483",
+      "title": "消えたハロウィン",
+      "chapter_name": "character",
+      "scenario_name": "10483B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1047501,
+      "story_category": 4,
+      "story_id": "475",
+      "title": "薬草採集にご用心",
+      "chapter_name": "character",
+      "scenario_name": "10475A0_Nml",
+      "next_id": 1047502,
+      "next_view_id": 1047503,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1047502,
+      "story_category": 4,
+      "story_id": "475",
+      "title": "薬草採集にご用心",
+      "chapter_name": "character",
+      "scenario_name": "10475A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1047503,
+      "story_category": 4,
+      "story_id": "475",
+      "title": "秘薬の効能",
+      "chapter_name": "character",
+      "scenario_name": "10475B0_Nml",
+      "next_id": 1047504,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1047504,
+      "story_category": 4,
+      "story_id": "475",
+      "title": "秘薬の効能",
+      "chapter_name": "character",
+      "scenario_name": "10475B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048401,
+      "story_category": 4,
+      "story_id": "484",
+      "title": "ハロウィン危機一髪",
+      "chapter_name": "character",
+      "scenario_name": "10484A0_Nml",
+      "next_id": 1048402,
+      "next_view_id": 1048403,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1048402,
+      "story_category": 4,
+      "story_id": "484",
+      "title": "ハロウィン危機一髪",
+      "chapter_name": "character",
+      "scenario_name": "10484A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048403,
+      "story_category": 4,
+      "story_id": "484",
+      "title": "ご主人様トラップ",
+      "chapter_name": "character",
+      "scenario_name": "10484B0_Nml",
+      "next_id": 1048404,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1048404,
+      "story_category": 4,
+      "story_id": "484",
+      "title": "ご主人様トラップ",
+      "chapter_name": "character",
+      "scenario_name": "10484B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048601,
+      "story_category": 4,
+      "story_id": "486",
+      "title": "つよつよへの道",
+      "chapter_name": "character",
+      "scenario_name": "10486A0_Nml",
+      "next_id": 1048602,
+      "next_view_id": 1048603,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1048602,
+      "story_category": 4,
+      "story_id": "486",
+      "title": "つよつよへの道",
+      "chapter_name": "character",
+      "scenario_name": "10486A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048603,
+      "story_category": 4,
+      "story_id": "486",
+      "title": "小さいことはイイことだ",
+      "chapter_name": "character",
+      "scenario_name": "10486B0_Nml",
+      "next_id": 1048604,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1048604,
+      "story_category": 4,
+      "story_id": "486",
+      "title": "小さいことはイイことだ",
+      "chapter_name": "character",
+      "scenario_name": "10486B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048701,
+      "story_category": 4,
+      "story_id": "487",
+      "title": "撫で撫でストレス発散法",
+      "chapter_name": "character",
+      "scenario_name": "10487A0_Nml",
+      "next_id": 1048702,
+      "next_view_id": 1048703,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1048702,
+      "story_category": 4,
+      "story_id": "487",
+      "title": "撫で撫でストレス発散法",
+      "chapter_name": "character",
+      "scenario_name": "10487A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048703,
+      "story_category": 4,
+      "story_id": "487",
+      "title": "いつものデート",
+      "chapter_name": "character",
+      "scenario_name": "10487B0_Nml",
+      "next_id": 1048704,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1048704,
+      "story_category": 4,
+      "story_id": "487",
+      "title": "いつものデート",
+      "chapter_name": "character",
+      "scenario_name": "10487B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048501,
+      "story_category": 4,
+      "story_id": "485",
+      "title": "不死鳥の試練",
+      "chapter_name": "character",
+      "scenario_name": "10485A0_Nml",
+      "next_id": 1048502,
+      "next_view_id": 1048503,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1048502,
+      "story_category": 4,
+      "story_id": "485",
+      "title": "不死鳥の試練",
+      "chapter_name": "character",
+      "scenario_name": "10485A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048503,
+      "story_category": 4,
+      "story_id": "485",
+      "title": "寝苦しい夜は",
+      "chapter_name": "character",
+      "scenario_name": "10485B0_Nml",
+      "next_id": 1048504,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1048504,
+      "story_category": 4,
+      "story_id": "485",
+      "title": "寝苦しい夜は",
+      "chapter_name": "character",
+      "scenario_name": "10485B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048801,
+      "story_category": 4,
+      "story_id": "488",
+      "title": "息抜きデート",
+      "chapter_name": "character",
+      "scenario_name": "10488A0_Nml",
+      "next_id": 1048802,
+      "next_view_id": 1048803,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1048802,
+      "story_category": 4,
+      "story_id": "488",
+      "title": "息抜きデート",
+      "chapter_name": "character",
+      "scenario_name": "10488A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048803,
+      "story_category": 4,
+      "story_id": "488",
+      "title": "選択",
+      "chapter_name": "character",
+      "scenario_name": "10488B0_Nml",
+      "next_id": 1048804,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1048804,
+      "story_category": 4,
+      "story_id": "488",
+      "title": "選択",
+      "chapter_name": "character",
+      "scenario_name": "10488B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1047101,
+      "story_category": 4,
+      "story_id": "471",
+      "title": "全ての美はわたくしのために",
+      "chapter_name": "character",
+      "scenario_name": "10471A0_Nml",
+      "next_id": 1047102,
+      "next_view_id": 1047103,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1047102,
+      "story_category": 4,
+      "story_id": "471",
+      "title": "全ての美はわたくしのために",
+      "chapter_name": "character",
+      "scenario_name": "10471A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1047103,
+      "story_category": 4,
+      "story_id": "471",
+      "title": "千の宝石より美しく",
+      "chapter_name": "character",
+      "scenario_name": "10471B0_Nml",
+      "next_id": 1047104,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1047104,
+      "story_category": 4,
+      "story_id": "471",
+      "title": "千の宝石より美しく",
+      "chapter_name": "character",
+      "scenario_name": "10471B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046301,
+      "story_category": 4,
+      "story_id": "463",
+      "title": "覇王の臣下",
+      "chapter_name": "character",
+      "scenario_name": "10463A0_Nml",
+      "next_id": 1046302,
+      "next_view_id": 1046303,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1046302,
+      "story_category": 4,
+      "story_id": "463",
+      "title": "覇王の臣下",
+      "chapter_name": "character",
+      "scenario_name": "10463A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046303,
+      "story_category": 4,
+      "story_id": "463",
+      "title": "覇王の趣味",
+      "chapter_name": "character",
+      "scenario_name": "10463B0_Nml",
+      "next_id": 1046304,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1046304,
+      "story_category": 4,
+      "story_id": "463",
+      "title": "覇王の趣味",
+      "chapter_name": "character",
+      "scenario_name": "10463B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1049201,
+      "story_category": 4,
+      "story_id": "492",
+      "title": "それをまたいだら終わり",
+      "chapter_name": "character",
+      "scenario_name": "10492A0_Nml",
+      "next_id": 1049202,
+      "next_view_id": 1049203,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1049202,
+      "story_category": 4,
+      "story_id": "492",
+      "title": "それをまたいだら終わり",
+      "chapter_name": "character",
+      "scenario_name": "10492A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1049203,
+      "story_category": 4,
+      "story_id": "492",
+      "title": "気になる〇〇れ",
+      "chapter_name": "character",
+      "scenario_name": "10492B0_Nml",
+      "next_id": 1049204,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1049204,
+      "story_category": 4,
+      "story_id": "492",
+      "title": "気になる〇〇れ",
+      "chapter_name": "character",
+      "scenario_name": "10492B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1049001,
+      "story_category": 4,
+      "story_id": "490",
+      "title": "音の主",
+      "chapter_name": "character",
+      "scenario_name": "10490A0_Nml",
+      "next_id": 1049002,
+      "next_view_id": 1049003,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1049002,
+      "story_category": 4,
+      "story_id": "490",
+      "title": "音の主",
+      "chapter_name": "character",
+      "scenario_name": "10490A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1049003,
+      "story_category": 4,
+      "story_id": "490",
+      "title": "骨の魅力",
+      "chapter_name": "character",
+      "scenario_name": "10490B0_Nml",
+      "next_id": 1049004,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1049004,
+      "story_category": 4,
+      "story_id": "490",
+      "title": "骨の魅力",
+      "chapter_name": "character",
+      "scenario_name": "10490B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1049101,
+      "story_category": 4,
+      "story_id": "491",
+      "title": "旅のエキスパート",
+      "chapter_name": "character",
+      "scenario_name": "10491A0_Nml",
+      "next_id": 1049102,
+      "next_view_id": 1049103,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1049102,
+      "story_category": 4,
+      "story_id": "491",
+      "title": "旅のエキスパート",
+      "chapter_name": "character",
+      "scenario_name": "10491A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1049103,
+      "story_category": 4,
+      "story_id": "491",
+      "title": "カンリネさんは旅がしたい",
+      "chapter_name": "character",
+      "scenario_name": "10491B0_Nml",
+      "next_id": 1049104,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1049104,
+      "story_category": 4,
+      "story_id": "491",
+      "title": "カンリネさんは旅がしたい",
+      "chapter_name": "character",
+      "scenario_name": "10491B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1049301,
+      "story_category": 4,
+      "story_id": "493",
+      "title": "風の噂も７５日？",
+      "chapter_name": "character",
+      "scenario_name": "10493A0_Nml",
+      "next_id": 1049302,
+      "next_view_id": 1049303,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1049302,
+      "story_category": 4,
+      "story_id": "493",
+      "title": "風の噂も７５日？",
+      "chapter_name": "character",
+      "scenario_name": "10493A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1049303,
+      "story_category": 4,
+      "story_id": "493",
+      "title": "破城の風の使い道",
+      "chapter_name": "character",
+      "scenario_name": "10493B0_Nml",
+      "next_id": 1049304,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1049304,
+      "story_category": 4,
+      "story_id": "493",
+      "title": "破城の風の使い道",
+      "chapter_name": "character",
+      "scenario_name": "10493B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048201,
+      "story_category": 4,
+      "story_id": "482",
+      "title": "祝福の届け方",
+      "chapter_name": "character",
+      "scenario_name": "10482A0_Nml",
+      "next_id": 1048202,
+      "next_view_id": 1048203,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1048202,
+      "story_category": 4,
+      "story_id": "482",
+      "title": "祝福の届け方",
+      "chapter_name": "character",
+      "scenario_name": "10482A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048203,
+      "story_category": 4,
+      "story_id": "482",
+      "title": "聖夜のシェアシード",
+      "chapter_name": "character",
+      "scenario_name": "10482B0_Nml",
+      "next_id": 1048204,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1048204,
+      "story_category": 4,
+      "story_id": "482",
+      "title": "聖夜のシェアシード",
+      "chapter_name": "character",
+      "scenario_name": "10482B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048901,
+      "story_category": 4,
+      "story_id": "489",
+      "title": "いろいろな正義",
+      "chapter_name": "character",
+      "scenario_name": "10489A0_Nml",
+      "next_id": 1048902,
+      "next_view_id": 1048903,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1048902,
+      "story_category": 4,
+      "story_id": "489",
+      "title": "いろいろな正義",
+      "chapter_name": "character",
+      "scenario_name": "10489A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048903,
+      "story_category": 4,
+      "story_id": "489",
+      "title": "いろいろな答え",
+      "chapter_name": "character",
+      "scenario_name": "10489B0_Nml",
+      "next_id": 1048904,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1048904,
+      "story_category": 4,
+      "story_id": "489",
+      "title": "いろいろな答え",
+      "chapter_name": "character",
+      "scenario_name": "10489B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048001,
+      "story_category": 4,
+      "story_id": "480",
+      "title": "新たな獲物",
+      "chapter_name": "character",
+      "scenario_name": "10480A0_Nml",
+      "next_id": 1048002,
+      "next_view_id": 1048003,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1048002,
+      "story_category": 4,
+      "story_id": "480",
+      "title": "新たな獲物",
+      "chapter_name": "character",
+      "scenario_name": "10480A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1048003,
+      "story_category": 4,
+      "story_id": "480",
+      "title": "呪いの溶岩",
+      "chapter_name": "character",
+      "scenario_name": "10480B0_Nml",
+      "next_id": 1048004,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1048004,
+      "story_category": 4,
+      "story_id": "480",
+      "title": "呪いの溶岩",
+      "chapter_name": "character",
+      "scenario_name": "10480B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1047901,
+      "story_category": 4,
+      "story_id": "479",
+      "title": "元気ハツラツ！　蛙娘！",
+      "chapter_name": "character",
+      "scenario_name": "10479A0_Nml",
+      "next_id": 1047902,
+      "next_view_id": 1047903,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1047902,
+      "story_category": 4,
+      "story_id": "479",
+      "title": "元気ハツラツ！　蛙娘！",
+      "chapter_name": "character",
+      "scenario_name": "10479A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1047903,
+      "story_category": 4,
+      "story_id": "479",
+      "title": "決戦！　ヌムラ＝クトース！",
+      "chapter_name": "character",
+      "scenario_name": "10479B0_Nml",
+      "next_id": 1047904,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1047904,
+      "story_category": 4,
+      "story_id": "479",
+      "title": "決戦！　ヌムラ＝クトース！",
+      "chapter_name": "character",
+      "scenario_name": "10479B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1047601,
+      "story_category": 4,
+      "story_id": "476",
+      "title": "危険なプレゼント",
+      "chapter_name": "character",
+      "scenario_name": "10476A0_Nml",
+      "next_id": 1047602,
+      "next_view_id": 1047603,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1047602,
+      "story_category": 4,
+      "story_id": "476",
+      "title": "危険なプレゼント",
+      "chapter_name": "character",
+      "scenario_name": "10476A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1047603,
+      "story_category": 4,
+      "story_id": "476",
+      "title": "聖夜は無礼講",
+      "chapter_name": "character",
+      "scenario_name": "10476B0_Nml",
+      "next_id": 1047604,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1047604,
+      "story_category": 4,
+      "story_id": "476",
+      "title": "聖夜は無礼講",
+      "chapter_name": "character",
+      "scenario_name": "10476B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046101,
+      "story_category": 4,
+      "story_id": "461",
+      "title": "みんなのものはご主人様のもの",
+      "chapter_name": "character",
+      "scenario_name": "10461A0_Nml",
+      "next_id": 1046102,
+      "next_view_id": 1046103,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1046102,
+      "story_category": 4,
+      "story_id": "461",
+      "title": "みんなのものはご主人様のもの",
+      "chapter_name": "character",
+      "scenario_name": "10461A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1046103,
+      "story_category": 4,
+      "story_id": "461",
+      "title": "贈り物は慎重に",
+      "chapter_name": "character",
+      "scenario_name": "10461B0_Nml",
+      "next_id": 1046104,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1046104,
+      "story_category": 4,
+      "story_id": "461",
+      "title": "贈り物は慎重に",
+      "chapter_name": "character",
+      "scenario_name": "10461B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1047001,
+      "story_category": 4,
+      "story_id": "470",
+      "title": "お姉さんにエイチを注がれる",
+      "chapter_name": "character",
+      "scenario_name": "10470A0_Nml",
+      "next_id": 1047002,
+      "next_view_id": 1047003,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1047002,
+      "story_category": 4,
+      "story_id": "470",
+      "title": "お姉さんにエイチを注がれる",
+      "chapter_name": "character",
+      "scenario_name": "10470A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1047003,
+      "story_category": 4,
+      "story_id": "470",
+      "title": "お姉さんは試したい",
+      "chapter_name": "character",
+      "scenario_name": "10470B0_Nml",
+      "next_id": 1047004,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1047004,
+      "story_category": 4,
+      "story_id": "470",
+      "title": "お姉さんは試したい",
+      "chapter_name": "character",
+      "scenario_name": "10470B1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1049701,
+      "story_category": 4,
+      "story_id": "497",
+      "title": "……が恋しい",
+      "chapter_name": "character",
+      "scenario_name": "10497A0_Nml",
+      "next_id": 1049702,
+      "next_view_id": 1049703,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 15,
+      "shopId": 0
+    },
+    {
+      "id": 1049702,
+      "story_category": 4,
+      "story_id": "497",
+      "title": "……が恋しい",
+      "chapter_name": "character",
+      "scenario_name": "10497A1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 0,
+      "shopId": 0
+    },
+    {
+      "id": 1049703,
+      "story_category": 4,
+      "story_id": "497",
+      "title": "ラブ・イズ・コールド",
+      "chapter_name": "character",
+      "scenario_name": "10497B0_Nml",
+      "next_id": 1049704,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 1,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "point",
+            "m_walletName": "free_coin",
+            "m_count": 50
+          }
+        ]
+      },
+      "requireItemCategory": "",
+      "requireItemName": "",
+      "unlockLevel": 60,
+      "shopId": 0
+    },
+    {
+      "id": 1049704,
+      "story_category": 4,
+      "story_id": "497",
+      "title": "ラブ・イズ・コールド",
+      "chapter_name": "character",
+      "scenario_name": "10497B1_R18",
       "next_id": 0,
       "next_view_id": 0,
       "view_priority": 0,

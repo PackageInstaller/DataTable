@@ -1,0 +1,34 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 494475192873235260
+  },
+  "m_Name": "charm_sale_price_data",
+  "table": [
+    {
+      "id": 1,
+      "rarity": 17201,
+      "price": 1
+    },
+    {
+      "id": 2,
+      "rarity": 21041,
+      "price": 200
+    },
+    {
+      "id": 3,
+      "rarity": 5460529,
+      "price": 300
+    },
+    {
+      "id": 4,
+      "rarity": 1397969457,
+      "price": 400
+    }
+  ]
+}

@@ -197,6 +197,358 @@
       "durationTime": 450
     },
     {
+      "id": 11031,
+      "name": "ウォリアー（斧）_バーサーク",
+      "text": "敵への与ダメージ1.5倍、ただし敵からの被ダメージ1.2倍\r\nスタン耐性+50",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1009,
+          "param": [
+            {
+              "num": [
+                150
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                120
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 400,
+          "param": [
+            {
+              "num": [
+                50
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 6,
+      "durationTime": 600
+    },
+    {
+      "id": 11032,
+      "name": "バーバリアン_バーサーク",
+      "text": "敵への与ダメージ1.5倍、ただし敵からの被ダメージ1.2倍\r\nスタン耐性+50",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1009,
+          "param": [
+            {
+              "num": [
+                150
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                120
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 400,
+          "param": [
+            {
+              "num": [
+                50
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 6,
+      "durationTime": 600
+    },
+    {
+      "id": 11033,
+      "name": "バーサーカー_バーサーク",
+      "text": "敵への与ダメージ1.5倍、ただし敵からの被ダメージ1.2倍\r\nスタン耐性+50",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1009,
+          "param": [
+            {
+              "num": [
+                150
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                120
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 400,
+          "param": [
+            {
+              "num": [
+                50
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 8,
+      "durationTime": 600
+    },
+    {
+      "id": 11034,
+      "name": "リベンジャー_バーサーク",
+      "text": "敵への与ダメージ1.5倍、ただし敵からの被ダメージ1.2倍\r\nスタン耐性+50",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1009,
+          "param": [
+            {
+              "num": [
+                150
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                120
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 400,
+          "param": [
+            {
+              "num": [
+                50
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 8,
+      "durationTime": 600
+    },
+    {
       "id": 11035,
       "name": "ベルセルク_バーサーク",
       "text": "敵への与ダメージ1.5倍、ただし敵からの被ダメージ1.2倍\r\nスタン耐性+50",
@@ -285,6 +637,1132 @@
       "durationTime": 600
     },
     {
+      "id": 11051,
+      "name": "ウォリアー（魔法剣）_エレメンタルシフト",
+      "text": "クラス１",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 521,
+          "param": [
+            {
+              "num": [
+                2
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                2
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 521,
+          "param": [
+            {
+              "num": [
+                3
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                3
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 521,
+          "param": [
+            {
+              "num": [
+                4
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                4
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 521,
+          "param": [
+            {
+              "num": [
+                5
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                5
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 521,
+          "param": [
+            {
+              "num": [
+                6
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                6
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 521,
+          "param": [
+            {
+              "num": [
+                7
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                7
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1009,
+          "param": [
+            {
+              "num": [
+                120
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                2
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 1010,
+              "num": [
+                2
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1009,
+          "param": [
+            {
+              "num": [
+                120
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                3
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 1010,
+              "num": [
+                3
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1009,
+          "param": [
+            {
+              "num": [
+                120
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                4
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 1010,
+              "num": [
+                4
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1009,
+          "param": [
+            {
+              "num": [
+                120
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                5
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 1010,
+              "num": [
+                5
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1009,
+          "param": [
+            {
+              "num": [
+                120
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                6
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 1010,
+              "num": [
+                6
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1009,
+          "param": [
+            {
+              "num": [
+                120
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                7
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 1010,
+              "num": [
+                7
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                80
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                2
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 1010,
+              "num": [
+                2
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                80
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                3
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 1010,
+              "num": [
+                3
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                80
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                4
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 1010,
+              "num": [
+                4
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                80
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                5
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 1010,
+              "num": [
+                5
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                80
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                6
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 1010,
+              "num": [
+                6
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                80
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1002,
+              "num": [
+                7
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 1010,
+              "num": [
+                7
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 5,
+      "durationTime": 1800
+    },
+    {
+      "id": 12011,
+      "name": "ガーディアン（剣盾）_プロテクション",
+      "text": "敵からの物理魔法ダメージ60%減少",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                40
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": [
+            {
+              "type": 7,
+              "num": [
+                1
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ]
+        },
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                40
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": [
+            {
+              "type": 8,
+              "num": [
+                1
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ]
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 0,
+      "durationTime": 450
+    },
+    {
+      "id": 12012,
+      "name": "シールドナイト_プロテクション",
+      "text": "敵からの物理魔法ダメージ60%減少",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                40
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": [
+            {
+              "type": 7,
+              "num": [
+                1
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ]
+        },
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                40
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": [
+            {
+              "type": 8,
+              "num": [
+                1
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ]
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 0,
+      "durationTime": 450
+    },
+    {
+      "id": 12013,
+      "name": "パラディン_プロテクション",
+      "text": "敵からの物理魔法ダメージ60%減少",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                40
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": [
+            {
+              "type": 7,
+              "num": [
+                1
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ]
+        },
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                40
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": [
+            {
+              "type": 8,
+              "num": [
+                1
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ]
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 0,
+      "durationTime": 450
+    },
+    {
+      "id": 12014,
+      "name": "マスターパラディン_プロテクション",
+      "text": "敵からの物理魔法ダメージ60%減少",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                40
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": [
+            {
+              "type": 7,
+              "num": [
+                1
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ]
+        },
+        {
+          "talentId": 1010,
+          "param": [
+            {
+              "num": [
+                40
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": [
+            {
+              "type": 8,
+              "num": [
+                1
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ]
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 0,
+      "durationTime": 450
+    },
+    {
       "id": 12015,
       "name": "バスティオン_プロテクション",
       "text": "敵からの物理魔法ダメージ60%減少",
@@ -363,6 +1841,270 @@
               "targetNum": []
             }
           ]
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 0,
+      "durationTime": 450
+    },
+    {
+      "id": 12021,
+      "name": "ガーディアン（こん棒）_ハイタフネス",
+      "text": "最大HPが1.5倍に上昇\r\nHPが1秒ごとに最大HPの5％回復",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1,
+          "param": [
+            {
+              "num": [
+                50
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 65,
+          "param": [
+            {
+              "num": [
+                5
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 0,
+      "durationTime": 450
+    },
+    {
+      "id": 12022,
+      "name": "デストロイヤー_ハイタフネス",
+      "text": "最大HPが1.5倍に上昇\r\nHPが1秒ごとに最大HPの5％回復",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1,
+          "param": [
+            {
+              "num": [
+                50
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 65,
+          "param": [
+            {
+              "num": [
+                5
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 0,
+      "durationTime": 450
+    },
+    {
+      "id": 12023,
+      "name": "ジャガーノート_ハイタフネス",
+      "text": "最大HPが1.5倍に上昇\r\nHPが1秒ごとに最大HPの5％回復",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1,
+          "param": [
+            {
+              "num": [
+                50
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 65,
+          "param": [
+            {
+              "num": [
+                5
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 0,
+      "durationTime": 450
+    },
+    {
+      "id": 12024,
+      "name": "ギガンティック_ハイタフネス",
+      "text": "最大HPが1.5倍に上昇\r\nHPが1秒ごとに最大HPの5％回復",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1,
+          "param": [
+            {
+              "num": [
+                50
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 65,
+          "param": [
+            {
+              "num": [
+                5
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
         }
       ],
       "isInvalidAutoSkill": 0,
@@ -985,9 +2727,9 @@
       "durationTime": 600
     },
     {
-      "id": 14031,
-      "name": "人形クラス１_カースドテリトリー",
-      "text": "呪いを付与\r\n※呪いの付与はアビリティシート\r\n　呪いの効果は呪いテーブルシート",
+      "id": 13011,
+      "name": "スナイパー（弓）_クリティカルスナイピング",
+      "text": "射程とクリティカル率増加",
       "maxLevel": 1,
       "minCoolTime": 0,
       "maxCoolTime": 0,
@@ -997,16 +2739,11 @@
       "maxCost": 0,
       "talentList": [
         {
-          "talentId": 1088,
+          "talentId": 38,
           "param": [
             {
               "num": [
-                1
-              ]
-            },
-            {
-              "num": [
-                0
+                100
               ]
             }
           ],
@@ -1015,7 +2752,24 @@
               "num": [
                 0
               ]
-            },
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 80,
+          "param": [
+            {
+              "num": [
+                30
+              ]
+            }
+          ],
+          "maxParam": [
             {
               "num": [
                 0
@@ -1035,13 +2789,13 @@
       "add_max_level": 0,
       "pointUpActionType": 1,
       "maxPoint": 100,
-      "addPoint": 6,
-      "durationTime": 30
+      "addPoint": 3,
+      "durationTime": 600
     },
     {
-      "id": 14032,
-      "name": "人形クラス２_カースドテリトリー",
-      "text": "呪いを付与\r\n※呪いの付与はアビリティシート\r\n　呪いの効果は呪いテーブルシート",
+      "id": 13012,
+      "name": "アーチャー_クリティカルスナイピング",
+      "text": "射程とクリティカル率増加",
       "maxLevel": 1,
       "minCoolTime": 0,
       "maxCoolTime": 0,
@@ -1051,16 +2805,11 @@
       "maxCost": 0,
       "talentList": [
         {
-          "talentId": 1088,
+          "talentId": 38,
           "param": [
             {
               "num": [
-                1
-              ]
-            },
-            {
-              "num": [
-                0
+                100
               ]
             }
           ],
@@ -1069,7 +2818,24 @@
               "num": [
                 0
               ]
-            },
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 80,
+          "param": [
+            {
+              "num": [
+                30
+              ]
+            }
+          ],
+          "maxParam": [
             {
               "num": [
                 0
@@ -1089,13 +2855,13 @@
       "add_max_level": 0,
       "pointUpActionType": 1,
       "maxPoint": 100,
-      "addPoint": 7,
-      "durationTime": 30
+      "addPoint": 3,
+      "durationTime": 600
     },
     {
-      "id": 14033,
-      "name": "人形クラス３_カースドテリトリー",
-      "text": "呪いを付与\r\n※呪いの付与はアビリティシート\r\n　呪いの効果は呪いテーブルシート",
+      "id": 13013,
+      "name": "ボウマスター_クリティカルスナイピング",
+      "text": "射程とクリティカル率増加",
       "maxLevel": 1,
       "minCoolTime": 0,
       "maxCoolTime": 0,
@@ -1105,16 +2871,11 @@
       "maxCost": 0,
       "talentList": [
         {
-          "talentId": 1088,
+          "talentId": 38,
           "param": [
             {
               "num": [
-                1
-              ]
-            },
-            {
-              "num": [
-                0
+                100
               ]
             }
           ],
@@ -1123,7 +2884,24 @@
               "num": [
                 0
               ]
-            },
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 80,
+          "param": [
+            {
+              "num": [
+                30
+              ]
+            }
+          ],
+          "maxParam": [
             {
               "num": [
                 0
@@ -1143,13 +2921,13 @@
       "add_max_level": 0,
       "pointUpActionType": 1,
       "maxPoint": 100,
-      "addPoint": 7,
-      "durationTime": 30
+      "addPoint": 5,
+      "durationTime": 600
     },
     {
-      "id": 14034,
-      "name": "人形クラス４_カースドテリトリー",
-      "text": "呪いを付与\r\n※呪いの付与はアビリティシート\r\n　呪いの効果は呪いテーブルシート",
+      "id": 13014,
+      "name": "アルテミス_クリティカルスナイピング",
+      "text": "射程とクリティカル率増加",
       "maxLevel": 1,
       "minCoolTime": 0,
       "maxCoolTime": 0,
@@ -1159,16 +2937,11 @@
       "maxCost": 0,
       "talentList": [
         {
-          "talentId": 1088,
+          "talentId": 38,
           "param": [
             {
               "num": [
-                1
-              ]
-            },
-            {
-              "num": [
-                0
+                100
               ]
             }
           ],
@@ -1177,7 +2950,24 @@
               "num": [
                 0
               ]
-            },
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 80,
+          "param": [
+            {
+              "num": [
+                30
+              ]
+            }
+          ],
+          "maxParam": [
             {
               "num": [
                 0
@@ -1197,62 +2987,8 @@
       "add_max_level": 0,
       "pointUpActionType": 1,
       "maxPoint": 100,
-      "addPoint": 8,
-      "durationTime": 30
-    },
-    {
-      "id": 14035,
-      "name": "人形クラス５_カースドテリトリー",
-      "text": "呪いを付与\r\n※呪いの付与はアビリティシート\r\n　呪いの効果は呪いテーブルシート",
-      "maxLevel": 1,
-      "minCoolTime": 0,
-      "maxCoolTime": 0,
-      "minDurationTime": 0,
-      "maxDurationTime": 0,
-      "minCost": 0,
-      "maxCost": 0,
-      "talentList": [
-        {
-          "talentId": 1088,
-          "param": [
-            {
-              "num": [
-                1
-              ]
-            },
-            {
-              "num": [
-                0
-              ]
-            }
-          ],
-          "maxParam": [
-            {
-              "num": [
-                0
-              ]
-            },
-            {
-              "num": [
-                0
-              ]
-            }
-          ],
-          "addMaxParam": [],
-          "timing": 1,
-          "range": 1,
-          "triggerData": [],
-          "activeData": []
-        }
-      ],
-      "isInvalidAutoSkill": 0,
-      "recipeId": 0,
-      "overChargeSkillId": 0,
-      "add_max_level": 0,
-      "pointUpActionType": 1,
-      "maxPoint": 100,
-      "addPoint": 8,
-      "durationTime": 30
+      "addPoint": 5,
+      "durationTime": 600
     },
     {
       "id": 13015,
@@ -1321,6 +3057,270 @@
       "durationTime": 600
     },
     {
+      "id": 14021,
+      "name": "ソーサラー（本）_マジックバンプ",
+      "text": "射程とクリティカル率増加",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 38,
+          "param": [
+            {
+              "num": [
+                80
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 504,
+          "param": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 3,
+      "durationTime": 600
+    },
+    {
+      "id": 14022,
+      "name": "コンジャラー_マジックバンプ",
+      "text": "射程とクリティカル率増加",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 38,
+          "param": [
+            {
+              "num": [
+                80
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 504,
+          "param": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 3,
+      "durationTime": 600
+    },
+    {
+      "id": 14023,
+      "name": "マスターコンジャラー_マジックバンプ",
+      "text": "射程とクリティカル率増加",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 38,
+          "param": [
+            {
+              "num": [
+                80
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 504,
+          "param": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 5,
+      "durationTime": 600
+    },
+    {
+      "id": 14024,
+      "name": "フィロソフィア_マジックバンプ",
+      "text": "射程とクリティカル率増加",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 38,
+          "param": [
+            {
+              "num": [
+                80
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        },
+        {
+          "talentId": 504,
+          "param": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 5,
+      "durationTime": 600
+    },
+    {
       "id": 14025,
       "name": "ディザスター_マジックバンプ",
       "text": "射程とクリティカル率増加",
@@ -1384,6 +3384,1106 @@
       "pointUpActionType": 1,
       "maxPoint": 100,
       "addPoint": 8,
+      "durationTime": 600
+    },
+    {
+      "id": 14031,
+      "name": "人形クラス１_カースドテリトリー",
+      "text": "ワーキャット",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                1
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                "!"
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                1
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 15,
+              "num": [
+                0
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                3
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 15,
+              "num": [
+                1
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 6,
+      "durationTime": 30
+    },
+    {
+      "id": 14032,
+      "name": "人形クラス２_カースドテリトリー",
+      "text": "呪いを付与\r\n※呪いの付与はアビリティシート\r\n　呪いの効果は呪いテーブルシート",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                1
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                "!"
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                1
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 15,
+              "num": [
+                0
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                3
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 15,
+              "num": [
+                1
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 7,
+      "durationTime": 30
+    },
+    {
+      "id": 14033,
+      "name": "人形クラス３_カースドテリトリー",
+      "text": "呪いを付与\r\n※呪いの付与はアビリティシート\r\n　呪いの効果は呪いテーブルシート",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                1
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                "!"
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                1
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 15,
+              "num": [
+                0
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                3
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 15,
+              "num": [
+                1
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 7,
+      "durationTime": 30
+    },
+    {
+      "id": 14034,
+      "name": "人形クラス４_カースドテリトリー",
+      "text": "呪いを付与\r\n※呪いの付与はアビリティシート\r\n　呪いの効果は呪いテーブルシート",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                1
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                "!"
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                1
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 15,
+              "num": [
+                0
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                3
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 15,
+              "num": [
+                1
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 8,
+      "durationTime": 30
+    },
+    {
+      "id": 14035,
+      "name": "人形クラス５_カースドテリトリー",
+      "text": "呪いを付与\r\n※呪いの付与はアビリティシート\r\n　呪いの効果は呪いテーブルシート",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                1
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                "!"
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                1
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 15,
+              "num": [
+                0
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        },
+        {
+          "talentId": 1088,
+          "param": [
+            {
+              "num": [
+                3
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            },
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [
+            {
+              "type": 1008,
+              "num": [
+                457
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            },
+            {
+              "type": 15,
+              "num": [
+                1
+              ],
+              "option": [
+                ""
+              ],
+              "target": 1,
+              "targetNum": []
+            }
+          ],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 8,
+      "durationTime": 30
+    },
+    {
+      "id": 16021,
+      "name": "スカウト（扇）_ウインドリフューズ",
+      "text": "一定時間、攻撃速度が増加し、攻撃した相手を後退させる",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 26,
+          "param": [
+            {
+              "num": [
+                50
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 5,
+      "durationTime": 600
+    },
+    {
+      "id": 16022,
+      "name": "エアスカウト_ウインドリフューズ",
+      "text": "一定時間、攻撃速度が増加し、攻撃した相手を後退させる",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 26,
+          "param": [
+            {
+              "num": [
+                50
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 5,
+      "durationTime": 600
+    },
+    {
+      "id": 16023,
+      "name": "エアレイダー_ウインドリフューズ",
+      "text": "一定時間、攻撃速度が増加し、攻撃した相手を後退させる",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 26,
+          "param": [
+            {
+              "num": [
+                50
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 8,
+      "durationTime": 600
+    },
+    {
+      "id": 16024,
+      "name": "スカイロード_ウインドリフューズ",
+      "text": "一定時間、攻撃速度が増加し、攻撃した相手を後退させる",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 26,
+          "param": [
+            {
+              "num": [
+                50
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 8,
+      "durationTime": 600
+    },
+    {
+      "id": 16025,
+      "name": "エアリアル_ウインドリフューズ",
+      "text": "一定時間、攻撃速度が増加し、攻撃した相手を後退させる",
+      "maxLevel": 1,
+      "minCoolTime": 0,
+      "maxCoolTime": 0,
+      "minDurationTime": 0,
+      "maxDurationTime": 0,
+      "minCost": 0,
+      "maxCost": 0,
+      "talentList": [
+        {
+          "talentId": 26,
+          "param": [
+            {
+              "num": [
+                50
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ],
+      "isInvalidAutoSkill": 0,
+      "recipeId": 0,
+      "overChargeSkillId": 0,
+      "add_max_level": 0,
+      "pointUpActionType": 1,
+      "maxPoint": 100,
+      "addPoint": 10,
       "durationTime": 600
     },
     {
@@ -2443,7 +5543,7 @@
       "add_max_level": 0,
       "pointUpActionType": 3,
       "maxPoint": 100,
-      "addPoint": 3,
+      "addPoint": 4,
       "durationTime": 300
     }
   ]

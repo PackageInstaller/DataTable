@@ -1112,7 +1112,7 @@
       "id": 210,
       "tribe": "ナベリウス",
       "ability": 210,
-      "awakedBonusText": "与ダメージ減少量が10％緩和"
+      "awakedBonusText": "編成時、悪魔の攻撃力+2％"
     },
     {
       "id": 218,
@@ -2567,6 +2567,360 @@
       "awakedBonusText": "配置中に死亡した敵の数に応じて自身の攻撃力+3％"
     },
     {
+      "id": 437,
+      "tribe": "山姥娘",
+      "ability": 437,
+      "awakedBonusText": "射程内の敵の攻撃力を自身の攻撃力の+5％分減少"
+    },
+    {
+      "id": 438,
+      "tribe": "金鬼娘",
+      "ability": 438,
+      "awakedBonusText": "金鬼娘のコンプスキル"
+    },
+    {
+      "id": 432,
+      "tribe": "だいだらぼっち娘",
+      "ability": 432,
+      "awakedBonusText": "自身の受ける物理/魔法ダメージを+5％軽減"
+    },
+    {
+      "id": 434,
+      "tribe": "雲外鏡娘",
+      "ability": 434,
+      "awakedBonusText": "即死効果が発動するHP+3%"
+    },
+    {
+      "id": 439,
+      "tribe": "からかさ小僧娘",
+      "ability": 439,
+      "awakedBonusText": "天候：雨状態時の回復参照値+5％"
+    },
+    {
+      "id": 433,
+      "tribe": "隠形鬼娘",
+      "ability": 433,
+      "awakedBonusText": "敵の背面から攻撃時、与えるダメージが+0.2倍"
+    },
+    {
+      "id": 443,
+      "tribe": "JBヴォジャノーイ娘",
+      "ability": 443,
+      "awakedBonusText": "天候雨中、自身の攻撃速度+10％"
+    },
+    {
+      "id": 440,
+      "tribe": "JBさとり娘（仮",
+      "ability": 440,
+      "awakedBonusText": "クリティカル率、クリティカル率上限、クリティカルダメージ+10％"
+    },
+    {
+      "id": 442,
+      "tribe": "JBデーモンロード娘（仮",
+      "ability": 442,
+      "awakedBonusText": "与ダメージ減少量が10％緩和"
+    },
+    {
+      "id": 441,
+      "tribe": "スターリターナー娘",
+      "ability": 441,
+      "awakedBonusText": "ショタマターの効果時間延長の攻撃回数を3回に緩和"
+    },
+    {
+      "id": 447,
+      "tribe": "ＵＦＯ娘",
+      "ability": 447,
+      "awakedBonusText": "エイリアンが配置された時、エイリアンの攻撃力を+30"
+    },
+    {
+      "id": 444,
+      "tribe": "水着リリス",
+      "ability": 444,
+      "awakedBonusText": "射程内の敵の移動速度を+10％減少\r\n攻撃した相手の攻撃速度が10秒間+3％減少"
+    },
+    {
+      "id": 446,
+      "tribe": "水着バンシー",
+      "ability": 446,
+      "awakedBonusText": "自身の射程内で敵が死亡時、味方全体の攻撃速度が5秒間+3％"
+    },
+    {
+      "id": 450,
+      "tribe": "水着チュパカブラ",
+      "ability": 450,
+      "awakedBonusText": "攻撃時に自身の攻撃力+3％分射程内の味方のHPが回復"
+    },
+    {
+      "id": 452,
+      "tribe": "水着アークエンジェル",
+      "ability": 452,
+      "awakedBonusText": "編成時光属性モンスター娘の攻撃力+3％"
+    },
+    {
+      "id": 426,
+      "tribe": "バシュム娘",
+      "ability": 426,
+      "awakedBonusText": "配置中、毒状態の敵が死亡毎に、自身のHPが最大HPの+3％回復"
+    },
+    {
+      "id": 429,
+      "tribe": "クルッル娘",
+      "ability": 429,
+      "awakedBonusText": "編成時、海魔の攻撃力、物理防御力+3％"
+    },
+    {
+      "id": 448,
+      "tribe": "ウガルル娘",
+      "ability": 448,
+      "awakedBonusText": "クリティカル率、クリティカル率上限+5%"
+    },
+    {
+      "id": 456,
+      "tribe": "水着ケンタウロス娘",
+      "ability": 456,
+      "awakedBonusText": "クリティカル率、クリティカル率上限+5％"
+    },
+    {
+      "id": 445,
+      "tribe": "水着ブリアレオース娘",
+      "ability": 445,
+      "awakedBonusText": "クリティカル率+10％"
+    },
+    {
+      "id": 453,
+      "tribe": "水着清姫娘",
+      "ability": 453,
+      "awakedBonusText": "編成時、味方の妖怪/火属性モンスター娘それぞれの攻撃力+2%"
+    },
+    {
+      "id": 451,
+      "tribe": "水着座敷童娘",
+      "ability": 451,
+      "awakedBonusText": "配置中、射程内の味方のクリティカル率、クリティカル率上限+5%"
+    },
+    {
+      "id": 458,
+      "tribe": "パワー娘",
+      "ability": 458,
+      "awakedBonusText": "編成時、全モンスター娘の攻撃力+3％"
+    },
+    {
+      "id": 464,
+      "tribe": "ルシフィナ",
+      "ability": 464,
+      "awakedBonusText": "配置中、攻撃を行った相手が【熾天使】ルシフィナから受けるダメージ+0.3倍（反撃を除く）"
+    },
+    {
+      "id": 465,
+      "tribe": "ネリス",
+      "ability": 465,
+      "awakedBonusText": "闇・光属性マス配置中、自身の攻撃力+15％"
+    },
+    {
+      "id": 466,
+      "tribe": "黒のアリス",
+      "ability": 466,
+      "awakedBonusText": "射程内の敵の物理防御力、魔法防御力、移動速度-10％"
+    },
+    {
+      "id": 467,
+      "tribe": "シンギュラリティ",
+      "ability": 467,
+      "awakedBonusText": "スキル中、敵撃破ごとに10秒自身の攻撃力+3％"
+    },
+    {
+      "id": 468,
+      "tribe": "ミニ",
+      "ability": 468,
+      "awakedBonusText": "物理攻撃の回避確率+20％"
+    },
+    {
+      "id": 459,
+      "tribe": "ケルピー娘",
+      "ability": 459,
+      "awakedBonusText": "移動速度+20％"
+    },
+    {
+      "id": 455,
+      "tribe": "ヴィーナシアン娘",
+      "ability": 455,
+      "awakedBonusText": "敵から受ける遠距離物理/遠距離魔法ダメージを+10%軽減"
+    },
+    {
+      "id": 460,
+      "tribe": "フライングヒューマノイド娘",
+      "ability": 460,
+      "awakedBonusText": "飛行する敵へ与えるダメージ+0.3倍"
+    },
+    {
+      "id": 449,
+      "tribe": "コズミックモーフ娘",
+      "ability": 449,
+      "awakedBonusText": "配置中、自身と同属性の味方の配置数1体につき、自身を含む同属性の味方の攻撃力+5％"
+    },
+    {
+      "id": 404,
+      "tribe": "T.O.W.E.R.娘",
+      "ability": 404,
+      "awakedBonusText": "編成時、全モンスター娘の最大HP、攻撃力+3%"
+    },
+    {
+      "id": 457,
+      "tribe": "ワーキャット娘",
+      "ability": 457,
+      "awakedBonusText": "射程+5"
+    },
+    {
+      "id": 472,
+      "tribe": "ハッグ娘",
+      "ability": 472,
+      "awakedBonusText": "配置中、全味方が呪詛状態の敵へ与えるダメージ+0.1倍"
+    },
+    {
+      "id": 454,
+      "tribe": "プロメテウス娘",
+      "ability": 454,
+      "awakedBonusText": "HP+5%、攻撃力+5％"
+    },
+    {
+      "id": 462,
+      "tribe": "ティアマト娘",
+      "ability": 462,
+      "awakedBonusText": "攻撃力+10％"
+    },
+    {
+      "id": 474,
+      "tribe": "フェンリル娘",
+      "ability": 474,
+      "awakedBonusText": "攻撃力+10％"
+    },
+    {
+      "id": 483,
+      "tribe": "ハロウィンローパー娘",
+      "ability": 483,
+      "awakedBonusText": "編成時、ミステリアスの攻撃力+2％"
+    },
+    {
+      "id": 475,
+      "tribe": "ハロウィングリマルキン娘",
+      "ability": 475,
+      "awakedBonusText": "火傷状態の敵が受ける魔法ダメージ+0.2倍"
+    },
+    {
+      "id": 484,
+      "tribe": "ハロウィンアラクネ娘",
+      "ability": 484,
+      "awakedBonusText": "自身が発生させる蜘蛛糸効果+5％"
+    },
+    {
+      "id": 486,
+      "tribe": "ベルグリシ娘",
+      "ability": 486,
+      "awakedBonusText": "HP+10%"
+    },
+    {
+      "id": 487,
+      "tribe": "ライトニンググリフォン娘",
+      "ability": 487,
+      "awakedBonusText": "クリティカル時、物理防御力減少効果の基本攻撃力参照値+1％"
+    },
+    {
+      "id": 485,
+      "tribe": "フェネクス娘",
+      "ability": 485,
+      "awakedBonusText": "火傷状態の敵に与えるダメージ+0.2倍"
+    },
+    {
+      "id": 488,
+      "tribe": "バエル娘",
+      "ability": 488,
+      "awakedBonusText": "編成時、味方の悪魔/闇属性モンスター娘それぞれの攻撃力+3％"
+    },
+    {
+      "id": 471,
+      "tribe": "ヴィーヴル娘",
+      "ability": 471,
+      "awakedBonusText": "編成時、味方のドラゴンの攻撃力+3％"
+    },
+    {
+      "id": 463,
+      "tribe": "バハムート娘",
+      "ability": 463,
+      "awakedBonusText": "攻撃力+5%"
+    },
+    {
+      "id": 492,
+      "tribe": "大百足娘",
+      "ability": 492,
+      "awakedBonusText": "配置中、自身の物理防御力+10%分、攻撃力が増加"
+    },
+    {
+      "id": 490,
+      "tribe": "がしゃどくろ娘",
+      "ability": 490,
+      "awakedBonusText": "自身が、HP60％以上の敵に与えるダメージ+0.2倍"
+    },
+    {
+      "id": 491,
+      "tribe": "輪入道娘",
+      "ability": 491,
+      "awakedBonusText": "火傷状態の敵に与えるダメージ+0.2倍"
+    },
+    {
+      "id": 493,
+      "tribe": "風鬼娘",
+      "ability": 493,
+      "awakedBonusText": "クリティカル率、クリティカル率上限+10％"
+    },
+    {
+      "id": 482,
+      "tribe": "クリスマスラタトスク娘",
+      "ability": 482,
+      "awakedBonusText": "移動速度+30"
+    },
+    {
+      "id": 489,
+      "tribe": "ラーワル",
+      "ability": 489,
+      "awakedBonusText": "射程内の敵が受ける魔法ダメージ+0.2倍"
+    },
+    {
+      "id": 480,
+      "tribe": "ナーチィ",
+      "ability": 480,
+      "awakedBonusText": "攻撃力+4%"
+    },
+    {
+      "id": 479,
+      "tribe": "ユラナ・ゾッタ",
+      "ability": 479,
+      "awakedBonusText": "クリティカルダメージ+20％"
+    },
+    {
+      "id": 476,
+      "tribe": "クリスマスシージャイアント娘",
+      "ability": 476,
+      "awakedBonusText": "HP+10%、攻撃力+3%"
+    },
+    {
+      "id": 461,
+      "tribe": "ブラウニー娘",
+      "ability": 461,
+      "awakedBonusText": "配置中、射程内の味方のクリティカル率+2%"
+    },
+    {
+      "id": 470,
+      "tribe": "アスタロト娘",
+      "ability": 470,
+      "awakedBonusText": "編成時、悪魔の攻撃力+2％"
+    },
+    {
+      "id": 497,
+      "tribe": "カリアッハベーラ娘",
+      "ability": 497,
+      "awakedBonusText": "天候：吹雪状態の時、敵が受ける魔法ダメージ+0.2倍"
+    },
+    {
       "id": 50001,
       "tribe": "ゴブリントークン",
       "ability": 50001,
@@ -3428,6 +3782,126 @@
       "id": 50152,
       "tribe": "ワイトロード娘トークン",
       "ability": 50152,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50153,
+      "tribe": "鏡像トークン",
+      "ability": 50153,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50154,
+      "tribe": "動く財宝箱",
+      "ability": 50154,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50155,
+      "tribe": "すずきくん",
+      "ability": 50155,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50156,
+      "tribe": "すずきくん",
+      "ability": 50156,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50157,
+      "tribe": "エネルギー発生装置",
+      "ability": 50157,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50158,
+      "tribe": "ドローントークン",
+      "ability": 50158,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50159,
+      "tribe": "改造マーメイド",
+      "ability": 50159,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50160,
+      "tribe": "ドローントークン",
+      "ability": 50160,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50161,
+      "tribe": "改造マーメイド",
+      "ability": 50161,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50162,
+      "tribe": "ウッチューロボ",
+      "ability": 50162,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50163,
+      "tribe": "リフレックス",
+      "ability": 50163,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50164,
+      "tribe": "改造ガーゴイル",
+      "ability": 50164,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50165,
+      "tribe": "X:Mine",
+      "ability": 50165,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50166,
+      "tribe": "青牛&赤牛",
+      "ability": 50166,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50167,
+      "tribe": "ご主人さま像",
+      "ability": 50167,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50168,
+      "tribe": "竜巻トークン",
+      "ability": 50168,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50169,
+      "tribe": "首席の女魔術師",
+      "ability": 50169,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50170,
+      "tribe": "新米の女冒険者",
+      "ability": 50170,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50171,
+      "tribe": "がしゃどくろトークン",
+      "ability": 50171,
+      "awakedBonusText": "ボーナスなし"
+    },
+    {
+      "id": 50172,
+      "tribe": "ラーワルトークン",
+      "ability": 50172,
       "awakedBonusText": "ボーナスなし"
     },
     {

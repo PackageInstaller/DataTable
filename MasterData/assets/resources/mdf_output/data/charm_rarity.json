@@ -1,0 +1,86 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6994956482258835728
+  },
+  "m_Name": "charm_rarity",
+  "table": [
+    {
+      "id": 17201,
+      "idName": "C1",
+      "name": "コモン",
+      "orderVal": 1,
+      "maxLevel": 1,
+      "exp": 0,
+      "expBonus": 0,
+      "rentalPointRate": 0,
+      "unitPoint": 0,
+      "sale": 0,
+      "skillLevelExp": 0,
+      "costDownExp": 0,
+      "skillFirstRate": 100,
+      "talkEventBorderTable": {
+        "talkEventBorders": []
+      }
+    },
+    {
+      "id": 21041,
+      "idName": "R1",
+      "name": "レア",
+      "orderVal": 2,
+      "maxLevel": 1,
+      "exp": 0,
+      "expBonus": 0,
+      "rentalPointRate": 0,
+      "unitPoint": 0,
+      "sale": 0,
+      "skillLevelExp": 0,
+      "costDownExp": 0,
+      "skillFirstRate": 100,
+      "talkEventBorderTable": {
+        "talkEventBorders": []
+      }
+    },
+    {
+      "id": 5460529,
+      "idName": "SR1",
+      "name": "エピック",
+      "orderVal": 3,
+      "maxLevel": 1,
+      "exp": 0,
+      "expBonus": 0,
+      "rentalPointRate": 0,
+      "unitPoint": 0,
+      "sale": 0,
+      "skillLevelExp": 0,
+      "costDownExp": 0,
+      "skillFirstRate": 100,
+      "talkEventBorderTable": {
+        "talkEventBorders": []
+      }
+    },
+    {
+      "id": 1397969457,
+      "idName": "SSR1",
+      "name": "レジェンド",
+      "orderVal": 4,
+      "maxLevel": 1,
+      "exp": 0,
+      "expBonus": 0,
+      "rentalPointRate": 0,
+      "unitPoint": 0,
+      "sale": 0,
+      "skillLevelExp": 0,
+      "costDownExp": 0,
+      "skillFirstRate": 100,
+      "talkEventBorderTable": {
+        "talkEventBorders": []
+      }
+    }
+  ]
+}

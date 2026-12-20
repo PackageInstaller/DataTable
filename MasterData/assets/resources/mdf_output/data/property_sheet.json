@@ -36,11 +36,11 @@
     },
     {
       "m_key": 6,
-      "m_value": 700
+      "m_value": 800
     },
     {
       "m_key": 7,
-      "m_value": 700
+      "m_value": 800
     },
     {
       "m_key": 8,
@@ -200,11 +200,11 @@
     },
     {
       "m_key": 46,
-      "m_value": 27
+      "m_value": 29
     },
     {
       "m_key": 47,
-      "m_value": 9999
+      "m_value": 99999
     },
     {
       "m_key": 48,
@@ -283,8 +283,12 @@
       "m_value": 10607
     },
     {
+      "m_key": 85,
+      "m_value": 10607
+    },
+    {
       "m_key": 65,
-      "m_value": 29
+      "m_value": 38
     },
     {
       "m_key": 66,
@@ -328,27 +332,31 @@
     },
     {
       "m_key": 79,
-      "m_value": 20
+      "m_value": 40
     },
     {
       "m_key": 80,
-      "m_value": 200
+      "m_value": 400
     },
     {
       "m_key": 81,
-      "m_value": 10
+      "m_value": 20
     },
     {
       "m_key": 82,
-      "m_value": 200
+      "m_value": 400
     },
     {
       "m_key": 83,
-      "m_value": 5
+      "m_value": 10
     },
     {
       "m_key": 84,
-      "m_value": 100
+      "m_value": 200
+    },
+    {
+      "m_key": 86,
+      "m_value": 9999
     }
   ],
   "m_propertyIntArray": [
@@ -551,6 +559,10 @@
       "m_value": "unit_lv_buff"
     },
     {
+      "m_key": 26,
+      "m_value": "temple_tower_open"
+    },
+    {
       "m_key": 19,
       "m_value": "1.1.0"
     },
@@ -573,6 +585,10 @@
     {
       "m_key": 23,
       "m_value": "00BFFF"
+    },
+    {
+      "m_key": 27,
+      "m_value": "pt_temple01_charm"
     }
   ]
 }

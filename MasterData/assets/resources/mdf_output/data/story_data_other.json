@@ -947,6 +947,110 @@
       "startDate": ""
     },
     {
+      "id": 37,
+      "story_category": 3,
+      "story_id": "295",
+      "title": "電気アンマで反省を！",
+      "chapter_name": "character",
+      "scenario_name": "10295C0_Nml",
+      "next_id": 38,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 295,
+      "unlock_condition_type": 1,
+      "unlock_condition_value": "11407",
+      "startDate": ""
+    },
+    {
+      "id": 38,
+      "story_category": 3,
+      "story_id": "295",
+      "title": "電気アンマで反省を！",
+      "chapter_name": "character",
+      "scenario_name": "10295C1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 295,
+      "unlock_condition_type": 0,
+      "unlock_condition_value": "",
+      "startDate": ""
+    },
+    {
+      "id": 39,
+      "story_category": 3,
+      "story_id": "23",
+      "title": "チェンジ相棒",
+      "chapter_name": "character",
+      "scenario_name": "10023C0_Nml",
+      "next_id": 40,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 23,
+      "unlock_condition_type": 1,
+      "unlock_condition_value": "11505",
+      "startDate": ""
+    },
+    {
+      "id": 40,
+      "story_category": 3,
+      "story_id": "23",
+      "title": "チェンジ相棒",
+      "chapter_name": "character",
+      "scenario_name": "10023C1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 23,
+      "unlock_condition_type": 0,
+      "unlock_condition_value": "",
+      "startDate": ""
+    },
+    {
       "id": 20001,
       "story_category": 3,
       "story_id": "25",
@@ -2039,58 +2143,6 @@
       "startDate": ""
     },
     {
-      "id": 20043,
-      "story_category": 3,
-      "story_id": "295",
-      "title": "電気アンマで反省を！",
-      "chapter_name": "character",
-      "scenario_name": "10295C0_Nml",
-      "next_id": 20044,
-      "next_view_id": 0,
-      "view_priority": 0,
-      "r18": 0,
-      "always": 0,
-      "rewardtable": {
-        "m_rewards": [
-          {
-            "m_walletCategory": "",
-            "m_walletName": "",
-            "m_count": 0
-          }
-        ]
-      },
-      "unit_card_id": 295,
-      "unlock_condition_type": 2,
-      "unlock_condition_value": "56020",
-      "startDate": ""
-    },
-    {
-      "id": 20044,
-      "story_category": 3,
-      "story_id": "295",
-      "title": "電気アンマで反省を！",
-      "chapter_name": "character",
-      "scenario_name": "10295C1_R18",
-      "next_id": 0,
-      "next_view_id": 0,
-      "view_priority": 0,
-      "r18": 1,
-      "always": 0,
-      "rewardtable": {
-        "m_rewards": [
-          {
-            "m_walletCategory": "",
-            "m_walletName": "",
-            "m_count": 0
-          }
-        ]
-      },
-      "unit_card_id": 295,
-      "unlock_condition_type": 0,
-      "unlock_condition_value": "",
-      "startDate": ""
-    },
-    {
       "id": 20045,
       "story_category": 3,
       "story_id": "41",
@@ -2294,6 +2346,214 @@
         ]
       },
       "unit_card_id": 169,
+      "unlock_condition_type": 0,
+      "unlock_condition_value": "",
+      "startDate": ""
+    },
+    {
+      "id": 20053,
+      "story_category": 3,
+      "story_id": "99",
+      "title": "背徳の極致へ",
+      "chapter_name": "character",
+      "scenario_name": "10099C0_Nml",
+      "next_id": 20054,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 99,
+      "unlock_condition_type": 2,
+      "unlock_condition_value": "56504",
+      "startDate": ""
+    },
+    {
+      "id": 20054,
+      "story_category": 3,
+      "story_id": "99",
+      "title": "背徳の極致へ",
+      "chapter_name": "character",
+      "scenario_name": "10099C1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 99,
+      "unlock_condition_type": 0,
+      "unlock_condition_value": "",
+      "startDate": ""
+    },
+    {
+      "id": 20055,
+      "story_category": 3,
+      "story_id": "253",
+      "title": "再生の粘体",
+      "chapter_name": "character",
+      "scenario_name": "10253C0_Nml",
+      "next_id": 20056,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 253,
+      "unlock_condition_type": 2,
+      "unlock_condition_value": "56505",
+      "startDate": ""
+    },
+    {
+      "id": 20056,
+      "story_category": 3,
+      "story_id": "253",
+      "title": "再生の粘体",
+      "chapter_name": "character",
+      "scenario_name": "10253C1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 253,
+      "unlock_condition_type": 0,
+      "unlock_condition_value": "",
+      "startDate": ""
+    },
+    {
+      "id": 20057,
+      "story_category": 3,
+      "story_id": "115",
+      "title": "ギリギリの恐怖と快楽",
+      "chapter_name": "character",
+      "scenario_name": "10115C0_Nml",
+      "next_id": 20058,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 115,
+      "unlock_condition_type": 2,
+      "unlock_condition_value": "56506",
+      "startDate": ""
+    },
+    {
+      "id": 20058,
+      "story_category": 3,
+      "story_id": "115",
+      "title": "ギリギリの恐怖と快楽",
+      "chapter_name": "character",
+      "scenario_name": "10115C1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 115,
+      "unlock_condition_type": 0,
+      "unlock_condition_value": "",
+      "startDate": ""
+    },
+    {
+      "id": 20059,
+      "story_category": 3,
+      "story_id": "78",
+      "title": "大事な下ごしらえ",
+      "chapter_name": "character",
+      "scenario_name": "10078C0_Nml",
+      "next_id": 20060,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 78,
+      "unlock_condition_type": 2,
+      "unlock_condition_value": "56507",
+      "startDate": ""
+    },
+    {
+      "id": 20060,
+      "story_category": 3,
+      "story_id": "78",
+      "title": "大事な下ごしらえ",
+      "chapter_name": "character",
+      "scenario_name": "10078C1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 78,
       "unlock_condition_type": 0,
       "unlock_condition_value": "",
       "startDate": ""
@@ -2565,6 +2825,58 @@
       "title": "オシャレ革命……にゃん！",
       "chapter_name": "character",
       "scenario_name": "30005G1_R18",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 1,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 30005,
+      "unlock_condition_type": 0,
+      "unlock_condition_value": "",
+      "startDate": ""
+    },
+    {
+      "id": 30012,
+      "story_category": 3,
+      "story_id": "30005",
+      "title": "リズムパラダイス",
+      "chapter_name": "character",
+      "scenario_name": "30005H0_Nml",
+      "next_id": 30013,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 30005,
+      "unlock_condition_type": 4,
+      "unlock_condition_value": "2048",
+      "startDate": ""
+    },
+    {
+      "id": 30013,
+      "story_category": 3,
+      "story_id": "30005",
+      "title": "リズムパラダイス",
+      "chapter_name": "character",
+      "scenario_name": "30005H1_R18",
       "next_id": 0,
       "next_view_id": 0,
       "view_priority": 0,
@@ -3394,7 +3706,7 @@
       "id": 120012,
       "story_category": 3,
       "story_id": "1000",
-      "title": "ジャイアント_男勇者",
+      "title": "フレッシュゴーレム_女魔術師A",
       "chapter_name": "premiumbattle",
       "scenario_name": "Pb49008A0Nml",
       "next_id": 0,
@@ -3420,9 +3732,113 @@
       "id": 120013,
       "story_category": 3,
       "story_id": "1000",
-      "title": "ミノタウロス_男剣士",
+      "title": "ドッペルゲンガー_女僧侶",
       "chapter_name": "premiumbattle",
       "scenario_name": "Pb49010A0Nml",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 30005,
+      "unlock_condition_type": 0,
+      "unlock_condition_value": "",
+      "startDate": ""
+    },
+    {
+      "id": 120014,
+      "story_category": 3,
+      "story_id": "1000",
+      "title": "バイコーン_女僧侶B",
+      "chapter_name": "premiumbattle",
+      "scenario_name": "Pb49013A0Nml",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 30005,
+      "unlock_condition_type": 0,
+      "unlock_condition_value": "",
+      "startDate": ""
+    },
+    {
+      "id": 120015,
+      "story_category": 3,
+      "story_id": "1000",
+      "title": "アプサラス_女剣士A",
+      "chapter_name": "premiumbattle",
+      "scenario_name": "Pb49009A0Nml",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 30005,
+      "unlock_condition_type": 0,
+      "unlock_condition_value": "",
+      "startDate": ""
+    },
+    {
+      "id": 120016,
+      "story_category": 3,
+      "story_id": "1000",
+      "title": "レッドキャップ_女魔術師Ｂ",
+      "chapter_name": "premiumbattle",
+      "scenario_name": "Pb49050A1Nml",
+      "next_id": 0,
+      "next_view_id": 0,
+      "view_priority": 0,
+      "r18": 0,
+      "always": 0,
+      "rewardtable": {
+        "m_rewards": [
+          {
+            "m_walletCategory": "",
+            "m_walletName": "",
+            "m_count": 0
+          }
+        ]
+      },
+      "unit_card_id": 30005,
+      "unlock_condition_type": 0,
+      "unlock_condition_value": "",
+      "startDate": ""
+    },
+    {
+      "id": 120017,
+      "story_category": 3,
+      "story_id": "1000",
+      "title": "アルミラージ_新米女剣士",
+      "chapter_name": "premiumbattle",
+      "scenario_name": "Pb49037A1Nml",
       "next_id": 0,
       "next_view_id": 0,
       "view_priority": 0,

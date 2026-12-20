@@ -1,0 +1,68 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3656619731062001044
+  },
+  "m_Name": "charm_ability_meta_data",
+  "table": [
+    {
+      "id": 1,
+      "talentId": 3,
+      "text": "HP+{0}",
+      "searchName": "HP"
+    },
+    {
+      "id": 2,
+      "talentId": 8,
+      "text": "攻撃力+{0}",
+      "searchName": "攻撃力"
+    },
+    {
+      "id": 3,
+      "talentId": 13,
+      "text": "物理防御力+{0}",
+      "searchName": "物理防御力"
+    },
+    {
+      "id": 4,
+      "talentId": 18,
+      "text": "魔法防御力+{0}",
+      "searchName": "魔法防御力"
+    },
+    {
+      "id": 5,
+      "talentId": 26,
+      "text": "攻撃速度+{0}％",
+      "searchName": "攻撃速度"
+    },
+    {
+      "id": 6,
+      "talentId": 80,
+      "text": "クリティカル率+{0}％",
+      "searchName": "CRI率"
+    },
+    {
+      "id": 7,
+      "talentId": 84,
+      "text": "クリティカルダメージ+{0}％",
+      "searchName": "CRIダメージ"
+    },
+    {
+      "id": 8,
+      "talentId": 34,
+      "text": "攻撃間隔-{0}",
+      "searchName": "攻撃間隔"
+    },
+    {
+      "id": 9,
+      "talentId": 60,
+      "text": "出撃コスト-{0}",
+      "searchName": "出撃コスト"
+    }
+  ]
+}

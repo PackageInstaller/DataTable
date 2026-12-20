@@ -1,0 +1,374 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1426574973410489455
+  },
+  "m_Name": "temple_tower_point_generation",
+  "table": [
+    {
+      "table_id": 1,
+      "total_score_threshold": 1,
+      "generate_point": 10,
+      "wallet_name": "wallet.event.pt_temple01"
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 13000,
+      "generate_point": 20,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 26000,
+      "generate_point": 30,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 39000,
+      "generate_point": 40,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 52000,
+      "generate_point": 50,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 65000,
+      "generate_point": 60,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 78000,
+      "generate_point": 70,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 91000,
+      "generate_point": 80,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 104000,
+      "generate_point": 90,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 117000,
+      "generate_point": 100,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 130000,
+      "generate_point": 110,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 143000,
+      "generate_point": 120,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 156000,
+      "generate_point": 130,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 169000,
+      "generate_point": 140,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 182000,
+      "generate_point": 150,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 195000,
+      "generate_point": 160,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 208000,
+      "generate_point": 170,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 221000,
+      "generate_point": 180,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 234000,
+      "generate_point": 190,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 247000,
+      "generate_point": 200,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 260000,
+      "generate_point": 210,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 273000,
+      "generate_point": 220,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 286000,
+      "generate_point": 230,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 299000,
+      "generate_point": 240,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 312000,
+      "generate_point": 250,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 325000,
+      "generate_point": 260,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 338000,
+      "generate_point": 270,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 351000,
+      "generate_point": 280,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 364000,
+      "generate_point": 290,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 377000,
+      "generate_point": 300,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 390000,
+      "generate_point": 310,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 403000,
+      "generate_point": 320,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 416000,
+      "generate_point": 330,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 429000,
+      "generate_point": 340,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 442000,
+      "generate_point": 350,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 455000,
+      "generate_point": 360,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 468000,
+      "generate_point": 370,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 481000,
+      "generate_point": 380,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 494000,
+      "generate_point": 390,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 507000,
+      "generate_point": 400,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 520000,
+      "generate_point": 410,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 533000,
+      "generate_point": 420,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 546000,
+      "generate_point": 430,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 559000,
+      "generate_point": 440,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 572000,
+      "generate_point": 450,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 585000,
+      "generate_point": 460,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 598000,
+      "generate_point": 470,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 611000,
+      "generate_point": 480,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 624000,
+      "generate_point": 490,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 1,
+      "total_score_threshold": 637000,
+      "generate_point": 500,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 2,
+      "total_score_threshold": 1,
+      "generate_point": 10,
+      "wallet_name": "wallet.event.pt_temple01_charm"
+    },
+    {
+      "table_id": 2,
+      "total_score_threshold": 39000,
+      "generate_point": 20,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 2,
+      "total_score_threshold": 169000,
+      "generate_point": 30,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 2,
+      "total_score_threshold": 201000,
+      "generate_point": 40,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 2,
+      "total_score_threshold": 299000,
+      "generate_point": 50,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 2,
+      "total_score_threshold": 338000,
+      "generate_point": 60,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 2,
+      "total_score_threshold": 377000,
+      "generate_point": 70,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 2,
+      "total_score_threshold": 481000,
+      "generate_point": 80,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 2,
+      "total_score_threshold": 546000,
+      "generate_point": 90,
+      "wallet_name": ""
+    },
+    {
+      "table_id": 2,
+      "total_score_threshold": 637000,
+      "generate_point": 100,
+      "wallet_name": ""
+    }
+  ]
+}

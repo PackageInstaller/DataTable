@@ -36,6 +36,28 @@
           "range": 1,
           "triggerData": [],
           "activeData": []
+        },
+        {
+          "talentId": 1146,
+          "param": [
+            {
+              "num": [
+                56
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
         }
       ]
     },
@@ -79,6 +101,93 @@
             {
               "num": [
                 10000
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "isOwnerLostNoDestroy": 1,
+      "range": 1,
+      "talentList": [
+        {
+          "talentId": 1146,
+          "param": [
+            {
+              "num": [
+                10005
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "isOwnerLostNoDestroy": 1,
+      "range": 1,
+      "talentList": [
+        {
+          "talentId": 1146,
+          "param": [
+            {
+              "num": [
+                10006
+              ]
+            }
+          ],
+          "maxParam": [
+            {
+              "num": [
+                0
+              ]
+            }
+          ],
+          "addMaxParam": [],
+          "timing": 1,
+          "range": 1,
+          "triggerData": [],
+          "activeData": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "isOwnerLostNoDestroy": 1,
+      "range": 1,
+      "talentList": [
+        {
+          "talentId": 1146,
+          "param": [
+            {
+              "num": [
+                10007
               ]
             }
           ],

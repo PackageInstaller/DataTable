@@ -9,5 +9,83 @@
     "m_PathID": -7755284428700882200
   },
   "m_Name": "season_pass_data",
-  "table": []
+  "table": [
+    {
+      "id": 5,
+      "pass_id": 9100,
+      "display_name": "マンスリーパス_6月",
+      "start_dt": "2026/06/01 05:00",
+      "end_dt": "2026/06/28 23:59:59",
+      "close_dt": "2026/06/30 23:59:59",
+      "view_time_span": "72:00:00",
+      "chara_id": 22,
+      "layout_id": 2
+    },
+    {
+      "id": 6,
+      "pass_id": 9101,
+      "display_name": "マンスリーパス_7月",
+      "start_dt": "2026/07/01 05:00",
+      "end_dt": "2026/07/28 23:59:59",
+      "close_dt": "2026/07/31 23:59:59",
+      "view_time_span": "72:00:00",
+      "chara_id": 22,
+      "layout_id": 2
+    },
+    {
+      "id": 7,
+      "pass_id": 9102,
+      "display_name": "マンスリーパス_8月",
+      "start_dt": "2026/08/01 05:00",
+      "end_dt": "2026/08/28 23:59:59",
+      "close_dt": "2026/08/31 23:59:59",
+      "view_time_span": "72:00:00",
+      "chara_id": 452,
+      "layout_id": 3
+    },
+    {
+      "id": 8,
+      "pass_id": 9103,
+      "display_name": "マンスリーパス_9月",
+      "start_dt": "2026/09/01 05:00",
+      "end_dt": "2026/09/28 23:59:59",
+      "close_dt": "2026/09/30 23:59:59",
+      "view_time_span": "72:00:00",
+      "chara_id": 458,
+      "layout_id": 4
+    },
+    {
+      "id": 9,
+      "pass_id": 9104,
+      "display_name": "マンスリーパス_10月",
+      "start_dt": "2026/10/01 05:00",
+      "end_dt": "2026/10/28 23:59:59",
+      "close_dt": "2026/10/31 23:59:59",
+      "view_time_span": "72:00:00",
+      "chara_id": 459,
+      "layout_id": 3
+    },
+    {
+      "id": 10,
+      "pass_id": 9105,
+      "display_name": "マンスリーパス_11月",
+      "start_dt": "2026/11/01 05:00",
+      "end_dt": "2026/11/28 23:59:59",
+      "close_dt": "2026/11/30 23:59:59",
+      "view_time_span": "72:00:00",
+      "chara_id": 485,
+      "layout_id": 4
+    },
+    {
+      "id": 11,
+      "pass_id": 9106,
+      "display_name": "マンスリーパス_12月",
+      "start_dt": "2026/12/01 05:00",
+      "end_dt": "2026/12/28 23:59:59",
+      "close_dt": "2026/12/31 23:59:59",
+      "view_time_span": "72:00:00",
+      "chara_id": 471,
+      "layout_id": 3
+    }
+  ]
 }
