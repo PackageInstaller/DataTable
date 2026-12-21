@@ -5182,5 +5182,365 @@
     "timeline": "AssaultSkill",
     "name": "救済の光",
     "description": "敵全体の福音Lvを5上昇（最大5） / 敵全体に【15HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / ノックバック（小）"
+  },
+  {
+    "id": 20441010101,
+    "asset_id": "2044101",
+    "ai_id": "1",
+    "skill_type": 10,
+    "timeline": "Attack001",
+    "name": "",
+    "description": "ランダムな敵キャラクター1体を中心とした範囲内にいる敵全体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 獄炎【{[PRJCTL.LAND.ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{[PRJCTL.LAND.ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】を付与"
+  },
+  {
+    "id": 20441010102,
+    "asset_id": "2044101",
+    "ai_id": "1",
+    "skill_type": 20,
+    "timeline": "BurnHeart",
+    "name": "バーンハート",
+    "description": "自身の業火Lvが炎上状態の敵の数に応じて増加 / マナを吸収させることで増加量が減少する\n\n業火：Lvに応じて攻撃力・防御力・弱体耐性が上昇する状態"
+  },
+  {
+    "id": 20441010103,
+    "asset_id": "2044101",
+    "ai_id": "1",
+    "skill_type": 20,
+    "timeline": "Inferno",
+    "name": "インフェルノ",
+    "description": "前方範囲内の敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 獄炎【{[ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{{[ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】を付与 / ノックバック（小）"
+  },
+  {
+    "id": 20441010104,
+    "asset_id": "2044101",
+    "ai_id": "1",
+    "skill_type": 20,
+    "timeline": "FireRain",
+    "name": "ファイアレイン",
+    "description": "ランダムな敵{[TARGET_COUNT]}体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 20441010105,
+    "asset_id": "2044101",
+    "ai_id": "1",
+    "skill_type": 20,
+    "timeline": "FlameCure",
+    "name": "フレームキュア",
+    "description": "炎上状態の敵の数に応じて自身のHPを回復 / 対象に付与されている紋章を10個消去"
+  },
+  {
+    "id": 20441010106,
+    "asset_id": "2044101",
+    "ai_id": "1",
+    "skill_type": 20,
+    "timeline": "TimetoNightmare",
+    "name": "タイムトゥナイトメア",
+    "description": "自身の業火Lvを減少 / 減少した数に応じて「彷徨える者たち」を召喚 / 一定時間後に吸収した数に応じて自身に業火・被ダメージ減少・会心率UP・会心ダメージ倍率UPを付与\n\n「彷徨える者たち」を召喚している間、自身は行動を行わず、ダメージを受けない"
+  },
+  {
+    "id": 20441010107,
+    "asset_id": "2044101",
+    "ai_id": "1",
+    "skill_type": 20,
+    "timeline": "FlameGeyser",
+    "name": "フレームガイザー",
+    "description": "防御力が最も高い敵キャラクター2体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 20441010108,
+    "asset_id": "2044101",
+    "ai_id": "1",
+    "skill_type": 40,
+    "timeline": "AssaultSkill",
+    "name": "プルガトリオ",
+    "description": "敵全体に【10HIT / 合計最大HP{[DAMAGE.HP_RATIO_PERCENT]}】ダメージ / 【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ /  獄炎【{[ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{{[ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】 / ノックバック（中）"
+  },
+  {
+    "id": 20441010201,
+    "asset_id": "2044101",
+    "ai_id": "2",
+    "skill_type": 10,
+    "timeline": "Attack001",
+    "name": "",
+    "description": "ランダムな敵キャラクター1体を中心とした範囲内にいる敵全体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 獄炎【{[PRJCTL.LAND.ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{[PRJCTL.LAND.ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】を付与"
+  },
+  {
+    "id": 20441010202,
+    "asset_id": "2044101",
+    "ai_id": "2",
+    "skill_type": 20,
+    "timeline": "BurnHeart",
+    "name": "バーンハート",
+    "description": "自身の業火Lvが炎上状態の敵の数に応じて増加 / マナを吸収させることで増加量が減少する\n\n業火：Lvに応じて攻撃力・防御力・弱体耐性が上昇する状態"
+  },
+  {
+    "id": 20441010203,
+    "asset_id": "2044101",
+    "ai_id": "2",
+    "skill_type": 20,
+    "timeline": "Inferno",
+    "name": "インフェルノ",
+    "description": "前方範囲内の敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 獄炎【{[ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{{[ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】を付与 / ノックバック（小）"
+  },
+  {
+    "id": 20441010204,
+    "asset_id": "2044101",
+    "ai_id": "2",
+    "skill_type": 20,
+    "timeline": "FireRain",
+    "name": "ファイアレイン",
+    "description": "ランダムな敵{[TARGET_COUNT]}体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 20441010205,
+    "asset_id": "2044101",
+    "ai_id": "2",
+    "skill_type": 20,
+    "timeline": "FlameCure",
+    "name": "フレームキュア",
+    "description": "炎上状態の敵の数に応じて自身のHPを回復 / 対象に付与されている紋章を10個消去"
+  },
+  {
+    "id": 20441010206,
+    "asset_id": "2044101",
+    "ai_id": "2",
+    "skill_type": 20,
+    "timeline": "TimetoNightmare",
+    "name": "タイムトゥナイトメア",
+    "description": "自身の業火Lvを減少 / 減少した数に応じて「彷徨える者たち」を召喚 / 一定時間後に吸収した数に応じて自身に業火・被ダメージ減少・会心率UP・会心ダメージ倍率UPを付与\n\n「彷徨える者たち」を召喚している間、自身は行動を行わず、ダメージを受けない"
+  },
+  {
+    "id": 20441010207,
+    "asset_id": "2044101",
+    "ai_id": "2",
+    "skill_type": 20,
+    "timeline": "FlameGeyser",
+    "name": "フレームガイザー",
+    "description": "防御力が最も高い敵キャラクター2体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 20441010208,
+    "asset_id": "2044101",
+    "ai_id": "2",
+    "skill_type": 40,
+    "timeline": "AssaultSkill",
+    "name": "プルガトリオ",
+    "description": "敵全体に【10HIT / 合計最大HP{[DAMAGE.HP_RATIO_PERCENT]}】ダメージ / 【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ /  獄炎【{[ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{{[ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】 / ノックバック（中）"
+  },
+  {
+    "id": 20441010301,
+    "asset_id": "2044101",
+    "ai_id": "3",
+    "skill_type": 10,
+    "timeline": "Attack001",
+    "name": "",
+    "description": "ランダムな敵キャラクター1体を中心とした範囲内にいる敵全体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 獄炎【{[PRJCTL.LAND.ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{[PRJCTL.LAND.ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】を付与"
+  },
+  {
+    "id": 20441010302,
+    "asset_id": "2044101",
+    "ai_id": "3",
+    "skill_type": 20,
+    "timeline": "BurnHeart",
+    "name": "バーンハート",
+    "description": "自身の業火Lvが炎上状態の敵の数に応じて増加 / マナを吸収させることで増加量が減少する\n\n業火：Lvに応じて攻撃力・防御力・弱体耐性が上昇する状態"
+  },
+  {
+    "id": 20441010303,
+    "asset_id": "2044101",
+    "ai_id": "3",
+    "skill_type": 20,
+    "timeline": "Inferno",
+    "name": "インフェルノ",
+    "description": "前方範囲内の敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 獄炎【{[ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{{[ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】を付与 / ノックバック（小）"
+  },
+  {
+    "id": 20441010304,
+    "asset_id": "2044101",
+    "ai_id": "3",
+    "skill_type": 20,
+    "timeline": "FireRain",
+    "name": "ファイアレイン",
+    "description": "ランダムな敵{[TARGET_COUNT]}体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 20441010305,
+    "asset_id": "2044101",
+    "ai_id": "3",
+    "skill_type": 20,
+    "timeline": "FlameCure",
+    "name": "フレームキュア",
+    "description": "炎上状態の敵の数に応じて自身のHPを回復 / 対象に付与されている紋章を10個消去"
+  },
+  {
+    "id": 20441010306,
+    "asset_id": "2044101",
+    "ai_id": "3",
+    "skill_type": 20,
+    "timeline": "TimetoNightmare",
+    "name": "タイムトゥナイトメア",
+    "description": "自身の業火Lvを減少 / 減少した数に応じて「彷徨える者たち」を召喚 / 一定時間後に吸収した数に応じて自身に業火・被ダメージ減少・会心率UP・会心ダメージ倍率UPを付与\n\n「彷徨える者たち」を召喚している間、自身は行動を行わず、ダメージを受けない"
+  },
+  {
+    "id": 20441010307,
+    "asset_id": "2044101",
+    "ai_id": "3",
+    "skill_type": 20,
+    "timeline": "FlameGeyser",
+    "name": "フレームガイザー",
+    "description": "防御力が最も高い敵キャラクター2体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 20441010308,
+    "asset_id": "2044101",
+    "ai_id": "3",
+    "skill_type": 40,
+    "timeline": "AssaultSkill",
+    "name": "プルガトリオ",
+    "description": "敵全体に【10HIT / 合計最大HP{[DAMAGE.HP_RATIO_PERCENT]}】ダメージ / 【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ /  獄炎【{[ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{{[ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】 / ノックバック（中）"
+  },
+  {
+    "id": 20441010401,
+    "asset_id": "2044101",
+    "ai_id": "4",
+    "skill_type": 10,
+    "timeline": "Attack001",
+    "name": "",
+    "description": "ランダムな敵キャラクター1体を中心とした範囲内にいる敵全体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 獄炎【{[PRJCTL.LAND.ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{[PRJCTL.LAND.ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】を付与"
+  },
+  {
+    "id": 20441010402,
+    "asset_id": "2044101",
+    "ai_id": "4",
+    "skill_type": 20,
+    "timeline": "BurnHeart",
+    "name": "バーンハート",
+    "description": "自身の業火Lvが炎上状態の敵の数に応じて増加 / マナを吸収させることで増加量が減少する\n\n業火：Lvに応じて攻撃力・防御力・弱体耐性が上昇する状態"
+  },
+  {
+    "id": 20441010403,
+    "asset_id": "2044101",
+    "ai_id": "4",
+    "skill_type": 20,
+    "timeline": "Inferno",
+    "name": "インフェルノ",
+    "description": "前方範囲内の敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 獄炎【{[ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{{[ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】を付与 / ノックバック（小）"
+  },
+  {
+    "id": 20441010404,
+    "asset_id": "2044101",
+    "ai_id": "4",
+    "skill_type": 20,
+    "timeline": "FireRain",
+    "name": "ファイアレイン",
+    "description": "ランダムな敵{[TARGET_COUNT]}体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 20441010405,
+    "asset_id": "2044101",
+    "ai_id": "4",
+    "skill_type": 20,
+    "timeline": "FlameCure",
+    "name": "フレームキュア",
+    "description": "炎上状態の敵の数に応じて自身のHPを回復 / 対象に付与されている紋章を10個消去"
+  },
+  {
+    "id": 20441010406,
+    "asset_id": "2044101",
+    "ai_id": "4",
+    "skill_type": 20,
+    "timeline": "TimetoNightmare",
+    "name": "タイムトゥナイトメア",
+    "description": "自身の業火Lvを減少 / 減少した数に応じて「彷徨える者たち」を召喚 / 一定時間後に吸収した数に応じて自身に業火・被ダメージ減少・会心率UP・会心ダメージ倍率UPを付与\n\n「彷徨える者たち」を召喚している間、自身は行動を行わず、ダメージを受けない"
+  },
+  {
+    "id": 20441010407,
+    "asset_id": "2044101",
+    "ai_id": "4",
+    "skill_type": 20,
+    "timeline": "FlameGeyser",
+    "name": "フレームガイザー",
+    "description": "防御力が最も高い敵キャラクター2体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 20441010408,
+    "asset_id": "2044101",
+    "ai_id": "4",
+    "skill_type": 40,
+    "timeline": "AssaultSkill",
+    "name": "プルガトリオ",
+    "description": "敵全体に【10HIT / 合計最大HP{[DAMAGE.HP_RATIO_PERCENT]}】ダメージ / 【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ /  獄炎【{[ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{{[ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】 / ノックバック（中）"
+  },
+  {
+    "id": 20441010501,
+    "asset_id": "2044101",
+    "ai_id": "5",
+    "skill_type": 10,
+    "timeline": "Attack001",
+    "name": "",
+    "description": "ランダムな敵キャラクター1体を中心とした範囲内にいる敵全体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 獄炎【{[PRJCTL.LAND.ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{[PRJCTL.LAND.ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】を付与"
+  },
+  {
+    "id": 20441010502,
+    "asset_id": "2044101",
+    "ai_id": "5",
+    "skill_type": 20,
+    "timeline": "BurnHeart",
+    "name": "バーンハート",
+    "description": "自身の業火Lvが炎上状態の敵の数に応じて増加 / マナを吸収させることで増加量が減少する\n\n業火：Lvに応じて攻撃力・防御力・弱体耐性が上昇する状態"
+  },
+  {
+    "id": 20441010503,
+    "asset_id": "2044101",
+    "ai_id": "5",
+    "skill_type": 20,
+    "timeline": "Inferno",
+    "name": "インフェルノ",
+    "description": "前方範囲内の敵全体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 獄炎【{[ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{{[ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】を付与 / ノックバック（小）"
+  },
+  {
+    "id": 20441010504,
+    "asset_id": "2044101",
+    "ai_id": "5",
+    "skill_type": 20,
+    "timeline": "FireRain",
+    "name": "ファイアレイン",
+    "description": "ランダムな敵{[TARGET_COUNT]}体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 20441010505,
+    "asset_id": "2044101",
+    "ai_id": "5",
+    "skill_type": 20,
+    "timeline": "FlameCure",
+    "name": "フレームキュア",
+    "description": "炎上状態の敵の数に応じて自身のHPを回復 / 対象に付与されている紋章を10個消去"
+  },
+  {
+    "id": 20441010506,
+    "asset_id": "2044101",
+    "ai_id": "5",
+    "skill_type": 20,
+    "timeline": "TimetoNightmare",
+    "name": "タイムトゥナイトメア",
+    "description": "自身の業火Lvを減少 / 減少した数に応じて「彷徨える者たち」を召喚 / 一定時間後に吸収した数に応じて自身に業火・被ダメージ減少・会心率UP・会心ダメージ倍率UPを付与\n\n「彷徨える者たち」を召喚している間、自身は行動を行わず、ダメージを受けない"
+  },
+  {
+    "id": 20441010507,
+    "asset_id": "2044101",
+    "ai_id": "5",
+    "skill_type": 20,
+    "timeline": "FlameGeyser",
+    "name": "フレームガイザー",
+    "description": "防御力が最も高い敵キャラクター2体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 20441010508,
+    "asset_id": "2044101",
+    "ai_id": "5",
+    "skill_type": 40,
+    "timeline": "AssaultSkill",
+    "name": "プルガトリオ",
+    "description": "敵全体に【10HIT / 合計最大HP{[DAMAGE.HP_RATIO_PERCENT]}】ダメージ / 【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ /  獄炎【{[ABNORMAL.HELLBURNT.STACK_INCREASE]}スタック / 成功率:{{[ABNORMAL.HELLBURNT.APPLY_PROBABILITY]}】 / ノックバック（中）"
   }
 ]

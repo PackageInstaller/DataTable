@@ -40,5 +40,11 @@
     "name": "喪失",
     "icon_asset_id": "LostMotivation",
     "description": "スキルがチャージがされず、スキルの使用やフォースチェイン参加が制限された状態"
+  },
+  {
+    "id": 101,
+    "name": "獄炎",
+    "icon_asset_id": "Hellfire",
+    "description": "スタック数に応じて時間経過でダメージを受ける状態。\n20秒ごとにスタック数が1減少。"
   }
 ]

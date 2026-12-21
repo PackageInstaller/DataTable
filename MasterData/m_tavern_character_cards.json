@@ -1021,5 +1021,38 @@
     "m_tavern_card_effect_id_1": 300002,
     "m_tavern_card_effect_id_2": 0,
     "m_tavern_card_effect_id_3": 0
+  },
+  {
+    "id": 13000670,
+    "m_character_id": 1300067,
+    "m_character_skin_id": 130006702,
+    "name": "チィの提案",
+    "effect_type": 1,
+    "description": "評価がGreat以上のスタッフの満足度+50%",
+    "m_tavern_card_effect_id_1": 200002,
+    "m_tavern_card_effect_id_2": 0,
+    "m_tavern_card_effect_id_3": 0
+  },
+  {
+    "id": 13000680,
+    "m_character_id": 1300068,
+    "m_character_skin_id": 130006802,
+    "name": "カテルの提案",
+    "effect_type": 2,
+    "description": "ランダムな「ペルディオン」の\nスタッフ最大2体に「料理」を付与。\nそれらのスタッフの満足度+40%",
+    "m_tavern_card_effect_id_1": 101006,
+    "m_tavern_card_effect_id_2": 401009,
+    "m_tavern_card_effect_id_3": 0
+  },
+  {
+    "id": 13000690,
+    "m_character_id": 1300069,
+    "m_character_skin_id": 130006902,
+    "name": "バーレントの提案",
+    "effect_type": 1,
+    "description": "全てのスタッフの満足度+20%",
+    "m_tavern_card_effect_id_1": 400001,
+    "m_tavern_card_effect_id_2": 0,
+    "m_tavern_card_effect_id_3": 0
   }
 ]

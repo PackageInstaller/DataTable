@@ -440,6 +440,22 @@
     "description": "弱体効果への耐性が{0}減少する状態"
   },
   {
+    "id": 202,
+    "name": "弱点属性特攻UP",
+    "nameEN": "",
+    "limit": 0,
+    "icon_asset_id": "ElementAdvantageCorrectionIncrease",
+    "description": "弱点属性特攻が{0}上昇する状態"
+  },
+  {
+    "id": 203,
+    "name": "弱点属性特攻DOWN",
+    "nameEN": "",
+    "limit": 0,
+    "icon_asset_id": "ElementAdvantageCorrectionIncrease",
+    "description": "弱点属性特攻が{0}減少する状態"
+  },
+  {
     "id": 501,
     "name": "毒",
     "nameEN": "Poison",

@@ -1279,5 +1279,47 @@
     "trigger_type": 30,
     "name": "ソロ・ストリーミング",
     "description": "ダメージ倍率が【{[SUM.DAMAGE.DAMAGE_PERCENT]}】に変化 /紋章：情熱が20以上で自身にブルースターが付与されているとき、ブルースターを解除し、フロントマナクリスタルに発動マナ-3【1回発動するまで継続】を付与"
+  },
+  {
+    "id": 1300067000,
+    "m_character_id": 1300067,
+    "trigger_type": 20,
+    "name": "真空カマイタチ",
+    "description": "最もHPが高い敵1体を対象にダメージ【2HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】 / 自身に紋章：衝撃を【1】付与 / 光・闇・無属性の味方バックに攻撃力UP【{[ATTACKUP1.RATE_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1300067001,
+    "m_character_id": 1300067,
+    "trigger_type": 30,
+    "name": "真空カマイタチ",
+    "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に変化 / 紋章：衝撃を5消費し、光・闇・無属性の味方全体のスキルチャージ効率UP【{[IMPACTSUCCESS.SKILLCHARGEQUANTITYUP.RATE_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1300068000,
+    "m_character_id": 1300068,
+    "trigger_type": 20,
+    "name": "ビビッド・タッチアップ",
+    "description": "自身と、自身を除く攻撃力が最も高い光・闇・無属性の味方フロント・バックの1体に弱点属性特攻UP【{[WEAKNESSELEMENTADVANTAGEDAMAGEUP.FIXED_PERCENT:1]}/ 15秒】と会心率UP【5% / 15秒】を付与 / 自身に紋章：衝撃を【1】付与 / 敵1体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_FIRST_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300068001,
+    "m_character_id": 1300068,
+    "trigger_type": 30,
+    "name": "ビビッド・タッチアップ",
+    "description": "ダメージ倍率が【{[PRJCTL.LAND.DAMAGE.DAMAGE_FIRST_PERCENT]}】に変化 / 紋章：衝撃を5消費し、弱点属性特攻UPと会心率UPの対象が光・闇・無属性の味方全体に変化"
+  },
+  {
+    "id": 1300069000,
+    "m_character_id": 1300069,
+    "trigger_type": 20,
+    "name": "カースウォッチ",
+    "description": "敵全体に石化耐性DOWN【{[ABNORMALSTONEDRESISTPROBABILITYDOWN.ABNORMAL_PROBABILITY]} / 10秒】を付与 / 最も近い敵1体に【2HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 石化【10秒 / 成功率:30%】を付与 /  自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1300069001,
+    "m_character_id": 1300069,
+    "trigger_type": 30,
+    "name": "カースウォッチ",
+    "description": "石化の成功率が【50%】に変化 / 紋章：情熱が10以上のとき、石化耐性DOWNの効果時間が【{[SUM.ABNORMALSTONEDRESISTPROBABILITYDOWN.DURATION:2]秒}】に変化"
   }
 ]

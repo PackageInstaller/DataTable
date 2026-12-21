@@ -240,6 +240,21 @@
     "cue_id": "bgm0005"
   },
   {
+    "id": 600004,
+    "name": "第4回ラッキーボックス",
+    "type": 6,
+    "m_mission_term_category_group": 600004,
+    "m_exchange_category_id": 0,
+    "m_gacha_group_id": 0,
+    "m_event_boss_ticket_id": 0,
+    "m_event_stage_effect_assignment_group_no": 0,
+    "open_at": "2026-12-21 13:00:00",
+    "end_at": "2026-12-29 11:59:59",
+    "close_at": "2027-01-05 4:59:59",
+    "cue_sheet": "bgm0005",
+    "cue_id": "bgm0005"
+  },
+  {
     "id": 700001,
     "name": "第1回トレジャーボード",
     "type": 4,
@@ -551,6 +566,21 @@
     "open_at": "2026-10-29 10:00:00",
     "end_at": "2026-11-04 4:59:59",
     "close_at": "2026-11-11 4:59:59",
+    "cue_sheet": "bgm0009",
+    "cue_id": "bgm0009"
+  },
+  {
+    "id": 1050004,
+    "name": "凶化厄災戦 -煉獄-",
+    "type": 2,
+    "m_mission_term_category_group": 0,
+    "m_exchange_category_id": 0,
+    "m_gacha_group_id": 0,
+    "m_event_boss_ticket_id": 0,
+    "m_event_stage_effect_assignment_group_no": 0,
+    "open_at": "2026-12-24 10:00:00",
+    "end_at": "2026-12-29 4:59:59",
+    "close_at": "2027-01-06 4:59:59",
     "cue_sheet": "bgm0009",
     "cue_id": "bgm0009"
   },

@@ -133,5 +133,32 @@
     "restrict_param_1": 0,
     "restrict_param_2": 20,
     "restrict_param_3": 0
+  },
+  {
+    "id": 16,
+    "m_nether_map_floor_id": 763,
+    "description": "鍵の所持数1以上",
+    "restrict_type": 2,
+    "restrict_param_1": 1,
+    "restrict_param_2": 100,
+    "restrict_param_3": 0
+  },
+  {
+    "id": 17,
+    "m_nether_map_floor_id": 832,
+    "description": "アビスコイン所持数100以上",
+    "restrict_type": 3,
+    "restrict_param_1": 100,
+    "restrict_param_2": 1000,
+    "restrict_param_3": 0
+  },
+  {
+    "id": 18,
+    "m_nether_map_floor_id": 901,
+    "description": "HP0キャラが0人",
+    "restrict_type": 4,
+    "restrict_param_1": 0,
+    "restrict_param_2": 0,
+    "restrict_param_3": 0
   }
 ]

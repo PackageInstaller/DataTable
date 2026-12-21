@@ -2816,6 +2816,126 @@
     "drop_energy": 150
   },
   {
+    "id": 200030201,
+    "group_id": 2000302,
+    "m_enemy_id": 2000303,
+    "order": 0,
+    "set_position": 0,
+    "drop_energy": 220
+  },
+  {
+    "id": 200030301,
+    "group_id": 2000303,
+    "m_enemy_id": 2000303,
+    "order": 0,
+    "set_position": 0,
+    "drop_energy": 220
+  },
+  {
+    "id": 200030401,
+    "group_id": 2000304,
+    "m_enemy_id": 2000303,
+    "order": 0,
+    "set_position": 0,
+    "drop_energy": 220
+  },
+  {
+    "id": 200030501,
+    "group_id": 2000305,
+    "m_enemy_id": 2000302,
+    "order": 0,
+    "set_position": 0,
+    "drop_energy": 50
+  },
+  {
+    "id": 200030502,
+    "group_id": 2000305,
+    "m_enemy_id": 2000302,
+    "order": 1,
+    "set_position": 1,
+    "drop_energy": 50
+  },
+  {
+    "id": 200030503,
+    "group_id": 2000305,
+    "m_enemy_id": 2000302,
+    "order": 2,
+    "set_position": 2,
+    "drop_energy": 50
+  },
+  {
+    "id": 200030504,
+    "group_id": 2000305,
+    "m_enemy_id": 2000302,
+    "order": 3,
+    "set_position": 3,
+    "drop_energy": 50
+  },
+  {
+    "id": 200030505,
+    "group_id": 2000305,
+    "m_enemy_id": 2000302,
+    "order": 4,
+    "set_position": 4,
+    "drop_energy": 50
+  },
+  {
+    "id": 200030506,
+    "group_id": 2000305,
+    "m_enemy_id": 2000302,
+    "order": 5,
+    "set_position": 5,
+    "drop_energy": 50
+  },
+  {
+    "id": 200030507,
+    "group_id": 2000305,
+    "m_enemy_id": 2000302,
+    "order": 6,
+    "set_position": 6,
+    "drop_energy": 50
+  },
+  {
+    "id": 200030508,
+    "group_id": 2000305,
+    "m_enemy_id": 2000302,
+    "order": 7,
+    "set_position": 7,
+    "drop_energy": 50
+  },
+  {
+    "id": 200030509,
+    "group_id": 2000305,
+    "m_enemy_id": 2000302,
+    "order": 8,
+    "set_position": 8,
+    "drop_energy": 50
+  },
+  {
+    "id": 200030510,
+    "group_id": 2000305,
+    "m_enemy_id": 2000302,
+    "order": 9,
+    "set_position": 9,
+    "drop_energy": 50
+  },
+  {
+    "id": 200030511,
+    "group_id": 2000305,
+    "m_enemy_id": 2000302,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 50
+  },
+  {
+    "id": 200030512,
+    "group_id": 2000305,
+    "m_enemy_id": 2000302,
+    "order": 11,
+    "set_position": 11,
+    "drop_energy": 50
+  },
+  {
     "id": 11010010201,
     "group_id": 110100102,
     "m_enemy_id": 110100104,
@@ -53574,6 +53694,1926 @@
     "order": 9,
     "set_position": 2,
     "drop_energy": 200
+  },
+  {
+    "id": 42003010201,
+    "group_id": 420030102,
+    "m_enemy_id": 420030103,
+    "order": 2,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003010202,
+    "group_id": 420030102,
+    "m_enemy_id": 420030104,
+    "order": 3,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003010203,
+    "group_id": 420030102,
+    "m_enemy_id": 420030103,
+    "order": 4,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003010204,
+    "group_id": 420030102,
+    "m_enemy_id": 420030104,
+    "order": 5,
+    "set_position": 3,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003010205,
+    "group_id": 420030102,
+    "m_enemy_id": 420030109,
+    "order": 6,
+    "set_position": 4,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003010206,
+    "group_id": 420030102,
+    "m_enemy_id": 420030109,
+    "order": 7,
+    "set_position": 5,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003010207,
+    "group_id": 420030102,
+    "m_enemy_id": 420030109,
+    "order": 8,
+    "set_position": 6,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003010208,
+    "group_id": 420030102,
+    "m_enemy_id": 420030110,
+    "order": 9,
+    "set_position": 7,
+    "drop_energy": 200
+  },
+  {
+    "id": 42003010209,
+    "group_id": 420030102,
+    "m_enemy_id": 420030110,
+    "order": 10,
+    "set_position": 8,
+    "drop_energy": 200
+  },
+  {
+    "id": 42003010210,
+    "group_id": 420030102,
+    "m_enemy_id": 420030111,
+    "order": 11,
+    "set_position": 9,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003010211,
+    "group_id": 420030102,
+    "m_enemy_id": 420030113,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003010212,
+    "group_id": 420030102,
+    "m_enemy_id": 420030112,
+    "order": 1,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003010301,
+    "group_id": 420030103,
+    "m_enemy_id": 420030103,
+    "order": 3,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003010302,
+    "group_id": 420030103,
+    "m_enemy_id": 420030104,
+    "order": 4,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003010303,
+    "group_id": 420030103,
+    "m_enemy_id": 420030103,
+    "order": 5,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003010304,
+    "group_id": 420030103,
+    "m_enemy_id": 420030104,
+    "order": 6,
+    "set_position": 3,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003010305,
+    "group_id": 420030103,
+    "m_enemy_id": 420030105,
+    "order": 8,
+    "set_position": 4,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003010306,
+    "group_id": 420030103,
+    "m_enemy_id": 420030105,
+    "order": 9,
+    "set_position": 5,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003010307,
+    "group_id": 420030103,
+    "m_enemy_id": 420030106,
+    "order": 7,
+    "set_position": 6,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003010308,
+    "group_id": 420030103,
+    "m_enemy_id": 420030111,
+    "order": 10,
+    "set_position": 7,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003010309,
+    "group_id": 420030103,
+    "m_enemy_id": 420030111,
+    "order": 11,
+    "set_position": 8,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003010310,
+    "group_id": 420030103,
+    "m_enemy_id": 420030112,
+    "order": 9,
+    "set_position": 9,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003010311,
+    "group_id": 420030103,
+    "m_enemy_id": 420030113,
+    "order": 1,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003010312,
+    "group_id": 420030103,
+    "m_enemy_id": 420030112,
+    "order": 2,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003010401,
+    "group_id": 420030104,
+    "m_enemy_id": 420030103,
+    "order": 2,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003010402,
+    "group_id": 420030104,
+    "m_enemy_id": 420030104,
+    "order": 3,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003010403,
+    "group_id": 420030104,
+    "m_enemy_id": 420030103,
+    "order": 4,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003010404,
+    "group_id": 420030104,
+    "m_enemy_id": 420030105,
+    "order": 6,
+    "set_position": 3,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003010405,
+    "group_id": 420030104,
+    "m_enemy_id": 420030105,
+    "order": 7,
+    "set_position": 4,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003010406,
+    "group_id": 420030104,
+    "m_enemy_id": 420030105,
+    "order": 8,
+    "set_position": 5,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003010407,
+    "group_id": 420030104,
+    "m_enemy_id": 420030111,
+    "order": 9,
+    "set_position": 6,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003010408,
+    "group_id": 420030104,
+    "m_enemy_id": 420030109,
+    "order": 10,
+    "set_position": 7,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003010409,
+    "group_id": 420030104,
+    "m_enemy_id": 420030109,
+    "order": 11,
+    "set_position": 8,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003010410,
+    "group_id": 420030104,
+    "m_enemy_id": 420030106,
+    "order": 5,
+    "set_position": 9,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003010411,
+    "group_id": 420030104,
+    "m_enemy_id": 420030113,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003010412,
+    "group_id": 420030104,
+    "m_enemy_id": 420030112,
+    "order": 1,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003010501,
+    "group_id": 420030105,
+    "m_enemy_id": 420030102,
+    "order": 0,
+    "set_position": 0,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003010502,
+    "group_id": 420030105,
+    "m_enemy_id": 420030102,
+    "order": 1,
+    "set_position": 1,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003010503,
+    "group_id": 420030105,
+    "m_enemy_id": 420030102,
+    "order": 2,
+    "set_position": 2,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003010504,
+    "group_id": 420030105,
+    "m_enemy_id": 420030102,
+    "order": 3,
+    "set_position": 3,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003010505,
+    "group_id": 420030105,
+    "m_enemy_id": 420030102,
+    "order": 4,
+    "set_position": 4,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003010506,
+    "group_id": 420030105,
+    "m_enemy_id": 420030102,
+    "order": 5,
+    "set_position": 5,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003010507,
+    "group_id": 420030105,
+    "m_enemy_id": 420030102,
+    "order": 6,
+    "set_position": 6,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003010508,
+    "group_id": 420030105,
+    "m_enemy_id": 420030102,
+    "order": 7,
+    "set_position": 7,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003010509,
+    "group_id": 420030105,
+    "m_enemy_id": 420030102,
+    "order": 8,
+    "set_position": 8,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003010510,
+    "group_id": 420030105,
+    "m_enemy_id": 420030102,
+    "order": 9,
+    "set_position": 9,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003010511,
+    "group_id": 420030105,
+    "m_enemy_id": 420030102,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003010512,
+    "group_id": 420030105,
+    "m_enemy_id": 420030102,
+    "order": 11,
+    "set_position": 11,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003020201,
+    "group_id": 420030202,
+    "m_enemy_id": 420030203,
+    "order": 2,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003020202,
+    "group_id": 420030202,
+    "m_enemy_id": 420030204,
+    "order": 3,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003020203,
+    "group_id": 420030202,
+    "m_enemy_id": 420030203,
+    "order": 4,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003020204,
+    "group_id": 420030202,
+    "m_enemy_id": 420030204,
+    "order": 5,
+    "set_position": 3,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003020205,
+    "group_id": 420030202,
+    "m_enemy_id": 420030209,
+    "order": 6,
+    "set_position": 4,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003020206,
+    "group_id": 420030202,
+    "m_enemy_id": 420030209,
+    "order": 7,
+    "set_position": 5,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003020207,
+    "group_id": 420030202,
+    "m_enemy_id": 420030209,
+    "order": 8,
+    "set_position": 6,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003020208,
+    "group_id": 420030202,
+    "m_enemy_id": 420030210,
+    "order": 9,
+    "set_position": 7,
+    "drop_energy": 200
+  },
+  {
+    "id": 42003020209,
+    "group_id": 420030202,
+    "m_enemy_id": 420030210,
+    "order": 10,
+    "set_position": 8,
+    "drop_energy": 200
+  },
+  {
+    "id": 42003020210,
+    "group_id": 420030202,
+    "m_enemy_id": 420030211,
+    "order": 11,
+    "set_position": 9,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003020211,
+    "group_id": 420030202,
+    "m_enemy_id": 420030213,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003020212,
+    "group_id": 420030202,
+    "m_enemy_id": 420030212,
+    "order": 1,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003020301,
+    "group_id": 420030203,
+    "m_enemy_id": 420030203,
+    "order": 3,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003020302,
+    "group_id": 420030203,
+    "m_enemy_id": 420030204,
+    "order": 4,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003020303,
+    "group_id": 420030203,
+    "m_enemy_id": 420030203,
+    "order": 5,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003020304,
+    "group_id": 420030203,
+    "m_enemy_id": 420030204,
+    "order": 6,
+    "set_position": 3,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003020305,
+    "group_id": 420030203,
+    "m_enemy_id": 420030205,
+    "order": 8,
+    "set_position": 4,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003020306,
+    "group_id": 420030203,
+    "m_enemy_id": 420030205,
+    "order": 9,
+    "set_position": 5,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003020307,
+    "group_id": 420030203,
+    "m_enemy_id": 420030206,
+    "order": 7,
+    "set_position": 6,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003020308,
+    "group_id": 420030203,
+    "m_enemy_id": 420030211,
+    "order": 10,
+    "set_position": 7,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003020309,
+    "group_id": 420030203,
+    "m_enemy_id": 420030211,
+    "order": 11,
+    "set_position": 8,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003020310,
+    "group_id": 420030203,
+    "m_enemy_id": 420030212,
+    "order": 9,
+    "set_position": 9,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003020311,
+    "group_id": 420030203,
+    "m_enemy_id": 420030213,
+    "order": 1,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003020312,
+    "group_id": 420030203,
+    "m_enemy_id": 420030212,
+    "order": 2,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003020401,
+    "group_id": 420030204,
+    "m_enemy_id": 420030203,
+    "order": 2,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003020402,
+    "group_id": 420030204,
+    "m_enemy_id": 420030204,
+    "order": 3,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003020403,
+    "group_id": 420030204,
+    "m_enemy_id": 420030203,
+    "order": 4,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003020404,
+    "group_id": 420030204,
+    "m_enemy_id": 420030205,
+    "order": 6,
+    "set_position": 3,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003020405,
+    "group_id": 420030204,
+    "m_enemy_id": 420030205,
+    "order": 7,
+    "set_position": 4,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003020406,
+    "group_id": 420030204,
+    "m_enemy_id": 420030205,
+    "order": 8,
+    "set_position": 5,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003020407,
+    "group_id": 420030204,
+    "m_enemy_id": 420030211,
+    "order": 9,
+    "set_position": 6,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003020408,
+    "group_id": 420030204,
+    "m_enemy_id": 420030209,
+    "order": 10,
+    "set_position": 7,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003020409,
+    "group_id": 420030204,
+    "m_enemy_id": 420030209,
+    "order": 11,
+    "set_position": 8,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003020410,
+    "group_id": 420030204,
+    "m_enemy_id": 420030206,
+    "order": 5,
+    "set_position": 9,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003020411,
+    "group_id": 420030204,
+    "m_enemy_id": 420030213,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003020412,
+    "group_id": 420030204,
+    "m_enemy_id": 420030212,
+    "order": 1,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003020501,
+    "group_id": 420030205,
+    "m_enemy_id": 420030202,
+    "order": 0,
+    "set_position": 0,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003020502,
+    "group_id": 420030205,
+    "m_enemy_id": 420030202,
+    "order": 1,
+    "set_position": 1,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003020503,
+    "group_id": 420030205,
+    "m_enemy_id": 420030202,
+    "order": 2,
+    "set_position": 2,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003020504,
+    "group_id": 420030205,
+    "m_enemy_id": 420030202,
+    "order": 3,
+    "set_position": 3,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003020505,
+    "group_id": 420030205,
+    "m_enemy_id": 420030202,
+    "order": 4,
+    "set_position": 4,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003020506,
+    "group_id": 420030205,
+    "m_enemy_id": 420030202,
+    "order": 5,
+    "set_position": 5,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003020507,
+    "group_id": 420030205,
+    "m_enemy_id": 420030202,
+    "order": 6,
+    "set_position": 6,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003020508,
+    "group_id": 420030205,
+    "m_enemy_id": 420030202,
+    "order": 7,
+    "set_position": 7,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003020509,
+    "group_id": 420030205,
+    "m_enemy_id": 420030202,
+    "order": 8,
+    "set_position": 8,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003020510,
+    "group_id": 420030205,
+    "m_enemy_id": 420030202,
+    "order": 9,
+    "set_position": 9,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003020511,
+    "group_id": 420030205,
+    "m_enemy_id": 420030202,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003020512,
+    "group_id": 420030205,
+    "m_enemy_id": 420030202,
+    "order": 11,
+    "set_position": 11,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003030201,
+    "group_id": 420030302,
+    "m_enemy_id": 420030303,
+    "order": 2,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003030202,
+    "group_id": 420030302,
+    "m_enemy_id": 420030304,
+    "order": 3,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003030203,
+    "group_id": 420030302,
+    "m_enemy_id": 420030303,
+    "order": 4,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003030204,
+    "group_id": 420030302,
+    "m_enemy_id": 420030304,
+    "order": 5,
+    "set_position": 3,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003030205,
+    "group_id": 420030302,
+    "m_enemy_id": 420030309,
+    "order": 6,
+    "set_position": 4,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003030206,
+    "group_id": 420030302,
+    "m_enemy_id": 420030309,
+    "order": 7,
+    "set_position": 5,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003030207,
+    "group_id": 420030302,
+    "m_enemy_id": 420030309,
+    "order": 8,
+    "set_position": 6,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003030208,
+    "group_id": 420030302,
+    "m_enemy_id": 420030310,
+    "order": 9,
+    "set_position": 7,
+    "drop_energy": 200
+  },
+  {
+    "id": 42003030209,
+    "group_id": 420030302,
+    "m_enemy_id": 420030310,
+    "order": 10,
+    "set_position": 8,
+    "drop_energy": 200
+  },
+  {
+    "id": 42003030210,
+    "group_id": 420030302,
+    "m_enemy_id": 420030311,
+    "order": 11,
+    "set_position": 9,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003030211,
+    "group_id": 420030302,
+    "m_enemy_id": 420030313,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003030212,
+    "group_id": 420030302,
+    "m_enemy_id": 420030312,
+    "order": 1,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003030301,
+    "group_id": 420030303,
+    "m_enemy_id": 420030303,
+    "order": 3,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003030302,
+    "group_id": 420030303,
+    "m_enemy_id": 420030304,
+    "order": 4,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003030303,
+    "group_id": 420030303,
+    "m_enemy_id": 420030303,
+    "order": 5,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003030304,
+    "group_id": 420030303,
+    "m_enemy_id": 420030304,
+    "order": 6,
+    "set_position": 3,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003030305,
+    "group_id": 420030303,
+    "m_enemy_id": 420030305,
+    "order": 8,
+    "set_position": 4,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003030306,
+    "group_id": 420030303,
+    "m_enemy_id": 420030305,
+    "order": 9,
+    "set_position": 5,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003030307,
+    "group_id": 420030303,
+    "m_enemy_id": 420030306,
+    "order": 7,
+    "set_position": 6,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003030308,
+    "group_id": 420030303,
+    "m_enemy_id": 420030311,
+    "order": 10,
+    "set_position": 7,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003030309,
+    "group_id": 420030303,
+    "m_enemy_id": 420030311,
+    "order": 11,
+    "set_position": 8,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003030310,
+    "group_id": 420030303,
+    "m_enemy_id": 420030312,
+    "order": 9,
+    "set_position": 9,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003030311,
+    "group_id": 420030303,
+    "m_enemy_id": 420030313,
+    "order": 1,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003030312,
+    "group_id": 420030303,
+    "m_enemy_id": 420030312,
+    "order": 2,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003030401,
+    "group_id": 420030304,
+    "m_enemy_id": 420030303,
+    "order": 2,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003030402,
+    "group_id": 420030304,
+    "m_enemy_id": 420030304,
+    "order": 3,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003030403,
+    "group_id": 420030304,
+    "m_enemy_id": 420030303,
+    "order": 4,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003030404,
+    "group_id": 420030304,
+    "m_enemy_id": 420030305,
+    "order": 6,
+    "set_position": 3,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003030405,
+    "group_id": 420030304,
+    "m_enemy_id": 420030305,
+    "order": 7,
+    "set_position": 4,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003030406,
+    "group_id": 420030304,
+    "m_enemy_id": 420030305,
+    "order": 8,
+    "set_position": 5,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003030407,
+    "group_id": 420030304,
+    "m_enemy_id": 420030311,
+    "order": 9,
+    "set_position": 6,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003030408,
+    "group_id": 420030304,
+    "m_enemy_id": 420030309,
+    "order": 10,
+    "set_position": 7,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003030409,
+    "group_id": 420030304,
+    "m_enemy_id": 420030309,
+    "order": 11,
+    "set_position": 8,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003030410,
+    "group_id": 420030304,
+    "m_enemy_id": 420030306,
+    "order": 5,
+    "set_position": 9,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003030411,
+    "group_id": 420030304,
+    "m_enemy_id": 420030313,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003030412,
+    "group_id": 420030304,
+    "m_enemy_id": 420030312,
+    "order": 1,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003030501,
+    "group_id": 420030305,
+    "m_enemy_id": 420030302,
+    "order": 0,
+    "set_position": 0,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003030502,
+    "group_id": 420030305,
+    "m_enemy_id": 420030302,
+    "order": 1,
+    "set_position": 1,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003030503,
+    "group_id": 420030305,
+    "m_enemy_id": 420030302,
+    "order": 2,
+    "set_position": 2,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003030504,
+    "group_id": 420030305,
+    "m_enemy_id": 420030302,
+    "order": 3,
+    "set_position": 3,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003030505,
+    "group_id": 420030305,
+    "m_enemy_id": 420030302,
+    "order": 4,
+    "set_position": 4,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003030506,
+    "group_id": 420030305,
+    "m_enemy_id": 420030302,
+    "order": 5,
+    "set_position": 5,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003030507,
+    "group_id": 420030305,
+    "m_enemy_id": 420030302,
+    "order": 6,
+    "set_position": 6,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003030508,
+    "group_id": 420030305,
+    "m_enemy_id": 420030302,
+    "order": 7,
+    "set_position": 7,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003030509,
+    "group_id": 420030305,
+    "m_enemy_id": 420030302,
+    "order": 8,
+    "set_position": 8,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003030510,
+    "group_id": 420030305,
+    "m_enemy_id": 420030302,
+    "order": 9,
+    "set_position": 9,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003030511,
+    "group_id": 420030305,
+    "m_enemy_id": 420030302,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003030512,
+    "group_id": 420030305,
+    "m_enemy_id": 420030302,
+    "order": 11,
+    "set_position": 11,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003040201,
+    "group_id": 420030402,
+    "m_enemy_id": 420030403,
+    "order": 2,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003040202,
+    "group_id": 420030402,
+    "m_enemy_id": 420030404,
+    "order": 3,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003040203,
+    "group_id": 420030402,
+    "m_enemy_id": 420030403,
+    "order": 4,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003040204,
+    "group_id": 420030402,
+    "m_enemy_id": 420030404,
+    "order": 5,
+    "set_position": 3,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003040205,
+    "group_id": 420030402,
+    "m_enemy_id": 420030409,
+    "order": 6,
+    "set_position": 4,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003040206,
+    "group_id": 420030402,
+    "m_enemy_id": 420030409,
+    "order": 7,
+    "set_position": 5,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003040207,
+    "group_id": 420030402,
+    "m_enemy_id": 420030409,
+    "order": 8,
+    "set_position": 6,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003040208,
+    "group_id": 420030402,
+    "m_enemy_id": 420030410,
+    "order": 9,
+    "set_position": 7,
+    "drop_energy": 200
+  },
+  {
+    "id": 42003040209,
+    "group_id": 420030402,
+    "m_enemy_id": 420030410,
+    "order": 10,
+    "set_position": 8,
+    "drop_energy": 200
+  },
+  {
+    "id": 42003040210,
+    "group_id": 420030402,
+    "m_enemy_id": 420030411,
+    "order": 11,
+    "set_position": 9,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003040211,
+    "group_id": 420030402,
+    "m_enemy_id": 420030413,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003040212,
+    "group_id": 420030402,
+    "m_enemy_id": 420030412,
+    "order": 1,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003040301,
+    "group_id": 420030403,
+    "m_enemy_id": 420030403,
+    "order": 3,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003040302,
+    "group_id": 420030403,
+    "m_enemy_id": 420030404,
+    "order": 4,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003040303,
+    "group_id": 420030403,
+    "m_enemy_id": 420030403,
+    "order": 5,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003040304,
+    "group_id": 420030403,
+    "m_enemy_id": 420030404,
+    "order": 6,
+    "set_position": 3,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003040305,
+    "group_id": 420030403,
+    "m_enemy_id": 420030405,
+    "order": 8,
+    "set_position": 4,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003040306,
+    "group_id": 420030403,
+    "m_enemy_id": 420030405,
+    "order": 9,
+    "set_position": 5,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003040307,
+    "group_id": 420030403,
+    "m_enemy_id": 420030406,
+    "order": 7,
+    "set_position": 6,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003040308,
+    "group_id": 420030403,
+    "m_enemy_id": 420030411,
+    "order": 10,
+    "set_position": 7,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003040309,
+    "group_id": 420030403,
+    "m_enemy_id": 420030411,
+    "order": 11,
+    "set_position": 8,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003040310,
+    "group_id": 420030403,
+    "m_enemy_id": 420030412,
+    "order": 9,
+    "set_position": 9,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003040311,
+    "group_id": 420030403,
+    "m_enemy_id": 420030413,
+    "order": 1,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003040312,
+    "group_id": 420030403,
+    "m_enemy_id": 420030412,
+    "order": 2,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003040401,
+    "group_id": 420030404,
+    "m_enemy_id": 420030403,
+    "order": 2,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003040402,
+    "group_id": 420030404,
+    "m_enemy_id": 420030404,
+    "order": 3,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003040403,
+    "group_id": 420030404,
+    "m_enemy_id": 420030403,
+    "order": 4,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003040404,
+    "group_id": 420030404,
+    "m_enemy_id": 420030405,
+    "order": 6,
+    "set_position": 3,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003040405,
+    "group_id": 420030404,
+    "m_enemy_id": 420030405,
+    "order": 7,
+    "set_position": 4,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003040406,
+    "group_id": 420030404,
+    "m_enemy_id": 420030405,
+    "order": 8,
+    "set_position": 5,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003040407,
+    "group_id": 420030404,
+    "m_enemy_id": 420030411,
+    "order": 9,
+    "set_position": 6,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003040408,
+    "group_id": 420030404,
+    "m_enemy_id": 420030409,
+    "order": 10,
+    "set_position": 7,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003040409,
+    "group_id": 420030404,
+    "m_enemy_id": 420030409,
+    "order": 11,
+    "set_position": 8,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003040410,
+    "group_id": 420030404,
+    "m_enemy_id": 420030406,
+    "order": 5,
+    "set_position": 9,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003040411,
+    "group_id": 420030404,
+    "m_enemy_id": 420030413,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003040412,
+    "group_id": 420030404,
+    "m_enemy_id": 420030412,
+    "order": 1,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003040501,
+    "group_id": 420030405,
+    "m_enemy_id": 420030402,
+    "order": 0,
+    "set_position": 0,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003040502,
+    "group_id": 420030405,
+    "m_enemy_id": 420030402,
+    "order": 1,
+    "set_position": 1,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003040503,
+    "group_id": 420030405,
+    "m_enemy_id": 420030402,
+    "order": 2,
+    "set_position": 2,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003040504,
+    "group_id": 420030405,
+    "m_enemy_id": 420030402,
+    "order": 3,
+    "set_position": 3,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003040505,
+    "group_id": 420030405,
+    "m_enemy_id": 420030402,
+    "order": 4,
+    "set_position": 4,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003040506,
+    "group_id": 420030405,
+    "m_enemy_id": 420030402,
+    "order": 5,
+    "set_position": 5,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003040507,
+    "group_id": 420030405,
+    "m_enemy_id": 420030402,
+    "order": 6,
+    "set_position": 6,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003040508,
+    "group_id": 420030405,
+    "m_enemy_id": 420030402,
+    "order": 7,
+    "set_position": 7,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003040509,
+    "group_id": 420030405,
+    "m_enemy_id": 420030402,
+    "order": 8,
+    "set_position": 8,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003040510,
+    "group_id": 420030405,
+    "m_enemy_id": 420030402,
+    "order": 9,
+    "set_position": 9,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003040511,
+    "group_id": 420030405,
+    "m_enemy_id": 420030402,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003040512,
+    "group_id": 420030405,
+    "m_enemy_id": 420030402,
+    "order": 11,
+    "set_position": 11,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003050201,
+    "group_id": 420030502,
+    "m_enemy_id": 420030503,
+    "order": 2,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003050202,
+    "group_id": 420030502,
+    "m_enemy_id": 420030504,
+    "order": 3,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003050203,
+    "group_id": 420030502,
+    "m_enemy_id": 420030503,
+    "order": 4,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003050204,
+    "group_id": 420030502,
+    "m_enemy_id": 420030504,
+    "order": 5,
+    "set_position": 3,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003050205,
+    "group_id": 420030502,
+    "m_enemy_id": 420030509,
+    "order": 6,
+    "set_position": 4,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003050206,
+    "group_id": 420030502,
+    "m_enemy_id": 420030509,
+    "order": 7,
+    "set_position": 5,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003050207,
+    "group_id": 420030502,
+    "m_enemy_id": 420030509,
+    "order": 8,
+    "set_position": 6,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003050208,
+    "group_id": 420030502,
+    "m_enemy_id": 420030510,
+    "order": 9,
+    "set_position": 7,
+    "drop_energy": 200
+  },
+  {
+    "id": 42003050209,
+    "group_id": 420030502,
+    "m_enemy_id": 420030510,
+    "order": 10,
+    "set_position": 8,
+    "drop_energy": 200
+  },
+  {
+    "id": 42003050210,
+    "group_id": 420030502,
+    "m_enemy_id": 420030511,
+    "order": 11,
+    "set_position": 9,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003050211,
+    "group_id": 420030502,
+    "m_enemy_id": 420030513,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003050212,
+    "group_id": 420030502,
+    "m_enemy_id": 420030512,
+    "order": 1,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003050301,
+    "group_id": 420030503,
+    "m_enemy_id": 420030503,
+    "order": 3,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003050302,
+    "group_id": 420030503,
+    "m_enemy_id": 420030504,
+    "order": 4,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003050303,
+    "group_id": 420030503,
+    "m_enemy_id": 420030503,
+    "order": 5,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003050304,
+    "group_id": 420030503,
+    "m_enemy_id": 420030504,
+    "order": 6,
+    "set_position": 3,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003050305,
+    "group_id": 420030503,
+    "m_enemy_id": 420030505,
+    "order": 8,
+    "set_position": 4,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003050306,
+    "group_id": 420030503,
+    "m_enemy_id": 420030505,
+    "order": 9,
+    "set_position": 5,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003050307,
+    "group_id": 420030503,
+    "m_enemy_id": 420030506,
+    "order": 7,
+    "set_position": 6,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003050308,
+    "group_id": 420030503,
+    "m_enemy_id": 420030511,
+    "order": 10,
+    "set_position": 7,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003050309,
+    "group_id": 420030503,
+    "m_enemy_id": 420030511,
+    "order": 11,
+    "set_position": 8,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003050310,
+    "group_id": 420030503,
+    "m_enemy_id": 420030512,
+    "order": 9,
+    "set_position": 9,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003050311,
+    "group_id": 420030503,
+    "m_enemy_id": 420030513,
+    "order": 1,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003050312,
+    "group_id": 420030503,
+    "m_enemy_id": 420030512,
+    "order": 2,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003050401,
+    "group_id": 420030504,
+    "m_enemy_id": 420030503,
+    "order": 2,
+    "set_position": 0,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003050402,
+    "group_id": 420030504,
+    "m_enemy_id": 420030504,
+    "order": 3,
+    "set_position": 1,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003050403,
+    "group_id": 420030504,
+    "m_enemy_id": 420030503,
+    "order": 4,
+    "set_position": 2,
+    "drop_energy": 270
+  },
+  {
+    "id": 42003050404,
+    "group_id": 420030504,
+    "m_enemy_id": 420030505,
+    "order": 6,
+    "set_position": 3,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003050405,
+    "group_id": 420030504,
+    "m_enemy_id": 420030505,
+    "order": 7,
+    "set_position": 4,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003050406,
+    "group_id": 420030504,
+    "m_enemy_id": 420030505,
+    "order": 8,
+    "set_position": 5,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003050407,
+    "group_id": 420030504,
+    "m_enemy_id": 420030511,
+    "order": 9,
+    "set_position": 6,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003050408,
+    "group_id": 420030504,
+    "m_enemy_id": 420030509,
+    "order": 10,
+    "set_position": 7,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003050409,
+    "group_id": 420030504,
+    "m_enemy_id": 420030509,
+    "order": 11,
+    "set_position": 8,
+    "drop_energy": 300
+  },
+  {
+    "id": 42003050410,
+    "group_id": 420030504,
+    "m_enemy_id": 420030506,
+    "order": 5,
+    "set_position": 9,
+    "drop_energy": 150
+  },
+  {
+    "id": 42003050411,
+    "group_id": 420030504,
+    "m_enemy_id": 420030513,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003050412,
+    "group_id": 420030504,
+    "m_enemy_id": 420030512,
+    "order": 1,
+    "set_position": 11,
+    "drop_energy": 550
+  },
+  {
+    "id": 42003050501,
+    "group_id": 420030505,
+    "m_enemy_id": 420030502,
+    "order": 0,
+    "set_position": 0,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003050502,
+    "group_id": 420030505,
+    "m_enemy_id": 420030502,
+    "order": 1,
+    "set_position": 1,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003050503,
+    "group_id": 420030505,
+    "m_enemy_id": 420030502,
+    "order": 2,
+    "set_position": 2,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003050504,
+    "group_id": 420030505,
+    "m_enemy_id": 420030502,
+    "order": 3,
+    "set_position": 3,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003050505,
+    "group_id": 420030505,
+    "m_enemy_id": 420030502,
+    "order": 4,
+    "set_position": 4,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003050506,
+    "group_id": 420030505,
+    "m_enemy_id": 420030502,
+    "order": 5,
+    "set_position": 5,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003050507,
+    "group_id": 420030505,
+    "m_enemy_id": 420030502,
+    "order": 6,
+    "set_position": 6,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003050508,
+    "group_id": 420030505,
+    "m_enemy_id": 420030502,
+    "order": 7,
+    "set_position": 7,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003050509,
+    "group_id": 420030505,
+    "m_enemy_id": 420030502,
+    "order": 8,
+    "set_position": 8,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003050510,
+    "group_id": 420030505,
+    "m_enemy_id": 420030502,
+    "order": 9,
+    "set_position": 9,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003050511,
+    "group_id": 420030505,
+    "m_enemy_id": 420030502,
+    "order": 10,
+    "set_position": 10,
+    "drop_energy": 50
+  },
+  {
+    "id": 42003050512,
+    "group_id": 420030505,
+    "m_enemy_id": 420030502,
+    "order": 11,
+    "set_position": 11,
+    "drop_energy": 50
   },
   {
     "id": 51010010201,

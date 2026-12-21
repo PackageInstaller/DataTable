@@ -1435,6 +1435,13 @@
     "description": "紋章：情熱が付与されたとき、15秒間自身の炎上耐性【{1}%】UP"
   },
   {
+    "id": 212,
+    "enchantment_no": 1042,
+    "asset_id": "Unique",
+    "name": "煉獄の権能：タリスマン",
+    "description": "紋章：情熱1ごとに、自身の炎上耐性【{1}%】上昇"
+  },
+  {
     "id": 214,
     "enchantment_no": 10,
     "asset_id": "CriticalRate",
@@ -2070,5 +2077,341 @@
     "asset_id": "Hp",
     "name": "HP上昇",
     "description": "HP【{1}%】上昇。FC参加時、15秒間自身の攻撃【{2}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 313,
+    "enchantment_no": 471,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "火・水・土属性のキャラが装備時、自身のHP【{1}%】上昇"
+  },
+  {
+    "id": 314,
+    "enchantment_no": 472,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "火・水・土属性のキャラが装備時、自身のHP【{1}%】上昇"
+  },
+  {
+    "id": 315,
+    "enchantment_no": 473,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "火・水・土属性のキャラが装備時、自身のHP【{1}%】上昇"
+  },
+  {
+    "id": 316,
+    "enchantment_no": 481,
+    "asset_id": "Attack",
+    "name": "攻撃上昇",
+    "description": "火・水・土属性のキャラが装備時、自身の攻撃【{1}%】上昇"
+  },
+  {
+    "id": 317,
+    "enchantment_no": 482,
+    "asset_id": "Attack",
+    "name": "攻撃上昇",
+    "description": "火・水・土属性のキャラが装備時、自身の攻撃【{1}%】上昇"
+  },
+  {
+    "id": 318,
+    "enchantment_no": 483,
+    "asset_id": "Attack",
+    "name": "攻撃上昇",
+    "description": "火・水・土属性のキャラが装備時、自身の攻撃【{1}%】上昇"
+  },
+  {
+    "id": 319,
+    "enchantment_no": 491,
+    "asset_id": "Defense",
+    "name": "防御上昇",
+    "description": "火・水・土属性のキャラが装備時、自身の防御【{1}%】上昇"
+  },
+  {
+    "id": 320,
+    "enchantment_no": 492,
+    "asset_id": "Defense",
+    "name": "防御上昇",
+    "description": "火・水・土属性のキャラが装備時、自身の防御【{1}%】上昇"
+  },
+  {
+    "id": 321,
+    "enchantment_no": 493,
+    "asset_id": "Defense",
+    "name": "防御上昇",
+    "description": "火・水・土属性のキャラが装備時、自身の防御【{1}%】上昇"
+  },
+  {
+    "id": 322,
+    "enchantment_no": 501,
+    "asset_id": "CriticalRate",
+    "name": "会心率上昇",
+    "description": "火・水・土属性のキャラが装備時、自身の会心率【{1}%】上昇"
+  },
+  {
+    "id": 323,
+    "enchantment_no": 502,
+    "asset_id": "CriticalRate",
+    "name": "会心率上昇",
+    "description": "火・水・土属性のキャラが装備時、自身の会心率【{1}%】上昇"
+  },
+  {
+    "id": 324,
+    "enchantment_no": 503,
+    "asset_id": "CriticalRate",
+    "name": "会心率上昇",
+    "description": "火・水・土属性のキャラが装備時、自身の会心率【{1}%】上昇"
+  },
+  {
+    "id": 325,
+    "enchantment_no": 511,
+    "asset_id": "Attack",
+    "name": "連撃率上昇",
+    "description": "火・水・土属性のキャラが装備時、自身の連撃率【{1}%】上昇"
+  },
+  {
+    "id": 326,
+    "enchantment_no": 512,
+    "asset_id": "Attack",
+    "name": "連撃率上昇",
+    "description": "火・水・土属性のキャラが装備時、自身の連撃率【{1}%】上昇"
+  },
+  {
+    "id": 327,
+    "enchantment_no": 513,
+    "asset_id": "Attack",
+    "name": "連撃率上昇",
+    "description": "火・水・土属性のキャラが装備時、自身の連撃率【{1}%】上昇"
+  },
+  {
+    "id": 328,
+    "enchantment_no": 521,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率上昇",
+    "description": "火・水・土属性のキャラが装備時、自身のスキルチャージ効率【{1}%】上昇"
+  },
+  {
+    "id": 329,
+    "enchantment_no": 522,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率上昇",
+    "description": "火・水・土属性のキャラが装備時、自身のスキルチャージ効率【{1}%】上昇"
+  },
+  {
+    "id": 330,
+    "enchantment_no": 523,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率上昇",
+    "description": "火・水・土属性のキャラが装備時、自身のスキルチャージ効率【{1}%】上昇"
+  },
+  {
+    "id": 331,
+    "enchantment_no": 531,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身のHP【{1}%】上昇"
+  },
+  {
+    "id": 332,
+    "enchantment_no": 532,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身のHP【{1}%】上昇"
+  },
+  {
+    "id": 333,
+    "enchantment_no": 533,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身のHP【{1}%】上昇"
+  },
+  {
+    "id": 334,
+    "enchantment_no": 541,
+    "asset_id": "Attack",
+    "name": "攻撃上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身の攻撃【{1}%】上昇"
+  },
+  {
+    "id": 335,
+    "enchantment_no": 542,
+    "asset_id": "Attack",
+    "name": "攻撃上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身の攻撃【{1}%】上昇"
+  },
+  {
+    "id": 336,
+    "enchantment_no": 543,
+    "asset_id": "Attack",
+    "name": "攻撃上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身の攻撃【{1}%】上昇"
+  },
+  {
+    "id": 337,
+    "enchantment_no": 551,
+    "asset_id": "Defense",
+    "name": "防御上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身の防御【{1}%】上昇"
+  },
+  {
+    "id": 338,
+    "enchantment_no": 552,
+    "asset_id": "Defense",
+    "name": "防御上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身の防御【{1}%】上昇"
+  },
+  {
+    "id": 339,
+    "enchantment_no": 553,
+    "asset_id": "Defense",
+    "name": "防御上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身の防御【{1}%】上昇"
+  },
+  {
+    "id": 340,
+    "enchantment_no": 561,
+    "asset_id": "CriticalRate",
+    "name": "会心率上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身の会心率【{1}%】上昇"
+  },
+  {
+    "id": 341,
+    "enchantment_no": 562,
+    "asset_id": "CriticalRate",
+    "name": "会心率上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身の会心率【{1}%】上昇"
+  },
+  {
+    "id": 342,
+    "enchantment_no": 563,
+    "asset_id": "CriticalRate",
+    "name": "会心率上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身の会心率【{1}%】上昇"
+  },
+  {
+    "id": 343,
+    "enchantment_no": 571,
+    "asset_id": "Attack",
+    "name": "連撃率上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身の連撃率【{1}%】上昇"
+  },
+  {
+    "id": 344,
+    "enchantment_no": 572,
+    "asset_id": "Attack",
+    "name": "連撃率上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身の連撃率【{1}%】上昇"
+  },
+  {
+    "id": 345,
+    "enchantment_no": 573,
+    "asset_id": "Attack",
+    "name": "連撃率上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身の連撃率【{1}%】上昇"
+  },
+  {
+    "id": 346,
+    "enchantment_no": 581,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身のスキルチャージ効率【{1}%】上昇"
+  },
+  {
+    "id": 347,
+    "enchantment_no": 582,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身のスキルチャージ効率【{1}%】上昇"
+  },
+  {
+    "id": 348,
+    "enchantment_no": 583,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率上昇",
+    "description": "光・闇・無属性のキャラが装備時、自身のスキルチャージ効率【{1}%】上昇"
+  },
+  {
+    "id": 350,
+    "enchantment_no": 1053,
+    "asset_id": "CriticalRate",
+    "name": "漆黒の加護：剣",
+    "description": "会心率【{1}%】上昇。紋章：情熱が付与されたとき、火・水・土属性のキャラ全体の攻撃力【{2}% / 永続】を付与（クエスト中1回まで）（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 351,
+    "enchantment_no": 1054,
+    "asset_id": "Unique",
+    "name": "深蝕の権能：大剣",
+    "description": "紋章：情熱1ごとに、自身の会心率【{1}%】UP"
+  },
+  {
+    "id": 352,
+    "enchantment_no": 1055,
+    "asset_id": "Defense",
+    "name": "深蝕の加護：大剣",
+    "description": "防御【{1}%】上昇。紋章：情熱が10以上で紋章：情熱が付与されたとき、7秒間火・水・土属性の味方全体の会心ダメージ【{2}%】上昇（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 353,
+    "enchantment_no": 1056,
+    "asset_id": "Unique",
+    "name": "クリスタルの権能：大剣",
+    "description": "紋章：衝撃が消費された時、自身のスキルを【{1}%】チャージ"
+  },
+  {
+    "id": 354,
+    "enchantment_no": 1057,
+    "asset_id": "Attack",
+    "name": "クリスタルの加護：大剣",
+    "description": "攻撃【{1}%】上昇。スキル発動時、【{2}%】の確率で自身に紋章：衝撃【1】を付与。【{3}%】の確率でアシストキャラ全体に紋章：衝撃【1】を付与（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 355,
+    "enchantment_no": 1058,
+    "asset_id": "Hp",
+    "name": "龍牙の加護：拳",
+    "description": "HP【{1}%】上昇。FC参加時、10秒間光・闇・無属性の味方全体のスキルチャージ効率【{2}%】上昇（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 356,
+    "enchantment_no": 1059,
+    "asset_id": "CriticalRate",
+    "name": "漆黒の加護：弓",
+    "description": "会心率【{1}%】上昇。紋章：衝撃が消費されたとき、光・闇・無属性のフロント全体の攻撃力【{2}% / 永続】を付与（クエスト中1回まで）（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 357,
+    "enchantment_no": 1060,
+    "asset_id": "Unique",
+    "name": "クリスタルの権能：弓",
+    "description": "FC参加時、火・水・土属性のバックキャラ全体に情熱を【{1}】付与（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 358,
+    "enchantment_no": 1061,
+    "asset_id": "Attack",
+    "name": "クリスタルの加護：弓",
+    "description": "連撃率【{1}%】上昇。FC参加時、10秒間自身のスキル与ダメージ【{2}%】上昇（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 359,
+    "enchantment_no": 1062,
+    "asset_id": "Attack",
+    "name": "深蝕の加護：銃",
+    "description": "攻撃【{1}%】上昇。光・闇・無属性のキャラが装備時、自身のHP【{2}%】上昇"
+  },
+  {
+    "id": 360,
+    "enchantment_no": 1063,
+    "asset_id": "Attack",
+    "name": "暁光の加護：杖",
+    "description": "FC発動時、自身に紋章：衝撃を【{1}】付与。HPが100%のとき、攻撃力【{2}%】上昇"
+  },
+  {
+    "id": 361,
+    "enchantment_no": 1064,
+    "asset_id": "Attack",
+    "name": "漆黒の加護：魔導書",
+    "description": "連撃率【{1}%】上昇。スキル発動時、10秒間光・闇・無属性の味方全体の連撃率【{2}%】上昇（1編成につき1本分のみ効果発動）"
   }
 ]

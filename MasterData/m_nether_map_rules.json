@@ -348,5 +348,115 @@
     "max_erosion_point": 100,
     "type": 3,
     "parameter": 3
+  },
+  {
+    "id": 36,
+    "m_nether_map_id": 2,
+    "min_order": 1,
+    "max_order": 30,
+    "min_erosion_point": 0,
+    "max_erosion_point": 100,
+    "type": 1,
+    "parameter": 5
+  },
+  {
+    "id": 37,
+    "m_nether_map_id": 2,
+    "min_order": 0,
+    "max_order": 0,
+    "min_erosion_point": 0,
+    "max_erosion_point": 100,
+    "type": 1,
+    "parameter": 1
+  },
+  {
+    "id": 38,
+    "m_nether_map_id": 2,
+    "min_order": 1,
+    "max_order": 1,
+    "min_erosion_point": 0,
+    "max_erosion_point": 100,
+    "type": 1,
+    "parameter": 3
+  },
+  {
+    "id": 39,
+    "m_nether_map_id": 2,
+    "min_order": 10,
+    "max_order": 10,
+    "min_erosion_point": 0,
+    "max_erosion_point": 100,
+    "type": 1,
+    "parameter": 3
+  },
+  {
+    "id": 40,
+    "m_nether_map_id": 2,
+    "min_order": 20,
+    "max_order": 20,
+    "min_erosion_point": 0,
+    "max_erosion_point": 100,
+    "type": 1,
+    "parameter": 3
+  },
+  {
+    "id": 41,
+    "m_nether_map_id": 2,
+    "min_order": 30,
+    "max_order": 30,
+    "min_erosion_point": 0,
+    "max_erosion_point": 100,
+    "type": 1,
+    "parameter": 3
+  },
+  {
+    "id": 42,
+    "m_nether_map_id": 2,
+    "min_order": 1,
+    "max_order": 1,
+    "min_erosion_point": 0,
+    "max_erosion_point": 100,
+    "type": 2,
+    "parameter": 1
+  },
+  {
+    "id": 43,
+    "m_nether_map_id": 2,
+    "min_order": 1,
+    "max_order": 150,
+    "min_erosion_point": 0,
+    "max_erosion_point": 100,
+    "type": 3,
+    "parameter": 1
+  },
+  {
+    "id": 44,
+    "m_nether_map_id": 2,
+    "min_order": 10,
+    "max_order": 10,
+    "min_erosion_point": 0,
+    "max_erosion_point": 100,
+    "type": 3,
+    "parameter": 3
+  },
+  {
+    "id": 45,
+    "m_nether_map_id": 2,
+    "min_order": 20,
+    "max_order": 20,
+    "min_erosion_point": 0,
+    "max_erosion_point": 100,
+    "type": 3,
+    "parameter": 3
+  },
+  {
+    "id": 46,
+    "m_nether_map_id": 2,
+    "min_order": 30,
+    "max_order": 30,
+    "min_erosion_point": 0,
+    "max_erosion_point": 100,
+    "type": 3,
+    "parameter": 3
   }
 ]

@@ -855,6 +855,51 @@
     "master_id": 2000102
   },
   {
+    "id": 200030101,
+    "quest_type": 2001,
+    "command_type": 2001,
+    "quest_id": 20003,
+    "enemy_id": 2000301,
+    "bt_command_id": 1,
+    "master_id": 20003014
+  },
+  {
+    "id": 200030102,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 20003,
+    "enemy_id": 2000301,
+    "bt_command_id": 1,
+    "master_id": 2000302
+  },
+  {
+    "id": 200030103,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 20003,
+    "enemy_id": 2000301,
+    "bt_command_id": 2,
+    "master_id": 2000303
+  },
+  {
+    "id": 200030104,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 20003,
+    "enemy_id": 2000301,
+    "bt_command_id": 3,
+    "master_id": 2000304
+  },
+  {
+    "id": 200030105,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 20003,
+    "enemy_id": 2000301,
+    "bt_command_id": 4,
+    "master_id": 2000305
+  },
+  {
     "id": 11011010501,
     "quest_type": 1001,
     "command_type": 2001,
@@ -16830,6 +16875,222 @@
     "master_id": 2301532022
   },
   {
+    "id": 23101310201,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 2310131,
+    "enemy_id": 231013102,
+    "bt_command_id": 1,
+    "master_id": 2310131022
+  },
+  {
+    "id": 23101310202,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 2310131,
+    "enemy_id": 231013102,
+    "bt_command_id": 1,
+    "master_id": 23101310202
+  },
+  {
+    "id": 23101320201,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 2310132,
+    "enemy_id": 231013202,
+    "bt_command_id": 1,
+    "master_id": 2310132022
+  },
+  {
+    "id": 23101320202,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 2310132,
+    "enemy_id": 231013202,
+    "bt_command_id": 1,
+    "master_id": 23101320202
+  },
+  {
+    "id": 23101330801,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 2310133,
+    "enemy_id": 231013308,
+    "bt_command_id": 1,
+    "master_id": 2310133082
+  },
+  {
+    "id": 23101330802,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 2310133,
+    "enemy_id": 231013308,
+    "bt_command_id": 1,
+    "master_id": 23101330202
+  },
+  {
+    "id": 23101340201,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 2310134,
+    "enemy_id": 231013402,
+    "bt_command_id": 1,
+    "master_id": 2310134022
+  },
+  {
+    "id": 23101340202,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 2310134,
+    "enemy_id": 231013402,
+    "bt_command_id": 1,
+    "master_id": 23101340202
+  },
+  {
+    "id": 23102310201,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 2310231,
+    "enemy_id": 231023102,
+    "bt_command_id": 1,
+    "master_id": 2310231022
+  },
+  {
+    "id": 23102310202,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 2310231,
+    "enemy_id": 231023102,
+    "bt_command_id": 1,
+    "master_id": 23102310202
+  },
+  {
+    "id": 23102320201,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 2310232,
+    "enemy_id": 231023202,
+    "bt_command_id": 1,
+    "master_id": 2310232022
+  },
+  {
+    "id": 23102320202,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 2310232,
+    "enemy_id": 231023202,
+    "bt_command_id": 1,
+    "master_id": 23102320202
+  },
+  {
+    "id": 23102330201,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 2310233,
+    "enemy_id": 231023302,
+    "bt_command_id": 1,
+    "master_id": 2310233022
+  },
+  {
+    "id": 23102330202,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 2310233,
+    "enemy_id": 231023302,
+    "bt_command_id": 1,
+    "master_id": 23102330202
+  },
+  {
+    "id": 23102340201,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 2310234,
+    "enemy_id": 231023402,
+    "bt_command_id": 1,
+    "master_id": 2310234022
+  },
+  {
+    "id": 23102340202,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 2310234,
+    "enemy_id": 231023402,
+    "bt_command_id": 1,
+    "master_id": 23102340202
+  },
+  {
+    "id": 23103310901,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 2310331,
+    "enemy_id": 231033109,
+    "bt_command_id": 1,
+    "master_id": 2310331092
+  },
+  {
+    "id": 23103310902,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 2310331,
+    "enemy_id": 231033109,
+    "bt_command_id": 1,
+    "master_id": 23103310202
+  },
+  {
+    "id": 23103320901,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 2310332,
+    "enemy_id": 231033209,
+    "bt_command_id": 1,
+    "master_id": 2310332092
+  },
+  {
+    "id": 23103320902,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 2310332,
+    "enemy_id": 231033209,
+    "bt_command_id": 1,
+    "master_id": 23103320202
+  },
+  {
+    "id": 23103330901,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 2310333,
+    "enemy_id": 231033309,
+    "bt_command_id": 1,
+    "master_id": 2310333092
+  },
+  {
+    "id": 23103330902,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 2310333,
+    "enemy_id": 231033309,
+    "bt_command_id": 1,
+    "master_id": 23103330202
+  },
+  {
+    "id": 23103340901,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 2310334,
+    "enemy_id": 231033409,
+    "bt_command_id": 1,
+    "master_id": 2310334092
+  },
+  {
+    "id": 23103340902,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 2310334,
+    "enemy_id": 231033409,
+    "bt_command_id": 1,
+    "master_id": 23103340202
+  },
+  {
     "id": 24001041101,
     "quest_type": 1001,
     "command_type": 2001,
@@ -17350,6 +17611,231 @@
     "enemy_id": 420020501,
     "bt_command_id": 5,
     "master_id": 420020506
+  },
+  {
+    "id": 42003010101,
+    "quest_type": 2001,
+    "command_type": 2001,
+    "quest_id": 4200301,
+    "enemy_id": 420030101,
+    "bt_command_id": 1,
+    "master_id": 4200301014
+  },
+  {
+    "id": 42003010102,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200301,
+    "enemy_id": 420030101,
+    "bt_command_id": 1,
+    "master_id": 420030102
+  },
+  {
+    "id": 42003010103,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200301,
+    "enemy_id": 420030101,
+    "bt_command_id": 2,
+    "master_id": 420030103
+  },
+  {
+    "id": 42003010104,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200301,
+    "enemy_id": 420030101,
+    "bt_command_id": 3,
+    "master_id": 420030104
+  },
+  {
+    "id": 42003010105,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200301,
+    "enemy_id": 420030101,
+    "bt_command_id": 4,
+    "master_id": 420030105
+  },
+  {
+    "id": 42003020101,
+    "quest_type": 2001,
+    "command_type": 2001,
+    "quest_id": 4200302,
+    "enemy_id": 420030201,
+    "bt_command_id": 1,
+    "master_id": 4200302014
+  },
+  {
+    "id": 42003020102,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200302,
+    "enemy_id": 420030201,
+    "bt_command_id": 1,
+    "master_id": 420030202
+  },
+  {
+    "id": 42003020103,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200302,
+    "enemy_id": 420030201,
+    "bt_command_id": 2,
+    "master_id": 420030203
+  },
+  {
+    "id": 42003020104,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200302,
+    "enemy_id": 420030201,
+    "bt_command_id": 3,
+    "master_id": 420030204
+  },
+  {
+    "id": 42003020105,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200302,
+    "enemy_id": 420030201,
+    "bt_command_id": 4,
+    "master_id": 420030205
+  },
+  {
+    "id": 42003030101,
+    "quest_type": 2001,
+    "command_type": 2001,
+    "quest_id": 4200303,
+    "enemy_id": 420030301,
+    "bt_command_id": 1,
+    "master_id": 4200303014
+  },
+  {
+    "id": 42003030102,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200303,
+    "enemy_id": 420030301,
+    "bt_command_id": 1,
+    "master_id": 420030302
+  },
+  {
+    "id": 42003030103,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200303,
+    "enemy_id": 420030301,
+    "bt_command_id": 2,
+    "master_id": 420030303
+  },
+  {
+    "id": 42003030104,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200303,
+    "enemy_id": 420030301,
+    "bt_command_id": 3,
+    "master_id": 420030304
+  },
+  {
+    "id": 42003030105,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200303,
+    "enemy_id": 420030301,
+    "bt_command_id": 4,
+    "master_id": 420030305
+  },
+  {
+    "id": 42003040101,
+    "quest_type": 2001,
+    "command_type": 2001,
+    "quest_id": 4200304,
+    "enemy_id": 420030401,
+    "bt_command_id": 1,
+    "master_id": 4200304016
+  },
+  {
+    "id": 42003040102,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200304,
+    "enemy_id": 420030401,
+    "bt_command_id": 1,
+    "master_id": 420030402
+  },
+  {
+    "id": 42003040103,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200304,
+    "enemy_id": 420030401,
+    "bt_command_id": 2,
+    "master_id": 420030403
+  },
+  {
+    "id": 42003040104,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200304,
+    "enemy_id": 420030401,
+    "bt_command_id": 3,
+    "master_id": 420030404
+  },
+  {
+    "id": 42003040105,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200304,
+    "enemy_id": 420030401,
+    "bt_command_id": 4,
+    "master_id": 420030405
+  },
+  {
+    "id": 42003050101,
+    "quest_type": 2001,
+    "command_type": 2001,
+    "quest_id": 4200305,
+    "enemy_id": 420030501,
+    "bt_command_id": 1,
+    "master_id": 4200305016
+  },
+  {
+    "id": 42003050102,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200305,
+    "enemy_id": 420030501,
+    "bt_command_id": 1,
+    "master_id": 420030502
+  },
+  {
+    "id": 42003050103,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200305,
+    "enemy_id": 420030501,
+    "bt_command_id": 2,
+    "master_id": 420030503
+  },
+  {
+    "id": 42003050104,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200305,
+    "enemy_id": 420030501,
+    "bt_command_id": 3,
+    "master_id": 420030504
+  },
+  {
+    "id": 42003050105,
+    "quest_type": 2001,
+    "command_type": 1001,
+    "quest_id": 4200305,
+    "enemy_id": 420030501,
+    "bt_command_id": 4,
+    "master_id": 420030505
   },
   {
     "id": 43001132501,
@@ -29779,6 +30265,78 @@
     "enemy_id": 480030414,
     "bt_command_id": 1,
     "master_id": 48003040402
+  },
+  {
+    "id": 48004011401,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 4800401,
+    "enemy_id": 480040114,
+    "bt_command_id": 1,
+    "master_id": 4800401142
+  },
+  {
+    "id": 48004011402,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 4800401,
+    "enemy_id": 480040114,
+    "bt_command_id": 1,
+    "master_id": 48004010402
+  },
+  {
+    "id": 48004021401,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 4800402,
+    "enemy_id": 480040214,
+    "bt_command_id": 1,
+    "master_id": 4800402142
+  },
+  {
+    "id": 48004021402,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 4800402,
+    "enemy_id": 480040214,
+    "bt_command_id": 1,
+    "master_id": 48004020402
+  },
+  {
+    "id": 48004031401,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 4800403,
+    "enemy_id": 480040314,
+    "bt_command_id": 1,
+    "master_id": 4800403142
+  },
+  {
+    "id": 48004031402,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 4800403,
+    "enemy_id": 480040314,
+    "bt_command_id": 1,
+    "master_id": 48004030402
+  },
+  {
+    "id": 48004041401,
+    "quest_type": 1001,
+    "command_type": 2001,
+    "quest_id": 4800404,
+    "enemy_id": 480040414,
+    "bt_command_id": 1,
+    "master_id": 4800404142
+  },
+  {
+    "id": 48004041402,
+    "quest_type": 1001,
+    "command_type": 1001,
+    "quest_id": 4800404,
+    "enemy_id": 480040414,
+    "bt_command_id": 1,
+    "master_id": 48004040402
   },
   {
     "id": 49001011401,
