@@ -24,11 +24,10 @@
       "UnitTalk_FRA": "<color=#F7BE45>x mois x jour.</color>",
       "UnitTalk_DEU": "<color=#F7BE45>X.X.</color>",
       "UnitTalk_ESP": "<color=#F7BE45>Día X del mes X.</color>",
-      "UnitTalk_PRT": "<color=#F7BE45>x de x.</color>",
+      "UnitTalk_PRT": "<color=#F7BE45>x mês x dia.</color>",
       "UnitTalk_THA": "<color=#F7BE45>วันที่ X เดือน X</color>",
       "UnitTalk_IND": "<color=#F7BE45>Tanggal XX/X.</color>",
       "UnitTalk_VIE": "<color=#F7BE45>x tháng x ngày.</color>",
-      "UnitTalk_HIN": "<color=#F7BE45>X तारीख X महीना।</color>",
       "TalkTime": 0.03
     },
     {
@@ -47,7 +46,6 @@
       "UnitTalk_THA": "<color=#F7BE45>โอเมก้ามาอวดว่าเธอได้เรียนรู้เทคนิคใหม่</color>",
       "UnitTalk_IND": "<color=#F7BE45>Omega datang untuk menyombongkan teknik baru yang dia pelajari.</color>",
       "UnitTalk_VIE": "<color=#F7BE45>Omega đến khoe về một kỹ năng mới mà cô bé đã học được.</color>",
-      "UnitTalk_HIN": "<color=#F7BE45>ओमेगा अपनी नई सीखी हुई तकनीक के बारे में बताने आई।</color>",
       "TalkTime": 0.03
     },
     {
@@ -90,7 +88,6 @@
       "UnitTalk_THA": "พี่ชาย! พี่ชาย! ดูนี่สิคะ!",
       "UnitTalk_IND": "Kakak, Kakak! Lihat ini!",
       "UnitTalk_VIE": "Anh ơi, anh ơi! Nhìn này!",
-      "UnitTalk_HIN": "भाई, भाई! यह देखो!",
       "TalkTime": 0.03
     },
     {
@@ -110,7 +107,6 @@
       "UnitTalk_THA": "โอเมก้าตั้งใจกินและคิดอย่างหนักเลยนะคะ?",
       "UnitTalk_IND": "Omega sudah makan dan berpikir keras, tahu?",
       "UnitTalk_VIE": "Omega đã ăn và suy nghĩ rất nhiều đó nha?",
-      "UnitTalk_HIN": "ओमेगा ने बहुत मेहनत से खाया और सोचा है, पता है?",
       "TalkTime": 0.03
     },
     {
@@ -130,7 +126,6 @@
       "UnitTalk_THA": "แล้วสิ่งที่โอเมก้าสร้างได้ก็เพิ่มขึ้นอีกแล้วค่ะ!",
       "UnitTalk_IND": "Dan sekarang, hal yang bisa kubuat bertambah lagi!",
       "UnitTalk_VIE": "Thế là Omega lại có thể tạo ra nhiều thứ hơn nữa rồi!",
-      "UnitTalk_HIN": "और इसलिए, अब ओमेगा और भी चीजें बना सकती है!",
       "TalkTime": 0.03
     },
     {
@@ -151,8 +146,8 @@
       "UnitTalk_THA": "ฮึบ!",
       "UnitTalk_IND": "Yap!",
       "UnitTalk_VIE": "Hự!",
-      "UnitTalk_HIN": "याप!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "ANGER"
     },
     {
       "Uid": 10,
@@ -173,7 +168,6 @@
       "UnitTalk_THA": "โอเมก้ายิ้มสดใสและแกว่งไม้เท้าของเธอ",
       "UnitTalk_IND": "Omega tersenyum cerah sambil mengayunkan tongkatnya.",
       "UnitTalk_VIE": "Omega mỉm cười rạng rỡ và vung cây gậy của mình.",
-      "UnitTalk_HIN": "ओमेगा ने खुशी से मुस्कुराते हुए अपनी छड़ी घुमाई।",
       "TalkTime": 0.03
     },
     {
@@ -192,7 +186,6 @@
       "UnitTalk_THA": "ภาพฉายที่ถูกเรียกออกมาไม่ใช่รูปสี่เหลี่ยม สามเหลี่ยม หรือวงกลมแบบปกติ",
       "UnitTalk_IND": "Proyeksi yang dipanggil bukanlah kotak, segitiga, atau lingkaran seperti biasanya.",
       "UnitTalk_VIE": "Vật thể chiếu xạ được triệu hồi không phải là những hình vuông, tam giác, hay hình tròn như thường lệ.",
-      "UnitTalk_HIN": "बुलाया गया प्रक्षेपण सामान्य वर्ग, त्रिकोण या वृत्त नहीं था।",
       "TalkTime": 0.03
     },
     {
@@ -211,7 +204,6 @@
       "UnitTalk_THA": "ใบมีดคมกริบหลายสิบอันลอยอยู่ด้านหลังของโอเมก้า",
       "UnitTalk_IND": "Puluhan bilah tajam yang mengerikan melayang di belakang punggung Omega.",
       "UnitTalk_VIE": "Hàng chục lưỡi dao sắc bén đáng sợ lơ lửng sau lưng Omega.",
-      "UnitTalk_HIN": "ओमेगा की पीठ के पीछे दर्जनों भयानक धारदार हथियार तैर रहे थे।",
       "TalkTime": 0.03
     },
     {
@@ -232,8 +224,7 @@
           "JumpAnchorStringId_PRT": "…O banco de dados abriu uma nova entrada?",
           "JumpAnchorStringId_THA": "…ฐานข้อมูลเปิดขึ้นมาอีกแล้วเหรอคะ?",
           "JumpAnchorStringId_IND": "…Apa database-nya terbuka lagi?",
-          "JumpAnchorStringId_VIE": "…Cơ sở dữ liệu lại mở thêm một mục mới à?",
-          "JumpAnchorStringId_HIN": "…क्या डेटाबेस में एक और एंट्री खुल गई?"
+          "JumpAnchorStringId_VIE": "…Cơ sở dữ liệu lại mở thêm một mục mới à?"
         }
       ]
     },
@@ -255,8 +246,8 @@
       "UnitTalk_THA": "อื้อ!",
       "UnitTalk_IND": "Uh-huh!",
       "UnitTalk_VIE": "Ưm!",
-      "UnitTalk_HIN": "हाँ!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "AGREE"
     },
     {
       "Uid": 15,
@@ -275,7 +266,6 @@
       "UnitTalk_THA": "รู้ไหมคะ? ศัตรูในอนาคตน่ากลัวมากเลยค่ะ รูปสี่เหลี่ยม สามเหลี่ยม วงกลมคงช่วยอะไรไม่ได้มากหรอกค่ะ",
       "UnitTalk_IND": "Tahu tidak? Musuh di masa depan itu sangat menakutkan. Kotak, segitiga, dan lingkaran tidak akan banyak membantu.",
       "UnitTalk_VIE": "Anh biết không? Kẻ thù trong tương lai đáng sợ lắm. Hình vuông, tam giác, hình tròn sẽ không giúp ích được nhiều đâu.",
-      "UnitTalk_HIN": "पता है? भविष्य के दुश्मन बहुत डरावने होते हैं। और ओमेगा ने सुना कि वर्ग, त्रिकोण और वृत्त जैसे आकार ज्यादा मदद नहीं करेंगे।",
       "TalkTime": 0.03
     },
     {
@@ -296,7 +286,6 @@
       "UnitTalk_THA": "ถ้าโอเมก้าทำให้ภาพฉายคมแบบนี้… อะไรนะ…",
       "UnitTalk_IND": "Jika aku membuat proyeksinya setajam ini… apa ya namanya…",
       "UnitTalk_VIE": "Nếu vật thể được làm sắc bén như thế này… thì sao nhỉ…?",
-      "UnitTalk_HIN": "अगर ओमेगा उन्हें इस तरह से तेज बनाती है… तो क्या था वो…?",
       "TalkTime": 0.03
     },
     {
@@ -317,7 +306,6 @@
       "UnitTalk_THA": "อ๊ะ! มันจะเชี่ยวชาญด้าน<color=#F7BE45>การตัด</color>และ<color=#F7BE45>การสังหารหมู่</color>ค่ะ!",
       "UnitTalk_IND": "Ah! Itu akan khusus untuk <color=#F7BE45>memotong</color> dan <color=#F7BE45>pembantaian massal</color>!",
       "UnitTalk_VIE": "À! Chúng sẽ chuyên về <color=#F7BE45>cắt xẻ</color> và <color=#F7BE45>sát thương diện rộng</color> đó!",
-      "UnitTalk_HIN": "ओह! वे <color=#F7BE45>लक्ष्यों को काटने</color> और <color=#F7BE45>बड़े पैमाने पर उन्मूलन</color> में विशेषज्ञ होंगे!",
       "TalkTime": 0.03
     },
     {
@@ -338,8 +326,8 @@
       "UnitTalk_THA": "เป็นไงบ้างคะ พี่ชาย? โอเมก้าแข็งแกร่งขึ้นแล้วใช่ไหมคะ?",
       "UnitTalk_IND": "Bagaimana, Kakak? Omega jadi lebih kuat, kan?",
       "UnitTalk_VIE": "Anh thấy sao, anh ơi? Omega mạnh hơn rồi đúng không?",
-      "UnitTalk_HIN": "क्या सोचते हो, भाई? ओमेगा अब और मजबूत हो गई है, है ना?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_2"
     },
     {
       "Uid": 19,
@@ -358,7 +346,6 @@
       "UnitTalk_THA": "แบบนี้คงช่วยได้ใช่ไหมคะ?",
       "UnitTalk_IND": "Ini akan membantu, kan?",
       "UnitTalk_VIE": "Cái này sẽ giúp ích được chứ?",
-      "UnitTalk_HIN": "यह मदद करेगा, है ना?",
       "TalkTime": 0.03
     },
     {
@@ -379,8 +366,7 @@
           "JumpAnchorStringId_PRT": "…",
           "JumpAnchorStringId_THA": "…",
           "JumpAnchorStringId_IND": "…",
-          "JumpAnchorStringId_VIE": "…",
-          "JumpAnchorStringId_HIN": "…"
+          "JumpAnchorStringId_VIE": "…"
         }
       ]
     },
@@ -402,7 +388,6 @@
       "UnitTalk_THA": "…แปลกนะ พี่ชายไม่ดูเหมือนจะดีใจเลย",
       "UnitTalk_IND": "…Aneh. Kakak tidak terlihat senang.",
       "UnitTalk_VIE": "…Lạ thật. Anh không có vẻ vui lắm.",
-      "UnitTalk_HIN": "…यह अजीब है। तुम ज्यादा खुश नहीं दिख रहे हो।",
       "TalkTime": 0.03
     },
     {
@@ -422,8 +407,7 @@
       "UnitTalk_PRT": "Isso não ajuda muito…?",
       "UnitTalk_THA": "นี่โอเมก้าช่วยอะไรไม่ได้เลยเหรอคะ…?",
       "UnitTalk_IND": "Apa ini tidak membantu…?",
-      "UnitTalk_VIE": "Omega… không giúp được gì à…?",
-      "UnitTalk_HIN": "ओमेगा… क्या यह मददगार नहीं है…?",
+      "UnitTalk_VIE": "Cái này chẳng giúp ích gì sao…?",
       "TalkTime": 0.03
     },
     {
@@ -444,7 +428,6 @@
       "UnitTalk_THA": "เดี๋ยวค่ะ! งั้นโอเมก้าจะไปหาอย่างอื่นมาช่วยนะคะ!",
       "UnitTalk_IND": "Tunggu! Omega akan mencari yang lain!",
       "UnitTalk_VIE": "Đợi đã! Vậy Omega sẽ tìm thứ khác!",
-      "UnitTalk_HIN": "रुको! तो ओमेगा कुछ और ढूंढेगी!",
       "TalkTime": 0.03
     },
     {
@@ -466,14 +449,13 @@
           "JumpAnchorStringId_JPN": "ストップ！オメガ！",
           "JumpAnchorStringId_CHN": "等一下！奥米嘉！",
           "JumpAnchorStringId_TWN": "等一下！奧米嘉！",
-          "JumpAnchorStringId_FRA": "Attends ! Oméga !",
+          "JumpAnchorStringId_FRA": "Attendez ! Oméga !",
           "JumpAnchorStringId_DEU": "Moment! Omega!",
           "JumpAnchorStringId_ESP": "¡Espera! ¡Omega!",
           "JumpAnchorStringId_PRT": "Espera! Ômega!",
           "JumpAnchorStringId_THA": "เดี๋ยวค่ะ! โอเมก้า!",
           "JumpAnchorStringId_IND": "Tunggu! Omega!",
-          "JumpAnchorStringId_VIE": "Khoan đã! Omega!",
-          "JumpAnchorStringId_HIN": "रुको! ओमेगा!"
+          "JumpAnchorStringId_VIE": "Khoan đã! Omega!"
         }
       ]
     },
@@ -496,7 +478,6 @@
       "UnitTalk_THA": "คะ?! อาหารเพิ่มอีก 6 เดือนเลยเหรอคะ?!",
       "UnitTalk_IND": "Apa?! Enam bulan porsi makan lagi?!",
       "UnitTalk_VIE": "Cái gì?! Thêm 6 tháng khẩu phần ăn nữa sao?!",
-      "UnitTalk_HIN": "क्या?! छह महीने का खाना और?!",
       "TalkTime": 0.03
     },
     {
@@ -512,13 +493,12 @@
       "UnitTalk_CHN": "现、现在已经没有库存了，旅程团员！",
       "UnitTalk_TWN": "現、現在已經沒有庫存了，旅程團員！",
       "UnitTalk_FRA": "N-nous n'avons plus de provisions, Capitaine !",
-      "UnitTalk_DEU": "W-wir haben keine Vorräte mehr, Kommandant!",
+      "UnitTalk_DEU": "W-wir haben keine Vorräte mehr, Sir!",
       "UnitTalk_ESP": "¡Ya no tenemos existencias, Señor!",
       "UnitTalk_PRT": "N-não temos mais estoque, Senhor da Jornada!",
       "UnitTalk_THA": "ตอนนี้ของหมดแล้วค่ะ คุณนักเดินทาง!",
-      "UnitTalk_IND": "Persediaan kami habis, Tuan Journey!",
-      "UnitTalk_VIE": "Đ-đã hết hàng rồi, Đội trưởng!",
-      "UnitTalk_HIN": "अ-अब और स्टॉक नहीं है, कप्तान!",
+      "UnitTalk_IND": "T-tidak ada stok lagi, Anggota Perjalanan!",
+      "UnitTalk_VIE": "Hết hàng rồi, thành viên của hành trình ạ!",
       "TalkTime": 0.03
     },
     {
@@ -559,7 +539,6 @@
       "UnitTalk_THA": "<color=#F7BE45>วันที่ X เดือน X</color>",
       "UnitTalk_IND": "<color=#F7BE45>Tanggal XX/X.</color>",
       "UnitTalk_VIE": "<color=#F7BE45>Ngày X tháng X.</color>",
-      "UnitTalk_HIN": "<color=#F7BE45>X तारीख X महीना।</color>",
       "TalkTime": 0.03
     },
     {
@@ -578,7 +557,6 @@
       "UnitTalk_THA": "<color=#F7BE45>ได้รับรายงานเกี่ยวกับพฤติกรรมผิดปกติของโอเมก้า</color>",
       "UnitTalk_IND": "<color=#F7BE45>Menerima laporan tentang perilaku aneh Omega.</color>",
       "UnitTalk_VIE": "<color=#F7BE45>Đã nhận báo cáo về hành vi bất thường của Omega.</color>",
-      "UnitTalk_HIN": "<color=#F7BE45>ओमेगा के अजीब व्यवहार की रिपोर्ट मिली।</color>",
       "TalkTime": 0.03
     },
     {
@@ -622,8 +600,7 @@
           "JumpAnchorStringId_PRT": "Omega está agindo estranho?",
           "JumpAnchorStringId_THA": "โอเมก้าทำตัวแปลกเหรอคะ?",
           "JumpAnchorStringId_IND": "Omega aneh?",
-          "JumpAnchorStringId_VIE": "Omega hành động lạ sao?",
-          "JumpAnchorStringId_HIN": "ओमेगा अजीब व्यवहार कर रही है?"
+          "JumpAnchorStringId_VIE": "Omega hành động lạ sao?"
         }
       ]
     },
@@ -645,7 +622,6 @@
       "UnitTalk_THA": "จะว่าแปลกก็อาจจะดูรุนแรงไปหน่อยนะคะ…",
       "UnitTalk_IND": "Aneh… mungkin terlalu kuat, tapi…",
       "UnitTalk_VIE": "Nói là lạ… thì hơi quá, nhưng…",
-      "UnitTalk_HIN": "अजीब… कहना थोड़ा ज़्यादा होगा, लेकिन…",
       "TalkTime": 0.03
     },
     {
@@ -666,7 +642,6 @@
       "UnitTalk_THA": "แต่เธอเดินไปรอบ ๆ ไม่หยุดเพื่อหาสิ่งที่ต้องทำค่ะ",
       "UnitTalk_IND": "Dia terus berkeliling mencari pekerjaan tanpa henti.",
       "UnitTalk_VIE": "Cô ấy cứ chạy vòng quanh không ngừng, tìm việc để làm.",
-      "UnitTalk_HIN": "वह बिना रुके घूम रही है और काम ढूंढ रही है।",
       "TalkTime": 0.03
     },
     {
@@ -686,7 +661,6 @@
       "UnitTalk_THA": "ราวกับว่า… เธอไม่สามารถอยู่นิ่ง ๆ ได้เลยค่ะ",
       "UnitTalk_IND": "Seolah-olah… dia tidak bisa merasa tenang.",
       "UnitTalk_VIE": "Cứ như… cô ấy không thể yên lòng vậy.",
-      "UnitTalk_HIN": "जैसे… उसे शांति नहीं मिल रही हो।",
       "TalkTime": 0.03
     },
     {
@@ -747,8 +721,8 @@
       "UnitTalk_THA": "การออกแบบเสื้อผ้าใหม่กับเธอก็ทำให้เวลาผ่านไปเร็วมากเลยนะ",
       "UnitTalk_IND": "Mendesain baju baru bersamanya memang membuat waktu berlalu begitu saja.",
       "UnitTalk_VIE": "Thiết kế quần áo mới với cô ấy thì đúng là quên cả thời gian.",
-      "UnitTalk_HIN": "उसके साथ नए कपड़े डिज़ाइन करने में समय का पता ही नहीं चलता।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "LAUGH"
     },
     {
       "Uid": 36,
@@ -767,7 +741,6 @@
       "UnitTalk_THA": "เพราะร่างจำลองของเธอนั้นมีประโยชน์มากเลยล่ะ",
       "UnitTalk_IND": "Lagipula, proyeksinya sangat berguna.",
       "UnitTalk_VIE": "Dù sao thì, phân thân của cô ấy cũng khá hữu ích.",
-      "UnitTalk_HIN": "उसकी प्रोजेक्शन बहुत उपयोगी है, आखिर।",
       "TalkTime": 0.03
     },
     {
@@ -788,7 +761,6 @@
       "UnitTalk_THA": "แต่การที่เธอถามว่า <color=#F7BE45>โอเมก้าช่วยได้ไหมคะ?</color> ด้วยใบหน้าเหมือนไม่ได้กินอะไรมาสามวันเนี่ย มันแปลกจริงๆ นะคะ",
       "UnitTalk_IND": "Tapi melihat dia bertanya <color=#F7BE45>\"Apakah Omega membantu?\"</color> dengan wajah seperti orang yang belum makan tiga hari… itu aneh.",
       "UnitTalk_VIE": "Nhưng nhìn cái mặt đói meo ba ngày của cô ấy mà hỏi <color=#F7BE45>Omega có giúp được gì không?</color> thì hơi lạ đấy.",
-      "UnitTalk_HIN": "लेकिन तीन दिन से भूखे चेहरे के साथ <color=#F7BE45>क्या ओमेगा मददगार थी?</color> पूछना थोड़ा अजीब है।",
       "TalkTime": 0.03
     },
     {
@@ -845,12 +817,12 @@
       "UnitTalk_FRA": "Elle ne cesse d'entrer et de sortir de l'atelier. C'est agaçant.",
       "UnitTalk_DEU": "Sie läuft ständig in die Werkstatt rein und raus. Das ist lästig.",
       "UnitTalk_ESP": "Y no para de entrar y salir del taller. Es molesto.",
-      "UnitTalk_PRT": "Ela vive entrando e saindo da fábrica.",
+      "UnitTalk_PRT": "É irritante você ficar entrando e saindo da oficina o tempo todo.",
       "UnitTalk_THA": "เธอเข้าๆ ออกๆ เวิร์กช็อปอยู่ตลอดเวลาเลย น่ารำคาญจะตาย",
       "UnitTalk_IND": "Dia terus keluar masuk bengkel, jadi merepotkan.",
       "UnitTalk_VIE": "Cô ấy cứ ra vào xưởng hoài, phiền phức quá.",
-      "UnitTalk_HIN": "वह बार-बार वर्कशॉप में आती-जाती रहती है, यह परेशान करने वाला है।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "ANGER"
     },
     {
       "Uid": 39,
@@ -869,7 +841,6 @@
       "UnitTalk_THA": "ถ้าไม่ให้เธอช่วยอะไรเลย แม้แต่คนซุป เธอก็จะจ้องมองด้วยสายตาที่กังวล...",
       "UnitTalk_IND": "Jika aku tidak membiarkannya mengaduk sendok di panci, dia akan menatapku dengan mata cemas…",
       "UnitTalk_VIE": "Nếu không cho cô ấy giúp, dù chỉ là khuấy nồi súp, cô ấy sẽ nhìn tôi với ánh mắt lo lắng…",
-      "UnitTalk_HIN": "अगर मैं उसे कुछ भी करने नहीं देती, जैसे कि कड़ाही में चम्मच चलाना, तो वह मुझे घबराई हुई नज़रों से देखती है…",
       "TalkTime": 0.03
     },
     {
@@ -889,7 +860,6 @@
       "UnitTalk_THA": "นายไม่ได้พูดอะไรแปลกๆ กับเธอใช่ไหม?",
       "UnitTalk_IND": "Kamu tidak bilang sesuatu yang aneh padanya, kan?",
       "UnitTalk_VIE": "Cậu không nói gì lạ với cô bé đó chứ?",
-      "UnitTalk_HIN": "तुमने उससे कुछ अजीब बात तो नहीं कही, है ना?",
       "TalkTime": 0.03
     },
     {
@@ -910,8 +880,7 @@
           "JumpAnchorStringId_PRT": "…",
           "JumpAnchorStringId_THA": "…",
           "JumpAnchorStringId_IND": "…",
-          "JumpAnchorStringId_VIE": "…",
-          "JumpAnchorStringId_HIN": "…"
+          "JumpAnchorStringId_VIE": "…"
         }
       ]
     },
@@ -953,7 +922,6 @@
       "UnitTalk_THA": "ฉันปิดสมุดบันทึกที่จดพฤติกรรมของโอเมก้าเอาไว้ค่ะ",
       "UnitTalk_IND": "Aku menutup buku catatan tempat aku menulis perilaku Omega.",
       "UnitTalk_VIE": "Tôi đã đóng cuốn sổ ghi chép về hành vi của Omega.",
-      "UnitTalk_HIN": "मैंने वह नोटबुक बंद कर दी जिसमें मैं ओमेगा के व्यवहार के बारे में नोट्स लिख रहा था।",
       "TalkTime": 0.03
     },
     {
@@ -972,7 +940,6 @@
       "UnitTalk_THA": "ทุกครั้งที่โอเมก้าแข็งแกร่งขึ้น ความทรงจำของเธอก็กลับมาด้วยค่ะ",
       "UnitTalk_IND": "Setiap kali Omega menjadi lebih kuat, lebih banyak ingatannya kembali.",
       "UnitTalk_VIE": "Mỗi khi Omega mạnh hơn, nhiều ký ức của cô bé cũng quay trở lại.",
-      "UnitTalk_HIN": "जब भी ओमेगा मजबूत होती, उसकी और यादें वापस आ जातीं।",
       "TalkTime": 0.03
     },
     {
@@ -991,7 +958,6 @@
       "UnitTalk_THA": "แต่ความทรงจำที่โอเมก้าได้กลับคืนมานั้น ดูเหมือนจะไม่ได้มีแต่เรื่องดีๆ เสมอไปค่ะ",
       "UnitTalk_IND": "Tapi ingatan yang dia dapatkan kembali tidak semuanya menyenangkan.",
       "UnitTalk_VIE": "Nhưng những ký ức mà Omega lấy lại, dường như không phải chỉ toàn là niềm vui và hạnh phúc.",
-      "UnitTalk_HIN": "लेकिन जो यादें उसे वापस मिलीं, वे सभी खुशहाल नहीं थीं।",
       "TalkTime": 0.03
     },
     {
@@ -1012,8 +978,7 @@
           "JumpAnchorStringId_PRT": "Será que eu devo...?",
           "JumpAnchorStringId_THA": "ทำแบบนี้ถูกต้องแล้วเหรอคะ...?",
           "JumpAnchorStringId_IND": "Apa aku melakukan hal yang benar?",
-          "JumpAnchorStringId_VIE": "Có đúng không...?",
-          "JumpAnchorStringId_HIN": "क्या मैं सही कर रहा हूँ?"
+          "JumpAnchorStringId_VIE": "Có đúng không...?"
         },
         {
           "Uid": 3,
@@ -1028,8 +993,7 @@
           "JumpAnchorStringId_PRT": "Será que é certo a Ômega recuperar as memórias...?",
           "JumpAnchorStringId_THA": "การที่โอเมก้าได้ความทรงจำกลับคืนมา...",
           "JumpAnchorStringId_IND": "Apakah benar Omega mendapatkan kembali ingatannya...?",
-          "JumpAnchorStringId_VIE": "Việc Omega lấy lại ký ức có thực sự đúng không...?",
-          "JumpAnchorStringId_HIN": "क्या ओमेगा के लिए अपनी यादें वापस पाना सही है…?"
+          "JumpAnchorStringId_VIE": "Việc Omega lấy lại ký ức có thực sự đúng không...?"
         }
       ]
     },
@@ -1050,7 +1014,6 @@
       "UnitTalk_THA": "ขณะที่กำลังครุ่นคิดอยู่ ก็รู้สึกได้ถึงคนอยู่หน้าประตูค่ะ",
       "UnitTalk_IND": "Saat merenung, ada kehadiran di luar pintu.",
       "UnitTalk_VIE": "Trong lúc đang suy nghĩ, tôi cảm thấy có người bên ngoài cửa.",
-      "UnitTalk_HIN": "जब मैं सोच में डूबा था, मुझे दरवाजे के बाहर किसी के होने का एहसास हुआ।",
       "TalkTime": 0.03
     },
     {
@@ -1072,7 +1035,6 @@
       "UnitTalk_THA": "ทำได้ไหมคะ...?",
       "UnitTalk_IND": "B-bolehkah aku…?",
       "UnitTalk_VIE": "Có nên không…?",
-      "UnitTalk_HIN": "क-क्या मैं…?",
       "TalkTime": 0.03
     },
     {
@@ -1094,7 +1056,6 @@
       "UnitTalk_THA": "อื้อออ… แต่ถ้าพี่ชายหลับอยู่…",
       "UnitTalk_IND": "Ugh… tapi kalau Kakak tidur…",
       "UnitTalk_VIE": "Ưm… nhưng nếu anh đang ngủ…",
-      "UnitTalk_HIN": "उफ़… लेकिन अगर भैया सो रहे हों…",
       "TalkTime": 0.03
     },
     {
@@ -1115,8 +1076,7 @@
           "JumpAnchorStringId_PRT": "(Levanto e abro a porta.)",
           "JumpAnchorStringId_THA": "(ลุกขึ้นไปเปิดประตู)",
           "JumpAnchorStringId_IND": "(Bangun dan buka pintu.)",
-          "JumpAnchorStringId_VIE": "(Đứng dậy mở cửa.)",
-          "JumpAnchorStringId_HIN": "(उठकर दरवाजा खोलो।)"
+          "JumpAnchorStringId_VIE": "(Đứng dậy mở cửa.)"
         }
       ]
     },
@@ -1161,7 +1121,6 @@
       "UnitTalk_THA": "ตกใจหมดเลยค่ะ!",
       "UnitTalk_IND": "Terkejut!",
       "UnitTalk_VIE": "Giật mình!",
-      "UnitTalk_HIN": "आह!",
       "TalkTime": 0.03
     },
     {
@@ -1182,7 +1141,6 @@
       "UnitTalk_THA": "อ๊ะ พี่ชาย ไม่ได้หลับอยู่นี่นา",
       "UnitTalk_IND": "O-oh, Kakak. Ternyata Kakak belum tidur.",
       "UnitTalk_VIE": "Ô, anh. Anh không ngủ à.",
-      "UnitTalk_HIN": "ओ-ओह। तुम सो नहीं रहे थे।",
       "TalkTime": 0.03
     },
     {
@@ -1203,8 +1161,7 @@
           "JumpAnchorStringId_PRT": "O que foi, Omega?",
           "JumpAnchorStringId_THA": "มีอะไรเหรอ โอเมก้า?",
           "JumpAnchorStringId_IND": "Ada apa, Omega?",
-          "JumpAnchorStringId_VIE": "Chuyện gì vậy, Omega?",
-          "JumpAnchorStringId_HIN": "क्या हुआ, ओमेगा?"
+          "JumpAnchorStringId_VIE": "Chuyện gì vậy, Omega?"
         }
       ]
     },
@@ -1225,7 +1182,6 @@
       "UnitTalk_THA": "คือว่า อื้อออ…",
       "UnitTalk_IND": "Itu, um…",
       "UnitTalk_VIE": "Chuyện là, ừm…",
-      "UnitTalk_HIN": "खैर, उम्म…",
       "TalkTime": 0.03
     },
     {
@@ -1246,7 +1202,6 @@
       "UnitTalk_THA": "โอเมก้าไม่ใช่เด็กน่ารำคาญนะ!",
       "UnitTalk_IND": "Omega sama sekali tidak menyebalkan!",
       "UnitTalk_VIE": "Omega tuyệt đối không phải là đứa phiền phức đâu!",
-      "UnitTalk_HIN": "ओमेगा परेशान करने की कोशिश नहीं कर रही है!",
       "TalkTime": 0.03
     },
     {
@@ -1265,9 +1220,8 @@
       "UnitTalk_ESP": "Es que no podía dormir… quería ver si tú, Capitán, dormías bien…",
       "UnitTalk_PRT": "Só não consigo dormir… Queria ver se o irmão dormia bem…",
       "UnitTalk_THA": "แค่โอเมก้านอนไม่หลับ… เลยมาดูว่าพี่ชายหลับสบายไหม…",
-      "UnitTalk_IND": "Omega tidak bisa tidur… Omega hanya ingin memastikan apakah Kakak tidur nyenyak…",
+      "UnitTalk_IND": "Aku cuma susah tidur… Mau lihat Kakak tidur nyenyak…",
       "UnitTalk_VIE": "Chỉ là mình không ngủ được… muốn xem anh có ngủ ngon không thôi…",
-      "UnitTalk_HIN": "ओमेगा को बस नींद नहीं आ रही थी… यह देखने आई थी कि तुम ठीक से सो रहे हो या नहीं…",
       "TalkTime": 0.03
     },
     {
@@ -1287,7 +1241,6 @@
       "UnitTalk_THA": "อืม แค่นั้นแหละค่ะ…",
       "UnitTalk_IND": "Ya, hanya itu…",
       "UnitTalk_VIE": "Ừm, chỉ là vậy thôi…",
-      "UnitTalk_HIN": "हाँ, बस यही…",
       "TalkTime": 0.03
     },
     {
@@ -1308,8 +1261,7 @@
           "JumpAnchorStringId_PRT": "…",
           "JumpAnchorStringId_THA": "…",
           "JumpAnchorStringId_IND": "…",
-          "JumpAnchorStringId_VIE": "…",
-          "JumpAnchorStringId_HIN": "…"
+          "JumpAnchorStringId_VIE": "…"
         }
       ]
     },
@@ -1329,7 +1281,6 @@
       "UnitTalk_THA": "โอเมก้าที่อ้ำอึ้งอยู่ ขอบตาดูบวมเล็กน้อย",
       "UnitTalk_IND": "Omega berdiri gelisah, matanya sedikit bengkak.",
       "UnitTalk_VIE": "Omega đứng đó bồn chồn, đôi mắt hơi sưng lên một chút.",
-      "UnitTalk_HIN": "ओमेगा वहाँ बेचैन खड़ी थी, उसकी आँखें थोड़ी सूजी हुई थीं।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1349,7 +1300,6 @@
       "UnitTalk_THA": "เสื้อผ้าดูยุ่งเหยิงเหมือนเพิ่งตื่น",
       "UnitTalk_IND": "Pakaiannya kusut seolah baru bangun tidur.",
       "UnitTalk_VIE": "Quần áo trông lôi thôi như vừa ngủ dậy.",
-      "UnitTalk_HIN": "उसके कपड़े ऐसे अस्त-व्यस्त थे जैसे वह अभी-अभी बिस्तर से उठी हो।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1371,8 +1321,7 @@
           "JumpAnchorStringId_PRT": "Ômega, você não dormiu ao meu lado nos últimos dias.",
           "JumpAnchorStringId_THA": "โอเมก้าไม่ได้นอนข้าง ๆ พี่มาหลายวันแล้วนะคะ",
           "JumpAnchorStringId_IND": "Omega, kamu tidak tidur di sampingku beberapa hari ini.",
-          "JumpAnchorStringId_VIE": "Omega, mấy hôm nay em không ngủ cạnh anh.",
-          "JumpAnchorStringId_HIN": "ओमेगा, तुम पिछले कुछ दिनों से मेरे बगल में नहीं सोई हो।"
+          "JumpAnchorStringId_VIE": "Omega, mấy hôm nay em không ngủ cạnh anh."
         },
         {
           "Uid": 2,
@@ -1387,8 +1336,7 @@
           "JumpAnchorStringId_PRT": "Quer ficar aqui e dormir hoje à noite?",
           "JumpAnchorStringId_THA": "คืนนี้จะนอนด้วยกันไหมคะ",
           "JumpAnchorStringId_IND": "Mau tidur di sini malam ini?",
-          "JumpAnchorStringId_VIE": "Tối nay em muốn ở lại đây ngủ không?",
-          "JumpAnchorStringId_HIN": "क्या आज रात साथ सोएँ?"
+          "JumpAnchorStringId_VIE": "Tối nay em muốn ở lại đây ngủ không?"
         }
       ]
     },
@@ -1409,7 +1357,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -1425,12 +1372,11 @@
       "UnitTalk_TWN": "…嗯，奧米嘉想要一起睡。",
       "UnitTalk_FRA": "…Oui. Tu veux dormir avec moi ?",
       "UnitTalk_DEU": "…Ja. Wir schlafen zusammen.",
-      "UnitTalk_ESP": "…Sí. Omega quiere dormir contigo.",
+      "UnitTalk_ESP": "…Sí. Durmamos juntos.",
       "UnitTalk_PRT": "…Sim. A Ômega quer isso.",
       "UnitTalk_THA": "…อื้อ นอนด้วยกันค่ะ",
       "UnitTalk_IND": "…Ya. Omega mau tidur bersama.",
       "UnitTalk_VIE": "…Ừm. Ngủ cùng nhé.",
-      "UnitTalk_HIN": "…हाँ। ओमेगा यही चाहती है।",
       "TalkTime": 0.03
     },
     {
@@ -1473,8 +1419,7 @@
           "JumpAnchorStringId_PRT": "Você teve um pesadelo?",
           "JumpAnchorStringId_THA": "ฝันร้ายเหรอคะ",
           "JumpAnchorStringId_IND": "Apa kamu mimpi buruk?",
-          "JumpAnchorStringId_VIE": "Em gặp ác mộng à?",
-          "JumpAnchorStringId_HIN": "क्या तुम्हें कोई बुरा सपना आया था?"
+          "JumpAnchorStringId_VIE": "Em gặp ác mộng à?"
         }
       ]
     },
@@ -1496,7 +1441,6 @@
       "UnitTalk_THA": "อื้อ โอเมก้า… ฝันร้ายค่ะ",
       "UnitTalk_IND": "Uh-huh. Omega… mimpi buruk.",
       "UnitTalk_VIE": "Ưm. Omega… đã gặp một giấc mơ đáng sợ.",
-      "UnitTalk_HIN": "हाँ। ओमेगा… को एक डरावना सपना आया था।",
       "TalkTime": 0.03
     },
     {
@@ -1517,7 +1461,6 @@
       "UnitTalk_THA": "ท้องฟ้ามืดสนิท พื้นดินเป็นสีแดงฉาน ไม่ว่าโอเมก้าจะรอนานแค่ไหน เช้าก็ไม่มาถึงเลยค่ะ",
       "UnitTalk_IND": "Langit gelap gulita dan bumi merah menyala. Tak peduli berapa lama dia menunggu, pagi tak pernah datang.",
       "UnitTalk_VIE": "Bầu trời đen kịt, đất đỏ rực. Dù chờ, bình minh không đến.",
-      "UnitTalk_HIN": "आसमान बिल्कुल काला था और धरती लाल। ओमेगा ने कितना भी इंतज़ार किया, सुबह कभी नहीं हुई।",
       "TalkTime": 0.03
     },
     {
@@ -1538,7 +1481,6 @@
       "UnitTalk_THA": "…แล้วก็ไม่มีใครเลยค่ะ นอกจากพวกสัตว์ประหลาดน่ากลัว",
       "UnitTalk_IND": "…Dan tidak ada siapa-siapa. Kecuali monster-monster menakutkan.",
       "UnitTalk_VIE": "…Và không có ai ở đó cả. Trừ những con quái vật đáng sợ.",
-      "UnitTalk_HIN": "…और वहाँ कोई नहीं था। डरावने राक्षसों के अलावा।",
       "TalkTime": 0.03
     },
     {
@@ -1557,7 +1499,6 @@
       "UnitTalk_THA": "ตามที่คิวบ์พาเลซบอก ความฝันของโอเมก้าคือเศษเสี้ยวของความทรงจำและข้อมูล",
       "UnitTalk_IND": "Menurut Cube Palace, mimpi Omega adalah fragmen memori dan data.",
       "UnitTalk_VIE": "Theo Cube Palace, những giấc mơ của Omega là những mảnh ký ức và dữ liệu.",
-      "UnitTalk_HIN": "क्यूब पैलेस के अनुसार, ओमेगा के सपने यादों और डेटा के टुकड़े हैं।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1577,7 +1518,6 @@
       "UnitTalk_THA": "ความฝันครั้งนี้คงไม่ใช่แค่ฝันร้ายธรรมดาแน่ ๆ",
       "UnitTalk_IND": "Mimpinya mungkin berarti lebih dari sekadar mimpi buruk.",
       "UnitTalk_VIE": "Giấc mơ lần này có lẽ không chỉ là một ác mộng đơn thuần.",
-      "UnitTalk_HIN": "उसका सपना शायद एक साधारण बुरे सपने से अधिक कुछ था।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1597,7 +1537,6 @@
       "UnitTalk_THA": "มันอาจจะเป็นอดีตที่โอเมก้าเคยเจอ… หรืออนาคตที่อาจจะเจอ",
       "UnitTalk_IND": "Itu bisa jadi sesuatu yang Omega alami di masa lalu… atau mungkin akan alami di masa depan.",
       "UnitTalk_VIE": "Đó có thể là quá khứ mà Omega đã trải qua… hoặc tương lai mà em ấy có thể sẽ trải qua.",
-      "UnitTalk_HIN": "यह कुछ ऐसा हो सकता है जो ओमेगा ने अतीत में अनुभव किया हो… या भविष्य में अनुभव कर सकती है।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1619,8 +1558,7 @@
           "JumpAnchorStringId_PRT": "…Sonhos assim não doem?",
           "JumpAnchorStringId_THA": "…ความฝันแบบนั้นมันไม่เจ็บปวดเหรอคะ",
           "JumpAnchorStringId_IND": "…Mimpi seperti itu tidak menyakitkan?",
-          "JumpAnchorStringId_VIE": "…Những giấc mơ như vậy, không đau lòng sao?",
-          "JumpAnchorStringId_HIN": "…क्या ऐसे सपने दुख नहीं देते?"
+          "JumpAnchorStringId_VIE": "…Những giấc mơ như vậy, không đau lòng sao?"
         }
       ]
     },
@@ -1637,12 +1575,11 @@
       "UnitTalk_TWN": "嗯嗯，沒關係。",
       "UnitTalk_FRA": "...C'est bon. Omega va bien.",
       "UnitTalk_DEU": "Ähm, es ist in Ordnung. Omega geht es gut.",
-      "UnitTalk_ESP": "Uhm, está bien. Omega está bien.",
+      "UnitTalk_ESP": "Uhm, está bien.",
       "UnitTalk_PRT": "Uhm, está tudo bem.",
       "UnitTalk_THA": "อื้อ ไม่เป็นไรค่ะ",
       "UnitTalk_IND": "Uh-huh, tidak apa-apa.",
       "UnitTalk_VIE": "Không, Omega không sao đâu.",
-      "UnitTalk_HIN": "…ठीक है। ओमेगा ठीक है।",
       "TalkTime": 0.03
     },
     {
@@ -1662,7 +1599,6 @@
       "UnitTalk_THA": "เพราะโอเมก้าเป็นเด็กที่ช่วยเหลือคนอื่นได้ค่ะ",
       "UnitTalk_IND": "Karena Omega sangat membantu.",
       "UnitTalk_VIE": "Vì Omega là một đứa trẻ hữu ích mà.",
-      "UnitTalk_HIN": "क्योंकि ओमेगा मददगार है।",
       "TalkTime": 0.03
     },
     {
@@ -1675,14 +1611,13 @@
       "UnitTalk_JPN": "そんなことで、迷惑をかけたりしないよ。",
       "UnitTalk_CHN": "不会因为那种事就添麻烦。",
       "UnitTalk_TWN": "不會因為那種事就添麻煩。",
-      "UnitTalk_FRA": "Ne t'en fais pas pour ça.",
+      "UnitTalk_FRA": "Oméga va pas t'embêter pour ça !",
       "UnitTalk_DEU": "Omega wird dich mit so etwas nicht belästigen.",
-      "UnitTalk_ESP": "No te preocupes por eso.",
+      "UnitTalk_ESP": "¡No te voy a molestar por cosas así!",
       "UnitTalk_PRT": "Não vou te incomodar com algo assim.",
-      "UnitTalk_THA": "เรื่องแบบนั้นโอเมก้าไม่รบกวนหรอกค่ะ",
-      "UnitTalk_IND": "Omega tidak akan mengganggumu karena hal itu.",
-      "UnitTalk_VIE": "Omega sẽ không làm phiền anh vì những chuyện như vậy đâu.",
-      "UnitTalk_HIN": "ओमेगा तुम्हें ऐसी किसी बात से परेशान नहीं करेगी।",
+      "UnitTalk_THA": "เรื่องแค่นั้นไม่ทำให้รำคาญหรอก",
+      "UnitTalk_IND": "Nggak usah repot-repot.",
+      "UnitTalk_VIE": "Đừng làm phiền vì chuyện đó.",
       "TalkTime": 0.03
     },
     {
@@ -1703,8 +1638,7 @@
           "JumpAnchorStringId_PRT": "Não, você não está incomodando de jeito nenhum.",
           "JumpAnchorStringId_THA": "ไม่เลย ไม่รบกวนเลยค่ะ",
           "JumpAnchorStringId_IND": "Tidak, kamu sama sekali tidak mengganggu.",
-          "JumpAnchorStringId_VIE": "Không, em không hề làm phiền chút nào cả.",
-          "JumpAnchorStringId_HIN": "नहीं, तुम बिल्कुल भी परेशान नहीं कर रही हो।"
+          "JumpAnchorStringId_VIE": "Không, em không hề làm phiền chút nào cả."
         },
         {
           "Uid": 2,
@@ -1719,8 +1653,7 @@
           "JumpAnchorStringId_PRT": "Eu gostaria que você fosse honesta comigo.",
           "JumpAnchorStringId_THA": "อยากให้พูดตรง ๆ นะ",
           "JumpAnchorStringId_IND": "Aku ingin kamu jujur padaku.",
-          "JumpAnchorStringId_VIE": "Nói thật với anh đi.",
-          "JumpAnchorStringId_HIN": "मैं चाहती हूँ कि तुम मुझसे ईमानदार रहो।"
+          "JumpAnchorStringId_VIE": "Nói thật với anh đi."
         }
       ]
     },
@@ -1742,7 +1675,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -1763,7 +1695,6 @@
       "UnitTalk_THA": "พูดตามตรง... โอเมก้าไม่ชอบฝันเลยค่ะ มันน่ากลัว",
       "UnitTalk_IND": "Jujur saja... Omega tidak suka bermimpi. Menakutkan.",
       "UnitTalk_VIE": "Thật ra… Omega không thích mơ đâu. Sợ lắm.",
-      "UnitTalk_HIN": "ईमानदारी से कहूँ तो... ओमेगा को सपने देखना पसंद नहीं। यह डरावना है।",
       "TalkTime": 0.03
     },
     {
@@ -1784,7 +1715,6 @@
       "UnitTalk_THA": "แต่ถ้าโอเมก้าอยากแข็งแกร่งขึ้น ก็ไม่มีทางอื่นแล้วนี่คะ?",
       "UnitTalk_IND": "Tapi tidak ada cara lain jika Omega ingin lebih kuat.",
       "UnitTalk_VIE": "Nhưng nếu Omega muốn mạnh hơn thì không còn cách nào khác, đúng không?",
-      "UnitTalk_HIN": "लेकिन अगर ओमेगा को मजबूत बनना है तो कोई और रास्ता नहीं है?",
       "TalkTime": 0.03
     },
     {
@@ -1804,7 +1734,6 @@
       "UnitTalk_THA": "โอเมก้าก็รู้ค่ะ เพราะฉะนั้นไม่เป็นไรค่ะ",
       "UnitTalk_IND": "Omega juga tahu itu. Jadi tidak apa-apa.",
       "UnitTalk_VIE": "Omega cũng biết mà. Nên không sao đâu.",
-      "UnitTalk_HIN": "ओमेगा भी यह जानता है। तो ठीक है।",
       "TalkTime": 0.03
     },
     {
@@ -1825,8 +1754,7 @@
           "JumpAnchorStringId_PRT": "Por que você está se esforçando tanto para ficar mais forte?",
           "JumpAnchorStringId_THA": "ทำไมถึงพยายามแข็งแกร่งขึ้นขนาดนั้นล่ะ?",
           "JumpAnchorStringId_IND": "Kenapa kamu berusaha keras untuk menjadi lebih kuat?",
-          "JumpAnchorStringId_VIE": "Sao em lại cố gắng mạnh mẽ đến vậy?",
-          "JumpAnchorStringId_HIN": "तुम इतनी मेहनत क्यों कर रहे हो मजबूत बनने के लिए?"
+          "JumpAnchorStringId_VIE": "Sao em lại cố gắng mạnh mẽ đến vậy?"
         },
         {
           "Uid": 2,
@@ -1841,8 +1769,7 @@
           "JumpAnchorStringId_PRT": "Você tem medo de ficar sozinha de novo se for fraca?",
           "JumpAnchorStringId_THA": "กลัวว่าจะถูกทิ้งให้อยู่คนเดียวอีกครั้งถ้าอ่อนแอเหรอ?",
           "JumpAnchorStringId_IND": "Apa kamu takut akan sendirian lagi jika lemah?",
-          "JumpAnchorStringId_VIE": "Có phải em sợ nếu yếu đuối sẽ lại bị bỏ lại một mình không?",
-          "JumpAnchorStringId_HIN": "क्या तुम डरती हो कि कमज़ोर होने पर फिर अकेली रह जाओगी?"
+          "JumpAnchorStringId_VIE": "Có phải em sợ nếu yếu đuối sẽ lại bị bỏ lại một mình không?"
         }
       ]
     },
@@ -1864,7 +1791,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -1879,14 +1805,13 @@
           "JumpAnchorStringId_JPN": "頼りなかったかな、ごめんね。",
           "JumpAnchorStringId_CHN": "没能给你信任，对不起。",
           "JumpAnchorStringId_TWN": "沒能給你信任，對不起。",
-          "JumpAnchorStringId_FRA": "Je suis désolé.",
-          "JumpAnchorStringId_DEU": "Entschuldige, ich habe nicht das Vertrauen gegeben.",
-          "JumpAnchorStringId_ESP": "Lo siento.",
-          "JumpAnchorStringId_PRT": "Desculpe se não pôde confiar.",
-          "JumpAnchorStringId_THA": "ขอโทษทีนะ ถ้าไม่สามารถให้ความเชื่อได้",
-          "JumpAnchorStringId_IND": "Maaf, aku tidak mengerti.",
-          "JumpAnchorStringId_VIE": "Xin lỗi nhé.",
-          "JumpAnchorStringId_HIN": "मुझे माफ़ करना अगर मैंने तुम्हें सुरक्षित महसूस नहीं कराया।"
+          "JumpAnchorStringId_FRA": "Désolé si je ne t'ai pas inspiré confiance.",
+          "JumpAnchorStringId_DEU": "Tut mir leid, wenn du mir nicht vertrauen konntest.",
+          "JumpAnchorStringId_ESP": "Perdón si no te di confianza.",
+          "JumpAnchorStringId_PRT": "Desculpa se não inspirei confiança.",
+          "JumpAnchorStringId_THA": "ขอโทษนะถ้าทำให้ไว้ใจไม่ได้.",
+          "JumpAnchorStringId_IND": "Maaf jika tak bisa dipercaya.",
+          "JumpAnchorStringId_VIE": "Xin lỗi nếu chưa tạo được niềm tin."
         },
         {
           "Uid": 2,
@@ -1895,14 +1820,13 @@
           "JumpAnchorStringId_JPN": "お兄ちゃんは、オメガが弱くたって離れないよ。",
           "JumpAnchorStringId_CHN": "但哥哥不会因为奥米嘉弱就离开你。",
           "JumpAnchorStringId_TWN": "但哥哥不會因為奧米嘉弱就離開你。",
-          "JumpAnchorStringId_FRA": "Mais je ne te quitterai pas, peu importe à quel point tu te crois faible.",
+          "JumpAnchorStringId_FRA": "Mais Grand Frère ne partira pas parce qu'Oméga est faible.",
           "JumpAnchorStringId_DEU": "Aber ich gehe nicht weg, nur weil du sagst, Omega sei schwach.",
-          "JumpAnchorStringId_ESP": "Pero no te irás, aunque seas omega.",
+          "JumpAnchorStringId_ESP": "Pero el Hermano no se irá solo porque Omega sea débil.",
           "JumpAnchorStringId_PRT": "Mas eu não vou te deixar, não importa o quão fraca você acha que é.",
           "JumpAnchorStringId_THA": "แต่พี่จะไม่ทิ้งโอเมก้าไปไหน ไม่ว่าโอเมก้าจะคิดว่าตัวเองอ่อนแอแค่ไหนก็ตาม",
           "JumpAnchorStringId_IND": "Tapi oppa tidak pergi karena omega lemah.",
-          "JumpAnchorStringId_VIE": "Nhưng anh sẽ không bỏ rơi Omega đâu, dù em có yếu đuối đến mấy.",
-          "JumpAnchorStringId_HIN": "लेकिन मैं तुम्हें नहीं छोड़ रहा हूँ, चाहे तुम खुद को कितना भी कमजोर समझो।"
+          "JumpAnchorStringId_VIE": "Nhưng anh sẽ không rời bỏ Omega đâu, dù Omega có yếu đuối đến đâu."
         }
       ]
     },
@@ -1917,14 +1841,13 @@
       "UnitTalk_JPN": "…違うの。オメガ、お兄ちゃんのこと信じてる。",
       "UnitTalk_CHN": "…不对。奥米嘉，相信哥哥。",
       "UnitTalk_TWN": "…不對。奧米嘉，相信哥哥。",
-      "UnitTalk_FRA": "…Non. Oméga, j’ai confiance en toi.",
+      "UnitTalk_FRA": "…Non. Oméga a confiance en Grand Frère.",
       "UnitTalk_DEU": "…Nein. Omega vertraut dir.",
-      "UnitTalk_ESP": "…No. Omega, confía en mí.",
-      "UnitTalk_PRT": "Omega",
+      "UnitTalk_ESP": "…No. Omega confía en ti, hermanito.",
+      "UnitTalk_PRT": "…Não. Ômega, eu confio em você.",
       "UnitTalk_THA": "…ไม่หรอก โอเมก้า เชื่อใจพี่ค่ะ",
       "UnitTalk_IND": "…Tidak apa-apa. Omega, percaya pada Kakak.",
       "UnitTalk_VIE": "…Không đâu. Omega tin anh.",
-      "UnitTalk_HIN": "…नहीं। ओमेगा, ओमेगा को आप पर विश्वास है।",
       "TalkTime": 0.03
     },
     {
@@ -1937,14 +1860,13 @@
       "UnitTalk_JPN": "お兄ちゃんと一緒にいると安心する。パパと似た匂いがするし。",
       "UnitTalk_CHN": "和哥哥在一起很安心，也有和爸爸相似的味道。",
       "UnitTalk_TWN": "和哥哥在一起很安心，也有和爸爸相似的味道。",
-      "UnitTalk_FRA": "Je me sens en sécurité avec toi. Tu sens comme Papa.",
+      "UnitTalk_FRA": "Je me sens en sécurité avec toi. Tu as l'odeur de Papa.",
       "UnitTalk_DEU": "Mit dir fühlt sich Omega sicher. Du riechst auch ein bisschen wie Papa.",
-      "UnitTalk_ESP": "Se siente segura contigo. También hueles un poco como papá.",
+      "UnitTalk_ESP": "Me siento segura contigo. Hueles un poco como papá.",
       "UnitTalk_PRT": "Você se sente confortável quando está comigo. Também cheira um pouco como o Papai.",
       "UnitTalk_THA": "อยู่กับพี่ชายแล้วโอเมก้ารู้สึกปลอดภัยค่ะ พี่ชายมีกลิ่นคล้ายคุณพ่อด้วย",
-      "UnitTalk_IND": "Bersamamu terasa nyaman. Kamu juga mirip dengan Ayah.",
+      "UnitTalk_IND": "Bersamamu terasa nyaman. Aromamu mirip Ayah.",
       "UnitTalk_VIE": "Ở bên anh thì cảm thấy dễ chịu. Anh còn có mùi giống ba nữa.",
-      "UnitTalk_HIN": "आपके साथ ओमेगा सुरक्षित महसूस करता है। आपकी खुशबू भी पापा जैसी है।",
       "TalkTime": 0.03
     },
     {
@@ -1965,7 +1887,6 @@
       "UnitTalk_THA": "แต่… โอเมก้าก็เชื่อคุณพ่อเหมือนกันค่ะ โอเมก้ามีความสุขตอนอยู่กับคุณพ่อ",
       "UnitTalk_IND": "Tapi… Omega juga percaya pada Ayah. Saat bersama Ayah, Omega juga bahagia.",
       "UnitTalk_VIE": "Nhưng… Omega cũng đã tin Ba. Omega đã rất vui khi ở bên Ba.",
-      "UnitTalk_HIN": "लेकिन… ओमेगा को पापा पर भी विश्वास था। ओमेगा उनके साथ खुश था।",
       "TalkTime": 0.03
     },
     {
@@ -1985,7 +1906,6 @@
       "UnitTalk_THA": "แต่โอเมก้าก็ยังต้องอยู่คนเดียวอยู่ดีค่ะ",
       "UnitTalk_IND": "Tapi Omega tetap berakhir sendirian.",
       "UnitTalk_VIE": "Thế mà Omega vẫn bị bỏ lại một mình.",
-      "UnitTalk_HIN": "फिर भी ओमेगा अकेला रह गया।",
       "TalkTime": 0.03
     },
     {
@@ -2005,7 +1925,6 @@
       "UnitTalk_THA": "…เพราะฉะนั้นครั้งนี้ โอเมก้าต้องทำให้ดีกว่าเดิมค่ะ",
       "UnitTalk_IND": "…Jadi kali ini, Omega harus melakukan yang lebih baik.",
       "UnitTalk_VIE": "…Nên lần này, Omega phải làm tốt hơn.",
-      "UnitTalk_HIN": "…इसलिए इस बार, ओमेगा को और बेहतर करना होगा।",
       "TalkTime": 0.03
     },
     {
@@ -2025,7 +1944,6 @@
       "UnitTalk_THA": "โอเมก้าต้องช่วยทุกคนให้มากกว่านี้ค่ะ",
       "UnitTalk_IND": "Omega harus lebih membantu semua orang.",
       "UnitTalk_VIE": "Phải giúp đỡ mọi người nhiều hơn nữa.",
-      "UnitTalk_HIN": "ओमेगा को सबकी और मदद करनी होगी।",
       "TalkTime": 0.03
     },
     {
@@ -2046,8 +1964,7 @@
           "JumpAnchorStringId_PRT": "…Entendi.",
           "JumpAnchorStringId_THA": "…เข้าใจแล้ว",
           "JumpAnchorStringId_IND": "…Aku mengerti.",
-          "JumpAnchorStringId_VIE": "…Anh hiểu rồi.",
-          "JumpAnchorStringId_HIN": "…मैं समझ गया।"
+          "JumpAnchorStringId_VIE": "…Anh hiểu rồi."
         }
       ]
     },
@@ -2069,8 +1986,7 @@
           "JumpAnchorStringId_PRT": "Por enquanto, vamos dormir e não pensar em nada.",
           "JumpAnchorStringId_THA": "เอาเป็นว่าวันนี้เราไปนอนกันเถอะนะ ไม่ต้องคิดอะไรแล้ว",
           "JumpAnchorStringId_IND": "Untuk sekarang, mari tidur dan tidak memikirkan apa pun.",
-          "JumpAnchorStringId_VIE": "Thôi, hôm nay chúng ta đi ngủ thôi. Đừng nghĩ gì cả.",
-          "JumpAnchorStringId_HIN": "अभी के लिए, चलो सो जाते हैं और कुछ नहीं सोचते।"
+          "JumpAnchorStringId_VIE": "Thôi, hôm nay chúng ta đi ngủ thôi. Đừng nghĩ gì cả."
         }
       ]
     },
@@ -2092,7 +2008,6 @@
       "UnitTalk_THA": "อื้อ ฝันดีนะคะพี่ชาย",
       "UnitTalk_IND": "Oke. Selamat malam, Kak.",
       "UnitTalk_VIE": "Vâng. Chúc anh ngủ ngon.",
-      "UnitTalk_HIN": "ठीक है। शुभ रात्रि, भैया।",
       "TalkTime": 0.03
     },
     {
@@ -2130,7 +2045,6 @@
       "UnitTalk_THA": "หลังจากนั้นไม่นาน พอโอเมก้าหลับไปแล้ว ฉันก็ลุกขึ้นอย่างเงียบ ๆ",
       "UnitTalk_IND": "Setelah beberapa saat, aku memastikan Omega sudah tertidur, lalu diam-diam bangkit.",
       "UnitTalk_VIE": "Một lúc sau, tôi xác nhận Omega đã ngủ say và nhẹ nhàng đứng dậy.",
-      "UnitTalk_HIN": "कुछ देर बाद, जब ओमेगा सो गई, तो मैं चुपचाप उठ गया।",
       "TalkTime": 0.03
     },
     {
@@ -2163,8 +2077,7 @@
           "JumpAnchorStringId_PRT": "Está acordada?",
           "JumpAnchorStringId_THA": "ตื่นแล้วเหรอ?",
           "JumpAnchorStringId_IND": "Sudah bangun?",
-          "JumpAnchorStringId_VIE": "Em dậy chưa?",
-          "JumpAnchorStringId_HIN": "जाग रही हो?"
+          "JumpAnchorStringId_VIE": "Em dậy chưa?"
         },
         {
           "Uid": 2,
@@ -2179,8 +2092,7 @@
           "JumpAnchorStringId_PRT": "Tenho um pedido para você.",
           "JumpAnchorStringId_THA": "ฉันมีเรื่องอยากจะขอให้ช่วยหน่อยค่ะ",
           "JumpAnchorStringId_IND": "Ada yang ingin kuminta bantuanmu.",
-          "JumpAnchorStringId_VIE": "Tôi có việc muốn nhờ bạn.",
-          "JumpAnchorStringId_HIN": "मुझे तुमसे कुछ अनुरोध करना है।"
+          "JumpAnchorStringId_VIE": "Tôi có việc muốn nhờ bạn."
         }
       ]
     },
@@ -2203,7 +2115,6 @@
       "UnitTalk_THA": "…ยกเลิกโหมดสแตนด์บาย เปลี่ยนเป็นโหมดสนทนา",
       "UnitTalk_IND": "…Mode siaga dinonaktifkan. Beralih ke mode percakapan.",
       "UnitTalk_VIE": "…Đã hủy chế độ chờ. Chuyển sang chế độ đối thoại.",
-      "UnitTalk_HIN": "…स्टैंडबाय मोड निष्क्रिय। बातचीत मोड पर स्विच हो रहा है।",
       "TalkTime": 0.03
     },
     {
@@ -2243,10 +2154,9 @@
       "UnitTalk_DEU": "Zusammenfassung. Entität <color=#F7BE45>Kommandant</color> möchte die Angst von Omega Control lindern.",
       "UnitTalk_ESP": "Resumen. El <color=#F7BE45>Capitán</color> desea aliviar la ansiedad de Omega.",
       "UnitTalk_PRT": "Resumo. O indivíduo identificado como <color=#F7BE45>Comandante</color> deseja aliviar a ansiedade da Ômega Control.",
-      "UnitTalk_THA": "สรุป. <color=#F7BE45>กัปตัน</color>ต้องการลดความกังวลของโอเมก้าคอนโทรล",
+      "UnitTalk_THA": "สรุป. รหัสระบุตัวตน <color=#F7BE45>ผู้นำ</color> ต้องการคลายความกังวลในการควบคุมโอเมก้า",
       "UnitTalk_IND": "Ringkasan. Identitas <color=#F7BE45>Kapten</color> ingin meredakan kecemasan Omega.",
       "UnitTalk_VIE": "Tóm tắt. Thực thể <color=#F7BE45>Đội trưởng</color> muốn xoa dịu sự lo lắng của Omega. (Kiểm soát Omega)",
-      "UnitTalk_HIN": "सारांश। इकाई <color=#F7BE45>कप्तान</color> ओमेगा कंट्रोल की चिंता को कम करना चाहता है।",
       "TalkTime": 0.03
     },
     {
@@ -2269,7 +2179,6 @@
       "UnitTalk_THA": "เพื่อการนั้น จะใช้ฟังก์ชันของคิวบ์พาเลซ ถูกต้องไหมคะ",
       "UnitTalk_IND": "Untuk itu, Anda ingin memanfaatkan fitur Cube Palace. Benar?",
       "UnitTalk_VIE": "Vì mục đích đó, anh muốn sử dụng các tính năng của Cube Palace. Đúng không?",
-      "UnitTalk_HIN": "इसके लिए क्यूब पैलेस की विशेषताओं का उपयोग करने की योजना है। सही है?",
       "TalkTime": 0.03
     },
     {
@@ -2290,8 +2199,7 @@
           "JumpAnchorStringId_PRT": "Sim.",
           "JumpAnchorStringId_THA": "ใช่",
           "JumpAnchorStringId_IND": "Benar.",
-          "JumpAnchorStringId_VIE": "Đúng vậy.",
-          "JumpAnchorStringId_HIN": "हाँ।"
+          "JumpAnchorStringId_VIE": "Đúng vậy."
         },
         {
           "Uid": 1,
@@ -2306,8 +2214,7 @@
           "JumpAnchorStringId_PRT": "Pode me ajudar?",
           "JumpAnchorStringId_THA": "ช่วยฉันได้ไหม?",
           "JumpAnchorStringId_IND": "Bisakah kau membantuku?",
-          "JumpAnchorStringId_VIE": "Em có thể giúp anh không?",
-          "JumpAnchorStringId_HIN": "क्या तुम मेरी मदद कर सकती हो?"
+          "JumpAnchorStringId_VIE": "Em có thể giúp anh không?"
         }
       ]
     },
@@ -2332,7 +2239,6 @@
       "UnitTalk_THA": "…กำลังประมวลผล",
       "UnitTalk_IND": "…Menganalisis permintaan.",
       "UnitTalk_VIE": "…Đang phân tích yêu cầu.",
-      "UnitTalk_HIN": "…अनुरोध का विश्लेषण कर रहा हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -2355,7 +2261,6 @@
       "UnitTalk_THA": "คำตอบ. เป็นไปได้",
       "UnitTalk_IND": "Jawaban. Bisa.",
       "UnitTalk_VIE": "Trả lời. Có thể.",
-      "UnitTalk_HIN": "उत्तर। संभव है।",
       "TalkTime": 0.03
     },
     {
@@ -2378,7 +2283,6 @@
       "UnitTalk_THA": "การประเมิน. เป็นพฤติกรรมที่ไม่มีประสิทธิภาพค่ะ",
       "UnitTalk_IND": "Evaluasi. Perilaku tidak efisien.",
       "UnitTalk_VIE": "Đánh giá. Đây là hành vi không hiệu quả.",
-      "UnitTalk_HIN": "मूल्यांकन। अक्षम व्यवहार।",
       "TalkTime": 0.03
     },
     {
@@ -2401,7 +2305,6 @@
       "UnitTalk_THA": "ผลลัพธ์ที่ได้ไม่น่าจะคุ้มค่ากับพลังงานที่ใช้ไปค่ะ",
       "UnitTalk_IND": "Hasil produktif tidak mungkin didapat dibandingkan dengan biaya energi yang dikeluarkan.",
       "UnitTalk_VIE": "Khó có thể mong đợi kết quả hiệu quả so với năng lượng tiêu thụ.",
-      "UnitTalk_HIN": "ऊर्जा लागत की तुलना में उत्पादक परिणामों की संभावना कम है।",
       "TalkTime": 0.03
     },
     {
@@ -2424,7 +2327,6 @@
       "UnitTalk_THA": "ปัจจุบันโอเมก้าคอนโทรลกำลังเข้าร่วมการเดินทางโดยสมัครใจค่ะ",
       "UnitTalk_IND": "Omega Kontrol saat ini berpartisipasi dalam Perjalanan dengan antusias.",
       "UnitTalk_VIE": "Hiện tại, Omega Control đang tích cực tham gia Hành trình.",
-      "UnitTalk_HIN": "ओमेगा कंट्रोल वर्तमान में स्वेच्छा से यात्रा में भाग ले रहा है।",
       "TalkTime": 0.03
     },
     {
@@ -2447,7 +2349,6 @@
       "UnitTalk_THA": "ไม่จำเป็นต้องเพิ่มตัวแปรใหม่ค่ะ",
       "UnitTalk_IND": "Tidak perlu memperkenalkan variabel tambahan.",
       "UnitTalk_VIE": "Không cần thiết phải thêm các biến số mới.",
-      "UnitTalk_HIN": "अतिरिक्त चर पेश करना अनावश्यक है।",
       "TalkTime": 0.03
     },
     {
@@ -2468,8 +2369,7 @@
           "JumpAnchorStringId_PRT": "Mas a Ômega não parece feliz agora.",
           "JumpAnchorStringId_THA": "แต่ตอนนี้โอเมก้าดูไม่ค่อยมีความสุขเลยค่ะ",
           "JumpAnchorStringId_IND": "Tapi Omega tidak terlihat bahagia sekarang.",
-          "JumpAnchorStringId_VIE": "Nhưng bây giờ Omega trông không vui.",
-          "JumpAnchorStringId_HIN": "लेकिन ओमेगा अभी खुश नहीं दिख रही है।"
+          "JumpAnchorStringId_VIE": "Nhưng bây giờ Omega trông không vui."
         }
       ]
     },
@@ -2493,7 +2393,6 @@
       "UnitTalk_THA": "การประเมิน. ไร้เหตุผลและไม่มีประสิทธิภาพค่ะ",
       "UnitTalk_IND": "Evaluasi. Tidak logis dan tidak efisien.",
       "UnitTalk_VIE": "Đánh giá. Điều đó phi logic và không hiệu quả.",
-      "UnitTalk_HIN": "मूल्यांकन। अतार्किक और अक्षम।",
       "TalkTime": 0.03
     },
     {
@@ -2516,7 +2415,6 @@
       "UnitTalk_THA": "โอเมก้าคอนโทรลเปราะบาง ไม่แน่ใจว่าจะสามารถทนต่ออนาคตหรือทำภารกิจสำเร็จได้หรือไม่ค่ะ",
       "UnitTalk_IND": "Omega Kontrol berisiko. Tidak jelas apakah dia mampu menghadapi masa depan atau memenuhi misinya.",
       "UnitTalk_VIE": "Omega Control rất nguy hiểm. Không chắc cô ấy có thể gánh vác tương lai hay sứ mệnh của mình.",
-      "UnitTalk_HIN": "ओमेगा कंट्रोल नाजुक है। यह अनिश्चित है कि वह भविष्य को सहन कर सकती है या अपने मिशन को पूरा कर सकती है।",
       "TalkTime": 0.03
     },
     {
@@ -2539,7 +2437,6 @@
       "UnitTalk_THA": "หากความกังวลหายไป โอเมก้าคอนโทรลอาจปฏิเสธการเดินทางโดยสิ้นเชิงค่ะ",
       "UnitTalk_IND": "Jika kecemasannya juga hilang, Omega Kontrol mungkin akan menolak Perjalanan sepenuhnya.",
       "UnitTalk_VIE": "Nếu sự lo lắng của cô ấy cũng biến mất, Omega Control có thể từ chối Hành trình.",
-      "UnitTalk_HIN": "यदि उसकी चिंता भी गायब हो जाती है, तो ओमेगा कंट्रोल पूरी तरह से यात्रा से इनकार कर सकता है।",
       "TalkTime": 0.03
     },
     {
@@ -2560,8 +2457,7 @@
           "JumpAnchorStringId_PRT": "Não me importo.",
           "JumpAnchorStringId_THA": "ไม่เป็นไรหรอก.",
           "JumpAnchorStringId_IND": "Tidak masalah.",
-          "JumpAnchorStringId_VIE": "Không cần phải lo đâu.",
-          "JumpAnchorStringId_HIN": "मुझे कोई आपत्ति नहीं है।"
+          "JumpAnchorStringId_VIE": "Không cần phải lo đâu."
         },
         {
           "Uid": 2,
@@ -2576,8 +2472,7 @@
           "JumpAnchorStringId_PRT": "A Jornada deve ser escolha dela, não uma obrigação.",
           "JumpAnchorStringId_THA": "การเดินทางเป็นตัวเลือกของคุณเอง",
           "JumpAnchorStringId_IND": "Perjalanan harus menjadi pilihannya, bukan kewajiban.",
-          "JumpAnchorStringId_VIE": "Hành trình suy cho cùng là lựa chọn của chính cô ấy.",
-          "JumpAnchorStringId_HIN": "यात्रा उसकी पसंद होनी चाहिए, कोई बाध्यता नहीं।"
+          "JumpAnchorStringId_VIE": "Hành trình suy cho cùng là lựa chọn của chính cô ấy."
         }
       ]
     },
@@ -2602,7 +2497,6 @@
       "UnitTalk_THA": "ประเมินผล ไม่มีประสิทธิภาพและไร้เหตุผลอย่างยิ่งค่ะ",
       "UnitTalk_IND": "Evaluasi. Sangat tidak efisien dan tidak logis.",
       "UnitTalk_VIE": "Đánh giá. Điều đó cực kỳ kém hiệu quả và phi logic.",
-      "UnitTalk_HIN": "मूल्यांकन। अत्यंत अक्षम और अतार्किक।",
       "TalkTime": 0.03
     },
     {
@@ -2625,7 +2519,6 @@
       "UnitTalk_THA": "ภารกิจของโอเมก้าคอนโทรลคือ…ค่ะ",
       "UnitTalk_IND": "Misi Omega Control adalah—",
       "UnitTalk_VIE": "Nhiệm vụ của Omega Control là…",
-      "UnitTalk_HIN": "ओमेगा कंट्रोल का मिशन है—",
       "TalkTime": 0.03
     },
     {
@@ -2640,14 +2533,13 @@
           "JumpAnchorStringId_JPN": "使命はオメガが選ぶものだ、強制するものじゃない。",
           "JumpAnchorStringId_CHN": "使命应该由奥米嘉选择，而不是强迫。",
           "JumpAnchorStringId_TWN": "使命應該由奧米嘉選擇，而不是強迫。",
-          "JumpAnchorStringId_FRA": "Sa mission est son choix, pas une contrainte.",
+          "JumpAnchorStringId_FRA": "Oméga choisit sa mission, on ne l'impose pas.",
           "JumpAnchorStringId_DEU": "Ihre Mission ist ihre eigene Wahl, nichts, das man ihr aufzwingt.",
           "JumpAnchorStringId_ESP": "La misión de Omega es elegida, no impuesta.",
           "JumpAnchorStringId_PRT": "A missão dela é escolhida pela Ômega, não algo a ser forçado.",
           "JumpAnchorStringId_THA": "ภารกิจของเธอคือสิ่งที่โอเมก้าเลือก ไม่ใช่สิ่งที่ถูกบังคับครับ",
           "JumpAnchorStringId_IND": "Misinya adalah pilihannya, bukan sesuatu yang dipaksakan padanya.",
-          "JumpAnchorStringId_VIE": "Nhiệm vụ là do Omega tự chọn, không phải bị ép buộc.",
-          "JumpAnchorStringId_HIN": "उसका मिशन उसकी पसंद है, उसे मजबूर करने की कोई चीज़ नहीं।"
+          "JumpAnchorStringId_VIE": "Nhiệm vụ là do Omega tự chọn, không phải bị ép buộc."
         },
         {
           "Uid": 2,
@@ -2656,14 +2548,13 @@
           "JumpAnchorStringId_JPN": "責任は私が取る。",
           "JumpAnchorStringId_CHN": "责任由我来负。",
           "JumpAnchorStringId_TWN": "責任由我來負。",
-          "JumpAnchorStringId_FRA": "C'est ma faute.",
-          "JumpAnchorStringId_DEU": "Ich bin verantwortlich.",
-          "JumpAnchorStringId_ESP": "La responsabilidad es mía.",
-          "JumpAnchorStringId_PRT": "A responsabilidade é minha.",
-          "JumpAnchorStringId_THA": "ฉันรับผิดชอบเอง.",
-          "JumpAnchorStringId_IND": "Aku yang menanggung tanggung jawabnya.",
-          "JumpAnchorStringId_VIE": "Trách nhiệm là của tôi.",
-          "JumpAnchorStringId_HIN": "मैं ज़िम्मेदारी लूँगा।"
+          "JumpAnchorStringId_FRA": "Je prends la responsabilité.",
+          "JumpAnchorStringId_DEU": "Ich übernehme die Verantwortung.",
+          "JumpAnchorStringId_ESP": "Yo me haré cargo.",
+          "JumpAnchorStringId_PRT": "Eu assumo a responsabilidade.",
+          "JumpAnchorStringId_THA": "ฉันจะรับผิดชอบเอง",
+          "JumpAnchorStringId_IND": "Aku yang bertanggung jawab.",
+          "JumpAnchorStringId_VIE": "Tôi sẽ chịu trách nhiệm."
         }
       ]
     },
@@ -2687,7 +2578,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -2708,8 +2598,7 @@
           "JumpAnchorStringId_PRT": "Por favor, Cube Palace.",
           "JumpAnchorStringId_THA": "ได้โปรด คิวบ์พาเลซครับ",
           "JumpAnchorStringId_IND": "Tolong, Cube Palace.",
-          "JumpAnchorStringId_VIE": "Làm ơn, Cube Palace.",
-          "JumpAnchorStringId_HIN": "कृपया, क्यूब पैलेस।"
+          "JumpAnchorStringId_VIE": "Làm ơn, Cube Palace."
         },
         {
           "Uid": 2,
@@ -2724,8 +2613,7 @@
           "JumpAnchorStringId_PRT": "Ajude a Ômega.",
           "JumpAnchorStringId_THA": "ช่วยโอเมก้าด้วยนะครับ",
           "JumpAnchorStringId_IND": "Bantu Omega.",
-          "JumpAnchorStringId_VIE": "Hãy giúp Omega.",
-          "JumpAnchorStringId_HIN": "ओमेगा की इसमें मदद करो।"
+          "JumpAnchorStringId_VIE": "Hãy giúp Omega."
         }
       ]
     },
@@ -2749,7 +2637,6 @@
       "UnitTalk_THA": "…อนุญาตยืนยันแล้ว",
       "UnitTalk_IND": "…Otorisasi terdeteksi.",
       "UnitTalk_VIE": "…Quyền hạn được xác nhận.",
-      "UnitTalk_HIN": "…प्राधिकार की पुष्टि हुई।",
       "TalkTime": 0.03
     },
     {
@@ -2771,8 +2658,7 @@
       "UnitTalk_PRT": "Sobrescrevendo diretivas anteriores... Aprovado.",
       "UnitTalk_THA": "เขียนทับคำสั่งเดิม… อนุมัติ",
       "UnitTalk_IND": "Mengesampingkan perintah sebelumnya... Disetujui.",
-      "UnitTalk_VIE": "Ghi đè lệnh cũ... Đã chấp thuận.",
-      "UnitTalk_HIN": "पिछली निर्देशों को ओवरराइड कर रहा हूँ... स्वीकृत।",
+      "UnitTalk_VIE": "Ghi đè lệnh cũ... Đã được phê duyệt.",
       "TalkTime": 0.03
     },
     {
@@ -2795,7 +2681,6 @@
       "UnitTalk_THA": "การจำลองทั้งเมืองต้องใช้พลังงานมหาศาล",
       "UnitTalk_IND": "Mensimulasikan seluruh kota membutuhkan energi yang sangat besar.",
       "UnitTalk_VIE": "Mô phỏng toàn bộ thành phố cần năng lượng khổng lồ.",
-      "UnitTalk_HIN": "पूरे शहर का अनुकरण करने के लिए भारी ऊर्जा की आवश्यकता होती है।",
       "TalkTime": 0.03
     },
     {
@@ -2818,7 +2703,6 @@
       "UnitTalk_THA": "เปลี่ยนเป็นโหมดชาร์จ ปิดระบบทั้งหมด",
       "UnitTalk_IND": "Beralih ke mode pengisian daya. Semua sistem mati.",
       "UnitTalk_VIE": "Chuyển sang chế độ sạc. Tất cả chức năng dừng hoạt động.",
-      "UnitTalk_HIN": "रीचार्ज मोड में स्विच कर रहा हूँ। सभी सिस्टम बंद हो रहे हैं।",
       "TalkTime": 0.03
     },
     {
@@ -2841,7 +2725,6 @@
       "UnitTalk_THA": "คำแนะนำ: โปรดงดการสนทนาจนกว่าการชาร์จจะเสร็จสิ้น",
       "UnitTalk_IND": "Pemberitahuan. Harap jangan berbicara kepadaku sampai pengisian daya selesai.",
       "UnitTalk_VIE": "Thông báo. Vui lòng không nói chuyện với tôi trong lúc sạc.",
-      "UnitTalk_HIN": "सूचना। चार्जिंग पूरी होने तक मुझसे बात न करें।",
       "TalkTime": 0.03
     },
     {
@@ -2862,8 +2745,7 @@
           "JumpAnchorStringId_PRT": "…Obrigada.",
           "JumpAnchorStringId_THA": "…ขอบคุณครับ",
           "JumpAnchorStringId_IND": "…Terima kasih.",
-          "JumpAnchorStringId_VIE": "…Cảm ơn.",
-          "JumpAnchorStringId_HIN": "…धन्यवाद।"
+          "JumpAnchorStringId_VIE": "…Cảm ơn."
         }
       ]
     },
@@ -2877,14 +2759,13 @@
       "UnitTalk_JPN": "キューブパレスはそのままコトンと落ち、床をゴロゴロ転がった。",
       "UnitTalk_CHN": "帕莱斯立方就这么咚地掉下来，咕噜咕噜地滚到地上。",
       "UnitTalk_TWN": "帕萊斯立方就這麼咚地掉下來，咕嚕咕嚕地滾到地上。",
-      "UnitTalk_FRA": "Le Cube Palace tomba et roula sur le sol.",
+      "UnitTalk_FRA": "Le Cube Palace tomba et roula au sol.",
       "UnitTalk_DEU": "Der Cube-Palast fiel mit einem Klopfen zu Boden und rollte über den Boden.",
       "UnitTalk_ESP": "Cubo Palacio cayó con un golpe y rodó por el suelo.",
-      "UnitTalk_PRT": "O Cubo Palácio caiu com um baque e rolou pelo chão.",
+      "UnitTalk_PRT": "O Cube Palace caiu e rolou pelo chão.",
       "UnitTalk_THA": "คิวบ์พาเลซตกลงมาเสียงดังตุ้บ แล้วกลิ้งไปบนพื้น",
       "UnitTalk_IND": "Cube Palace jatuh dengan bunyi gedebuk dan menggelinding di lantai.",
       "UnitTalk_VIE": "Cube Palace rơi xuống sàn, lăn lông lốc.",
-      "UnitTalk_HIN": "क्यूब पैलेस धड़ाम से गिरा और फर्श पर लुढ़क गया।",
       "TalkTime": 0.03
     },
     {
@@ -2896,14 +2777,13 @@
       "UnitTalk_JPN": "オメガの不安を和らげる計画を立てながら、再び眠りについた。",
       "UnitTalk_CHN": "我一边构思着安抚奥米嘉不安的计划，再次入睡。",
       "UnitTalk_TWN": "我一邊構思著安撫奧米嘉不安的計畫，再次入睡。",
-      "UnitTalk_FRA": "En cherchant un moyen de réconforter Oméga, je me rendormis.",
+      "UnitTalk_FRA": "Je me rendormis, songeant à un plan pour apaiser l'anxiété d'Oméga.",
       "UnitTalk_DEU": "Ich dachte darüber nach, wie ich Omegas Angst lindern könnte, und schlief wieder ein.",
       "UnitTalk_ESP": "Pensando en una forma de consolar a Omega, volví a dormirme.",
       "UnitTalk_PRT": "Pensando em uma forma de confortar Ômega, voltei a dormir.",
       "UnitTalk_THA": "ฉันคิดหาวิธีปลอบโอเมกา แล้วก็เผลอหลับไปอีกครั้ง",
       "UnitTalk_IND": "Memikirkan cara untuk menghibur Omega, aku kembali tertidur.",
       "UnitTalk_VIE": "Nghĩ cách an ủi Omega, tôi lại chìm vào giấc ngủ.",
-      "UnitTalk_HIN": "ओमेगा को सांत्वना देने का एक तरीका सोचते हुए, मैं फिर से सो गया।",
       "TalkTime": 0.03
     },
     {

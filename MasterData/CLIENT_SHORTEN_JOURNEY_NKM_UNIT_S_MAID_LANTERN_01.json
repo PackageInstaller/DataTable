@@ -9,7 +9,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "ILLUST_BG_NOA_TOPVIEW_NIGHT.png",
-      "UnitStrId": "NKM_UNIT_NPC_MAID_LANTERN",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SPECIAL"
     },
     {
@@ -21,14 +21,14 @@
       "UnitTalk_JPN": "長い間探し続けた末、謎の救援者「カネリア・リース」と出会うことができた。",
       "UnitTalk_CHN": "历经一番苦苦寻觅后，终于见到了神秘的救援者卡奈莉亚·莉丝。",
       "UnitTalk_TWN": "歷經一番苦苦尋覓後，終於見到了神秘的救援者卡奈莉亞·莉絲。",
-      "TalkTime": 0.03,
       "UnitTalk_FRA": "Après une longue quête, j'ai enfin rencontré Canelia Lis, la mystérieuse sauveteuse.",
       "UnitTalk_DEU": "Nach langem Suchen traf ich auf Kanelia Lis, die mysteriöse Retterin.",
       "UnitTalk_ESP": "Tras buscar largo tiempo, finalmente conocí a Canelia Lis, la misteriosa salvadora.",
       "UnitTalk_PRT": "Após longa busca, encontrei a misteriosa Salvadora Canelia Lis.",
       "UnitTalk_THA": "หลังจากค้นหาและเดินไปมาอย่างนาน ก็ได้พบกับผู้ช่วยเหลือลึกลับ คาเนเลีย ลิส",
       "UnitTalk_IND": "Setelah mencari lama, aku bertemu penyelamat misterius, Canelia Rhys.",
-      "UnitTalk_VIE": "Sau một thời gian tìm kiếm, tôi gặp được Canelia Lis, vị cứu tinh bí ẩn."
+      "UnitTalk_VIE": "Sau một thời gian tìm kiếm, tôi gặp được Canelia Lis, vị cứu tinh bí ẩn.",
+      "TalkTime": 0.03
     }
   ]
 }

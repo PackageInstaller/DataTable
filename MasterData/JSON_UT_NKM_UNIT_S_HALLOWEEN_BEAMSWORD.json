@@ -1,0 +1,1340 @@
+﻿{
+  "$schema": "../../../../../../../DataSchema/UnitScript.jsonc",
+  "_Version": 5,
+  "Data": {
+    "PresetJsonFileName": "JSON_UT_NKM_UNIT_BASE_SAVIOR.txt",
+    "UiStates": [
+      {
+        "StateName": "USN_UI_SELECTOR_INFO1_START",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "StopSoundControl": "EXCEPT_END_STATE",
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_WALK.wav"],
+          },
+        ],
+      },
+    ],
+    "BattleStates": [
+      {
+        "StateName": "USN_ASTAND_FOCUS_INFO_READY",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_FOCUS_INFO_READY.wav",
+            ],
+          },
+          {
+            "EventFrame": 13,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_FOCUS_INFO_READY_02.wav",
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_START",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_START.wav"],
+          },
+          {
+            "EventFrame": 26,
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_START_02.wav"],
+          },
+          {
+            "EventFrame": 34,
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_START_03.wav"],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_ASTAND_ATTACK_READY",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_ATTACK_READY.wav",
+            ],
+          },
+          {
+            "EventFrame": 15,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_ATTACK_READY_02.wav",
+            ],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_TURN_START_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_TURN_START_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_TURN_START_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_TURN_START_2.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_KOR": [{}],
+            "DataList_JPN": [{}],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_ATTACK",
+        "UseInternalCamera": false,
+        "MoveEvents": [
+          {
+            "UseAnimTime": true,
+            "EventFrame": 17,
+            "EventEndFrame": 29,
+            "EventMoveTarget": "NEMT_TARGET",
+          },
+          {
+            "UseAnimTime": true,
+            "EventFrame": 99,
+            "EventEndFrame": 106,
+            "EventMoveTarget": "NEMT_SELF",
+          },
+        ],
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 29,
+            "ReActType": "NRT_DAMAGE_A",
+            // "StopTimeAtk": 0.1,
+            // "StopTimeDef": 0.1,
+            // "CameraCrashGap": 0.3,
+            // "CameraCrashTime": 0.3,
+            "EffectData": {
+              "EffectName": "VFX_HIT_CMN_00.prefab",
+              "EffectHeight": "BVH_BODY",
+            },
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 45,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_CMN_00.prefab",
+              "EffectHeight": "BVH_BODY",
+            },
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 46,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_CMN_00.prefab",
+              "EffectHeight": "BVH_BODY",
+            },
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 61,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_CMN_00.prefab",
+              "EffectHeight": "BVH_BODY",
+            },
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 64,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_CMN_00.prefab",
+              "EffectHeight": "BVH_BODY",
+            },
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 81,
+            "ReActType": "NRT_DAMAGE_B",
+            "EffectData": {
+              "EffectName": "VFX_HIT_CMN_00.prefab",
+              "EffectHeight": "BVH_BODY",
+            },
+          },
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_ATTACK.wav"],
+          },
+          {
+            "EventFrame": 18,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_ATTACK_02.wav",
+            ],
+          },
+          {
+            "EventFrame": 21,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_ATTACK_03.wav",
+            ],
+          },
+          {
+            "EventFrame": 37,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_ATTACK_04.wav",
+            ],
+          },
+          {
+            "EventFrame": 52,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_ATTACK_05.wav",
+            ],
+          },
+          {
+            "EventFrame": 71,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_ATTACK_06.wav",
+            ],
+          },
+          {
+            "EventFrame": 101,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_ATTACK_07.wav",
+            ],
+          },
+          {
+            "EventFrame": 120,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_ATTACK_08.wav",
+            ],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "UseAttackType": "NormalAttack",
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL1_START_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL1_START_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "UseAttackType": "NormalAttack",
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL1_START_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL1_START_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "UseAttackType": "NormalAttack",
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL1_START_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL1_START_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "UseAttackType": "NormalAttack",
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL1_START_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL1_START_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "UseAttackType": "CrossAttack",
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_CROSS_ATTACK_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_CROSS_ATTACK_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "UseAttackType": "CrossAttack",
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_CROSS_ATTACK_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_CROSS_ATTACK_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "UseAttackType": "CrossAttack",
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_CROSS_ATTACK_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_CROSS_ATTACK_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "UseAttackType": "CrossAttack",
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_CROSS_ATTACK_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_CROSS_ATTACK_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "UseAttackType": "RevengeAttack",
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_REVENGE_ATTACK_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_REVENGE_ATTACK_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "UseAttackType": "RevengeAttack",
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_REVENGE_ATTACK_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_REVENGE_ATTACK_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "UseAttackType": "RevengeAttack",
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_REVENGE_ATTACK_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_REVENGE_ATTACK_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "UseAttackType": "RevengeAttack",
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_REVENGE_ATTACK_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_REVENGE_ATTACK_2.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_ASTAND_SPECIAL_READY",
+        "StartUnitShow": {
+          "ShowOnAllUnit": true,
+          "ShowOffMyTeam": false,
+          "ShowOffEnemy": true,
+          "ShowUnitBossHudOff": true,
+          "FormationMyTeam": "SFT_FULL_MY_TEAM",
+        },
+        "UseInternalCamera": false,
+        "InternalCameraTrackingTime": 0.15,
+        "InternalCameraEndStateFrame": 38,
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL_READY.wav",
+            ],
+          },
+          {
+            "EventFrame": 17,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL_READY_02.wav",
+            ],
+          },
+          {
+            "EventFrame": 37,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL_READY_03.wav",
+            ],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL2_READY_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL2_READY_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL2_READY_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL2_READY_2.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_KOR": [{}],
+            "DataList_JPN": [{}],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_SPECIAL",
+        "InternalCameraShowUI": false,
+        "ShowFullHudTime": 163,
+        "StartUnitShow": {
+          "ShowOnSelf": true,
+          "ShowOffEnemy": true,
+          "ShowOffMyTeam": true,
+          "ShowUnitHudOffSelf": true,
+          "ShowUnitBossHudOff": true,
+          "ShowOffSelfBuff": true,
+          "ShowOffMyTeamBuff": true,
+          "FormationMyTeam": "SFT_HALLOWEEN_BEAMSWORD_SPECIAL_01",
+        },
+        "ShowEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 163,
+            "ShowOnMyTeam": true,
+            "ShowUnitHudOnMyTeam": true,
+          },
+        ],
+        "HealEvent": {
+          "UseAnimTime": true,
+          "EventFrame": 180,
+          "HealTargetType": "NHTT_ALL_TEAM",
+          "EffectData": {
+            "EffectName": "VFX_BUFF_HALLOWEEN_BEAMSWORD_SPE.prefab",
+            "EffectHeight": "BVH_ZERO",
+          },
+        },
+        "SoundEvents": [
+          {
+            "EventFrame": 8,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL_ATTACK.wav",
+            ],
+          },
+          {
+            "EventFrame": 30,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL_ATTACK_02.wav",
+            ],
+          },
+          {
+            "EventFrame": 38,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL_ATTACK_03.wav",
+            ],
+          },
+          {
+            "EventFrame": 52,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL_ATTACK_04.wav",
+            ],
+          },
+          {
+            "EventFrame": 76,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL_ATTACK_05.wav",
+            ],
+          },
+          {
+            "EventFrame": 92,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL_ATTACK_06.wav",
+            ],
+          },
+          {
+            "EventFrame": 108,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL_ATTACK_07.wav",
+            ],
+          },
+          {
+            "EventFrame": 125,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL_ATTACK_08.wav",
+            ],
+          },
+          {
+            "EventFrame": 138,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL_ATTACK_09.wav",
+            ],
+          },
+          {
+            "EventFrame": 168,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL_ATTACK_10.wav",
+            ],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL2_START_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL2_START_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 55,
+                "VoiceName": "UNIT_1059_BT_SKILL2_START_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 46,
+                "VoiceName": "UNIT_1059_BT_SKILL2_START_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL2_START_1_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL2_START_1_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "DataList_KOR": [
+              {
+                "EventFrame": 5,
+                "VoiceName": "UNIT_1059_BT_SKILL2_START_2_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 8,
+                "VoiceName": "UNIT_1059_BT_SKILL2_START_2_1.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_ASTAND_HYPER_READY",
+        "StartUnitShow": {
+          "ShowUnitHudOffSelf": true,
+          "ShowOnSelf": true,
+          "ShowOffMyTeam": true,
+          "ShowOffEnemy": true,
+          "ShowUnitBossHudOff": true,
+          "FormationMyTeam": "SFT_FULL_MY_TEAM",
+        },
+        "UseInternalCamera": true,
+        "InternalCameraTrackingTime": 0.1,
+        "InternalCameraEndStateFrame": 55,
+        "ShowEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 57,
+            "ShowUnitHudOnSelf": true,
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 59,
+            "ShowOnMyTeam": true,
+          },
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_READY.wav",
+            ],
+          },
+          {
+            "EventFrame": 18,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_READY_02.wav",
+            ],
+          },
+          {
+            "EventFrame": 38,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_READY_03.wav",
+            ],
+          },
+          {
+            "EventFrame": 38,
+            "IsLoop": true,
+            "StopSoundControl": "EXCEPT_END_STATE",
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_READY_LOOP.wav",
+            ],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL3_READY_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL3_READY_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL3_READY_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL3_READY_2.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_KOR": [{}],
+            "DataList_JPN": [{}],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_HYPER",
+        "ShowFullHudTime": 270,
+        "StartUnitShow": {
+          "ShowOffEnemy": true,
+          "ShowOffMyTeam": true,
+          "ShowUnitHudOffEnemy": true,
+          "ShowUnitHudOffSelf": true,
+          "ShowUnitHudOffTarget": true,
+          "ShowUnitBossHudOff": true,
+          "ShowOffSelfBuff": true,
+          "FormationMyTeam": "SFT_HALLOWEEN_BEAMSWORD_HYPER_01",
+        },
+        "BattleMapSceneName": "MAP_BATTLE_EMPTY_SCENE.unity",
+        "ShowEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 285,
+            "ShowOnMyTeam": true,
+            // "FormationMyTeam": "SFT_PRAY_HYPER_01",
+          },
+        ],
+        "HealEvent": {
+          "UseAnimTime": false,
+          "EventFrame": 290,
+          "HealTargetType": "NHTT_ALL_TEAM",
+          "EffectData": {
+            "EffectName": "VFX_BUFF_HALLOWEEN_BEAMSWORD_HYP.prefab",
+            "EffectHeight": "BVH_ZERO",
+          },
+        },
+        "SoundEvents": [
+          {
+            "EventFrame": 1,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK.wav",
+            ],
+          },
+          {
+            "EventFrame": 14,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_02.wav",
+            ],
+          },
+          {
+            "EventFrame": 25,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_03.wav",
+            ],
+          },
+          {
+            "EventFrame": 26,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_04.wav",
+            ],
+          },
+          {
+            "EventFrame": 67,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_05.wav",
+            ],
+          },
+          {
+            "EventFrame": 83,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_06.wav",
+            ],
+          },
+          {
+            "EventFrame": 109,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_07.wav",
+            ],
+          },
+          {
+            "EventFrame": 121,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_08.wav",
+            ],
+          },
+          {
+            "EventFrame": 135,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_09.wav",
+            ],
+          },
+          {
+            "EventFrame": 147,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_10.wav",
+            ],
+          },
+          {
+            "EventFrame": 172,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_11.wav",
+            ],
+          },
+          {
+            "EventFrame": 183,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_12.wav",
+            ],
+          },
+          {
+            "EventFrame": 187,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_13.wav",
+            ],
+          },
+          {
+            "EventFrame": 214,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_14.wav",
+            ],
+          },
+          {
+            "EventFrame": 240,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_15.wav",
+            ],
+          },
+          {
+            "EventFrame": 285,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER_ATTACK_16.wav",
+            ],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 21,
+                "VoiceName": "UNIT_1059_BT_SKILL3_START_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 23,
+                "VoiceName": "UNIT_1059_BT_SKILL3_START_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 21,
+                "VoiceName": "UNIT_1059_BT_SKILL3_START_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 3,
+                "VoiceName": "UNIT_1059_BT_SKILL3_START_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL3_START_1_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 4,
+                "VoiceName": "UNIT_1059_BT_SKILL3_START_1_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL3_START_2_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_SKILL3_START_2_1.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_NOVA_BURST",
+        "VfxNovaBurstFrame": 58,
+        "SoundEvents": [
+          {
+            "EventFrame": 6,
+            "listSoundName": ["SFX_BATTLE_COMMON_NOVA_BURST_ACTIVE.wav"],
+          },
+          {
+            "EventFrame": 22,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_NOVA_BURST.wav",
+            ],
+          },
+          {
+            "EventFrame": 58,
+            "listSoundName": ["SFX_BATTLE_COMMON_NOVA_BURST_IMPACT.wav"],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_NOVA_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_NOVA_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_NOVA_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_NOVA_2.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_NOVA_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_NOVA_1.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_NOVA_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_NOVA_2.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_DYING",
+        "SoundEvents": [
+          {
+            "EventFrame": 13,
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_DYING.wav"],
+          },
+          {
+            "EventFrame": 34,
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_DYING_02.wav"],
+          },
+          {
+            "EventFrame": 50,
+            "listSoundName": ["SFX_BATTLE_COMMON_DIE.wav"],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DIE_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DIE_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DIE_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DIE_2.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DIE_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DIE_1.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DIE_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DIE_2.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_WIN",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_WIN.wav"],
+          },
+          {
+            "EventFrame": 44,
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_WIN_02.wav"],
+          },
+          {
+            "EventFrame": 62,
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_WIN_03.wav"],
+          },
+          {
+            "EventFrame": 76,
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_WIN_04.wav"],
+          },
+          {
+            "EventFrame": 101,
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_WIN_05.wav"],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_VICTORY_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_VICTORY_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_VICTORY_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 9,
+                "VoiceName": "UNIT_1059_BT_VICTORY_2.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_LOSE",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_LOSE.wav"],
+          },
+          {
+            "EventFrame": 25,
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_LOSE_02.wav"],
+          },
+          {
+            "EventFrame": 73,
+            "listSoundName": ["SFX_BT_UNIT_S_HALLOWEEN_BEAMSWORD_LOSE_03.wav"],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DEFEAT_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DEFEAT_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DEFEAT_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DEFEAT_2.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_DAMAGE_A",
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DAMAGE_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DAMAGE_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DAMAGE_3.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DAMAGE_4.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DAMAGE_5.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DAMAGE_6.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_DAMAGE_B",
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DAMAGE_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DAMAGE_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DAMAGE_3.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DAMAGE_4.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DAMAGE_5.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1059_BT_DAMAGE_6.wav",
+              },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+}

@@ -1,0 +1,27 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_3_RAID_BOSS_CORRUPTED_TREE",
+        "UnitIntroSkipType": "DISABLE",
+        "MapCameraType": "NMCT_RAID_BATTLE_01",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_CORRUPTED_TREE_PURPLE_BOSS_EVENT_STORY_00", // 공허잔멸자
+            "IsBoss": true,
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -5000,
+              "NST_NV_RATE_HP": 3500,
+              "NST_TURN_SPEED": 10,
+            },
+          },
+        ],
+      },
+    ],
+  },
+}

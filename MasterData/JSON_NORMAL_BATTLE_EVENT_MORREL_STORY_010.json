@@ -1,0 +1,25 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "VictoryUnderBossHpPercent": 100,
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_1_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_INCOGNITA_LANDGRAVE_BOSS_EVENT_STORY_00",  // 크리스텔
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -4000
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

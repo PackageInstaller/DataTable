@@ -305,6 +305,42 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "ItemId" : 829,
+          "NormalItemSubType" : "STN_EMOTICON",
+          "ItemGrade" : "IG_COMMON",
+          "StackMax" : 1,
+          "IgnoreOverStack" : true,
+          "ItemIconImg" : "UI_CHAT_EMO_POLICE_ARREST_01.png",
+          "EmoticonPrefabName" : "SPINE_EMOTICON_POLICE_ARREST_01.prefab",
+          "ItemName" : "SI_NORMAL_ITEM_NAME_829",
+          "ItemDesc" : "SI_NORMAL_ITEM_DESC_829"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ItemId" : 830,
+          "NormalItemSubType" : "STN_EMOTICON",
+          "ItemGrade" : "IG_COMMON",
+          "StackMax" : 1,
+          "IgnoreOverStack" : true,
+          "ItemIconImg" : "UI_CHAT_EMO_POST_DELIVERY_01.png",
+          "EmoticonPrefabName" : "SPINE_EMOTICON_POST_DELIVERY_01.prefab",
+          "ItemName" : "SI_NORMAL_ITEM_NAME_830",
+          "ItemDesc" : "SI_NORMAL_ITEM_DESC_830"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ItemId" : 835,
+          "NormalItemSubType" : "STN_EMOTICON",
+          "ItemGrade" : "IG_COMMON",
+          "StackMax" : 1,
+          "IgnoreOverStack" : true,
+          "ItemIconImg" : "UI_CHAT_EMO_DRAGON_WHAT_01.png",
+          "EmoticonPrefabName" : "SPINE_EMOTICON_DRAGON_WHAT_01.prefab",
+          "ItemName" : "SI_NORMAL_ITEM_NAME_835",
+          "ItemDesc" : "SI_NORMAL_ITEM_DESC_835"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "ItemId" : 840,
           "NormalItemSubType" : "STN_EMOTICON",
           "ItemGrade" : "IG_COMMON",
@@ -326,6 +362,114 @@
           "EmoticonPrefabName" : "SPINE_EMOTICON_SUMMER_SMILE_V_POSE_01.prefab",
           "ItemName" : "SI_NORMAL_ITEM_NAME_841",
           "ItemDesc" : "SI_NORMAL_ITEM_DESC_841"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ItemId" : 842,
+          "NormalItemSubType" : "STN_EMOTICON",
+          "ItemGrade" : "IG_COMMON",
+          "StackMax" : 1,
+          "IgnoreOverStack" : true,
+          "ItemIconImg" : "UI_CHAT_EMO_PROFESSOR_INTERESING_01.png",
+          "EmoticonPrefabName" : "SPINE_EMOTICON_PROFESSOR_INTERESING_01.prefab",
+          "ItemName" : "SI_NORMAL_ITEM_NAME_842",
+          "ItemDesc" : "SI_NORMAL_ITEM_DESC_842"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ItemId" : 843,
+          "NormalItemSubType" : "STN_EMOTICON",
+          "ItemGrade" : "IG_COMMON",
+          "StackMax" : 1,
+          "IgnoreOverStack" : true,
+          "ItemIconImg" : "UI_CHAT_EMO_SHERIFF_LAWYER_01.png",
+          "EmoticonPrefabName" : "SPINE_EMOTICON_SHERIFF_LAWYER_01.prefab",
+          "ItemName" : "SI_NORMAL_ITEM_NAME_843",
+          "ItemDesc" : "SI_NORMAL_ITEM_DESC_843"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ItemId" : 844,
+          "NormalItemSubType" : "STN_EMOTICON",
+          "ItemGrade" : "IG_COMMON",
+          "StackMax" : 1,
+          "IgnoreOverStack" : true,
+          "ItemIconImg" : "UI_CHAT_EMO_HALLOWEEN_ROD_COMTEMPT_01.png",
+          "EmoticonPrefabName" : "SPINE_EMOTICON_HALLOWEEN_ROD_01.prefab",
+          "ItemName" : "SI_NORMAL_ITEM_NAME_844",
+          "ItemDesc" : "SI_NORMAL_ITEM_DESC_844"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ItemId" : 845,
+          "NormalItemSubType" : "STN_EMOTICON",
+          "ItemGrade" : "IG_COMMON",
+          "StackMax" : 1,
+          "IgnoreOverStack" : true,
+          "ItemIconImg" : "UI_CHAT_EMO_HALLOWEEN_BEAMSWORD_DELICIOUS_01.png",
+          "EmoticonPrefabName" : "SPINE_EMOTICON_HALLOWEEN_BEAMSWORD_01.prefab",
+          "ItemName" : "SI_NORMAL_ITEM_NAME_845",
+          "ItemDesc" : "SI_NORMAL_ITEM_DESC_845"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ItemId" : 846,
+          "NormalItemSubType" : "STN_EMOTICON",
+          "ItemGrade" : "IG_COMMON",
+          "StackMax" : 1,
+          "IgnoreOverStack" : true,
+          "ItemIconImg" : "UI_CHAT_EMO_ROSEBLADE_CHEERS_01.png",
+          "EmoticonPrefabName" : "SPINE_EMOTICON_ROSEBLADE_CHEERS_01.prefab",
+          "ItemName" : "SI_NORMAL_ITEM_NAME_846",
+          "ItemDesc" : "SI_NORMAL_ITEM_DESC_846"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ItemId" : 847,
+          "NormalItemSubType" : "STN_EMOTICON",
+          "ItemGrade" : "IG_COMMON",
+          "StackMax" : 1,
+          "IgnoreOverStack" : true,
+          "ItemIconImg" : "UI_CHAT_EMO_UNKNOWN_THATSME_01.png",
+          "EmoticonPrefabName" : "SPINE_EMOTICON_UNKNOWN_THATSME_01.prefab",
+          "ItemName" : "SI_NORMAL_ITEM_NAME_847",
+          "ItemDesc" : "SI_NORMAL_ITEM_DESC_847"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ItemId" : 848,
+          "NormalItemSubType" : "STN_EMOTICON",
+          "ItemGrade" : "IG_COMMON",
+          "StackMax" : 1,
+          "IgnoreOverStack" : true,
+          "ItemIconImg" : "UI_CHAT_EMO_GILLE_GIVEUP_01.png",
+          "EmoticonPrefabName" : "SPINE_EMOTICON_GILLE_GIVEUP_01.prefab",
+          "ItemName" : "SI_NORMAL_ITEM_NAME_848",
+          "ItemDesc" : "SI_NORMAL_ITEM_DESC_848"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ItemId" : 849,
+          "NormalItemSubType" : "STN_EMOTICON",
+          "ItemGrade" : "IG_COMMON",
+          "StackMax" : 1,
+          "IgnoreOverStack" : true,
+          "ItemIconImg" : "UI_CHAT_EMO_DRESS_DRAGON_1ST_01.png",
+          "EmoticonPrefabName" : "SPINE_EMOTICON_DRESS_DRAGON_1ST_01.prefab",
+          "ItemName" : "SI_NORMAL_ITEM_NAME_849",
+          "ItemDesc" : "SI_NORMAL_ITEM_DESC_849"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ItemId" : 850,
+          "NormalItemSubType" : "STN_EMOTICON",
+          "ItemGrade" : "IG_COMMON",
+          "StackMax" : 1,
+          "IgnoreOverStack" : true,
+          "ItemIconImg" : "UI_CHAT_EMO_DRESS_LANTERN_SHALL_WE_01.png",
+          "EmoticonPrefabName" : "SPINE_EMOTICON_DRESS_LANTERN_SHALL_WE_01.prefab",
+          "ItemName" : "SI_NORMAL_ITEM_NAME_850",
+          "ItemDesc" : "SI_NORMAL_ITEM_DESC_850"
         }
     ]
 }

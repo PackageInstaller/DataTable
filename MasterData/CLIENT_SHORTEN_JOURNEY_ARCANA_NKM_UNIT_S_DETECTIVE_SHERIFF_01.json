@@ -1,0 +1,177 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_DETECTIVE_SHERIFF_01",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_OFFICE_01.png",
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_SHERIFF",
+      "CameraOffset": "TRIPLE_2",
+      "UnitMotion": "SERIOUS",
+      "UnitPos": "POS2",
+      "EmotionEffect": "UPSET2"
+    },
+    {
+      "Uid": 9,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_WATSON",
+      "UnitMotion": "SURPRISE",
+      "UnitPos": "POS3"
+    },
+    {
+      "Uid": 8,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_PROFESSOR",
+      "UnitPos": "POS4"
+    },
+    {
+      "Uid": 5,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "그웬이 진실을 오해하고 있는 것 같다. 그웬에게 진범을 알려줘야 할까?",
+      "UnitTalk_ENG": "Gwen seems to have misunderstood the whole situation. What should I do?",
+      "UnitTalk_JPN": "グウェンが真実を誤解しているようだ。グウェンに真犯人を教えるべきだろうか？",
+      "UnitTalk_CHN": "克温好像误解了真相，该告诉克温真正的犯人是谁吗？",
+      "UnitTalk_TWN": "克溫好像誤解了真相，該告訴克溫真正的犯人是誰嗎？",
+      "UnitTalk_FRA": "On dirait qu'il est confus. Faut-il lui révéler la vérité ?",
+      "UnitTalk_DEU": "Es scheint, als ob Gwen die Wahrheit missversteht. Soll ich Gwen die wahre Identität des Täters offenbaren?",
+      "UnitTalk_ESP": "Parece que Gwen está malinterpretando la verdad. ¿Debo revelarle al verdadero culpable?",
+      "UnitTalk_PRT": "Parece que Gwen está entendendo a verdade de forma errada. Devo revelar a verdade para ela?",
+      "UnitTalk_THA": "ดูเหมือนคุณกำลังเข้าใจผิดเรื่องบางอย่าง คุณอยากให้ฉันชี้แจงเรื่องที่เข้าใจผิดไหม",
+      "UnitTalk_IND": "Sepertinya dia salah paham. Haruskah aku memberitahunya kebenarannya?",
+      "UnitTalk_VIE": "Dường như cô ấy đang bị ảo tưởng. Có lẽ tôi nên chỉ ra sự thật cho cô ấy?",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "JumpAnchorData": [
+        {
+          "Uid": 1,
+          "JumpAnchorStringId_KOR": "침묵한다.",
+          "JumpAnchorStringId_ENG": "Stay silent.",
+          "JumpAnchorStringId_JPN": "沈黙する。",
+          "JumpAnchorStringId_CHN": "保持沉默。",
+          "JumpAnchorStringId_TWN": "保持沉默。",
+          "JumpAnchorStringId_FRA": "Silence.",
+          "JumpAnchorStringId_DEU": "Schweigt.",
+          "JumpAnchorStringId_ESP": "Guarda silencio.",
+          "JumpAnchorStringId_PRT": "Cala-se.",
+          "JumpAnchorStringId_THA": "เงียบ",
+          "JumpAnchorStringId_IND": "Diam.",
+          "JumpAnchorStringId_VIE": "Im lặng.",
+          "JumpAnchorId": "REWARD_ANCHOR_1"
+        },
+        {
+          "Uid": 2,
+          "JumpAnchorStringId_KOR": "그웬을 지목한다.",
+          "JumpAnchorStringId_ENG": "Accuse Gwen.",
+          "JumpAnchorStringId_JPN": "グウェンを指差す。",
+          "JumpAnchorStringId_CHN": "指向克温。",
+          "JumpAnchorStringId_TWN": "指向克溫。",
+          "JumpAnchorStringId_FRA": "Il désigne Gwen.",
+          "JumpAnchorStringId_DEU": "Ich nenne Gwen.",
+          "JumpAnchorStringId_ESP": "Señalo a Gwen.",
+          "JumpAnchorStringId_PRT": "O Gwen é o alvo.",
+          "JumpAnchorStringId_THA": "ชี้ไปที่เกว็น",
+          "JumpAnchorStringId_IND": "Dia menunjuk Gwen.",
+          "JumpAnchorStringId_VIE": "Chỉ định Gwen.",
+          "JumpAnchorId": "REWARD_ANCHOR_2"
+        }
+      ]
+    },
+    {
+      "Uid": 3,
+      "JumpAnchorInfo": "JUMPANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_SHERIFF",
+      "UnitMotion": "SURPRISE",
+      "EmotionEffect": "SURPRISE"
+    },
+    {
+      "Uid": 11,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_WATSON",
+      "UnitMotion": "SMILE"
+    },
+    {
+      "Uid": 6,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "릴리가 진범을 가르쳐주었다.",
+      "UnitTalk_ENG": "Lily revealed the true culprit behind the pudding theft.",
+      "UnitTalk_JPN": "リリーが真犯人を教えてくれた。",
+      "UnitTalk_CHN": "莉莉告诉了她真正的犯人是谁。",
+      "UnitTalk_TWN": "莉莉告訴了她真正的犯人是誰。",
+      "UnitTalk_FRA": "Lily a révélé le véritable coupable.",
+      "UnitTalk_DEU": "Lily hat mir den wirklichen Täter gezeigt.",
+      "UnitTalk_ESP": "Lily le ha enseñado al verdadero culpable.",
+      "UnitTalk_PRT": "Lily me ensinou o verdadeiro criminoso.",
+      "UnitTalk_THA": "ลีลีช่วยชี้ให้เห็นว่าผู้กระทำผิดคือใคร",
+      "UnitTalk_IND": "Lily membantuku menyembunyikan kebohongan.",
+      "UnitTalk_VIE": "Lily đã chỉ cho tôi thấy sự thật.",
+      "TalkTime": 0.03,
+      "DictionaryFinalCut": true
+    },
+    {
+      "Uid": 4,
+      "JumpAnchorInfo": "JUMPANCHOR_2",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_SHERIFF",
+      "UnitMotion": "SURPRISE",
+      "EmotionEffect": "SURPRISE"
+    },
+    {
+      "Uid": 12,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_WATSON",
+      "UnitMotion": "SMILE"
+    },
+    {
+      "Uid": 7,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "진범이 자신인 것을 깨달은 그웬이 당황했다.",
+      "UnitTalk_ENG": "Gwen was stunned to realize she was the culprit.",
+      "UnitTalk_JPN": "真犯人が自分だと気づいたグウェンが動揺した。",
+      "UnitTalk_CHN": "意识到真正的犯人竟是自己的克温慌张不已。",
+      "UnitTalk_TWN": "意識到真正的犯人竟是自己的克溫慌張不已。",
+      "UnitTalk_FRA": "Gwen a été démasquée comme étant le véritable coupable.",
+      "UnitTalk_DEU": "Gwen wurde verzweifelt, als sie erkannte, dass sie selbst die Schuldige war.",
+      "UnitTalk_ESP": "Gwen se dio cuenta de que era el verdadero culpable.",
+      "UnitTalk_PRT": "Gwen, percebendo ser o verdadeiro culpado, ficou chocada.",
+      "UnitTalk_THA": "กเวนตกใจเมื่อรู้ว่าตัวเองคืออาชญากรตัวจริง",
+      "UnitTalk_IND": "Dia menyadari kebohongannya sendiri dan menjadi bingung.",
+      "UnitTalk_VIE": "Gwen đã nhận ra bản chất thật của chính mình.",
+      "TalkTime": 0.03,
+      "DictionaryFinalCut": true
+    },
+    {
+      "Uid": 13,
+      "JumpAnchorInfo": "JUMPANCHOR_FINISH",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARALL"
+    },
+    {
+      "Uid": 14,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "AutoHighlight": "LIGHT"
+    }
+  ]
+}

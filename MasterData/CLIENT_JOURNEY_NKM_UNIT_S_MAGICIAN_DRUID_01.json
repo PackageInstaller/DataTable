@@ -46,7 +46,6 @@
       "UnitTalk_THA": "พอออกมาที่ลานกว้าง ก็ไม่เห็นใครเลยนอกจากเด็กผู้หญิงคนหนึ่งครับ",
       "UnitTalk_IND": "Aku melangkah ke Plaza, tapi selain seorang gadis, tidak ada siapa pun di sana.",
       "UnitTalk_VIE": "Tôi bước vào quảng trường, nhưng ngoài một cô gái, không có ai khác.",
-      "UnitTalk_HIN": "मैं प्लाजा में आया, लेकिन एक लड़की के अलावा कोई नहीं दिखा।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -61,14 +60,13 @@
       "UnitTalk_JPN": "まさか、あの少女が旅の団員な訳ないよな…？",
       "UnitTalk_CHN": "难道那女孩就是旅程团员吗…？",
       "UnitTalk_TWN": "難道那女孩就是旅程團員嗎…？",
-      "UnitTalk_FRA": "Cette fille ne serait pas la nouvelle membre du Périple… n'est-ce pas ?",
+      "UnitTalk_FRA": "Cette fille ne serait pas une membre du Périple… n'est-ce pas ?",
       "UnitTalk_DEU": "Sie kann doch nicht mein neues Reise-Mitglied sein… oder?",
-      "UnitTalk_ESP": "¿No será esa chica miembro de la Travesía…?",
+      "UnitTalk_ESP": "¿No será esa chica miembro de la expedición…?",
       "UnitTalk_PRT": "Será que aquela garota não é membro da Jornada…?",
       "UnitTalk_THA": "ไม่จริงน่า… เด็กผู้หญิงคนนั้นคงไม่ใช่สมาชิกผู้ร่วมเดินทางหรอกนะคร้าบ…?",
-      "UnitTalk_IND": "Mungkinkah gadis itu bukan anggota Perjalanan?…",
+      "UnitTalk_IND": "Mungkin gadis ini bukan anggota Tim Perjalanan…?",
       "UnitTalk_VIE": "Chắc cô gái đó không phải Thành viên Hành trình mới của mình đâu nhỉ…?",
-      "UnitTalk_HIN": "कहीं वह लड़की मेरी नई यात्रा सदस्य तो नहीं है…?",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -96,7 +94,6 @@
       "UnitTalk_THA": "พี่สาว ระวังหน่อยค่ะ!",
       "UnitTalk_IND": "Kak, hati-hati!",
       "UnitTalk_VIE": "Chị ơi, cẩn thận!",
-      "UnitTalk_HIN": "दीदी, सावधान रहो!",
       "TalkTime": 0.03
     },
     {
@@ -120,9 +117,7 @@
       "UnitTalk_THA": "อ๊ะ?! ทำไมต้องตอนนี้ด้วยนะ…",
       "UnitTalk_IND": "Hah?! Kenapa sekarang—",
       "UnitTalk_VIE": "Á?! Đúng lúc này…",
-      "UnitTalk_HIN": "अरे?! अभी ही क्यों…",
       "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_1.ogg",
       "AutoHighlight": "OFF"
     },
     {
@@ -161,9 +156,7 @@
       "UnitTalk_THA": "ปะ… โปรดหลีกทางด้วยค่ะ! ขอโทษนะคะ!",
       "UnitTalk_IND": "T-tolong menyingkir! Maaf!",
       "UnitTalk_VIE": "L-làm ơn tránh ra! Tôi xin lỗi!",
-      "UnitTalk_HIN": "क-कृपया हट जाएं! माफ़ करना!",
       "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_2.ogg",
       "AutoHighlight": "OFF"
     },
     {
@@ -203,9 +196,7 @@
       "UnitTalk_THA": "กรี๊ด!",
       "UnitTalk_IND": "Kyaaah!",
       "UnitTalk_VIE": "Á!",
-      "UnitTalk_HIN": "कयाह!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_3.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 11,
@@ -254,9 +245,7 @@
       "UnitTalk_THA": "โอ๊ย…!",
       "UnitTalk_IND": "Aduh…!",
       "UnitTalk_VIE": "Ui da…!",
-      "UnitTalk_HIN": "आउच…!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_4.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 15,
@@ -279,9 +268,7 @@
       "UnitTalk_THA": "ขอโทษนะคะ ไม่รู้เลยว่ามีคนอยู่ข้างล่าง…",
       "UnitTalk_IND": "Maaf. Aku tidak tahu ada orang di bawah...",
       "UnitTalk_VIE": "Tôi xin lỗi. Tôi không biết có người ở dưới nên lỡ…",
-      "UnitTalk_HIN": "मुझे माफ़ करना। मुझे नहीं पता था कि नीचे कोई है…",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_5.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 16,
@@ -304,7 +291,6 @@
       "UnitTalk_THA": "ฟรานซิส! อ๊าาาาาาา ฉันเป็นห่วงแทบแย่เลยนะ!",
       "UnitTalk_IND": "Francis! Aaah! Aku sangat khawatir padamu!",
       "UnitTalk_VIE": "Francis! Hu hu hu, chị lo cho em lắm đó!",
-      "UnitTalk_HIN": "फ्रांसिस! उह-आह-आह, मैं कितनी चिंतित थी!",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -330,7 +316,6 @@
       "UnitTalk_THA": "เหมียว~!",
       "UnitTalk_IND": "Meong!",
       "UnitTalk_VIE": "Meo!",
-      "UnitTalk_HIN": "म्याऊँ!",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -355,7 +340,6 @@
       "UnitTalk_THA": "ขอบคุณที่ช่วยฟรานซิสนะคะ พี่สาว!",
       "UnitTalk_IND": "Terima kasih sudah menyelamatkan Francis, Kak!",
       "UnitTalk_VIE": "Cảm ơn chị đã cứu Francis ạ!",
-      "UnitTalk_HIN": "फ्रांसिस को बचाने के लिए धन्यवाद, दीदी!",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -377,13 +361,11 @@
       "UnitTalk_FRA": "Ahahaha ! Qu'est-ce que c'est que ça ?",
       "UnitTalk_DEU": "Ahaha! Ach, das war doch nichts.",
       "UnitTalk_ESP": "¡Ahahaha! No es nada.",
-      "UnitTalk_PRT": "Ahaha! Não é nada, de verdade.",
+      "UnitTalk_PRT": "Ah, ah! Não é nada, cara.",
       "UnitTalk_THA": "ฮ่าฮ่าฮ่า! ไม่เป็นไรหรอกครับ แค่นี้เอง",
       "UnitTalk_IND": "Ahaha! Bukan apa-apa kok.",
       "UnitTalk_VIE": "À ha ha! Có gì đâu mà.",
-      "UnitTalk_HIN": "अहाहा! यह कुछ भी नहीं है, सच में।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_6.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 20,
@@ -407,9 +389,7 @@
       "UnitTalk_THA": "ฟรานซิสดูเป็นเด็กขี้สงสัยนะครับ ครั้งหน้าต้องระวังไม่ให้คลาดสายตาแล้วนะ?",
       "UnitTalk_IND": "Francis sepertinya anak yang penasaran. Lain kali, hati-hati jangan sampai dia lepas lagi, ya?",
       "UnitTalk_VIE": "Francis có vẻ là một đứa trẻ hiếu kỳ. Lần sau em phải cẩn thận đừng để lạc nữa nhé?",
-      "UnitTalk_HIN": "फ्रांसिस एक जिज्ञासु बच्चा लगता है। अगली बार उसे खोने से सावधान रहना, ठीक है?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_7.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 21,
@@ -432,7 +412,6 @@
       "UnitTalk_THA": "อื้อ! เข้าใจแล้วค่ะ จะระวังให้มากกว่านี้",
       "UnitTalk_IND": "Oke! Aku akan hati-hati.",
       "UnitTalk_VIE": "Vâng! Em biết rồi. Em sẽ cẩn thận ạ.",
-      "UnitTalk_HIN": "ठीक है! मैं सावधान रहूँगी।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -457,7 +436,6 @@
       "UnitTalk_THA": "ขอบคุณนะคะ พี่สาว แล้วเจอกันใหม่นะ!",
       "UnitTalk_IND": "Terima kasih, Kak. Sampai jumpa nanti!",
       "UnitTalk_VIE": "Cảm ơn chị. Hẹn gặp lại sau ạ!",
-      "UnitTalk_HIN": "धन्यवाद, दीदी। बाद में मिलते हैं!",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -483,9 +461,7 @@
       "UnitTalk_THA": "จ้ะ แล้วเจอกันนะ~",
       "UnitTalk_IND": "Ya, sampai jumpa nanti~",
       "UnitTalk_VIE": "Ừ, hẹn gặp lại sau nhé~",
-      "UnitTalk_HIN": "हाँ, बाद में मिलते हैं!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_8.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 24,
@@ -504,11 +480,10 @@
           "JumpAnchorStringId_FRA": "…Ça ne vous dérangerait pas de descendre maintenant ?",
           "JumpAnchorStringId_DEU": "…Würdest du jetzt bitte von mir runtergehen?",
           "JumpAnchorStringId_ESP": "…¿Te importaría bajarte de mí ahora?",
-          "JumpAnchorStringId_PRT": "…Você se importaria de sair de cima de mim agora?",
+          "JumpAnchorStringId_PRT": "…Você pode sair agora?",
           "JumpAnchorStringId_THA": "…ช่วยลงจากตัวผมหน่อยได้ไหมครับ?",
           "JumpAnchorStringId_IND": "…Bisakah kamu turun dariku sekarang?",
-          "JumpAnchorStringId_VIE": "…Giờ thì cô có thể xuống được rồi chứ?",
-          "JumpAnchorStringId_HIN": "…क्या अब तुम धीरे-धीरे उतर सकती हो?"
+          "JumpAnchorStringId_VIE": "…Giờ thì cô có thể xuống được rồi chứ?"
         }
       ]
     },
@@ -534,9 +509,7 @@
       "UnitTalk_THA": "อ๊าาาาาา! จริงด้วยสิ!",
       "UnitTalk_IND": "Ah! Benar!",
       "UnitTalk_VIE": "Á! Đúng rồi!",
-      "UnitTalk_HIN": "आह! सही कहा!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_9.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 26,
@@ -553,15 +526,13 @@
       "UnitTalk_CHN": "对、对、对不起！很重吧？",
       "UnitTalk_TWN": "對、對、對不起！很重吧？",
       "UnitTalk_FRA": "Je, je, je suis désolée ! Tu as été lourde, non ?",
-      "UnitTalk_DEU": "E-e-entschuldigen Sie! Ich war doch sicher sehr schwer, oder?",
+      "UnitTalk_DEU": "Entschuldigen Sie! Sie waren sicher schwer, oder?",
       "UnitTalk_ESP": "¡Lo, lo, lo siento! Debí haber sido muy pesada, ¿verdad?",
       "UnitTalk_PRT": "Pe-pe-perdão! Eu devo ter sido bem pesada, não é?",
       "UnitTalk_THA": "ขะ ขอ ขอโทษค่ะ! คงจะหนักมากเลยใช่ไหมคะ?",
       "UnitTalk_IND": "M-m-maafkan aku! Pasti berat sekali, ya?",
-      "UnitTalk_VIE": "T-t-tôi xin lỗi! Chắc tôi nặng lắm phải không ạ?",
-      "UnitTalk_HIN": "म-मैं, मैं माफ़ी चाहती हूँ! मैं बहुत भारी थी, है ना?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_10.ogg"
+      "UnitTalk_VIE": "T-t-tôi xin lỗi! Nặng lắm phải không ạ?",
+      "TalkTime": 0.03
     },
     {
       "Uid": 27,
@@ -584,9 +555,7 @@
       "UnitTalk_THA": "ครับ? หมายความว่าไม่เป็นไรในหลาย ๆ ความหมายเหรอครับ?",
       "UnitTalk_IND": "Hah? Maksudmu baik-baik saja... dalam banyak hal?",
       "UnitTalk_VIE": "Dạ? Anh nói không sao… theo nhiều nghĩa khác nhau ạ?",
-      "UnitTalk_HIN": "क्या? आप कह रहे हैं कि यह कई मायनों में ठीक है?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_11.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 28,
@@ -609,9 +578,7 @@
       "UnitTalk_THA": "ถะ ถ้าอย่างนั้นก็ดีแล้วค่ะ…",
       "UnitTalk_IND": "B-baiklah, kalau begitu syukurlah…",
       "UnitTalk_VIE": "V-vâng, nếu vậy thì may quá…",
-      "UnitTalk_HIN": "खै-खैर, अगर आप ऐसा कहते हैं, तो शुक्र है…",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_12.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 29,
@@ -661,9 +628,7 @@
       "UnitTalk_THA": "แต่ว่าเหมือนเคยเห็นที่ไหนมาก่อนเลยนะคะ?",
       "UnitTalk_IND": "Tapi, sepertinya aku pernah melihatmu di suatu tempat...",
       "UnitTalk_VIE": "Tôi có cảm giác đã từng gặp anh ở đâu đó rồi.",
-      "UnitTalk_HIN": "लेकिन मुझे लगता है कि मैंने आपको कहीं देखा है…",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_13.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 33,
@@ -686,9 +651,7 @@
       "UnitTalk_THA": "อ๊ะ! หรือว่า!",
       "UnitTalk_IND": "Ah! Jangan-jangan!",
       "UnitTalk_VIE": "Á! Chẳng lẽ!",
-      "UnitTalk_HIN": "आह! कहीं ऐसा तो नहीं?!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_14.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 34,
@@ -709,9 +672,7 @@
       "UnitTalk_THA": "เป็นคนดังเหรอคะ? ขอโทษนะคะที่ไม่รู้จัก!",
       "UnitTalk_IND": "Apa Anda orang terkenal? Maafkan aku karena tidak mengenalimu!",
       "UnitTalk_VIE": "Anh là người nổi tiếng ạ? Tôi xin lỗi vì đã không nhận ra!",
-      "UnitTalk_HIN": "क्या आप कोई प्रसिद्ध व्यक्ति हैं? अगर ऐसा है, तो आपको न पहचानने के लिए मुझे बहुत अफ़सोस है!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_15.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 35,
@@ -732,9 +693,7 @@
       "UnitTalk_THA": "จริง ๆ แล้วหนูอยู่แต่บ้านเกิดมาตลอด เพิ่งมาถึง NOA เมื่อวานนี้เองค่ะ",
       "UnitTalk_IND": "Sebenarnya, aku sudah tinggal di kampung halamanku seumur hidup, dan baru kemarin tiba di NOA.",
       "UnitTalk_VIE": "Thật ra, tôi sống ở quê từ nhỏ, mới đến NOA hôm qua thôi ạ.",
-      "UnitTalk_HIN": "दरअसल, मैं अपनी पूरी ज़िंदगी अपने गृहनगर में रही हूँ, और कल ही NOA पहुँची हूँ।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_16.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 36,
@@ -756,8 +715,7 @@
           "JumpAnchorStringId_PRT": "Então sua cidade natal deve ser bem longe de NOA?",
           "JumpAnchorStringId_THA": "บ้านเกิดอยู่ไกลจาก NOA มากเลยใช่ไหมคะ?",
           "JumpAnchorStringId_IND": "Jadi, kampung halamanmu pasti jauh dari NOA?",
-          "JumpAnchorStringId_VIE": "Vậy quê anh chắc xa NOA lắm nhỉ?",
-          "JumpAnchorStringId_HIN": "तो आपका गृहनगर NOA से काफ़ी दूर होगा, है ना?"
+          "JumpAnchorStringId_VIE": "Vậy quê anh chắc xa NOA lắm nhỉ?"
         }
       ]
     },
@@ -781,9 +739,7 @@
       "UnitTalk_THA": "ฮ่าฮ่าฮ่า! ค่ะ อยู่ในหุบเขาของเทือกเขาคานูพัสที่อยู่ไกลโพ้นเลยค่ะ",
       "UnitTalk_IND": "Ahaha! Ya, di lembah Pegunungan Canopus yang jauh.",
       "UnitTalk_VIE": "À há há! Vâng, nó ở tận một thung lũng sâu trong Dãy núi Canopus ạ.",
-      "UnitTalk_HIN": "अहाहा! हाँ, यह कैनोपस पर्वत श्रृंखला की एक घाटी में बहुत दूर है।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_17.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 38,
@@ -804,9 +760,7 @@
       "UnitTalk_THA": "เป็นหมู่บ้านชนบทที่ไม่มีทั้งไฟฟ้าและน้ำประปาเลยค่ะ",
       "UnitTalk_IND": "Ini adalah desa pedesaan tanpa listrik atau air mengalir.",
       "UnitTalk_VIE": "Đó là một ngôi làng nông thôn không có điện hay nước máy.",
-      "UnitTalk_HIN": "यह एक ग्रामीण गाँव है जहाँ बिजली या बहता पानी नहीं है।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_18.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 39,
@@ -828,9 +782,7 @@
       "UnitTalk_THA": "แต่ว่าหนูเห็นท่านที่ไหนมาก่อนนะคะ…? ในนิตยสาร? ใบปลิว? หรือป้ายผ้าหรือเปล่าคะ?",
       "UnitTalk_IND": "Tapi, di mana aku melihatmu, ya…? Di majalah? Pamflet? Atau poster?",
       "UnitTalk_VIE": "Mà tôi đã thấy anh ở đâu nhỉ…? Tạp chí? Tờ rơi? Hay là biểu ngữ?",
-      "UnitTalk_HIN": "लेकिन फिर भी, मैंने आपको कहाँ देखा था…? क्या यह किसी पत्रिका में था? एक फ़्लायर? शायद एक बैनर?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_19.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 40,
@@ -852,8 +804,7 @@
           "JumpAnchorStringId_PRT": "Acho que houve algum tipo de mal-entendido…",
           "JumpAnchorStringId_THA": "เหมือนจะมีความเข้าใจผิดอะไรบางอย่างนะครับ…",
           "JumpAnchorStringId_IND": "Sepertinya ada kesalahpahaman…",
-          "JumpAnchorStringId_VIE": "Tôi nghĩ có lẽ đã có sự hiểu lầm nào đó…",
-          "JumpAnchorStringId_HIN": "मुझे लगता है कि कोई ग़लतफ़हमी हुई है…"
+          "JumpAnchorStringId_VIE": "Tôi nghĩ có lẽ đã có sự hiểu lầm nào đó…"
         }
       ]
     },
@@ -878,9 +829,7 @@
       "UnitTalk_THA": "คะ?",
       "UnitTalk_IND": "Hah?",
       "UnitTalk_VIE": "Dạ?",
-      "UnitTalk_HIN": "क्या?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_20.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 42,
@@ -931,9 +880,7 @@
       "UnitTalk_THA": "ท่านหัวหน้าหน่วยนี่เอง!",
       "UnitTalk_IND": "Anda Komandan!",
       "UnitTalk_VIE": "Anh là Đội trưởng!",
-      "UnitTalk_HIN": "आप कप्तान हैं!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_21.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 46,
@@ -954,9 +901,7 @@
       "UnitTalk_THA": "เหมือนกับที่ได้ยินมาจากแคนเดิลสแควร์เลยค่ะ มิน่าล่ะถึงได้รู้สึกคุ้น ๆ",
       "UnitTalk_IND": "Anda persis seperti yang kudengar di Candle Square. Pantas saja Anda terlihat tidak asing.",
       "UnitTalk_VIE": "Đúng như những gì tôi nghe ở Candle Square. Hèn chi tôi thấy anh quen quen.",
-      "UnitTalk_HIN": "आप बिल्कुल वैसे ही दिखते हैं जैसा मैंने कैंडल स्क्वायर में सुना था। कोई आश्चर्य नहीं कि आप परिचित लगे।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_22.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 47,
@@ -978,8 +923,7 @@
           "JumpAnchorStringId_PRT": "Você é um(a) <color=#F7BE45>Membro da Jornada</color>, certo?",
           "JumpAnchorStringId_THA": "ท่านเป็น<color=#F7BE45>สมาชิกผู้ร่วมเดินทาง</color>ใช่ไหมคะ?",
           "JumpAnchorStringId_IND": "Anda adalah <color=#F7BE45>Anggota Perjalanan</color>, kan?",
-          "JumpAnchorStringId_VIE": "Anh là một <color=#F7BE45>Thành viên Hành trình</color>, đúng không?",
-          "JumpAnchorStringId_HIN": "आप एक <color=#F7BE45>यात्रा सदस्य</color> हैं, है ना?"
+          "JumpAnchorStringId_VIE": "Anh là một <color=#F7BE45>Thành viên Hành trình</color>, đúng không?"
         }
       ]
     },
@@ -1000,12 +944,10 @@
       "UnitTalk_DEU": "Ja! Ich bin Dana von der Canopus-Wache und ein <color=#F7BE45>Reise-Mitglied</color>.",
       "UnitTalk_ESP": "¡SÍ! Soy Dana, de la Guardia Canopus, y una <color=#F7BE45>miembro de la Travesía</color>.",
       "UnitTalk_PRT": "Sim! Sou Dana, da Guarda Canopus, e sou um <color=#F7BE45>Membro da Jornada</color>.",
-      "UnitTalk_THA": "ค่ะ! หนูคือ ดาน่า แห่งหน่วยพิทักษ์คานูพัส และเป็น<color=#F7BE45>สมาชิกผู้ร่วมเดินทาง</color>ค่ะ",
+      "UnitTalk_THA": "ค่ะ! ฉันคือ ดาน่า จากหน่วยพิทักษ์คานูพัส และเป็น<color=#F7BE45>สมาชิกผู้ร่วมเดินทาง</color>ค่ะ",
       "UnitTalk_IND": "Ya! Aku Dana dari Canopus Rangers, dan seorang <color=#F7BE45>Anggota Perjalanan</color>.",
       "UnitTalk_VIE": "Vâng! Tôi là Dana của Đội Canopus, một <color=#F7BE45>Thành viên Hành trình</color>.",
-      "UnitTalk_HIN": "हाँ! मैं कैनोपस रेंजर्स की डाना हूँ, और एक <color=#F7BE45>यात्रा सदस्य</color> भी।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_23.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 49,
@@ -1026,9 +968,7 @@
       "UnitTalk_THA": "หนูเพิ่งมาถึง NOA เมื่อวานนี้เองค่ะ",
       "UnitTalk_IND": "Aku baru saja tiba di NOA kemarin.",
       "UnitTalk_VIE": "Tôi vừa đến NOA hôm qua thôi ạ.",
-      "UnitTalk_HIN": "मैं कल ही NOA पहुँची हूँ।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_24.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 50,
@@ -1049,9 +989,7 @@
       "UnitTalk_THA": "ทั้งเมืองและ<color=#F7BE45>การเดินทาง</color>นี้ก็เป็นครั้งแรกของหนู หนูอาจจะซุ่มซ่ามไปบ้างนะคะ",
       "UnitTalk_IND": "Ini pertama kalinya aku ke kota... dan ini juga <color=#F7BE45>Perjalanan</color> pertamaku, jadi mungkin aku akan sedikit canggung.",
       "UnitTalk_VIE": "Đây là lần đầu tiên tôi đến thành phố... và cũng là lần đầu tiên tham gia <color=#F7BE45>Hành trình</color>, nên chắc tôi sẽ hơi vụng về một chút.",
-      "UnitTalk_HIN": "शहर और <color=#F7BE45>यात्रा</color> दोनों मेरे लिए नए हैं, इसलिए शायद मैं थोड़ी अनाड़ी रहूँगी।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_25.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 51,
@@ -1074,9 +1012,7 @@
       "UnitTalk_THA": "แต่หนูจะพยายามทำให้ดีที่สุดค่ะ!",
       "UnitTalk_IND": "Tapi aku janji akan melakukan yang terbaik!",
       "UnitTalk_VIE": "Nhưng tôi hứa sẽ cố gắng hết sức mình!",
-      "UnitTalk_HIN": "लेकिन मैं अपना सर्वश्रेष्ठ प्रदर्शन करने का वादा करती हूँ!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_26.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 52,
@@ -1097,9 +1033,7 @@
       "UnitTalk_THA": "เพราะภูเขาสูงแค่ไหน ถ้าเราเดินไปเรื่อยๆ สักวันก็ต้องถึงยอดเขาแน่นอนค่ะ!",
       "UnitTalk_IND": "Bahkan gunung tertinggi pun, jika terus didaki, suatu saat pasti akan sampai ke puncaknya!",
       "UnitTalk_VIE": "Ngay cả ngọn núi cao nhất, nếu kiên trì bước đi, một ngày nào đó cũng sẽ đến được đỉnh thôi ạ!",
-      "UnitTalk_HIN": "सबसे ऊँचे पहाड़ पर भी लगातार चलते रहने से एक दिन चोटी पर पहुँचा जा सकता है!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_27.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 53,
@@ -1121,8 +1055,7 @@
           "JumpAnchorStringId_PRT": "Qual é o seu objetivo para participar da <color=#F7BE45>Jornada</color>?",
           "JumpAnchorStringId_THA": "เป้าหมายที่หนูเข้าร่วม<color=#F7BE45>การเดินทาง</color>นี้คืออะไรเหรอคะ?",
           "JumpAnchorStringId_IND": "Apa tujuanmu bergabung dengan <color=#F7BE45>Perjalanan</color> ini?",
-          "JumpAnchorStringId_VIE": "Mục đích tôi tham gia <color=#F7BE45>Hành trình</color> là gì ư?",
-          "JumpAnchorStringId_HIN": "आप <color=#F7BE45>यात्रा</color> में शामिल होने का फैसला क्यों किया?"
+          "JumpAnchorStringId_VIE": "Mục đích tôi tham gia <color=#F7BE45>Hành trình</color> là gì ư?"
         }
       ]
     },
@@ -1145,9 +1078,7 @@
       "UnitTalk_THA": "เป้าหมายที่หนูเข้าร่วม<color=#F7BE45>การเดินทาง</color>นี้… ก็คือ!",
       "UnitTalk_IND": "Tujuan aku bergabung dengan <color=#F7BE45>Perjalanan</color> ini… adalah!",
       "UnitTalk_VIE": "Mục đích tôi tham gia <color=#F7BE45>Hành trình</color>… chính là!",
-      "UnitTalk_HIN": "मैंने <color=#F7BE45>यात्रा</color> में शामिल होने का फैसला इसलिए किया… क्योंकि!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_28.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 55,
@@ -1169,9 +1100,7 @@
       "UnitTalk_THA": "หนูอยากเห็น<color=#F7BE45>รอยยิ้มของผู้คน</color>ค่ะ!",
       "UnitTalk_IND": "Aku ingin melihat <color=#F7BE45>orang-orang tersenyum</color>!",
       "UnitTalk_VIE": "Tôi muốn nhìn thấy <color=#F7BE45>nụ cười của mọi người</color>!",
-      "UnitTalk_HIN": "मैं <color=#F7BE45>लोगों को मुस्कुराते हुए</color> देखना चाहती हूँ!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_29.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 56,
@@ -1190,11 +1119,10 @@
           "JumpAnchorStringId_FRA": "…Voir les gens sourire ?",
           "JumpAnchorStringId_DEU": "…Lächelnde Gesichter?",
           "JumpAnchorStringId_ESP": "¿…Ver a la gente sonreír?",
-          "JumpAnchorStringId_PRT": "…Sorriso?",
+          "JumpAnchorStringId_PRT": "…sorriso?",
           "JumpAnchorStringId_THA": "…รอยยิ้มเหรอครับ?",
           "JumpAnchorStringId_IND": "…Orang-orang tersenyum?",
-          "JumpAnchorStringId_VIE": "…Nụ cười của mọi người?",
-          "JumpAnchorStringId_HIN": "…लोगों को मुस्कुराते हुए?"
+          "JumpAnchorStringId_VIE": "…Nụ cười của mọi người?"
         }
       ]
     },
@@ -1218,9 +1146,7 @@
       "UnitTalk_THA": "อฮ่าฮ่า! ใช่ค่ะ รอยยิ้มค่ะ",
       "UnitTalk_IND": "Ahaha! Ya, orang-orang tersenyum.",
       "UnitTalk_VIE": "À ha ha! Vâng, nụ cười đó ạ.",
-      "UnitTalk_HIN": "अहाहा! हाँ, मुस्कुराते हुए।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_30.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 58,
@@ -1242,9 +1168,7 @@
       "UnitTalk_THA": "เวลาเห็นคนอื่นยิ้ม คนที่มองก็รู้สึกดีไปด้วยใช่ไหมคะ?",
       "UnitTalk_IND": "Kalau melihat orang lain tersenyum, yang melihat juga jadi ikut senang, kan?",
       "UnitTalk_VIE": "Khi thấy người khác cười, người nhìn cũng cảm thấy vui vẻ hơn, đúng không ạ?",
-      "UnitTalk_HIN": "जब कोई मुस्कुराता है, तो उसे देखकर दूसरों को भी अच्छा महसूस होता है, है ना?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_31.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 59,
@@ -1265,9 +1189,7 @@
       "UnitTalk_THA": "ในหมู่ดรูอิดมีคำว่า <color=#F7BE45>โรโรคา</color>ค่ะ",
       "UnitTalk_IND": "Di antara para druid, ada sebuah kata—<color=#F7BE45>Roroca</color>.",
       "UnitTalk_VIE": "Trong số các Druid, chúng tôi có một từ là <color=#F7BE45>Loroka</color>.",
-      "UnitTalk_HIN": "ड्रुइड्स के बीच <color=#F7BE45>रोरोका</color> नाम का एक शब्द है।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_32.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 60,
@@ -1288,9 +1210,7 @@
       "UnitTalk_THA": "<color=#F7BE45>ถ้าทำความดี โลกก็จะมีความสุข</color>, <color=#F7BE45>ความดีจะกลับมาหาเราในสักวัน</color>",
       "UnitTalk_IND": "<color=#F7BE45>Jika berbuat baik, dunia akan bahagia</color>, <color=#F7BE45>kebaikan akan kembali suatu saat nanti</color>.",
       "UnitTalk_VIE": "<color=#F7BE45>Làm việc thiện sẽ khiến thế giới hạnh phúc</color>, <color=#F7BE45>việc thiện rồi sẽ quay trở lại</color>.",
-      "UnitTalk_HIN": "इसका मतलब है, <color=#F7BE45>यदि आप अच्छा करते हैं, तो दुनिया खुशहाल हो जाती है</color> और <color=#F7BE45>दयालुता वापस आती है।</color>",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_33.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 61,
@@ -1311,9 +1231,7 @@
       "UnitTalk_THA": "นอกจากนี้ยังมีอีกหลายความหมาย แต่ความหมายที่สำคัญคือ <color=#F7BE45>การช่วยเหลือกันและมีความสุข</color>ค่ะ!",
       "UnitTalk_IND": "Ada banyak arti lain, tapi arti pentingnya adalah <color=#F7BE45>saling membantu agar bahagia</color>!",
       "UnitTalk_VIE": "Ngoài ra còn nhiều ý nghĩa khác, nhưng ý nghĩa quan trọng nhất là <color=#F7BE45>giúp đỡ lẫn nhau để hạnh phúc</color>!",
-      "UnitTalk_HIN": "इसके कई अर्थ हैं, लेकिन सबसे महत्वपूर्ण यह है कि, <color=#F7BE45>जब हम एक-दूसरे की मदद करते हैं तो हम सभी खुश हो जाते हैं!</color>",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_34.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 62,
@@ -1335,9 +1253,7 @@
       "UnitTalk_THA": "ดังนั้นการ<color=#F7BE45>โรโรคา</color>คนอื่นจึงเป็นงานอดิเรกของหนูค่ะ เพราะหนูชอบรอยยิ้มของผู้คน!",
       "UnitTalk_IND": "Jadi, membuat orang lain <color=#F7BE45>tertawa</color> adalah hobiku. Karena aku suka senyum orang-orang!",
       "UnitTalk_VIE": "Vì vậy, giúp đỡ người khác theo cách của <color=#F7BE45>Loroka</color> là sở thích của tôi. Vì tôi thích nụ cười của mọi người mà!",
-      "UnitTalk_HIN": "इसलिए दूसरों को <color=#F7BE45>रोरोका</color> देना मेरा शौक है। मुझे बस लोगों को मुस्कुराते हुए देखना पसंद है!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_35.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 63,
@@ -1358,9 +1274,7 @@
       "UnitTalk_THA": "หนูได้ยินมาว่าถ้าผ่าน<color=#F7BE45>การเดินทาง</color>นี้ไปได้ ก็จะสามารถช่วยเหลือผู้คนได้มากขึ้นค่ะ",
       "UnitTalk_IND": "Aku dengar, kalau berhasil melewati <color=#F7BE45>Perjalanan</color>, aku bisa membantu lebih banyak orang.",
       "UnitTalk_VIE": "Tôi nghe nói nếu vượt qua <color=#F7BE45>Hành trình</color>, tôi có thể giúp đỡ được nhiều người hơn nữa.",
-      "UnitTalk_HIN": "मैंने सुना है कि <color=#F7BE45>यात्रा</color> पास करने का मतलब है कि मैं और भी अधिक लोगों की मदद कर पाऊँगी।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_36.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 64,
@@ -1381,9 +1295,7 @@
       "UnitTalk_THA": "เหมือนกับที่<color=#F7BE45>ผู้กอบกู้ดวงดาว</color>เคยทำให้ผู้คนยิ้มได้ในยุคมืดเมื่อนานมาแล้วเลยค่ะ!",
       "UnitTalk_IND": "Seperti <color=#F7BE45>Penyelamat Bintang</color> di Zaman Kegelapan dulu yang membuat orang-orang tersenyum!",
       "UnitTalk_VIE": "Giống như <color=#F7BE45>Cứu tinh của vì sao</color> ngày xưa đã mang lại nụ cười cho mọi người trong Thời Đại Bóng Tối vậy!",
-      "UnitTalk_HIN": "ठीक वैसे ही जैसे <color=#F7BE45>तारा रक्षक</color> ने एक बार अंधकार युग के दौरान लोगों के चेहरों पर मुस्कान लाई थी!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_37.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 65,
@@ -1422,7 +1334,6 @@
       "UnitTalk_THA": "ทำไงดี?! ต้องส่งให้ทันเวลาด้วยสิ",
       "UnitTalk_IND": "Bagaimana ini?! Aku harus mengantarkannya tepat waktu, tapi sepertinya tidak akan sempat.",
       "UnitTalk_VIE": "Làm sao đây?! Phải giao hàng đúng giờ mà.",
-      "UnitTalk_HIN": "ओह नहीं! इसे समय पर पहुँचाना है।",
       "TalkTime": 0.03
     },
     {
@@ -1447,7 +1358,6 @@
       "UnitTalk_THA": "ฉันจะทำคนเดียวได้ไหมนะ?",
       "UnitTalk_IND": "Bisakah aku melakukannya sendiri?",
       "UnitTalk_VIE": "Liệu một mình có làm được không?",
-      "UnitTalk_HIN": "क्या मैं इसे अकेले संभाल पाऊँगी...?",
       "TalkTime": 0.03
     },
     {
@@ -1473,9 +1383,7 @@
       "UnitTalk_THA": "อ๊ะ! ต้องการความช่วยเหลือหรือเปล่าคะ?",
       "UnitTalk_IND": "Ah! Apa kamu butuh bantuan?",
       "UnitTalk_VIE": "Ối! Có cần tôi giúp gì không ạ?",
-      "UnitTalk_HIN": "आह! क्या आपको मदद की ज़रूरत है?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_01_DRUID_38.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 69,
@@ -1497,7 +1405,6 @@
       "UnitTalk_THA": "วินาทีที่ได้ยินว่ามีคนเดือดร้อน ดาน่าก็รีบวิ่งไปช่วยทันทีเลยค่ะ",
       "UnitTalk_IND": "Saat mendengar seseorang dalam masalah, Dana langsung berlari tanpa berpikir panjang.",
       "UnitTalk_VIE": "Ngay khi nghe thấy tiếng ai đó gặp rắc rối, Dana liền chạy đến không chút do dự.",
-      "UnitTalk_HIN": "परेशान लोगों की आवाज़ सुनते ही, डाना बिना सोचे-समझे दौड़ पड़ी।",
       "TalkTime": 0.03
     },
     {
@@ -1519,7 +1426,6 @@
       "UnitTalk_THA": "ดาน่าชอบ<color=#F7BE45>เห็นรอยยิ้มของผู้คน</color>ค่ะ การช่วยเหลือคนอื่นคืองานอดิเรกของดาน่าเลย!",
       "UnitTalk_IND": "Dia suka <color=#F7BE45>melihat orang tersenyum</color>. Dan membantu orang lain adalah hobinya.",
       "UnitTalk_VIE": "Cô ấy thích <color=#F7BE45>thấy mọi người mỉm cười</color>. Và giúp đỡ người khác là sở thích của cô ấy.",
-      "UnitTalk_HIN": "उसे <color=#F7BE45>लोगों को मुस्कुराते देखना</color> बहुत पसंद है। और दूसरों की मदद करना उसका शौक है।",
       "TalkTime": 0.03
     },
     {
@@ -1538,9 +1444,8 @@
       "UnitTalk_ESP": "Creo que empiezo a entender qué clase de persona es Dana.",
       "UnitTalk_PRT": "Acho que estou começando a entender que tipo de pessoa Dana é.",
       "UnitTalk_THA": "ฉันคิดว่าฉันเริ่มจะเข้าใจแล้วว่าดาน่าเป็นคนแบบไหน",
-      "UnitTalk_IND": "Kurasa aku mulai mengerti siapa Dana itu.",
+      "UnitTalk_IND": "Aku rasa aku tahu sedikit tentang Dana.",
       "UnitTalk_VIE": "Tôi nghĩ mình đã bắt đầu hiểu Dana là người như thế nào rồi.",
-      "UnitTalk_HIN": "मुझे लगने लगा है कि डाना कैसी लड़की है।",
       "TalkTime": 0.03,
       "DictionaryFinalCut": true
     },

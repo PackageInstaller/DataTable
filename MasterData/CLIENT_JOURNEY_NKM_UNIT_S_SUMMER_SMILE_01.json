@@ -89,7 +89,8 @@
       "UnitTalk_THA": "…ใช่ สภาพร่างกายลดลง 60% เมื่อเทียบกับปกติ",
       "UnitTalk_IND": "…Ya. Kondisi tubuh menurun 60% dibanding biasanya.",
       "UnitTalk_VIE": "…Vâng. Tình trạng cơ thể giảm 60% so với bình thường.",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 127,
@@ -229,9 +230,9 @@
       "UnitTalk_FRA": "Les petits robots qui faisaient des éventails ont d'abord surchauffé et ont dû se retirer.",
       "UnitTalk_DEU": "Die Nyaongbots, die Fächerungen durchführten, werden zuerst überhitzt und scheiden aus.",
       "UnitTalk_ESP": "Los Nyaongbots que abanicaban se sobrecalentaron y se retiraron.",
-      "UnitTalk_PRT": "Os nyaongbots que estavam batendo com as asas começaram a superaquecer e desistiram.",
-      "UnitTalk_THA": "หุ่นยนต์น้อยที่ใช้พัดลมร้อนเกินไปจึงถอนตัว",
-      "UnitTalk_IND": "Nyaongbot yang sedang mengipasi terlebih dahulu menjadi terlalu panas dan pensiun.",
+      "UnitTalk_PRT": "Os nyaongbots que estavam batendo com as asas desistiram primeiro devido ao superaquecimento.",
+      "UnitTalk_THA": "เมี๊ยวบอทที่คอยพัดร้อนจัดจนรีไทร์ไปก่อน",
+      "UnitTalk_IND": "Nyaongbot yang mengipas jadi kepanasan dan mundur.",
       "UnitTalk_VIE": "Lũ Nyaongbot đang quạt gió đã quá nóng và phải rút lui.",
       "TalkTime": 0.03
     },
@@ -387,7 +388,8 @@
       "UnitTalk_THA": "แต่… ฉันก็นึกถึงวิธีหนึ่งได้",
       "UnitTalk_IND": "Tunggu… Aku juga punya satu cara.",
       "UnitTalk_VIE": "Một chút… tôi cũng nghĩ ra một cách.",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "DOUBT"
     },
     {
       "Uid": 142,
@@ -509,7 +511,8 @@
       "UnitTalk_THA": "ความหวานของแตงโม Flora สูงกว่าค่าเฉลี่ยของ NOA",
       "UnitTalk_IND": "Kadar gula semangka Flora melebihi rata-rata NOA.",
       "UnitTalk_VIE": "Độ ngọt của dưa hấu Flora cao hơn mức trung bình của NOA.",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "WONDER"
     },
     {
       "Uid": 148,
@@ -560,7 +563,7 @@
       "UnitTalk_JPN": "口元にスイカの果汁をたっぷりつけたまま一切れを平らげると\nスマイルはすぐ隣に用意してあったかき氷を手に取った。",
       "UnitTalk_CHN": "吃到嘴边沾满西瓜汁、解决掉一片西瓜的微笑，随即拿起了放在一旁的刨冰碗。",
       "UnitTalk_TWN": "吃到嘴邊沾滿西瓜汁、解決掉一片西瓜的微笑，隨即拿起了放在一旁的刨冰碗。",
-      "UnitTalk_FRA": "Smile, dont le sourire était taché de jus de pastèque, attrapa le bol de glace préparé à côté après avoir mangé une tranche.",
+      "UnitTalk_FRA": "Smile, la bouche pleine de jus de pastèque après avoir dévoré une tranche, attrapa le bol de glace pilée préparé juste à côté.",
       "UnitTalk_DEU": "Mit Wassermelonensaft um den Mund verschmiert, aß Smile ein Stück hinunter und griff dann nach der neben ihm bereitgestellten Bingsu-Schüssel.",
       "UnitTalk_ESP": "Con la boca llena de jugo de sandía, Smile se llevó un trozo a la boca y tomó el cuenco de bingsu que había preparado.",
       "UnitTalk_PRT": "Com o suco de melancia escorrendo nos lábios, Smile pegou a tigela de sorvete que havia preparado ao lado.",
@@ -594,7 +597,8 @@
       "UnitTalk_THA": "น้ำแข็งบดบนน้ำเชื่อมรสเปรี้ยวหวาน",
       "UnitTalk_IND": "Sirup asam-manis di atas es yang hancur.",
       "UnitTalk_VIE": "Siro chua ngọt trên đá bị nghiền nát.",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "ANGER"
     },
     {
       "Uid": 152,
@@ -668,7 +672,7 @@
           "JumpAnchorStringId_TWN": "你喜歡就好。",
           "JumpAnchorStringId_FRA": "Profite bien.",
           "JumpAnchorStringId_DEU": "Genieß es.",
-          "JumpAnchorStringId_ESP": "Es un placer.",
+          "JumpAnchorStringId_ESP": "Me alegra tenerlo.",
           "JumpAnchorStringId_PRT": "Aproveite.",
           "JumpAnchorStringId_THA": "ดีใจที่ชอบนะ",
           "JumpAnchorStringId_IND": "Terima kasih sudah menikmatinya.",
@@ -681,13 +685,13 @@
           "JumpAnchorStringId_JPN": "スマイルは何を用意したんだ？",
           "JumpAnchorStringId_CHN": "微笑准备了什么？",
           "JumpAnchorStringId_TWN": "微笑準備了什麼？",
-          "JumpAnchorStringId_FRA": "Qu'est-ce que Smile a préparé ?",
+          "JumpAnchorStringId_FRA": "Smile a préparé quoi ?",
           "JumpAnchorStringId_DEU": "Was hat Smile vorbereitet?",
           "JumpAnchorStringId_ESP": "¿Qué preparó Smile?",
-          "JumpAnchorStringId_PRT": "O que o Smile preparou?",
-          "JumpAnchorStringId_THA": "ยิ้มเพื่ออะไร?",
-          "JumpAnchorStringId_IND": "Apa yang sudah disiapkan?",
-          "JumpAnchorStringId_VIE": "Nụ cười đã chuẩn bị cái gì?"
+          "JumpAnchorStringId_PRT": "O que a Smile preparou?",
+          "JumpAnchorStringId_THA": "สไมล์เตรียมอะไรมา?",
+          "JumpAnchorStringId_IND": "Smile menyiapkan apa?",
+          "JumpAnchorStringId_VIE": "Smile đã chuẩn bị gì vậy?"
         }
       ]
     },
@@ -737,7 +741,8 @@
       "UnitTalk_THA": "ตาดา นี่แหละ",
       "UnitTalk_IND": "Tadaa. Tepat di sini.",
       "UnitTalk_VIE": "Tạdá! Ngay tại đây.",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "AGREE"
     },
     {
       "Uid": 160,
@@ -898,8 +903,8 @@
       "UnitTalk_TWN": "而是使用了<color=#F7BE45>魔導工學冷卻器</color>，打造出完美的涼風。",
       "UnitTalk_FRA": "<color=#F7BE45>J'ai utilisé la machine de refroidissement magique pour créer un vent frais.</color>",
       "UnitTalk_DEU": "<color=#F7BE45>Verwende die Magiekühlung, um eine kühle Brise zu erzeugen.</color>",
-      "UnitTalk_ESP": "<color=#F7BE45>Magong</color> ha completado el viento frío.",
-      "UnitTalk_PRT": "<color=#F7BE45>Refrigere</color> para completar o vento fresco.",
+      "UnitTalk_ESP": "Completa el viento fresco con un <color=#F7BE45>enfriador magotech</color>.",
+      "UnitTalk_PRT": "Use o <color=#F7BE45>Refrigerador Magitech</color> para completar o vento fresco.",
       "UnitTalk_THA": "<color=#F7BE45>ใช้เครื่องทำความเย็นมาโกะ</color> สร้างสายลมเย็นฉ่ำ",
       "UnitTalk_IND": "<color=#F7BE45>Pendingin Magis</color> telah menghasilkan angin sejuk.",
       "UnitTalk_VIE": "<color=#F7BE45>Thiết bị làm mát ma công</color> đã hoàn thành, gió thổi bay.",
@@ -980,8 +985,8 @@
       "UnitTalk_FRA": "C'est possible. Si c'est le commandant.",
       "UnitTalk_DEU": "Machbar. Wenn du der Captain bist.",
       "UnitTalk_ESP": "Es posible. Si eres el capitán.",
-      "UnitTalk_PRT": "É possível. Se for um mestre.",
-      "UnitTalk_THA": "ได้ ถ้าเป็นผู้นำ",
+      "UnitTalk_PRT": "Consegue. Se for o Capitão.",
+      "UnitTalk_THA": "ทำได้ ถ้าเป็นหัวหน้า",
       "UnitTalk_IND": "Bisa. Jika itu komandan.",
       "UnitTalk_VIE": "Có thể được. Nếu là đơn vị trưởng.",
       "TalkTime": 0.03
@@ -1460,7 +1465,7 @@
       "UnitTalk_DEU": "Ich saß vor dem Ventilator, gezogen von Smiles Hand.",
       "UnitTalk_ESP": "Fui guiado por la mano de Smile y me senté frente al ventilador.",
       "UnitTalk_PRT": "Fui levado pela mão do Sorriso e sentei diante do ventilador.",
-      "UnitTalk_THA": "ถูกนำตัวมาที่หน้าเครื่องร่อนของสไมล์แล้ว",
+      "UnitTalk_THA": "นั่งลงหน้าพัดลมตามแรงดึงของสไมล์",
       "UnitTalk_IND": "Tertarik oleh sentuhan senyuman, aku duduk di depan kipas angin.",
       "UnitTalk_VIE": "Bị kéo theo bởi bàn tay của Smile, tôi ngồi trước cái quạt.",
       "TalkTime": 0.03
@@ -1593,7 +1598,7 @@
       "UnitTalk_FRA": "Cherche. Le <color=#F7BE45>mode spécial</color> fonctionne.",
       "UnitTalk_DEU": "Klick. Der <color=#F7BE45>Spezialmodus</color> wird aktiviert.",
       "UnitTalk_ESP": "Hmm. El <color=#F7BE45>botón de modo especial</color> está funcionando.",
-      "UnitTalk_PRT": "Tch. O botão de funcionamento do modo especial <color=#F7BE45>especial</color>.",
+      "UnitTalk_PRT": "Tch. É o botão de funcionamento do modo especial <color=#F7BE45>especial</color>.",
       "UnitTalk_THA": "จุ๊ๆ นั่นมัน <color=#F7BE45>ปุ่มเปิดโหมดพิเศษ</color>",
       "UnitTalk_IND": "Cek. Itu adalah <color=#F7BE45>tombol Mode Khusus</color>.",
       "UnitTalk_VIE": "Chà. Chế độ <color=#F7BE45>chế độ đặc biệt</color> đã hoạt động.",
@@ -1838,7 +1843,7 @@
       "UnitTalk_FRA": "…J'ai appuyé dessus.",
       "UnitTalk_DEU": "…habe ich es weggedrückt.",
       "UnitTalk_ESP": "…lo presioné.",
-      "UnitTalk_PRT": "…pressionei.",
+      "UnitTalk_PRT": "…apertei.",
       "UnitTalk_THA": "…กดลงไปแล้ว",
       "UnitTalk_IND": "…ditekan habis.",
       "UnitTalk_VIE": "…Tôi đã nhấn nó xuống.",
@@ -2006,7 +2011,8 @@
       "UnitTalk_THA": "…มันแรงเกินไปสำหรับมนุษย์ที่จะใช้… บันทึก…",
       "UnitTalk_IND": "…terlalu kuat untuk digunakan manusia… catatan…",
       "UnitTalk_VIE": "…quá mạnh để con người sử dụng… ghi chú…",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "ANGER"
     },
     {
       "Uid": 221,
@@ -2045,7 +2051,8 @@
       "UnitTalk_THA": "ไม่ใช่ตามแผน แต่ต้องขอบคุณผู้บัญชาการ ฉันได้ผลการทดลอง",
       "UnitTalk_IND": "Bukan hal yang direncanakan, tapi berkat si pemimpin aku mendapat hasil eksperimen.",
       "UnitTalk_VIE": "Không phải kế hoạch, nhưng nhờ đơn vị trưởng mà tôi đã có được kết quả thử nghiệm.",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_5"
     },
     {
       "Uid": 223,
@@ -2063,8 +2070,8 @@
       "UnitTalk_ESP": "Como siempre, el comandante.",
       "UnitTalk_PRT": "Como esperado, o líder.",
       "UnitTalk_THA": "ก็ต้องเป็นหัวหน้า",
-      "UnitTalk_IND": "Memang kepala.",
-      "UnitTalk_VIE": "Lại là thuyền trưởng.",
+      "UnitTalk_IND": "Memang Kapten.",
+      "UnitTalk_VIE": "Đúng là Chỉ huy.",
       "TalkTime": 0.03
     },
     {
@@ -2101,7 +2108,7 @@
           "JumpAnchorStringId_FRA": "…Oui, si cela aide Sourire…",
           "JumpAnchorStringId_DEU": "…Ja, wenn es Smile hilft…",
           "JumpAnchorStringId_ESP": "…sí, si eso ayuda a Smile…",
-          "JumpAnchorStringId_PRT": "…Sim, se ajudar o Smile…",
+          "JumpAnchorStringId_PRT": "Se o sorriso se tornar útil…",
           "JumpAnchorStringId_THA": "…ถ้าหากมันช่วยให้สไมล์ได้ประโยชน์…",
           "JumpAnchorStringId_IND": "…ya, jika itu membantu Smile…",
           "JumpAnchorStringId_VIE": "…Nếu điều đó có thể giúp Smile…"

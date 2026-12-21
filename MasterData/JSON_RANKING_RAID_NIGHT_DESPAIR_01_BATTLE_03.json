@@ -1,0 +1,34 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_RAID_BOSS_NIGHT_DESPAIR",
+        "MapCameraType": "NMCT_RAID_BATTLE_01",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_NIGHT_DESPAIR_WHITE_LEFT_COSMO_03",
+            "IsElite": true,
+            "SpecialSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_COSMO_03",
+            "IsBoss": true,
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "BossHudMultiplyCount": 30 
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_NIGHT_DESPAIR_WHITE_RIGHT_COSMO_03",
+            "IsElite": true,
+            "SpecialSkillAvailable": true
+          }
+        ]
+      }
+    ]
+  }
+}

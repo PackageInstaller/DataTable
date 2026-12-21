@@ -11,7 +11,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_CANDLE",
-      "UnitStrId": "NKM_UNIT_NPC_NIGHTMARE_REAPER",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE"
     },
     {
@@ -32,7 +32,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ยิ้มอย่างไร้เดียงสา หลังจากภารกิจสำเร็จลุล่วงไปด้วยดี",
       "UnitTalk_IND": "Setelah berhasil menyelesaikan misi, <color=#F7BE45>[CHARACTER_NAME]</color> tersenyum polos.",
       "UnitTalk_VIE": "Sau khi hoàn thành nhiệm vụ thành công, <color=#F7BE45>[CHARACTER_NAME]</color> nở một nụ cười ngây thơ.",
-      "UnitTalk_HIN": "एक सफल मिशन के बाद, <color=#F7BE45>[CHARACTER_NAME]</color> ने एक मासूम मुस्कान दी।",
       "TalkTime": 0.03
     }
   ]

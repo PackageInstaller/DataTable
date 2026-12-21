@@ -1,0 +1,31 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "SkipProgressWithHistory": false,
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_1_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_KNIGHT_SWORD_RED_06",
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_KNIGHT_BARON_BLACK_BOSS_HARD_01",
+            "IsBoss": true, 
+            "SpecialSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS"
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_KNIGHT_SWORD_BLUE_06",
+            "AllSkillAvailable": true
+          }
+        ]
+      }
+    ]
+  }
+}

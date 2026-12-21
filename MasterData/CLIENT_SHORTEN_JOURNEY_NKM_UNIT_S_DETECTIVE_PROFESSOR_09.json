@@ -1,0 +1,33 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_09",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_WELL_DIRAC.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SPECIAL"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "그녀의 의미심장한 말과 함께, 마지막 시험이 시작되었다.",
+      "UnitTalk_ENG": "With the Professor's cryptic remark, the final test began.",
+      "UnitTalk_JPN": "彼女の意味深な言葉と共に、最終試験が始まった。",
+      "UnitTalk_CHN": "伴随着她意味深长的话语，最终考验开始了。",
+      "UnitTalk_TWN": "伴隨著她意味深長的話語，最終考驗開始了。",
+      "UnitTalk_FRA": "Avec ses mots significatifs, le dernier test a commencé.",
+      "UnitTalk_DEU": "Mit ihren bedeutungsvollen Worten begann die letzte Prüfung.",
+      "UnitTalk_ESP": "Con sus palabras significativas, la prueba final comenzó.",
+      "UnitTalk_PRT": "Com suas palavras significativas, o último teste começou.",
+      "UnitTalk_THA": "พร้อมกับคำพูดที่มีความหมายของเธอ การทดสอบสุดท้ายก็เริ่มขึ้น",
+      "UnitTalk_IND": "Bersama perkataan penuh makna darinya, ujian terakhir dimulai.",
+      "UnitTalk_VIE": "Cùng lời nói ẩn ý của cô ấy, kỳ thi cuối cùng đã bắt đầu.",
+      "TalkTime": 0.03
+    }
+  ]
+}

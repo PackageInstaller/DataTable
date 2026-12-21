@@ -245,6 +245,66 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11041,
+          "LoadingTitle" : "SI_FLORA_CAVE",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_41"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11042,
+          "LoadingTitle" : "SI_NOA_CENTRAL_TOWN",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_42"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11043,
+          "LoadingTitle" : "SI_RAVENWALL_OUTPOST",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_43"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11044,
+          "LoadingTitle" : "SI_KALAID_FROST_ROCK_MOUNTAIN",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_44"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11045,
+          "LoadingTitle" : "SI_CHICXULUB_ENTRANCE_DEEPEST",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_45"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11046,
+          "LoadingTitle" : "SI_RAVENWALL_STREET",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_46"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11047,
+          "LoadingTitle" : "SI_MONASTIR_WALKING_TRAIL",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_47"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11048,
+          "LoadingTitle" : "SI_STARDUST_FORTRESS_UNDERGROUND",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_48"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11049,
+          "LoadingTitle" : "SI_FLORA_SHIPWRECK",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_49"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11050,
+          "LoadingTitle" : "SI_RAVENWALL_MOUNTAIN",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_50"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "BattleTabID" : 12001,
           "LoadingTitle" : "SI_NOA_DOWNTOWN",
           "LoadingDesc" : "SI_LOADING_DESC_SECTOR_01"
@@ -425,6 +485,66 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12031,
+          "LoadingTitle" : "SI_RAVENWALL",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_31"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12032,
+          "LoadingTitle" : "SI_SECLUDED_ISLAND",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_32"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12033,
+          "LoadingTitle" : "SI_SNOW_COVERED_MOUNTAIN",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_33"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12034,
+          "LoadingTitle" : "SI_NOA_AMUSEMENT_QUARTERS",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_34"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12035,
+          "LoadingTitle" : "SI_STRANIS_MANSION",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_35"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12036,
+          "LoadingTitle" : "SI_AGANON_STREET",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_36"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12037,
+          "LoadingTitle" : "SI_MONASTIR_SQUARE",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_37"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12038,
+          "LoadingTitle" : "SI_QUEIT_LAKE",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_38"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12039,
+          "LoadingTitle" : "SI_ANCIENT_UNDERGROUND_RUINS",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_39"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12040,
+          "LoadingTitle" : "SI_ABANDONED_FORTRESS",
+          "LoadingDesc" : "SI_LOADING_DESC_SECTOR_40"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "BattleTabID" : 10401,
           "LoadingTitle" : "SI_INNERSPACE",
           "LoadingDesc" : "SI_LOADING_DESC_CUBE_PALACE_01"
@@ -503,13 +623,27 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "PvpSeasonId" : 1005,
           "PvP" : true,
           "LoadingTitle" : "SI_GAUNTLET",
           "LoadingDesc" : "SI_LOADING_DESC_GAUNTLET_01"
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "PvpSeasonId" : 2005,
           "PvPRank" : true,
+          "LoadingTitle" : "SI_GAUNTLET",
+          "LoadingDesc" : "SI_LOADING_DESC_GAUNTLET_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpSeasonId" : 1006,
+          "LoadingTitle" : "SI_GAUNTLET",
+          "LoadingDesc" : "SI_LOADING_DESC_GAUNTLET_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpSeasonId" : 2006,
           "LoadingTitle" : "SI_GAUNTLET",
           "LoadingDesc" : "SI_LOADING_DESC_GAUNTLET_01"
         },
@@ -576,6 +710,12 @@
         {
           "ContentsTag" : "MAIN_OPEN",
           "BattleTabID" : 99110,
+          "LoadingTitle" : "SI_BOSS_RUSH",
+          "LoadingDesc" : "SI_LOADING_DESC_BOSS_RUSH_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 99111,
           "LoadingTitle" : "SI_BOSS_RUSH",
           "LoadingDesc" : "SI_LOADING_DESC_BOSS_RUSH_01"
         },
@@ -752,6 +892,66 @@
           "BattleID" : 1001006013,
           "LoadingTitle" : "SI_CUTSCENE_TITLE_106131",
           "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP6_04"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 1001007005,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_107051",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP7_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 1001007006,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_107061",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP7_02"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 1001007008,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_107081",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP7_03"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 1001007009,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_107091",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP7_04"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 1001007010,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_107101",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP7_05"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 1001008002,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_108021",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP8_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 1001008004,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_108041",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP8_02"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 1001008006,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_UNIT_09",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP8_03"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 1001008007,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_108071",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP8_04"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 1001008008,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_108081",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP8_05"
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -995,6 +1195,150 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10543,
+          "LoadingTitle" : "SI_DEMORAIGIS",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_DEMORAIGIS_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10544,
+          "LoadingTitle" : "SI_OLBERS",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_OLBEROS_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10545,
+          "LoadingTitle" : "SI_HATCHLING",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_HATCHLING_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10546,
+          "LoadingTitle" : "SI_CARNELIA",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_CARNELIA_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10547,
+          "LoadingTitle" : "SI_DEMORAIGIS",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_DEMORAIGIS_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10548,
+          "LoadingTitle" : "SI_DISPARITY_OF_REPRESENTATION",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_DISPARITY_OF_REPRESENTATION_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10549,
+          "LoadingTitle" : "SI_DISPARITY_OF_REPRESENTATION",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_DISPARITY_OF_REPRESENTATION_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10550,
+          "LoadingTitle" : "SI_GILLE",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_GILLE_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10551,
+          "LoadingTitle" : "SI_TYRIA",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_TYRIA_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10552,
+          "LoadingTitle" : "SI_OLBERS",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_OLBEROS_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10553,
+          "LoadingTitle" : "SI_HATCHLING",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_HATCHLING_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10554,
+          "LoadingTitle" : "SI_MOGULUS",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_MOGULUS_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10555,
+          "LoadingTitle" : "SI_CORRUPTED_TREE_01",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_CORRUPTED_TREE_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10556,
+          "LoadingTitle" : "SI_TYRIA",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_TYRIA_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10557,
+          "LoadingTitle" : "SI_CARNELIA",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_CARNELIA_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10558,
+          "LoadingTitle" : "SI_MOGULUS",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_MOGULUS_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10559,
+          "LoadingTitle" : "SI_DOOMSDAY_BEAST",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_DOOMSDAY_BEAST_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10560,
+          "LoadingTitle" : "SI_DISPARITY_OF_REPRESENTATION",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_DISPARITY_OF_REPRESENTATION_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10561,
+          "LoadingTitle" : "SI_DEMORAIGIS",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_DEMORAIGIS_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10562,
+          "LoadingTitle" : "SI_NIGHT_DESPAIR",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_NIGHT_DESPAIR_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10563,
+          "LoadingTitle" : "SI_CARNELIA",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_CARNELIA_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10564,
+          "LoadingTitle" : "SI_DEMORAIGIS",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_DEMORAIGIS_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10565,
+          "LoadingTitle" : "SI_OLBERS",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_OLBEROS_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10566,
+          "LoadingTitle" : "SI_TYRIA",
+          "LoadingDesc" : "SI_LOADING_DESC_COSMOS_TYRIA_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "BattleTabID" : 30101,
           "LoadingTitle" : "SI_GUILD_DUNGEON",
           "LoadingDesc" : "SI_LOADING_DESC_GUILD_DUNGEON"
@@ -1044,6 +1388,24 @@
         {
           "ContentsTag" : "MAIN_OPEN",
           "BattleTabID" : 30109,
+          "LoadingTitle" : "SI_GUILD_DUNGEON",
+          "LoadingDesc" : "SI_LOADING_DESC_GUILD_DUNGEON"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 30110,
+          "LoadingTitle" : "SI_GUILD_DUNGEON",
+          "LoadingDesc" : "SI_LOADING_DESC_GUILD_DUNGEON"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 30111,
+          "LoadingTitle" : "SI_GUILD_DUNGEON",
+          "LoadingDesc" : "SI_LOADING_DESC_GUILD_DUNGEON"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 30112,
           "LoadingTitle" : "SI_GUILD_DUNGEON",
           "LoadingDesc" : "SI_LOADING_DESC_GUILD_DUNGEON"
         },
@@ -1277,6 +1639,138 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 21901006,
+          "LoadingTitle" : "SI_EVENT_DETECTIVE_STORY",
+          "LoadingDesc" : "SI_LOADING_SS_EVENT_DETECTIVE_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 21901009,
+          "LoadingTitle" : "SI_EVENT_DETECTIVE_STORY",
+          "LoadingDesc" : "SI_LOADING_SS_EVENT_DETECTIVE_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 21901011,
+          "LoadingTitle" : "SI_EVENT_DETECTIVE_STORY",
+          "LoadingDesc" : "SI_LOADING_SS_EVENT_DETECTIVE_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 21901014,
+          "LoadingTitle" : "SI_EVENT_DETECTIVE_STORY_02",
+          "LoadingDesc" : "SI_LOADING_SS_EVENT_DETECTIVE_04"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 21902,
+          "LoadingTitle" : "SI_EVENT_DETECTIVE_RAID",
+          "LoadingDesc" : "SI_LOADING_SS_EVENT_DETECTIVE_02"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 8002,
+          "LoadingTitle" : "SI_DOOMSDAY_BEAST",
+          "LoadingDesc" : "SI_LOADING_SS_EVENT_DETECTIVE_OVERLOAD_CUBE_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 22002,
+          "LoadingTitle" : "SI_EVENT_CLASH_RAID_01",
+          "LoadingDesc" : "SI_LOADING_SS_EVENT_CLASH_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 22003,
+          "LoadingTitle" : "SI_EVENT_CLASH_RAID_02",
+          "LoadingDesc" : "SI_LOADING_SS_EVENT_CLASH_02"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 22004,
+          "LoadingTitle" : "SI_EVENT_CLASH_RAID_03",
+          "LoadingDesc" : "SI_LOADING_SS_EVENT_CLASH_03"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 22201,
+          "LoadingTitle" : "SI_EVENT_WESTERN_STORY",
+          "LoadingDesc" : "SI_LOADING_DESC_SS_EVENT_WESTERN_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 22202,
+          "LoadingTitle" : "SI_EVENT_WESTERN_RAID",
+          "LoadingDesc" : "SI_LOADING_DESC_SS_EVENT_WESTERN_02"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 22301,
+          "LoadingTitle" : "SI_EVENT_EXILE_STORY",
+          "LoadingDesc" : "SI_LOADING_SS_EVENT_EXILE_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 22302,
+          "LoadingTitle" : "SI_EVENT_EXILE_RAID",
+          "LoadingDesc" : "SI_LOADING_SS_EVENT_EXILE_02"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 22501014,
+          "LoadingTitle" : "SI_EVENT_ROYAL_STORY_01",
+          "LoadingDesc" : "SI_LOADING_DESC_SS_EVENT_ROYAL_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 22501016,
+          "LoadingTitle" : "SI_EVENT_ROYAL_STORY_02",
+          "LoadingDesc" : "SI_LOADING_DESC_SS_EVENT_ROYAL_02"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 22501019,
+          "LoadingTitle" : "SI_EVENT_ROYAL_STORY_03",
+          "LoadingDesc" : "SI_LOADING_DESC_SS_EVENT_ROYAL_03"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 22502,
+          "LoadingTitle" : "SI_EVENT_ROYAL_RAID",
+          "LoadingDesc" : "SI_LOADING_DESC_SS_EVENT_ROYAL_04"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 8003,
+          "LoadingTitle" : "SI_FAVOR_WITCH",
+          "LoadingDesc" : "SI_LOADING_SS_EVENT_DETECTIVE_OVERLOAD_CUBE_02"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 40101,
+          "LoadingTitle" : "SI_CLUB_DEPP_FIELD",
+          "LoadingDesc" : "SI_LOADING_DESC_CLUB_DEPP_FIELD_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 40201,
+          "LoadingTitle" : "SI_ANCIENT_RELIC",
+          "LoadingDesc" : "SI_LOADING_DESC_SS_EVENT_ODYSSEY_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 40301,
+          "LoadingTitle" : "SI_NIGHT_OF_SOCIETY",
+          "LoadingDesc" : "SI_LOADING_DESC_SS_EVENT_DRESS_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 40401,
+          "LoadingTitle" : "SI_EVENT_WINTER_SNOWFIELD",
+          "LoadingDesc" : "SI_LOADING_DESC_SS_EVENT_WINTER_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "BattleID" : 20501004,
           "LoadingTitle" : "SI_AGANON_CRIM_ROB_GROUP",
           "LoadingDesc" : "SI_LOADING_DESC_BACK_STREET_02"
@@ -1436,6 +1930,42 @@
           "BattleTabID" : 22103,
           "LoadingTitle" : "SI_EVENT_EPISODE_7_CHALLENGE",
           "LoadingDesc" : "SI_LOADING_DESC_SS_EVENT_EP7_02"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 22401002,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_108021",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP8_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 22401004,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_108041",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP8_02"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 22401006,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_UNIT_09",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP8_03"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 22401007,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_108071",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP8_04"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 22401008,
+          "LoadingTitle" : "SI_CUTSCENE_TITLE_108081",
+          "LoadingDesc" : "SI_LOADING_DESC_MAIN_EP8_05"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 22402,
+          "LoadingTitle" : "SI_EVENT_EPISODE_8_RAID",
+          "LoadingDesc" : "SI_LOADING_DESC_SS_EVENT_EP8_01"
         },
         {
           "ContentsTag" : "MAIN_OPEN",

@@ -1,0 +1,38 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [ 
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_SPOTTER_RING_BLACK_OPERATION_07",// 감시자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_SUN" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_PILGRIM_ALIEN_BLACK_BOSS_HARD_10",// 공허 순례자
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 4000,
+              "NST_NV_RATE_HP": 5000,
+              "NST_TURN_SPEED" : 30
+            },
+            "ChangeAdjustType": "NUAT_SUN" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_SPOTTER_RING_BLACK_OPERATION_07",// 감시자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_SUN" //메인 속성 타입
+          }
+        ]
+      }
+    ]
+  }
+}

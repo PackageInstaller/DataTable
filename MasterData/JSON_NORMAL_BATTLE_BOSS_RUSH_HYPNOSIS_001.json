@@ -1,0 +1,40 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A", 
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_CASINO2_SHOTGUN_RED_BOSS_RUSH_01",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_HP": 100000,
+              "NST_NV_RATE_DEF": -4000,  // 티리아 궁극기 디버프를 보스에게 3회 적용시키기 위한 방어력 수치 조정
+              "NST_TURN_SPEED" : -1000
+            }          
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_MAGICIAN_HYPNOSIS_WHITE_BOSS_RUSH_01",
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_CASINO2_SHOTGUN_RED_BOSS_RUSH_01",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_HP": 100000,
+              "NST_NV_RATE_DEF": -4000,  // 티리아 궁극기 디버프를 보스에게 3회 적용시키기 위한 방어력 수치 조정
+              "NST_TURN_SPEED" : -1000
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

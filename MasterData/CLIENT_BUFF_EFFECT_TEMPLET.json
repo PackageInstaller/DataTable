@@ -107,6 +107,13 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "BuffEffectStrID" : "BE_PERSES_SWORD_2",
+          "BuffVfxHeight" : "BVH_ZERO",
+          "BuffStartPrefab" : "VFX_BUFF_UNIT_MON_PERSES_VIOLET_SPECIAL_START.prefab",
+          "BuffBasePrefab" : "VFX_BUFF_UNIT_MON_PERSES_VIOLET_SPECIAL_LOOP.prefab"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "BuffEffectStrID" : "BE_COHESION_FLOWER_1",
           "BuffVfxHeight" : "BVH_BODY",
           "BuffBasePrefab" : "VFX_BUFF_UNIT_MON_COHESION_FLOWER_BLACK.prefab",
@@ -187,6 +194,33 @@
           "BuffEffectStrID" : "BE_INCOGNITA_LANDGRAVE_DOOM",
           "BuffVfxHeight" : "BVH_BODY",
           "BuffHitPrefab" : "VFX_BUFF_INCOGNITA_LANDGRAVE_DOOM_HIT.prefab",
+          "BuffHitTiming" : "BHT_DAMAGE"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BuffEffectStrID" : "BE_CORRUPTED_TREE_1",
+          "BuffVfxHeight" : "BVH_ZERO",
+          "BuffBasePrefab" : "VFX_BUFF_UNIT_MON_CORRUPTED_TREE_PURPLE.prefab",
+          "BuffHitPrefab" : "VFX_BUFF_UNIT_MON_CORRUPTED_TREE_PURPLE_HIT.prefab",
+          "BuffHitTiming" : "BHT_DAMAGE"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BuffEffectStrID" : "BE_CORRUPTED_TREE_2",
+          "BuffVfxHeight" : "BVH_ZERO",
+          "BuffBasePrefab" : "VFX_BUFF_UNIT_MON_CORRUPTED_TREE_PURPLE_SPECIAL.prefab"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BuffEffectStrID" : "BE_RECON_AMULET_BUFF_1",
+          "BuffVfxHeight" : "BVH_ZERO",
+          "BuffBasePrefab" : "VFX_BUFF_RECON_AMULET_HYP.prefab"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BuffEffectStrID" : "BE_EMERGENCY_DUMMY_1",
+          "BuffVfxHeight" : "BVH_BODY",
+          "BuffHitPrefab" : "VFX_HIT_UNIT_S_DARK_UNKNOWN_CHAIN_HIT.prefab",
           "BuffHitTiming" : "BHT_DAMAGE"
         }
     ]

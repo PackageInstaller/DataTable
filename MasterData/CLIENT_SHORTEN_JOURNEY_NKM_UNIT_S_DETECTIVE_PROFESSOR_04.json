@@ -1,0 +1,35 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_04",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_FOREST_ROAD.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SURPRISE",
+      "EmotionEffect": "THINK2"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "두 번째 사건이 일어나고, 교수는 <color=#F7BE45>광차 문제</color>에 대해 이야기했다.",
+      "UnitTalk_ENG": "A second incident occurred, and the Professor told me about the <color=#F7BE45>trolley problem</color>.",
+      "UnitTalk_JPN": "2件目の事件が起き、教授は<color=#F7BE45>「トロッコ問題」</color>について語った。",
+      "UnitTalk_CHN": "第二起案件发生后，教授谈到了<color=#F7BE45>电车难题</color>。",
+      "UnitTalk_TWN": "第二起案件發生後，教授談到了<color=#F7BE45>電車難題</color>。",
+      "UnitTalk_FRA": "Après le deuxième incident, le professeur a parlé du <color=#F7BE45>dilemme du tramway</color>.",
+      "UnitTalk_DEU": "Nach dem zweiten Vorfall sprach die Professorin über das <color=#F7BE45>Trolley-Problem</color>.",
+      "UnitTalk_ESP": "Ocurrió el segundo incidente y el profesor habló sobre <color=#F7BE45>el problema del tranvía</color>.",
+      "UnitTalk_PRT": "O segundo incidente ocorreu e o professor falou sobre o <color=#F7BE45>problema do vagão</color>.",
+      "UnitTalk_THA": "เหตุการณ์ที่สองเกิดขึ้น และศาสตราจารย์พูดถึง <color=#F7BE45>ปัญหาเรื่องรถราง</color>",
+      "UnitTalk_IND": "Kejadian kedua terjadi, dan sang profesor membahas <color=#F7BE45>masalah gerobak tambang</color>.",
+      "UnitTalk_VIE": "Sự kiện thứ hai xảy ra, giáo sư nói về <color=#F7BE45>vấn đề xe goòng</color>.",
+      "TalkTime": 0.03
+    }
+  ]
+}

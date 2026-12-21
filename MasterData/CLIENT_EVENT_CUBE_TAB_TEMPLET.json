@@ -1,0 +1,91 @@
+﻿{
+    "$schema" :"../../../../../DataSchema/Exported.jsonc",
+    "$comment": "name: EVENT_CUBE_TAB_TEMPLET",
+    "_Version": 0,
+    "Data": [
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_SUMMER_01_OVERLOAD_01",
+          "EventCubeGroupId" : 21603,
+          "OrderList" : 1,
+          "BattleContentsThumbnail" : "HUB_EC_SUMMER.png",
+          "EventBgm" : "MUSIC_SUMMER_01.mp3",
+          "MissionTabGroupId" : 2015,
+          "LevelGroupId" : 1,
+          "TotalPointRewardGroupId" : 100,
+          "PointRewardGroupId" : 200,
+          "MainBossPrefab" : "NKM_UNIT_MON_SHARK_CHAIN_BLUE.prefab",
+          "EventBanner" : "EC_SUMMER_BANNER_BG.png",
+          "RerollSkillGroup" : 
+          [
+            {
+              "RerollSkillGroupId" : 999991
+            },
+
+            {
+              "RerollSkillGroupId" : 999992
+            },
+
+            {
+              "RerollSkillGroupId" : 999993
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_EVENT_CUBE_SEASON_01",
+          "EventCubeGroupId" : 8002,
+          "OrderList" : 2,
+          "BattleContentsThumbnail" : "HUB_CM_EVENT_OVERLOAD.png",
+          "EventBgm" : "MUSIC_CUBE_PALACE_LOBBY.mp3",
+          "MissionTabGroupId" : 2016,
+          "LevelGroupId" : 2,
+          "TotalPointRewardGroupId" : 100,
+          "PointRewardGroupId" : 200,
+          "MainBossPrefab" : "UI_EVENT_CUBE_UNIT_MON_DOOMSDAY_BEAST_BLACK.prefab",
+          "EventBanner" : "UI_CUBE_OVERLOAD_BN_DOOMSDAY_BEAST_BLACK.png",
+          "RerollSkillGroup" : 
+          [
+            {
+              "RerollSkillGroupId" : 991
+            },
+
+            {
+              "RerollSkillGroupId" : 992
+            },
+
+            {
+              "RerollSkillGroupId" : 993
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_EVENT_CUBE_SEASON_02",
+          "EventCubeGroupId" : 8003,
+          "OrderList" : 3,
+          "BattleContentsThumbnail" : "HUB_CM_EVENT_OVERLOAD.png",
+          "EventBgm" : "MUSIC_CUBE_PALACE_LOBBY.mp3",
+          "MissionTabGroupId" : 2017,
+          "LevelGroupId" : 3,
+          "TotalPointRewardGroupId" : 101,
+          "PointRewardGroupId" : 201,
+          "MainBossPrefab" : "UI_EVENT_CUBE_UNIT_MON_DARK_UNKNOWN.prefab",
+          "EventBanner" : "UI_CUBE_OVERLOAD_BN_DARK_UNKNOWN.png",
+          "RerollSkillGroup" : 
+          [
+            {
+              "RerollSkillGroupId" : 994
+            },
+
+            {
+              "RerollSkillGroupId" : 995
+            },
+
+            {
+              "RerollSkillGroupId" : 996
+            }
+          ]
+        }
+    ]
+}

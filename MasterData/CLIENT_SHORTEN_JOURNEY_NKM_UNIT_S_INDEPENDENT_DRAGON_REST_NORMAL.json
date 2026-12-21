@@ -11,7 +11,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_REST",
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE",
       "EmotionEffect": "FUN"
     },
@@ -31,7 +31,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ดูเหมือนจะนอนหลับเต็มอิ่มแล้ว",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> tampaknya sudah tidur nyenyak.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> có vẻ đã nghỉ ngơi thật ngon.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> ने गहरी नींद ली है, ऐसा लगता है।",
       "TalkTime": 0.03
     }
   ]

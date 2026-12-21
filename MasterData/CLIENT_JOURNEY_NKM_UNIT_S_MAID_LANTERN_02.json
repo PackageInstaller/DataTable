@@ -179,7 +179,7 @@
       "UnitTalk_TWN": "…可是，也有些人。",
       "UnitTalk_FRA": "...Mais, il y en a aussi d'autres.",
       "UnitTalk_DEU": "...aber manche andere wiederum.",
-      "UnitTalk_ESP": "...pero, hay otros que.",
+      "UnitTalk_ESP": "...Pero otros.",
       "UnitTalk_PRT": "...mas, há ainda outros.",
       "UnitTalk_THA": "...แต่ยังมีบางคน",
       "UnitTalk_IND": "...tapi, ada juga yang lain.",
@@ -325,7 +325,7 @@
       "UnitTalk_ESP": "<color=#F7BE45>Esta persona</color> es... ¿el Salvador que continuará el viaje junto al Comandante?",
       "UnitTalk_PRT": "É <color=#F7BE45>esta pessoa</color>... o Salvador que seguirá na jornada com o Líder?",
       "UnitTalk_THA": "<color=#F7BE45>ท่านผู้นี้</color>... คือท่านผู้กอบกู้ที่จะร่วมเดินทางไปกับท่านหัวหน้าหรือคะ?",
-      "UnitTalk_IND": "<color=#F7BE45>Orang ini</color>... Apakah Anda adalah Penyelamat yang akan melanjutkan perjalanan bersama Komandan?",
+      "UnitTalk_IND": "<color=#F7BE45>Orang ini</color>... adalah Sang Penyelamat yang akan melanjutkan [Journey] bersama Kapten?",
       "UnitTalk_VIE": "<color=#F7BE45>Người này</color>... có phải là người được chọn cùng Đại úy tiến hành hành trình không?",
       "TalkTime": 0.03
     },
@@ -385,7 +385,7 @@
       "UnitTalk_DEU": "Warum muss es ausgerechnet <color=#F7BE45>Onni</color> treffen.",
       "UnitTalk_ESP": "¿Por qué tiene que ser <color=#F7BE45>la hermana mayor</color>?",
       "UnitTalk_PRT": "Por que precisa ser <color=#F7BE45>irmã</color>?",
-      "UnitTalk_THA": "ทำไมต้อง <color=#F7BE45>พี่</color> ล่ะ",
+      "UnitTalk_THA": "ทำไมต้องเป็น<color=#F7BE45>พี่สาว</color>ด้วยล่ะ",
       "UnitTalk_IND": "Kenapa harus <color=#F7BE45>kakak</color> sih.",
       "UnitTalk_VIE": "Tại sao lại là <color=#F7BE45>chị</color> cơ chứ.",
       "TalkTime": 0.03
@@ -428,7 +428,7 @@
       "UnitTalk_FRA": "Depuis quand Candle Square est-il devenu un endroit où on peut partir quand on veut et revenir quand on veut?",
       "UnitTalk_DEU": "Seit wann ist die Candle Square ein Ort, wo man gehen kann, wenn man will, und zurückkommen kann, wenn man will?",
       "UnitTalk_ESP": "¿Desde cuándo Candle Square se convirtió en un lugar donde puedes irte si quieres y volver si quieres?",
-      "UnitTalk_PRT": "Desde quando a Praça Candle é um lugar onde você pode ir embora se quiser e voltar se quiser?",
+      "UnitTalk_PRT": "Desde quando a Candle Square se tornou um lugar para ir e vir como bem entendesse?",
       "UnitTalk_THA": "ตั้งแต่เมื่อไหร่ที่สี่เหลี่ยมแคนเดิลกลายเป็นสถานที่ที่คนสามารถจากไปเมื่อต้องการและกลับมาเมื่อต้องการได้?",
       "UnitTalk_IND": "Sejak kapan Candel Square menjadi tempat di mana orang bisa pergi jika ingin pergi dan kembali jika ingin kembali?",
       "UnitTalk_VIE": "Từ khi nào Candle Square trở thành nơi mà nếu muốn rời đi thì rời, muốn quay lại thì quay lại?",
@@ -549,7 +549,7 @@
       "UnitTalk_JPN": "ベルも分かっているでしょ！今そんなこと言ったって、何も変わらないということくらいは。",
       "UnitTalk_CHN": "贝尔你也知道吧！现在生气也改变不了任何事。",
       "UnitTalk_TWN": "貝爾你也知道吧！現在生氣也改變不了任何事。",
-      "UnitTalk_FRA": "Tu le sais bien ! Même si je me mets en colère maintenant, ça ne changera rien.",
+      "UnitTalk_FRA": "Vous le savez très bien vous aussi, Bell ! Se fâcher maintenant ne changera rien.",
       "UnitTalk_DEU": "Du weißt es doch! Jetzt zu wüten bringt nichts – es ändert sich sowieso nichts.",
       "UnitTalk_ESP": "¡Ya lo sabes! Aunque te enfades ahora, nada va a cambiar.",
       "UnitTalk_PRT": "Você sabe bem! Ficar furioso agora não vai mudar nada.",
@@ -605,7 +605,7 @@
       "UnitTalk_PRT": "O Comandante sabia sobre isso?",
       "UnitTalk_THA": "คุณผู้บัญชาการรู้เรื่องนี้หรือเปล่า?",
       "UnitTalk_IND": "Apakah Komandan sudah mengetahui tentang hal ini?",
-      "UnitTalk_VIE": "Đội trưởng, tôi biết ông chủ phòng ban rồi?",
+      "UnitTalk_VIE": "Đội trưởng, ngài có biết không?",
       "TalkTime": 0.03
     },
     {
@@ -625,7 +625,7 @@
       "UnitTalk_PRT": "Canelia é a filha primogênita da Casa de Lis e irmã mais velha de Bel.",
       "UnitTalk_THA": "คาเนเลีย ท่านคือลูกสาวคนโตของตระกูลลิส และเป็นพี่สาวของเบล",
       "UnitTalk_IND": "Kamillia adalah putri tertua dari Keluarga Lis, kakak kandung Bel.",
-      "UnitTalk_VIE": "Cô Casnerica là con gái cả của gia tộc Riss, và là chị gái ruột của Bell.",
+      "UnitTalk_VIE": "Cô Casnelea là con gái cả của gia tộc Riss, đồng thời cũng là em gái ruột của Bell.",
       "TalkTime": 0.03
     },
     {
@@ -640,11 +640,11 @@
       "UnitTalk_TWN": "同時…也是燭光廣場的<color=#F7BE45>前任女僕長</color>。",
       "UnitTalk_FRA": "... Et que vous étiez l'<color=#F7BE45>ancienne gouvernante en chef</color> de Candle Square.",
       "UnitTalk_DEU": "...und sie war die <color=#F7BE45>ehemalige Obermaid des Candle Square</color>.",
-      "UnitTalk_ESP": "...y, la <color=#F7BE45>antigua maestra de doncellas de Candle Square</color>.",
+      "UnitTalk_ESP": "...y que fue la <color=#F7BE45>anterior jefa de sirvientas</color> del Cuadrado de Velas.",
       "UnitTalk_PRT": "...E que ela era a <color=#F7BE45>antiga chefe das criadas</color> de Candle Square.",
       "UnitTalk_THA": "...และ <color=#F7BE45>อดีตหัวหน้าแม่บ้านของ Candle Square</color> นั่นเอง",
       "UnitTalk_IND": "...dan, <color=#F7BE45>mantan Kepala Pelayan Candle Square</color> katanya.",
-      "UnitTalk_VIE": "...và, bạn là <color=#F7BE45>người quản gia trước đây</color> của Candle Square.",
+      "UnitTalk_VIE": "và, bạn là <color=#F7BE45>trưởng phòng hầu gái trước đây</color> của Candle Square.",
       "TalkTime": 0.03
     },
     {
@@ -779,9 +779,9 @@
       "UnitTalk_TWN": "燭光廣場的<color=#F7BE45>前任女僕長</color>。",
       "UnitTalk_FRA": "L'<color=#F7BE45>ancienne Gouvernante en Chef</color> de la Place Chandelle.",
       "UnitTalk_DEU": "Die <color=#F7BE45>ehemalige Obermaid des Candle Square</color>.",
-      "UnitTalk_ESP": "La <color=#F7BE45>antigua Doncella Jefe</color> de Candel Square.",
+      "UnitTalk_ESP": "La <color=#F7BE45>ex Jefa de Doncella</color> de Candle Square.",
       "UnitTalk_PRT": "<color=#F7BE45>Antiga chefe de camareiras</color> da Praça Candela.",
-      "UnitTalk_THA": "<color=#F7BE45>แม่บ้านอาวุโสอดีตของจัตุรัสแคนเดิล</color>",
+      "UnitTalk_THA": "<color=#F7BE45>หัวหน้าเมด</color>คนก่อนของแคนเดิลสแควร์",
       "UnitTalk_IND": "<color=#F7BE45>Mantan Kepala Maid dari Candle Square</color>.",
       "UnitTalk_VIE": "Người quản lý hầu gái trước đây của <color=#F7BE45>Candle Square</color>.",
       "TalkTime": 0.03
@@ -933,7 +933,7 @@
       "UnitTalk_DEU": "Nicht die älteste Tochter des Hauses Lys und nicht die <color=#F7BE45>ehemalige Oberkammerzofe</color>?",
       "UnitTalk_ESP": "¿Ni siquiera la primogénita de la casa de Lis, ni la <color=#F7BE45>antigua jefa de doncellas</color>?",
       "UnitTalk_PRT": "Nem a filha da Casa Lys, nem a <color=#F7BE45>antiga Chefe de Criadas</color>?",
-      "UnitTalk_THA": "แม้แต่ลูกสาวของบ้านลิสส์ <color=#F7BE45>หัวหน้าแม่บ้าน</color> ก็ไม่ใช่…",
+      "UnitTalk_THA": "ไม่ใช่ทั้งลูกสาวคนโตของตระกูลรีส แล้วก็ไม่ใช่<color=#F7BE45>อดีตหัวหน้าเมด</color>งั้นเหรอ?",
       "UnitTalk_IND": "Bahkan putri tertua keluarga Lis, <color=#F7BE45>mantan kepala pelayan</color>, bukan?",
       "UnitTalk_VIE": "Thậm chí con gái cả của gia tộc Lis cũng không phải, <color=#F7BE45>cựu nữ quản gia trưởng</color> sao?",
       "TalkTime": 0.03
@@ -953,9 +953,9 @@
       "UnitTalk_DEU": "Willst du deine Schwester wirklich nur als <color=#F7BE45>Reisebegleiterin</color> behandeln?",
       "UnitTalk_ESP": "¿De verdad solo esperas que trate a mi hermana como <color=#F7BE45>una mera participante del viaje</color>?",
       "UnitTalk_PRT": "Você realmente quer que eu trate a irmã apenas como uma <color=#F7BE45>Participante da Jornada</color>?",
-      "UnitTalk_THA": "คุณจริงจังแล้วหรือ ขอให้ <color=#F7BE45>ผู้เข้าร่วมการแข่งขัน</color> เพียงคนเดียวเท่านั้นหรือ?",
-      "UnitTalk_IND": "Apakah Anda benar-benar ingin memperlakukan kakak hanya sebagai <color=#F7BE45>peserta perjalanan</color>?",
-      "UnitTalk_VIE": "Chị thực sự muốn tôi chỉ đối xử với <color=#F7BE45>những người tham gia hành trình</color> như vậy thôi sao?",
+      "UnitTalk_THA": "พี่จะปฏิบัติต่อพี่สาวเหมือนเป็นแค่ <color=#F7BE45>ผู้เข้าร่วมการแข่งขัน</color> จริงๆ อย่างนั้นเหรอ?",
+      "UnitTalk_IND": "Kakak benar-benar menganggapku hanya sebagai <color=#F7BE45>peserta perjalanan</color> saja?",
+      "UnitTalk_VIE": "Ý ngài là bảo tôi thực sự phải đối xử với chị gái chỉ như một <color=#F7BE45>người tham gia Hành trình</color> thôi sao?",
       "TalkTime": 0.03
     },
     {
@@ -1096,9 +1096,9 @@
       "UnitTalk_TWN": "因此燭光廣場也會將卡奈莉亞視為<color=#F7BE45>旅程參加者</color>，而非<color=#F7BE45>前任女僕長</color>來對待。",
       "UnitTalk_FRA": "Par conséquent, Candle Square traitera également Canélia comme une <color=#F7BE45>participante au voyage</color> et non comme une <color=#F7BE45>ancienne gouvernante en chef</color>.",
       "UnitTalk_DEU": "Daher werden wir Kanelia auch nicht als <color=#F7BE45>ehemalige Kammerzofe</color>, sondern als <color=#F7BE45>Reisegefährtin</color> behandeln.",
-      "UnitTalk_ESP": "Por lo tanto, Candle Square tratará a la Sra. Canelia como <color=#F7BE45>participante del viaje</color>, no como <color=#F7BE45>antigua doncella jefe</color>.",
+      "UnitTalk_ESP": "Por lo tanto, Candle Square también tratará a la señorita Canelia como una <color=#F7BE45>participante del viaje</color>, no como la <color=#F7BE45>ex jefa de sirvientas</color>.",
       "UnitTalk_PRT": "Portanto, Candle Square também tratará a Sra. Canélia como <color=#F7BE45>participante da jornada</color> e não como <color=#F7BE45>chefe anterior das criadas</color>.",
-      "UnitTalk_THA": "ดังนั้น แคนเดิล สแควร์จึงจะปฏิบัติต่อคาเนเลีย ท่านในฐานะ <color=#F7BE45>ผู้เข้าร่วมการเดินทาง</color> แทนที่จะเป็น <color=#F7BE45>หัวหน้าเมดชำนาญการ</color>",
+      "UnitTalk_THA": "ดังนั้น ทางแคนเดิลสแควร์เองก็จะปฏิบัติต่อคุณคาเนเลีย ไม่ใช่ในฐานะ<color=#F7BE45>อดีตหัวหน้าเมด</color> แต่เป็น<color=#F7BE45>ผู้ร่วมเดินทาง</color>ค่ะ",
       "UnitTalk_IND": "Oleh karena itu, Candle Square juga akan memperlakukan Kanelia sebagai <color=#F7BE45>peserta perjalanan</color> bukan <color=#F7BE45>kepala pelayan sebelumnya</color>.",
       "UnitTalk_VIE": "Vì vậy, Candle Square cũng sẽ coi Canelia là một <color=#F7BE45>người tham gia hành trình</color>, chứ không phải <color=#F7BE45>nữ quản gia trước đây</color>.",
       "TalkTime": 0.03
@@ -1140,7 +1140,7 @@
       "UnitTalk_PRT": "...também, é uma cortesia que se deve ao <color=#F7BE45>antigo chefe de camareiras</color>.",
       "UnitTalk_THA": "...นอกจากนี้ยังเป็นความเคารพที่ควรแสดงต่อ <color=#F7BE45>แม่บ้านคนก่อนหน้า</color>ด้วย",
       "UnitTalk_IND": "...juga, <color=#F7BE45>kepada Kepala Pelayan sebelumnya</color> adalah bentuk penghormatan yang harus diberikan.",
-      "UnitTalk_VIE": "...Ngoài ra, đó cũng là sự tôn trọng mà tôi phải dành cho <color=#F7BE45>Nữ quản gia trưởng trước đây</color>.",
+      "UnitTalk_VIE": "...Và cả, <color=#F7BE45>Nữ quản gia trưởng</color> cũng cần phải được kính trọng nữa.",
       "TalkTime": 0.03
     },
     {
@@ -1219,7 +1219,7 @@
       "UnitTalk_PRT": "Apenas Castelã conseguia abrir a boca dentro daquele silêncio.",
       "UnitTalk_THA": "เฉพาะแคสเนเรียเท่านั้น ที่สามารถเปิดปากได้ในความเงียบนั้น",
       "UnitTalk_IND": "Hanya Canelia yang bisa membuka mulut di tengah keheningan itu.",
-      "UnitTalk_VIE": "Chỉ có Casnelea, tôi mới có thể nói chuyện trong sự yên tĩnh đó.",
+      "UnitTalk_VIE": "Chỉ có Casnelea mới có thể mở miệng trong sự im lặng đó.",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1432,7 +1432,7 @@
       "UnitTalk_JPN": "ベルとクレアがそうだったように。",
       "UnitTalk_CHN": "就像贝尔和克莱儿说的那样。",
       "UnitTalk_TWN": "就像貝爾和克萊兒說的那樣。",
-      "UnitTalk_FRA": "Bell et Clear sont comme ça.",
+      "UnitTalk_FRA": "Comme Bell et Claire.",
       "UnitTalk_DEU": "Wie bei Bell und Claire.",
       "UnitTalk_ESP": "Como Bell y Claire, como lo hicieron.",
       "UnitTalk_PRT": "Bell e Clair são assim.",
@@ -1648,7 +1648,7 @@
       "UnitTalk_TWN": "團長應該也還有很多事要處理…今天我就先回去了。",
       "UnitTalk_FRA": "Commandant, vous aussi vous devez être débordé... Aujourd'hui, je vais donc prendre congé.",
       "UnitTalk_DEU": "Der Kommandant wird wohl auch viel zu tun haben... Ich werde mich dann heute verabschieden.",
-      "UnitTalk_ESP": "Comandante, también debe estar confundido... Hoy me retiraré.",
+      "UnitTalk_ESP": "Su Comandante también debe estar ocupado... Me retiro por hoy.",
       "UnitTalk_PRT": "Como o Comandante também deve estar ocupado... Hoje vou me retirar por aqui.",
       "UnitTalk_THA": "ท่านผู้บัญชาการก็คงจะวุ่นวายอยู่... วันนี้ฉันจะขอตัวกลับไปก่อนนะครับ",
       "UnitTalk_IND": "Tuan Kepala juga pasti sedang sibuk... Jadi hari ini saya akan pulang lebih dulu.",
@@ -1735,7 +1735,7 @@
           "JumpAnchorStringId_FRA": "Je vais certainement accomplir ce voyage avec Canelia.",
           "JumpAnchorStringId_DEU": "Ich werde die Reise mit Kasnellia auf jeden Fall abschließen.",
           "JumpAnchorStringId_ESP": "Definitivamente completaré el viaje con Canelia.",
-          "JumpAnchorStringId_PRT": "Eu vou completar a jornada com a Cassandra.",
+          "JumpAnchorStringId_PRT": "Eu vou completar a jornada com a Canellia.",
           "JumpAnchorStringId_THA": "ฉันจะต้องสำเร็จภารกิจนี้ให้สำเร็จกับคาเนเลีย",
           "JumpAnchorStringId_IND": "Saya pasti akan menyelesaikan perjalanan ini bersama Kanelia.",
           "JumpAnchorStringId_VIE": "Tôi chắc chắn sẽ hoàn thành cuộc hành trình cùng Canelia."

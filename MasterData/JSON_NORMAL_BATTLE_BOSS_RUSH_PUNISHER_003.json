@@ -1,0 +1,42 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A", 
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_PROPHET_JELLY_BLACK_BOSS_RUSH_03",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_SUN",
+            // "AddStatData": {
+            //   "NST_RATE_EFFECT_HIT": -3000
+            // }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_PUNISHER_ARMOR_BLACK_BOSS_RUSH_03",
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_SUN",
+            "AddStatData": {
+              "NST_HP": -25200,
+            },
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_PROPHET_JELLY_BLACK_BOSS_RUSH_03",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_SUN",
+            // "AddStatData": {
+            //   "NST_RATE_EFFECT_HIT": -3000
+            // }
+          }
+        ]
+      }
+    ]
+  }
+}

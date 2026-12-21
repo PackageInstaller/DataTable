@@ -58,7 +58,7 @@
           "EventCubeLevel" : 7,
           "ReqExp" : 280,
           "SaveCubeSkillCount" : 9,
-          "GetSkillPoint" : 20
+          "GetSkillPoint" : 10
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -66,7 +66,7 @@
           "EventCubeLevel" : 8,
           "ReqExp" : 320,
           "SaveCubeSkillCount" : 10,
-          "GetSkillPoint" : 20
+          "GetSkillPoint" : 10
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -74,7 +74,7 @@
           "EventCubeLevel" : 9,
           "ReqExp" : 360,
           "SaveCubeSkillCount" : 11,
-          "GetSkillPoint" : 20
+          "GetSkillPoint" : 10
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -82,88 +82,409 @@
           "EventCubeLevel" : 10,
           "ReqExp" : 400,
           "SaveCubeSkillCount" : 12,
-          "GetSkillPoint" : 20
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 1,
+          "EventCubeLevel" : 11,
+          "ReqExp" : 440,
+          "SaveCubeSkillCount" : 13,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 1,
+          "EventCubeLevel" : 12,
+          "ReqExp" : 480,
+          "SaveCubeSkillCount" : 14,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 1,
+          "EventCubeLevel" : 13,
+          "ReqExp" : 520,
+          "SaveCubeSkillCount" : 15,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 1,
+          "EventCubeLevel" : 14,
+          "ReqExp" : 560,
+          "SaveCubeSkillCount" : 16,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 1,
+          "EventCubeLevel" : 15,
+          "ReqExp" : 600,
+          "SaveCubeSkillCount" : 17,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 1,
+          "EventCubeLevel" : 16,
+          "ReqExp" : 640,
+          "SaveCubeSkillCount" : 18,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 1,
+          "EventCubeLevel" : 17,
+          "ReqExp" : 680,
+          "SaveCubeSkillCount" : 19,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 1,
+          "EventCubeLevel" : 18,
+          "ReqExp" : 720,
+          "SaveCubeSkillCount" : 20,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 1,
+          "EventCubeLevel" : 19,
+          "ReqExp" : 760,
+          "SaveCubeSkillCount" : 21,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 1,
+          "EventCubeLevel" : 20,
+          "ReqExp" : 800,
+          "SaveCubeSkillCount" : 22,
+          "GetSkillPoint" : 10
         },
         {
           "ContentsTag" : "MAIN_OPEN",
           "GroupId" : 2,
           "EventCubeLevel" : 1,
-          "ReqExp" : 5,
-          "SaveCubeSkillCount" : 3,
-          "GetSkillPoint" : 5,
+          "ReqExp" : 150,
+          "SaveCubeSkillCount" : 2,
+          "GetSkillPoint" : 110,
           "GroupName" : "SI_OVERLOAD_CUBE_LEVEL_NAME"
         },
         {
           "ContentsTag" : "MAIN_OPEN",
           "GroupId" : 2,
           "EventCubeLevel" : 2,
-          "ReqExp" : 10,
-          "SaveCubeSkillCount" : 4,
-          "GetSkillPoint" : 5
+          "ReqExp" : 150,
+          "SaveCubeSkillCount" : 3,
+          "GetSkillPoint" : 10
         },
         {
           "ContentsTag" : "MAIN_OPEN",
           "GroupId" : 2,
           "EventCubeLevel" : 3,
-          "ReqExp" : 10,
-          "SaveCubeSkillCount" : 5,
-          "GetSkillPoint" : 5
+          "ReqExp" : 150,
+          "SaveCubeSkillCount" : 3,
+          "GetSkillPoint" : 10
         },
         {
           "ContentsTag" : "MAIN_OPEN",
           "GroupId" : 2,
           "EventCubeLevel" : 4,
-          "ReqExp" : 15,
-          "SaveCubeSkillCount" : 6,
-          "GetSkillPoint" : 5
+          "ReqExp" : 200,
+          "SaveCubeSkillCount" : 4,
+          "GetSkillPoint" : 10
         },
         {
           "ContentsTag" : "MAIN_OPEN",
           "GroupId" : 2,
           "EventCubeLevel" : 5,
-          "ReqExp" : 15,
-          "SaveCubeSkillCount" : 7,
-          "GetSkillPoint" : 5
+          "ReqExp" : 200,
+          "SaveCubeSkillCount" : 4,
+          "GetSkillPoint" : 10
         },
         {
           "ContentsTag" : "MAIN_OPEN",
           "GroupId" : 2,
           "EventCubeLevel" : 6,
-          "ReqExp" : 20,
-          "SaveCubeSkillCount" : 8,
-          "GetSkillPoint" : 5
+          "ReqExp" : 200,
+          "SaveCubeSkillCount" : 5,
+          "GetSkillPoint" : 10
         },
         {
           "ContentsTag" : "MAIN_OPEN",
           "GroupId" : 2,
           "EventCubeLevel" : 7,
-          "ReqExp" : 20,
-          "SaveCubeSkillCount" : 9,
-          "GetSkillPoint" : 5
+          "ReqExp" : 250,
+          "SaveCubeSkillCount" : 5,
+          "GetSkillPoint" : 10
         },
         {
           "ContentsTag" : "MAIN_OPEN",
           "GroupId" : 2,
           "EventCubeLevel" : 8,
-          "ReqExp" : 25,
-          "SaveCubeSkillCount" : 10,
-          "GetSkillPoint" : 5
+          "ReqExp" : 250,
+          "SaveCubeSkillCount" : 6,
+          "GetSkillPoint" : 10
         },
         {
           "ContentsTag" : "MAIN_OPEN",
           "GroupId" : 2,
           "EventCubeLevel" : 9,
-          "ReqExp" : 25,
-          "SaveCubeSkillCount" : 11,
-          "GetSkillPoint" : 5
+          "ReqExp" : 250,
+          "SaveCubeSkillCount" : 6,
+          "GetSkillPoint" : 10
         },
         {
           "ContentsTag" : "MAIN_OPEN",
           "GroupId" : 2,
           "EventCubeLevel" : 10,
-          "ReqExp" : 40,
+          "ReqExp" : 300,
+          "SaveCubeSkillCount" : 7,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 2,
+          "EventCubeLevel" : 11,
+          "ReqExp" : 300,
+          "SaveCubeSkillCount" : 7,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 2,
+          "EventCubeLevel" : 12,
+          "ReqExp" : 300,
+          "SaveCubeSkillCount" : 8,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 2,
+          "EventCubeLevel" : 13,
+          "ReqExp" : 350,
+          "SaveCubeSkillCount" : 8,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 2,
+          "EventCubeLevel" : 14,
+          "ReqExp" : 350,
+          "SaveCubeSkillCount" : 9,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 2,
+          "EventCubeLevel" : 15,
+          "ReqExp" : 350,
+          "SaveCubeSkillCount" : 9,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 2,
+          "EventCubeLevel" : 16,
+          "ReqExp" : 400,
+          "SaveCubeSkillCount" : 10,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 2,
+          "EventCubeLevel" : 17,
+          "ReqExp" : 400,
+          "SaveCubeSkillCount" : 10,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 2,
+          "EventCubeLevel" : 18,
+          "ReqExp" : 400,
+          "SaveCubeSkillCount" : 11,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 2,
+          "EventCubeLevel" : 19,
+          "ReqExp" : 500,
+          "SaveCubeSkillCount" : 11,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 2,
+          "EventCubeLevel" : 20,
+          "ReqExp" : 500,
           "SaveCubeSkillCount" : 12,
-          "GetSkillPoint" : 5
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 1,
+          "ReqExp" : 150,
+          "SaveCubeSkillCount" : 1,
+          "GetSkillPoint" : 110,
+          "GroupName" : "SI_OVERLOAD_CUBE_LEVEL_NAME"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 2,
+          "ReqExp" : 150,
+          "SaveCubeSkillCount" : 1,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 3,
+          "ReqExp" : 150,
+          "SaveCubeSkillCount" : 1,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 4,
+          "ReqExp" : 200,
+          "SaveCubeSkillCount" : 2,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 5,
+          "ReqExp" : 200,
+          "SaveCubeSkillCount" : 2,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 6,
+          "ReqExp" : 200,
+          "SaveCubeSkillCount" : 2,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 7,
+          "ReqExp" : 250,
+          "SaveCubeSkillCount" : 3,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 8,
+          "ReqExp" : 250,
+          "SaveCubeSkillCount" : 3,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 9,
+          "ReqExp" : 250,
+          "SaveCubeSkillCount" : 3,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 10,
+          "ReqExp" : 300,
+          "SaveCubeSkillCount" : 4,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 11,
+          "ReqExp" : 300,
+          "SaveCubeSkillCount" : 4,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 12,
+          "ReqExp" : 300,
+          "SaveCubeSkillCount" : 4,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 13,
+          "ReqExp" : 350,
+          "SaveCubeSkillCount" : 5,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 14,
+          "ReqExp" : 350,
+          "SaveCubeSkillCount" : 5,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 15,
+          "ReqExp" : 350,
+          "SaveCubeSkillCount" : 5,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 16,
+          "ReqExp" : 400,
+          "SaveCubeSkillCount" : 6,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 17,
+          "ReqExp" : 400,
+          "SaveCubeSkillCount" : 6,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 18,
+          "ReqExp" : 400,
+          "SaveCubeSkillCount" : 6,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 19,
+          "ReqExp" : 500,
+          "SaveCubeSkillCount" : 7,
+          "GetSkillPoint" : 10
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GroupId" : 3,
+          "EventCubeLevel" : 20,
+          "ReqExp" : 500,
+          "SaveCubeSkillCount" : 8,
+          "GetSkillPoint" : 10
         }
     ]
 }

@@ -12,7 +12,7 @@
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_CANDLE",
       "StartBgmFileName": "MUSIC_CUTSCENE_02.mp3",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "성공…! ",
       "UnitTalk_ENG": "I did it! ",
@@ -26,7 +26,6 @@
       "UnitTalk_THA": "สำเร็จ…! ค่ะ",
       "UnitTalk_IND": "Berhasil…!",
       "UnitTalk_VIE": "Thành công…!",
-      "UnitTalk_HIN": "सफल…!",
       "TalkTime": 0.03
     },
     {
@@ -35,7 +34,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REQUEST_VICTORY",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "뭐, 별거 아니었지만요.",
       "UnitTalk_ENG": "Well, not like it's a big deal anyway.",
       "UnitTalk_JPN": "まぁ、大したことありませんでしたけどね。",
@@ -48,7 +47,6 @@
       "UnitTalk_THA": "ก็ไม่ได้มีอะไรมากหรอกค่ะ",
       "UnitTalk_IND": "Yah, bukan masalah besar juga sih.",
       "UnitTalk_VIE": "Chà, dù sao thì cũng chẳng có gì to tát.",
-      "UnitTalk_HIN": "खैर, यह कोई बड़ी बात नहीं थी।",
       "TalkTime": 0.03
     },
     {
@@ -57,7 +55,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REQUEST_VICTORY",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "그런데, 생각보다 조금 오래 걸렸네요.",
       "UnitTalk_ENG": "But it took a bit longer than I expected.",
@@ -71,7 +69,6 @@
       "UnitTalk_THA": "แต่ว่าใช้เวลานานกว่าที่คิดไว้นิดหน่อยนะคะ",
       "UnitTalk_IND": "Tapi, ini sedikit lebih lama dari yang kukira.",
       "UnitTalk_VIE": "Nhưng mà, lại mất nhiều thời gian hơn tôi nghĩ một chút.",
-      "UnitTalk_HIN": "लेकिन, इसमें मेरी उम्मीद से थोड़ा ज़्यादा समय लग गया।",
       "TalkTime": 0.03
     },
     {
@@ -80,20 +77,19 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REQUEST_VICTORY",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
-      "UnitTalk_KOR": "중단에 단장님이 방해하지만 않았어도 더 금방 끝낼 수 있었는데 말이죠.",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitTalk_KOR": "중간에 단장님이 방해하지만 않았어도 더 금방 끝낼 수 있었는데 말이죠.",
       "UnitTalk_ENG": "If you hadn't gotten in my way, Captain, I could've finished it even faster.",
       "UnitTalk_JPN": "途中で団長さんが邪魔しなければ、もっと早く終わってたはずですよ？",
       "UnitTalk_CHN": "要不是团长中途干扰，应该能更快结束的说。",
       "UnitTalk_TWN": "要不是團長中途干擾，應該能更快結束的說。",
-      "UnitTalk_FRA": "Si tu ne m'avais pas interrompue, Capitaine, j'aurais pu finir plus vite.",
+      "UnitTalk_FRA": "Si le commandant n'était pas intervenu, j'aurais fini plus vite.",
       "UnitTalk_DEU": "Hätte der Kommandant mich nicht unterbrochen, wäre ich viel schneller fertig gewesen.",
       "UnitTalk_ESP": "Si el Capitán no me hubiera estorbado, habría terminado mucho más rápido, ¿verdad?",
-      "UnitTalk_PRT": "Se o Capitão não tivesse me atrapalhado, eu teria terminado ainda mais rápido.",
+      "UnitTalk_PRT": "Se o Comandante não tivesse atrapalhado, teria acabado mais rápido.",
       "UnitTalk_THA": "ถ้าหัวหน้าไม่มาขัดขวางกลางคัน ก็คงจะเสร็จเร็วกว่านี้แล้วแท้ ๆ เลยนะคะ",
       "UnitTalk_IND": "Kalau saja Kapten tidak mengganggu di tengah jalan, pasti sudah selesai lebih cepat.",
       "UnitTalk_VIE": "Nếu đội trưởng không cản đường thì tôi đã hoàn thành nhanh hơn rồi.",
-      "UnitTalk_HIN": "अगर कप्तान ने बीच में दखल न दिया होता, तो मैं इसे और भी जल्दी खत्म कर सकती थी।",
       "TalkTime": 0.03
     },
     {
@@ -117,8 +113,7 @@
           "JumpAnchorStringId_PRT": "É o que acontece quando você tenta pegar atalhos…",
           "JumpAnchorStringId_THA": "ฮึ่ม~ ก็เพราะพยายามจะใช้ทางลัดแบบนั้นไงคะ...",
           "JumpAnchorStringId_IND": "Itulah yang terjadi kalau mencoba jalan pintas…",
-          "JumpAnchorStringId_VIE": "Đó là cái giá phải trả khi cô dùng chiêu trò…",
-          "JumpAnchorStringId_HIN": "जब आप शॉर्टकट लेने की कोशिश करते हैं तो ऐसा ही होता है…"
+          "JumpAnchorStringId_VIE": "Đó là cái giá phải trả khi cô dùng chiêu trò…"
         }
       ]
     },
@@ -128,7 +123,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REQUEST_VICTORY",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "흐응~ 꼼수가 아니라 요령이라구요. ",
       "UnitTalk_ENG": "Hmm? Shortcuts? It's called smart. ",
@@ -142,7 +137,6 @@
       "UnitTalk_THA": "ฮึ่ม~ ไม่ใช่ทางลัดนะคะ แต่มันคือเคล็ดลับต่างหากค่ะ",
       "UnitTalk_IND": "Hmm~ Ini bukan jalan pintas, tapi strategi, tahu!",
       "UnitTalk_VIE": "Hừm~ Không phải chiêu trò mà là mẹo vặt đó.",
-      "UnitTalk_HIN": "हम्म~ शॉर्टकट नहीं, यह एक तरकीब है।",
       "TalkTime": 0.03
     },
     {
@@ -151,20 +145,19 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REQUEST_VICTORY",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "하여간 이런 부분에선 꽉 막혔다니까, 단장님도.",
       "UnitTalk_ENG": "Geez, you're so stubborn about these things, Captain.",
       "UnitTalk_JPN": "団長さんって、こういうことに関しては頭が固いですよね～。",
       "UnitTalk_CHN": "团长在这方面真的很死板呢。",
       "UnitTalk_TWN": "團長在這方面真的很死板呢。",
-      "UnitTalk_FRA": "Vraiment, tu es si bloquée sur ces points, Capitaine.",
+      "UnitTalk_FRA": "Bref, sur ce point, vous êtes bien bloqué, Monsieur le Directeur.",
       "UnitTalk_DEU": "Der Kommandant ist in solchen Dingen einfach so stur.",
       "UnitTalk_ESP": "Ah, Capitán, parece que estas cosas te tienen atrapado.",
-      "UnitTalk_PRT": "Poxa, você está tão insistente nisso, Capitão.",
+      "UnitTalk_PRT": "De qualquer forma, você é tão teimoso(a) quanto nesse aspecto, Capitão.",
       "UnitTalk_THA": "ยังไงซะ เรื่องแบบนี้หัวหน้าก็หัวแข็งจริง ๆ เลยนะคะ",
-      "UnitTalk_IND": "Pokoknya, soal begini kau terlalu keras kepala, Kapten.",
+      "UnitTalk_IND": "Pokoknya soal begini, Anda juga keras kepala, Kapten.",
       "UnitTalk_VIE": "Dù sao thì, Đội trưởng cũng cứng nhắc về mấy chuyện này quá đi mất.",
-      "UnitTalk_HIN": "उफ़, इन मामलों में आप बहुत अड़ियल हैं, कप्तान।",
       "TalkTime": 0.03
     }
   ]

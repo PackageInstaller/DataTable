@@ -10,8 +10,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "ILLUST_BG_CANDLE_MAIN.png",
-      "StartBgmFileName": "MUSIC_NOA.mp3",
-      "TalkTime": 0.03
+      "StartBgmFileName": "MUSIC_NOA.mp3"
     },
     {
       "Uid": 2,
@@ -32,7 +31,6 @@
       "UnitTalk_THA": "สวัสดีครับ ท่านผู้บัญชาการ",
       "UnitTalk_IND": "Halo, Kapten.",
       "UnitTalk_VIE": "Xin chào, Đoàn trưởng.",
-      "UnitTalk_HIN": "नमस्ते, <color=#F7BE45>कप्तान</color>!",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_NPC_NOA_LISA_001.wav"
     },
@@ -45,7 +43,7 @@
       "UnitStrId": "NKM_UNIT_S_NOA_LISA",
       "UnitTalk_KOR": " 본격적으로 <color=#F7BE45>[여정]</color>을 시작하시기 전에 <color=#F7BE45>[캔들 스퀘어]</color>에 대해 알려드리겠습니다.",
       "UnitTalk_ENG": " Before you begin your <color=#F7BE45>[Journey]</color>, let me tell you about <color=#F7BE45>[Candle Square]</color>.",
-      "UnitTalk_JPN": "本格的に<color=#F7BE45>「救援の旅」</color>を始める前に、\\n<color=#F7BE45>「キャンドル・スクエア」</color>についてご説明いたします。",
+      "UnitTalk_JPN": "本格的に<color=#F7BE45>「救援の旅」</color>を始める前に、\n<color=#F7BE45>「キャンドル・スクエア」</color>についてご説明いたします。",
       "UnitTalk_CHN": " 在正式开始<color=#F7BE45>「旅程」</color>之前，向你说明<color=#F7BE45>「烛光广场」</color>。",
       "UnitTalk_TWN": " 在正式開始<color=#F7BE45>「旅程」</color>之前，向你說明<color=#F7BE45>「燭光廣場」</color>。",
       "UnitTalk_FRA": "Avant de commencer votre <color=#F7BE45>[Le Périple]</color>, je vais vous présenter la <color=#F7BE45>[Candle Square]</color>.",
@@ -55,7 +53,6 @@
       "UnitTalk_THA": "ก่อนที่จะเริ่ม<color=#F7BE45>[การเดินทาง]</color>อย่างเป็นทางการ ดิฉันจะขออธิบายเกี่ยวกับ<color=#F7BE45>[แคนเดิลสแควร์]</color>ให้ฟังค่ะ",
       "UnitTalk_IND": "Sebelum Anda memulai <color=#F7BE45>[Perjalanan]</color> Anda, izinkan saya menjelaskan tentang <color=#F7BE45>[Candle Square]</color>.",
       "UnitTalk_VIE": "Trước khi chính thức bắt đầu <color=#F7BE45>[Hành trình]</color>, tôi sẽ giới thiệu cho ngài về <color=#F7BE45>[Quảng trường Candle]</color>.",
-      "UnitTalk_HIN": "इससे पहले कि आप औपचारिक रूप से अपनी <color=#F7BE45>[यात्रा]</color> शुरू करें, मैं आपको <color=#F7BE45>[कैंडल स्क्वायर]</color> के बारे में बताऊँगी।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_NPC_NOA_LISA_002.wav"
     },
@@ -80,8 +77,7 @@
           "JumpAnchorStringId_PRT": "Candle Square?",
           "JumpAnchorStringId_THA": "แคนเดิลสแควร์เหรอ?",
           "JumpAnchorStringId_IND": "Candle Square?",
-          "JumpAnchorStringId_VIE": "Quảng trường Candle?",
-          "JumpAnchorStringId_HIN": "कैंडल स्क्वायर?"
+          "JumpAnchorStringId_VIE": "Quảng trường Candle?"
         }
       ]
     },
@@ -104,7 +100,6 @@
       "UnitTalk_THA": "ใช่ค่ะ NOA ของเราก็มีหน้าที่สนับสนุนผู้กอบกู้ในแต่ละพื้นที่ของลาวิสต้าด้วยค่ะ",
       "UnitTalk_IND": "Ya, NOA juga bertugas mendukung para Savior di berbagai wilayah Lavistar.",
       "UnitTalk_VIE": "Vâng, NOA chúng tôi cũng phụ trách hỗ trợ các Vệ Binh cứu thế khắp Lavistar.",
-      "UnitTalk_HIN": "हाँ, हम NOA में लविस्टा के उद्धारकर्ताओं को सहायता प्रदान करने का काम भी करते हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_NPC_NOA_LISA_003.wav"
     },
@@ -117,7 +112,7 @@
       "UnitStrId": "NKM_UNIT_S_NOA_LISA",
       "UnitTalk_KOR": " 캔들 스퀘어는 그런 지원 업무를 담당하는 NOA의 주요 부서들 중 하나입니다.",
       "UnitTalk_ENG": " Candle Square is one of NOA's main departments that handles those duties.",
-      "UnitTalk_JPN": "キャンドル・スクエアは、\\nそういった支援業務を担当するNOAの主要部署の一つです。",
+      "UnitTalk_JPN": "キャンドル・スクエアは、\nそういった支援業務を担当するNOAの主要部署の一つです。",
       "UnitTalk_CHN": " 烛光广场是负责此类支持业务的NOA主要部门之一。",
       "UnitTalk_TWN": " 燭光廣場是負責此類支援業務的NOA主要部門之一。",
       "UnitTalk_FRA": "La Candle Square est l'un des principaux départements de la NOA, en charge de ces missions de soutien.",
@@ -127,7 +122,6 @@
       "UnitTalk_THA": "แคนเดิลสแควร์เป็นหนึ่งในแผนกหลักของ NOA ที่รับผิดชอบงานสนับสนุนเหล่านั้นค่ะ",
       "UnitTalk_IND": "Candle Square adalah salah satu departemen utama NOA yang bertanggung jawab atas tugas dukungan tersebut.",
       "UnitTalk_VIE": "Quảng trường Candle là một trong những bộ phận chính của NOA, chịu trách nhiệm về các nhiệm vụ hỗ trợ đó.",
-      "UnitTalk_HIN": "कैंडल स्क्वायर NOA के मुख्य विभागों में से एक है जो ऐसी सहायता प्रदान करता है।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_NPC_NOA_LISA_004.wav"
     },
@@ -140,7 +134,7 @@
       "UnitStrId": "NKM_UNIT_S_NOA_LISA",
       "UnitTalk_KOR": " 부서에 소속된 메이드와 집사 분들이 구원자들을 위해 훈련장 대여, 물품 구매, 휴식처 제공 등 다양한 서비스를 제공하고 있어요.",
       "UnitTalk_ENG": " The maids and butlers in the department offer a range of services, such as training ground use, item purchases, and accommodations for Saviors.",
-      "UnitTalk_JPN": "部署に所属するメイドや執事が…訓練場の貸し出し、物資の購入、\\n休息場所の提供など、様々なサービスを提供しているんですよ。",
+      "UnitTalk_JPN": "部署に所属するメイドや執事が…訓練場の貸し出し、物資の購入、\n休息場所の提供など、様々なサービスを提供しているんですよ。",
       "UnitTalk_CHN": " 部门所属的女仆与执事们为救援者提供租借训练场、购买物品、提供休息处等多种服务。",
       "UnitTalk_TWN": " 部門所屬的女僕與執事們為救援者提供租借訓練場、購買物品、提供休息處等多種服務。",
       "UnitTalk_FRA": "Les maids et majordomes de ce département offrent divers services aux Sauveurs, tels que la location de terrains d'entraînement, l'achat de fournitures et la mise à disposition de lieux de repos.",
@@ -150,7 +144,6 @@
       "UnitTalk_THA": "เมดและพ่อบ้านที่สังกัดแผนกนี้จะให้บริการที่หลากหลายแก่ผู้กอบกู้ เช่น การให้เช่าสนามฝึก การจัดซื้อสิ่งของ และการจัดหาสถานที่พักผ่อนค่ะ",
       "UnitTalk_IND": "Para pelayan dan kepala pelayan di departemen ini menyediakan berbagai layanan untuk para Penyelamat, seperti penyewaan tempat latihan, pembelian barang, dan penyediaan tempat istirahat.",
       "UnitTalk_VIE": "Các quản gia và hầu gái thuộc bộ phận này cung cấp nhiều dịch vụ khác nhau cho các Cứu Thế Chủ, như cho thuê sân tập, mua vật phẩm, cung cấp nơi nghỉ ngơi, v.v.",
-      "UnitTalk_HIN": "विभाग में काम करने वाली मेड और बटलर सेविएर्स के लिए प्रशिक्षण मैदान किराए पर देना, सामग्री खरीदना, आराम के स्थान प्रदान करना आदि विभिन्न सेवाएं प्रदान कर रहे हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_NPC_NOA_LISA_005.wav"
     },
@@ -174,7 +167,6 @@
       "UnitTalk_THA": "และที่สำคัญที่สุดคือ พวกเขายังเป็นตัวกลางในการจัดหา<color=#F7BE45>[ภารกิจ]</color>ที่ผู้กอบกู้จะดำเนินการด้วยค่ะ",
       "UnitTalk_IND": "Dan yang terpenting, mereka juga menengahi <color=#F7BE45>[Permintaan]</color> yang akan dilakukan oleh para Penyelamat.",
       "UnitTalk_VIE": "Và quan trọng hơn cả, họ còn làm trung gian cho các <color=#F7BE45>[Nhiệm vụ]</color> mà các Cứu Thế Chủ sẽ thực hiện.",
-      "UnitTalk_HIN": "और सबसे महत्वपूर्ण बात, वे उद्धारकर्ताओं द्वारा किए जाने वाले <color=#F7BE45>[कार्यों]</color> में मध्यस्थता भी करते हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_NPC_NOA_LISA_006.wav"
     },
@@ -199,8 +191,7 @@
           "JumpAnchorStringId_PRT": "Missões?",
           "JumpAnchorStringId_THA": "ภารกิจ?",
           "JumpAnchorStringId_IND": "Permintaan?",
-          "JumpAnchorStringId_VIE": "Nhiệm vụ?",
-          "JumpAnchorStringId_HIN": "कार्य?"
+          "JumpAnchorStringId_VIE": "Nhiệm vụ?"
         }
       ]
     },
@@ -223,7 +214,6 @@
       "UnitTalk_THA": "ใช่ค่ะ ที่กระดานประกาศของแคนเดิลสแควร์มีภารกิจหลากหลายที่ประกาศอยู่ค่ะ",
       "UnitTalk_IND": "Ya, di papan pengumuman Candle Square terdapat berbagai macam berita.",
       "UnitTalk_VIE": "Vâng, trên bảng thông báo của Quảng trường Candle có rất nhiều nhiệm vụ khác nhau được công bố.",
-      "UnitTalk_HIN": "हाँ, कैंडल स्क्वायर के <color=#F7BE45>सूचना पट्ट</color> पर विभिन्न <color=#F7BE45>कार्य</color> पोस्ट किए जाते हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_NPC_NOA_LISA_007.wav"
     },
@@ -246,7 +236,6 @@
       "UnitTalk_THA": "เมื่อทำภารกิจเหล่านั้นสำเร็จ ก็จะได้รับ<color=#F7BE45>[รางวัล]</color>ค่ะ",
       "UnitTalk_IND": "Jika Anda menyelesaikan permintaan tersebut, Anda bisa mendapatkan <color=#F7BE45>[Hadiah]</color>.",
       "UnitTalk_VIE": "Hoàn thành những nhiệm vụ đó, ngài sẽ nhận được <color=#F7BE45>[Phần thưởng]</color>.",
-      "UnitTalk_HIN": "उन अनुरोधों को पूरा करने पर आपको <color=#F7BE45>[इनाम]</color> मिल सकता है।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_NPC_NOA_LISA_008.wav"
     },
@@ -259,7 +248,7 @@
       "UnitStrId": "NKM_UNIT_S_NOA_LISA",
       "UnitTalk_KOR": " 많은 보상을 받을수록 <color=#F7BE45>[여정]</color>을 위한 준비를 더 철저하게 할 수 있겠죠.",
       "UnitTalk_ENG": " The more rewards you earn, the better prepared you'll be for your <color=#F7BE45>Journey</color>.",
-      "UnitTalk_JPN": "報酬をたくさん得るほど、<color=#F7BE45>「救援の旅」</color>の準備を\\nより万全に整えられるでしょう。",
+      "UnitTalk_JPN": "報酬をたくさん得るほど、<color=#F7BE45>「救援の旅」</color>の準備を\nより万全に整えられるでしょう。",
       "UnitTalk_CHN": " 获得越多奖励，就能为<color=#F7BE45>「旅程」</color>做更万全的准备。",
       "UnitTalk_TWN": " 獲得越多獎勵，就能為<color=#F7BE45>「旅程」</color>做更萬全的準備。",
       "UnitTalk_FRA": "Plus vous recevez de récompenses, mieux vous pourrez vous préparer pour votre <color=#F7BE45>[Le Périple]</color>.",
@@ -269,7 +258,6 @@
       "UnitTalk_THA": "ยิ่งได้รับรางวัลมากเท่าไหร่ ก็ยิ่งเตรียมตัวสำหรับการ<color=#F7BE45>[เดินทาง]</color>ได้อย่างละเอียดรอบคอบมากขึ้นเท่านั้นค่ะ",
       "UnitTalk_IND": "Semakin banyak hadiah yang Anda dapatkan, semakin siap Anda untuk <color=#F7BE45>[Perjalanan]</color> Anda.",
       "UnitTalk_VIE": "Càng nhận được nhiều phần thưởng, ngài càng có thể chuẩn bị kỹ lưỡng hơn cho <color=#F7BE45>[Hành trình]</color> của mình.",
-      "UnitTalk_HIN": "जितने अधिक पुरस्कार आपको मिलेंगे, उतनी ही बेहतर तैयारी आप अपनी <color=#F7BE45>[यात्रा]</color> के लिए कर पाएंगे।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_NPC_NOA_LISA_009.wav"
     },
@@ -282,7 +270,7 @@
       "UnitStrId": "NKM_UNIT_S_NOA_LISA",
       "UnitTalk_KOR": " 물론 의뢰만 지나치게 수행하다 보면 훈련에 소홀할 수도 있어요.",
       "UnitTalk_ENG": " Of course, focusing too much on quests might affect your training.",
-      "UnitTalk_JPN": "もちろん依頼ばかりに夢中になっていると、\\nトレーニングがおろそかになってしまうかもしれません。",
+      "UnitTalk_JPN": "もちろん依頼ばかりに夢中になっていると、\nトレーニングがおろそかになってしまうかもしれません。",
       "UnitTalk_CHN": " 当然若过度运行委托，可能会疏忽训练。",
       "UnitTalk_TWN": " 當然若過度執行委託，可能會疏忽訓練。",
       "UnitTalk_FRA": "Bien sûr, si vous exécutez trop de commandes, vous risquez de négliger votre entraînement.",
@@ -292,7 +280,6 @@
       "UnitTalk_THA": "แน่นอนว่า หากทำแต่ภารกิจมากเกินไป ก็อาจจะละเลยการฝึกฝนได้ค่ะ",
       "UnitTalk_IND": "Tentu saja, jika Anda terlalu fokus pada permintaan, Anda mungkin akan mengabaikan pelatihan.",
       "UnitTalk_VIE": "Tất nhiên, nếu chỉ tập trung quá nhiều vào nhiệm vụ, ngài có thể lơ là việc huấn luyện.",
-      "UnitTalk_HIN": "बेशक, यदि आप केवल <color=#F7BE45>कार्यों</color> को पूरा करने पर बहुत अधिक ध्यान केंद्रित करते हैं, तो आप प्रशिक्षण की उपेक्षा कर सकते हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_NPC_NOA_LISA_010.wav"
     },
@@ -315,7 +302,6 @@
       "UnitTalk_THA": "ทุกสิ่งทุกอย่างในโลกนี้ก็เป็นเช่นนั้นแหละค่ะ การรักษาสมดุลเป็นสิ่งสำคัญเสมอ",
       "UnitTalk_IND": "Seperti halnya semua hal di dunia, keseimbangan selalu penting.",
       "UnitTalk_VIE": "Mọi việc trên đời đều như vậy, sự cân bằng luôn là điều quan trọng nhất.",
-      "UnitTalk_HIN": "दुनिया में सब कुछ ऐसा ही है, संतुलन हमेशा महत्वपूर्ण होता है।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_NPC_NOA_LISA_011.wav"
     },
@@ -339,7 +325,6 @@
       "UnitTalk_THA": "เข้าใจแล้วใช่ไหมคะ?",
       "UnitTalk_IND": "Apakah Anda mengerti?",
       "UnitTalk_VIE": "Ngài đã hiểu chưa?",
-      "UnitTalk_HIN": "क्या आप समझ गए?",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_NPC_NOA_LISA_012.wav"
     },
@@ -364,8 +349,7 @@
           "JumpAnchorStringId_PRT": "Acho que entendi.",
           "JumpAnchorStringId_THA": "พอจะเข้าใจแล้วล่ะ",
           "JumpAnchorStringId_IND": "Kurang lebih begitu.",
-          "JumpAnchorStringId_VIE": "Tôi hiểu rồi.",
-          "JumpAnchorStringId_HIN": "मुझे लगता है कि मैं समझ गया।"
+          "JumpAnchorStringId_VIE": "Tôi hiểu rồi."
         }
       ]
     },
@@ -388,7 +372,6 @@
       "UnitTalk_THA": "ดีมากค่ะ",
       "UnitTalk_IND": "Bagus.",
       "UnitTalk_VIE": "Tốt lắm.",
-      "UnitTalk_HIN": "अच्छा।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_NPC_NOA_LISA_013.wav"
     },
@@ -401,7 +384,7 @@
       "UnitStrId": "NKM_UNIT_S_NOA_LISA",
       "UnitTalk_KOR": "더 자세한 것은 이곳 운영을 담당하시는 <color=#F7BE45>[선임 메이드]</color>님께서 설명해 주실 겁니다.",
       "UnitTalk_ENG": "The <color=#F7BE45>[Senior Maid]</color> responsible for the facility will explain the rest.",
-      "UnitTalk_JPN": "詳細は、ここの運営を担当されている\\n<color=#F7BE45>「ノーブルメイド」</color>の方が説明してくださります。",
+      "UnitTalk_JPN": "詳細は、ここの運営を担当されている\n<color=#F7BE45>「ノーブルメイド」</color>の方が説明してくださります。",
       "UnitTalk_CHN": "更详细的部分会由此处营运负责人<color=#F7BE45>「首席女仆」</color>为你说明。",
       "UnitTalk_TWN": "更詳細的部分會由此處營運負責人<color=#F7BE45>「首席女僕」</color>為你說明。",
       "UnitTalk_FRA": "La <color=#F7BE45>[Maid Senior]</color> en charge de la gestion de cet endroit vous expliquera les détails.",
@@ -410,8 +393,7 @@
       "UnitTalk_PRT": "Os detalhes serão explicados pela <color=#F7BE45>[Maid Sênior]</color> responsável pela operação deste local.",
       "UnitTalk_THA": "รายละเอียดเพิ่มเติม ท่าน<color=#F7BE45>[เมดอาวุโส]</color>ผู้ดูแลการดำเนินงานของที่นี่จะอธิบายให้ฟังค่ะ",
       "UnitTalk_IND": "Detail lebih lanjut akan dijelaskan oleh <color=#F7BE45>[Pelayan Senior]</color> yang bertanggung jawab atas operasi di sini.",
-      "UnitTalk_VIE": "Chi tiết hơn, <color=#F7BE45>[Quản gia cấp cao]</color> phụ trách điều hành tại đây sẽ giải thích cho ngài.",
-      "UnitTalk_HIN": "अधिक जानकारी के लिए, यहाँ के संचालन के प्रभारी <color=#F7BE45>[वरिष्ठ मेड]</color> आपको समझाएँगी।",
+      "UnitTalk_VIE": "Để biết thêm chi tiết, <color=#F7BE45>[Chị hầu trưởng]</color> phụ trách vận hành nơi này sẽ giải thích cho cô.",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_NPC_NOA_LISA_014.wav"
     },
@@ -439,14 +421,13 @@
       "UnitTalk_JPN": "あなたが新しく就任されたという<color=#F7BE45>「ボイジャー救援団」</color>の団長ですね。",
       "UnitTalk_CHN": " 啊，你就是这次新上任的<color=#F7BE45>「航行者救援团」</color>团长吧？",
       "UnitTalk_TWN": " 啊，你就是這次新上任的<color=#F7BE45>「航行者救援團」</color>團長吧？",
-      "UnitTalk_FRA": "Ah, vous êtes le Capitaine de l'<color=#F7BE45>[Équipe de Secours Voyager]</color> qui vient d'arriver, n'est-ce pas ?",
+      "UnitTalk_FRA": "Ah, vous êtes le chef de l'<color=#F7BE45>[Équipe de Secours Voyager]</color> qui vient d'arriver, n'est-ce pas ?",
       "UnitTalk_DEU": "Ah, Sie sind also der Kommandant des <color=#F7BE45>[Voyager-Rettungsteam]</color>s, der neu hinzugekommen ist.",
       "UnitTalk_ESP": "Ah, usted es el Capitán del <color=#F7BE45>[Equipo de Rescate Voyager]</color> que acaba de llegar.",
       "UnitTalk_PRT": "Ah, então você é o Capitão da <color=#F7BE45>[Equipe de Resgate Voyager]</color> que acabou de chegar.",
       "UnitTalk_THA": "อ่า ท่านคือกัปตันของ<color=#F7BE45>[ทีมกู้ภัยวอยเอเจอร์]</color>ที่เพิ่งมาใหม่ใช่ไหมคะ",
       "UnitTalk_IND": "Ah, Anda adalah <color=#F7BE45>Kapten Tim Penyelamat Voyager</color> yang baru datang, ya.",
       "UnitTalk_VIE": "À, ngài chính là Đoàn trưởng của <color=#F7BE45>[Đội Cứu hộ Voyager]</color> mới đến đây phải không?",
-      "UnitTalk_HIN": "ओह, तो आप <color=#F7BE45>[वॉयजर रेस्क्यू टीम]</color> के कमांडर हैं जो अभी-अभी आए हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_001.wav"
     },
@@ -469,11 +450,10 @@
           "JumpAnchorStringId_FRA": "Le Corps des Sauveteurs?",
           "JumpAnchorStringId_DEU": "Voyager-Rettungsteam?",
           "JumpAnchorStringId_ESP": "¿Equipo de Rescate Voyager?",
-          "JumpAnchorStringId_PRT": "O Grupo Salvador Voyager?",
+          "JumpAnchorStringId_PRT": "Corpo de Salvadores Voyager?",
           "JumpAnchorStringId_THA": "ทีมกู้ภัยวอยเอเจอร์?",
           "JumpAnchorStringId_IND": "Voyager Savior Corps?",
-          "JumpAnchorStringId_VIE": "Đội Cứu Thế Voyager?",
-          "JumpAnchorStringId_HIN": "वॉयजर रेस्क्यू टीम?"
+          "JumpAnchorStringId_VIE": "Đội Cứu Thế Voyager?"
         }
       ]
     },
@@ -486,7 +466,7 @@
       "UnitStrId": "NKM_UNIT_NPC_MAID_SPEAR",
       "UnitTalk_KOR": " 네, <color=#F7BE45>[여정 단장]</color>은 전통적으로 보이저 구원단의 단장을 겸하도록 되어 있습니다.",
       "UnitTalk_ENG": " Yes, it is customary for the <color=#F7BE45>[Journey Captain]</color> to serve as the Captain of the Voyager Savior Party.",
-      "UnitTalk_JPN": "<color=#F7BE45>「旅の団長」</color>は、伝統的にボイジャー救援団の団長を\\n兼任することになっています。",
+      "UnitTalk_JPN": "<color=#F7BE45>「旅の団長」</color>は、伝統的にボイジャー救援団の団長を\n兼任することになっています。",
       "UnitTalk_CHN": " 是的，<color=#F7BE45>「旅程团长」</color>依照传统会兼任航行者救援团的团长。",
       "UnitTalk_TWN": " 是的，<color=#F7BE45>「旅程團長」</color>依照傳統會兼任航行者救援團的團長。",
       "UnitTalk_FRA": "Oui, le <color=#F7BE45>[Capitaine du Périple]</color> est traditionnellement aussi le Capitaine de l'Équipe de Secours Voyager.",
@@ -496,7 +476,6 @@
       "UnitTalk_THA": "ค่ะ ตามธรรมเนียมแล้ว <color=#F7BE45>[กัปตันการเดินทาง]</color>จะต้องควบตำแหน่งกัปตันของทีมกู้ภัยวอยเอเจอร์ด้วยค่ะ",
       "UnitTalk_IND": "Ya, <color=#F7BE45>[Ketua Ekspedisi]</color> secara tradisional juga menjabat sebagai Kapten Tim Penyelamat Voyager.",
       "UnitTalk_VIE": "Vâng, <color=#F7BE45>[Đội Trưởng Lữ Trình]</color> theo truyền thống sẽ kiêm nhiệm Đội Trưởng Đội Cứu Viện Voyager.",
-      "UnitTalk_HIN": "हाँ, <color=#F7BE45>[यात्रा प्रमुख]</color> पारंपरिक रूप से वॉयजर रेस्क्यू टीम के प्रमुख के रूप में भी कार्य करते हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_002.wav"
     },
@@ -509,7 +488,7 @@
       "UnitStrId": "NKM_UNIT_NPC_MAID_SPEAR",
       "UnitTalk_KOR": " 담당하는 여정 단원들도 보이저 구원단의 단원들로 자동 편입되죠.",
       "UnitTalk_ENG": " The Journey members you oversee are automatically registered as members of the Voyager Savior Party.",
-      "UnitTalk_JPN": "担当する団員も、ボイジャー救援団の団員として\\n自動的に編入されるのですよ。",
+      "UnitTalk_JPN": "担当する団員も、ボイジャー救援団の団員として\n自動的に編入されるのですよ。",
       "UnitTalk_CHN": " 负责的旅程团员也会自动编入航行者救援团的团员。",
       "UnitTalk_TWN": " 負責的旅程團員也會自動編入航行者救援團的團員。",
       "UnitTalk_FRA": "Les membres de la mission que vous supervisez sont automatiquement intégrés aux membres de la Légion des Sauveurs.",
@@ -519,7 +498,6 @@
       "UnitTalk_THA": "และสมาชิกคณะเดินทางที่รับผิดชอบก็จะถูกรวมเข้าเป็นสมาชิกทีมกู้ภัยวอยเอจโดยอัตโนมัติค่ะ",
       "UnitTalk_IND": "Anggota yang bertanggung jawab atas Journey juga secara otomatis menjadi anggota Voyager Savior Corps.",
       "UnitTalk_VIE": "Các thành viên phụ trách nhiệm vụ cũng tự động trở thành thành viên của Đội Cứu Thế Voyager.",
-      "UnitTalk_HIN": "यात्रा के सदस्य भी स्वचालित रूप से वॉयजर रेस्क्यू टीम के सदस्य बन जाते हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_003.wav"
     },
@@ -542,7 +520,6 @@
       "UnitTalk_THA": "เพราะการมีทีมกู้ภัยสังกัดอยู่จะช่วยให้การจัดการงานธุรการง่ายขึ้นเยอะเลยค่ะ",
       "UnitTalk_IND": "Untuk urusan administrasi, lebih baik jika memiliki unit penyelamatan yang terdaftar.",
       "UnitTalk_VIE": "Để xử lý hành chính thì có đội cứu viện trực thuộc sẽ tiện hơn nhiều.",
-      "UnitTalk_HIN": "प्रशासनिक प्रक्रियाओं के लिए, एक संबद्ध रेस्क्यू टीम का होना कहीं अधिक सुविधाजनक है।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_004.wav"
     },
@@ -566,7 +543,6 @@
       "UnitTalk_THA": "ถ้าอย่างนั้น ดิฉันขอแนะนำตัวก่อนนะคะ…",
       "UnitTalk_IND": "Kalau begitu, izinkan saya memperkenalkan diri dulu…",
       "UnitTalk_VIE": "Vậy trước tiên tôi xin giới thiệu…",
-      "UnitTalk_HIN": "तो, सबसे पहले, मैं अपना परिचय देना चाहूँगी…",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_005.wav"
     },
@@ -608,7 +584,6 @@
       "UnitTalk_THA": "น้องใหม่เหรอ?! ไม่ได้เจอมานานแค่ไหนแล้วเนี่ย!",
       "UnitTalk_IND": "Anggota baru?! Sudah berapa lama ini?!",
       "UnitTalk_VIE": "Người mới sao?! Lâu lắm rồi mới có!",
-      "UnitTalk_HIN": "एक नया सदस्य?! कितना समय हो गया है!",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SCISSORS_001.wav"
     },
@@ -631,7 +606,6 @@
       "UnitTalk_THA": "สการ์เล็ต?!",
       "UnitTalk_IND": "Scarlett?!",
       "UnitTalk_VIE": "Scarlett?!",
-      "UnitTalk_HIN": "स्कारलेट?!",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_006.wav"
     },
@@ -655,7 +629,6 @@
       "UnitTalk_THA": "เรื่องน่ายินดีแบบนี้ สการ์เล็ตคนนี้จะปล่อยผ่านไปเฉย ๆ ได้ยังไงกัน!",
       "UnitTalk_IND": "Scarlett tidak akan melewatkan acara yang membahagiakan ini begitu saja!",
       "UnitTalk_VIE": "Một chuyện đáng mừng như thế này, Scarlett đây không thể bỏ qua được!",
-      "UnitTalk_HIN": "स्कारलेट जैसी कोई भी इस तरह के जश्न के मौके को यूँ ही जाने नहीं दे सकती!",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SCISSORS_002.wav"
     },
@@ -679,7 +652,6 @@
       "UnitTalk_THA": "ทุกคน! เตรียมจัดปาร์ตี้ต้อนรับกัปตันเดี๋ยวนี้เลย!",
       "UnitTalk_IND": "Semuanya, ayo segera siapkan pesta penyambutan!",
       "UnitTalk_VIE": "Mọi người, mau chuẩn bị tiệc chào mừng thôi!",
-      "UnitTalk_HIN": "चलो, सब लोग, तुरंत एक स्वागत पार्टी की तैयारी करो!",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SCISSORS_003.wav"
     },
@@ -717,7 +689,6 @@
       "UnitTalk_THA": "เงียบไปเลยค่ะ!",
       "UnitTalk_IND": "Berisik sekali!",
       "UnitTalk_VIE": "Ồn ào quá!",
-      "UnitTalk_HIN": "चुप रहो!",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_007.wav"
     },
@@ -740,7 +711,6 @@
       "UnitTalk_THA": "วันนี้ทำงานเสร็จหมดแล้วเหรอคะ?",
       "UnitTalk_IND": "Apakah pekerjaan hari ini sudah selesai?",
       "UnitTalk_VIE": "Hôm nay cô đã hoàn thành công việc chưa?",
-      "UnitTalk_HIN": "क्या आपने आज का सारा काम खत्म कर लिया है?",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_008.wav"
     },
@@ -764,7 +734,6 @@
       "UnitTalk_THA": "ฉันจำได้ว่าคุณต้องทำความสะอาดล็อบบี้ให้เสร็จภายในช่วงเช้านะคะ?",
       "UnitTalk_IND": "Apakah Anda sudah selesai membersihkan kamar Lobi?",
       "UnitTalk_VIE": "Rõ ràng là cô phải dọn dẹp sảnh trước buổi trưa mà?",
-      "UnitTalk_HIN": "मुझे लगा कि आपको सुबह तक <color=#F7BE45>लॉबी</color> की सफाई खत्म करनी थी?",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_009.wav"
     },
@@ -789,7 +758,6 @@
       "UnitTalk_THA": "อึก…!",
       "UnitTalk_IND": "Ugh…!",
       "UnitTalk_VIE": "Ư…!",
-      "UnitTalk_HIN": "उह…!",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SCISSORS_005.wav"
     },
@@ -812,7 +780,6 @@
       "UnitTalk_THA": "แต่ว่า… ให้ฉันทำความสะอาดโถงกว้างขนาดนี้คนเดียวมันเกินไปหน่อยนะ!",
       "UnitTalk_IND": "T-tapi, membersihkan aula seluas ini sendirian itu keterlaluan!",
       "UnitTalk_VIE": "Nhưng, nhưng bắt tôi dọn dẹp một sảnh lớn như thế này một mình thì quá đáng!",
-      "UnitTalk_HIN": "ले, लेकिन इस विशाल हॉल को अकेले साफ करना बहुत ज़्यादा है!",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SCISSORS_006.wav"
     },
@@ -836,7 +803,6 @@
       "UnitTalk_THA": "นี่มันไม่ยุติธรรมเลย!",
       "UnitTalk_IND": "Ini tidak adil!",
       "UnitTalk_VIE": "Thật không công bằng!",
-      "UnitTalk_HIN": "यह अनुचित है!",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SCISSORS_007.wav"
     },
@@ -860,7 +826,6 @@
       "UnitTalk_THA": "ฉันเองก็ต้องจัดระเบียบโกดัง ตรวจสอบสต็อก และทำงานเอกสารด้วยนะคะ",
       "UnitTalk_IND": "Saya sudah merapikan gudang, memeriksa stok, dan menyelesaikan pekerjaan administrasi.",
       "UnitTalk_VIE": "Tôi còn phải sắp xếp kho, kiểm kê hàng tồn kho, và làm việc giấy tờ nữa.",
-      "UnitTalk_HIN": "मैं पूरे <color=#F7BE45>गोदाम</color> की व्यवस्था, इन्वेंट्री जांच और कागजी कार्रवाई भी संभाल रही हूँ।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_010.wav"
     },
@@ -876,14 +841,13 @@
       "UnitTalk_JPN": "それにロビーの掃除は、本来昨日までに終わらせるべき仕事でしょう。",
       "UnitTalk_CHN": "而且大厅清扫原本是昨天就该完成的事。",
       "UnitTalk_TWN": "而且大廳清掃原本是昨天就該完成的事。",
-      "UnitTalk_FRA": "D'ailleurs, Robbie aurait dû finir de nettoyer il y a longtemps.",
+      "UnitTalk_FRA": "Et le nettoyage du hall devait normalement être terminé hier.",
       "UnitTalk_DEU": "Und die Lobbyreinigung hätte eigentlich schon gestern erledigt sein müssen.",
       "UnitTalk_ESP": "Y la limpieza del vestíbulo era un trabajo que debía haberse hecho ayer.",
       "UnitTalk_PRT": "E a limpeza do saguão deveria ter sido feita até ontem.",
       "UnitTalk_THA": "แล้วการทำความสะอาดล็อบบี้ก็เป็นงานที่ควรจะเสร็จตั้งแต่เมื่อวานแล้วด้วยค่ะ",
       "UnitTalk_IND": "Dan kamar Lobi seharusnya sudah bersih sekarang.",
       "UnitTalk_VIE": "Và việc dọn dẹp sảnh vốn dĩ phải hoàn thành từ hôm qua rồi.",
-      "UnitTalk_HIN": "और <color=#F7BE45>लॉबी</color> की सफाई तो वैसे भी कल तक हो जानी चाहिए थी।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_011.wav"
     },
@@ -907,7 +871,6 @@
       "UnitTalk_THA": "เอาล่ะ ยังมีข้อแก้ตัวอะไรอีกไหมคะ?",
       "UnitTalk_IND": "Nah, apakah masih ada alasan lain?",
       "UnitTalk_VIE": "Nào, cô còn lời biện hộ nào nữa không?",
-      "UnitTalk_HIN": "तो, क्या आपके पास अभी भी कोई बहाना बचा है?",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_012.wav"
     },
@@ -926,12 +889,11 @@
       "UnitTalk_TWN": "竟、竟然這麼卑鄙地用事實來攻擊我…太奸詐了，克萊兒！",
       "UnitTalk_FRA": "Trop lâche de m'attaquer avec des faits… C'est bas, Claire !",
       "UnitTalk_DEU": "W-wie feige, mich mit Fakten anzugreifen… Das ist gemein, Claire!",
-      "UnitTalk_ESP": "¡B-B-¡Atacar con hechos es… cobarde, Claire!",
+      "UnitTalk_ESP": "¡Es-Es de cobardes atacarme con hechos…! ¡Eso no vale, Claire!",
       "UnitTalk_PRT": "Ah, atacar com fatos… Que covarde, Claire!",
       "UnitTalk_THA": "บี… โจมตีด้วยความอ่อนแอแบบนั้น… ช่างน่ารังเกียจจริง ๆ นะคะ คุณแคลร์!",
       "UnitTalk_IND": "Menyerangku dengan fakta… Kau curang, Claire!",
       "UnitTalk_VIE": "Đòn tấn công bằng sự thật hèn hạ… Hèn hạ thật đấy, Claire!",
-      "UnitTalk_HIN": "त-तुम तथ्यों से मुझ पर हमला कर रहे हो… यह अनुचित है, क्लेयर!",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SCISSORS_008.wav"
     },
@@ -955,7 +917,6 @@
       "UnitTalk_THA": "ใช่ค่ะ ฉันมันน่ารังเกียจ เพราะฉะนั้นอย่ามัวแต่คิดจะเล่นเลยค่ะ รีบไปทำความสะอาดให้เสร็จเถอะค่ะ",
       "UnitTalk_IND": "Ya, ya, aku penipu. Jadi, jangan bermain-main dan segera selesaikan pembersihan.",
       "UnitTalk_VIE": "Vâng vâng, tôi hèn hạ. Vậy nên đừng có mà nghĩ đến chuyện chơi bời, mau đi dọn dẹp cho xong đi.",
-      "UnitTalk_HIN": "हाँ-हाँ, मैं कायर हूँ। तो खेलने के बजाय, जाओ और सफाई खत्म करो।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_013.wav"
     },
@@ -979,7 +940,6 @@
       "UnitTalk_THA": "อื้อ… เข้าใจแล้ว…",
       "UnitTalk_IND": "Ugh… Baiklah…",
       "UnitTalk_VIE": "Ưm… Biết rồi…",
-      "UnitTalk_HIN": "क्युंग… ठीक है…",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SCISSORS_009.wav"
     },
@@ -1015,7 +975,6 @@
       "UnitTalk_THA": "…ขออภัยค่ะ ที่แสดงด้านที่ไม่เหมาะสมออกไป",
       "UnitTalk_IND": "…Maafkan aku. Aku menunjukkan sisi yang kurang profesional.",
       "UnitTalk_VIE": "…Xin lỗi. Tôi đã để lộ ra khía cạnh thiếu sót của mình.",
-      "UnitTalk_HIN": "…माफ़ करना। मैंने अपनी कमज़ोरी दिखा दी।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_014.wav"
     },
@@ -1035,11 +994,10 @@
       "UnitTalk_FRA": "Quoi qu'il en soit, bienvenue à Candle Square, Commandant.",
       "UnitTalk_DEU": "Wie dem auch sei, willkommen in Candle Square, Kommandant.",
       "UnitTalk_ESP": "De todos modos, bienvenido a Candle Square, Capitán.",
-      "UnitTalk_PRT": "De qualquer forma, seja bem-vindo(a) à Candle Square, Senhor da Seção.",
+      "UnitTalk_PRT": "De qualquer forma, bem-vindo à Candle Square, Capitão.",
       "UnitTalk_THA": "อย่างไรก็ตาม ยินดีต้อนรับสู่แคนเดิลสแควร์ค่ะ กัปตัน",
       "UnitTalk_IND": "Bagaimanapun, selamat datang di Candle Square, Kapten.",
-      "UnitTalk_VIE": "Dù sao thì, chào mừng đến với Candle Square, Đội trưởng.",
-      "UnitTalk_HIN": "खैर, कैंडल स्क्वायर में आपका स्वागत है, <color=#F7BE45>कप्तान</color>।",
+      "UnitTalk_VIE": "Dù sao thì, chào mừng đến Candle Square, Chỉ huy.",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_015.wav"
     },
@@ -1063,7 +1021,6 @@
       "UnitTalk_THA": "แม้จะช้าไปหน่อย แต่ขอแนะนำตัวอีกครั้งนะคะ",
       "UnitTalk_IND": "Meskipun terlambat, izinkan aku memperkenalkan diri lagi.",
       "UnitTalk_VIE": "Tuy hơi muộn, nhưng tôi xin tự giới thiệu lại một lần nữa.",
-      "UnitTalk_HIN": "देर हो गई है, लेकिन मैं फिर से अपना परिचय देना चाहूँगी।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_016.wav"
     },
@@ -1085,8 +1042,7 @@
       "UnitTalk_PRT": "Eu sou Claire, a Maid Sênior da Candle Square.",
       "UnitTalk_THA": "ฉันคือแคลร์ เมดอาวุโสของแคนเดิลสแควร์ค่ะ",
       "UnitTalk_IND": "Aku Claire, kepala maid di Candle Square.",
-      "UnitTalk_VIE": "Tôi là Claire, quản gia cấp cao của Candle Square.",
-      "UnitTalk_HIN": "मैं क्लेयर हूँ, कैंडल स्क्वायर की वरिष्ठ मेड।",
+      "UnitTalk_VIE": "Tôi là Claire, một trong những Nữ hầu cận cao cấp của Candle Square.",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_017.wav"
     },
@@ -1109,7 +1065,6 @@
       "UnitTalk_THA": "หากท่านต้องการบริการใด ๆ โปรดใช้บริการแคนเดิลสแควร์ได้เสมอค่ะ",
       "UnitTalk_IND": "Jika ada layanan yang Anda butuhkan, silakan gunakan Candle Square.",
       "UnitTalk_VIE": "Nếu có bất kỳ dịch vụ nào cần thiết, xin hãy sử dụng Candle Square của chúng tôi.",
-      "UnitTalk_HIN": "अगर आपको कभी भी किसी सेवा की आवश्यकता हो, तो कृपया कैंडल स्क्वायर का उपयोग करें।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_018.wav"
     },
@@ -1133,7 +1088,6 @@
       "UnitTalk_THA": "ถ้าอย่างนั้น… ในเมื่อเป็นการมาเยือนครั้งแรก เรามาลองทำ<color=#F7BE45>[การประเมินเบื้องต้น]</color>กันดีไหมคะ?",
       "UnitTalk_IND": "Kalau begitu… karena ini kunjungan pertama Anda, bagaimana kalau kita melakukan <color=#F7BE45>[Uji Evaluasi Dasar]</color>?",
       "UnitTalk_VIE": "Vậy thì… vì đây là lần đầu tiên Đội trưởng đến, chúng ta hãy tiến hành <color=#F7BE45>[Đánh giá cơ bản]</color> nhé?",
-      "UnitTalk_HIN": "तो… चूंकि यह आपकी पहली यात्रा है, क्या हम <color=#F7BE45>[बुनियादी मूल्यांकन मैच]</color> करेंगे?",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_019.wav"
     },
@@ -1158,8 +1112,7 @@
           "JumpAnchorStringId_PRT": "Avaliação Básica?",
           "JumpAnchorStringId_THA": "การประเมินเบื้องต้น?",
           "JumpAnchorStringId_IND": "Uji Evaluasi Dasar?",
-          "JumpAnchorStringId_VIE": "Đánh giá cơ bản?",
-          "JumpAnchorStringId_HIN": "बुनियादी मूल्यांकन मैच?"
+          "JumpAnchorStringId_VIE": "Đánh giá cơ bản?"
         }
       ]
     },
@@ -1183,7 +1136,6 @@
       "UnitTalk_THA": "ใช่ค่ะ ผู้กอบกู้หน้าใหม่จะต้องได้รับการยืนยันความสามารถผ่านการประเมินเบื้องต้นตามกฎระเบียบค่ะ",
       "UnitTalk_IND": "Ya, para Penyelamat baru diwajibkan untuk menguji kemampuan mereka melalui Uji Evaluasi Dasar.",
       "UnitTalk_VIE": "Vâng, theo quy định, các Cứu Thế Chủ mới phải trải qua Đánh giá cơ bản để xác nhận năng lực.",
-      "UnitTalk_HIN": "हाँ, नए उद्धारकर्ताओं को नियमों के अनुसार <color=#F7BE45>बुनियादी मूल्यांकन मैच</color> के माध्यम से अपनी क्षमताओं की पुष्टि करनी होती है।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_020.wav"
     },
@@ -1206,7 +1158,6 @@
       "UnitTalk_THA": "เพื่อป้องกันไม่ให้รับภารกิจที่ไม่เหมาะสมกับความสามารถของตนเองแล้วตกอยู่ในสถานการณ์ลำบากค่ะ",
       "UnitTalk_IND": "Ini untuk mencegah mereka mengambil misi yang tidak sesuai dengan kemampuan mereka dan berakhir dalam kesulitan.",
       "UnitTalk_VIE": "Điều này nhằm ngăn chặn việc Đội trưởng nhận những yêu cầu không phù hợp với khả năng của mình và rơi vào tình thế khó khăn.",
-      "UnitTalk_HIN": "यह उन्हें ऐसी <color=#F7BE45>कार्यों</color> को लेने से रोकने के लिए है जो उनकी क्षमताओं के अनुरूप नहीं हैं और परेशानी में पड़ जाते हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_021.wav"
     },
@@ -1231,8 +1182,7 @@
           "JumpAnchorStringId_PRT": "Entendi.",
           "JumpAnchorStringId_THA": "เข้าใจแล้ว",
           "JumpAnchorStringId_IND": "Aku mengerti.",
-          "JumpAnchorStringId_VIE": "Tôi hiểu rồi.",
-          "JumpAnchorStringId_HIN": "समझ गया।"
+          "JumpAnchorStringId_VIE": "Tôi hiểu rồi."
         }
       ]
     },
@@ -1257,7 +1207,6 @@
       "UnitTalk_THA": "ใช่ค่ะ ฉันคิดว่านี่จะเป็นประสบการณ์ที่ดีสำหรับกัปตันเช่นกันค่ะ",
       "UnitTalk_IND": "Ya, aku yakin ini akan menjadi pengalaman yang baik untuk Komandan juga.",
       "UnitTalk_VIE": "Vâng, tôi nghĩ đây cũng sẽ là một trải nghiệm tốt cho Đội trưởng.",
-      "UnitTalk_HIN": "हाँ, मुझे लगता है कि यह <color=#F7BE45>कप्तान</color> के लिए भी एक अच्छा अनुभव होगा।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_022.wav"
     },
@@ -1281,7 +1230,6 @@
       "UnitTalk_THA": "ถ้าอย่างนั้น เราจะพบกันใหม่ในวันสอบค่ะ",
       "UnitTalk_IND": "Kalau begitu, sampai bertemu kembali di hari ujian.",
       "UnitTalk_VIE": "Vậy thì… chúng ta sẽ gặp lại nhau vào ngày thi.",
-      "UnitTalk_HIN": "तो, हम परीक्षा के दिन पुनः मिलेंगे।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_03_NOA_UNIT_S_MAID_SPEAR_023.wav"
     }

@@ -30,7 +30,6 @@
       "UnitTalk_THA": "ระหว่างการฝึก เซเรสใช้มือลูบใต้จมูกเบา ๆ",
       "UnitTalk_IND": "Selama latihan, Ceres mengusap ringan bagian bawah hidungnya.",
       "UnitTalk_VIE": "Trong lúc luyện tập, Ceres đã nhẹ nhàng xoa nhẹ vùng dưới mũi.",
-      "UnitTalk_HIN": "प्रशिक्षण के दौरान, सेरेस ने अपनी नाक के नीचे हल्के से रगड़ा।",
       "TalkTime": 0.03
     },
     {
@@ -44,14 +43,13 @@
       "UnitTalk_JPN": "すると、手袋が真っ赤に染まっているのが見えた。",
       "UnitTalk_CHN": "手套瞬间染得鲜红。",
       "UnitTalk_TWN": "手套瞬間染得鮮紅。",
-      "UnitTalk_FRA": "Les gants étaient rouges comme du sang.",
-      "UnitTalk_DEU": "Ihre Handschuhe waren blutrot gefärbt.",
-      "UnitTalk_ESP": "Se vio que sus guantes estaban teñidos de un rojo brillante.",
-      "UnitTalk_PRT": "As luvas estavam manchadas de vermelho-vivo.",
-      "UnitTalk_THA": "เห็นถุงมือของเธอเปื้อนเลือดสีแดงฉาน",
-      "UnitTalk_IND": "Sarung tangannya terlihat merah padam.",
-      "UnitTalk_VIE": "Tôi thấy găng tay của cô ấy đã nhuốm màu đỏ tươi.",
-      "UnitTalk_HIN": "दिखा कि दस्ताने खून जैसे लाल हो गए थे।",
+      "UnitTalk_FRA": "J'ai vu le gant rougir.",
+      "UnitTalk_DEU": "Ich sah, wie der Handschuh blutrot war.",
+      "UnitTalk_ESP": "Se vio el guante teñido de rojo.",
+      "UnitTalk_PRT": "Vi a luva ficar vermelha.",
+      "UnitTalk_THA": "เห็นถุงมือเปื้อนเลือดแดงฉาน",
+      "UnitTalk_IND": "Sarung tangan terlihat memerah.",
+      "UnitTalk_VIE": "Chiếc găng tay đỏ rực đã thấm máu.",
       "TalkTime": 0.03
     },
     {
@@ -74,8 +72,7 @@
           "JumpAnchorStringId_PRT": "Ceres! Você está sangrando pelo nariz!",
           "JumpAnchorStringId_THA": "เซเรส! เลือดกำเดาไหล!",
           "JumpAnchorStringId_IND": "Ceres! Kamu sedang menangis!",
-          "JumpAnchorStringId_VIE": "Ceres! Cô bị chảy máu mũi!",
-          "JumpAnchorStringId_HIN": "सेरेस! तुम्हें तो नाक से खून आ रहा है!"
+          "JumpAnchorStringId_VIE": "Ceres! Cô bị chảy máu mũi!"
         }
       ]
     },
@@ -85,7 +82,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "한낱 코피 가지고 요란 떨 것 없다.",
       "UnitTalk_ENG": "It's just a nosebleed. No need to make a fuss.",
@@ -99,7 +96,6 @@
       "UnitTalk_THA": "แค่เลือดกำเดาไหล ไม่ต้องโวยวายหรอก",
       "UnitTalk_IND": "Hanya mimisan, tidak perlu heboh.",
       "UnitTalk_VIE": "Chỉ là chảy máu mũi thôi mà, có gì mà phải làm ầm ĩ.",
-      "UnitTalk_HIN": "सिर्फ़ नाक से खून आने पर इतना नाटक करने की ज़रूरत नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -108,7 +104,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "이런 건 훈련 좀 하다 보면 알아서 멎으니까.",
       "UnitTalk_ENG": "It usually stops on its own after a bit of training.",
@@ -122,14 +118,13 @@
       "UnitTalk_THA": "เดี๋ยวฝึกไปเรื่อย ๆ มันก็หยุดเอง",
       "UnitTalk_IND": "Ini akan berhenti sendiri setelah beberapa latihan.",
       "UnitTalk_VIE": "Cái này chỉ cần luyện tập một chút là tự khắc sẽ hết thôi.",
-      "UnitTalk_HIN": "यह तो थोड़ी ट्रेनिंग के बाद अपने आप रुक जाएगा।",
       "TalkTime": 0.03
     },
     {
       "Uid": 30,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "어제 몇 시까지 훈련했냐고?",
       "UnitTalk_ENG": "How late was I training last night?",
       "UnitTalk_JPN": "昨日、何時までトレーニングしていたのか、だと？",
@@ -142,14 +137,13 @@
       "UnitTalk_THA": "เมื่อวานฝึกถึงกี่โมงเหรอคะ?",
       "UnitTalk_IND": "Sampai jam berapa kamu berlatih kemarin?",
       "UnitTalk_VIE": "Hôm qua cô đã luyện tập đến mấy giờ rồi?",
-      "UnitTalk_HIN": "कल कितने बजे तक ट्रेनिंग की थी?",
       "TalkTime": 0.03
     },
     {
       "Uid": 31,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "...세어 보진 않았는데. 중요한 건가?",
       "UnitTalk_ENG": "...I didn't check the time. Is that important?",
       "UnitTalk_JPN": "…時計など見ていないが。それが重要なことか？",
@@ -162,14 +156,13 @@
       "UnitTalk_THA": "...ไม่ได้นับเลยค่ะ สำคัญด้วยเหรอคะ?",
       "UnitTalk_IND": "...Aku tidak menghitungnya. Apakah itu penting?",
       "UnitTalk_VIE": "...Tôi không đếm. Có quan trọng không?",
-      "UnitTalk_HIN": "...याद नहीं। क्या यह ज़रूरी है?",
       "TalkTime": 0.03
     },
     {
       "Uid": 32,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "이럴 시간 없다, 단장. 훈련이 늦어지고 있잖나.",
       "UnitTalk_ENG": "We don't have time for this, Captain. Training's already behind schedule.",
@@ -183,7 +176,6 @@
       "UnitTalk_THA": "ไม่มีเวลาแล้วค่ะ กัปตัน การฝึกช้าไปแล้วนะคะ",
       "UnitTalk_IND": "Tidak ada waktu untuk ini, Kapten. Latihan jadi terlambat.",
       "UnitTalk_VIE": "Không có thời gian đâu, Đội trưởng. Buổi huấn luyện đang bị chậm trễ rồi.",
-      "UnitTalk_HIN": "अभी समय नहीं है, कमांडर। ट्रेनिंग में देर हो रही है।",
       "TalkTime": 0.03
     },
     {
@@ -200,14 +192,13 @@
           "JumpAnchorStringId_JPN": "今日は絶対に休むんだ。",
           "JumpAnchorStringId_CHN": "你今天必须回去休息。",
           "JumpAnchorStringId_TWN": "你今天必須回去休息。",
-          "JumpAnchorStringId_FRA": "Aujourd'hui, tu vas te reposer, quoi qu'il arrive.",
-          "JumpAnchorStringId_DEU": "Heute musst du unbedingt eine Pause machen.",
-          "JumpAnchorStringId_ESP": "Hoy, sin falta, descansa.",
-          "JumpAnchorStringId_PRT": "Hoje, não tenha dúvida, descanse.",
-          "JumpAnchorStringId_THA": "วันนี้ยังไงก็ต้องพัก",
-          "JumpAnchorStringId_IND": "Hari ini istirahat total.",
-          "JumpAnchorStringId_VIE": "Hôm nay, dù thế nào cũng phải nghỉ ngơi.",
-          "JumpAnchorStringId_HIN": "आज तुम्हें हर हाल में आराम करना होगा।",
+          "JumpAnchorStringId_FRA": "Va te reposer.",
+          "JumpAnchorStringId_DEU": "Erhol dich heute.",
+          "JumpAnchorStringId_ESP": "Hoy descansa sí o sí.",
+          "JumpAnchorStringId_PRT": "Hoje descansa sem falta.",
+          "JumpAnchorStringId_THA": "วันนี้ต้องกลับไปพักนะ",
+          "JumpAnchorStringId_IND": "Hari ini harus istirahat.",
+          "JumpAnchorStringId_VIE": "Hôm nay nhớ về nghỉ ngơi.",
           "JumpAnchorId": "REWARD_ANCHOR_1"
         },
         {
@@ -217,14 +208,13 @@
           "JumpAnchorStringId_JPN": "そこまで言うなら…",
           "JumpAnchorStringId_CHN": "如果你不介意的话…",
           "JumpAnchorStringId_TWN": "如果你不介意的話…",
-          "JumpAnchorStringId_FRA": "Si tu penses que ça va...",
-          "JumpAnchorStringId_DEU": "Wenn du meinst ...",
-          "JumpAnchorStringId_ESP": "Si tú estás bien...",
-          "JumpAnchorStringId_PRT": "Se você diz que está tudo bem...",
-          "JumpAnchorStringId_THA": "ถ้าเจ้า/คุณไม่มีปัญหา...",
-          "JumpAnchorStringId_IND": "Jika kamu bilang begitu...",
-          "JumpAnchorStringId_VIE": "Nếu anh ổn thì...",
-          "JumpAnchorStringId_HIN": "अगर तुम ठीक हो तो...",
+          "JumpAnchorStringId_FRA": "Si ça te va...",
+          "JumpAnchorStringId_DEU": "Wenn du magst...",
+          "JumpAnchorStringId_ESP": "Si te parece bien...",
+          "JumpAnchorStringId_PRT": "Se achares bem...",
+          "JumpAnchorStringId_THA": "ถ้าเธอไม่ว่าอะไร...",
+          "JumpAnchorStringId_IND": "Kalau kamu tak keberatan...",
+          "JumpAnchorStringId_VIE": "Nếu cậu thấy ổn...",
           "JumpAnchorId": "REWARD_ANCHOR_2"
         },
         {
@@ -237,11 +227,10 @@
           "JumpAnchorStringId_FRA": "Donner une potion de ginseng rouge.",
           "JumpAnchorStringId_DEU": "Ich reiche dir den Rotginseng-Vitalitätstrank.",
           "JumpAnchorStringId_ESP": "Le entrega una poción de vitalidad con sabor a ginseng rojo.",
-          "JumpAnchorStringId_PRT": "Ela entregou uma poção de vitalidade de ginseng vermelho.",
+          "JumpAnchorStringId_PRT": "Entrego Poção de Vitalidade sabor Ginseng",
           "JumpAnchorStringId_THA": "ฉันจะส่งยาบำรุงกำลังรสโสมแดงให้",
           "JumpAnchorStringId_IND": "Aku menyerahkan ramuan vitalitas rasa ginseng merah.",
           "JumpAnchorStringId_VIE": "Trao bình thuốc bổ vị hồng sâm.",
-          "JumpAnchorStringId_HIN": "लाल जिनसेंग स्वाद वाला ऊर्जा पोशन दिया।",
           "JumpAnchorId": "REWARD_ANCHOR_3"
         }
       ]
@@ -253,7 +242,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_SUCCESS",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "무른 소리!",
       "UnitTalk_ENG": "That's weak talk!",
@@ -267,7 +256,6 @@
       "UnitTalk_THA": "อ่อนแอ!",
       "UnitTalk_IND": "Omongan lembek!",
       "UnitTalk_VIE": "Thật yếu đuối!",
-      "UnitTalk_HIN": "नरम बात!",
       "TalkTime": 0.03
     },
     {
@@ -276,7 +264,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "고작 코피 때문에 쉬어야 하는 전사는 서부 탈환대에 필요 없…",
       "UnitTalk_ENG": "A warrior who needs rest over a little nosebleed has no place in the Western Liberat—",
       "UnitTalk_JPN": "たかが鼻血くらいで休む戦士なぞ、西部奪還隊には必要な──",
@@ -286,10 +274,9 @@
       "UnitTalk_DEU": "Einen Krieger, der wegen eines simplen Nasenblutens pausieren muss, braucht die Westliche Rückeroberungseinheit nicht …",
       "UnitTalk_ESP": "Un guerrero que tiene que descansar por una simple hemorragia nasal no es necesario en la Unidad de Recuperación del Oeste…",
       "UnitTalk_PRT": "Um guerreiro que precisa descansar por causa de um simples sangramento nasal não é necessário na Unidade de Reconquista Ocidental…",
-      "UnitTalk_THA": "นักรบที่ต้องพักเพราะแค่เลือดกำเดาไหล ไม่จำเป็นสำหรับหน่วยกู้ภัยตะวันตก…",
+      "UnitTalk_THA": "นักรบที่ต้องพักเพราะแค่เลือดกำเดาไหล ไม่จำเป็นในหน่วยยึดคืนตะวันตก…",
       "UnitTalk_IND": "Seorang prajurit yang harus istirahat hanya karena hidung berdarah tidak dibutuhkan di Pasukan Reklamasi Barat…",
-      "UnitTalk_VIE": "Một chiến binh phải nghỉ ngơi chỉ vì chảy máu mũi thì không cần thiết cho Đội Phục Hồi Miền Tây…",
-      "UnitTalk_HIN": "सिर्फ़ नाक से खून आने पर आराम करने वाले योद्धा की पश्चिम मुक्ति दल को ज़रूरत नहीं है…",
+      "UnitTalk_VIE": "Chiến sĩ phải nghỉ ngơi chỉ vì chảy máu cam thì Đội Giải Phóng Miền Tây không cần…",
       "TalkTime": 0.03
     },
     {
@@ -312,8 +299,7 @@
           "JumpAnchorStringId_PRT": "Mas agora, eu sou a comandante.",
           "JumpAnchorStringId_THA": "แต่ตอนนี้ฉันคือผู้บัญชาการ",
           "JumpAnchorStringId_IND": "Tapi sekarang, akulah yang memegang komando.",
-          "JumpAnchorStringId_VIE": "Nhưng bây giờ tôi là người chỉ huy.",
-          "JumpAnchorStringId_HIN": "लेकिन अभी मैं कमांडर हूँ।"
+          "JumpAnchorStringId_VIE": "Nhưng bây giờ tôi là người chỉ huy."
         }
       ]
     },
@@ -323,7 +309,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "...큭.",
       "UnitTalk_ENG": "...Kgh.",
@@ -337,7 +323,6 @@
       "UnitTalk_THA": "...กึ๊ก.",
       "UnitTalk_IND": "...Ugh.",
       "UnitTalk_VIE": "...khụ.",
-      "UnitTalk_HIN": "...उफ़।",
       "TalkTime": 0.03
     },
     {
@@ -346,7 +331,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "알았다.",
       "UnitTalk_ENG": "Fine.",
       "UnitTalk_JPN": "分かった。",
@@ -359,7 +344,6 @@
       "UnitTalk_THA": "เข้าใจแล้ว",
       "UnitTalk_IND": "Baiklah.",
       "UnitTalk_VIE": "Được rồi.",
-      "UnitTalk_HIN": "ठीक है।",
       "TalkTime": 0.03
     },
     {
@@ -368,7 +352,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "단장의 지휘권을 존중하지.",
       "UnitTalk_ENG": "I'll defer to your command.",
       "UnitTalk_JPN": "団長の指揮に従おう。",
@@ -381,7 +365,6 @@
       "UnitTalk_THA": "ฉันจะเคารพการบัญชาการของหัวหน้า",
       "UnitTalk_IND": "Aku akan menghormati wewenang komando Kapten.",
       "UnitTalk_VIE": "Tôi sẽ tôn trọng quyền chỉ huy của Đội trưởng.",
-      "UnitTalk_HIN": "मैं कमांडर के आदेश का सम्मान करती हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -403,7 +386,6 @@
       "UnitTalk_THA": "โชคดีที่เลือดกำเดาหยุดเร็วกว่าที่คิด แต่ก็ทำให้เซเรสต้องพักไปนาน",
       "UnitTalk_IND": "Untungnya, mimisan itu berhenti lebih cepat dari yang diperkirakan, tetapi Ceres harus istirahat lama.",
       "UnitTalk_VIE": "May mắn là máu mũi ngừng chảy nhanh hơn tôi nghĩ, nhưng Ceres đã phải nghỉ ngơi một thời gian dài.",
-      "UnitTalk_HIN": "शुक्र है, नाक से खून उम्मीद से जल्दी रुक गया, लेकिन सेरेस को लंबे समय तक आराम करना पड़ा।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -421,7 +403,7 @@
       "WaitTime": 0.0,
       "BgCrash": 0.4,
       "BgCrashTime": 0.4,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "또, 또 긴장감 없는 소리!",
       "UnitTalk_ENG": "Again with the slack talk!",
@@ -429,20 +411,19 @@
       "UnitTalk_CHN": "又、又在说松懈的话！",
       "UnitTalk_TWN": "又、又在說鬆懈的話！",
       "UnitTalk_FRA": "Encore, encore des paroles sans tension !",
-      "UnitTalk_DEU": "Wieder so ein entspannter Ton!",
+      "UnitTalk_DEU": "Wieder so ein gelangweiltes Geplapper!",
       "UnitTalk_ESP": "¡Otra vez esa falta de tensión!",
       "UnitTalk_PRT": "De novo, essa conversa é chata!",
       "UnitTalk_THA": "อีกแล้วนะ เสียงที่ไร้ความตึงเครียดแบบนี้!",
       "UnitTalk_IND": "Lagi-lagi, suara tanpa ketegangan!",
       "UnitTalk_VIE": "Lại là cái giọng thiếu nghiêm túc đó!",
-      "UnitTalk_HIN": "फिर, वही तनाव-रहित बात!",
       "TalkTime": 0.03
     },
     {
       "Uid": 36,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "고작 코피 따위로 쉬어야 하는 전사는 서부 탈환대에 필요 없…!",
       "UnitTalk_ENG": "A warrior who needs rest over a little nosebleed has no place in the Western Liberat—",
       "UnitTalk_JPN": "たかが鼻血くらいで休む戦士なぞ、西部奪還隊には必要な──！",
@@ -455,14 +436,13 @@
       "UnitTalk_THA": "นักรบที่ต้องพักเพราะแค่เลือดกำเดาไหล ไม่จำเป็นสำหรับหน่วยทวงคืนตะวันตก...!",
       "UnitTalk_IND": "Prajurit yang hanya mengandalkan kopi tidak diperlukan di Pasukan Reklamasi Barat…!",
       "UnitTalk_VIE": "Một chiến binh phải nghỉ ngơi vì chảy máu cam thì không cần thiết ở Đội Giải Cứu Miền Tây…!",
-      "UnitTalk_HIN": "\"महज़ नाक से खून बहने से आराम करने वाले योद्धा को पश्चिम पुनरुद्धार दल में ज़रूरत नहीं…!\"",
       "TalkTime": 0.03
     },
     {
       "Uid": 37,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "…앗, 쌍코피.",
       "UnitTalk_ENG": "...Ah, now it's both nostrils.",
@@ -476,14 +456,13 @@
       "UnitTalk_THA": "…อ๊ะ เลือดกำเดาไหลสองข้าง",
       "UnitTalk_IND": "…Aduh, mimisan ganda.",
       "UnitTalk_VIE": "…Ồ, chảy máu cả hai bên.",
-      "UnitTalk_HIN": "...ओह, दोनों नथुनों से खून बह रहा है।",
       "TalkTime": 0.03
     },
     {
       "Uid": 38,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "EmotionEffect": "THINK2",
       "UnitTalk_KOR": "…",
       "UnitTalk_ENG": "...",
@@ -497,14 +476,13 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
       "Uid": 39,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "흥, 이 정도는...",
       "UnitTalk_ENG": "Hmph. This is nothing...",
@@ -518,7 +496,6 @@
       "UnitTalk_THA": "หึ แค่นี้เอง…",
       "UnitTalk_IND": "Hmph, hanya segini...",
       "UnitTalk_VIE": "Hừm, chừng này thì...",
-      "UnitTalk_HIN": "हम्म, बस इतना ही…",
       "TalkTime": 0.03
     },
     {
@@ -539,8 +516,7 @@
           "JumpAnchorStringId_PRT": "Fica quieto!",
           "JumpAnchorStringId_THA": "เงียบๆพักผ่อนเถอะ!",
           "JumpAnchorStringId_IND": "Diamlah sebentar!",
-          "JumpAnchorStringId_VIE": "Yên tĩnh nghỉ!",
-          "JumpAnchorStringId_HIN": "चुपचाप आराम करो!"
+          "JumpAnchorStringId_VIE": "Yên tĩnh nghỉ!"
         }
       ]
     },
@@ -561,7 +537,6 @@
       "UnitTalk_THA": "แม้จะพักไปนาน แต่เลือดกำเดาของเซเรสก็ยังไม่หยุดไหลเสียที",
       "UnitTalk_IND": "Meskipun sudah lama beristirahat, mimisan Ceres tidak kunjung berhenti.",
       "UnitTalk_VIE": "Dù đã nghỉ ngơi một thời gian dài, máu cam của Ceres vẫn không ngừng chảy.",
-      "UnitTalk_HIN": "काफी देर आराम करने के बावजूद, सेरेस का नाक से खून बहना बंद नहीं हुआ।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -577,7 +552,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2_SUCCESS",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "올바른 선택이다, 단장.",
       "UnitTalk_ENG": "You made the right call, Captain.",
@@ -591,14 +566,13 @@
       "UnitTalk_THA": "เป็นการตัดสินใจที่ถูกต้องค่ะ กัปตัน",
       "UnitTalk_IND": "Pilihan yang tepat, Kapten.",
       "UnitTalk_VIE": "Đó là một lựa chọn đúng đắn, Đội trưởng.",
-      "UnitTalk_HIN": "यह सही चुनाव है, कमांडर।",
       "TalkTime": 0.03
     },
     {
       "Uid": 45,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "몸이 피곤한 상태에서 싸우는 것도 좋은 경험이다.",
       "UnitTalk_ENG": "Fighting while exhausted is also valuable experience.",
@@ -612,27 +586,25 @@
       "UnitTalk_THA": "การต่อสู้ในสภาพที่ร่างกายอ่อนล้าก็เป็นประสบการณ์ที่ดีเช่นกัน",
       "UnitTalk_IND": "Bertarung dalam kondisi lelah juga merupakan pengalaman yang baik.",
       "UnitTalk_VIE": "Chiến đấu trong tình trạng mệt mỏi cũng là một kinh nghiệm tốt.",
-      "UnitTalk_HIN": "थके हुए शरीर से लड़ना भी एक अच्छा अनुभव है।",
       "TalkTime": 0.03
     },
     {
       "Uid": 46,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "공허체들이 밤이나 휴일에 쳐들어오지 않는 것도 아니니까.",
       "UnitTalk_ENG": "It's not like Voidborns stop attacking at night or on holidays.",
       "UnitTalk_JPN": "<r=ヴォイドボーン>空虚体</r>は、休日や夜中に攻め込んで来る可能性もあるのだからな。",
       "UnitTalk_CHN": "虚空体又不会专挑夜晚或假日进攻。",
       "UnitTalk_TWN": "虛空體又不會專挑夜晚或假日進攻。",
-      "UnitTalk_FRA": "Car les Entités du Vide ne s'attaquent pas seulement la nuit ou les jours fériés.",
+      "UnitTalk_FRA": "Les Entités du Vide n'attaquent pas uniquement la nuit ou les jours fériés.",
       "UnitTalk_DEU": "Denn die Leerenwesen greifen nicht nur nachts oder an Feiertagen an.",
-      "UnitTalk_ESP": "Porque las Entidades del Vacío no solo atacan de noche o en días festivos.",
+      "UnitTalk_ESP": "No es que los Vacíos no ataquen de noche o en festivos.",
       "UnitTalk_PRT": "Os Voids não deixam de atacar à noite ou em feriados.",
       "UnitTalk_THA": "เพราะพวกสิ่งมีชีวิตแห่งความว่างเปล่าก็ไม่ได้บุกมาแค่ตอนกลางคืนหรือวันหยุดนี่คะ",
       "UnitTalk_IND": "Karena Void Entities juga bisa menyerang di malam hari atau hari libur.",
       "UnitTalk_VIE": "Vì các Thực Thể Hư Không cũng không phải là không tấn công vào ban đêm hay ngày nghỉ.",
-      "UnitTalk_HIN": "क्योंकि ऐसा नहीं है कि शून्य प्राणी रात में या छुट्टी पर हमला नहीं करते।",
       "TalkTime": 0.03
     },
     {
@@ -653,8 +625,7 @@
           "JumpAnchorStringId_PRT": "Certo, então vamos lá!",
           "JumpAnchorStringId_THA": "ดีค่ะ งั้นมาลองดู!",
           "JumpAnchorStringId_IND": "Baiklah, mari kita coba!",
-          "JumpAnchorStringId_VIE": "Được thôi, vậy thì làm đi!",
-          "JumpAnchorStringId_HIN": "ठीक है, तो चलो करते हैं!"
+          "JumpAnchorStringId_VIE": "Được thôi, vậy thì làm đi!"
         }
       ]
     },
@@ -675,7 +646,6 @@
       "UnitTalk_THA": "เซเรสเอาผ้ามาซับใต้จมูกอย่างลวก ๆ แล้วกลับไปฝึกต่อ…",
       "UnitTalk_IND": "Ceres melanjutkan latihan hanya dengan menempelkan kain di bawah hidungnya…",
       "UnitTalk_VIE": "Ceres chỉ đơn giản dùng giẻ lau mũi rồi tiếp tục huấn luyện…",
-      "UnitTalk_HIN": "सेरेस ने अपनी नाक के नीचे बस एक कपड़ा लगाकर प्रशिक्षण फिर से शुरू किया…",
       "TalkTime": 0.03
     },
     {
@@ -694,7 +664,6 @@
       "UnitTalk_THA": "และทำตามตารางงานทั้งหมดได้โดยไม่มีปัญหา",
       "UnitTalk_IND": "Dan menyelesaikan semua jadwal tanpa masalah.",
       "UnitTalk_VIE": "Và hoàn thành tất cả các lịch trình mà không gặp vấn đề gì.",
-      "UnitTalk_HIN": "और बिना किसी समस्या के सभी कार्यक्रम पूरे किए।",
       "TalkTime": 0.03
     },
     {
@@ -710,7 +679,7 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "StartFxSoundName": "SFX_CUTSCENE_EMOTION_UPSET.wav",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "괜찮지 않더라도 멈추면 안돼!",
       "UnitTalk_ENG": "Even if I'm not okay, I can't stop!",
@@ -724,14 +693,13 @@
       "UnitTalk_THA": "ถึงจะไม่ไหวก็ห้ามหยุดเด็ดขาด!",
       "UnitTalk_IND": "Meskipun tidak baik-baik saja, jangan berhenti!",
       "UnitTalk_VIE": "Dù không ổn cũng không được dừng lại!",
-      "UnitTalk_HIN": "अगर तुम ठीक नहीं हो, तो भी रुकना नहीं चाहिए!",
       "TalkTime": 0.03
     },
     {
       "Uid": 52,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "코피가 나도, 팔다리가 잘려도 끝까지 싸우는 것이 서부의 전사!",
       "UnitTalk_ENG": "Even with a nosebleed or a missing limb, a Western warrior keeps fighting!",
@@ -745,14 +713,13 @@
       "UnitTalk_THA": "แม้เลือดกำเดาจะไหล แขนขาจะขาด ก็ต้องสู้จนถึงที่สุด นั่นแหละคือนักรบแห่งตะวันตก!",
       "UnitTalk_IND": "Meskipun mimisan, meskipun tangan dan kaki terputus, teruslah bertarung sampai akhir, itulah prajurit Barat!",
       "UnitTalk_VIE": "Dù chảy máu cam, dù tay chân bị chặt đứt, chiến binh miền Tây vẫn phải chiến đấu đến cùng!",
-      "UnitTalk_HIN": "चाहे नाक से खून बहे, या हाथ-पैर कट जाएँ, अंत तक लड़ना ही पश्चिम के योद्धा का धर्म है!",
       "TalkTime": 0.03
     },
     {
       "Uid": 53,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "죽을 만큼 피곤하다는 건 변명도 못 된다.",
       "UnitTalk_ENG": "Being tired enough to die isn't even an excuse.",
       "UnitTalk_JPN": "死ぬほど疲れた、などという言い訳は通用しない。",
@@ -765,7 +732,6 @@
       "UnitTalk_THA": "การบอกว่าเหนื่อยแทบตายก็ใช้เป็นข้ออ้างไม่ได้หรอก",
       "UnitTalk_IND": "Terlalu lelah sampai mati pun bukan alasan.",
       "UnitTalk_VIE": "Mệt mỏi đến chết cũng không phải là lý do để biện minh.",
-      "UnitTalk_HIN": "इतना थक जाना कि मर जाओ, यह भी कोई बहाना नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -786,8 +752,7 @@
           "JumpAnchorStringId_PRT": "Tão cansado quanto a morte…?",
           "JumpAnchorStringId_THA": "เหนื่อยแทบตาย…งั้นเหรอ?",
           "JumpAnchorStringId_IND": "Sangat lelah sampai mati…?",
-          "JumpAnchorStringId_VIE": "Mệt mỏi đến chết sao…?",
-          "JumpAnchorStringId_HIN": "इतना थक जाना कि मर जाओ…?"
+          "JumpAnchorStringId_VIE": "Mệt mỏi đến chết sao…?"
         }
       ]
     },
@@ -808,7 +773,6 @@
       "UnitTalk_THA": "เซเรสเอาผ้ามาซับใต้จมูกอย่างลวก ๆ แล้วกลับไปฝึกต่อ…",
       "UnitTalk_IND": "Ceres melanjutkan latihan hanya dengan menempelkan kain di bawah hidungnya, tapi...",
       "UnitTalk_VIE": "Ceres chỉ đơn giản dùng giẻ lau mũi rồi tiếp tục huấn luyện, nhưng...",
-      "UnitTalk_HIN": "सेरेस ने अपनी नाक के नीचे बस एक कपड़ा लगाकर प्रशिक्षण फिर से शुरू किया, लेकिन…",
       "TalkTime": 0.03
     },
     {
@@ -827,7 +791,6 @@
       "UnitTalk_THA": "เลือดกำเดาไหลนานกว่าที่คิด…",
       "UnitTalk_IND": "Mimisan itu berlangsung lebih lama dari yang kukira…",
       "UnitTalk_VIE": "Máu mũi chảy lâu hơn tôi nghĩ…",
-      "UnitTalk_HIN": "नाक से खून आना जितना सोचा था, उससे ज़्यादा देर तक नहीं रुका…",
       "TalkTime": 0.03
     },
     {
@@ -844,7 +807,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_3",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "…활력 포션? 홍삼맛? ",
       "UnitTalk_ENG": "...A Vitality Potion? Red ginseng flavor? ",
@@ -858,7 +821,6 @@
       "UnitTalk_THA": "…โพชั่นพลังชีวิต? รสโสมแดง? ",
       "UnitTalk_IND": "…Ramuan vitalitas? Rasa ginseng?",
       "UnitTalk_VIE": "…Thuốc hồi phục? Vị hồng sâm?",
-      "UnitTalk_HIN": "…जीवन शक्ति औषधि? जिनसेंग का स्वाद?",
       "TalkTime": 0.03
     },
     {
@@ -867,7 +829,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "이런 걸 어디서…",
       "UnitTalk_ENG": "Where did you even get this...?",
       "UnitTalk_JPN": "こんなものをどこで…",
@@ -880,7 +842,6 @@
       "UnitTalk_THA": "ของแบบนี้หาได้จากไหน…",
       "UnitTalk_IND": "Ini dari mana…",
       "UnitTalk_VIE": "Thứ này ở đâu ra vậy…",
-      "UnitTalk_HIN": "यह सब कहाँ से…",
       "TalkTime": 0.03
     },
     {
@@ -903,8 +864,7 @@
           "JumpAnchorStringId_PRT": "Foi um pouco difícil de conseguir.",
           "JumpAnchorStringId_THA": "กว่าจะหามาได้ก็ลำบากหน่อย",
           "JumpAnchorStringId_IND": "Aku sedikit kesulitan mencarinya.",
-          "JumpAnchorStringId_VIE": "Khó khăn lắm mới tìm được đấy.",
-          "JumpAnchorStringId_HIN": "इसे ढूँढने में थोड़ी मेहनत लगी।"
+          "JumpAnchorStringId_VIE": "Khó khăn lắm mới tìm được đấy."
         }
       ]
     },
@@ -928,8 +888,7 @@
           "JumpAnchorStringId_PRT": "Você vai beber, certo?",
           "JumpAnchorStringId_THA": "จะดื่มไหม?",
           "JumpAnchorStringId_IND": "Kau akan meminumnya, kan?",
-          "JumpAnchorStringId_VIE": "Uống chứ?",
-          "JumpAnchorStringId_HIN": "पियोगे?"
+          "JumpAnchorStringId_VIE": "Uống chứ?"
         }
       ]
     },
@@ -939,7 +898,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "아, 응…",
       "UnitTalk_ENG": "Ah... yeah...",
       "UnitTalk_JPN": "あ、あぁ…",
@@ -952,7 +911,6 @@
       "UnitTalk_THA": "อ่า, อืม…",
       "UnitTalk_IND": "Ah, um…",
       "UnitTalk_VIE": "À, ừm…",
-      "UnitTalk_HIN": "आह, उम्म…",
       "TalkTime": 0.03
     },
     {
@@ -961,7 +919,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "고맙다, 단장.",
       "UnitTalk_ENG": "Thanks, Captain.",
@@ -975,7 +933,6 @@
       "UnitTalk_THA": "ขอบคุณค่ะ กัปตัน",
       "UnitTalk_IND": "Terima kasih, Kapten.",
       "UnitTalk_VIE": "Cảm ơn, Đội trưởng.",
-      "UnitTalk_HIN": "धन्यवाद, कमांडर।",
       "TalkTime": 0.03
     },
     {
@@ -997,7 +954,6 @@
       "UnitTalk_THA": "โชคดีที่หลังจากดื่มโพชั่นไปไม่นาน เลือดกำเดาก็หยุดไหล",
       "UnitTalk_IND": "Untungnya, tidak lama setelah meminum ramuan itu, mimisan berhenti.",
       "UnitTalk_VIE": "May mắn thay, không lâu sau khi uống thuốc, máu mũi đã ngừng chảy.",
-      "UnitTalk_HIN": "सौभाग्य से, औषधि पीने के कुछ ही देर बाद नाक से खून आना बंद हो गया।",
       "TalkTime": 0.03
     },
     {

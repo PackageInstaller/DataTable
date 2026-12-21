@@ -1,0 +1,49 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_1_B",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_WIZARD_MARBLE_BLACK_EVENT_STROY_00", // 공허체 은둔자
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 6000,
+               "NST_NV_RATE_HP": 15000
+            }
+          },
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_EVENT_STORY_00", // 공허체 추적자
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 6000,
+              "NST_NV_RATE_HP": 19000
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_EVENT_STORY_00", // 공허체 추적자
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 6000,
+              "NST_NV_RATE_HP": 19000
+            }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_WIZARD_MARBLE_BLACK_EVENT_STROY_00",  // 공허체 은둔자 
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 6000,
+               "NST_NV_RATE_HP": 15000
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

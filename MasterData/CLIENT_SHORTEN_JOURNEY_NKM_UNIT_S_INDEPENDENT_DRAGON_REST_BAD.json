@@ -11,7 +11,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_REST",
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "EmotionEffect": "STRESS"
     },
@@ -31,7 +31,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> บอกว่าเธอโต้รุ่งเพราะจู่ ๆ ก็เกิดแรงบันดาลใจขึ้นมา…",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> berkata dia begadang karena inspirasi yang tiba-tiba muncul…",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> nói rằng cô ấy đã thức trắng đêm vì một nguồn cảm hứng bất chợt…",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> ने कहा कि अचानक प्रेरणा मिलने के कारण वह रात भर जागती रही…",
       "TalkTime": 0.03
     }
   ]

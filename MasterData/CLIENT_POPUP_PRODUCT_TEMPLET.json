@@ -40,6 +40,23 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "ProductId" : 900003,
+          "ShopTabStrId" : "SHOP_CASH_POPUP_FIRST_02",
+          "ShopTabIndex" : 0,
+          "ProductType" : "SPT_NORMAL",
+          "ItemId" : 35000354,
+          "PaidValue" : 1,
+          "ProductImg" : "CASH_PRODUCT_PACKAGE_FIRST_PURCHASE_01_SLOT.png",
+          "ShopSort" : 0,
+          "PriceKrw" : 22000,
+          "PriceUsd" : 14.99,
+          "PriceJpy" : 2400,
+          "EfficiencyUI" : 2000,
+          "MailTitle" : "SI_SHOP_CASH_MAIL_TITELE_POP_UP_NAME@@SI_NORMAL_ITEM_NAME_35000350",
+          "MailDesc" : "SI_SHOP_CASH_MAIL_DESC@@SI_NORMAL_ITEM_NAME_35000350"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "ProductId" : 1000001,
           "ShopTabStrId" : "SHOP_CASH_POPUP",
           "ShopTabIndex" : 0,

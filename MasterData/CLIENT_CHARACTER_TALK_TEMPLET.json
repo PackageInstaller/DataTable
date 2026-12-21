@@ -10784,6 +10784,507 @@
           "StringId" : "1005_EVENT_RANDOM_ACCIDENT_03"
         },
         {
+          "UnitId" : 1040,
+          "ForceMotion" : "SMILE",
+          "ForceEmotionEffect" : "FUN",
+          "CharacterTalkKey" : "GREATSUCCESS1",
+          "StringId" : "1040_GREATSUCCESS1"
+        },
+        {
+          "UnitId" : 1040,
+          "CharacterTalkKey" : "GREATSUCCESS2",
+          "StringId" : "1040_GREATSUCCESS2"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "USN_UI_REST_START",
+          "CharacterTalkKey" : "PF_OF_STAR_STORE_01",
+          "StringId" : "1040_PF_OF_STAR_STORE_01"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SPECIAL",
+          "CharacterTalkKey" : "EVENT_FIXED_CHARM_02_01",
+          "StringId" : "1040_EVENT_FIXED_CHARM_02_01"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SPECIAL",
+          "CharacterTalkKey" : "EVENT_FIXED_CHALLENGE_01_01",
+          "StringId" : "1040_EVENT_FIXED_CHALLENGE_01_01"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SPECIAL",
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_03",
+          "StringId" : "1040_EVENT_FIXED_MEMORY_02_03"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "USN_UI_REST_START",
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_04",
+          "StringId" : "1040_EVENT_FIXED_MEMORY_02_04"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_05",
+          "StringId" : "1040_EVENT_FIXED_MEMORY_02_05"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SPECIAL",
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_06",
+          "StringId" : "1040_EVENT_FIXED_MEMORY_02_06"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SURPRISE",
+          "ForceEmotionEffect" : "EMARK",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_01_01",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_01_01"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SAD",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_01_02",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_01_02"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SURPRISE",
+          "ForceEmotionEffect" : "EMARK",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_02_01",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_02_01"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "USN_UI_REST_START",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_02_02",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_02_02"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SPECIAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_03_03",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_03_03"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SMILE",
+          "ForceEmotionEffect" : "FUN",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_03_04",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_03_04"
+        },
+        {
+          "UnitId" : 1040,
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_04_01",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_04_01"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_04_02",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_04_02"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SURPRISE",
+          "ForceEmotionEffect" : "EMARK",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_05_01",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_05_01"
+        },
+        {
+          "UnitId" : 1040,
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_05_02",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_05_02"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SMILE",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_06_01",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_06_01"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "USN_UI_REST_START",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_06_02",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_06_02"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SAD",
+          "ForceEmotionEffect" : "STRESS",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_07_01",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_07_01"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_07_02",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_07_02"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "USN_UI_REST_START",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_08_01",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_08_01"
+        },
+        {
+          "UnitId" : 1040,
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_08_02",
+          "StringId" : "1040_EVENT_RANDOM_WEATHER_08_02"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SPECIAL",
+          "CharacterTalkKey" : "EVENT_FIXED_FLORA_01_01",
+          "StringId" : "1040_EVENT_FIXED_FLORA_01_01"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SMILE",
+          "CharacterTalkKey" : "EVENT_FIXED_FLORA_02_01",
+          "StringId" : "1040_EVENT_FIXED_FLORA_02_01"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SURPRISE",
+          "ForceEmotionEffect" : "EMARK",
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_01_01",
+          "StringId" : "1040_EVENT_FIXED_KALAID_01_01"
+        },
+        {
+          "UnitId" : 1040,
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_01_02",
+          "StringId" : "1040_EVENT_FIXED_KALAID_01_02"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "ANGRY",
+          "ForceEmotionEffect" : "UPSET",
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_02_01",
+          "StringId" : "1040_EVENT_FIXED_KALAID_02_01"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SPECIAL",
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_02_02",
+          "StringId" : "1040_EVENT_FIXED_KALAID_02_02"
+        },
+        {
+          "UnitId" : 1040,
+          "CharacterTalkKey" : "EVENT_RANDOM_FOOD_01",
+          "StringId" : "1040_EVENT_RANDOM_FOOD_01"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SMILE",
+          "ForceEmotionEffect" : "FUN",
+          "CharacterTalkKey" : "EVENT_RANDOM_FOOD_02",
+          "StringId" : "1040_EVENT_RANDOM_FOOD_02"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "USN_UI_REST_START",
+          "CharacterTalkKey" : "EVENT_RANDOM_WALK_01",
+          "StringId" : "1040_EVENT_RANDOM_WALK_01"
+        },
+        {
+          "UnitId" : 1040,
+          "CharacterTalkKey" : "EVENT_RANDOM_WALK_02",
+          "StringId" : "1040_EVENT_RANDOM_WALK_02"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SPECIAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_TALK_01",
+          "StringId" : "1040_EVENT_RANDOM_TALK_01"
+        },
+        {
+          "UnitId" : 1040,
+          "CharacterTalkKey" : "EVENT_RANDOM_TALK_02",
+          "StringId" : "1040_EVENT_RANDOM_TALK_02"
+        },
+        {
+          "UnitId" : 1040,
+          "CharacterTalkKey" : "EVENT_RANDOM_WATCH_01",
+          "StringId" : "1040_EVENT_RANDOM_WATCH_01"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SPECIAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_WATCH_02",
+          "StringId" : "1040_EVENT_RANDOM_WATCH_02"
+        },
+        {
+          "UnitId" : 1040,
+          "ForceMotion" : "SAD",
+          "ForceEmotionEffect" : "STRESS",
+          "CharacterTalkKey" : "EVENT_RANDOM_ACCIDENT_01",
+          "StringId" : "1040_EVENT_RANDOM_ACCIDENT_01"
+        },
+        {
+          "UnitId" : 1040,
+          "CharacterTalkKey" : "EVENT_RANDOM_ACCIDENT_02",
+          "StringId" : "1040_EVENT_RANDOM_ACCIDENT_02"
+        },
+        {
+          "UnitId" : 1040,
+          "CharacterTalkKey" : "EVENT_RANDOM_ACCIDENT_03",
+          "StringId" : "1040_EVENT_RANDOM_ACCIDENT_03"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "USN_UI_REST_START",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "GREATSUCCESS1",
+          "StringId" : "1039_GREATSUCCESS1"
+        },
+        {
+          "UnitId" : 1039,
+          "CharacterTalkKey" : "GREATSUCCESS2",
+          "StringId" : "1039_GREATSUCCESS2"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "USN_UI_REST_START",
+          "CharacterTalkKey" : "PF_OF_STAR_STORE_01",
+          "StringId" : "1039_PF_OF_STAR_STORE_01"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "USN_UI_TOUCH",
+          "CharacterTalkKey" : "EVENT_FIXED_CHARM_02_01",
+          "StringId" : "1039_EVENT_FIXED_CHARM_02_01"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "SURPRISE",
+          "CharacterTalkKey" : "EVENT_FIXED_CHALLENGE_01_01",
+          "StringId" : "1039_EVENT_FIXED_CHALLENGE_01_01"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_03",
+          "StringId" : "1039_EVENT_FIXED_MEMORY_02_03"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "USN_UI_REST_START",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_04",
+          "StringId" : "1039_EVENT_FIXED_MEMORY_02_04"
+        },
+        {
+          "UnitId" : 1039,
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_05",
+          "StringId" : "1039_EVENT_FIXED_MEMORY_02_05"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "SMILE",
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_06",
+          "StringId" : "1039_EVENT_FIXED_MEMORY_02_06"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_01_01",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_01_01"
+        },
+        {
+          "UnitId" : 1039,
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_01_02",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_01_02"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "ANGRY",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_02_01",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_02_01"
+        },
+        {
+          "UnitId" : 1039,
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_02_02",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_02_02"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "SMILE",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_03_03",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_03_03"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_03_04",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_03_04"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "USN_UI_REST_START",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_04_01",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_04_01"
+        },
+        {
+          "UnitId" : 1039,
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_04_02",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_04_02"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "SAD",
+          "ForceEmotionEffect" : "EMARK",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_05_01",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_05_01"
+        },
+        {
+          "UnitId" : 1039,
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_05_02",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_05_02"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "USN_UI_REST_START",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_06_01",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_06_01"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "SMILE",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_06_02",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_06_02"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_07_01",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_07_01"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceEmotionEffect" : "QMARK",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_07_02",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_07_02"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "SPECIAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_08_01",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_08_01"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "SMILE",
+          "ForceEmotionEffect" : "FUN",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_08_02",
+          "StringId" : "1039_EVENT_RANDOM_WEATHER_08_02"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "USN_UI_REST_START",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_FIXED_FLORA_01_01",
+          "StringId" : "1039_EVENT_FIXED_FLORA_01_01"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "ANGRY",
+          "CharacterTalkKey" : "EVENT_FIXED_FLORA_02_01",
+          "StringId" : "1039_EVENT_FIXED_FLORA_02_01"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "USN_UI_REST_START",
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_01_01",
+          "StringId" : "1039_EVENT_FIXED_KALAID_01_01"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_01_02",
+          "StringId" : "1039_EVENT_FIXED_KALAID_01_02"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "SAD",
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_02_01",
+          "StringId" : "1039_EVENT_FIXED_KALAID_02_01"
+        },
+        {
+          "UnitId" : 1039,
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_02_02",
+          "StringId" : "1039_EVENT_FIXED_KALAID_02_02"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "USN_UI_REST_START",
+          "CharacterTalkKey" : "EVENT_RANDOM_FOOD_01",
+          "StringId" : "1039_EVENT_RANDOM_FOOD_01"
+        },
+        {
+          "UnitId" : 1039,
+          "CharacterTalkKey" : "EVENT_RANDOM_FOOD_02",
+          "StringId" : "1039_EVENT_RANDOM_FOOD_02"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "USN_UI_TOUCH",
+          "CharacterTalkKey" : "EVENT_RANDOM_WALK_01",
+          "StringId" : "1039_EVENT_RANDOM_WALK_01"
+        },
+        {
+          "UnitId" : 1039,
+          "CharacterTalkKey" : "EVENT_RANDOM_WALK_02",
+          "StringId" : "1039_EVENT_RANDOM_WALK_02"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "SMILE",
+          "ForceEmotionEffect" : "FUN",
+          "CharacterTalkKey" : "EVENT_RANDOM_TALK_01",
+          "StringId" : "1039_EVENT_RANDOM_TALK_01"
+        },
+        {
+          "UnitId" : 1039,
+          "CharacterTalkKey" : "EVENT_RANDOM_TALK_02",
+          "StringId" : "1039_EVENT_RANDOM_TALK_02"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "USN_UI_REST_START",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_RANDOM_WATCH_01",
+          "StringId" : "1039_EVENT_RANDOM_WATCH_01"
+        },
+        {
+          "UnitId" : 1039,
+          "CharacterTalkKey" : "EVENT_RANDOM_WATCH_02",
+          "StringId" : "1039_EVENT_RANDOM_WATCH_02"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "SPECIAL",
+          "ForceEmotionEffect" : "STRESS",
+          "CharacterTalkKey" : "EVENT_RANDOM_ACCIDENT_01",
+          "StringId" : "1039_EVENT_RANDOM_ACCIDENT_01"
+        },
+        {
+          "UnitId" : 1039,
+          "CharacterTalkKey" : "EVENT_RANDOM_ACCIDENT_02",
+          "StringId" : "1039_EVENT_RANDOM_ACCIDENT_02"
+        },
+        {
+          "UnitId" : 1039,
+          "ForceMotion" : "NORMAL",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_RANDOM_ACCIDENT_03",
+          "StringId" : "1039_EVENT_RANDOM_ACCIDENT_03"
+        },
+        {
           "UnitId" : 1058,
           "CharacterTalkKey" : "GREATSUCCESS1",
           "StringId" : "1058_GREATSUCCESS1"
@@ -11019,6 +11520,533 @@
           "ForceEmotionEffect" : "DESPAIR",
           "CharacterTalkKey" : "EVENT_RANDOM_ACCIDENT_03",
           "StringId" : "1058_EVENT_RANDOM_ACCIDENT_03"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "NORMAL",
+          "ForceEmotionEffect" : "QMARK",
+          "CharacterTalkKey" : "GREATSUCCESS1",
+          "StringId" : "1061_GREATSUCCESS1"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "ANGRY",
+          "CharacterTalkKey" : "GREATSUCCESS2",
+          "StringId" : "1061_GREATSUCCESS2"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SAD",
+          "ForceEmotionEffect" : "SIGH",
+          "CharacterTalkKey" : "PF_OF_STAR_STORE_01",
+          "StringId" : "1061_PF_OF_STAR_STORE_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "ANGRY",
+          "CharacterTalkKey" : "EVENT_FIXED_CHARM_02_01",
+          "StringId" : "1061_EVENT_FIXED_CHARM_02_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "ANGRY",
+          "CharacterTalkKey" : "EVENT_FIXED_CHALLENGE_01_01",
+          "StringId" : "1061_EVENT_FIXED_CHALLENGE_01_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SAD",
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_03",
+          "StringId" : "1061_EVENT_FIXED_MEMORY_02_03"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "NORMAL",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_04",
+          "StringId" : "1061_EVENT_FIXED_MEMORY_02_04"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "ANGRY",
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_05",
+          "StringId" : "1061_EVENT_FIXED_MEMORY_02_05"
+        },
+        {
+          "UnitId" : 1061,
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_06",
+          "StringId" : "1061_EVENT_FIXED_MEMORY_02_06"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SERIOUS",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_01_01",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_01_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_01_02",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_01_02"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SERIOUS",
+          "ForceEmotionEffect" : "THNK2",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_02_01",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_02_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SAD",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_02_02",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_02_02"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "ANGRY",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_03_03",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_03_03"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_03_04",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_03_04"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SERIOUS",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_04_01",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_04_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_04_02",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_04_02"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "ANGRY",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_05_01",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_05_01"
+        },
+        {
+          "UnitId" : 1061,
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_05_02",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_05_02"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SAD",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_06_01",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_06_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_06_02",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_06_02"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "NORMAL",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_07_01",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_07_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "ANGRY",
+          "ForceEmotionEffect" : "UPSET",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_07_02",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_07_02"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SAD",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_08_01",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_08_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_08_02",
+          "StringId" : "1061_EVENT_RANDOM_WEATHER_08_02"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SURPRISE",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_FIXED_FLORA_01_01",
+          "StringId" : "1061_EVENT_FIXED_FLORA_01_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SPECIAL",
+          "CharacterTalkKey" : "EVENT_FIXED_FLORA_02_01",
+          "StringId" : "1061_EVENT_FIXED_FLORA_02_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "ANGRY",
+          "ForceEmotionEffect" : "UPSET2",
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_01_01",
+          "StringId" : "1061_EVENT_FIXED_KALAID_01_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SAD",
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_01_02",
+          "StringId" : "1061_EVENT_FIXED_KALAID_01_02"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_02_01",
+          "StringId" : "1061_EVENT_FIXED_KALAID_02_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SPECIAL",
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_02_02",
+          "StringId" : "1061_EVENT_FIXED_KALAID_02_02"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "NORMAL",
+          "ForceEmotionEffect" : "QMARK",
+          "CharacterTalkKey" : "EVENT_RANDOM_FOOD_01",
+          "StringId" : "1061_EVENT_RANDOM_FOOD_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SAD",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_RANDOM_FOOD_02",
+          "StringId" : "1061_EVENT_RANDOM_FOOD_02"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "ANGRY",
+          "CharacterTalkKey" : "EVENT_RANDOM_WALK_01",
+          "StringId" : "1061_EVENT_RANDOM_WALK_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceEmotionEffect" : "SIGH",
+          "CharacterTalkKey" : "EVENT_RANDOM_WALK_02",
+          "StringId" : "1061_EVENT_RANDOM_WALK_02"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_RANDOM_TALK_01",
+          "StringId" : "1061_EVENT_RANDOM_TALK_01"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_TALK_02",
+          "StringId" : "1061_EVENT_RANDOM_TALK_02"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "ANGRY",
+          "ForceEmotionEffect" : "UPSET2",
+          "CharacterTalkKey" : "EVENT_RANDOM_WATCH_01",
+          "StringId" : "1061_EVENT_RANDOM_WATCH_01"
+        },
+        {
+          "UnitId" : 1061,
+          "CharacterTalkKey" : "EVENT_RANDOM_WATCH_02",
+          "StringId" : "1061_EVENT_RANDOM_WATCH_02"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "ANGRY",
+          "ForceEmotionEffect" : "UPSET",
+          "CharacterTalkKey" : "EVENT_RANDOM_ACCIDENT_01",
+          "StringId" : "1061_EVENT_RANDOM_ACCIDENT_01"
+        },
+        {
+          "UnitId" : 1061,
+          "CharacterTalkKey" : "EVENT_RANDOM_ACCIDENT_02",
+          "StringId" : "1061_EVENT_RANDOM_ACCIDENT_02"
+        },
+        {
+          "UnitId" : 1061,
+          "ForceMotion" : "SAD",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_RANDOM_ACCIDENT_03",
+          "StringId" : "1061_EVENT_RANDOM_ACCIDENT_03"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "GREATSUCCESS1",
+          "StringId" : "1020_GREATSUCCESS1"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SMILE",
+          "ForceEmotionEffect" : "FUN",
+          "CharacterTalkKey" : "GREATSUCCESS2",
+          "StringId" : "1020_GREATSUCCESS2"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "ANGRY",
+          "ForceEmotionEffect" : "UPSET",
+          "CharacterTalkKey" : "PF_OF_STAR_STORE_01",
+          "StringId" : "1020_PF_OF_STAR_STORE_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "NORMAL",
+          "ForceEmotionEffect" : "SIGH",
+          "CharacterTalkKey" : "EVENT_FIXED_CHARM_02_01",
+          "StringId" : "1020_EVENT_FIXED_CHARM_02_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_FIXED_CHALLENGE_01_01",
+          "StringId" : "1020_EVENT_FIXED_CHALLENGE_01_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SERIOUS",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_03",
+          "StringId" : "1020_EVENT_FIXED_MEMORY_02_03"
+        },
+        {
+          "UnitId" : 1020,
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_04",
+          "StringId" : "1020_EVENT_FIXED_MEMORY_02_04"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SMILE",
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_05",
+          "StringId" : "1020_EVENT_FIXED_MEMORY_02_05"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SPECIAL",
+          "CharacterTalkKey" : "EVENT_FIXED_MEMORY_02_06",
+          "StringId" : "1020_EVENT_FIXED_MEMORY_02_06"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "USN_UI_REST_START",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_01_01",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_01_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_01_02",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_01_02"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SURPRISE",
+          "ForceEmotionEffect" : "QMARK",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_02_01",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_02_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "ANGRY",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_02_02",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_02_02"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SMILE",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_03_03",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_03_03"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "USN_UI_TOUCH",
+          "ForceEmotionEffect" : "FUN",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_03_04",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_03_04"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "NORMAL",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_04_01",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_04_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_04_02",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_04_02"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_05_01",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_05_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_05_02",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_05_02"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SMILE",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_06_01",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_06_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "ANGRY",
+          "ForceEmotionEffect" : "UPSET2",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_06_02",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_06_02"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_07_01",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_07_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_07_02",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_07_02"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SAD",
+          "ForceEmotionEffect" : "THINK2",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_08_01",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_08_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_WEATHER_08_02",
+          "StringId" : "1020_EVENT_RANDOM_WEATHER_08_02"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_FIXED_FLORA_01_01",
+          "StringId" : "1020_EVENT_FIXED_FLORA_01_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SMILE",
+          "ForceEmotionEffect" : "FUN",
+          "CharacterTalkKey" : "EVENT_FIXED_FLORA_02_01",
+          "StringId" : "1020_EVENT_FIXED_FLORA_02_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_01_01",
+          "StringId" : "1020_EVENT_FIXED_KALAID_01_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SMILE",
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_01_02",
+          "StringId" : "1020_EVENT_FIXED_KALAID_01_02"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "ANGRY",
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_02_01",
+          "StringId" : "1020_EVENT_FIXED_KALAID_02_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SPECIAL",
+          "CharacterTalkKey" : "EVENT_FIXED_KALAID_02_02",
+          "StringId" : "1020_EVENT_FIXED_KALAID_02_02"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "ANGRY",
+          "CharacterTalkKey" : "EVENT_RANDOM_FOOD_01",
+          "StringId" : "1020_EVENT_RANDOM_FOOD_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "USN_UI_REST_START",
+          "ForceEmotionEffect" : "SENSE",
+          "CharacterTalkKey" : "EVENT_RANDOM_FOOD_02",
+          "StringId" : "1020_EVENT_RANDOM_FOOD_02"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_RANDOM_WALK_01",
+          "StringId" : "1020_EVENT_RANDOM_WALK_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "ANGRY",
+          "ForceEmotionEffect" : "UPSET2",
+          "CharacterTalkKey" : "EVENT_RANDOM_WALK_02",
+          "StringId" : "1020_EVENT_RANDOM_WALK_02"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "NORMAL",
+          "CharacterTalkKey" : "EVENT_RANDOM_TALK_01",
+          "StringId" : "1020_EVENT_RANDOM_TALK_01"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_RANDOM_TALK_02",
+          "StringId" : "1020_EVENT_RANDOM_TALK_02"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_RANDOM_WATCH_01",
+          "StringId" : "1020_EVENT_RANDOM_WATCH_01"
+        },
+        {
+          "UnitId" : 1020,
+          "CharacterTalkKey" : "EVENT_RANDOM_WATCH_02",
+          "StringId" : "1020_EVENT_RANDOM_WATCH_02"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "NORMAL",
+          "ForceEmotionEffect" : "QMARK",
+          "CharacterTalkKey" : "EVENT_RANDOM_ACCIDENT_01",
+          "StringId" : "1020_EVENT_RANDOM_ACCIDENT_01"
+        },
+        {
+          "UnitId" : 1020,
+          "CharacterTalkKey" : "EVENT_RANDOM_ACCIDENT_02",
+          "StringId" : "1020_EVENT_RANDOM_ACCIDENT_02"
+        },
+        {
+          "UnitId" : 1020,
+          "ForceMotion" : "SERIOUS",
+          "CharacterTalkKey" : "EVENT_RANDOM_ACCIDENT_03",
+          "StringId" : "1020_EVENT_RANDOM_ACCIDENT_03"
         }
     ]
 }

@@ -32,7 +32,6 @@
       "UnitTalk_THA": "การเข้าถึงด้วยเทคนิคก็ล้มเหลว",
       "UnitTalk_IND": "Pendekatan teknis juga gagal.",
       "UnitTalk_VIE": "Phương pháp kỹ thuật cũng thất bại.",
-      "UnitTalk_HIN": "तकनीकी तरीका भी विफल रहा।",
       "TalkTime": 0.03
     },
     {
@@ -51,7 +50,6 @@
       "UnitTalk_THA": "การเข้าถึงด้วยอารมณ์ก็ล้มเหลว",
       "UnitTalk_IND": "Pendekatan emosional juga gagal.",
       "UnitTalk_VIE": "Phương pháp cảm xúc cũng thất bại.",
-      "UnitTalk_HIN": "भावनात्मक तरीका भी विफल रहा।",
       "TalkTime": 0.03
     },
     {
@@ -70,7 +68,6 @@
       "UnitTalk_THA": "ดูเหมือนว่าการสอนสไมล์ให้ยิ้มได้คงไม่ใช่เรื่องง่าย",
       "UnitTalk_IND": "Sepertinya mengajari Smile untuk tersenyum tidak akan mudah.",
       "UnitTalk_VIE": "Dù sao thì, việc dạy Smile cách cười có vẻ không dễ dàng chút nào.",
-      "UnitTalk_HIN": "लगता है स्माइल को हँसना सिखाना आसान नहीं होगा।",
       "TalkTime": 0.03
     },
     {
@@ -89,7 +86,6 @@
       "UnitTalk_THA": "แน่นอนว่าไม่ได้หมายความว่าฉันยอมแพ้หรอกนะ",
       "UnitTalk_IND": "Tentu saja, itu bukan berarti aku menyerah.",
       "UnitTalk_VIE": "Tất nhiên, không có nghĩa là tôi đã từ bỏ.",
-      "UnitTalk_HIN": "बेशक, इसका मतलब यह नहीं था कि मैंने हार मान ली थी।",
       "TalkTime": 0.03
     },
     {
@@ -108,7 +104,6 @@
       "UnitTalk_THA": "จะต้องมีบางสิ่งบางอย่างที่ทำให้สไมล์รู้สึกถึง <color=#F7BE45>ความสุข</color> ได้อย่างแน่นอน",
       "UnitTalk_IND": "Pasti ada sesuatu di luar sana yang bisa membuat Smile merasakan <color=#F7BE45>kegembiraan</color>.",
       "UnitTalk_VIE": "Chắc chắn ở đâu đó sẽ có điều gì đó khiến Smile cảm thấy <color=#F7BE45>vui vẻ</color>.",
-      "UnitTalk_HIN": "कहीं न कहीं, कुछ ऐसा ज़रूर होगा जो उसे <color=#F7BE45>खुशी</color> महसूस कराएगा।",
       "TalkTime": 0.03
     },
     {
@@ -127,7 +122,6 @@
       "UnitTalk_THA": "ฉันตั้งใจว่าจะต้องหาสิ่งนั้นให้เจอให้ได้ และเมื่อมาถึงสนามฝึกซ้อม…",
       "UnitTalk_IND": "Dengan tekad untuk menemukannya, aku tiba di tempat latihan…",
       "UnitTalk_VIE": "Tôi đã quyết tâm tìm ra điều đó bằng mọi giá, và khi đến sân tập thì…",
-      "UnitTalk_HIN": "उसे ज़रूर ढूँढने का संकल्प लेते हुए, मैं प्रशिक्षण मैदान में पहुँचा…",
       "TalkTime": 0.03
     },
     {
@@ -170,8 +164,7 @@
           "JumpAnchorStringId_PRT": "…Uma rede?",
           "JumpAnchorStringId_THA": "…ตาข่าย?",
           "JumpAnchorStringId_IND": "…Jaring?",
-          "JumpAnchorStringId_VIE": "…Cái lưới đó?",
-          "JumpAnchorStringId_HIN": "…वह जाल है?"
+          "JumpAnchorStringId_VIE": "…Cái lưới đó?"
         }
       ]
     },
@@ -193,8 +186,8 @@
       "UnitTalk_THA": "คำเรียกง่าย ๆ แบบนั้นไม่สามารถแสดงถึงแก่นแท้ของสิ่งประดิษฐ์นี้ได้หรอกค่ะ",
       "UnitTalk_IND": "Istilah sederhana itu tidak dapat mengungkapkan esensi dari penemuan ini.",
       "UnitTalk_VIE": "Một cái tên đơn giản như vậy không thể diễn tả được bản chất của phát minh này.",
-      "UnitTalk_HIN": "इस आदिम शब्द से इस आविष्कार की जटिलता व्यक्त नहीं होती।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_2"
     },
     {
       "Uid": 55,
@@ -214,8 +207,7 @@
           "JumpAnchorStringId_PRT": "Então?",
           "JumpAnchorStringId_THA": "แล้ว?",
           "JumpAnchorStringId_IND": "Lalu?",
-          "JumpAnchorStringId_VIE": "Vậy thì?",
-          "JumpAnchorStringId_HIN": "तो फिर?"
+          "JumpAnchorStringId_VIE": "Vậy thì?"
         }
       ]
     },
@@ -236,7 +228,6 @@
       "UnitTalk_THA": "เครื่องดักจับตัวเร่งปฏิกิริยาการยิ้มทางชีวภาพทั่วไป <color=#F7BE45>สไมล์แคตช์รุ่นเริ่มต้นหมายเลข 1</color>",
       "UnitTalk_IND": "Alat penangkap katalis senyum biologis umum, <color=#F7BE45>Smile Catch Unit 1</color>.",
       "UnitTalk_VIE": "Thiết bị bắt giữ chất xúc tác nụ cười sinh học thông thường, <color=#F7BE45>Smile Catch Khởi Đầu Số 1</color>.",
-      "UnitTalk_HIN": "जैविक मुस्कान उत्प्रेरक पकड़ने वाली इकाई। <color=#F7BE45>स्माइल कैचर प्रोटोटाइप यूनिट 1</color>।",
       "TalkTime": 0.03
     },
     {
@@ -257,8 +248,7 @@
           "JumpAnchorStringId_PRT": "Então, com isso…",
           "JumpAnchorStringId_THA": "ก็คือ…",
           "JumpAnchorStringId_IND": "Jadi, dengan ini…",
-          "JumpAnchorStringId_VIE": "Vậy là bằng cái này…",
-          "JumpAnchorStringId_HIN": "तो मूल रूप से…"
+          "JumpAnchorStringId_VIE": "Vậy là bằng cái này…"
         },
         {
           "Uid": 2,
@@ -273,8 +263,7 @@
           "JumpAnchorStringId_PRT": "Você vai pegar um gato?",
           "JumpAnchorStringId_THA": "จะจับแมวเหรอคะ?",
           "JumpAnchorStringId_IND": "Kamu akan menangkap kucing?",
-          "JumpAnchorStringId_VIE": "Bắt mèo sao?",
-          "JumpAnchorStringId_HIN": "एक बिल्ली का जाल?"
+          "JumpAnchorStringId_VIE": "Bắt mèo sao?"
         }
       ]
     },
@@ -296,8 +285,8 @@
       "UnitTalk_THA": "เห็นด้วยค่ะ",
       "UnitTalk_IND": "Setuju.",
       "UnitTalk_VIE": "Đồng ý.",
-      "UnitTalk_HIN": "सहमति।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_1"
     },
     {
       "Uid": 59,
@@ -317,7 +306,6 @@
       "UnitTalk_THA": "เมื่อพิจารณาทางสถิติแล้ว สัตว์เลี้ยงกระตุ้นอารมณ์ความสุขในมนุษย์ได้",
       "UnitTalk_IND": "Secara statistik, hewan peliharaan memicu emosi kegembiraan pada manusia.",
       "UnitTalk_VIE": "Theo thống kê, thú cưng kích thích cảm xúc vui vẻ ở con người.",
-      "UnitTalk_HIN": "सांख्यिकीय विश्लेषण से पुष्टि होती है कि पालतू जानवर मनुष्यों में भावनात्मक गतिविधि को बढ़ाते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -337,7 +325,6 @@
       "UnitTalk_THA": "ในบรรดาสัตว์เลี้ยง แมวเป็นสายพันธุ์ที่มนุษย์ส่วนใหญ่เลือก",
       "UnitTalk_IND": "Di antaranya, kucing adalah spesies yang dipilih oleh banyak manusia.",
       "UnitTalk_VIE": "Trong số đó, mèo là loài được nhiều người lựa chọn.",
-      "UnitTalk_HIN": "उनमें से, बिल्लियाँ कई मनुष्यों के बीच एक महत्वपूर्ण स्तर की पसंद दिखाती हैं।",
       "TalkTime": 0.03
     },
     {
@@ -358,7 +345,6 @@
       "UnitTalk_THA": "แน่นอนว่าความสุขเป็นคำที่ไม่เป็นวิทยาศาสตร์",
       "UnitTalk_IND": "Tentu saja, kegembiraan adalah ekspresi non-ilmiah.",
       "UnitTalk_VIE": "Tất nhiên, vui vẻ là một biểu hiện phi khoa học.",
-      "UnitTalk_HIN": "बेशक, खुशी एक वैज्ञानिक शब्द नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -378,7 +364,6 @@
       "UnitTalk_THA": "แต่ตามความเห็นของหัวหน้า การที่จะยิ้มได้นั้นต้องรู้สึกถึงความสุขก่อน ซึ่งฉันเห็นด้วยกับข้อสังเกตนี้ค่ะ",
       "UnitTalk_IND": "Namun, aku setuju dengan pendapat Kapten bahwa seseorang harus merasakan kegembiraan terlebih dahulu untuk bisa tersenyum.",
       "UnitTalk_VIE": "Nhưng tôi đồng ý với ý kiến của Đội trưởng rằng phải cảm thấy vui vẻ trước thì mới có thể cười được.",
-      "UnitTalk_HIN": "लेकिन, कप्तान के विचार से, पहले खुशी महसूस करनी होगी तभी मुस्कुराया जा सकता है, इस बात से मैं सहमत हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -398,7 +383,6 @@
       "UnitTalk_THA": "ดังนั้น การทดลองปฏิสัมพันธ์กับสัตว์เลี้ยงจึงมีคุณค่าเพียงพอค่ะ",
       "UnitTalk_IND": "Jika begitu, interaksi dengan hewan peliharaan cukup layak untuk dieksperimenkan.",
       "UnitTalk_VIE": "Vậy thì, việc thử nghiệm tương tác với thú cưng là hoàn toàn có giá trị.",
-      "UnitTalk_HIN": "तो पालतू जानवर के साथ बातचीत अगला तार्किक कदम है।",
       "TalkTime": 0.03
     },
     {
@@ -419,8 +403,7 @@
           "JumpAnchorStringId_PRT": "Certo! Eu também vou ajudar!",
           "JumpAnchorStringId_THA": "ดีเลยค่ะ! ฉันจะช่วยจับเอง!",
           "JumpAnchorStringId_IND": "Baik! Aku akan membantumu juga!",
-          "JumpAnchorStringId_VIE": "Được rồi! Để tôi giúp cô một tay!",
-          "JumpAnchorStringId_HIN": "ठीक है! मैं भी मदद करूँगा!"
+          "JumpAnchorStringId_VIE": "Được rồi! Để tôi giúp cô một tay!"
         }
       ]
     },
@@ -440,7 +423,6 @@
       "UnitTalk_THA": "สไมล์แสดงความกระตือรือร้นออกมา นี่เป็นสัญญาณที่ดีค่ะ",
       "UnitTalk_IND": "Smile menunjukkan motivasi adalah pertanda baik.",
       "UnitTalk_VIE": "Smile có động lực là một dấu hiệu tốt.",
-      "UnitTalk_HIN": "स्माइल का उत्साह दिखाना एक अच्छा संकेत है।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -459,9 +441,8 @@
       "UnitTalk_ESP": "Así que salí a la calle con Smile y su red para atrapar a un gato…",
       "UnitTalk_PRT": "Então, eu e a Smile fomos para as ruas com a rede para pegar um gato…",
       "UnitTalk_THA": "ฉันกับสไมล์ออกไปตามหาแมวด้วยเครื่องดักจับสไมล์หมายเลข 1…",
-      "UnitTalk_IND": "Aku bersama Smile untuk menangkap kucing peliharaan, dengan jaring—",
+      "UnitTalk_IND": "Aku bersama Smile menyiapkan jala untuk menangkap kucing peliharaan…",
       "UnitTalk_VIE": "Tôi cùng Smile ra đường với cái lưới để bắt mèo…",
-      "UnitTalk_HIN": "तो मैं स्माइल और उसके जाल के साथ बिल्लियों को पकड़ने के लिए सड़कों पर निकल पड़ा…",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -474,14 +455,13 @@
       "UnitTalk_JPN": "いや、スマイルキャッチ1号機を持って街へと出た。",
       "UnitTalk_CHN": "不对，是拿着微笑捕捉器一号走上街头。",
       "UnitTalk_TWN": "不對，是拿著微笑捕捉器一號走上街頭。",
-      "UnitTalk_FRA": "Non, avec son Smile Catch Prototype n°1.",
-      "UnitTalk_DEU": "Nein, mit dem Smile-Fänger Prototyp 1 auf die Straße gegangen.",
-      "UnitTalk_ESP": "No, salió a la calle con su Unidad Atrapasonrisas 1.",
-      "UnitTalk_PRT": "Não, saí para as ruas com a Unidade de Captura Smile 1.",
-      "UnitTalk_THA": "ไม่ใช่สิ ออกไปข้างนอกด้วยเครื่องจับสไมล์หมายเลข 1",
-      "UnitTalk_IND": "Tidak, dia membawa Smile Catch 1 dan pergi ke jalanan.",
-      "UnitTalk_VIE": "Không, đã đi ra ngoài đường với Smile Catch 1.",
-      "UnitTalk_HIN": "नहीं, अपनी स्माइल कैचर यूनिट 1 के साथ।",
+      "UnitTalk_FRA": "Non, je suis sortie dans la rue avec le Smile Catch 1.",
+      "UnitTalk_DEU": "Nein, ich ging mit Smile Catch 1 auf die Straße.",
+      "UnitTalk_ESP": "No, salí a la calle con el Smile Catch 1.",
+      "UnitTalk_PRT": "Não, saí para a rua com a Unidade Smile Catch 1.",
+      "UnitTalk_THA": "ไม่นะ เขาออกไปตามท้องถนนพร้อมกับเครื่องจับสไมล์หมายเลข 1",
+      "UnitTalk_IND": "Tidak, aku keluar ke jalan dengan Smile Catch 1.",
+      "UnitTalk_VIE": "Không, tôi đã mang Smile Catch 1 ra đường.",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -517,11 +497,10 @@
       "UnitTalk_FRA": "Et nous avons échoué.",
       "UnitTalk_DEU": "Und wir scheiterten.",
       "UnitTalk_ESP": "Y fallamos.",
-      "UnitTalk_PRT": "E falhamos.",
+      "UnitTalk_PRT": "E falhou.",
       "UnitTalk_THA": "แล้วเราก็ล้มเหลวค่ะ",
       "UnitTalk_IND": "Dan kami gagal.",
       "UnitTalk_VIE": "Và chúng tôi đã thất bại.",
-      "UnitTalk_HIN": "और हम असफल रहे।",
       "TalkTime": 0.03
     },
     {
@@ -542,8 +521,7 @@
           "JumpAnchorStringId_PRT": "Erramos de novo e de novo!",
           "JumpAnchorStringId_THA": "พลาดอีกแล้ว! พลาดอีกแล้ว!",
           "JumpAnchorStringId_IND": "Meleset lagi dan lagi!",
-          "JumpAnchorStringId_VIE": "Lại, lại trượt nữa rồi!",
-          "JumpAnchorStringId_HIN": "हम बार-बार चूक गए!"
+          "JumpAnchorStringId_VIE": "Lại, lại trượt nữa rồi!"
         }
       ]
     },
@@ -565,8 +543,8 @@
       "UnitTalk_THA": "แมว… มีความคล่องตัวสูงกว่าที่คาดการณ์ไว้ถึง 250% ค่ะ",
       "UnitTalk_IND": "Kucing… memiliki mobilitas 250% lebih cepat dari perkiraan.",
       "UnitTalk_VIE": "Mèo… có tốc độ di chuyển nhanh hơn 250% so với dự kiến.",
-      "UnitTalk_HIN": "बिल्ली… अनुमान से 250% से अधिक फुर्तीली है।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 75,
@@ -585,7 +563,6 @@
       "UnitTalk_THA": "ด้วยความคล่องตัวของสไมล์แคตช์หมายเลข 1 จึงไม่สามารถจับได้ค่ะ",
       "UnitTalk_IND": "Dengan mobilitas Smile Catch Purwarupa Unit 1, penangkapan tidak mungkin dilakukan.",
       "UnitTalk_VIE": "Smile Catch 1 không thể bắt được do tốc độ di chuyển.",
-      "UnitTalk_HIN": "स्माइल कैचर यूनिट 1 की गतिशीलता से पकड़ना असंभव है।",
       "TalkTime": 0.03
     },
     {
@@ -605,7 +582,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -624,7 +600,6 @@
       "UnitTalk_THA": "เราวิ่งไล่จับแมวทั้งวัน แต่ตาข่ายเล็กเกินไปและแมวก็เร็วเกินไปจนจับไม่ได้เลยค่ะ",
       "UnitTalk_IND": "Kami menghabiskan sepanjang hari mengejar kucing, tapi sia-sia. Jaringnya terlalu kecil dan kucingnya terlalu cepat.",
       "UnitTalk_VIE": "Chúng tôi đã đuổi theo mèo cả ngày, nhưng với cái lưới nhỏ này thì không thể bắt được con mèo nhanh nhẹn đó.",
-      "UnitTalk_HIN": "हमने पूरे दिन बिल्लियों का पीछा किया, लेकिन यह बेकार था। जाल बहुत छोटा था और बिल्लियाँ बहुत तेज़ थीं।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -637,14 +612,13 @@
       "UnitTalk_JPN": "スマイルは一生懸命考えたアイデアが通じず、がっかりしたようだった。",
       "UnitTalk_CHN": "微笑似乎因为好不容易想到的方法行不通而感到失望。",
       "UnitTalk_TWN": "微笑似乎因為好不容易想到的方法行不通而感到失望。",
-      "UnitTalk_FRA": "Et Smile, visiblement déçue, fixait silencieusement son invention.",
+      "UnitTalk_FRA": "Smile semblait déçu que son plan ait échoué.",
       "UnitTalk_DEU": "Und Smile, sichtlich enttäuscht, starrte schweigend auf ihre Erfindung.",
       "UnitTalk_ESP": "Smile parecía decepcionada de que su ingenioso método no hubiera funcionado.",
       "UnitTalk_PRT": "A Smile parecia desapontada por o método que ela tinha pensado não ter funcionado.",
       "UnitTalk_THA": "สไมล์ดูผิดหวังที่วิธีการที่เธอคิดไว้ไม่เป็นผลค่ะ",
       "UnitTalk_IND": "Smile, jelas kecewa, menatap diam-diam pada penemuan yang ia pikirkan dengan sungguh-sungguh.",
       "UnitTalk_VIE": "Smile có vẻ thất vọng vì phương pháp mà cô ấy nghĩ ra không hiệu quả.",
-      "UnitTalk_HIN": "और स्माइल, स्पष्ट रूप से निराश होकर, चुपचाप अपने आविष्कार को घूर रही थी।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -664,7 +638,6 @@
       "UnitTalk_THA": "หลังจากคิดอยู่ครู่หนึ่ง ฉันก็นึกอะไรบางอย่างขึ้นมาได้ค่ะ",
       "UnitTalk_IND": "Setelah berpikir sejenak, aku mendapat ide.",
       "UnitTalk_VIE": "Sau một lúc suy nghĩ, tôi nảy ra một ý tưởng.",
-      "UnitTalk_HIN": "थोड़ी देर सोचने के बाद, मुझे एक विचार आया।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -686,8 +659,7 @@
           "JumpAnchorStringId_PRT": "Smile, vamos tentar assim.",
           "JumpAnchorStringId_THA": "สไมล์ ลองทำแบบนี้ดูไหม",
           "JumpAnchorStringId_IND": "Smile, mari kita coba sesuatu yang berbeda.",
-          "JumpAnchorStringId_VIE": "Smile, chúng ta hãy thử cách này.",
-          "JumpAnchorStringId_HIN": "स्माइल, चलो कुछ अलग कोशिश करते हैं।"
+          "JumpAnchorStringId_VIE": "Smile, chúng ta hãy thử cách này."
         }
       ]
     },
@@ -710,7 +682,6 @@
       "UnitTalk_THA": "หัวหน้า…?",
       "UnitTalk_IND": "Kapten…?",
       "UnitTalk_VIE": "Đội trưởng…?",
-      "UnitTalk_HIN": "कैप्टन…?",
       "TalkTime": 0.03
     },
     {
@@ -744,12 +715,11 @@
       "UnitTalk_TWN": "我帶著微笑逛雜貨店準備了材料。",
       "UnitTalk_FRA": "J'ai guidé Smile pour parcourir les boutiques et acheter les fournitures.",
       "UnitTalk_DEU": "Ich ging mit Smile durch die Läden und besorgte die Vorräte.",
-      "UnitTalk_ESP": "Llevé a Smile a las tiendas de artículos para conseguir los materiales.",
+      "UnitTalk_ESP": "Con Smile, conseguí lo necesario en la tienda.",
       "UnitTalk_PRT": "Levei a Smile e comprei os materiais necessários.",
       "UnitTalk_THA": "ฉันพาสไมล์ไปร้านขายของชำเพื่อหาอุปกรณ์ค่ะ",
       "UnitTalk_IND": "Aku memimpin Smile berkeliling toko, mengumpulkan persediaan.",
       "UnitTalk_VIE": "Tôi dẫn Smile đi quanh các cửa hàng tạp hóa để mua đồ dùng.",
-      "UnitTalk_HIN": "मैं स्माइल को लेकर स्थानीय दुकानों पर गया, जो हमें चाहिए था वह लेने के लिए।",
       "TalkTime": 0.03
     },
     {
@@ -768,7 +738,6 @@
       "UnitTalk_THA": "ผ้าและใยสังเคราะห์ กระดุม เข็มและด้ายค่ะ",
       "UnitTalk_IND": "Kain, isian, kancing, jarum, dan benang.",
       "UnitTalk_VIE": "Vải và bông. Cúc áo, kim và chỉ.",
-      "UnitTalk_HIN": "कपड़ा और स्टफिंग। बटन, धागा और सुई।",
       "TalkTime": 0.03
     },
     {
@@ -787,7 +756,6 @@
       "UnitTalk_THA": "นี่เป็นครั้งแรกของฉัน เลยไม่ค่อยมั่นใจเท่าไหร่… แต่คิดว่าน่าจะลองดูได้ค่ะ",
       "UnitTalk_IND": "Ini pertama kalinya bagiku, jadi aku tidak yakin... tapi kupikir patut dicoba.",
       "UnitTalk_VIE": "Đây là lần đầu tiên nên tôi không tự tin lắm... nhưng tôi nghĩ cũng đáng để thử.",
-      "UnitTalk_HIN": "यह मेरा पहली बार था, इसलिए मुझे यकीन नहीं था… लेकिन मुझे लगा कि यह कोशिश करने लायक है।",
       "TalkTime": 0.03
     },
     {
@@ -800,14 +768,13 @@
       "UnitTalk_JPN": "頭にはてなを浮かべるスマイルの横で、私はかなり手こずっていた。",
       "UnitTalk_CHN": "我让满脸疑问的微笑待在旁边，用买来的材料折腾了好一阵子。",
       "UnitTalk_TWN": "我讓滿臉疑問的微笑待在旁邊，用買來的材料折騰了好一陣子。",
-      "UnitTalk_FRA": "Avec Smile qui me fixait, je me suis mis à gémir en préparant mes affaires.",
+      "UnitTalk_FRA": "À côté de Smile, l'air interrogateur, j'ai lutté un bon moment avec le matériel acheté.",
       "UnitTalk_DEU": "Während Smile mich neugierig beobachtete, stöhnte ich laut, während ich mich mit den Vorbereitungen beschäftigte.",
-      "UnitTalk_ESP": "Con Smile a mi lado, con una expresión de duda en su rostro, me esforcé con los materiales que había comprado.",
-      "UnitTalk_PRT": "Com o Smile ao meu lado, com uma expressão de dúvida no rosto, eu me esforcei muito com os materiais que comprei.",
-      "UnitTalk_THA": "ฉันวางสไมล์ที่เต็มไปด้วยความสงสัยไว้ข้างๆ แล้วก็ร้องอุทานอยู่กับอุปกรณ์ที่ซื้อมาค่ะ",
+      "UnitTalk_ESP": "Dejando a Smile con cara de duda, forcejeé un buen rato con los suministros que compré.",
+      "UnitTalk_PRT": "Com Smile intrigada ao meu lado, passei um bom tempo lutando com os suprimentos que comprei.",
+      "UnitTalk_THA": "ข้างๆ สไมล์ที่ทำหน้าสงสัย ฉันก็แบกของที่ซื้อมาอย่างทุลักทุเล",
       "UnitTalk_IND": "Dengan Smile yang menunjukkan rasa penasaran di sampingku, aku mulai bekerja dengan canggung.",
-      "UnitTalk_VIE": "Tôi đặt Smile đang đầy thắc mắc bên cạnh và lúng túng với những vật liệu đã mua một lúc lâu.",
-      "UnitTalk_HIN": "स्माइल के उत्सुकता से मेरे बगल में देखते हुए, मैं काम पर लग गया।",
+      "UnitTalk_VIE": "Bên cạnh Smile với vẻ mặt đầy nghi ngờ, tôi đã vật lộn một lúc với những vật liệu đã mua.",
       "TalkTime": 0.03
     },
     {
@@ -831,7 +798,6 @@
       "UnitTalk_THA": "และในที่สุดก็ทำสำเร็จแล้วค่ะ",
       "UnitTalk_IND": "Dan akhirnya, aku berhasil membuatnya.",
       "UnitTalk_VIE": "Và cuối cùng tôi đã làm được.",
-      "UnitTalk_HIN": "और मैंने आखिरकार इसे बना ही लिया।",
       "TalkTime": 0.03
     },
     {
@@ -877,8 +843,7 @@
           "JumpAnchorStringId_PRT": "Pronto! Contemplem! O catalisador pseudo-biológico de alegria <color=#F7BE45>Gatinho de Pelúcia Unidade 1</color>!",
           "JumpAnchorStringId_THA": "สำเร็จ! ตัวเร่งปฏิกิริยาแห่งความสุขทางชีวภาพเทียม <color=#F7BE45>ตุ๊กตาแมวหมายเลข 1</color>!",
           "JumpAnchorStringId_IND": "Selesai! Lihat! Katalis kegembiraan pseudo-biologis <color=#F7BE45>Boneka Kucing Unit 1</color>!",
-          "JumpAnchorStringId_VIE": "Xong rồi! Hãy chiêm ngưỡng! Chất xúc tác niềm vui giả sinh học <color=#F7BE45>Mèo nhồi bông số 1</color>!",
-          "JumpAnchorStringId_HIN": "हो गया! देखो! छद्म-जैविक आनंद उत्प्रेरक <color=#F7BE45>भरवां बिल्ली इकाई 1</color>!"
+          "JumpAnchorStringId_VIE": "Xong rồi! Hãy chiêm ngưỡng! Chất xúc tác niềm vui giả sinh học <color=#F7BE45>Mèo nhồi bông số 1</color>!"
         }
       ]
     },
@@ -902,7 +867,6 @@
       "UnitTalk_THA": "น-นี่มัน…!!",
       "UnitTalk_IND": "I-ini…!!",
       "UnitTalk_VIE": "Đ-đây là…!!",
-      "UnitTalk_HIN": "य-यह तो…!!",
       "TalkTime": 0.03
     },
     {
@@ -923,8 +887,7 @@
           "JumpAnchorStringId_PRT": "Não é um gato de verdade, mas… você aceitaria mesmo assim?",
           "JumpAnchorStringId_THA": "มันไม่ใช่แมวจริง ๆ หรอกนะ… แต่จะรับไปหน่อยได้ไหม?",
           "JumpAnchorStringId_IND": "Ini bukan kucing sungguhan, tapi… maukah kamu menerimanya?",
-          "JumpAnchorStringId_VIE": "Đây không phải mèo thật, nhưng… em có nhận nó không?",
-          "JumpAnchorStringId_HIN": "यह असली बिल्ली नहीं है, लेकिन… क्या तुम इसे फिर भी लोगी?"
+          "JumpAnchorStringId_VIE": "Đây không phải mèo thật, nhưng… em có nhận nó không?"
         }
       ]
     },
@@ -944,7 +907,6 @@
       "UnitTalk_THA": "สไมล์รับตุ๊กตาแมวที่ฉันทำให้อย่างระมัดระวัง",
       "UnitTalk_IND": "Smile dengan lembut mengambil boneka kucing yang kubuat.",
       "UnitTalk_VIE": "Smile nhẹ nhàng đón lấy con mèo nhồi bông mà tôi đã làm.",
-      "UnitTalk_HIN": "स्माइल ने धीरे से मेरे द्वारा बनाई गई भरवां बिल्ली गुड़िया ले ली।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -964,7 +926,6 @@
       "UnitTalk_THA": "มีใยสังเคราะห์โผล่ออกมาตรงนั้นตรงนี้ และรอยเย็บก็ไม่สม่ำเสมอ",
       "UnitTalk_IND": "Beberapa isian mencuat dari jahitan, dan jahitannya tidak rata.",
       "UnitTalk_VIE": "Vải nhồi bông lòi ra chỗ này chỗ kia, và đường may thì không đều chút nào.",
-      "UnitTalk_HIN": "टाँके से रूई के टुकड़े बाहर निकल रहे थे, और सिलाई भी कहीं-कहीं टेढ़ी-मेढ़ी थी।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -982,9 +943,8 @@
       "UnitTalk_ESP": "Los ojos se cerraron simplemente al hacer un botón y la tela se juntó formando un montón desigual.",
       "UnitTalk_PRT": "Os olhos eram apenas botões desiguais, e a forma estava um pouco irregular onde o algodão havia se aglomerado.",
       "UnitTalk_THA": "ส่วนตาทำง่าย ๆ แค่ติดกระดุม และใยสังเคราะห์ก็จับตัวเป็นก้อนทำให้มันดูปูด ๆ",
-      "UnitTalk_IND": "Matanya hanya kancing yang tidak serasi, dan bentuknya sedikit menggumpal di bagian kapas yang menggumpal.",
+      "UnitTalk_IND": "Matanya kusut karena kancing tak serasi dan kapasnya menggumpal.",
       "UnitTalk_VIE": "Mắt chỉ là những chiếc cúc đơn giản, và bông nhồi bị vón cục nên hình dáng hơi lồi lõm.",
-      "UnitTalk_HIN": "आँखें बस बेमेल बटन थीं, और कपास के गुच्छे होने के कारण आकार थोड़ा फूला हुआ था।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1004,7 +964,6 @@
       "UnitTalk_THA": "ถึงจะเป็นงานของมือสมัครเล่น เลยบอกไม่ได้ว่าทำออกมาได้ดีเยี่ยม….",
       "UnitTalk_IND": "Meskipun karya amatir, tidak bisa dibilang bagus…",
       "UnitTalk_VIE": "Dù là tác phẩm của một người nghiệp dư nên không thể nói là xuất sắc…",
-      "UnitTalk_HIN": "यह तो एक शौकिया की कृति थी। कोई उत्कृष्ट रचना तो नहीं…",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1024,7 +983,6 @@
       "UnitTalk_THA": "แต่ยังไงซะ มันก็ดูเหมือนแมวอยู่ดี",
       "UnitTalk_IND": "Tapi memang terlihat seperti kucing.",
       "UnitTalk_VIE": "Dù sao thì nó cũng trông giống một con mèo.",
-      "UnitTalk_HIN": "लेकिन यह एक बिल्ली जैसा तो लग ही रहा था।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1044,7 +1002,6 @@
       "UnitTalk_THA": "หวังว่าตุ๊กตาตัวนี้จะช่วยสไมล์ได้บ้าง ไม่มากก็น้อย",
       "UnitTalk_IND": "Aku harap boneka kucing ini membantu Smile. Walaupun hanya sedikit.",
       "UnitTalk_VIE": "Tôi hy vọng con búp bê này có thể giúp Smile dù chỉ một chút.",
-      "UnitTalk_HIN": "मुझे उम्मीद है कि यह भरवां बिल्ली स्माइल की मदद करेगी। चाहे थोड़ा ही क्यों न हो।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1068,7 +1025,6 @@
       "UnitTalk_THA": "อืม…",
       "UnitTalk_IND": "Oke…",
       "UnitTalk_VIE": "Ừm…",
-      "UnitTalk_HIN": "ठीक है…",
       "TalkTime": 0.03
     },
     {
@@ -1092,7 +1048,6 @@
       "UnitTalk_THA": "ขอบคุณค่ะ หัวหน้า",
       "UnitTalk_IND": "Terima kasih, Kapten.",
       "UnitTalk_VIE": "Cảm ơn, Đội trưởng.",
-      "UnitTalk_HIN": "धन्यवाद, कैप्टन।",
       "TalkTime": 0.03
     },
     {
@@ -1129,7 +1084,6 @@
       "UnitTalk_THA": "สไมล์มองตุ๊กตาแมวที่ฉันให้เป็นเวลานาน",
       "UnitTalk_IND": "Smile memegang boneka kucing itu di tangannya, diam-diam melihatnya untuk waktu yang lama.",
       "UnitTalk_VIE": "Smile cứ nhìn chằm chằm vào con mèo nhồi bông tôi tặng suốt một lúc lâu.",
-      "UnitTalk_HIN": "स्माइल ने मेरे द्वारा दी गई बिल्ली की गुड़िया को काफी देर तक देखा।",
       "TalkTime": 0.03,
       "DictionaryFinalCut": true,
       "AutoHighlight": "OFF"

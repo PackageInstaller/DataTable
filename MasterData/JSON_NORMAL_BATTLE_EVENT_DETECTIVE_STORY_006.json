@@ -1,0 +1,42 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_2_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_MUGGING_CROWBAR_BLACK_EVENT_STROY_00",  // 노상 강도 폭력배
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            // "AddStatData": {
+            //   "NST_NV_RATE_ATK": -3000,
+            //   "NST_NV_RATE_HP": 6000
+            // }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_MUGGING_TORCH_BLACK_EVENT_STORY_00",  // 노상 강도 방화범
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            "AddStatData": {
+              "NST_NV_RATE_HP": 5000
+            }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_MUGGING_CROWBAR_BLACK_EVENT_STROY_00",  // 노상 강도 폭력배
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            // "AddStatData": {
+            //   "NST_NV_RATE_ATK": -3000,
+            //   "NST_NV_RATE_HP": 6000
+            // }
+          }
+        ]
+      }
+    ]
+  }
+}

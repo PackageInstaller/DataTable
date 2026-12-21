@@ -5317,6 +5317,338 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1020,
+          "ResonanceGrade" : 1,
+          "UnlockLevel" : 20,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 100
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 720
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1020,
+          "ResonanceGrade" : 2,
+          "UnlockLevel" : 40,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 200
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1020,
+          "ResonanceGrade" : 3,
+          "UnlockLevel" : 60,
+          "GetPotenId" : "POTEN_PASSIVE_0001",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 125
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 50
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 905,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 904,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1020,
+          "ResonanceGrade" : 4,
+          "UnlockLevel" : 80,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_RATE_CRITICAL_DAMAGE",
+              "StatValue" : 600
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 905,
+              "ReqItemCount" : 12
+            },
+
+            {
+              "ReqItemId" : 904,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1020,
+          "ResonanceGrade" : 5,
+          "UnlockLevel" : 100,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 900
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 60
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 905,
+              "ReqItemCount" : 16
+            },
+
+            {
+              "ReqItemId" : 904,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1020,
+          "ResonanceGrade" : 6,
+          "UnlockLevel" : 120,
+          "GetPotenId" : "POTEN_PASSIVE_0006",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 400
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 905,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 904,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1020,
+          "ResonanceGrade" : 7,
+          "UnlockLevel" : 140,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 175
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 1080
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 954,
+              "ReqItemCount" : 4
+            },
+
+            {
+              "ReqItemId" : 953,
+              "ReqItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1020,
+          "ResonanceGrade" : 8,
+          "UnlockLevel" : 160,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_RATE_CRITICAL_DAMAGE",
+              "StatValue" : 1200
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 954,
+              "ReqItemCount" : 6
+            },
+
+            {
+              "ReqItemId" : 953,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1020,
+          "ResonanceGrade" : 9,
+          "UnlockLevel" : 180,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 50,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 200
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 70
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 954,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 953,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1020,
+          "ResonanceGrade" : 10,
+          "UnlockLevel" : 200,
+          "GetPotenId" : "POTEN_PASSIVE_1001",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 600
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 954,
+              "ReqItemCount" : 10
+            },
+
+            {
+              "ReqItemId" : 953,
+              "ReqItemCount" : 5
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "UnitId" : 1021,
           "ResonanceGrade" : 1,
           "UnlockLevel" : 20,
@@ -9301,6 +9633,670 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1039,
+          "ResonanceGrade" : 1,
+          "UnlockLevel" : 20,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 100
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 720
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1039,
+          "ResonanceGrade" : 2,
+          "UnlockLevel" : 40,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 200
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1039,
+          "ResonanceGrade" : 3,
+          "UnlockLevel" : 60,
+          "GetPotenId" : "POTEN_PASSIVE_0001",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 125
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 50
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 904,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1039,
+          "ResonanceGrade" : 4,
+          "UnlockLevel" : 80,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_TURN_SPEED",
+              "StatValue" : 2
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 904,
+              "ReqItemCount" : 12
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1039,
+          "ResonanceGrade" : 5,
+          "UnlockLevel" : 100,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 900
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 60
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 904,
+              "ReqItemCount" : 16
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1039,
+          "ResonanceGrade" : 6,
+          "UnlockLevel" : 120,
+          "GetPotenId" : "POTEN_PASSIVE_0004",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_RATE_EFFECT_HIT",
+              "StatValue" : 800
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 904,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1039,
+          "ResonanceGrade" : 7,
+          "UnlockLevel" : 140,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 175
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 1080
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 953,
+              "ReqItemCount" : 4
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1039,
+          "ResonanceGrade" : 8,
+          "UnlockLevel" : 160,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_TURN_SPEED",
+              "StatValue" : 4
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 953,
+              "ReqItemCount" : 6
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1039,
+          "ResonanceGrade" : 9,
+          "UnlockLevel" : 180,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 50,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 200
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 70
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 953,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1039,
+          "ResonanceGrade" : 10,
+          "UnlockLevel" : 200,
+          "GetPotenId" : "POTEN_PASSIVE_1001",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 600
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 953,
+              "ReqItemCount" : 10
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 5
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1040,
+          "ResonanceGrade" : 1,
+          "UnlockLevel" : 20,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 100
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 720
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1040,
+          "ResonanceGrade" : 2,
+          "UnlockLevel" : 40,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 200
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1040,
+          "ResonanceGrade" : 3,
+          "UnlockLevel" : 60,
+          "GetPotenId" : "POTEN_PASSIVE_0001",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 125
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 50
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 902,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1040,
+          "ResonanceGrade" : 4,
+          "UnlockLevel" : 80,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_HP",
+              "StatValue" : 200
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 12
+            },
+
+            {
+              "ReqItemId" : 902,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1040,
+          "ResonanceGrade" : 5,
+          "UnlockLevel" : 100,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 900
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 60
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 16
+            },
+
+            {
+              "ReqItemId" : 902,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1040,
+          "ResonanceGrade" : 6,
+          "UnlockLevel" : 120,
+          "GetPotenId" : "POTEN_PASSIVE_0002",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 400
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 902,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1040,
+          "ResonanceGrade" : 7,
+          "UnlockLevel" : 140,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 175
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 1080
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 4
+            },
+
+            {
+              "ReqItemId" : 951,
+              "ReqItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1040,
+          "ResonanceGrade" : 8,
+          "UnlockLevel" : 160,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_HP",
+              "StatValue" : 400
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 6
+            },
+
+            {
+              "ReqItemId" : 951,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1040,
+          "ResonanceGrade" : 9,
+          "UnlockLevel" : 180,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 50,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 200
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 70
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 951,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1040,
+          "ResonanceGrade" : 10,
+          "UnlockLevel" : 200,
+          "GetPotenId" : "POTEN_PASSIVE_1001",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 600
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 10
+            },
+
+            {
+              "ReqItemId" : 951,
+              "ReqItemCount" : 5
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "UnitId" : 1041,
           "ResonanceGrade" : 1,
           "UnlockLevel" : 20,
@@ -14275,6 +15271,1666 @@
 
             {
               "ReqItemId" : 954,
+              "ReqItemCount" : 5
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1059,
+          "ResonanceGrade" : 1,
+          "UnlockLevel" : 20,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 75
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 720
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1059,
+          "ResonanceGrade" : 2,
+          "UnlockLevel" : 40,
+          "JourneyStatType" : "JST_ENDURANCE",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_HP",
+              "StatValue" : 200
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1059,
+          "ResonanceGrade" : 3,
+          "UnlockLevel" : 60,
+          "GetPotenId" : "POTEN_PASSIVE_0002",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 100
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 60
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 907,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 906,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1059,
+          "ResonanceGrade" : 4,
+          "UnlockLevel" : 80,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_DEF",
+              "StatValue" : 200
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 907,
+              "ReqItemCount" : 12
+            },
+
+            {
+              "ReqItemId" : 906,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1059,
+          "ResonanceGrade" : 5,
+          "UnlockLevel" : 100,
+          "JourneyStatType" : "JST_ENDURANCE",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 900
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 75
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 907,
+              "ReqItemCount" : 16
+            },
+
+            {
+              "ReqItemId" : 906,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1059,
+          "ResonanceGrade" : 6,
+          "UnlockLevel" : 120,
+          "GetPotenId" : "POTEN_PASSIVE_0003",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_HP",
+              "StatValue" : 400
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 907,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 906,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1059,
+          "ResonanceGrade" : 7,
+          "UnlockLevel" : 140,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 125
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 1080
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 956,
+              "ReqItemCount" : 4
+            },
+
+            {
+              "ReqItemId" : 955,
+              "ReqItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1059,
+          "ResonanceGrade" : 8,
+          "UnlockLevel" : 160,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_DEF",
+              "StatValue" : 400
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 956,
+              "ReqItemCount" : 6
+            },
+
+            {
+              "ReqItemId" : 955,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1059,
+          "ResonanceGrade" : 9,
+          "UnlockLevel" : 180,
+          "JourneyStatType" : "JST_ENDURANCE",
+          "JourneyStatValue" : 50,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 150
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 90
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 956,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 955,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1059,
+          "ResonanceGrade" : 10,
+          "UnlockLevel" : 200,
+          "GetPotenId" : "POTEN_PASSIVE_1004",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_TURN_SPEED",
+              "StatValue" : 6
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 956,
+              "ReqItemCount" : 10
+            },
+
+            {
+              "ReqItemId" : 955,
+              "ReqItemCount" : 5
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1060,
+          "ResonanceGrade" : 1,
+          "UnlockLevel" : 20,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 100
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 720
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1060,
+          "ResonanceGrade" : 2,
+          "UnlockLevel" : 40,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 200
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1060,
+          "ResonanceGrade" : 3,
+          "UnlockLevel" : 60,
+          "GetPotenId" : "POTEN_PASSIVE_0001",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 125
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 50
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 905,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 904,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1060,
+          "ResonanceGrade" : 4,
+          "UnlockLevel" : 80,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_RATE_CRITICAL",
+              "StatValue" : 300
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 905,
+              "ReqItemCount" : 12
+            },
+
+            {
+              "ReqItemId" : 904,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1060,
+          "ResonanceGrade" : 5,
+          "UnlockLevel" : 100,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 900
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 60
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 905,
+              "ReqItemCount" : 16
+            },
+
+            {
+              "ReqItemId" : 904,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1060,
+          "ResonanceGrade" : 6,
+          "UnlockLevel" : 120,
+          "GetPotenId" : "POTEN_PASSIVE_0005",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_HP",
+              "StatValue" : 400
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 905,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 904,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1060,
+          "ResonanceGrade" : 7,
+          "UnlockLevel" : 140,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 175
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 1080
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 954,
+              "ReqItemCount" : 4
+            },
+
+            {
+              "ReqItemId" : 953,
+              "ReqItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1060,
+          "ResonanceGrade" : 8,
+          "UnlockLevel" : 160,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_RATE_CRITICAL",
+              "StatValue" : 600
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 954,
+              "ReqItemCount" : 6
+            },
+
+            {
+              "ReqItemId" : 953,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1060,
+          "ResonanceGrade" : 9,
+          "UnlockLevel" : 180,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 50,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 200
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 70
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 954,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 953,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1060,
+          "ResonanceGrade" : 10,
+          "UnlockLevel" : 200,
+          "GetPotenId" : "POTEN_PASSIVE_1001",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 600
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 954,
+              "ReqItemCount" : 10
+            },
+
+            {
+              "ReqItemId" : 953,
+              "ReqItemCount" : 5
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1061,
+          "ResonanceGrade" : 1,
+          "UnlockLevel" : 20,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 100
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 720
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1061,
+          "ResonanceGrade" : 2,
+          "UnlockLevel" : 40,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 200
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1061,
+          "ResonanceGrade" : 3,
+          "UnlockLevel" : 60,
+          "GetPotenId" : "POTEN_PASSIVE_0001",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 125
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 50
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 902,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1061,
+          "ResonanceGrade" : 4,
+          "UnlockLevel" : 80,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_TURN_SPEED",
+              "StatValue" : 2
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 12
+            },
+
+            {
+              "ReqItemId" : 902,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1061,
+          "ResonanceGrade" : 5,
+          "UnlockLevel" : 100,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 900
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 60
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 16
+            },
+
+            {
+              "ReqItemId" : 902,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1061,
+          "ResonanceGrade" : 6,
+          "UnlockLevel" : 120,
+          "GetPotenId" : "POTEN_PASSIVE_0004",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 400
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 902,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1061,
+          "ResonanceGrade" : 7,
+          "UnlockLevel" : 140,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 175
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 1080
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 4
+            },
+
+            {
+              "ReqItemId" : 951,
+              "ReqItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1061,
+          "ResonanceGrade" : 8,
+          "UnlockLevel" : 160,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_TURN_SPEED",
+              "StatValue" : 4
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 6
+            },
+
+            {
+              "ReqItemId" : 951,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1061,
+          "ResonanceGrade" : 9,
+          "UnlockLevel" : 180,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 50,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 200
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 70
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 951,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1061,
+          "ResonanceGrade" : 10,
+          "UnlockLevel" : 200,
+          "GetPotenId" : "POTEN_PASSIVE_1001",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 600
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 10
+            },
+
+            {
+              "ReqItemId" : 951,
+              "ReqItemCount" : 5
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1064,
+          "ResonanceGrade" : 1,
+          "UnlockLevel" : 20,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 100
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 720
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1064,
+          "ResonanceGrade" : 2,
+          "UnlockLevel" : 40,
+          "JourneyStatType" : "JST_FOCUS",
+          "JourneyStatValue" : 45,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 200
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1064,
+          "ResonanceGrade" : 3,
+          "UnlockLevel" : 60,
+          "GetPotenId" : "POTEN_PASSIVE_0001",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 125
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 50
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 906,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 905,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1064,
+          "ResonanceGrade" : 4,
+          "UnlockLevel" : 80,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_RATE_CRITICAL",
+              "StatValue" : 300
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 906,
+              "ReqItemCount" : 12
+            },
+
+            {
+              "ReqItemId" : 905,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1064,
+          "ResonanceGrade" : 5,
+          "UnlockLevel" : 100,
+          "JourneyStatType" : "JST_FOCUS",
+          "JourneyStatValue" : 60,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 900
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 60
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 906,
+              "ReqItemCount" : 16
+            },
+
+            {
+              "ReqItemId" : 905,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1064,
+          "ResonanceGrade" : 6,
+          "UnlockLevel" : 120,
+          "GetPotenId" : "POTEN_PASSIVE_0005",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_TURN_SPEED",
+              "StatValue" : 4
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 906,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 905,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1064,
+          "ResonanceGrade" : 7,
+          "UnlockLevel" : 140,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 175
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 1080
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 955,
+              "ReqItemCount" : 4
+            },
+
+            {
+              "ReqItemId" : 954,
+              "ReqItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1064,
+          "ResonanceGrade" : 8,
+          "UnlockLevel" : 160,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_RATE_CRITICAL",
+              "StatValue" : 600
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 955,
+              "ReqItemCount" : 6
+            },
+
+            {
+              "ReqItemId" : 954,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1064,
+          "ResonanceGrade" : 9,
+          "UnlockLevel" : 180,
+          "JourneyStatType" : "JST_FOCUS",
+          "JourneyStatValue" : 75,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 200
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 70
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 955,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 954,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1064,
+          "ResonanceGrade" : 10,
+          "UnlockLevel" : 200,
+          "GetPotenId" : "POTEN_PASSIVE_1001",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 600
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 955,
+              "ReqItemCount" : 10
+            },
+
+            {
+              "ReqItemId" : 954,
+              "ReqItemCount" : 5
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1065,
+          "ResonanceGrade" : 1,
+          "UnlockLevel" : 20,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 100
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 720
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1065,
+          "ResonanceGrade" : 2,
+          "UnlockLevel" : 40,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 30,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 200
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 901,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1065,
+          "ResonanceGrade" : 3,
+          "UnlockLevel" : 60,
+          "GetPotenId" : "POTEN_PASSIVE_0001",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 125
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 50
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 902,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1065,
+          "ResonanceGrade" : 4,
+          "UnlockLevel" : 80,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_RATE_CRITICAL_DAMAGE",
+              "StatValue" : 600
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 30
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 12
+            },
+
+            {
+              "ReqItemId" : 902,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1065,
+          "ResonanceGrade" : 5,
+          "UnlockLevel" : 100,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 900
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 60
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 16
+            },
+
+            {
+              "ReqItemId" : 902,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1065,
+          "ResonanceGrade" : 6,
+          "UnlockLevel" : 120,
+          "GetPotenId" : "POTEN_PASSIVE_0006",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 400
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemId" : 903,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemId" : 902,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1065,
+          "ResonanceGrade" : 7,
+          "UnlockLevel" : 140,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 175
+            },
+
+            {
+              "StatType" : "NST_HP",
+              "StatValue" : 1080
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 4
+            },
+
+            {
+              "ReqItemId" : 951,
+              "ReqItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1065,
+          "ResonanceGrade" : 8,
+          "UnlockLevel" : 160,
+          "JourneyStatType" : "JST_POWER",
+          "JourneyStatValue" : 40,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_RATE_CRITICAL_DAMAGE",
+              "StatValue" : 1200
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 50
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 6
+            },
+
+            {
+              "ReqItemId" : 951,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1065,
+          "ResonanceGrade" : 9,
+          "UnlockLevel" : 180,
+          "JourneyStatType" : "JST_HEALTH",
+          "JourneyStatValue" : 50,
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_ATK",
+              "StatValue" : 200
+            },
+
+            {
+              "StatType" : "NST_DEF",
+              "StatValue" : 70
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 8
+            },
+
+            {
+              "ReqItemId" : 951,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "UnitId" : 1065,
+          "ResonanceGrade" : 10,
+          "UnlockLevel" : 200,
+          "GetPotenId" : "POTEN_PASSIVE_1001",
+          "StatData" : 
+          [
+            {
+              "StatType" : "NST_NV_RATE_ATK",
+              "StatValue" : 600
+            }
+          ],
+          "ReqItemData" : 
+          [
+            {
+              "ReqItemId" : 200,
+              "ReqItemCount" : 60
+            },
+
+            {
+              "ReqItemId" : 952,
+              "ReqItemCount" : 10
+            },
+
+            {
+              "ReqItemId" : 951,
               "ReqItemCount" : 5
             }
           ]

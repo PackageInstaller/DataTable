@@ -1,0 +1,32 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "SkipProgressWithHistory": false,
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_2_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_DOLL_KNIFE_BLACK_07", // 니들헤드
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER"
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_DOLL_MAGE_BLACK_07", // 녹트라
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS"
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_DOLL_KNIFE_BLACK_07", // 니들헤드
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER"
+          }
+        ]
+      }
+    ]
+  }
+}

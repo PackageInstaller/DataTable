@@ -11,7 +11,7 @@
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_TRAINING",
       "StartBgmFileName": "MUSIC_REQUEST_FAILED.mp3",
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "USN_UI_REST_START",
       "EmotionEffect": "QMARK",
       "UnitTalk_KOR": "으음?",
@@ -26,14 +26,13 @@
       "UnitTalk_THA": "อืม?",
       "UnitTalk_IND": "Hmm?",
       "UnitTalk_VIE": "Ưm?",
-      "UnitTalk_HIN": "हम्म?",
       "TalkTime": 0.03
     },
     {
       "Uid": 16,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "이런 장면은 여가 생각한 이야기에는 없었는데…",
       "UnitTalk_ENG": "'Twas not the scene I had in mind for today's story.",
       "UnitTalk_JPN": "このようなシーンは、余が考えた物語にはなかったのじゃが…",
@@ -46,14 +45,13 @@
       "UnitTalk_THA": "ฉากเช่นนี้มิได้อยู่ในเรื่องที่ข้าคิดไว้เลย...",
       "UnitTalk_IND": "Adegan semacam ini tiada dalam kisah yang telah diriku bayangkan…",
       "UnitTalk_VIE": "Cảnh này không có trong câu chuyện mà ta nghĩ…",
-      "UnitTalk_HIN": "यह दृश्य तो उस कहानी में नहीं था जो मैंने सोची थी…",
       "TalkTime": 0.03
     },
     {
       "Uid": 17,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "EmotionEffect": "STRESS",
       "UnitTalk_KOR": "딴생각에 너무 깊게 사로잡혀 있었던 모양이구나.",
@@ -68,7 +66,6 @@
       "UnitTalk_THA": "ดูเหมือนข้าจะจมอยู่กับความคิดอื่นมากเกินไปหน่อย",
       "UnitTalk_IND": "Sepertinya diriku terlalu larut dalam lamunan.",
       "UnitTalk_VIE": "Chắc ta đã quá chìm đắm trong những suy nghĩ khác rồi.",
-      "UnitTalk_HIN": "लगता है मैं अपने विचारों में बहुत गहराई से खो गई थी।",
       "TalkTime": 0.03
     },
     {
@@ -89,8 +86,7 @@
           "JumpAnchorStringId_PRT": "Vamos parar por hoje?",
           "JumpAnchorStringId_THA": "วันนี้พอเพียงเท่านี้ก่อนดีหรือไม่?",
           "JumpAnchorStringId_IND": "Hari ini, cukuplah sampai di sini?",
-          "JumpAnchorStringId_VIE": "Hôm nay, chúng ta nên dừng lại chăng?",
-          "JumpAnchorStringId_HIN": "आज के लिए बस करें?"
+          "JumpAnchorStringId_VIE": "Hôm nay, chúng ta nên dừng lại chăng?"
         }
       ]
     },
@@ -98,7 +94,7 @@
       "Uid": 20,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "EmotionEffect": "THINK2",
       "UnitTalk_KOR": "흐음… 어중간하게 끝내고 싶지는 않은데…",
@@ -113,7 +109,6 @@
       "UnitTalk_THA": "อื้ม… ข้าไม่อยากให้มันจบแบบครึ่ง ๆ กลาง ๆ เลย…",
       "UnitTalk_IND": "Hmm… diriku tidak ingin mengakhirinya setengah-setengah…",
       "UnitTalk_VIE": "Hừm… Ta không muốn kết thúc lưng chừng thế này…",
-      "UnitTalk_HIN": "हम्म… मैं इसे अधूरा नहीं छोड़ना चाहती…",
       "TalkTime": 0.03
     },
     {
@@ -137,7 +132,6 @@
           "JumpAnchorStringId_THA": "ชดเชยในครั้งหน้าก็ย่อมได้!",
           "JumpAnchorStringId_IND": "Akan kubalas lain kali!",
           "JumpAnchorStringId_VIE": "Vậy thì lần sau bù lại là được!",
-          "JumpAnchorStringId_HIN": "अगली बार इसकी भरपाई कर लेंगे!",
           "JumpAnchorId": "REWARD_ANCHOR_1"
         },
         {
@@ -154,7 +148,6 @@
           "JumpAnchorStringId_THA": "ถ้าเช่นนั้นลองพยายามอีกสักหน่อยดีหรือไม่?",
           "JumpAnchorStringId_IND": "Kalau begitu, bagaimana kalau kita berusaha sedikit lagi?",
           "JumpAnchorStringId_VIE": "Vậy ta cố gắng thêm chút nữa chăng?",
-          "JumpAnchorStringId_HIN": "तो क्या हम थोड़ी और कोशिश करें?",
           "JumpAnchorId": "REWARD_ANCHOR_2"
         },
         {
@@ -171,7 +164,6 @@
           "JumpAnchorStringId_THA": "มอบโพชั่นพลังชีวิตให้",
           "JumpAnchorStringId_IND": "Aku akan memberimu ramuan vitalitas.",
           "JumpAnchorStringId_VIE": "Đưa cho ngươi bình thuốc sinh lực.",
-          "JumpAnchorStringId_HIN": "जीवन शक्ति औषधि देती है।",
           "JumpAnchorId": "REWARD_ANCHOR_3"
         }
       ]
@@ -183,7 +175,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_SUCCESS",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SPECIAL",
       "EmotionEffect": "FUN",
       "UnitTalk_KOR": "역시 어중간하게 끝내는 건 좋지 않아.",
@@ -198,14 +190,13 @@
       "UnitTalk_THA": "อย่างที่คิดไว้ การจบแบบครึ่ง ๆ กลาง ๆ นั้นมิบังควร",
       "UnitTalk_IND": "Memang, tidaklah baik mengakhiri sesuatu setengah-setengah.",
       "UnitTalk_VIE": "Quả nhiên, kết thúc lưng chừng thì không tốt chút nào.",
-      "UnitTalk_HIN": "जैसा मैंने सोचा था, किसी भी चीज़ को अधूरा छोड़ना अच्छा नहीं है।",
       "TalkTime": 0.03
     },
     {
       "Uid": 21,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "좋든 싫든 이야기에 끝은 존재해야 하는 법이니까.",
       "UnitTalk_ENG": "Every story, whether we like it or not, must come to an end.",
       "UnitTalk_JPN": "物語には、終わりが存在すべきであろう。",
@@ -218,14 +209,13 @@
       "UnitTalk_THA": "ไม่ว่าจะชอบหรือไม่ชอบ เรื่องราวก็ย่อมมีจุดจบเป็นธรรมดา",
       "UnitTalk_IND": "Suka atau tidak, setiap kisah haruslah memiliki akhir.",
       "UnitTalk_VIE": "Dù thích hay không, mọi câu chuyện đều phải có hồi kết.",
-      "UnitTalk_HIN": "पसंद हो या न हो, हर कहानी का अंत तो होना ही चाहिए।",
       "TalkTime": 0.03
     },
     {
       "Uid": 22,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "한마디로 한 번 더 하기를 잘했다는 이야기다.",
       "UnitTalk_ENG": "In short, I am glad we decided to go one more round.",
       "UnitTalk_JPN": "つまり、もう一度やることにして良かったという話じゃ。",
@@ -238,7 +228,6 @@
       "UnitTalk_THA": "พูดง่าย ๆ ก็คือ ข้าดีใจที่เราตัดสินใจทำอีกครั้ง",
       "UnitTalk_IND": "Singkatnya, diriku senang kita memutuskan untuk melakukannya sekali lagi.",
       "UnitTalk_VIE": "Nói tóm lại, ta mừng vì đã quyết định làm thêm một lần nữa.",
-      "UnitTalk_HIN": "संक्षेप में, मुझे खुशी है कि हमने एक और दौर करने का फैसला किया।",
       "TalkTime": 0.03
     },
     {
@@ -257,7 +246,6 @@
       "UnitTalk_THA": "เลซียิ้มอย่างสดชื่น",
       "UnitTalk_IND": "Lacy tersenyum dengan ekspresi lega.",
       "UnitTalk_VIE": "Lacy mỉm cười với vẻ mặt sảng khoái.",
-      "UnitTalk_HIN": "लेसी तरोताजा होकर मुस्कुराई।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -268,7 +256,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_FAIL",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "EmotionEffect": "STRESS",
       "UnitTalk_KOR": "끄응… 아무래도 오늘은 날이 아니었던 것 같구나.",
@@ -283,14 +271,13 @@
       "UnitTalk_THA": "อืม… ดูเหมือนวันนี้จะไม่ใช่วันของข้าเลยนะ",
       "UnitTalk_IND": "Ugh… sepertinya hari ini bukan hariku.",
       "UnitTalk_VIE": "Ưm… Có vẻ hôm nay không phải là ngày của ta rồi.",
-      "UnitTalk_HIN": "उफ़… लगता है आज मेरा दिन नहीं है।",
       "TalkTime": 0.03
     },
     {
       "Uid": 24,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "머릿속에서 잡생각이 가시지 않아서 좀처럼 집중하기가 힘들어...",
       "UnitTalk_ENG": "I can't seem to clear my head. These thoughts keep swirling around...",
       "UnitTalk_JPN": "頭の中から雑念が消えず、なかなか集中できぬとは…",
@@ -303,14 +290,13 @@
       "UnitTalk_THA": "ความคิดฟุ้งซ่านในหัวไม่หายไปเลย ทำให้ข้าไม่มีสมาธิเลย...",
       "UnitTalk_IND": "Pikiran diriku tidak bisa jernih, sulit untuk berkonsentrasi...",
       "UnitTalk_VIE": "Đầu óc ta cứ vẩn vơ, khó mà tập trung được...",
-      "UnitTalk_HIN": "मेरे दिमाग से फालतू विचार नहीं निकल रहे, इसलिए ध्यान केंद्रित करना मुश्किल हो रहा है…",
       "TalkTime": 0.03
     },
     {
       "Uid": 25,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "오늘은 이만하고 돌아가도록 하자꾸나.",
       "UnitTalk_ENG": "Let us call it a day and head back.",
       "UnitTalk_JPN": "今日はここまでにして、帰ろうぞ。",
@@ -323,7 +309,6 @@
       "UnitTalk_THA": "วันนี้พอเพียงเท่านี้แล้วกลับกันเถิดนะ",
       "UnitTalk_IND": "Hari ini, mari kita sudahi dan kembali.",
       "UnitTalk_VIE": "Hôm nay, ta hãy dừng lại tại đây và quay về thôi.",
-      "UnitTalk_HIN": "आज के लिए बस करते हैं और वापस चलते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -342,7 +327,6 @@
       "UnitTalk_THA": "เลซีหันหน้าไปเล็กน้อยอย่างเขินอาย",
       "UnitTalk_IND": "Lacy sedikit memalingkan wajahnya, tampak sedikit malu.",
       "UnitTalk_VIE": "Lacy hơi quay đầu đi, có vẻ hơi ngượng ngùng.",
-      "UnitTalk_HIN": "लेसी ने थोड़ी शर्मिंदगी से अपना सिर घुमाया।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -353,7 +337,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2_SUCCESS",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE",
       "EmotionEffect": "FUN",
       "UnitTalk_KOR": "급할수록 돌아가라는 말이 있지.",
@@ -368,35 +352,33 @@
       "UnitTalk_THA": "มีคำกล่าวที่ว่ายิ่งรีบก็ยิ่งต้องใจเย็นนะ",
       "UnitTalk_IND": "Ada pepatah yang mengatakan, 'semakin terburu-buru, semakin lambat'.",
       "UnitTalk_VIE": "Có câu nói rằng \"dục tốc bất đạt\".",
-      "UnitTalk_HIN": "कहते हैं, जल्दी का काम शैतान का होता है।",
       "TalkTime": 0.03
     },
     {
       "Uid": 28,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "아해의 말이 옳다.",
       "UnitTalk_ENG": "Thou art right, child.",
       "UnitTalk_JPN": "童の言う通りじゃな。",
       "UnitTalk_CHN": "你说得对。",
       "UnitTalk_TWN": "你說得對。",
-      "UnitTalk_FRA": "Tu as raison.",
-      "UnitTalk_DEU": "Das Kind hat recht.",
-      "UnitTalk_ESP": "Tienes razón.",
+      "UnitTalk_FRA": "Ahae a raison.",
+      "UnitTalk_DEU": "Ahaes Worte sind wahr.",
+      "UnitTalk_ESP": "Ahae tiene razón.",
       "UnitTalk_PRT": "Deveras, o infante tem razão.",
       "UnitTalk_THA": "ที่เจ้าพูดมานั้นถูกต้องแล้ว",
       "UnitTalk_IND": "Benar katamu, Nak.",
       "UnitTalk_VIE": "Lời của tiểu tử đúng đấy.",
-      "UnitTalk_HIN": "बच्चे, तुम सही हो।",
       "TalkTime": 0.03
     },
     {
       "Uid": 29,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SPECIAL",
       "UnitTalk_KOR": "급하게 서두르면 실수만 늘 뿐이지. 오늘은 이만하고 다음을 기약하도록 하자꾸나.",
       "UnitTalk_ENG": "Rushing only leads to more mistakes. Let us stop here and save our energy for next time.",
@@ -410,7 +392,6 @@
       "UnitTalk_THA": "หากเร่งรีบมากเกินไปก็มีแต่จะผิดพลาดเท่านั้น วันนี้พอเพียงเท่านี้ก่อนนะ ไว้ค่อยมาทำกันใหม่คราวหน้า",
       "UnitTalk_IND": "Terburu-buru hanya akan memperbanyak kesalahan. Hari ini, mari kita berhenti di sini dan menyimpan energi untuk lain waktu.",
       "UnitTalk_VIE": "Vội vàng chỉ khiến mắc thêm sai lầm thôi. Hôm nay đến đây thôi, ta hãy dành sức cho lần tới chăng.",
-      "UnitTalk_HIN": "जल्दी करने से केवल और गलतियाँ होंगी। आज के लिए इतना ही, अगली बार के लिए अपनी ऊर्जा बचाते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -429,7 +410,6 @@
       "UnitTalk_THA": "เลซีพยักหน้าอย่างเข้าใจ",
       "UnitTalk_IND": "Lacy mengangguk seolah mengerti.",
       "UnitTalk_VIE": "Lacy gật đầu như đã hiểu.",
-      "UnitTalk_HIN": "लेसी ने समझदारी से सिर हिलाया।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -440,7 +420,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2_FAIL",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "ANGRY",
       "EmotionEffect": "STRESS",
       "UnitTalk_KOR": "같은 실수를 할 거라고 생각하는 것이냐?",
@@ -455,35 +435,33 @@
       "UnitTalk_THA": "เจ้าคิดว่าข้าจะทำผิดพลาดซ้ำสองเช่นนั้นหรือ?",
       "UnitTalk_IND": "Apa kau pikir diriku akan mengulangi kesalahan yang sama?",
       "UnitTalk_VIE": "Ngươi nghĩ ta sẽ lặp lại sai lầm sao?",
-      "UnitTalk_HIN": "क्या तुम्हें सच में लगता है कि मैं वही गलतियाँ दोहराऊँगी?",
       "TalkTime": 0.03
     },
     {
       "Uid": 31,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "설마 여에 대한 믿음이 이 정도로 없을 줄은 몰랐구나.",
       "UnitTalk_ENG": "I didn't think thy had such scant faith in me.",
       "UnitTalk_JPN": "余に対する信頼がこれほどないとは、思いもしなかったのじゃ。",
       "UnitTalk_CHN": "没想到你对吾的信任竟薄至此等地步。",
       "UnitTalk_TWN": "沒想到你對吾的信任竟薄至此等地步。",
-      "UnitTalk_FRA": "Je ne pensais pas que tu avais si peu de foi en toi.",
+      "UnitTalk_FRA": "Je ne pensais pas que tu avais si peu de foi en elle.",
       "UnitTalk_DEU": "Ich hätte nicht gedacht, dass du so wenig Vertrauen in sie hast.",
-      "UnitTalk_ESP": "No creía que tu fe fuera tan poca.",
-      "UnitTalk_PRT": "Não imaginava que tua fé em mim fosse tão escassa.",
+      "UnitTalk_ESP": "No creía que tu fe fuera tan escasa.",
+      "UnitTalk_PRT": "Não sabia que tinhas tão pouca confiança na Deusa.",
       "UnitTalk_THA": "ไม่คิดเลยว่าเจ้าจะไม่มีความเชื่อใจในตัวข้าถึงเพียงนี้",
-      "UnitTalk_IND": "Aku tak menyangka kau tidak percaya padaku.",
+      "UnitTalk_IND": "Tak kusangka kepercayaanmu padanya sesedikit ini.",
       "UnitTalk_VIE": "Không ngờ ngươi lại không tin tưởng ta đến vậy.",
-      "UnitTalk_HIN": "मुझे नहीं लगा था कि तुम्हें मुझ पर इतना कम विश्वास है।",
       "TalkTime": 0.03
     },
     {
       "Uid": 32,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "알겠다. 오늘은 이만하도록 하마.",
       "UnitTalk_ENG": "Very well. Let us end it here for today.",
       "UnitTalk_JPN": "よかろう。今日はここまでじゃ。",
@@ -496,7 +474,6 @@
       "UnitTalk_THA": "เข้าใจแล้ว วันนี้พอเพียงเท่านี้ก่อนนะ",
       "UnitTalk_IND": "Baiklah. Hari ini, mari kita akhiri sampai di sini.",
       "UnitTalk_VIE": "Được rồi. Hôm nay đến đây thôi.",
-      "UnitTalk_HIN": "ठीक है। आज के लिए यहीं रुकते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -515,7 +492,6 @@
       "UnitTalk_THA": "เลซีขมวดคิ้วด้วยความผิดหวัง",
       "UnitTalk_IND": "Lacy mengerutkan kening, ekspresinya menunjukkan kekecewaan.",
       "UnitTalk_VIE": "Lacy nhíu mày, vẻ mặt thất vọng.",
-      "UnitTalk_HIN": "लेसी ने निराशा से मुँह बनाया।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -526,7 +502,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_3",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE",
       "EmotionEffect": "FUN",
       "UnitTalk_KOR": "이런 건 언제 준비했느냐?",
@@ -541,7 +517,6 @@
       "UnitTalk_THA": "เจ้าเตรียมสิ่งนี้มาตั้งแต่เมื่อใดกัน?",
       "UnitTalk_IND": "Kapan kau menyiapkan ini?",
       "UnitTalk_VIE": "Ngươi chuẩn bị cái này từ khi nào vậy?",
-      "UnitTalk_HIN": "यह तुमने कब तैयार किया?",
       "TalkTime": 0.03
     },
     {
@@ -562,8 +537,7 @@
           "JumpAnchorStringId_PRT": "Eu sempre tenho um à mão.",
           "JumpAnchorStringId_THA": "ข้าพกติดตัวไว้เสมอ",
           "JumpAnchorStringId_IND": "Aku selalu menyimpannya.",
-          "JumpAnchorStringId_VIE": "Ta luôn mang theo bên mình.",
-          "JumpAnchorStringId_HIN": "मैं हमेशा एक अपने पास रखती हूँ।"
+          "JumpAnchorStringId_VIE": "Ta luôn mang theo bên mình."
         }
       ]
     },
@@ -571,7 +545,7 @@
       "Uid": 37,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "여를 위해… 항상 들고 다녔다는 말이냐?",
       "UnitTalk_ENG": "Didst thou always carry it with thee... for me?",
       "UnitTalk_JPN": "余のために…いつも持ち歩いていたというのか？",
@@ -583,15 +557,14 @@
       "UnitTalk_PRT": "Para a tua pessoa… sempre o carregaste contigo?",
       "UnitTalk_THA": "เพื่อข้าอย่างนั้นหรือ… เจ้าพกติดตัวไว้ตลอดเลยหรือ?",
       "UnitTalk_IND": "Untuk dia… kau selalu membawanya?",
-      "UnitTalk_VIE": "Vì ta… mà ngươi luôn mang theo sao?",
-      "UnitTalk_HIN": "क्या तुम इसे हमेशा अपने साथ रखती थी… मेरे लिए?",
+      "UnitTalk_VIE": "Vì ngươi… mà ngươi luôn mang theo sao?",
       "TalkTime": 0.03
     },
     {
       "Uid": 38,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "흐음… 갸륵하구나.",
       "UnitTalk_ENG": "Hmm... How thoughtful of thee.",
       "UnitTalk_JPN": "ふむ…感心じゃのう。",
@@ -599,19 +572,18 @@
       "UnitTalk_TWN": "嗯…真是有心。",
       "UnitTalk_FRA": "Hmm… C'est fort touchant.",
       "UnitTalk_DEU": "Hmm… Wie rührend.",
-      "UnitTalk_ESP": "Mmm… Qué considerado de tu parte.",
+      "UnitTalk_ESP": "Hmm… qué admirable.",
       "UnitTalk_PRT": "Hmm… Que atencioso da tua parte.",
       "UnitTalk_THA": "หืม… ช่างน่าเอ็นดูเสียจริง",
       "UnitTalk_IND": "Hmm… Sungguh perhatian.",
       "UnitTalk_VIE": "Hừm… Đáng khen đấy.",
-      "UnitTalk_HIN": "हम्म… तुम कितनी विचारशील हो।",
       "TalkTime": 0.03
     },
     {
       "Uid": 39,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "그러면 사양하지 않고 마시마.",
       "UnitTalk_ENG": "Then I shan't refuse.",
@@ -625,7 +597,6 @@
       "UnitTalk_THA": "เช่นนั้นข้าก็จะไม่ปฏิเสธแล้วกันนะ",
       "UnitTalk_IND": "Kalau begitu, aku tidak akan menolaknya.",
       "UnitTalk_VIE": "Vậy thì ta sẽ không từ chối đâu.",
-      "UnitTalk_HIN": "तो मैं मना नहीं करूँगी।",
       "TalkTime": 0.03
     },
     {
@@ -633,7 +604,7 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "StartFxSoundName": "SFX_CUTSCENE_COMMON_DRINKING.wav",
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "CameraOffset": "POS3_2X",
       "CameraOffsetTime": "FA",
       "UnitTalk_KOR": "어디…",
@@ -648,14 +619,13 @@
       "UnitTalk_THA": "ไหนดูสิ…",
       "UnitTalk_IND": "Mari kita lihat…",
       "UnitTalk_VIE": "Để xem nào…",
-      "UnitTalk_HIN": "देखते हैं…",
       "TalkTime": 0.03
     },
     {
       "Uid": 41,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "EmotionEffect": "THINK2",
       "UnitTalk_KOR": "…",
       "UnitTalk_ENG": "...",
@@ -669,14 +639,13 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
       "Uid": 42,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "CameraOffset": "DEFAULT",
       "CameraOffsetTime": "FA",
       "UnitMotion": "SURPRISE",
@@ -693,14 +662,13 @@
       "UnitTalk_THA": "อืม? นี่มัน…",
       "UnitTalk_IND": "Hmm? Ini…",
       "UnitTalk_VIE": "Ưm? Cái này…",
-      "UnitTalk_HIN": "हम्म? यह क्या है?",
       "TalkTime": 0.03
     },
     {
       "Uid": 43,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SPECIAL",
       "EmotionEffect": "FUN",
       "UnitTalk_KOR": "몸에서 활력이 도는구나.",
@@ -715,14 +683,13 @@
       "UnitTalk_THA": "รู้สึกได้ถึงพลังที่ไหลเวียนในร่างกายเลย",
       "UnitTalk_IND": "Aku bisa merasakan energi mengalir dalam tubuhku.",
       "UnitTalk_VIE": "Cơ thể ta tràn đầy sức sống rồi.",
-      "UnitTalk_HIN": "मुझे अपने अंदर ऊर्जा महसूस हो रही है।",
       "TalkTime": 0.03
     },
     {
       "Uid": 44,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "재밌는 음료야. 고맙다. 덕분에 개운해졌어.",
       "UnitTalk_ENG": "What an interesting drink. Thou hast my gratitude. I feel much better now.",
       "UnitTalk_JPN": "面白い飲み物だのう。おかげですっきりした、礼を申すぞ。",
@@ -735,7 +702,6 @@
       "UnitTalk_THA": "เป็นเครื่องดื่มที่น่าสนใจ ข้าขอขอบใจนะ ทำให้ข้ารู้สึกสดชื่นขึ้นมากเลย",
       "UnitTalk_IND": "Minuman yang menarik. Terima kasih. Berkat itu, diriku merasa jauh lebih segar sekarang.",
       "UnitTalk_VIE": "Một thức uống thú vị. Cảm ơn nhé. Nhờ ngươi mà ta tỉnh táo hẳn.",
-      "UnitTalk_HIN": "कितना दिलचस्प पेय है। तुम्हारा धन्यवाद। मैं अब बहुत बेहतर महसूस कर रही हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -754,7 +720,6 @@
       "UnitTalk_THA": "เลซียิ้มด้วยใบหน้าที่ดูมีความสุข",
       "UnitTalk_IND": "Lacy tersenyum dengan ekspresi yang entah mengapa terlihat senang.",
       "UnitTalk_VIE": "Lacy mỉm cười với vẻ mặt có chút vui mừng.",
-      "UnitTalk_HIN": "लेसी मुस्कुराई, उसके चेहरे पर हल्की खुशी झलक रही थी।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -764,7 +729,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "CutsceneClear": "CLEARTEXT",
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "AutoHighlight": "LIGHT"
     }
   ]

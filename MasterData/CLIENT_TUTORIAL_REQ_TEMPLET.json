@@ -9,7 +9,14 @@
           "TutorialStrID" : "TUTORIAL_OBSERVE_UNIT",
           "Step" : 1,
           "ProgressId" : 10011,
-          "ProgressPoint" : "LOBBY"
+          "ProgressPoint" : "LOBBY",
+          "TutorialREQ" : 
+          [
+            {
+              "Req" : "ENTRY_TUTORIAL_STEP",
+              "ReqValue" : 5
+            }
+          ]
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -1366,11 +1373,46 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "TutorialGroupId" : 3016,
+          "TutorialStrID" : "TUTORIAL_OPERATION__BATTLE_SKIP",
+          "Step" : 1,
+          "ProgressId" : 30161,
+          "ProgressPoint" : "OPERATION_UNIT_DECK_SET",
+          "TutorialREQ" : 
+          [
+            {
+              "Req" : "BATTLE_PLAY",
+              "ReqValue" : 11006001
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "TutorialGroupId" : 4001,
           "TutorialStrID" : "TUTORIAL_MAINSTREAM_MAINSTORY",
           "Step" : 1,
           "ProgressId" : 40011,
           "ProgressPoint" : "MAINSTREAM_MAINSTORY"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TutorialGroupId" : 5001,
+          "TutorialStrID" : "TUTORIAL_EVENT_STORY_CLASH",
+          "Step" : 1,
+          "ProgressId" : 50011,
+          "ProgressPoint" : "STORY_EVENT_MAIN",
+          "TutorialREQ" : 
+          [
+            {
+              "Req" : "STORY_EVENT_ID",
+              "ReqValue" : 220
+            },
+
+            {
+              "Req" : "INTERVAL_CHECK",
+              "ReqValue" : 0
+            }
+          ]
         }
     ]
 }

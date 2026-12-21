@@ -1,0 +1,408 @@
+﻿{
+    "$schema" :"../../../../../DataSchema/Exported.jsonc",
+    "$comment": "name: ASYNC_TOURNAMENT/ASYNC_TOURNAMENT_ITEM_TEMPLET",
+    "_Version": 0,
+    "Data": [
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3001001,
+          "TournamentItemType" : "TIT_MEDAL",
+          "TournamentItemGrade" : "IG_UNIQUE",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51001",
+          "IsAIEnable" : false,
+          "TournamentItemIcon" : "JOURNEY_ITEM_STARGAZER_TRIP.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011001",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011001"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3001002,
+          "TournamentItemType" : "TIT_MEDAL",
+          "TournamentItemGrade" : "IG_UNIQUE",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51002",
+          "TournamentItemIcon" : "JOURNEY_ITEM_RUGGED_CALIPERS.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011002",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011002"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3001003,
+          "TournamentItemType" : "TIT_MEDAL",
+          "TournamentItemGrade" : "IG_UNIQUE",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51003",
+          "TournamentItemIcon" : "JOURNEY_ITEM_COSMIC_VIEW.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011003",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011003"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3001004,
+          "TournamentItemType" : "TIT_MEDAL",
+          "TournamentItemGrade" : "IG_UNIQUE",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51005",
+          "IsAIEnable" : false,
+          "TournamentItemIcon" : "JOURNEY_ITEM_MAID_LANTERN_CHARM.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011005",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011005"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3001005,
+          "TournamentItemType" : "TIT_MEDAL",
+          "TournamentItemGrade" : "IG_UNIQUE",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51008",
+          "TournamentItemIcon" : "JOURNEY_ITEM_HORSE_FIGURE.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011008",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011008"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3001006,
+          "TournamentItemType" : "TIT_MEDAL",
+          "TournamentItemGrade" : "IG_UNIQUE",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51009",
+          "IsAIEnable" : false,
+          "TournamentItemIcon" : "JOURNEY_ITEM_GLITTER_SPLAYER.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011009",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011009"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3001007,
+          "TournamentItemType" : "TIT_MEDAL",
+          "TournamentItemGrade" : "IG_UNIQUE",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51010",
+          "IsAIEnable" : false,
+          "TournamentItemIcon" : "JOURNEY_ITEM_CHILDREN_HERO.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011010",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011010"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3001008,
+          "TournamentItemType" : "TIT_MEDAL",
+          "TournamentItemGrade" : "IG_UNIQUE",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51011",
+          "TournamentItemIcon" : "JOURNEY_ITEM_OVERFLOWING_LOVE.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011011",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011011"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3001009,
+          "TournamentItemType" : "TIT_MEDAL",
+          "TournamentItemGrade" : "IG_UNIQUE",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51013",
+          "TournamentItemIcon" : "JOURNEY_ITEM_PRAY_INVESTMENT_FLYER.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011013",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011013"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002001,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51014",
+          "IsAIEnable" : false,
+          "TournamentItemIcon" : "JOURNEY_ITEM_DREAMING_BUTTERFLY.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011014",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011014"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002002,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51015",
+          "IsAIEnable" : false,
+          "TournamentItemIcon" : "JOURNEY_ITEM_TRISH_VUVUZELA.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011015",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011015"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002003,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51016",
+          "IsAIEnable" : false,
+          "TournamentItemIcon" : "JOURNEY_ITEM_SPECIAL_TONIC.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011016",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011016"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002004,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51017",
+          "TournamentItemIcon" : "JOURNEY_ITEM_INCOGNITA_LANDGRAVE_CHARM.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011017",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011017"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002005,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51018",
+          "TournamentItemIcon" : "JOURNEY_ITEM_TRAIN_MINIATURE.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011018",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011018"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002006,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51019",
+          "TournamentItemIcon" : "JOURNEY_ITEM_DREAM_NIGHTMARE_EX.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011019",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011019"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002007,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51021",
+          "TournamentItemIcon" : "JOURNEY_ITEM_LOLOKA_BAG.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011021",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011021"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002008,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51023",
+          "TournamentItemIcon" : "JOURNEY_ITEM_BREATHE_CHARCOAL.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011023",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011023"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002009,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51024",
+          "TournamentItemIcon" : "JOURNEY_ITEM_STUDY_HELPER.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011024",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011024"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002010,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51025",
+          "TournamentItemIcon" : "JOURNEY_ITEM_MORTEBLOOM_FLOWER.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011025",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011025"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002011,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51026",
+          "TournamentItemIcon" : "JOURNEY_ITEM_ORBITAL_RECON.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011026",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011026"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002012,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51027",
+          "TournamentItemIcon" : "JOURNEY_ITEM_STELLA_MASK.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011027",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011027"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002013,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51029",
+          "IsAIEnable" : false,
+          "TournamentItemIcon" : "JOURNEY_ITEM_MOON_SECRET_SCRIPTURE.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011029",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011029"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002014,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51030",
+          "TournamentItemIcon" : "JOURNEY_ITEM_PRIDE_MONUMENT.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011030",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011030"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002015,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51031",
+          "TournamentItemIcon" : "JOURNEY_ITEM_ENERGY_CONTROLLER.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011031",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011031"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002016,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51032",
+          "IsAIEnable" : false,
+          "TournamentItemIcon" : "JOURNEY_ITEM_LUCKY_WOOD_DICES.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011032",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011032"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002017,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51033",
+          "TournamentItemIcon" : "JOURNEY_ITEM_BLITZ_PLAN.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011033",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011033"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002018,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51034",
+          "TournamentItemIcon" : "JOURNEY_ITEM_SUSPICIOUS_VIAL.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011034",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011034"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002019,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51039",
+          "TournamentItemIcon" : "JOURNEY_ITEM_DETECTIVE_PROFESSOR_CHARM.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011039",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011039"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002020,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51040",
+          "IsAIEnable" : false,
+          "TournamentItemIcon" : "JOURNEY_ITEM_DETECTIVE_SHERIFF_CHARM.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011040",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011040"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002021,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51041",
+          "TournamentItemIcon" : "JOURNEY_ITEM_HOT_GAZE.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011041",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011041"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002022,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51042",
+          "TournamentItemIcon" : "JOURNEY_ITEM_PETRA_TOOLS.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011042",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011042"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002023,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51043",
+          "TournamentItemIcon" : "JOURNEY_ITEM_BUNNY_HEADBAND.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011043",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011043"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002024,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51044",
+          "TournamentItemIcon" : "JOURNEY_ITEM_DEFECTIVE_TRUMP.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011044",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011044"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002025,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51045",
+          "TournamentItemIcon" : "JOURNEY_ITEM_SUMMER_ORACLE_CHARM.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011045",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011045"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002026,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51046",
+          "IsAIEnable" : false,
+          "TournamentItemIcon" : "JOURNEY_ITEM_SUMMER_SMILE_CHARM.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011046",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011046"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002027,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51049",
+          "TournamentItemIcon" : "JOURNEY_ITEM_CLEAR_OUTLOOK_BREATH.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011049",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011049"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002028,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51051",
+          "TournamentItemIcon" : "JOURNEY_ITEM_SAFETY_BELT.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011051",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011051"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002029,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51052",
+          "TournamentItemIcon" : "JOURNEY_ITEM_STUFFED_DOLL_MAKING_KIT.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011052",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011052"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TournamentItemId" : 3002030,
+          "TournamentItemType" : "TIT_TROPHY",
+          "TournamentItemGrade" : "IG_LEGENDARY",
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51053",
+          "TournamentItemIcon" : "JOURNEY_ITEM_KITTY_KEYCHAIN.png",
+          "TournamentItemName" : "SI_JOURNEY_ITEM_NAME_5011053",
+          "TournamentItemDesc" : "SI_JOURNEY_ITEM_DESC_5011053"
+        }
+    ]
+}

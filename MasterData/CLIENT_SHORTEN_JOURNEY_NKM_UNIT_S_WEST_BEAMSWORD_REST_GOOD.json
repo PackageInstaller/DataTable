@@ -11,7 +11,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_REST",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "ANGRY"
     },
     {
@@ -32,7 +32,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ดูมีชีวิตชีวามากกว่าที่เคย!",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> terlihat lebih bersemangat dari sebelumnya!",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> trông tràn đầy năng lượng hơn bao giờ hết!",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> पहले से कहीं ज़्यादा ऊर्जावान दिख रहा है!",
       "TalkTime": 0.03
     }
   ]

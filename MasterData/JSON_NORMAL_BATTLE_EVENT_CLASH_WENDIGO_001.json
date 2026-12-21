@@ -1,0 +1,25 @@
+﻿{
+    "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+    "_Version": 6,
+    "Data": {
+        "Waves": [
+            {
+                "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+                "TeamBSpawnList": [
+                    {
+                        "SpawnPosIndex": 2,
+                        "UnitStrId": "NKM_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_01",
+                        "IsBoss": true,
+                        "SpecialSkillAvailable": true,
+                        "HyperSkillAvailable": false,
+                        "AddStatData": {
+                           "NST_NV_RATE_ATK": -4500,
+                           "NST_NV_RATE_HP": -2500,
+                           "NST_NV_RATE_DEF": -1500
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,61 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_SPREADER_BONE_BLACK_OPERATION_07",// 전파자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_STAR" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_TANKER_STONE_BLACK_OPERATION_07",// 포식자
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "ChangeAdjustType": "NUAT_STAR" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_SPREADER_BONE_BLACK_OPERATION_07",// 전파자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_STAR" //메인 속성 타입
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_SPREADER_BONE_BLACK_OPERATION_07",// 전파자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_STAR" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_TANKER_IRON_BLACK_ELITE_OPERATION_07",// 살육의 포식자 질풍
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "AddStatData": { //25 섹터부터 엘리트와 보스의 스탯 강화
+              "NST_TURN_SPEED" : 10, 
+              "NST_SUPER_ARMOR": 2 
+            },
+            "ChangeAdjustType": "NUAT_STAR" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_SPREADER_BONE_BLACK_OPERATION_07",// 전파자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_STAR" //메인 속성 타입
+          }
+        ]
+      }
+    ]
+  }
+}

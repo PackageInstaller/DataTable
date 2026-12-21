@@ -1,0 +1,145 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      { // 웨이브 1
+        "MapPosType": "NMPT_BATTLE_SLOT_4_B",
+        "TeamBSpawnList": [ // 1 웨이브 ,2 웨이브는 밸런스 조정 목적으로 6번 스탯을 사용함
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_SPARROW_BLACK_CUBE_06", 
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER"
+          },
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_WOODPECKER_BLACK_CUBE_06",
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_WOODPECKER_BLACK_CUBE_06",
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_SPARROW_BLACK_CUBE_06",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER"
+          }
+        ]
+      },
+      { // 웨이브 2
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitLevel": 916,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_WOODPECKER_BLACK_CUBE_06",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER"
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitLevel": 916,
+            "UnitStrId": "NKM_UNIT_MON_ARCHIVE_INFORMER_BLACK_ELITE_CUBE_06",
+            "IsBoss": true,
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS"
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitLevel": 916,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_WOODPECKER_BLACK_CUBE_06",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER"
+          }
+        ]
+      },
+      { // 웨이브 3
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitLevel": 972,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_SPARROW_BLACK_CUBE_06",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS"
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitLevel": 972,
+            "UnitStrId": "NKM_UNIT_MON_SHADOW_BELL_BOSS_CUBE_06",
+            "IsBoss": true,
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER"
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitLevel": 972,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_SPARROW_BLACK_CUBE_06",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS"
+          }
+        ]
+      },
+      { // 웨이브 4
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitLevel": 1028,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_WOODPECKER_BLACK_CUBE_06",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS"
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitLevel": 1028,
+            "UnitStrId": "NKM_UNIT_MON_ARCHIVE_INFORMER_YELLOW_ELITE_CUBE_06",
+            "IsBoss": true,
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER"
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitLevel": 1028,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_WOODPECKER_BLACK_CUBE_06",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS"
+          }
+        ]
+      },
+      { // 웨이브 5
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitLevel": 1084,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_SPARROW_BLACK_CUBE_06",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER"
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitLevel": 1084,
+            "UnitStrId": "NKM_UNIT_MON_SHADOW_TWOHANDER_BOSS_CUBE_06",
+            "IsBoss": true,
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS"
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitLevel": 1084,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_SPARROW_BLACK_CUBE_06",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER"
+          }
+        ]
+      }
+    ]
+  }
+}

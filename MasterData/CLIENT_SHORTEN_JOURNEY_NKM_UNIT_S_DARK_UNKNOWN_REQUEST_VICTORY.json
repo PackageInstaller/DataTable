@@ -1,0 +1,39 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_REQUEST_VICTORY",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "ContentsTag": "DEV_OPEN",
+      "CutsceneStrId": "JOURNEY_NKM_UNIT_S_RECON_AMULET_REQUEST_VICTORY",
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "CURRENT_TOWN_CANDLE",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "NORMAL",
+      "EmotionEffect": "FUN"
+    },
+    {
+      "Uid": 2,
+      "ContentsTag": "DEV_OPEN",
+      "CutsceneStrId": "JOURNEY_NKM_UNIT_S_RECON_AMULET_REQUEST_VICTORY",
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "<color=#F7BE45>[CHARACTER_NAME]</color>(와)과 다음 번 의뢰의 약속을 잡았다.",
+      "UnitTalk_ENG": "<color=#F7BE45>[CHARACTER_NAME]</color> and I agreed to work again on our next quest.",
+      "UnitTalk_JPN": "<color=#F7BE45>[CHARACTER_NAME]</color>と、次の依頼の約束をした。",
+      "UnitTalk_CHN": "与<color=#F7BE45>[CHARACTER_NAME]</color>约好了下次一起运行委托。",
+      "UnitTalk_TWN": "與<color=#F7BE45>[CHARACTER_NAME]</color>約好了下次一起執行委託。",
+      "UnitTalk_FRA": "<color=#F7BE45>[CHARACTER_NAME]</color> a fixé un rendez-vous pour la prochaine requête.",
+      "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color> hat den nächsten Auftrag vereinbart.",
+      "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> concertó una cita para el próximo encargo.",
+      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> marcou um horário para o próximo pedido.",
+      "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> นัดหมายสำหรับภารกิจครั้งต่อไปเรียบร้อยแล้ว",
+      "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> menjadwalkan janji untuk permintaan berikutnya.",
+      "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> đã đặt lịch cho nhiệm vụ tiếp theo.",
+      "TalkTime": 0.03
+    }
+  ]
+}

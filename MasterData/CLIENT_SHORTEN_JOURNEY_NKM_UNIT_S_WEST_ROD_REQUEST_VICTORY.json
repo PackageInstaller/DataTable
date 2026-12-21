@@ -11,7 +11,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_CANDLE",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE"
     },
     {
@@ -32,7 +32,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ที่ทำภารกิจสำเร็จแล้วนั้น กล่าวอย่างมั่นใจว่าตัวเองสามารถทำภารกิจให้เสร็จได้เร็วกว่านี้อีก",
       "UnitTalk_IND": "Setelah menyelesaikan misi, <color=#F7BE45>[CHARACTER_NAME]</color> dengan percaya diri mengatakan bahwa dia bisa saja menyelesaikannya lebih cepat lagi.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> đã hoàn thành nhiệm vụ và tự tin khoe rằng mình có thể kết thúc thậm chí còn sớm hơn.",
-      "UnitTalk_HIN": "एक सफल खोज के बाद, <color=#F7BE45>[CHARACTER_NAME]</color> ने आत्मविश्वास से कहा कि वह इसे और भी जल्दी पूरा कर सकती थी।",
       "TalkTime": 0.03
     }
   ]

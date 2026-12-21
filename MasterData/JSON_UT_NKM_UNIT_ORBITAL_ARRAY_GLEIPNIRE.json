@@ -1,0 +1,121 @@
+﻿{
+  "$schema": "../../../../../../../DataSchema/UnitScript.jsonc",
+  "_Version": 5,
+  "Data": {
+    "PresetJsonFileName": "JSON_UT_NKM_UNIT_BASE_SAVIOR.txt",
+    "UiStates": [],
+    "BattleStates": [
+    
+      {
+        "StateName": "USN_ORBITAL_ARRAY",
+        "BattleMapSceneName": "MAP_BATTLE_DOMAIN_GLEIPNIRE_SCENE.unity",
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,
+          "ShowOffEnemy": true,
+          "FormationMyTeam": "",
+          "FormationEnemy": "SFT_ORBITAL_GLEIPNIRE_01"
+        },
+        "ShowEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 151,
+            "ShowOnMyTeam" : true,
+            "ShowOnEnemy" : true,
+            "ShowUnitHudOnEnemy": true
+          }
+        ],
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 151,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": ""
+            },
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.3,
+            "DamageRatio": 0.1
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 153,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": ""
+            },
+            "DamageRatio": 0.2
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 155,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": ""
+            },
+            "DamageRatio": 0.3
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 160,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": ""
+            },
+            "CameraCrashGap": 0.7,
+            "CameraCrashTime": 0.85,
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BATTLE_GLEIPNIRE_BREAK_SKILL_01.wav"
+            ]
+          },
+          {
+            "EventFrame": 11,
+            "listSoundName": [
+              "SFX_BATTLE_GLEIPNIRE_BREAK_SKILL_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 34,
+            "listSoundName": [
+              "SFX_BATTLE_GLEIPNIRE_BREAK_SKILL_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 56,
+            "listSoundName": [
+              "SFX_BATTLE_GLEIPNIRE_BREAK_SKILL_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 71,
+            "listSoundName": [
+              "SFX_BATTLE_GLEIPNIRE_BREAK_SKILL_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 109,
+            "listSoundName": [
+              "SFX_BATTLE_GLEIPNIRE_BREAK_SKILL_06.wav"
+            ]
+          },
+          {
+            "EventFrame": 148,
+            "listSoundName": [
+              "SFX_BATTLE_GLEIPNIRE_BREAK_SKILL_07.wav"
+            ]
+          },
+          {
+            "EventFrame": 158,
+            "listSoundName": [
+              "SFX_BATTLE_GLEIPNIRE_BREAK_SKILL_08.wav"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

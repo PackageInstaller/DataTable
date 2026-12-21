@@ -19,7 +19,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REST_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "아, 단장인가. 바로 훈련장으로 가지.",
       "UnitTalk_ENG": "Ah, Captain. Let's head straight to the training grounds.",
@@ -28,12 +28,11 @@
       "UnitTalk_TWN": "啊，是團長啊？我們直接去訓練場吧。",
       "UnitTalk_FRA": "Ah, c'est vous, Commandant. Allons directement au terrain d'entraînement.",
       "UnitTalk_DEU": "Ah, der Captain. Direkt zum Trainingsgelände.",
-      "UnitTalk_ESP": "Ah, el Capitán. Vamos directo al campo de entrenamiento.",
+      "UnitTalk_ESP": "Ah, Capitán. Iré directo al entrenamiento.",
       "UnitTalk_PRT": "Ah, Comandante. Vamos direto para o campo de treinamento.",
       "UnitTalk_THA": "อ้อ ท่านหัวหน้า ไปที่สนามฝึกเดี๋ยวนี้ค่ะ",
       "UnitTalk_IND": "Ah, Komandan. Langsung ke tempat latihan.",
       "UnitTalk_VIE": "À, Đội trưởng à. Hãy đi thẳng đến sân tập.",
-      "UnitTalk_HIN": "आह, कमांडर। चलो सीधे ट्रेनिंग ग्राउंड चलते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -42,7 +41,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REST_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "...어쩐지 피곤해 보인다고?",
       "UnitTalk_ENG": "...You think I look tired?",
@@ -56,7 +55,6 @@
       "UnitTalk_THA": "...ดูเหมือนจะเหนื่อยเหรอคะ?",
       "UnitTalk_IND": "...Kau bilang aku terlihat lelah?",
       "UnitTalk_VIE": "...Sao lại nói ta trông mệt mỏi?",
-      "UnitTalk_HIN": "...क्या मैं तुम्हें थकी हुई दिख रही हूँ?",
       "TalkTime": 0.03
     },
     {
@@ -65,7 +63,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REST_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "흥, 전혀 그렇지 않다.",
       "UnitTalk_ENG": "Hmph, not at all.",
@@ -79,7 +77,6 @@
       "UnitTalk_THA": "หึ ไม่มีทางเป็นอย่างนั้นหรอกค่ะ",
       "UnitTalk_IND": "Hmph, sama sekali tidak.",
       "UnitTalk_VIE": "Hừ, hoàn toàn không phải.",
-      "UnitTalk_HIN": "हूँ, बिल्कुल नहीं।",
       "TalkTime": 0.03
     },
     {
@@ -88,7 +85,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REST_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "어제 쉬는 내내 유혹과 고문에 시달리긴 했지만... 그 정도로는 꺾이지 않으니까.",
       "UnitTalk_ENG": "I spent all day yesterday battling temptation and torment, but that's not enough to break me.",
       "UnitTalk_JPN": "昨日は休んでいる間、誘惑と拷問に苦しめられたが…\n我はその程度で屈したりしない。",
@@ -101,7 +98,6 @@
       "UnitTalk_THA": "เมื่อวานฉันต้องทนกับการยั่วยวนและการทรมานตลอดเวลาที่พัก... แต่แค่นั้นไม่ทำให้ฉันยอมแพ้หรอกค่ะ",
       "UnitTalk_IND": "Meskipun kemarin aku digoda dan disiksa sepanjang istirahat... aku tidak akan menyerah begitu saja.",
       "UnitTalk_VIE": "Dù hôm qua tôi đã phải chịu đựng cám dỗ và tra tấn suốt cả ngày nghỉ... nhưng chừng đó thì không thể đánh gục tôi được.",
-      "UnitTalk_HIN": "कल छुट्टी के दौरान मैं लालच और यातना से गुज़री, लेकिन मैं इतनी आसानी से हार नहीं मानूँगी।",
       "TalkTime": 0.03
     },
     {
@@ -110,7 +106,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REST_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "무슨 유혹이냐고?",
       "UnitTalk_ENG": "What kind of temptation?",
@@ -124,7 +120,6 @@
       "UnitTalk_THA": "ยั่วยวนอะไรเหรอคะ?",
       "UnitTalk_IND": "Godaan apa, katamu?",
       "UnitTalk_VIE": "Ngươi hỏi cám dỗ gì ư?",
-      "UnitTalk_HIN": "किस तरह का लालच?",
       "TalkTime": 0.03
     },
     {
@@ -133,7 +128,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REST_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "...도넛을 튀기는 것 같더군. 구내식당에서.",
       "UnitTalk_ENG": "...They were frying donuts. In the cafeteria.",
@@ -147,7 +142,6 @@
       "UnitTalk_THA": "...เหมือนมีคนทอดโดนัทในโรงอาหารค่ะ",
       "UnitTalk_IND": "...Sepertinya mereka menggoreng donat. Di kantin.",
       "UnitTalk_VIE": "...Hình như là mùi bánh donut chiên. Ở nhà ăn.",
-      "UnitTalk_HIN": "...ऐसा लग रहा था कि वे कैफेटेरिया में डोनट्स तल रहे थे।",
       "TalkTime": 0.03
     },
     {
@@ -156,7 +150,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REST_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "아, 아무튼 가자!",
       "UnitTalk_ENG": "A-anyway! Let's go!",
@@ -170,7 +164,6 @@
       "UnitTalk_THA": "อ๊ะ ยังไงก็ไปกันเถอะค่ะ!",
       "UnitTalk_IND": "Ah, sudahlah, ayo pergi!",
       "UnitTalk_VIE": "À, dù sao thì đi mau!",
-      "UnitTalk_HIN": "आह, वैसे भी, चलो चलते हैं!",
       "TalkTime": 0.03
     },
     {
@@ -192,7 +185,6 @@
       "UnitTalk_THA": "เซเรสเดินไปข้างหน้าอย่างฮึดฮัด",
       "UnitTalk_IND": "Ceres melangkah pergi dengan terengah-engah.",
       "UnitTalk_VIE": "Ceres bước đi với vẻ tự tin.",
-      "UnitTalk_HIN": "सेरेस ने सांस लेते हुए कदम बढ़ाए।",
       "TalkTime": 0.03
     },
     {
@@ -213,7 +205,6 @@
       "UnitTalk_THA": "...วันนี้คงต้องจับตาดูอาการของเซเรสให้ดีเป็นพิเศษ",
       "UnitTalk_IND": "...Hari ini sepertinya aku harus memperhatikan kondisi Ceres dengan baik.",
       "UnitTalk_VIE": "...Hôm nay có lẽ phải để mắt đến Ceres nhiều hơn.",
-      "UnitTalk_HIN": "...लगता है आज सेरेस की हालत पर ध्यान देना होगा।",
       "TalkTime": 0.03
     },
     {

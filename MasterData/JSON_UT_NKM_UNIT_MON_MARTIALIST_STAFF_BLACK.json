@@ -1,0 +1,301 @@
+﻿{
+  "$schema": "../../../../../../../DataSchema/UnitScript.jsonc",
+  "_Version": 5,
+  "Data": {
+    "PresetJsonFileName": "JSON_UT_NKM_UNIT_BASE_KNIGHT.txt",
+    "UiStates": [],
+    "BattleStates": [
+      {
+        "StateName": "USN_START",
+        "SoundEvents": [
+          {
+            "EventFrame": 4,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_START.wav"
+            ]
+          },
+          {
+            "EventFrame": 27,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_START_02.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_ASTAND_FOCUS_INFO_READY",
+        "SoundEvents": [ 
+          {
+            "EventFrame": 8,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_FOCUS_INFO_READY.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_ASTAND_ATTACK_READY",
+        // "SoundEvents": [
+        //   {
+        //     "EventFrame": 1,
+        //     "listSoundName": [
+        //       "SFX_BATTLE_COMMON_WHOOSH_SWORD_31.wav"
+        //     ]
+        //   }
+        // ]
+      },
+      {
+        "StateName": "USN_ATTACK",
+        "MoveEvents": [
+          {
+            "UseAnimTime": true,
+            "EventFrame": 36,
+            "EventEndFrame": 41,
+            "EventMoveTarget": "NEMT_TARGET",
+            "OffsetFront": -1.5
+          },
+          {
+            "UseAnimTime": true,
+            "EventFrame": 76,
+            "EventEndFrame": 87,
+            "EventMoveTarget": "NEMT_SELF"
+          }
+        ],
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 56,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 5,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_ATTACK.wav"
+            ]
+          },{
+            "EventFrame": 26,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 34,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 45,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_ATTACK_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 50,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_ATTACK_VOICE.wav"
+            ]
+          },
+          {
+            "EventFrame": 52,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_ATTACK_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 67,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_ATTACK_06.wav"
+            ]
+          },
+          {
+            "EventFrame": 86,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_ATTACK_07.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_ASTAND_SPECIAL_READY",
+        // "SoundEvents": [
+        //   {
+        //     "EventFrame": 0,
+        //     "listSoundName": [
+        //       "SFX_BATTLE_COMMON_WHOOSH_SWORD_34.wav"
+        //     ]
+        //   },
+        // ]
+      },
+      {
+        "StateName": "USN_SPECIAL",
+        "MoveEvents": [
+          {
+            "UseAnimTime": true,
+            "EventFrame": 42,
+            "EventEndFrame": 47,
+            "EventMoveTarget": "NEMT_TARGET"
+          },
+          {
+            "UseAnimTime": true,
+            "EventFrame": 99,
+            "EventEndFrame": 113,
+            "EventMoveTarget": "NEMT_SELF"
+          }
+        ],
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 52,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 61,
+            "ReActType": "NRT_DAMAGE_A",
+            "StopTimeAtk": 0.1,
+            "StopTimeDef": 0.1,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.3,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 86,
+            "ReActType": "NRT_DAMAGE_A",
+            "StopTimeDef": 0.1,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.3,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 6,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_SPECIAL_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 27,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_SPECIAL_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 47,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_SPECIAL_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 60,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_SPECIAL_ATTACK_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 67,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_SPECIAL_ATTACK_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 68,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_SPECIAL_ATTACK_VOICE.wav"
+            ]
+          },
+          {
+            "EventFrame": 81,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_SPECIAL_ATTACK_06.wav"
+            ]
+          },
+          {
+            "EventFrame": 97,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_SPECIAL_ATTACK_07.wav"
+            ]
+          },
+          {
+            "EventFrame": 117,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_SPECIAL_ATTACK_08.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_ASTAND_HYPER_READY",
+        // "VoiceSeries": [
+        //   {
+        //     "DataList": [
+        //       {
+        //         "EventFrame": 6,
+        //         "VoiceName": "SFX_BATTLE_COMMON_VOICE_KNIGHT_05.wav"
+        //       }
+        //     ]
+        //   }
+        // ],
+        // "SoundEvents": [
+        //   {
+        //     "EventFrame": 0,
+        //     "listSoundName": [
+        //       "SFX_BATTLE_COMMON_WHOOSH_180.wav"
+        //     ]
+        //   }
+        // ]
+      },
+      {
+        "StateName": "USN_DYING",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_DYING.wav"
+            ]
+          },
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_DYING_VOICE.wav"
+            ]
+          },
+          {
+            "EventFrame": 32,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_STAFF_DYING_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 40,
+            "listSoundName": [
+              "SFX_BATTLE_COMMON_DYING.wav"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

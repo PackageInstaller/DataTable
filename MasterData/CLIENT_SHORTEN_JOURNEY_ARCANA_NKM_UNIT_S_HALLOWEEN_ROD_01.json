@@ -1,0 +1,140 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_HALLOWEEN_ROD_01",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 10,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_CANDLE_MAIN.png",
+      "UnitStrId": " NKM_UNIT_NPT_HALLOWEEN_ROD"
+    },
+    {
+      "Uid": 18,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "베스타와 함께 메이드복을 입은 리디아의 평정심 훈련을 도왔다.",
+      "UnitTalk_ENG": "I helped Lydia practice keeping her composure while wearing a maid outfit with Besta.",
+      "UnitTalk_JPN": "ベスタと一緒に、メイド服姿のリディアの平常心訓練を手伝った。",
+      "UnitTalk_CHN": "和薇丝塔一起帮穿着女仆装的莉迪亚进行平常心训练。",
+      "UnitTalk_TWN": "和薇絲塔一起幫穿著女僕裝的莉迪亞進行平常心訓練。",
+      "UnitTalk_FRA": "J'ai aidé Lydia, qui portait un uniforme de femme de chambre avec Besta, à calmer son tempérament.",
+      "UnitTalk_DEU": "Ich half Lydia bei ihrem Gelassenheitstraining im Dienstmädchen-Look.",
+      "UnitTalk_ESP": "Ayudé a Besta y a Lydia, la sirvienta, en el entrenamiento de calma.",
+      "UnitTalk_PRT": "Ajudei Lydia a treinar sua calma com Besta.",
+      "UnitTalk_THA": "เบสต้าช่วยลีเดียฝึกฝนความสงบของเธอในชุดเมด",
+      "UnitTalk_IND": "Pelatihan Lydia untuk mengenakan seragam pelayan bersama Besta telah selesai.",
+      "UnitTalk_VIE": "Tôi đã giúp Lydia, người đi cùng Besta, thực hiện bài tập kiểm soát cảm xúc bằng cách mặc váy phục vụ.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 11,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "JumpAnchorData": [
+        {
+          "Uid": 1,
+          "JumpAnchorStringId_KOR": "이 정도면 됐어. 이제 그만하자.",
+          "JumpAnchorStringId_ENG": "That's enough. Let's stop here.",
+          "JumpAnchorStringId_JPN": "もう十分だよ。そこまでにしよう。",
+          "JumpAnchorStringId_CHN": "这样就够了，到此为止吧。",
+          "JumpAnchorStringId_TWN": "這樣就夠了，到此為止吧。",
+          "JumpAnchorStringId_FRA": "C'est assez. Arrêtons-là.",
+          "JumpAnchorStringId_DEU": "Das reicht. Lass gut sein.",
+          "JumpAnchorStringId_ESP": "Eso es suficiente. Ya basta.",
+          "JumpAnchorStringId_PRT": "Já chega. Vamos parar por aqui.",
+          "JumpAnchorStringId_THA": "แค่นี้ก็พอแล้ว เลิกกันแค่นี้",
+          "JumpAnchorStringId_IND": "Sudah cukup. Ayo pergi.",
+          "JumpAnchorStringId_VIE": "Đến đây là đủ rồi. Từ giờ thì thôi.",
+          "JumpAnchorId": "REWARD_ANCHOR_1"
+        },
+        {
+          "Uid": 2,
+          "JumpAnchorStringId_KOR": "약속은 약속이니까… 조금만 더 해보자.",
+          "JumpAnchorStringId_ENG": "A promise is a promise... Let's keep going a little longer.",
+          "JumpAnchorStringId_JPN": "約束は約束だから…もう少しだけやってみよう。",
+          "JumpAnchorStringId_CHN": "答应了就是答应了…再坚持一下吧。",
+          "JumpAnchorStringId_TWN": "答應了就是答應了…再堅持一下吧。",
+          "JumpAnchorStringId_FRA": "Un accord est un accord… Essayons encore un peu.",
+          "JumpAnchorStringId_DEU": "Ein Versprechen ist ein Versprechen… Mal sehen.",
+          "JumpAnchorStringId_ESP": "El trato es el trato… hagamos un poco más.",
+          "JumpAnchorStringId_PRT": "O acordo é o acordo… Vamos tentar mais um pouco.",
+          "JumpAnchorStringId_THA": "ข้อตกลงก็คือข้อตกลง… ลองอีกนิดแล้วกัน",
+          "JumpAnchorStringId_IND": "Janji adalah janji… Mari kita coba lagi.",
+          "JumpAnchorStringId_VIE": "Lời hứa là lời hứa… Thử thêm chút nữa xem sao.",
+          "JumpAnchorId": "REWARD_ANCHOR_2"
+        }
+      ]
+    },
+    {
+      "Uid": 13,
+      "JumpAnchorInfo": "JUMPANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": " NKM_UNIT_NPT_HALLOWEEN_ROD",
+      "UnitMotion": "SMILE"
+    },
+    {
+      "Uid": 19,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "리디아가 고마워하며 다음에 또 메이드복을 입어 주기로 약속했다.",
+      "UnitTalk_ENG": "Lydia thanked me and promised to wear a maid outfit again next time.",
+      "UnitTalk_JPN": "リディアはお礼に、また今度メイド服を着てくれると約束した。",
+      "UnitTalk_CHN": "莉迪亚道谢，并约定下次会再穿女仆装给我看。",
+      "UnitTalk_TWN": "莉迪亞道謝，並約定下次會再穿女僕裝給我看。",
+      "UnitTalk_FRA": "Lydia était reconnaissante et m'a promis de me donner un autre uniforme de femme de chambre demain.",
+      "UnitTalk_DEU": "Lydia war dankbar und hat versprochen, mir bald wieder eine Maiduniform zu geben.",
+      "UnitTalk_ESP": "Lydia prometió volver a usar el uniforme de mayordomo.",
+      "UnitTalk_PRT": "Lydia agradeceu e prometeu que voltaria a vestir o uniforme da empregada.",
+      "UnitTalk_THA": "ลีเดียขอบคุณ แล้วก็รับชุดเมดมาอีกครั้ง พร้อมกับสัญญาว่าจะให้เธออีก",
+      "UnitTalk_IND": "Lydia berterima kasih dan berjanji akan mengenakan seragam pelayan lagi besok.",
+      "UnitTalk_VIE": "Lydia cảm ơn và hứa sẽ mặc lại bộ đồng phục người hầu vào ngày mai.",
+      "TalkTime": 0.03,
+      "DictionaryFinalCut": true
+    },
+    {
+      "Uid": 12,
+      "JumpAnchorInfo": "JUMPANCHOR_2",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": " NKM_UNIT_NPT_HALLOWEEN_ROD",
+      "UnitMotion": "ANGRY"
+    },
+    {
+      "Uid": 20,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "분노한 리디아에게 하루 종일 쫓겨 다녔다.",
+      "UnitTalk_ENG": "I spent the entire day being chased around by an enraged Lydia.",
+      "UnitTalk_JPN": "怒ったリディアに、一日中追い回された。",
+      "UnitTalk_CHN": "被愤怒的莉迪亚追杀了一整天。",
+      "UnitTalk_TWN": "被憤怒的莉迪亞追殺了一整天。",
+      "UnitTalk_FRA": "J'ai passé toute la journée à fuir Lydia, qui était en colère.",
+      "UnitTalk_DEU": "Ich wurde den ganzen Tag von wütender Lydia verfolgt.",
+      "UnitTalk_ESP": "Durante todo el día, fui perseguido por Lydia enfadada.",
+      "UnitTalk_PRT": "Fomos perseguidos por Lydia, que estava furiosa, durante todo o dia.",
+      "UnitTalk_THA": "ฉันถูกไล่ตามโดยลีเดียที่โกรธตลอดทั้งวัน",
+      "UnitTalk_IND": "Aku terus dikejar oleh Lydia yang marah sepanjang hari.",
+      "UnitTalk_VIE": "Tôi đã bị Lydia, người đang tức giận, đuổi theo suốt cả ngày.",
+      "TalkTime": 0.03,
+      "DictionaryFinalCut": true
+    },
+    {
+      "Uid": 15,
+      "JumpAnchorInfo": "JUMPANCHOR_FINISH",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARALL"
+    },
+    {
+      "Uid": 16,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "AutoHighlight": "LIGHT"
+    }
+  ]
+}

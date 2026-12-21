@@ -1,0 +1,75 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_HOURGLASS_STARDUST_BLACK_CLOISTER_INTERSTELLAR_10",  // 수집자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AddStatData": {
+              "NST_NV_RATE_HP": 500,
+              "NST_NV_RATE_ATK": 2500,
+              "NST_SUPER_ARMOR": 2
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_WIZARD_MARBLE_BLACK_CLOISTER_INTERSTELLAR_10",  // 은둔자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AddStatData": {
+              "NST_NV_RATE_HP": 500,
+              "NST_NV_RATE_ATK": 2500,
+              "NST_SUPER_ARMOR": 2
+            }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_HOURGLASS_STARDUST_BLACK_CLOISTER_INTERSTELLAR_10",  // 수집자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AddStatData": {
+              "NST_NV_RATE_HP": 500,
+              "NST_NV_RATE_ATK": 2500,
+              "NST_SUPER_ARMOR": 2
+            }
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_PROPHET_ELITEJELLY_BLACK_ELITE_CLOISTER_INTERSTELLAR_10",  // 망각의 예언자
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsElite": true,
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 1000,
+              "NST_SUPER_ARMOR": 2
+            }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_PROPHET_ELITEJELLY_BLACK_ELITE_CLOISTER_INTERSTELLAR_10",  // 망각의 예언자
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsElite": true,
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 1000,
+              "NST_SUPER_ARMOR": 2
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

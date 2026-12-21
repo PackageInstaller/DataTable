@@ -51,6 +51,7 @@
       "UnitTalk_IND": "Aha! Ini dia! Flora pasti berarti laut biru yang indah! Berenang di pantai pasir!",
       "UnitTalk_VIE": "Aha! Đây rồi! Flora thì dĩ nhiên là biển xanh! Tắm biển trên bãi cát!",
       "TalkTime": 0.03,
+      "EmotionSound": "TALK_2",
       "AmbientSound": "EMPTY_02.mp3"
     },
     {
@@ -131,7 +132,8 @@
       "UnitTalk_THA": "อ๊ะฮ่า! อย่าพูดเรื่องเล็กน้อยแบบนั้นเลย~",
       "UnitTalk_IND": "Aha! Jangan terlalu serius soal hal kecil seperti itu~",
       "UnitTalk_VIE": "Aha! Đừng để những chuyện nhỏ nhặn như vậy làm phiền~",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "HAPPY"
     },
     {
       "Uid": 305,
@@ -148,7 +150,7 @@
       "UnitTalk_ESP": "Bueno… Aunque llegamos un poco tarde, ¡disfrutemos del mar como se debe!",
       "UnitTalk_PRT": "Querida… Chegamos um pouco atrasadas, mas vamos aproveitar o mar direito desta vez!",
       "UnitTalk_THA": "อ่า… ช้าไปหน่อย แต่เราก็ควรเพลิดเพลินกับทะเลสักครั้งแบบที่ควรจะเป็น!",
-      "UnitTalk_IND": "Anak… Meskipun sedikit terlambat, tapi kita nikmati laut dengan benar sekali!",
+      "UnitTalk_IND": "Nah… Meski agak terlambat, mari kita juga nikmati laut ini sampai puas!",
       "UnitTalk_VIE": "Thôi… hơi muộn rồi, nhưng chúng ta cũng nên tận hưởng biển một cách thích đáng nhé!",
       "TalkTime": 0.03
     },
@@ -209,7 +211,8 @@
       "UnitTalk_THA": "อ๊ะ แว่นตากันแดดนี่เป็นของขวัญให้ผู้บัญชาการ! ดูเหมือนว่าจะเข้ากับเขาดีนะ!",
       "UnitTalk_IND": "Ah, kacamata hitam ini adalah hadiah untuk komandan! Aku membelinya karena sepertinya akan cocok dengannya!",
       "UnitTalk_VIE": "Ơi, cái kính mát này là quà tặng cho đơn trưởng! Tôi mua vì nghĩ nó sẽ rất hợp với anh ấy!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "AGREE"
     },
     {
       "Uid": 309,
@@ -353,7 +356,7 @@
       "UnitTalk_PRT": "Então fechei os olhos bem firme e caminhei com passos largos! E aconteceu que funcionou perfeitamente, sabe?",
       "UnitTalk_THA": "เลยฉันหลับตาแล้วเดินเข้าไปอย่างกล้าหาญ! และบังเอิญมันตรงกับที่ควรจะเป็นเสียด้วย!",
       "UnitTalk_IND": "Jadi aku menutup mata rapat-rapat dan berjalan dengan berani! Dan kebetulan itu berhasil dengan sempurna!",
-      "UnitTalk_VIE": "Và nó tình cờ vừa vặn hoàn toàn đó!",
+      "UnitTalk_VIE": "Thế là tôi nhắm mắt làm liều, thử một lần lớn! Ai dè lại trúng phóc!",
       "TalkTime": 0.03
     },
     {
@@ -409,14 +412,15 @@
       "UnitTalk_JPN": "なにその反応！全然信じてないじゃんっ！",
       "UnitTalk_CHN": "什么嘛！你那眼神是完全不相信我啊？",
       "UnitTalk_TWN": "什麼嘛！你那眼神是完全不相信我啊？",
-      "UnitTalk_FRA": "Quoi ? Tu ne me reconnaîtras jamais ?",
+      "UnitTalk_FRA": "Quoi ? Tu ne me crois pas du tout ?",
       "UnitTalk_DEU": "Was! Du schaust mich ja an, als würdest du mir überhaupt nicht trauen!",
       "UnitTalk_ESP": "¡Qué! ¿Esa mirada que dice que no confías nada en mí?",
       "UnitTalk_PRT": "O quê! Você está me olhando com desconfiança total?",
       "UnitTalk_THA": "ไม่ได้! ฉันไม่เชื่อเลยว่ามันเป็นเพียงเรื่องบังเอิญ",
       "UnitTalk_IND": "Apa! Mataku tak percaya!",
       "UnitTalk_VIE": "Cái gì! Cậu có vẻ hoàn toàn không tin tưởng đó?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_5"
     },
     {
       "Uid": 319,
@@ -614,7 +618,8 @@
       "UnitTalk_THA": "อ้อ รู้แล้ว! แค่พูดความจริงสิ! หรือ อ้อ รู้แล้ว! พูดตามความจริงเลย!",
       "UnitTalk_IND": "Ah, mengerti! Cukup katakan saja yang sebenarnya!",
       "UnitTalk_VIE": "Ồ, hiểu rồi! Nói thật thì được!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 329,
@@ -629,10 +634,10 @@
       "UnitTalk_FRA": "Hm… Je ne sais pas si le chef le sait, mais près du casino, il y a généralement…",
       "UnitTalk_DEU": "Hmm… Der Chef weiß es vielleicht nicht, aber in der Nähe des Casinos gibt es normalerweise…",
       "UnitTalk_ESP": "Eh… No sé si el jefe lo sabe, pero cerca del casino suele haber…",
-      "UnitTalk_PRT": "Comandante, eu não sei se o chefe sabe, mas geralmente perto do cassino...",
+      "UnitTalk_PRT": "Hum… não sei se o Capitão sabe, mas perto dos casinos costuma…",
       "UnitTalk_THA": "นั่น… ฉันไม่รู้ว่าหัวหน้าจะรู้หรือไม่ แต่ใกล้คาสิโนมักจะมี…",
       "UnitTalk_IND": "Hmm… Saya tidak tahu apakah Komandan tahu, tapi di dekat kasino biasanya…",
-      "UnitTalk_VIE": "Khoảng… Tôi không chắc liệu Trưởng phòng có biết hay không, nhưng gần sòng bạc thường có…",
+      "UnitTalk_VIE": "Khoảng… Tôi không chắc liệu Chỉ huy có biết hay không, nhưng gần sòng bạc thường có…",
       "TalkTime": 0.03
     },
     {
@@ -652,7 +657,7 @@
       "UnitTalk_PRT": "Uma loja conveniente chamada 'Casa de Penhores'… é?",
       "UnitTalk_THA": "ร้านจำนำ… ร้านสะดวกสบายแบบนั้นเหรอ?",
       "UnitTalk_IND": "Jadi ada toko yang praktis seperti pawnshop… begitu?",
-      "UnitTalk_VIE": "Cửa hàng điển hình… có một cửa hàng tiện lợi như vậy phải không?",
+      "UnitTalk_VIE": "Có một cửa hàng tiện lợi… gọi là tiệm cầm đồ nhỉ?",
       "TalkTime": 0.03
     },
     {
@@ -707,7 +712,7 @@
       "UnitTalk_JPN": "着てた服を…ちょっとだけ。",
       "UnitTalk_CHN": "所以就把原本穿的衣服暂时…",
       "UnitTalk_TWN": "所以就把原本穿的衣服暫時…",
-      "UnitTalk_FRA": "Je vais enlever les vêtements que je portais…",
+      "UnitTalk_FRA": "Mes habits d'avant…",
       "UnitTalk_DEU": "Die Kleidung, die ich ursprünglich trug, für einen Moment…",
       "UnitTalk_ESP": "El uniforme que llevaba puesto originalmente…",
       "UnitTalk_PRT": "Deixa eu tirar a roupa que estava usando…",
@@ -774,7 +779,8 @@
       "UnitTalk_THA": "ไม่มีปัญหาหรอก! ไม่มีอะไรผิดเลย! ตกลงนะ!",
       "UnitTalk_IND": "Tidak apa-apa! Sama sekali tidak ada masalah! Iya!",
       "UnitTalk_VIE": "Hoàn toàn! Không có vấn đề gì! Được!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_4"
     },
     {
       "Uid": 337,
@@ -835,7 +841,7 @@
           "JumpAnchorStringId_FRA": "Quant à l'origine de l'argent…",
           "JumpAnchorStringId_DEU": "Die Herkunft des Geldes mag ja sein, aber…",
           "JumpAnchorStringId_ESP": "Aunque sea así el origen del dinero…",
-          "JumpAnchorStringId_PRT": "Quanto à origem do dinheiro...",
+          "JumpAnchorStringId_PRT": "A fonte do dinheiro, mesmo que…",
           "JumpAnchorStringId_THA": "แม้ว่าที่มาของเงินจะเป็นแบบนั้น…",
           "JumpAnchorStringId_IND": "Asal usul uang memang begitu…",
           "JumpAnchorStringId_VIE": "Dù nguồn gốc của tiền là như vậy…"
@@ -847,13 +853,13 @@
           "JumpAnchorStringId_JPN": "よくまたカジノに引きこもらなかったな？",
           "JumpAnchorStringId_CHN": "你居然能忍住没有再跑回赌场？",
           "JumpAnchorStringId_TWN": "你居然能忍住沒有再跑回賭場？",
-          "JumpAnchorStringId_FRA": "Tu n'es pas retourné au casino, finalement?",
-          "JumpAnchorStringId_DEU": "Du bist ja nicht wieder ins Casino gegangen?",
-          "JumpAnchorStringId_ESP": "¿Cómo es que no volviste a meterte en el casino?",
-          "JumpAnchorStringId_PRT": "Conseguiu não entrar de novo no cassino?",
-          "JumpAnchorStringId_THA": "ยูเคจะไม่กลับไปคาสิโนอีกครั้งหรือ?",
-          "JumpAnchorStringId_IND": "Beruntung kamu tidak masuk kasino lagi, ya?",
-          "JumpAnchorStringId_VIE": "Sao mà bạn không quay lại sòng bạc nữa nhỉ?"
+          "JumpAnchorStringId_FRA": "Tu n'es pas retourné te terrer au casino ?",
+          "JumpAnchorStringId_DEU": "Bist wohl nicht wieder ins Casino gekrochen?",
+          "JumpAnchorStringId_ESP": "¿Vaya, no volviste a arrastrarte al casino?",
+          "JumpAnchorStringId_PRT": "Nem rastejaste de volta ao casino?",
+          "JumpAnchorStringId_THA": "เก่งนะที่ไม่คลานกลับเข้าคาสิโนอีก",
+          "JumpAnchorStringId_IND": "Untung tidak merangkak balik ke kasino lagi?",
+          "JumpAnchorStringId_VIE": "Giỏi đấy, không mò lại sòng bạc à?"
         }
       ]
     },
@@ -869,10 +875,10 @@
       "UnitTalk_JPN": "引きこもるって、アタシのコト何だと思ってるのさ…？",
       "UnitTalk_CHN": "什么叫跑回赌场，你到底把我当成什么人了…",
       "UnitTalk_TWN": "什麼叫跑回賭場，你到底把我當成什麼人了…",
-      "UnitTalk_FRA": "Entrer sans hésiter ? Pour qui tu me prends…",
+      "UnitTalk_FRA": "Comment oser entrer, pour qui me prenez-vous…",
       "UnitTalk_DEU": "Er schleicht sich heran? Wofür hältst du mich…",
-      "UnitTalk_ESP": "¿Cómo te atreves a entrar así? ¿En qué me estás mirando…?",
-      "UnitTalk_PRT": "Ousa entrar assim? O que pensa que sou…",
+      "UnitTalk_ESP": "¿Entrar a rastras? ¿Por quién me tomas…?",
+      "UnitTalk_PRT": "Rastejar para dentro? Por quem é que me tomas?…",
       "UnitTalk_THA": "เขาจะเข้ามาแบบนั้นเหรอ ฉันดูเหมือนอะไรในสายตาของเขา…",
       "UnitTalk_IND": "Berani-beraninya pergi begitu saja, apa kau menganggapku apa…",
       "UnitTalk_VIE": "Lẻn vào như thế à, cậu xem tôi như thế nào vậy…",
@@ -1071,8 +1077,8 @@
       "UnitTalk_ESP": "Solo quería pasar un día disfrutando del mar con el capitán, ya que había llegado a Flora después de tanto tiempo.",
       "UnitTalk_PRT": "Já que vim a Flora depois de tanto tempo, só queria aproveitar um dia desfrutando do mar com o capitão.",
       "UnitTalk_THA": "เนื่องจากหายากที่จะมาที่เมืองฟลอรา ฉันแค่อยากจะใช้เวลาประมาณหนึ่งวันกับหัวหน้าและเพลิดเพลินกับทะเล",
-      "UnitTalk_IND": "Karena jarang datang ke Flora, aku hanya ingin menghabiskan sehari bersama komandan untuk menikmati laut.",
-      "UnitTalk_VIE": "Vì hiếm khi đến Floraa, tôi chỉ muốn dành một ngày để tận hưởng biển cùng trưởng phòng thôi.",
+      "UnitTalk_IND": "Karena datang ke Floria sekali-sekali, hanya ingin menikmati laut bersama Kapten selama sehari saja.",
+      "UnitTalk_VIE": "Đã mất công đến Flora thế này, em chỉ muốn cùng Đội trưởng tận hưởng biển một ngày thôi mà.",
       "TalkTime": 0.03
     },
     {
@@ -1089,7 +1095,7 @@
       "UnitTalk_DEU": "Deshalb gehe ich nicht direkt zum Casino, sondern gehe stattdessen hier und da einkaufen.",
       "UnitTalk_ESP": "Por eso, en lugar de ir al casino con los ojos cerrados, fui a hacer compras aquí y allá.",
       "UnitTalk_PRT": "Por isso, em vez de ir ao cassino de olhos fechados, fui fazer compras aqui e ali.",
-      "UnitTalk_THA": "เลยแทนที่จะไปคาสิโนตาปิด ฉันไปช้อปปิ้งสิ่งต่างๆแทน",
+      "UnitTalk_THA": "เลยแทนที่จะไปคาสิโนตาปิด ฉันไปช้อปปิ้งของต่างๆแทน",
       "UnitTalk_IND": "Jadi aku memilih untuk berbelanja sana-sini daripada pergi ke kasino dengan mata tertutup.",
       "UnitTalk_VIE": "Vì vậy thay vì nhắm mắt và đi tới sòng bạc, tôi đã đi mua sắm những thứ khác nhau.",
       "TalkTime": 0.03
@@ -1243,7 +1249,7 @@
       "UnitTalk_FRA": "Chef, puisque tu as décidé de t'amuser, tu dois passer ce jour-là de la meilleure façon possible!",
       "UnitTalk_DEU": "Kurz gesagt, wenn man sich einmal entschlossen hat, Spaß zu haben, sollte man diesen Tag zum besten machen!",
       "UnitTalk_ESP": "¡Jefe, si ya decidiste disfrutarlo, debes hacer que ese día sea el mejor!",
-      "UnitTalk_PRT": "Espera, se já decidiu se divertir, esse dia deveria ser o melhor para aproveitar ao máximo!",
+      "UnitTalk_PRT": "Capitão, já que decidiu aproveitar, esse dia tem que ser o mais incrível de todos!",
       "UnitTalk_THA": "ผู้บัญชาการ ถ้าคุณตัดสินใจจะสนุกสนาน วันนั้นต้องเป็นวันที่สุดยอดที่สุด!",
       "UnitTalk_IND": "Komandan, kalau sudah memutuskan untuk bersenang-senang, hari itu harus diakhiri dengan cara yang paling memuaskan!",
       "UnitTalk_VIE": "Tóm lại, nếu đã quyết định tận hưởng, thì hôm đó phải là một ngày tuyệt vời nhất!",
@@ -1304,7 +1310,7 @@
       "UnitTalk_TWN": "這個嘛…就交給未來的我負責，沒問題的！",
       "UnitTalk_FRA": "C'est quoi ça… Je m'en chargerai dans le futur, alors c'est bon!",
       "UnitTalk_DEU": "Das ist… naja, meine zukünftige Version wird dafür verantwortlich sein, also ist es okay!",
-      "UnitTalk_ESP": "¡Eso es… qué es! Bien, ¡el yo del futuro se hará cargo, así que está bien!",
+      "UnitTalk_ESP": "Eso… bueno, ¡de eso ya se encargará la yo del futuro, así que no pasa nada!",
       "UnitTalk_PRT": "Isso é… bem, o futuro eu cuido disso, então tudo bem!",
       "UnitTalk_THA": "นั่นคืออะไร… ฉันจะรับผิดชอบในอนาคต ไม่เป็นไร!",
       "UnitTalk_IND": "Itu… masa depanku yang akan mengurusnya, jadi tidak apa-apa!",
@@ -1343,12 +1349,13 @@
       "UnitTalk_TWN": "真有什麼事的話，大不了再去賭場賭上一把命運就好了！",
       "UnitTalk_FRA": "Si les choses deviennent difficiles, je peux toujours gagner une fortune au casino dans un pari décisif!",
       "UnitTalk_DEU": "Wenn nötig, kann ich mein Schicksal einfach in einem großen Spiel im Casino gewinnen!",
-      "UnitTalk_ESP": "¡Si las cosas se complican, lo ganaré en el casino!",
+      "UnitTalk_ESP": "¡Si hace falta, solo tengo que ir al casino y ganarlo en una partida donde me juegue el destino!",
       "UnitTalk_PRT": "Se precisar, ganho tudo de volta no cassino!",
       "UnitTalk_THA": "ถ้าเป็นเช่นนั้น ก็ไปชนะเงินจากการเดิมพันในคาสิโนเสียเลย!",
       "UnitTalk_IND": "Kalau begitu, aku bisa menang besar di kasino dengan taruhan segalanya untuk menentukan takdir!",
       "UnitTalk_VIE": "Nếu cần, ta có thể thắng lớn trong một ván bạc định mệnh tại sòng bạc!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "AGREE"
     },
     {
       "Uid": 365,
@@ -1423,7 +1430,7 @@
       "UnitTalk_FRA": "Au moins, j'espère qu'on ne lui enlèvera pas complètement le maillot de bain qu'elle porte.",
       "UnitTalk_DEU": "Ich hoffe nur, dass mir wenigstens der Badeanzug, den ich noch anhabe, nicht vollständig ausgezogen wird.",
       "UnitTalk_ESP": "Al menos espero que no me quiten ni el traje de baño que llevo puesto.",
-      "UnitTalk_PRT": "Pelo menos espero que o swimsuit que ela está usando não seja totalmente tirado.",
+      "UnitTalk_PRT": "Se ao menos não me tirassem o fato de banho que ainda tenho, já seria sorte.",
       "UnitTalk_THA": "หวังว่าชุดว่ายน้ำที่สวมใส่อยู่จะไม่ถูกฉีกขาดเสียหมด",
       "UnitTalk_IND": "Semoga saja pakaian renang yang sedang dipakai sekarang tidak sampai lepas.",
       "UnitTalk_VIE": "Tôi chỉ hy vọng rằng cái bộ đồ bơi mà nó đang mặc sẽ không bị tháo ra.",
@@ -1446,8 +1453,9 @@
       "UnitTalk_PRT": "Haha! O Capitão se preocupa demais, não é?",
       "UnitTalk_THA": "ฮ่า! ท่านผู้บัญชาการกังวลมากเหลือเกินหรือ?",
       "UnitTalk_IND": "Haha! Komandan terlalu banyak khawatir, ya?",
-      "UnitTalk_VIE": "Trưởng phòng lại lo lắng quá vậy?",
-      "TalkTime": 0.03
+      "UnitTalk_VIE": "Haha! Đội trưởng hay lo quá đấy!",
+      "TalkTime": 0.03,
+      "EmotionSound": "HAPPY"
     },
     {
       "Uid": 370,
@@ -1633,7 +1641,7 @@
       "UnitTalk_PRT": "Quando Runa brincalhou e flicou a areia, pequenos grãos de areia caíram na cabeça do caranguejo.",
       "UnitTalk_THA": "เมื่อลูนาเอื้อมมือไปยังทรายอย่างขี้เล่น เมล็ดทรายก็ตกลงมาบนหัวของปูดำ",
       "UnitTalk_IND": "Ketika Luna dengan main-main menepuk-nepuk pasir, butiran pasir berjatuhan ke kepala kepiting itu dengan suara detik-detik.",
-      "UnitTalk_VIE": "Runa vui vẻ vẫy tay và những hạt cát rơi từng cái một lên đầu con cua.",
+      "UnitTalk_VIE": "Khi Luna nghịch ngợm rảy cát, những hạt cát rơi lả tả lên đầu con cua.",
       "TalkTime": 0.03
     },
     {
@@ -1984,11 +1992,11 @@
       "UnitTalk_TWN": "露娜一邊大呼小叫，一邊拼命甩著屁股。但那隻螃蟹似乎完全沒有打算鬆口。",
       "UnitTalk_FRA": "Bien que Luna se tortille et essaie de se dégager en tous sens, le crabe ne semble pas vouloir la lâcher facilement.",
       "UnitTalk_DEU": "Luna schüttelt wild hin und her und versucht, ihre Fesseln abzuwerfen, aber der Krebs scheint nicht bereit, sie leicht freizulassen.",
-      "UnitTalk_ESP": "Luna se agita y se mueve, pero el cangrejo no parece querer soltarla.",
+      "UnitTalk_ESP": "Luna se sacude, pero el cangrejo no parece querer soltarla.",
       "UnitTalk_PRT": "Runa agita as mãos desesperadamente, tentando se livrar do caranguejo, mas o crustáceo não parece ter intenção de soltá-la facilmente.",
-      "UnitTalk_THA": "ลูน่าร้องเรียกร้องและสั่นไหวพยายามหลุดออก แต่ปูดูเหมือนไม่มีเจตนาที่จะปล่อย",
+      "UnitTalk_THA": "ลูน่าสะบัดก้นไปมาอย่างตื่นตระหนก แต่ปูดูเหมือนจะไม่คิดจะปล่อยเธอไปง่ายๆ",
       "UnitTalk_IND": "Meskipun Runa berusaha keras melepaskan diri dengan menggerakkan pinggulnya ke sana kemari, kepiting tidak terlihat berniat untuk melepaskannya.",
-      "UnitTalk_VIE": "Luna lo lắng và kiểm tra xung quanh, nhưng con cua không có ý định buông tha cô ấy.",
+      "UnitTalk_VIE": "Luna hốt hoảng lắc người để giũ con cua ra, nhưng nó chẳng chịu nhả.",
       "TalkTime": 0.03
     },
     {
@@ -2122,7 +2130,7 @@
           "JumpAnchorStringId_FRA": "Cela signifie qu'on ne sait pas tant qu'on n'a pas essayé jusqu'au bout.",
           "JumpAnchorStringId_DEU": "Das bedeutet, dass man nicht weiß, ob etwas funktioniert, bevor man es bis zum Ende versucht.",
           "JumpAnchorStringId_ESP": "Significa que no sabes nada hasta que lo intentas hasta el final.",
-          "JumpAnchorStringId_PRT": "Significa que não se sabe até tentar tudo até o fim.",
+          "JumpAnchorStringId_PRT": "Ninguém sabe até tentar.",
           "JumpAnchorStringId_THA": "มันหมายความว่า เราไม่รู้จนกว่าจะลองทำอะไรสักอย่างจนจบ",
           "JumpAnchorStringId_IND": "Itu berarti kita tidak tahu sampai kita mencoba sesuatu sampai akhir.",
           "JumpAnchorStringId_VIE": "Có nghĩa là không ai biết được cho đến khi thử hết mọi cách."
@@ -2241,7 +2249,7 @@
       "UnitTalk_FRA": "Gémissement… Lâche-moi…!!! ou Hiiii… Lâche-moi…!!!",
       "UnitTalk_DEU": "Hiiii… Lass mich los…!!! or Nein… Lass mich gehen…!!!",
       "UnitTalk_ESP": "¡Uf… Suéltame…!!!",
-      "UnitTalk_PRT": "Ai, ai… Tira…!!!",
+      "UnitTalk_PRT": "Ai… me solta…!!!",
       "UnitTalk_THA": "หึ…ปล่อยให้…!!! หรือ หึ…ปล่อยเลย…!!!",
       "UnitTalk_IND": "Hiiiing… Lepaskan…!!! or Argh… Lepaskan…!!!",
       "UnitTalk_VIE": "Hôi… Buông tay ra…!!! hoặc Hôi… Thả tay ra…!!!",

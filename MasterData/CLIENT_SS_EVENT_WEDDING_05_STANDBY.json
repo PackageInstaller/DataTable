@@ -232,8 +232,8 @@
       "UnitTalk_ESP": "¡Comandante! ¡Comandante! ¿Dónde estás… ¡Aaaah!",
       "UnitTalk_PRT": "Comandante! Comandante! Onde está... Argh!",
       "UnitTalk_THA": "ท่านผู้บัญชาการ! ท่านผู้บัญชาการ-! อยู่ที่ไหน… อ๊ากกก!",
-      "UnitTalk_IND": "Komandan! Komandan-! Di mana… Pahit!",
-      "UnitTalk_VIE": "Đại úy! Đại úy-! Ở đâu anh… Ôi không!",
+      "UnitTalk_IND": "Komandan! Komandan! Di mana… *uhuk*!",
+      "UnitTalk_VIE": "Tướng quân! Tướng quân-! Ngài đang ở đâu… Hả!",
       "TalkTime": 0.03
     },
     {
@@ -483,7 +483,7 @@
       "UnitTalk_DEU": "Nun, wie ist es mit eurem Scharfschützen-Priester?",
       "UnitTalk_ESP": "Bien, ¿entonces ese sacerdote francotirador de su lado?",
       "UnitTalk_PRT": "Então, você é o atirador padre daquele lado?",
-      "UnitTalk_THA": "อ่า... นั่นคือผู้ยิ่งใหญ่แห่งฟากฟ้าเบื้องบนหรือเปล่า?",
+      "UnitTalk_THA": "อ่า... ท่านผู้สูงศักดิ์ผู้นั้น?",
       "UnitTalk_IND": "Baik, lalu apakah Anda adalah pendeta penembak jitu dari pihak itu?",
       "UnitTalk_VIE": "Vậy, vị linh mục xạ thủ của các bạn là ai?",
       "TalkTime": 0.03
@@ -684,7 +684,7 @@
       "UnitTalk_TWN": "下樓的風險太高了。",
       "UnitTalk_FRA": "La descente est périlleuse.",
       "UnitTalk_DEU": "Hinunter zu gehen ist besorgniserregend.",
-      "UnitTalk_ESP": "Bajar es peligroso.",
+      "UnitTalk_ESP": "Bajar es muy arriesgado.",
       "UnitTalk_PRT": "Descer é muito perigoso.",
       "UnitTalk_THA": "การลงไปชั้นล่างนั้นเสี่ยงมาก",
       "UnitTalk_IND": "Turun ke bawah sangat berbahaya.",
@@ -944,7 +944,7 @@
       "UnitTalk_PRT": "Então o líder será o primeiro de Rabista.",
       "UnitTalk_THA": "ดังนั้นท่านผู้บัญชาจะเป็นคนแรกของราบิสตา",
       "UnitTalk_IND": "Maka Kapten akan menjadi yang pertama di Lavistar.",
-      "UnitTalk_VIE": "Vậy thì Đại tướng sẽ trở thành người đứng đầu Rabista.",
+      "UnitTalk_VIE": "Vậy Đội trưởng sẽ là người đầu tiên của Rabista.",
       "TalkTime": 0.03
     },
     {
@@ -988,7 +988,7 @@
       "UnitTalk_TWN": "我、我我我不知道！他突然消失了！",
       "UnitTalk_FRA": "Non, non, non ! Où a-t-il disparu ?",
       "UnitTalk_DEU": "Ich, ich weiß es nicht! Er ist irgendwohin verschwunden!",
-      "UnitTalk_ESP": "¡No, no, no! ¡Se ha ido!",
+      "UnitTalk_ESP": "¡N-no lo sé! ¡Ha desaparecido en alguna parte!",
       "UnitTalk_PRT": "Não, não, não! Onde ele desapareceu?!",
       "UnitTalk_THA": "ไม่ ไม่ไม่ไม่! ท่านหายไปไหนแล้ว!",
       "UnitTalk_IND": "Tidak, tidak, tidak! Dia hilang!",
@@ -1337,7 +1337,7 @@
       "UnitTalk_PRT": "Sem nem ter tempo para sentir uma gravidade vertiginosa ou uma sensação de velocidade destrutiva, o que entrou no centro do meu mundo é…",
       "UnitTalk_THA": "ไม่มีเวลาที่จะรู้สึกถึงแรงโน้มถ่วงที่วิหวาลหรือความเร็วที่ร้ายแรง ที่เข้ามาในจุดศูนย์กลางของโลกของฉัน…",
       "UnitTalk_IND": "Tanpa sempat merasakan gravitasi yang mengguncang atau kecepatan yang menghancurkan, apa yang masuk ke pusat duniaku adalah…",
-      "UnitTalk_VIE": "Không kịp cảm nhận được sự chóng mặt từ trọng lực hay cảm giác tốc độ tàn phá, điều gì đến tâm của thế giới tôi là…",
+      "UnitTalk_VIE": "Không cảm nhận được sự chóng mặt từ trọng lực hay cảm giác tốc độ hủy diệt, điều gì đã đến trung tâm của thế giới tôi là…",
       "TalkTime": 0.03
     },
     {
@@ -1666,8 +1666,8 @@
       "UnitTalk_ESP": "¡Batalla de Polvo completada!",
       "UnitTalk_PRT": "Carregamento da Rede Concluído!",
       "UnitTalk_THA": "การต่อสู้ปีศาจเสร็จสิ้น!",
-      "UnitTalk_IND": "Jaring telah terisi penuh!",
-      "UnitTalk_VIE": "Hoàn thành nạp lưới!",
+      "UnitTalk_IND": "Pengisian peluru selesai!",
+      "UnitTalk_VIE": "Hoàn thành nạp đạn!",
       "TalkTime": 0.03
     },
     {
@@ -1714,13 +1714,13 @@
           "JumpAnchorStringId_JPN": "カルメン、前に野砲が！",
           "JumpAnchorStringId_CHN": "卡蜜，前面有野战砲！",
           "JumpAnchorStringId_TWN": "卡蜜，前面有野戰砲！",
-          "JumpAnchorStringId_FRA": "Carme, embuscade devant!",
-          "JumpAnchorStringId_DEU": "Carmen, vorne Kanonen!",
+          "JumpAnchorStringId_FRA": "Carmen, canon devant !",
+          "JumpAnchorStringId_DEU": "Carmen, vorne! Kanone!",
           "JumpAnchorStringId_ESP": "¡Carmen, ¡hay un cañón adelante!",
           "JumpAnchorStringId_PRT": "Carme, há um canhão à frente!",
           "JumpAnchorStringId_THA": "คาร์เม่ มีปืนใหญ่อยู่ข้างหน้า!",
           "JumpAnchorStringId_IND": "Karmen, ada meriam di depan!",
-          "JumpAnchorStringId_VIE": "Carme, phía trước có pháo!"
+          "JumpAnchorStringId_VIE": "Carme, có pháo phía trước!"
         }
       ]
     },
@@ -1858,7 +1858,7 @@
       "UnitTalk_FRA": "Qu'auriez-vous fait si le Commandant s'était blessé?",
       "UnitTalk_DEU": "Was wolltest du denn tun, wenn der Chef sich verletzt hätte?",
       "UnitTalk_ESP": "¿Qué hubiera pasado si el Comandante se hubiera lastimado?",
-      "UnitTalk_PRT": "O que o Chefe estava pensando em se machucar assim?",
+      "UnitTalk_PRT": "O que faria se o Capitão acabasse por se machucar?",
       "UnitTalk_THA": "ถ้าหัวหน้าได้รับบาดเจ็บ จะเป็นอย่างไรกันนะ?",
       "UnitTalk_IND": "Apa yang akan terjadi jika Kapten terluka?",
       "UnitTalk_VIE": "Nếu đội trưởng bị thương thì sao? Anh định làm gì vậy?",
@@ -1876,10 +1876,10 @@
       "UnitTalk_JPN": "花嫁候補として失格です。",
       "UnitTalk_CHN": "你们没有资格成为新娘，淘汰。",
       "UnitTalk_TWN": "你們沒有資格成為新娘，淘汰。",
-      "UnitTalk_FRA": "Vous n'êtes pas digne.",
+      "UnitTalk_FRA": "Éliminée comme mariée.",
       "UnitTalk_DEU": "Mit Gewissen kann ich nicht zustimmen.",
       "UnitTalk_ESP": "¡No es apto para ser padrino/madrina de boda!",
-      "UnitTalk_PRT": "Não serve como noiva.",
+      "UnitTalk_PRT": "Não é adequado como noiva.",
       "UnitTalk_THA": "ไม่สามารถเป็นคู่สมรสได้",
       "UnitTalk_IND": "Tidak bisa dengan indera.",
       "UnitTalk_VIE": "Bị loại vì không phù hợp.",
@@ -1938,10 +1938,10 @@
       "UnitTalk_JPN": "この隙に団長を…！",
       "UnitTalk_CHN": "趁现在把团长…！",
       "UnitTalk_TWN": "趁現在把團長…！",
-      "UnitTalk_FRA": "Le commandant dans ce château…!",
+      "UnitTalk_FRA": "Dans l'intervalle, le Capitaine…!",
       "UnitTalk_DEU": "In dieser Lücke, Chef…!",
       "UnitTalk_ESP": "¡Al Comandante en esta ocasión…!",
-      "UnitTalk_PRT": "Nesse ínterim, o Capitão…!",
+      "UnitTalk_PRT": "Nesse ínterim, o Senhor…!",
       "UnitTalk_THA": "ในระหว่างนี้ ท่านผู้บังคับบัญชา…!",
       "UnitTalk_IND": "Di sini, Tuan…!",
       "UnitTalk_VIE": "Nhân lúc này, Thuyền trưởng…!",
@@ -2092,7 +2092,7 @@
       "UnitTalk_PRT": "Não desembainhou a espada. Apenas o escudo nas costas e técnicas corporais foram suficientes.",
       "UnitTalk_THA": "ไม่ได้ถอดดาบออกมาเลย เพียงแค่โล่ที่สะพายไว้และทักษะการต่อสู้ก็เพียงพอแล้ว",
       "UnitTalk_IND": "Dia tidak pernah mengeluarkan pedangnya. Perisai di punggungnya dan keahlian tangan kosong sudah cukup.",
-      "UnitTalk_VIE": "Không rút kiếm. Chỉ cần lá chắn và kỹ năng là đủ.",
+      "UnitTalk_VIE": "Chưa rút kiếm. Khiên và thể thuật trên lưng là đủ.",
       "TalkTime": 0.03
     },
     {
@@ -2245,7 +2245,7 @@
       "UnitTalk_TWN": "與其說是狀況，不如說…",
       "UnitTalk_FRA": "Eh bien, c'est plutôt une question de situation…",
       "UnitTalk_DEU": "Entschuldigung, aber eher…",
-      "UnitTalk_ESP": "Entiendo, pero más que eso…",
+      "UnitTalk_ESP": "Bueno, más que la situación…",
       "UnitTalk_PRT": "Entendo, mas essa situação…",
       "UnitTalk_THA": "ก็ได้สิ สถานการณ์มากกว่า… หรือ ก็ว่า สถานการณ์มากกว่า…",
       "UnitTalk_IND": "Tunggu, situasinya lebih dari…",
@@ -2396,7 +2396,7 @@
       "UnitTalk_PRT": "Mas… agora há alguém que preciso proteger nos meus braços, não é?",
       "UnitTalk_THA": "แต่ว่า… ตอนนี้มีคนที่ฉันต้องปกป้องอยู่ในอกของฉันนะ",
       "UnitTalk_IND": "Tapi… sekarang ada seseorang yang harus saya lindungi di dalam genggaman saya, bukan?",
-      "UnitTalk_VIE": "Nhưng… bây giờ tôi phải bảo vệ ai trong tay tôi rồi?",
+      "UnitTalk_VIE": "Nhưng… giờ đây trong vòng tay em đã có người mà em cần bảo vệ rồi mà?",
       "TalkTime": 0.03
     },
     {
@@ -2409,13 +2409,13 @@
       "UnitTalk_JPN": "しかもその人は、旅の団長。",
       "UnitTalk_CHN": "而且那个人还是旅程团长。",
       "UnitTalk_TWN": "而且那個人還是旅程團長。",
-      "UnitTalk_FRA": "De plus, cet homme est le chef de l'expédition.",
+      "UnitTalk_FRA": "De plus, cette personne est le Capitaine de l'Expédition.",
       "UnitTalk_DEU": "Außerdem ist dieser Mann der Anführer der Expedition.",
-      "UnitTalk_ESP": "Además, esa persona es el líder de la expedición.",
+      "UnitTalk_ESP": "Además, esa persona es el Capitán de la Travesía.",
       "UnitTalk_PRT": "Além disso, essa pessoa é o chefe da expedição.",
-      "UnitTalk_THA": "ผู้ที่ปีนขึ้นไปบนนั้นคือหัวหน้าการเดินทาง",
-      "UnitTalk_IND": "Selanjutnya, orang itu adalah pemimpin perjalanan kami.",
-      "UnitTalk_VIE": "Hơn nữa, người đó là trưởng đoàn hành trình.",
+      "UnitTalk_THA": "แถมคนคนนั้นยังเป็นท่านผู้บัญชาการการเดินทางอีกด้วยนะคะ",
+      "UnitTalk_IND": "Lagipula, dia adalah Kapten [Journey].",
+      "UnitTalk_VIE": "Hơn nữa, người đó lại là Đội trưởng Hành trình.",
       "TalkTime": 0.03
     },
     {
@@ -2432,7 +2432,7 @@
       "UnitTalk_JPN": "なんであれが捕まえられないのよ！",
       "UnitTalk_CHN": "到底为什么抓不到她啊！",
       "UnitTalk_TWN": "到底為什麼抓不到她啊！",
-      "UnitTalk_FRA": "Pourquoi je ne peux pas le capturer, finalement !",
+      "UnitTalk_FRA": "Bon sang, pourquoi je n'y arrive pas !",
       "UnitTalk_DEU": "Warum kann ich das nicht fangen!",
       "UnitTalk_ESP": "¡No puedo entender por qué!",
       "UnitTalk_PRT": "Por que não consigo pegar aquilo?!",
@@ -2501,7 +2501,7 @@
       "UnitTalk_PRT": "Não é porque eu estava preocupado.",
       "UnitTalk_THA": "บางทีมันอาจเป็นเพราะฉันรู้สึกปลอดภัย",
       "UnitTalk_IND": "Mungkin karena saya merasa tenang/aman.",
-      "UnitTalk_VIE": "Không phải vì tôi lo lắng sao?",
+      "UnitTalk_VIE": "Có lẽ là vì tôi đã cảm thấy an tâm chăng…",
       "TalkTime": 0.03
     },
     {
@@ -2625,7 +2625,7 @@
       "UnitTalk_FRA": "Il a regardé Carmen, ébahi.",
       "UnitTalk_DEU": "Ich starrte Carmen verwirrt an.",
       "UnitTalk_ESP": "Al ver a Carmen, me quedé mirándola en silencio.",
-      "UnitTalk_PRT": "Olhei para Carmen atordoado.",
+      "UnitTalk_PRT": "Olhei fixamente para Carmen.",
       "UnitTalk_THA": "ฉันจ้องมองคาร์เมนอย่างมึนงง",
       "UnitTalk_IND": "Karma menatap Carmen dengan bingung.",
       "UnitTalk_VIE": "Tôi nhìn chằm chằm vào Karmen.",
@@ -2647,7 +2647,7 @@
       "UnitTalk_PRT": "No momento em que algo estava prestes a ser dito-",
       "UnitTalk_THA": "ในขณะที่พยายามจะพูดบางสิ่ง-",
       "UnitTalk_IND": "Saat dia akan mengatakan sesuatu-",
-      "UnitTalk_VIE": "Một điều gì đó muốn nói-",
+      "UnitTalk_VIE": "Muốn nói gì đây-",
       "TalkTime": 0.03
     },
     {
@@ -2669,8 +2669,8 @@
       "UnitTalk_DEU": "Hahaha, meine andere Hälfte! Mein Gemahl!",
       "UnitTalk_ESP": "¡Jajaja, mi mitad! ¡Mi guerrero!",
       "UnitTalk_PRT": "Hahahaha, minha metade! Meu amor!",
-      "UnitTalk_THA": "ฮ่าฮ่าฮ่า หัวหน้าของฉันเอง!",
-      "UnitTalk_IND": "Hahahaha, sayangku! Ksatriaku!",
+      "UnitTalk_THA": "ฮ่าฮ่าฮ่าฮ่า อีกครึ่งหนึ่งของข้า! ยอดรักของข้า!",
+      "UnitTalk_IND": "Hahaha, separuh diriku! Suamiku!",
       "UnitTalk_VIE": "Haha, nửa kia của tôi! Chàng trai của tôi!",
       "TalkTime": 0.03
     },
@@ -2689,7 +2689,7 @@
       "UnitTalk_ESP": "¿Significa que debo mostrar la grandeza de la Secta Celestial ante la mayor cantidad de gente posible?",
       "UnitTalk_PRT": "Isso acontecimento também é para mostrar a grandiosidade da Astronomia em frente a muitas pessoas, certo?",
       "UnitTalk_THA": "การวุ่นวายนี้ก็คงจะหมายถึงการแสดงความยิ่งใหญ่ของสำนักสวรรค์ต่อหน้าผู้คนให้มากที่สุดสินะ?",
-      "UnitTalk_IND": "Apakah maksudmu menunjukkan kekuatan Sekte Langit kepada banyak orang?",
+      "UnitTalk_IND": "Maksudmu, kau ingin menunjukkan kehebatan kelompok astronomi di depan banyak orang?",
       "UnitTalk_VIE": "Việc náo động này cũng là để phô trương Thiên Văn Phái trước mặt nhiều người chứ?",
       "TalkTime": 0.03
     },
@@ -2762,11 +2762,11 @@
       "UnitTalk_TWN": "既然團長選擇了我，我當然會興奮啊！",
       "UnitTalk_FRA": "Le Chef m'a choisi, donc naturellement je dois être béni des dieux !",
       "UnitTalk_DEU": "Der Anführer wählte mich, also bin ich natürlich begeistert!",
-      "UnitTalk_ESP": "El Comandante me eligió, así que naturalmente ¡tengo que ser un dios!",
+      "UnitTalk_ESP": "¡El director me eligió, así que es natural que esté feliz!",
       "UnitTalk_PRT": "Como o Comandante me escolheu, naturalmente não posso deixar de ser abençoado pelos deuses!",
       "UnitTalk_THA": "เมื่อผู้บัญชาการเลือกฉัน ฉันจึงต้องเป็นผู้ที่พระเจ้าเลือกแน่นอน!",
-      "UnitTalk_IND": "Karena Jenderal memilihku, aku tidak bisa tidak bersinar!",
-      "UnitTalk_VIE": "Vì Đại tướng đã chọn tôi, tất nhiên tôi sẽ được Thần phù hộ!",
+      "UnitTalk_IND": "Karena Kapten sudah memilihku, tentu saja aku jadi bersemangat!",
+      "UnitTalk_VIE": "Đội trưởng đã chọn ta, đương nhiên ta phải hào hứng rồi!",
       "TalkTime": 0.03
     },
     {
@@ -2881,13 +2881,13 @@
       "UnitTalk_JPN": "通りがかった市民たちの話を耳にしたのだ。団長が花嫁を探しているとな。",
       "UnitTalk_CHN": "听到了路过市民的谈话，说团长正在寻找新娘。",
       "UnitTalk_TWN": "聽到了路過市民的談話，說團長正在尋找新娘。",
-      "UnitTalk_FRA": "J'ai entendu parler des passants. Il paraît que le Capitaine cherche un prêtre.",
+      "UnitTalk_FRA": "J'ai entendu ce que racontaient les passants. Il paraît que le Capitaine cherche une épouse.",
       "UnitTalk_DEU": "Ich hörte die Geschichte von vorübergehenden Bürgern. Der Anführer sucht angeblich einen Priester.",
-      "UnitTalk_ESP": "He oído historias de ciudadanos que pasaban por aquí. Dicen que el Capitán busca a un sacerdote.",
+      "UnitTalk_ESP": "Escuché a los ciudadanos que pasaban por aquí. Decían que el Capitán busca novia.",
       "UnitTalk_PRT": "Ouvi histórias de cidadãos que passavam por lá. Dizem que o Comandante está procurando um sacerdote.",
       "UnitTalk_THA": "ได้ยินเรื่องราวจากพลเมืองที่เดินผ่านไป ว่าผู้บัญชาการกำลังมองหาบาทหลวง",
       "UnitTalk_IND": "Aku mendengar cerita dari warga yang lewat. Katanya Komandan sedang mencari seorang pendeta.",
-      "UnitTalk_VIE": "Tôi nghe những câu chuyện từ những người dân đi qua. Nghe nói Đại Tướng đang tìm kiếm một vị linh mục.",
+      "UnitTalk_VIE": "Tôi nghe người dân kể. Trưởng nhóm đang tìm chú rể.",
       "TalkTime": 0.03
     },
     {
@@ -2945,8 +2945,8 @@
       "UnitTalk_ESP": "Pero el rumor es que el Capitán busca una nueva novia, ¿no debería haber salido tu nombre?",
       "UnitTalk_PRT": "Mas o rumor é que o Comandante está escolhendo uma nova noiva, não é verdade? Seu nome não teria aparecido.",
       "UnitTalk_THA": "แต่ข่าวลือว่าผู้บัญชาการกำลังเลือกเจ้าสาวใหม่ ชื่อของคุณไม่ได้ถูกกล่าวถึงหรือ?",
-      "UnitTalk_IND": "Tapi rumor hanya menyebutkan bahwa kapten memilih pengantin baru, bukan nama kamu?",
-      "UnitTalk_VIE": "Nhưng tin đồn chỉ nói rằng Đại Tướng đang tuyển một vị thần mới, tên của bạn không được nhắc đến mà?",
+      "UnitTalk_IND": "Tapi rumor hanya menyebutkan kapten memilih pengantin baru, namamu tidak muncul?",
+      "UnitTalk_VIE": "Nhưng tin đồn chỉ nói rằng Đội trưởng đang chọn cô dâu mới thôi, chứ đâu có nhắc đến tên ngài đâu nhỉ?",
       "TalkTime": 0.03
     },
     {
@@ -3150,11 +3150,11 @@
       "UnitTalk_TWN": "我是莫納斯提爾的副騎士團長，卡蜜。",
       "UnitTalk_FRA": "C'est le Commandant Karmein de la Brigade Monastir.",
       "UnitTalk_DEU": "Ich bin Carmen, Anführerin der Monastir-Gardisten.",
-      "UnitTalk_ESP": "Soy la capitana de la Brigada de Monasterio, Carmen.",
-      "UnitTalk_PRT": "Sou a Capitã Carmem da Guarda de Monastir.",
+      "UnitTalk_ESP": "Soy Carmen, la vicecomandante de la Orden de Caballeros de Monastir.",
+      "UnitTalk_PRT": "Sou Carmen, vice-capitã dos Cavaleiros de Monastir.",
       "UnitTalk_THA": "ฉันคือ Karmes ผู้บัญชาการกองทัพ Monastir",
       "UnitTalk_IND": "Dia adalah Kapten Karmen dari Pasukan Pengawal Monastir.",
-      "UnitTalk_VIE": "Đây là Phó Tổng chỉ huy Carmen của Lữ đoàn Monastir.",
+      "UnitTalk_VIE": "Tôi là Phó Chỉ huy Carmen của Lữ đoàn Monastir.",
       "TalkTime": 0.03
     },
     {
@@ -3173,7 +3173,7 @@
       "UnitTalk_PRT": "Não é como uma noiva, mas uma responsável pela segurança.",
       "UnitTalk_THA": "ไม่ใช่นักบวชหรือพระสงฆ์ แต่เป็นเจ้าหน้าที่รักษาความปลอดภัย",
       "UnitTalk_IND": "Bukan seperti pendeta saat ini, tetapi petugas keamanan.",
-      "UnitTalk_VIE": "Không phải là một vị thần hiện tại, mà là người phụ trách bảo vệ.",
+      "UnitTalk_VIE": "Tôi đâu phải là cô dâu gì đâu, tôi chỉ là người phụ trách bảo vệ thôi mà.",
       "TalkTime": 0.03
     },
     {
@@ -3365,7 +3365,7 @@
       "UnitTalk_JPN": "澄ました顔をした奴に勝っても、後味が悪いだけだからな。",
       "UnitTalk_CHN": "毕竟要我打赢一个装模作样的家伙，只会让人觉得不痛快。",
       "UnitTalk_TWN": "畢竟要我打贏一個裝模作樣的傢伙，只會讓人覺得不痛快。",
-      "UnitTalk_FRA": "Vaincre quelqu'un qui fait le malin ne ferait que te laisser un mauvais goût en bouche.",
+      "UnitTalk_FRA": "Vaincre un type qui se donne des airs ne me laisserait qu'un arrière-goût amer, après tout.",
       "UnitTalk_DEU": "Es ist nur unangenehm, gegen jemanden zu gewinnen, der nur die Punkte abzieht, deshalb sage ich das.",
       "UnitTalk_ESP": "Vencer a alguien que se comporta con falsa modestia solo dejaría un mal sabor de boca.",
       "UnitTalk_PRT": "Derrotar alguém que finge ser inocente só deixaria um gosto amargo, entende?",
@@ -3496,7 +3496,7 @@
       "UnitTalk_PRT": "Senhor, espere! Vamos viver juntos por cem anos sob o signo celestial!",
       "UnitTalk_THA": "ท่านครับ รอสักครู่! ไปอยู่ใต้ป้ายดาวกับฉันเพื่อใช้ชีวิตร่วมกันนานๆ ร้อยปี",
       "UnitTalk_IND": "Tuan, tunggu! Mari kita hidup bersama selamanya di bawah tanda Cheonmun!",
-      "UnitTalk_VIE": "Đại tướng, đợi đã! Hãy cùng nhau dưới biển hiệu thiên văn mà sống trăm năm!",
+      "UnitTalk_VIE": "Đội trưởng, chờ ta! Hãy cùng bách niên giai lão dưới bảng hiệu Thiên Vấn!",
       "TalkTime": 0.03
     },
     {

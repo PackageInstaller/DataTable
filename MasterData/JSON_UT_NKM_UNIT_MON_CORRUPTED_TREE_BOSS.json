@@ -1,0 +1,329 @@
+﻿{
+  "$schema": "../../../../../../../DataSchema/UnitScript.jsonc",
+  "_Version": 5,
+  "Data": {
+    "PresetJsonFileName": "JSON_UT_NKM_UNIT_BASE_VOIDER.txt",
+    "UnitHudHeight": 6.0,
+    "UnitRadius": 5.5,
+    "UnitBuffEffectScale": 3,
+    "UseRespawnFocus": true,
+    "TargetBinderOffsetZ" : -3,
+    "BuffEffectPosition": {
+        "HEAD": 5,
+        "BODY": 2
+    },
+    "BattleStates": [
+      {
+        "StateName": "USN_ASTAND_FOCUS_INFO_READY",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_FOCUS_INFO_READY.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_START_FOCUS",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_START_FOCUS.wav"
+            ]
+          },
+          {
+            "EventFrame": 27,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_START_FOCUS_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 82,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_START_FOCUS_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 102,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_START_FOCUS_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 119,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_START_FOCUS_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 176,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_START_FOCUS_06.wav"
+            ]
+          },
+          {
+            "EventFrame": 206,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_START_FOCUS_07.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_START",
+         "SoundEvents": [
+          {
+            "EventFrame": 1,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_START.wav"
+            ]
+          },
+          {
+            "EventFrame": 36,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_START_02.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_ATTACK",
+        "UseInternalCamera": true,
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,            
+          "FormationEnemy": "SFT_CORRUPTED_TREE_ATTACK_01"
+        },
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 155,
+            "ReActType": "NRT_DAMAGE_A",
+            // "CameraCrashGap": 0.3,
+            // "CameraCrashTime": 0.3,
+            // "StopTimeAtk": 0.1,
+            // "StopTimeDef": 0.1,
+            "ReAttackGap": 0.1,
+            "ReAttackCount": 7,
+            "EffectData": {
+              "EffectName": ""
+            }
+          }
+        ],
+        "NonAttackEvents": [
+          {
+            "AnimTime": true, //디버프 발생 타이밍 늦추기
+            "EventFrame": 185,
+            "EffectData": {
+              "EffectName": ""
+            }
+          }
+        ],
+         "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 35,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 77,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 125,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_ATTACK_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 152,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_ATTACK_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 160,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_ATTACK_06.wav"
+            ]
+          },
+          {
+            "EventFrame": 178,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_ATTACK_07.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_SPECIAL",
+        "UseInternalCamera": true,
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,
+          "ShowOffEnemy": true,
+          "FormationMyTeam": "SFT_CENTER_TARGET_ENEMY"
+        },
+        "NonAttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 135,
+            "ReActType": "NRT_NO_ACTION",
+            "EffectData": {
+              "EffectName": ""
+            },
+            "HitEffectOffsetPos": {
+            },
+            "HitEffectOffsetRotate": {
+            }
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 5,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_SPECIAL_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 43,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_SPECIAL_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 78,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_SPECIAL_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 95,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_SPECIAL_ATTACK_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 117,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_SPECIAL_ATTACK_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 135,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_SPECIAL_ATTACK_06.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_HYPER",
+        "UseInternalCamera": true,
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,
+          "FormationMyTeam": "",
+          "FormationEnemy": "SFT_CENTER_TARGET_ONLY"
+        },
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 160,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.3,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 175,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.3,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            },
+            "ReAttackCount": 7,
+            "ReAttackGap": 0.2
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 1,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_HYPER_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 30,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_HYPER_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 67,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_HYPER_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 122,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_HYPER_ATTACK_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 152,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_HYPER_ATTACK_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 170,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_CORRUPTED_TREE_HYPER_ATTACK_06.wav"
+            ]
+          }
+        ]
+      },
+      {
+          "StateName": "USN_DYING",
+          "DyingStateTimeChangeStateTime": 5,
+          "DyingStateTimeChangeState": "USN_DIE",
+          "SoundEvents": [
+            {
+              "EventFrame": 0,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_CORRUPTED_TREE_DYING.wav"
+              ]
+            },
+            {
+              "EventFrame": 27,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_CORRUPTED_TREE_DYING_02.wav"
+              ]
+            },
+            {
+              "EventFrame": 75,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_CORRUPTED_TREE_DYING_03.wav"
+              ]
+            }
+          ]
+       }
+    ]
+  }
+}

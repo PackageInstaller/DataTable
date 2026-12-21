@@ -1,0 +1,22 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_RAID_BOSS_A",
+        "MapCameraType": "NMCT_RAID_BATTLE_01",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_DEMORAIGIS_CORE_BLACK_BOSS_CHALLENGE_02", // 데모라이기스
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_CHAOS"
+          }
+        ]
+      }
+    ]
+  }
+}

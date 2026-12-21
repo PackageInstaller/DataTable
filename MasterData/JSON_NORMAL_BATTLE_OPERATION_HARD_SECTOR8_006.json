@@ -1,0 +1,38 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [ 
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_TOMB_CROSS_BLACK_OPERATION_07",// 기록자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_FALLEN_SHIELD_BLACK_BOSS_OPERATION_07",// 공허 절멸자
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 3000,
+              "NST_NV_RATE_HP": 2000,
+              "NST_TURN_SPEED" : 20
+            },
+            "ChangeAdjustType": "NUAT_CHAOS" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_TOMB_CROSS_BLACK_OPERATION_07",// 기록자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON" //메인 속성 타입
+          }
+        ]
+      }
+    ]
+  }
+}

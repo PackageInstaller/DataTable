@@ -1,0 +1,67 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_CASINO_PISTOL_GREEN_GUILDRAID_04",
+            "ChangeAdjustType": "NUAT_STAR",
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_CASINO_FIGHTER_GREEN_GUILDRAID_04",
+            "ChangeAdjustType": "NUAT_STAR",
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_CASINO_PISTOL_GREEN_GUILDRAID_04",
+            "ChangeAdjustType": "NUAT_STAR",
+            "AllSkillAvailable": true
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_CASINO2_SHOTGUN_GREEN_GUILDRAID_04",
+            "ChangeAdjustType": "NUAT_STAR",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_HP": 10000,
+              "NST_TURN_SPEED" : -1000
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_MAGICIAN_HYPNOSIS_WHITE_BOSS_GUILDRAID_04",
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "ChangeAdjustType": "NUAT_STAR",
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_TURN_SPEED" : 10
+            }
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_CASINO2_SHOTGUN_GREEN_GUILDRAID_04",
+            "ChangeAdjustType": "NUAT_STAR",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_HP": 10000,
+              "NST_TURN_SPEED" : -1000
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

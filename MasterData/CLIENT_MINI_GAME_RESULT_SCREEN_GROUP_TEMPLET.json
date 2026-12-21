@@ -1,0 +1,197 @@
+﻿{
+    "$schema" :"../../../../../DataSchema/Exported.jsonc",
+    "$comment": "name: MINI_GAME/MINI_GAME_RESULT_SCREEN_GROUP_TEMPLET",
+    "_Version": 0,
+    "Data": [
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "ResultPointMin" : 0,
+          "ResultPointMax" : 1000,
+          "SpineUnitAnimation" : "10_JOURNEY_BUFF_LOSE",
+          "ResultScreenDesc" : "SI_MINI_GAME_RESULT_01",
+          "SoundEffectName" : "SFX_EC_DETECTIVE_MINI_GAME_RESULT_BAD.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "ResultPointMin" : 1000,
+          "ResultPointMax" : 2000,
+          "SpineUnitAnimation" : "10_JOURNEY_BUFF_LOSE",
+          "ResultScreenDesc" : "SI_MINI_GAME_RESULT_02",
+          "SoundEffectName" : "SFX_EC_DETECTIVE_MINI_GAME_RESULT_BAD.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "ResultPointMin" : 2000,
+          "ResultPointMax" : 3000,
+          "SpineUnitAnimation" : "10_JOURNEY_BUFF_LOSE",
+          "ResultScreenDesc" : "SI_MINI_GAME_RESULT_03",
+          "SoundEffectName" : "SFX_EC_DETECTIVE_MINI_GAME_RESULT_BAD.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "ResultPointMin" : 3000,
+          "ResultPointMax" : 4500,
+          "SpineUnitAnimation" : "12_PUZZLE_BUFF_NOMAL",
+          "ResultScreenDesc" : "SI_MINI_GAME_RESULT_04",
+          "SoundEffectName" : "SFX_EC_DETECTIVE_MINI_GAME_RESULT_NORMAL.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "ResultPointMin" : 4500,
+          "ResultPointMax" : 6000,
+          "SpineUnitAnimation" : "12_PUZZLE_BUFF_NOMAL",
+          "ResultScreenDesc" : "SI_MINI_GAME_RESULT_05",
+          "SoundEffectName" : "SFX_EC_DETECTIVE_MINI_GAME_RESULT_NORMAL.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "ResultPointMin" : 6000,
+          "ResultPointMax" : 7500,
+          "SpineUnitAnimation" : "12_PUZZLE_BUFF_NOMAL",
+          "ResultScreenDesc" : "SI_MINI_GAME_RESULT_06",
+          "SoundEffectName" : "SFX_EC_DETECTIVE_MINI_GAME_RESULT_NORMAL.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "ResultPointMin" : 7500,
+          "ResultPointMax" : 9000,
+          "SpineUnitAnimation" : "10_JOURNEY_BUFF_WIN",
+          "ResultScreenDesc" : "SI_MINI_GAME_RESULT_07",
+          "SoundEffectName" : "SFX_EC_DETECTIVE_MINI_GAME_RESULT_GOOD.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "ResultPointMin" : 9000,
+          "ResultPointMax" : 10500,
+          "SpineUnitAnimation" : "10_JOURNEY_BUFF_WIN",
+          "ResultScreenDesc" : "SI_MINI_GAME_RESULT_08",
+          "SoundEffectName" : "SFX_EC_DETECTIVE_MINI_GAME_RESULT_GOOD.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "ResultPointMin" : 10500,
+          "ResultPointMax" : 12000,
+          "SpineUnitAnimation" : "10_JOURNEY_BUFF_WIN",
+          "ResultScreenDesc" : "SI_MINI_GAME_RESULT_09",
+          "SoundEffectName" : "SFX_EC_DETECTIVE_MINI_GAME_RESULT_GOOD.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "ResultPointMin" : 12000,
+          "ResultPointMax" : 16501,
+          "SpineUnitAnimation" : "10_JOURNEY_BUFF_WIN",
+          "ResultScreenDesc" : "SI_MINI_GAME_RESULT_10",
+          "SoundEffectName" : "SFX_EC_DETECTIVE_MINI_GAME_RESULT_GOOD.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "ResultPointMin" : 0,
+          "ResultPointMax" : 1000,
+          "ResultRating" : "BAD",
+          "SpineUnitAnimation" : "10_JOURNEY_BUFF_LOSE",
+          "ResultScreenDesc" : "SI_MINI_GAME_ROYAL_RESULT_01",
+          "SoundEffectName" : "SFX_EC_ROYAL_MINI_GAME_RESULT_BAD.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "ResultPointMin" : 1000,
+          "ResultPointMax" : 2000,
+          "ResultRating" : "BAD",
+          "SpineUnitAnimation" : "10_JOURNEY_BUFF_LOSE",
+          "ResultScreenDesc" : "SI_MINI_GAME_ROYAL_RESULT_02",
+          "SoundEffectName" : "SFX_EC_ROYAL_MINI_GAME_RESULT_BAD.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "ResultPointMin" : 2000,
+          "ResultPointMax" : 3000,
+          "ResultRating" : "BAD",
+          "SpineUnitAnimation" : "10_JOURNEY_BUFF_LOSE",
+          "ResultScreenDesc" : "SI_MINI_GAME_ROYAL_RESULT_03",
+          "SoundEffectName" : "SFX_EC_ROYAL_MINI_GAME_RESULT_BAD.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "ResultPointMin" : 3000,
+          "ResultPointMax" : 4500,
+          "ResultRating" : "NORMAL",
+          "SpineUnitAnimation" : "MINI_GAME_DESSERT",
+          "ResultScreenDesc" : "SI_MINI_GAME_ROYAL_RESULT_04",
+          "SoundEffectName" : "SFX_EC_ROYAL_MINI_GAME_RESULT_NORMAL.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "ResultPointMin" : 4500,
+          "ResultPointMax" : 6000,
+          "ResultRating" : "NORMAL",
+          "SpineUnitAnimation" : "MINI_GAME_DESSERT",
+          "ResultScreenDesc" : "SI_MINI_GAME_ROYAL_RESULT_05",
+          "SoundEffectName" : "SFX_EC_ROYAL_MINI_GAME_RESULT_NORMAL.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "ResultPointMin" : 6000,
+          "ResultPointMax" : 7500,
+          "ResultRating" : "NORMAL",
+          "SpineUnitAnimation" : "MINI_GAME_DESSERT",
+          "ResultScreenDesc" : "SI_MINI_GAME_ROYAL_RESULT_06",
+          "SoundEffectName" : "SFX_EC_ROYAL_MINI_GAME_RESULT_NORMAL.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "ResultPointMin" : 7500,
+          "ResultPointMax" : 10000,
+          "ResultRating" : "GOOD",
+          "SpineUnitAnimation" : "10_JOURNEY_BUFF_WIN",
+          "ResultScreenDesc" : "SI_MINI_GAME_ROYAL_RESULT_07",
+          "SoundEffectName" : "SFX_EC_ROYAL_MINI_GAME_RESULT_GOOD.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "ResultPointMin" : 10000,
+          "ResultPointMax" : 12500,
+          "ResultRating" : "GOOD",
+          "SpineUnitAnimation" : "10_JOURNEY_BUFF_WIN",
+          "ResultScreenDesc" : "SI_MINI_GAME_ROYAL_RESULT_08",
+          "SoundEffectName" : "SFX_EC_ROYAL_MINI_GAME_RESULT_GOOD.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "ResultPointMin" : 12500,
+          "ResultPointMax" : 15000,
+          "ResultRating" : "GOOD",
+          "SpineUnitAnimation" : "10_JOURNEY_BUFF_WIN",
+          "ResultScreenDesc" : "SI_MINI_GAME_ROYAL_RESULT_09",
+          "SoundEffectName" : "SFX_EC_ROYAL_MINI_GAME_RESULT_GOOD.wav"
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "ResultPointMin" : 15000,
+          "ResultPointMax" : 1000000,
+          "ResultRating" : "GOOD",
+          "SpineUnitAnimation" : "10_JOURNEY_BUFF_WIN",
+          "ResultScreenDesc" : "SI_MINI_GAME_ROYAL_RESULT_10",
+          "SoundEffectName" : "SFX_EC_ROYAL_MINI_GAME_RESULT_GOOD.wav"
+        }
+    ]
+}

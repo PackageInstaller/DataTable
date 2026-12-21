@@ -1,0 +1,33 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_01",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_OFFICE_01.png",
+      "UnitStrId": "CURRENT_CHARACTER"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "인간에 대해 연구한다는 <color=#F7BE45>교수</color>를 여정 참가자로 만났다.",
+      "UnitTalk_ENG": "I met the <color=#F7BE45>Professor</color>, a Journey participant interested in studying humans.",
+      "UnitTalk_JPN": "人間を研究する<color=#F7BE45>「教授」</color>と、旅の参加者として出会った。",
+      "UnitTalk_CHN": "遇见了自称在研究人类的<color=#F7BE45>教授</color>作为旅程参加者。",
+      "UnitTalk_TWN": "遇見了自稱在研究人類的<color=#F7BE45>教授</color>作為旅程參加者。",
+      "UnitTalk_FRA": "J'ai rencontré un <color=#F7BE45>professeur</color> qui étudie les humains, en tant que participant du Voyage.",
+      "UnitTalk_DEU": "Ich traf einen <color=#F7BE45>Professor</color>, der Menschen erforscht, als Teilnehmer der Reise.",
+      "UnitTalk_ESP": "Conocí a un <color=#F7BE45>profesor</color> que estudia a los humanos como participante del [Journey].",
+      "UnitTalk_PRT": "Encontrei um <color=#F7BE45>Professor</color> que estuda humanos como participante da Jornada.",
+      "UnitTalk_THA": "ได้พบกับ <color=#F7BE45>ศาสตราจารย์</color> ผู้ทำการวิจัยเกี่ยวกับมนุษย์ ในฐานะผู้เข้าร่วม [Journey]",
+      "UnitTalk_IND": "Bertemu <color=#F7BE45>Profesor</color> yang meneliti manusia sebagai peserta [Journey].",
+      "UnitTalk_VIE": "Đã gặp <color=#F7BE45>Vị thần</color> nghiên cứu về con người với tư cách người tham gia hành trình.",
+      "TalkTime": 0.03
+    }
+  ]
+}

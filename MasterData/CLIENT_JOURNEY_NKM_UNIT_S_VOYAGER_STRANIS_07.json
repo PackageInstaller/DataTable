@@ -31,7 +31,6 @@
       "UnitTalk_THA": "เช้าวันหนึ่ง",
       "UnitTalk_IND": "Suatu pagi.",
       "UnitTalk_VIE": "Một buổi sáng.",
-      "UnitTalk_HIN": "एक सुबह।",
       "TalkTime": 0.03
     },
     {
@@ -58,7 +57,6 @@
       "UnitTalk_THA": "ฉันตื่นขึ้นมาเพราะเสียงเคาะประตู",
       "UnitTalk_IND": "Aku terbangun karena mendengar suara ketukan di pintu.",
       "UnitTalk_VIE": "Tôi tỉnh giấc vì tiếng gõ cửa.",
-      "UnitTalk_HIN": "किसी के दरवाज़ा खटखटाने की आवाज़ से, मैं नींद से जाग गया।",
       "TalkTime": 0.03
     },
     {
@@ -81,8 +79,7 @@
           "JumpAnchorStringId_PRT": "Quem é?",
           "JumpAnchorStringId_THA": "ใครน่ะ?",
           "JumpAnchorStringId_IND": "Siapa itu?",
-          "JumpAnchorStringId_VIE": "Ai đó?",
-          "JumpAnchorStringId_HIN": "कौन है?"
+          "JumpAnchorStringId_VIE": "Ai đó?"
         }
       ]
     },
@@ -115,8 +112,7 @@
           "JumpAnchorStringId_PRT": "Asherah…?",
           "JumpAnchorStringId_THA": "อาเชรา…?",
           "JumpAnchorStringId_IND": "Ashera…?",
-          "JumpAnchorStringId_VIE": "Ashera…?",
-          "JumpAnchorStringId_HIN": "अशेरा…?"
+          "JumpAnchorStringId_VIE": "Ashera…?"
         }
       ]
     },
@@ -141,8 +137,8 @@
       "UnitTalk_THA": "สวัสดีค่ะ กัปตัน!",
       "UnitTalk_IND": "Halo, Kapten!",
       "UnitTalk_VIE": "Chào buổi sáng, Đội trưởng!",
-      "UnitTalk_HIN": "नमस्ते, कैप्टन!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "GREETING_1"
     },
     {
       "Uid": 8,
@@ -164,8 +160,7 @@
           "JumpAnchorStringId_PRT": "O que foi…?",
           "JumpAnchorStringId_THA": "มีอะไรเหรอ…?",
           "JumpAnchorStringId_IND": "Ada apa…?",
-          "JumpAnchorStringId_VIE": "Có chuyện gì vậy…?",
-          "JumpAnchorStringId_HIN": "क्या हुआ…?"
+          "JumpAnchorStringId_VIE": "Có chuyện gì vậy…?"
         }
       ]
     },
@@ -189,7 +184,6 @@
       "UnitTalk_THA": "อ่า จริงด้วย กัปตันไม่รู้สินะคะว่าวันนี้วันอะไร?",
       "UnitTalk_IND": "Sudah kuduga. Kapten, kamu tidak tahu hari ini hari apa, kan?",
       "UnitTalk_VIE": "À, đúng rồi. Đội trưởng, anh không biết hôm nay là ngày gì sao?",
-      "UnitTalk_HIN": "ओह, मुझे पता था। कैप्टन, तुम्हें नहीं पता आज कौन सा दिन है, है ना?",
       "TalkTime": 0.03
     },
     {
@@ -212,7 +206,6 @@
       "UnitTalk_THA": "กัปตันนี่ไม่ค่อยรู้เรื่องทั่วไปของ NOA เลยนะคะ",
       "UnitTalk_IND": "Kapten anehnya tidak tahu banyak tentang NOA, ya?",
       "UnitTalk_VIE": "Đội trưởng cứ thiếu kiến thức chung về NOA một cách kỳ lạ ấy nhỉ?",
-      "UnitTalk_HIN": "तुम NOA के बारे में अजीब तरह से अनजान हो, है ना?",
       "TalkTime": 0.03
     },
     {
@@ -234,7 +227,6 @@
       "UnitTalk_THA": "วันนี้คือ—",
       "UnitTalk_IND": "Hari ini—",
       "UnitTalk_VIE": "Hôm nay là-",
-      "UnitTalk_HIN": "आज है—",
       "TalkTime": 0.03
     },
     {
@@ -257,8 +249,7 @@
           "JumpAnchorStringId_PRT": "…Festival de Ano Novo?",
           "JumpAnchorStringId_THA": "…เทศกาลปีใหม่?",
           "JumpAnchorStringId_IND": "…Festival Tahun Baru?",
-          "JumpAnchorStringId_VIE": "…Lễ hội năm mới?",
-          "JumpAnchorStringId_HIN": "…नव वर्ष महोत्सव?"
+          "JumpAnchorStringId_VIE": "…Lễ hội năm mới?"
         }
       ]
     },
@@ -307,7 +298,6 @@
       "UnitTalk_THA": "รู้สึกเหมือนเพิ่งมาที่นี่เมื่อวานเอง แป๊บเดียวก็ปีใหม่แล้ว",
       "UnitTalk_IND": "Rasanya baru kemarin aku sampai di sini, tapi sudah Tahun Baru lagi.",
       "UnitTalk_VIE": "Cứ ngỡ mới đến đây hôm qua mà đã là năm mới rồi.",
-      "UnitTalk_HIN": "ऐसा लगता है जैसे मैं कल ही यहाँ आया था, और यह पहले से ही नया साल है।",
       "TalkTime": 0.03
     },
     {
@@ -330,7 +320,6 @@
       "UnitTalk_THA": "แต่ก็มีเรื่องราวมากมายเกิดขึ้นในช่วงเวลานั้นเลยนะคะ",
       "UnitTalk_IND": "Tapi banyak hal yang terjadi selama ini.",
       "UnitTalk_VIE": "Dù sao thì, cũng đã có rất nhiều chuyện xảy ra trong thời gian qua.",
-      "UnitTalk_HIN": "लेकिन उस दौरान बहुत कुछ हुआ।",
       "TalkTime": 0.03
     },
     {
@@ -353,8 +342,8 @@
       "UnitTalk_THA": "พออยู่กับกัปตันแล้ว เวลามันผ่านไปเร็วมากเลยค่ะ",
       "UnitTalk_IND": "Waktu terasa cepat berlalu saat aku bersamamu, Kapten.",
       "UnitTalk_VIE": "Ở bên Đội trưởng, thời gian trôi qua thật nhanh.",
-      "UnitTalk_HIN": "जब मैं तुम्हारे साथ समय बिताती हूँ, कप्तान, तो समय तेज़ी से उड़ जाता है!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "HAPPY"
     },
     {
       "Uid": 19,
@@ -396,7 +385,6 @@
       "UnitTalk_THA": "ฉันเดินเที่ยวชมเทศกาลไปทั่วเมืองกับอาเชรา",
       "UnitTalk_IND": "Aku berkeliling kota bersama Ashera, menikmati pemandangan festival.",
       "UnitTalk_VIE": "Tôi cùng Ashera đi dạo quanh thành phố, ngắm nhìn lễ hội.",
-      "UnitTalk_HIN": "मैं अशेरा के साथ शहर में घूमता रहा, त्योहार के नज़ारों का आनंद लेता रहा।",
       "TalkTime": 0.03
     },
     {
@@ -431,7 +419,6 @@
       "UnitTalk_THA": "ถนนเต็มไปด้วยชีวิตชีวา มีร้านค้าชั่วคราวที่เปิดเฉพาะช่วงเทศกาล ร้านค้าและร้านอาหารที่จัดกิจกรรมปีใหม่",
       "UnitTalk_IND": "Jalanan penuh dengan kehidupan, berjejer kios-kios musiman dan toko-toko yang mengadakan acara Tahun Baru, serta restoran-restoran yang membuka pintu untuk semua pengunjung.",
       "UnitTalk_VIE": "Các quầy hàng giới hạn thời gian, các cửa hàng và nhà hàng tổ chức sự kiện năm mới đã làm cho cả con phố tràn đầy sức sống.",
-      "UnitTalk_HIN": "सड़कें जीवन से भरी हुई थीं, अस्थायी स्टालों और दुकानों से सजी हुई थीं जो नव वर्ष के कार्यक्रम आयोजित कर रही थीं, और रेस्तरां सभी पर्यटकों के लिए अपने दरवाज़े खोल रहे थे।",
       "TalkTime": 0.03
     },
     {
@@ -448,11 +435,10 @@
       "UnitTalk_FRA": "Partout où nous allions, il y avait foule de gens profitant du festival, et Ashera m'a entraînée en m'expliquant les différents lieux.",
       "UnitTalk_DEU": "Überall, wo wir hingingen, wimmelte es von Menschen, die das Festival genossen, und Ashera zog mich mit sich, während sie mir aufgeregt all die verschiedenen Orte zeigte.",
       "UnitTalk_ESP": "Por dondequiera que fuimos, había mucha gente disfrutando del festival, y Ashera me arrastró mientras me mostraba emocionada todos los diferentes lugares.",
-      "UnitTalk_PRT": "Para onde quer que fôssemos, estava lotado de pessoas aproveitando o festival, e Asherah me puxava enquanto me mostrava os diferentes pontos.",
+      "UnitTalk_PRT": "Onde quer que eu fosse, estava cheio de pessoas aproveitando o festival, mas Asherah me puxou e me mostrou os arredores.",
       "UnitTalk_THA": "ไม่ว่าจะไปที่ไหนก็มีแต่ผู้คนออกมาสนุกกับเทศกาล อาเชราก็ดึงฉันไปแนะนำสถานที่ต่างๆ ของเทศกาลอย่างตื่นเต้น",
       "UnitTalk_IND": "Ke mana pun kami pergi, selalu ramai dengan orang-orang yang menikmati festival, dan Ashera menarikku saat dia dengan bersemangat menunjukkan berbagai tempat.",
       "UnitTalk_VIE": "Dù đi đâu cũng đông đúc người ra ngoài tận hưởng lễ hội, nhưng Ashera đã kéo tôi đi khắp nơi, giới thiệu từng ngóc ngách của lễ hội.",
-      "UnitTalk_HIN": "हम जहाँ भी गए, त्योहार का आनंद लेने वाले लोगों से खचाखच भरे हुए थे, और अशेरा मुझे खींचती हुई ले गई क्योंकि उसने मुझे सभी अलग-अलग जगहों के बारे में उत्साह से बताया।",
       "TalkTime": 0.03
     },
     {
@@ -474,8 +460,8 @@
       "UnitTalk_THA": "โอ้! คาเฟ่สเตรก้ากำลังขายขนมหวานลิมิเต็ดเฉพาะเทศกาลด้วยค่ะ! กัปตันอยากลองไหมคะ?",
       "UnitTalk_IND": "Oh! Cafe Strega menjual hidangan penutup edisi terbatas festival! Mau coba, Kapten?",
       "UnitTalk_VIE": "Ố, Cafe Strega đang bán món tráng miệng giới hạn của lễ hội kìa! Đội trưởng, anh muốn thử một cái không?",
-      "UnitTalk_HIN": "ओह! कैफे स्ट्रेगा त्योहार-सीमित मिठाइयाँ बेच रहा है! क्या तुम इसे आज़माना चाहोगे, कैप्टन?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_3"
     },
     {
       "Uid": 25,
@@ -497,7 +483,6 @@
       "UnitTalk_THA": "ตรงนั้นมีเกมปาเป้าด้วยค่ะ กัปตันปาเป้าเป็นไหมคะ?",
       "UnitTalk_IND": "Kamu bisa bermain dart di sana. Apa kamu jago bermain dart, Kapten?",
       "UnitTalk_VIE": "Ở đằng kia có thể chơi phi tiêu đó. Đội trưởng, anh có biết chơi phi tiêu không?",
-      "UnitTalk_HIN": "\"वहाँ आप डार्ट्स खेल सकते हैं। कप्तान, क्या आप डार्ट्स खेलना जानते हैं?\"",
       "TalkTime": 0.03
     },
     {
@@ -539,8 +524,7 @@
       "UnitTalk_PRT": "Enquanto eu aproveitava o festival com Asherah, a noite caiu antes que eu percebesse.",
       "UnitTalk_THA": "พอฉันได้สนุกกับเทศกาลกับอาเชรา ก็เผลอแป๊บเดียวก็มืดแล้ว",
       "UnitTalk_IND": "Saat aku menikmati festival bersama Ashera, malam tiba tanpa kusadari.",
-      "UnitTalk_VIE": "Khi tôi đang tận hưởng lễ hội cùng Ashera, màn đêm đã buông xuống lúc nào không hay.",
-      "UnitTalk_HIN": "जैसे ही मैं एशेरा के साथ त्योहार का आनंद ले रहा था, मुझे पता ही नहीं चला कि कब रात हो गई।"
+      "UnitTalk_VIE": "Khi tôi đang tận hưởng lễ hội cùng Ashera, màn đêm đã buông xuống lúc nào không hay."
     },
     {
       "Uid": 28,
@@ -576,7 +560,6 @@
       "UnitTalk_THA": "ดูสิ… อีกไม่นานงานก็เริ่มแล้ว",
       "UnitTalk_IND": "Mari kita lihat… acaranya akan segera dimulai.",
       "UnitTalk_VIE": "Xem nào… sự kiện sắp bắt đầu rồi.",
-      "UnitTalk_HIN": "चलो देखते हैं… कार्यक्रम जल्द ही शुरू होने वाला है।",
       "TalkTime": 0.03
     },
     {
@@ -598,8 +581,8 @@
       "UnitTalk_THA": "ตรงนี้ก็น่าจะมองเห็นได้ชัดเจนนะ…",
       "UnitTalk_IND": "Kurasa kita akan mendapatkan pemandangan yang bagus dari sini…",
       "UnitTalk_VIE": "Ở đây chắc sẽ nhìn rõ lắm đây…",
-      "UnitTalk_HIN": "मुझे लगता है कि हमें यहाँ से अच्छी तरह दिखाई देगा…",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SERIOUS"
     },
     {
       "Uid": 31,
@@ -621,8 +604,7 @@
           "JumpAnchorStringId_PRT": "Que tipo de evento é esse?",
           "JumpAnchorStringId_THA": "งานอะไรเหรอคะ?",
           "JumpAnchorStringId_IND": "Acara macam apa itu?",
-          "JumpAnchorStringId_VIE": "Là sự kiện gì vậy nhỉ?",
-          "JumpAnchorStringId_HIN": "यह किस तरह का कार्यक्रम है?"
+          "JumpAnchorStringId_VIE": "Là sự kiện gì vậy nhỉ?"
         }
       ]
     },
@@ -646,7 +628,6 @@
       "UnitTalk_THA": "…ในคู่มือเขียนไว้ว่าเป็น <color=#F7BE45>พิธีจุดจรวด</color>ค่ะ",
       "UnitTalk_IND": "…Panduan acara mengatakan itu adalah <color=#F7BE45>peluncuran roket</color>.",
       "UnitTalk_VIE": "…Trong sách hướng dẫn có ghi là <color=#F7BE45>Lễ phóng tên lửa</color>.",
-      "UnitTalk_HIN": "…गाइडबुक में इसे <color=#F7BE45>रॉकेट इग्निशन सेरेमनी</color> लिखा है।",
       "TalkTime": 0.03
     },
     {
@@ -668,7 +649,6 @@
       "UnitTalk_THA": "เขาบอกว่าเป็นพิธีที่นำสารเคมีซับซ้อนใส่ลงในท่อเหล็กขนาดใหญ่แล้วจุดไฟให้มันพุ่งขึ้นไปบนฟ้าค่ะ?",
       "UnitTalk_IND": "Sepertinya ini adalah upacara di mana silinder baja besar diisi dengan bahan kimia dan dinyalakan untuk meluncurkannya ke langit?",
       "UnitTalk_VIE": "Nghe nói đó là một nghi thức, trong đó một ống thép lớn được đổ đầy hóa chất phức tạp, sau đó đốt cháy để phóng lên trời?",
-      "UnitTalk_HIN": "यह एक ऐसा अनुष्ठान है जिसमें एक बड़े स्टील के सिलेंडर में जटिल रसायन डालकर आग लगाई जाती है और उसे उड़ाया जाता है?",
       "TalkTime": 0.03
     },
     {
@@ -691,7 +671,6 @@
       "UnitTalk_THA": "เขาบอกว่าเป็นสิ่งที่คนในอดีตใช้เพื่อเดินทางออกสู่อวกาศค่ะ",
       "UnitTalk_IND": "Konon, itu adalah benda yang digunakan orang-orang di masa lalu untuk pergi ke luar angkasa.",
       "UnitTalk_VIE": "Người ta nói đó là vật mà người xưa dùng để bay vào vũ trụ.",
-      "UnitTalk_HIN": "कहा जाता है कि दूर अतीत के लोग अंतरिक्ष में जाने के लिए इसका इस्तेमाल करते थे।",
       "TalkTime": 0.03
     },
     {
@@ -713,7 +692,6 @@
       "UnitTalk_THA": "การจุดไฟใส่ท่อเหล็กแบบนั้นแล้วจะไปถึงดวงดาวได้เนี่ยนะ…",
       "UnitTalk_IND": "Untuk berpikir bahwa kamu bisa mencapai bintang-bintang dengan menyalakan silinder baja seperti itu…",
       "UnitTalk_VIE": "Chỉ cần đốt cháy một ống thép như vậy mà có thể chạm tới các vì sao sao…",
-      "UnitTalk_HIN": "एक ऐसे स्टील के सिलेंडर में आग लगाकर सितारों तक पहुंचना…",
       "TalkTime": 0.03
     },
     {
@@ -735,7 +713,6 @@
       "UnitTalk_THA": "มันจะเป็นไปได้จริงเหรอคะ? น่าทึ่งจังเลย…",
       "UnitTalk_IND": "Apakah itu mungkin? Sungguh menakjubkan…",
       "UnitTalk_VIE": "Liệu điều đó có thể không? Thật kỳ diệu…",
-      "UnitTalk_HIN": "क्या यह संभव है? यह अद्भुत है…",
       "TalkTime": 0.03
     },
     {
@@ -758,8 +735,8 @@
       "UnitTalk_THA": "ยังไงก็ตาม มันน่าจะเป็นงานที่อลังการและยอดเยี่ยมมากเลยค่ะ",
       "UnitTalk_IND": "Bagaimanapun, ini pasti acara yang sangat mewah dan keren.",
       "UnitTalk_VIE": "Dù sao thì, đây có vẻ là một sự kiện vô cùng hoành tráng và tuyệt vời.",
-      "UnitTalk_HIN": "खैर, यह एक बहुत ही शानदार और अद्भुत कार्यक्रम लगता है।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "HAPPY"
     },
     {
       "Uid": 38,
@@ -780,7 +757,6 @@
       "UnitTalk_THA": "ใน <color=#F7BE45>Travel Times</color> ก็ยังแนะนำว่าเป็นงานอันดับ 1 ที่ต้องดูให้ได้ถ้ามา NOA เลยนะคะ",
       "UnitTalk_IND": "Bahkan <color=#F7BE45>[Travel Times]</color> menyebutnya sebagai acara nomor satu yang wajib dilihat saat berkunjung ke NOA.",
       "UnitTalk_VIE": "Ngay cả <color=#F7BE45>[Travel Times]</color> cũng giới thiệu đây là sự kiện số 1 nhất định phải xem khi đến NOA.",
-      "UnitTalk_HIN": "<color=#F7BE45>[ट्रैवल टाइम्स]</color> में भी इसे NOA आने पर देखने लायक नंबर 1 कार्यक्रम बताया गया है।",
       "TalkTime": 0.03
     },
     {
@@ -803,7 +779,6 @@
       "UnitTalk_THA": "อ๊ะ เริ่มแล้วค่ะ",
       "UnitTalk_IND": "Ah, sudah dimulai.",
       "UnitTalk_VIE": "À, bắt đầu rồi.",
-      "UnitTalk_HIN": "अरे, यह शुरू हो रहा है।",
       "TalkTime": 0.03
     },
     {
@@ -869,7 +844,6 @@
       "UnitTalk_THA": "สวัสดีครับท่านประชาชนทุกท่าน",
       "UnitTalk_IND": "Selamat malam, warga negara.",
       "UnitTalk_VIE": "Xin chào quý vị công dân.",
-      "UnitTalk_HIN": "नमस्ते, प्रिय नागरिकों।",
       "TalkTime": 0.03
     },
     {
@@ -893,7 +867,6 @@
       "UnitTalk_THA": "ผมคือสภาผู้สังเกตการณ์ <color=#F7BE45>[โพลาริส]</color> ผู้ดูแลเทศกาลปีใหม่ในวันนี้ครับ",
       "UnitTalk_IND": "Kami adalah Dewan Pengamat <color=#F7BE45>[Polaris]</color> yang mengelola Festival Tahun Baru hari ini.",
       "UnitTalk_VIE": "Chúng tôi là Hội đồng Quan sát viên <color=#F7BE45>[Polaris]</color>, đơn vị quản lý Lễ hội Năm mới hôm nay.",
-      "UnitTalk_HIN": "आज के नववर्ष उत्सव का प्रबंधन करने वाली ऑब्जर्वेशन काउंसिल <color=#F7BE45>[पोलारिस]</color> है।",
       "TalkTime": 0.03
     },
     {
@@ -917,7 +890,6 @@
       "UnitTalk_THA": "เราจะเริ่มนับถอยหลังสำหรับพิธีจุดจรวด <color=#F7BE45>[แซทเทิร์น 5]</color> ที่กำลังจะทะยานสู่อวกาศในไม่ช้านี้ครับ",
       "UnitTalk_IND": "Kami akan segera memulai hitungan mundur untuk upacara penyalaan roket <color=#F7BE45>[Saturn V]</color> yang akan segera terbang ke luar angkasa.",
       "UnitTalk_VIE": "Chúng tôi sẽ bắt đầu đếm ngược cho lễ phóng tên lửa <color=#F7BE45>[Saturn V]</color> sắp bay vào vũ trụ.",
-      "UnitTalk_HIN": "हम जल्द ही <color=#F7BE45>[सैटर्न V]</color> रॉकेट के इग्निशन सेरेमनी के लिए उलटी गिनती शुरू करेंगे।",
       "TalkTime": 0.03
     },
     {
@@ -941,7 +913,6 @@
       "UnitTalk_THA": "ขอให้ทุกท่านร่วมอวยพรให้ปีใหม่นี้เริ่มต้นอย่างมีความสุขไปพร้อมกับการทะยานของจรวดนะครับ",
       "UnitTalk_IND": "Mohon doakan agar tahun baru yang menyenangkan dimulai bersama dengan roket yang melesat tinggi.",
       "UnitTalk_VIE": "Xin hãy cùng chúng tôi cầu nguyện cho một năm mới an lành cùng với tên lửa đang cất cánh.",
-      "UnitTalk_HIN": "उड़ते रॉकेट के साथ एक सुखद नववर्ष की शुरुआत की कामना करें।",
       "TalkTime": 0.03
     },
     {
@@ -967,7 +938,6 @@
       "UnitTalk_THA": "…อนึ่ง ที่ NOA มีธรรมเนียมการอธิษฐานขอพรโดยการมองเปลวไฟของจรวดครับ",
       "UnitTalk_IND": "…Sebagai informasi, di NOA ada kebiasaan untuk membuat permohonan sambil melihat api roket.",
       "UnitTalk_VIE": "…Nhân tiện, ở NOA có phong tục cầu nguyện bằng cách ngắm nhìn ngọn lửa tên lửa.",
-      "UnitTalk_HIN": "…जानकारी के लिए, NOA में रॉकेट की लपटों को देखकर इच्छा मांगने की प्रथा है।",
       "TalkTime": 0.03,
       "BgChangeTime": 1.0
     },
@@ -992,7 +962,6 @@
       "UnitTalk_THA": "สำหรับทุกท่านที่มีความปรารถนาอันแรงกล้า ขออย่าให้พลาดโอกาสนี้ไปนะครับ",
       "UnitTalk_IND": "Bagi siapa pun yang memiliki keinginan tulus, kami berharap Anda tidak melewatkan kesempatan ini.",
       "UnitTalk_VIE": "Mong rằng tất cả những ai có ước muốn tha thiết sẽ không bỏ lỡ cơ hội này.",
-      "UnitTalk_HIN": "जिन लोगों की कोई दिली इच्छा है, वे इस अवसर को न चूकें।",
       "TalkTime": 0.03
     },
     {
@@ -1016,7 +985,6 @@
       "UnitTalk_THA": "5 – 4 – 3…",
       "UnitTalk_IND": "5 – 4 – 3…",
       "UnitTalk_VIE": "5 – 4 – 3…",
-      "UnitTalk_HIN": "पांच… चार… तीन…",
       "TalkTime": 0.03
     },
     {
@@ -1038,7 +1006,6 @@
       "UnitTalk_THA": "ทุกคนที่มารวมตัวกันเพื่อดูจรวดต่างเริ่มนับถอยหลังพร้อมกันค่ะ",
       "UnitTalk_IND": "Semua orang yang berkumpul untuk melihat roket mulai menghitung mundur bersama.",
       "UnitTalk_VIE": "Tất cả mọi người tụ tập xem tên lửa, cùng nhau hô vang đếm ngược.",
-      "UnitTalk_HIN": "रॉकेट देखने के लिए इकट्ठे हुए सभी लोग एक साथ उलटी गिनती करने लगे।",
       "TalkTime": 0.03
     },
     {
@@ -1062,7 +1029,6 @@
       "UnitTalk_THA": "2 – 1!",
       "UnitTalk_IND": "2 – 1!",
       "UnitTalk_VIE": "2 – 1!",
-      "UnitTalk_HIN": "दो... एक!",
       "TalkTime": 0.03
     },
     {
@@ -1090,7 +1056,6 @@
       "UnitTalk_THA": "จุดระเบิดจรวด!",
       "UnitTalk_IND": "Roket menyala!",
       "UnitTalk_VIE": "Khởi động tên lửa!",
-      "UnitTalk_HIN": "इग्निशन!",
       "TalkTime": 0.03
     },
     {
@@ -1152,7 +1117,6 @@
       "UnitTalk_THA": "พร้อมกับเสียงคำรามอันดัง เปลวไฟขนาดมหึมาก็ปะทุขึ้นมาค่ะ",
       "UnitTalk_IND": "Dengan suara gemuruh, semburan api besar meletus.",
       "UnitTalk_VIE": "Với tiếng gầm vang trời, một ngọn lửa khổng lồ bùng lên.",
-      "UnitTalk_HIN": "एक गड़गड़ाहट के साथ, आग की एक विशाल लपट निकली।",
       "TalkTime": 0.03
     },
     {
@@ -1173,7 +1137,6 @@
       "UnitTalk_THA": "และไม่กี่วินาทีต่อมา จรวดขนาดใหญ่ก็พุ่งทะยานขึ้นสู่ท้องฟ้าค่ะ",
       "UnitTalk_IND": "Dan beberapa detik kemudian, roket raksasa itu melesat ke langit.",
       "UnitTalk_VIE": "Và vài giây sau, tên lửa khổng lồ bay vút lên trời.",
-      "UnitTalk_HIN": "और कुछ ही सेकंड बाद, विशाल रॉकेट आसमान में उड़ गया।",
       "TalkTime": 0.03
     },
     {
@@ -1194,7 +1157,6 @@
       "UnitTalk_THA": "รู้สึกคิดถึง… และงดงามเหลือเกิน",
       "UnitTalk_IND": "Entah mengapa terasa nostalgia… namun indah.",
       "UnitTalk_VIE": "Thật hoài niệm… và cũng thật đẹp.",
-      "UnitTalk_HIN": "यह जाना-पहचाना लग रहा था… फिर भी सुंदर था।",
       "TalkTime": 0.03
     },
     {
@@ -1232,7 +1194,6 @@
       "UnitTalk_THA": "…กัปตัน ขอพรหรือยังคะ?",
       "UnitTalk_IND": "…Kapten. Apa kamu sudah membuat permohonan?",
       "UnitTalk_VIE": "…Đội trưởng. Anh đã ước chưa?",
-      "UnitTalk_HIN": "…कैप्टन। क्या तुमने कोई इच्छा माँगी?",
       "TalkTime": 0.03
     },
     {
@@ -1253,7 +1214,6 @@
       "UnitTalk_THA": "มัวแต่ดูจรวดจนลืมไปเลยค่ะ แต่ตอนนี้ขอพรก็คงยังไม่สายเกินไปหรอกมั้งคะ",
       "UnitTalk_IND": "Aku lupa karena terlalu asyik melihat roket itu terbang, tapi tidak akan terlambat jika aku membuatnya sekarang, kan?",
       "UnitTalk_VIE": "Tôi mải ngắm tên lửa bay nên quên mất, nhưng bây giờ ước cũng chưa muộn đâu nhỉ.",
-      "UnitTalk_HIN": "मैं रॉकेट को देखते हुए इतना खो गया था कि भूल गया। लेकिन अब इच्छा माँगने में देर नहीं हुई होगी।",
       "TalkTime": 0.03
     },
     {
@@ -1276,8 +1236,7 @@
           "JumpAnchorStringId_PRT": "…Uhm, sim. Eu fiz um.",
           "JumpAnchorStringId_THA": "…อืม, อืม ขอแล้ว",
           "JumpAnchorStringId_IND": "…Um, ya. Aku sudah.",
-          "JumpAnchorStringId_VIE": "…Ừm, ừm. Tôi đã ước rồi.",
-          "JumpAnchorStringId_HIN": "…उह, हाँ। मैंने एक माँगी।"
+          "JumpAnchorStringId_VIE": "…Ừm, ừm. Tôi đã ước rồi."
         }
       ]
     },
@@ -1299,7 +1258,6 @@
       "UnitTalk_THA": "ขอให้อาเชราผ่านการเดินทางไปได้อย่างปลอดภัย",
       "UnitTalk_IND": "Semoga Ashera bisa melewati Perjalanan dengan selamat.",
       "UnitTalk_VIE": "Hy vọng Asherah có thể hoàn thành hành trình một cách an toàn.",
-      "UnitTalk_HIN": "आशेरा सुरक्षित रूप से यात्रा पूरी कर पाए।",
       "TalkTime": 0.03
     },
     {
@@ -1320,7 +1278,6 @@
       "UnitTalk_THA": "และขอให้เธอไปถึงความฝันที่ปรารถนา",
       "UnitTalk_IND": "Dan semoga dia bisa mencapai impian yang diinginkannya.",
       "UnitTalk_VIE": "Và mong cô ấy có thể đạt được ước mơ của mình.",
-      "UnitTalk_HIN": "और वह अपने सपने को पूरा कर पाए।",
       "TalkTime": 0.03
     },
     {
@@ -1344,7 +1301,6 @@
       "UnitTalk_THA": "พรแบบไหนเหรอคะ? อ๊ะ ถามไม่ได้เหรอคะ",
       "UnitTalk_IND": "Permohonan apa? Ah, apa aku tidak boleh bertanya?",
       "UnitTalk_VIE": "Ước gì cơ? À, không được hỏi à.",
-      "UnitTalk_HIN": "तुमने क्या इच्छा माँगी? ओह, बताने से कहीं नज़र न लग जाए?",
       "TalkTime": 0.03
     },
     {
@@ -1361,14 +1317,13 @@
       "UnitTalk_JPN": "ふふっ、わたしもお祈りしたよ。",
       "UnitTalk_CHN": "呵呵，我也许愿了喔。",
       "UnitTalk_TWN": "呵呵，我也許願了喔。",
-      "UnitTalk_FRA": "Huhu, j'en ai fait un aussi.",
+      "UnitTalk_FRA": "Ha ha, j'ai aussi fait un vœu.",
       "UnitTalk_DEU": "Haha, ich habe mir auch etwas gewünscht.",
       "UnitTalk_ESP": "Jeje, yo también pedí uno.",
-      "UnitTalk_PRT": "Haha, eu também fiz um.",
+      "UnitTalk_PRT": "Hahaha, eu também fiz um pedido.",
       "UnitTalk_THA": "ฮุฮุ ฉันก็ขอพรเหมือนกันค่ะ",
       "UnitTalk_IND": "Hehe, aku juga membuat permohonan.",
       "UnitTalk_VIE": "Hì hì, tôi cũng đã ước rồi.",
-      "UnitTalk_HIN": "हाहा, मैंने भी एक माँगी।",
       "TalkTime": 0.03
     },
     {
@@ -1389,7 +1344,6 @@
       "UnitTalk_THA": "อาเชรายิ้มและบอกความปรารถนาของเธอ แต่ไม่รู้ทำไมเธอถึงพูดเสียงเบามาก จนผมจับใจความไม่ได้เลยครับ",
       "UnitTalk_IND": "Ashera tersenyum dan memberitahuku permohonannya, tapi entah mengapa dia mengatakannya dengan suara kecil sehingga aku tidak bisa mendengarnya dengan jelas.",
       "UnitTalk_VIE": "Ashera cười và nói ra điều ước của mình, nhưng không hiểu sao cô ấy nói nhỏ quá nên tôi không thể nghe rõ được.",
-      "UnitTalk_HIN": "मुस्कुराते हुए, अशेरा ने अपनी इच्छा बताई, लेकिन पता नहीं क्यों, उसने इतनी धीमी आवाज़ में कहा कि मैं ठीक से समझ नहीं पाया।",
       "TalkTime": 0.03
     },
     {
@@ -1408,12 +1362,11 @@
       "UnitTalk_TWN": "…和團長…一起…",
       "UnitTalk_FRA": "…Avec le Capitaine… ensemble…",
       "UnitTalk_DEU": "…Mit dir… zusammen…",
-      "UnitTalk_ESP": "…con el Capitán… juntos…",
+      "UnitTalk_ESP": "…con el director… juntos…",
       "UnitTalk_PRT": "…com o comandante… juntos…",
       "UnitTalk_THA": "…กับกัปตัน… ด้วยกัน…",
       "UnitTalk_IND": "…Bersama… Kapten…",
       "UnitTalk_VIE": "…Với Đội trưởng… cùng nhau…",
-      "UnitTalk_HIN": "…कप्तान के साथ… मिलकर…",
       "TalkTime": 0.03
     },
     {
@@ -1436,8 +1389,7 @@
           "JumpAnchorStringId_PRT": "Hmm? O que você disse?",
           "JumpAnchorStringId_THA": "หืม? ว่าอะไรนะ?",
           "JumpAnchorStringId_IND": "Hm? Apa katamu?",
-          "JumpAnchorStringId_VIE": "Hửm? Em nói gì cơ?",
-          "JumpAnchorStringId_HIN": "हम्म? तुमने क्या कहा?"
+          "JumpAnchorStringId_VIE": "Hửm? Em nói gì cơ?"
         }
       ]
     },
@@ -1462,7 +1414,6 @@
       "UnitTalk_THA": "อาฮ่าฮ่า ไม่มีอะไรหรอกค่ะ!",
       "UnitTalk_IND": "Ahaha, bukan apa-apa!",
       "UnitTalk_VIE": "À há há, không có gì đâu!",
-      "UnitTalk_HIN": "अहाहा, कुछ नहीं!",
       "TalkTime": 0.03
     },
     {
@@ -1479,11 +1430,10 @@
       "UnitTalk_FRA": "À ce moment-là, la fusée dessinant un long et magnifique arc a éclaté en un spectacle brillant.",
       "UnitTalk_DEU": "In diesem Moment erstrahlte die Rakete, die eine lange und wunderschöne Flugbahn zog, in einem brillanten Feuerwerk.",
       "UnitTalk_ESP": "En ese momento, el hermoso arco del cohete estalló en un brillante despliegue.",
-      "UnitTalk_PRT": "Naquele momento, o belo arco do foguete explodiu em um brilho deslumbrante.",
+      "UnitTalk_PRT": "Naquele momento, o foguete traçando um belo rastro ascendeu em chamas deslumbrantes.",
       "UnitTalk_THA": "ในตอนนั้น จรวดที่วาดเส้นโค้งยาวและสวยงามก็พุ่งขึ้นไปบนท้องฟ้าพร้อมกับดอกไม้ไฟที่สว่างไสว",
       "UnitTalk_IND": "Saat itu, roket yang melukiskan jejak indah di langit meluncurkan kembang api yang menyilaukan.",
       "UnitTalk_VIE": "Lúc đó, tên lửa vẽ một đường cong tuyệt đẹp, bùng lên thành một màn pháo hoa rực rỡ.",
-      "UnitTalk_HIN": "तभी, रॉकेट ने एक लंबा और सुंदर पथ बनाया और एक शानदार आतिशबाजी में फट गया।",
       "TalkTime": 0.03
     },
     {
@@ -1534,7 +1484,6 @@
       "UnitTalk_THA": "พร้อมกันนั้น ดอกไม้ไฟหลากหลายรูปทรงและสีสันก็เริ่มแต่งแต้มท้องฟ้ายามค่ำคืนอย่างสวยงาม",
       "UnitTalk_IND": "Pada saat yang sama, kembang api dengan berbagai bentuk dan warna mulai menerangi langit malam dengan indah.",
       "UnitTalk_VIE": "Đồng thời, những chùm pháo hoa đủ hình dạng và màu sắc bắt đầu thắp sáng bầu trời đêm.",
-      "UnitTalk_HIN": "उसी समय, अद्भुत आकृतियों और रंगों की आतिशबाजी से रात का आसमान जगमगाने लगा।",
       "TalkTime": 0.03
     },
     {
@@ -1566,7 +1515,6 @@
       "UnitTalk_THA": "สวยจังเลย…",
       "UnitTalk_IND": "Cantik sekali…",
       "UnitTalk_VIE": "Đẹp quá…",
-      "UnitTalk_HIN": "कितना सुंदर…",
       "TalkTime": 0.03
     },
     {
@@ -1587,7 +1535,6 @@
       "UnitTalk_THA": "พวกเรายืนมองดอกไม้ไฟอย่างเหม่อลอย",
       "UnitTalk_IND": "Kami berdiri di sana, terpukau menatap kembang api.",
       "UnitTalk_VIE": "Chúng tôi đứng đó, ngẩn ngơ ngắm nhìn pháo hoa.",
-      "UnitTalk_HIN": "हम वहीं खड़े, गुमसुम होकर आतिशबाजी को निहारते रहे।",
       "TalkTime": 0.03
     },
     {
@@ -1651,7 +1598,6 @@
       "UnitTalk_THA": "เมื่อดอกไม้ไฟอันตระการตาจบลง งานเทศกาลทั้งหมดก็สิ้นสุดลง ผู้คนต่างพูดคุยถึงช่วงเวลาแห่งความสุขของตนเอง และเริ่มเดินทางกลับบ้าน",
       "UnitTalk_IND": "Setelah kembang api yang meriah berakhir, semua acara festival pun usai, dan orang-orang mulai kembali ke rumah masing-masing, membicarakan waktu menyenangkan yang mereka alami.",
       "UnitTalk_VIE": "Khi màn pháo hoa rực rỡ kết thúc, tất cả các sự kiện của lễ hội cũng khép lại. Mọi người bắt đầu về nhà, trò chuyện về những khoảnh khắc vui vẻ đã trải qua.",
-      "UnitTalk_HIN": "जैसे ही शानदार आतिशबाजी समाप्त हुई, त्योहार के सभी कार्यक्रम भी खत्म हो गए और लोग अपने अच्छे समय के बारे में बातें करते हुए अपने घरों की ओर लौटने लगे।",
       "TalkTime": 0.03
     },
     {
@@ -1668,11 +1614,10 @@
       "UnitTalk_FRA": "Mais Ashera et moi avons continué à contempler le ciel nocturne étoilé.",
       "UnitTalk_DEU": "Aber Ashera und ich blickten weiterhin auf den sternenklaren Nachthimmel.",
       "UnitTalk_ESP": "Pero Ashera y yo seguimos contemplando el cielo nocturno estrellado.",
-      "UnitTalk_PRT": "Mas Ashera e eu continuamos a olhar para o céu noturno estrelado.",
+      "UnitTalk_PRT": "Mas eu e Asherah continuamos a olhar o céu noturno estrelado.",
       "UnitTalk_THA": "แต่ผมกับอาเชรายังคงมองดูท้องฟ้ายามค่ำคืนที่เต็มไปด้วยดวงดาวระยิบระยับต่อไปครับ",
       "UnitTalk_IND": "Tapi aku dan Ashera terus menatap langit malam yang bertaburan bintang.",
       "UnitTalk_VIE": "Nhưng tôi và Ashera vẫn tiếp tục ngắm nhìn bầu trời đêm đầy sao lấp lánh.",
-      "UnitTalk_HIN": "लेकिन मैं और अशेरा तारों से चमकते रात के आसमान को देखते रहे।",
       "TalkTime": 0.03
     },
     {
@@ -1689,12 +1634,11 @@
       "UnitTalk_TWN": "…星之救援者曾說過，他走的道路是<color=#F7BE45>通往星辰之路</color>。",
       "UnitTalk_FRA": "…Le Sauveur des Étoiles a un jour décrit son chemin comme une <color=#F7BE45>route qui atteint les étoiles</color>.",
       "UnitTalk_DEU": "…Der Sternenretter beschrieb seinen Weg einst als einen <color=#F7BE45>Weg, der die Sterne erreicht</color>.",
-      "UnitTalk_ESP": "…El Salvador de las Estrellas una vez describió su camino como un <color=#F7BE45>camino que llega a las estrellas</color>.",
+      "UnitTalk_ESP": "…el Star Savior llamó al camino que tomaba <color=#F7BE45>el camino a las estrellas</color>.",
       "UnitTalk_PRT": "…O Salvador Estelar uma vez descreveu seu caminho como um <color=#F7BE45>caminho que alcança as estrelas</color>.",
       "UnitTalk_THA": "…ผู้กอบกู้ดวงดาวเคยกล่าวไว้ว่า เส้นทางที่เขาเดินคือ <color=#F7BE45>เส้นทางที่ไปถึงดวงดาว</color> ครับ",
       "UnitTalk_IND": "…Penyelamat Bintang pernah menggambarkan jalannya sebagai <color=#F7BE45>jalan yang mencapai bintang</color>.",
       "UnitTalk_VIE": "…Cứu tinh của vì sao đã từng mô tả con đường mình đi là <color=#F7BE45>con đường chạm tới các vì sao</color>.",
-      "UnitTalk_HIN": "…तारा रक्षक ने एक बार अपने रास्ते को <color=#F7BE45>तारों तक पहुंचने का रास्ता</color> बताया था।",
       "TalkTime": 0.03
     },
     {
@@ -1716,7 +1660,6 @@
       "UnitTalk_THA": "ตอนเด็ก ๆ ผมคิดว่ามันเป็นแค่คำพูดเท่ ๆ เท่านั้นเองครับ…",
       "UnitTalk_IND": "Dulu, aku hanya berpikir itu adalah ungkapan yang keren…",
       "UnitTalk_VIE": "Khi còn nhỏ, tôi chỉ nghĩ đó là một cách diễn đạt thật ngầu thôi…",
-      "UnitTalk_HIN": "जब मैं बच्ची थी, तो मुझे लगा कि यह सिर्फ एक शानदार अभिव्यक्ति है…",
       "TalkTime": 0.03
     },
     {
@@ -1739,7 +1682,6 @@
       "UnitTalk_THA": "แต่ตอนนี้ผมคิดว่ามันเป็นคำพูดที่สื่อถึงความยากลำบากและหนักหนาสาหัสของเส้นทางนั้นครับ",
       "UnitTalk_IND": "Tapi sekarang, aku merasa itu adalah cara tidak langsung untuk mengungkapkan betapa sulit dan beratnya jalan itu.",
       "UnitTalk_VIE": "Bây giờ, tôi nghĩ đó là cách nói ẩn dụ về một con đường khó khăn và gian khổ đến nhường nào.",
-      "UnitTalk_HIN": "लेकिन अब, मुझे लगता है कि यह सिर्फ यह कहने का एक घुमावदार तरीका था कि वह रास्ता कितना मुश्किल और चुनौतीपूर्ण है।",
       "TalkTime": 0.03
     },
     {
@@ -1761,7 +1703,6 @@
       "UnitTalk_THA": "พอมองแบบนี้แล้ว ดวงดาวก็อยู่สูงและไกลจริง ๆ นะครับ",
       "UnitTalk_IND": "Melihatnya seperti ini, bintang-bintang memang sangat tinggi dan jauh.",
       "UnitTalk_VIE": "Nhìn từ đây, các vì sao thật sự ở rất cao và xa xôi.",
-      "UnitTalk_HIN": "यहां से देखने पर, तारे वास्तव में बहुत दूर लगते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -1784,7 +1725,6 @@
       "UnitTalk_THA": "…แต่ไม่ว่าจะอยู่สูงและไกลแค่ไหนก็ตาม…",
       "UnitTalk_IND": "…Tapi tidak peduli seberapa tinggi dan jauhnya…",
       "UnitTalk_VIE": "…Nhưng dù có cao và xa đến đâu đi chăng nữa…",
-      "UnitTalk_HIN": "…लेकिन चाहे वे कितने भी दूर क्यों न हों…",
       "TalkTime": 0.03
     },
     {
@@ -1806,7 +1746,6 @@
       "UnitTalk_THA": "ฉันจะต้องไปถึงที่นั่นให้ได้ค่ะ",
       "UnitTalk_IND": "Aku pasti akan mencapainya.",
       "UnitTalk_VIE": "Tôi nhất định sẽ chạm tới đó.",
-      "UnitTalk_HIN": "मैं वहां पहुंच जाऊंगी।",
       "TalkTime": 0.03
     },
     {
@@ -1829,8 +1768,7 @@
           "JumpAnchorStringId_PRT": "Quando encontrar o Salvador Estelar, diga-lhe diretamente.",
           "JumpAnchorStringId_THA": "ถ้าเจอผู้กอบกู้ดวงดาวแล้ว ช่วยบอกเขาด้วยนะคะ",
           "JumpAnchorStringId_IND": "Saat kau bertemu Penyelamat Bintang, katakan padanya.",
-          "JumpAnchorStringId_VIE": "Khi gặp Cứu tinh của vì sao, hãy nói với anh ấy.",
-          "JumpAnchorStringId_HIN": "जब Star Savior से मिलो, तो उन्हें बताना।"
+          "JumpAnchorStringId_VIE": "Khi gặp Cứu tinh của vì sao, hãy nói với anh ấy."
         },
         {
           "Uid": 2,
@@ -1845,8 +1783,7 @@
           "JumpAnchorStringId_PRT": "Não sabia que seria tão difícil.",
           "JumpAnchorStringId_THA": "ไม่คิดว่าจะยากขนาดนี้",
           "JumpAnchorStringId_IND": "Tak kusangka sesulit ini.",
-          "JumpAnchorStringId_VIE": "Tôi không biết nó khó đến vậy.",
-          "JumpAnchorStringId_HIN": "उन्हें बताना कि तुम्हें एहसास नहीं था कि यह कितना मुश्किल था।"
+          "JumpAnchorStringId_VIE": "Tôi không biết nó khó đến vậy."
         }
       ]
     },
@@ -1870,8 +1807,8 @@
       "UnitTalk_THA": "อาฮ่าฮ่า, อื้อ! ต้องบอกให้ได้เลยค่ะ!",
       "UnitTalk_IND": "Ahaha, ya! Aku pasti akan memberitahunya!",
       "UnitTalk_VIE": "À ha ha, ừ! Nhất định em sẽ nói!",
-      "UnitTalk_HIN": "अहाहा, हाँ! मैं बताऊंगी!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "LAUGH"
     },
     {
       "Uid": 89,
@@ -1888,11 +1825,10 @@
       "UnitTalk_FRA": "Oui. Un jour, je le rencontrerai.",
       "UnitTalk_DEU": "Ja, irgendwann werde ich den Sternenretter treffen können.",
       "UnitTalk_ESP": "Sí. Algún día lo conoceré.",
-      "UnitTalk_PRT": "Sim. Um dia eu vou encontrá-lo.",
+      "UnitTalk_PRT": "Sim, tenho a certeza de que um dia vais poder encontrar o Salvador Estelar.",
       "UnitTalk_THA": "อื้อ สักวันหนึ่งฉันจะต้องได้พบกับผู้กอบกู้ดวงดาวแน่นอนค่ะ",
       "UnitTalk_IND": "Ya, suatu hari aku pasti akan bertemu Penyelamat Bintang.",
       "UnitTalk_VIE": "Ừ, một ngày nào đó em nhất định sẽ gặp được Cứu tinh của vì sao.",
-      "UnitTalk_HIN": "हाँ, मैं कभी उसे ज़रूर मिलूँगा।",
       "TalkTime": 0.03
     },
     {
@@ -1915,7 +1851,6 @@
       "UnitTalk_THA": "แต่ว่า…",
       "UnitTalk_IND": "Tapi…",
       "UnitTalk_VIE": "Nhưng…",
-      "UnitTalk_HIN": "लेकिन…",
       "TalkTime": 0.03
     },
     {
@@ -1937,7 +1872,6 @@
       "UnitTalk_THA": "ถ้าไม่ได้เจอก็ไม่เป็นไรหรอกค่ะ",
       "UnitTalk_IND": "Tidak apa-apa meskipun aku tidak bertemu dengannya.",
       "UnitTalk_VIE": "Dù không gặp được cũng không sao.",
-      "UnitTalk_HIN": "अगर मैं उनसे नहीं भी मिली तो भी ठीक है।",
       "TalkTime": 0.03
     },
     {
@@ -1954,12 +1888,11 @@
       "UnitTalk_TWN": "因為想見星之救援者…是小時候的亞瑟菈的夢想。",
       "UnitTalk_FRA": "Rêver de rencontrer le Sauveur des Étoiles… c'était le rêve de la jeune Ashera.",
       "UnitTalk_DEU": "Davon zu träumen, den Sternenretter zu treffen… das war der Traum meines jungen Ichs.",
-      "UnitTalk_ESP": "Soñaba con conocer al Salvador Estelar… ese era el sueño de la pequeña Ashera.",
+      "UnitTalk_ESP": "Soñaba con conocer al Salvador Estelar… ese era el sueño de la pequeña Asera.",
       "UnitTalk_PRT": "Sonhava em conhecer o Salvador Estelar… esse era o sonho da criança de Ashera.",
       "UnitTalk_THA": "การฝันถึงการได้พบกับผู้กอบกู้ดวงดาว… นั่นคือความฝันของอาเชราในวัยเด็กค่ะ",
       "UnitTalk_IND": "Bermimpi bertemu Penyelamat Bintang… itulah impian Asherah kecil.",
       "UnitTalk_VIE": "Ước mơ được gặp Cứu tinh của vì sao… đó là ước mơ của Ashera bé nhỏ ngày xưa.",
-      "UnitTalk_HIN": "तारा रक्षक से मिलने का सपना देखना… वह मेरे बचपन का सपना था।",
       "TalkTime": 0.03
     },
     {
@@ -1981,7 +1914,6 @@
       "UnitTalk_THA": "แต่ความฝันของฉันในตอนนี้… มันต่างไปเล็กน้อยค่ะ",
       "UnitTalk_IND": "Tapi impianku sekarang… sedikit berbeda.",
       "UnitTalk_VIE": "Ước mơ của tôi bây giờ… có vẻ hơi khác một chút.",
-      "UnitTalk_HIN": "लेकिन अब मेरा सपना… थोड़ा अलग है।",
       "TalkTime": 0.03
     },
     {
@@ -2045,7 +1977,6 @@
       "UnitTalk_THA": "หลังจากนั้น พวกเราก็ยังคงยืนมองดูดวงดาวบนท้องฟ้ายามค่ำคืนด้วยกันอีกพักหนึ่งครับ",
       "UnitTalk_IND": "Setelah itu, kami berdiri bersama untuk beberapa saat, menatap bintang-bintang di langit malam.",
       "UnitTalk_VIE": "Sau đó, chúng tôi đứng bên nhau một lúc, ngắm nhìn những vì sao trên bầu trời đêm.",
-      "UnitTalk_HIN": "उसके बाद, हम कुछ देर तक वहीं खड़े रहे, रात के आसमान में तारों को निहारते रहे।",
       "TalkTime": 0.03,
       "DictionaryFinalCut": true
     },

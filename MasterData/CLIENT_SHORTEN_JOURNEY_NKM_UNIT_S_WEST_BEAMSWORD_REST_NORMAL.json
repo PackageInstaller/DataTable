@@ -11,7 +11,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_REST",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL"
     },
     {
@@ -28,10 +28,10 @@
       "UnitTalk_FRA": "<color=#F7BE45>[CHARACTER_NAME]</color> semble s'être reposé.",
       "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color> scheint sich ausgeruht zu haben.",
       "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> parece haber descansado.",
+      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> parece ter descansado bem.",
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ดูเหมือนจะพักผ่อนแล้ว",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> sepertinya sudah beristirahat.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> có vẻ đã được nghỉ ngơi rồi.",
-      "UnitTalk_HIN": "लगता है कि <color=#F7BE45>[CHARACTER_NAME]</color> ने आराम कर लिया है।",
       "TalkTime": 0.03
     }
   ]

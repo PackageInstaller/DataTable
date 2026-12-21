@@ -26,12 +26,11 @@
       "UnitTalk_TWN": "在事關自尊的石頭炫耀對決中落敗的貝爾，似乎嚥不下這口氣。",
       "UnitTalk_FRA": "Bell, ayant perdu un combat de pierres où son orgueil était en jeu, semblait incapable de ravaler sa frustration.",
       "UnitTalk_DEU": "Bell konnte ihre Frustration nicht unterdrücken, nachdem sie bei einem Kampf, bei dem ihr Stolz auf dem Spiel stand, verloren hatte.",
-      "UnitTalk_ESP": "Bell perdió un concurso de exhibición de piedras en el que había puesto su orgullo y no pudo contener su frustración.",
+      "UnitTalk_ESP": "Parece que Bell no puede ocultar su enfado.",
       "UnitTalk_PRT": "Bell perdeu uma batalha de pedras por orgulho e não conseguiu conter sua frustração.",
-      "UnitTalk_THA": "เบลล์ที่พ่ายแพ้ในการแข่งขันอวดหินแห่งศักดิ์ศรี ดูเหมือนจะกลืนความโกรธไม่ลงเลยค่ะ",
-      "UnitTalk_IND": "Bell, yang kalah dalam pertandingan pameran batu yang membanggakan, tidak bisa menahan kemarahannya.",
+      "UnitTalk_THA": "เบลดูเหมือนจะทนไม่ไหวกับความโกรธ หลังพ่ายแพ้ในศึกอวดหินที่เดิมพันด้วยศักดิ์ศรี",
+      "UnitTalk_IND": "Bell tampaknya tak bisa menahan amarah usai kalah duel pamer batu demi harga diri.",
       "UnitTalk_VIE": "Bell đã thua trong cuộc thi trưng bày đá đầy tự hào và dường như không thể nuốt trôi sự bực tức của mình.",
-      "UnitTalk_HIN": "बेल ने एक गर्वपूर्ण पत्थर-प्रदर्शनी प्रतियोगिता हार दी और वह अपनी निराशा को निगल नहीं पाई।",
       "TalkTime": 0.03
     },
     {
@@ -46,31 +45,29 @@
           "JumpAnchorStringId_JPN": "ベルの石の方が綺麗だと思うけど？",
           "JumpAnchorStringId_CHN": "我觉得你的石头比较漂亮耶？",
           "JumpAnchorStringId_TWN": "我覺得你的石頭比較漂亮耶？",
-          "JumpAnchorStringId_FRA": "Je préférais les tiennes !",
+          "JumpAnchorStringId_FRA": "Je trouvais ta pierre plus jolie ?",
           "JumpAnchorStringId_DEU": "Mir gefiel deiner besser.",
-          "JumpAnchorStringId_ESP": "¿Te gustan más las tuyas?",
+          "JumpAnchorStringId_ESP": "Tus piedras me gustan más.",
           "JumpAnchorStringId_PRT": "Eu achei a sua pedra mais bonita.",
           "JumpAnchorStringId_THA": "ฉันว่าหินของเธอดูสวยกว่านะ",
           "JumpAnchorStringId_IND": "Menurutku batumu lebih cantik.",
           "JumpAnchorStringId_VIE": "Tôi thấy viên đá của cô trông đẹp hơn mà?",
-          "JumpAnchorStringId_HIN": "मुझे तुम्हारा वाला ज़्यादा पसंद आया।",
           "JumpAnchorId": "REWARD_ANCHOR_1"
         },
         {
           "Uid": 2,
-          "JumpAnchorStringId_KOR": "우리는 찾아내자!",
+          "JumpAnchorStringId_KOR": "우리가 더 좋은 돌을 찾아내자!",
           "JumpAnchorStringId_ENG": "Let's go find a better one!",
           "JumpAnchorStringId_JPN": "一緒に探し出そう！",
           "JumpAnchorStringId_CHN": "我们去找找看吧！",
           "JumpAnchorStringId_TWN": "我們去找找看吧！",
-          "JumpAnchorStringId_FRA": "Trouvons-le !",
-          "JumpAnchorStringId_DEU": "Lasst uns finden!",
-          "JumpAnchorStringId_ESP": "¡Encontrémoslo!",
-          "JumpAnchorStringId_PRT": "Vamos encontrar!",
-          "JumpAnchorStringId_THA": "เรามาค้นหากัน!",
-          "JumpAnchorStringId_IND": "Mari kita temukan!",
-          "JumpAnchorStringId_VIE": "Hãy cùng tìm nào!",
-          "JumpAnchorStringId_HIN": "चलो, एक बेहतर वाला ढूंढते हैं!",
+          "JumpAnchorStringId_FRA": "Trouvons une meilleure pierre !",
+          "JumpAnchorStringId_DEU": "Lass uns einen besseren Stein finden!",
+          "JumpAnchorStringId_ESP": "¡Encontremos una piedra mejor!",
+          "JumpAnchorStringId_PRT": "Vamos encontrar uma pedra melhor!",
+          "JumpAnchorStringId_THA": "พวกเรามาหาหินที่ดีกว่านี้กันเถอะ!",
+          "JumpAnchorStringId_IND": "Ayo kita temukan batu yang lebih baik!",
+          "JumpAnchorStringId_VIE": "Chúng ta hãy tìm hòn đá tốt hơn nào!",
           "JumpAnchorId": "REWARD_ANCHOR_2"
         }
       ]
@@ -99,7 +96,6 @@
       "UnitTalk_THA": "แม้จะบ่นเล็กน้อยในตอนแรก แต่เบลล์ก็จากไปพร้อมกับฉันด้วยอารมณ์ที่ดีขึ้นมากค่ะ",
       "UnitTalk_IND": "Bell sedikit menggerutu pada awalnya, tetapi kembali bersamaku dengan semangat yang jauh lebih baik.",
       "UnitTalk_VIE": "Bell ban đầu có chút cằn nhằn, nhưng sau đó đã trở về cùng tôi với tâm trạng tốt hơn nhiều.",
-      "UnitTalk_HIN": "बेल ने पहले थोड़ी बड़बड़ाहट की, लेकिन मेरे साथ बहुत बेहतर मूड में वापस आ गई।",
       "TalkTime": 0.03
     },
     {
@@ -126,7 +122,6 @@
       "UnitTalk_THA": "ฉันกับเบลล์ใช้เวลาทั้งวันเดินไปรอบๆ เพื่อค้นหาก้อนหินที่สมบูรณ์แบบค่ะ",
       "UnitTalk_IND": "Aku dan Bell menghabiskan sepanjang hari berkeliling mencari batu yang sempurna.",
       "UnitTalk_VIE": "Bell và tôi đã dành cả ngày lang thang tìm kiếm viên đá hoàn hảo.",
-      "UnitTalk_HIN": "बेल और मैंने पूरे दिन एक बेहतरीन पत्थर की तलाश में इधर-उधर भटकते हुए बिताया।",
       "TalkTime": 0.03
     },
     {

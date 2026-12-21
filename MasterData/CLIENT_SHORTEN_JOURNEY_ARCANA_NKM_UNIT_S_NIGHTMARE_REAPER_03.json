@@ -1,0 +1,54 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_NIGHTMARE_REAPER_03",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "ContentsTag": "DEV_OPEN",
+      "CutsceneStrId": "JOURNEY_ARCANA_NKM_UNIT_S_NIGHTMARE_REAPER_03",
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_PARK_PUBLIC.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "ANGRY"
+    },
+    {
+      "Uid": 2,
+      "ContentsTag": "DEV_OPEN",
+      "CutsceneStrId": "JOURNEY_ARCANA_NKM_UNIT_S_NIGHTMARE_REAPER_03",
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "세이라가 가진 꿈의 힘을 이용해 고양이가 가출하는 이유를 찾았다.",
+      "UnitTalk_ENG": "Seira lent me her dream powers so we could find out why a young girl's cat kept running away from home.",
+      "UnitTalk_JPN": "セイラの夢の力を借りて、猫が家出する理由を突き止めた。",
+      "UnitTalk_CHN": "利用赛拉所拥有的梦之力，找到了猫咪离家出走的原因。",
+      "UnitTalk_TWN": "利用賽拉所擁有的夢之力，找到了貓咪離家出走的原因。",
+      "UnitTalk_FRA": "En utilisant la force des rêves de Seira, j'ai découvert pourquoi le chat est parti.",
+      "UnitTalk_DEU": "Seira nutzte die Kraft ihres Traums, um herauszufinden, warum die Katze weggelaufen ist.",
+      "UnitTalk_ESP": "Usando el poder de los sueños de Seira, encontré la razón por la que el gato escapó.",
+      "UnitTalk_PRT": "Usando o poder dos sonhos de Seira, descobriu por que o gato fugiu.",
+      "UnitTalk_THA": "ใช้พลังแห่งฝันของเซย์ร่าตามหาสาเหตุที่แมวหนี",
+      "UnitTalk_IND": "Dengan kekuatan mimpi Seira, kita menemukan alasan mengapa kucing itu kabur.",
+      "UnitTalk_VIE": "Sử dụng sức mạnh giấc mơ của Seira, chúng ta đã tìm ra lý do mèo bỏ nhà đi.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 3,
+      "ContentsTag": "DEV_OPEN",
+      "CutsceneStrId": "JOURNEY_ARCANA_NKM_UNIT_S_NIGHTMARE_REAPER_03",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARUNIT"
+    },
+    {
+      "Uid": 4,
+      "ContentsTag": "DEV_OPEN",
+      "CutsceneStrId": "JOURNEY_ARCANA_NKM_UNIT_S_NIGHTMARE_REAPER_03",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "CURRENT_CHARACTER"
+    }
+  ]
+}

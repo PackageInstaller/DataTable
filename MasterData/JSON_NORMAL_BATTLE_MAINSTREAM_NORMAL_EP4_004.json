@@ -1,0 +1,40 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_MUGGING_CROWBAR_BLACK_MAINSTORY_04",
+            "ChangeAdjustType": "NUAT_MOON",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_HP": 13500
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_MUGGING_TORCH_BLACK_MAINSTORY_04",
+            "ChangeAdjustType": "NUAT_MOON",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_HP": 13500
+            }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_MUGGING_CROWBAR_BLACK_MAINSTORY_04",
+            "ChangeAdjustType": "NUAT_MOON",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_HP": 13500
+            }
+          },
+        ]
+      }
+    ]
+  }
+}

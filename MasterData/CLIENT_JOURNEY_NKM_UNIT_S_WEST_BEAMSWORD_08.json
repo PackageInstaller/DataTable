@@ -31,7 +31,6 @@
       "UnitTalk_THA": "บ่ายวันหยุดอันแสนสงบค่ะ",
       "UnitTalk_IND": "Sore hari di akhir pekan yang santai.",
       "UnitTalk_VIE": "Một buổi chiều cuối tuần nhàn rỗi.",
-      "UnitTalk_HIN": "एक शांत सप्ताहांत दोपहर।",
       "TalkTime": 0.03
     },
     {
@@ -54,8 +53,7 @@
           "JumpAnchorStringId_PRT": "Está pronta, Ceres?",
           "JumpAnchorStringId_THA": "เตรียมพร้อมแล้วใช่ไหม เซเรส?",
           "JumpAnchorStringId_IND": "Sudah siap, Ceres?",
-          "JumpAnchorStringId_VIE": "Chuẩn bị xong chưa, Ceres?",
-          "JumpAnchorStringId_HIN": "तैयार हो, सेरेस?"
+          "JumpAnchorStringId_VIE": "Chuẩn bị xong chưa, Ceres?"
         }
       ]
     },
@@ -78,8 +76,8 @@
       "UnitTalk_THA": "อืม",
       "UnitTalk_IND": "Hmm.",
       "UnitTalk_VIE": "Ừm.",
-      "UnitTalk_HIN": "हम्म।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "AGREE"
     },
     {
       "Uid": 5,
@@ -129,7 +127,6 @@
       "UnitTalk_THA": "ตอนเดินทางครั้งก่อน… ฉันรู้สึกบางอย่างครับ",
       "UnitTalk_IND": "Selama perjalanan sebelumnya… ada hal yang kurasakan.",
       "UnitTalk_VIE": "Trong chuyến đi trước… ta đã có một vài cảm nhận.",
-      "UnitTalk_HIN": "पिछली यात्रा के दौरान… मैंने कुछ महसूस किया था।",
       "TalkTime": 0.03
     },
     {
@@ -151,7 +148,6 @@
       "UnitTalk_THA": "ถ้าพี่สาวของฉันยังมีชีวิตอยู่ ฉันคง… อืม…",
       "UnitTalk_IND": "Jika Kakak masih hidup, aku… hmm…",
       "UnitTalk_VIE": "Nếu chị ta còn sống, ta… ừm…",
-      "UnitTalk_HIN": "अगर मेरी बहन जीवित होती, तो मैं… हम्म…",
       "TalkTime": 0.03
     },
     {
@@ -173,7 +169,6 @@
       "UnitTalk_THA": "…คงอยากใช้ชีวิตเรียนรู้สิ่งใหม่ ๆ มากกว่านี้ค่ะ",
       "UnitTalk_IND": "…mungkin ingin hidup dengan mempelajari hal-hal baru.",
       "UnitTalk_VIE": "…có lẽ đã muốn sống và tìm hiểu thêm nhiều điều mới mẻ hơn.",
-      "UnitTalk_HIN": "…शायद कुछ नया सीखकर जीना चाहती।",
       "TalkTime": 0.03
     },
     {
@@ -195,7 +190,6 @@
       "UnitTalk_THA": "ดังนั้น ตามที่หัวหน้าหน่วยบอก ฉันจึงตัดสินใจหาเวลาผ่อนคลายบ้างเป็นครั้งคราวค่ะ",
       "UnitTalk_IND": "Jadi, seperti kata Komandan, aku memutuskan untuk sesekali meluangkan waktu untuk bersantai.",
       "UnitTalk_VIE": "Vì vậy, theo lời Đội trưởng, ta quyết định thỉnh thoảng dành thời gian để thư giãn.",
-      "UnitTalk_HIN": "इसलिए, कप्तान के कहने पर, मैंने कभी-कभी तनाव कम करने के लिए समय निकालने का फैसला किया।",
       "TalkTime": 0.03
     },
     {
@@ -218,8 +212,8 @@
       "UnitTalk_THA": "แต่พูดตามตรง… ฉันไม่รู้ว่าจะต้องทำยังไงดีค่ะ",
       "UnitTalk_IND": "Tapi sejujurnya… aku tidak tahu harus bagaimana.",
       "UnitTalk_VIE": "Nhưng thành thật mà nói… ta không biết phải làm thế nào.",
-      "UnitTalk_HIN": "लेकिन ईमानदारी से कहूँ तो… मुझे नहीं पता कि क्या करना है।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 13,
@@ -241,7 +235,6 @@
       "UnitTalk_THA": "…แต่หัวหน้าหน่วยไม่ใช่ผู้เชี่ยวชาญด้านความสุขเกินเหตุ การใช้ชีวิตอย่างไม่รู้สึกผิด และความล้มเหลวทางศีลธรรมหรอกเหรอคะ?",
       "UnitTalk_IND": "…Tapi bukankah Komandan adalah ahli dalam kesenangan, kebebasan, dan kemerosotan?",
       "UnitTalk_VIE": "…Nhưng Đội trưởng chẳng phải là chuyên gia về khoái lạc, phóng túng và sa đọa sao?",
-      "UnitTalk_HIN": "…लेकिन कप्तान तो सुख, भोग और भ्रष्टाचार का विशेषज्ञ है, है ना?",
       "TalkTime": 0.03
     },
     {
@@ -266,8 +259,7 @@
           "JumpAnchorStringId_PRT": "Que jeito estranho de falar!",
           "JumpAnchorStringId_THA": "พูดอะไรแปลก ๆ ออกมาคะ?!",
           "JumpAnchorStringId_IND": "Cara bicaramu aneh sekali?!",
-          "JumpAnchorStringId_VIE": "Lời nói có hơi kỳ lạ đó?!",
-          "JumpAnchorStringId_HIN": "यह कहने का क्या तरीका है?!"
+          "JumpAnchorStringId_VIE": "Lời nói có hơi kỳ lạ đó?!"
         }
       ]
     },
@@ -290,7 +282,6 @@
       "UnitTalk_THA": "ดังนั้น ฉันคิดว่าเรื่องแบบนี้คงจะได้รับความช่วยเหลือจากเขาบ้างค่ะ",
       "UnitTalk_IND": "Jadi, kupikir aku bisa sedikit meminta bantuan untuk hal semacam ini.",
       "UnitTalk_VIE": "Vậy nên, ta nghĩ có lẽ ta có thể nhận được một chút giúp đỡ trong việc này.",
-      "UnitTalk_HIN": "तो, मुझे लगा कि शायद मुझे इस मामले में थोड़ी मदद मिल सकती है।",
       "TalkTime": 0.03
     },
     {
@@ -313,8 +304,7 @@
           "JumpAnchorStringId_PRT": "Claro que vou ajudar, mas…",
           "JumpAnchorStringId_THA": "แน่นอนว่าฉันจะช่วยครับ… แต่ว่า…",
           "JumpAnchorStringId_IND": "Tentu saja aku akan membantu, tapi…",
-          "JumpAnchorStringId_VIE": "Tất nhiên là tôi sẽ giúp… nhưng…",
-          "JumpAnchorStringId_HIN": "मैं निश्चित रूप से मदद करूँगा, लेकिन…"
+          "JumpAnchorStringId_VIE": "Tất nhiên là tôi sẽ giúp… nhưng…"
         }
       ]
     },
@@ -338,8 +328,7 @@
           "JumpAnchorStringId_PRT": "O que você quer fazer exatamente?",
           "JumpAnchorStringId_THA": "คุณอยากทำอะไรกันแน่ครับ?",
           "JumpAnchorStringId_IND": "Apa sebenarnya yang ingin kamu lakukan?",
-          "JumpAnchorStringId_VIE": "Cô muốn làm gì chính xác?",
-          "JumpAnchorStringId_HIN": "आप वास्तव में क्या करना चाहते हैं?"
+          "JumpAnchorStringId_VIE": "Cô muốn làm gì vậy?"
         }
       ]
     },
@@ -364,7 +353,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -386,7 +374,6 @@
       "UnitTalk_THA": "คือว่าค่ะ",
       "UnitTalk_IND": "Begini.",
       "UnitTalk_VIE": "Chuyện là thế này.",
-      "UnitTalk_HIN": "वह बात यह है।",
       "TalkTime": 0.03
     },
     {
@@ -408,7 +395,6 @@
       "UnitTalk_THA": "มีวัฒนธรรมที่เพื่อนวัยเดียวกันมาจิบชาและพูดคุยกัน… ใช่ไหมคะ…",
       "UnitTalk_IND": "Aku dengar ada budaya… di mana orang-orang sebaya minum teh dan mengobrol…",
       "UnitTalk_VIE": "Cái… có một văn hóa là những người cùng tuổi uống trà và trò chuyện… ta nghe nói là vậy…",
-      "UnitTalk_HIN": "मैंने सुना है कि… हम उम्र के लोग चाय पीते हुए गपशप करते हैं…",
       "TalkTime": 0.03
     },
     {
@@ -476,7 +462,6 @@
       "UnitTalk_THA": "บ้านเกิดของคุณอยู่ที่ไหนครับ?",
       "UnitTalk_IND": "Dari mana asal Anda?",
       "UnitTalk_VIE": "Quê hương của quý cô ở đâu ạ?",
-      "UnitTalk_HIN": "आपका गृहनगर कहाँ है?",
       "TalkTime": 0.03
     },
     {
@@ -502,7 +487,6 @@
       "UnitTalk_THA": "ฉันมาจากฟลอราค่ะ ชายหาดสวยงามและอากาศก็ดีเยี่ยมเลยค่ะ แล้วคุณล่ะคะ?",
       "UnitTalk_IND": "Saya dari Flora. Pantainya indah dan cuacanya fantastis. Bagaimana dengan Anda?",
       "UnitTalk_VIE": "Tôi đến từ Flora. Bãi biển ở đó rất đẹp và thời tiết thì tuyệt vời. Còn quý cô thì sao?",
-      "UnitTalk_HIN": "मैं फ्लोरा से हूँ। समुद्र तट सुंदर हैं और मौसम शानदार है। आप कहाँ से हैं?",
       "TalkTime": 0.03
     },
     {
@@ -528,7 +512,6 @@
       "UnitTalk_THA": "โอ้ ฟลอรา! ฉันก็เคยไปชายหาดนั้นมาแล้วค่ะ",
       "UnitTalk_IND": "Oh, Flora! Aku juga pernah ke pantai itu.",
       "UnitTalk_VIE": "Ôi, Flora! Tôi cũng từng đến bãi biển đó rồi.",
-      "UnitTalk_HIN": "ओह, फ्लोरा! मैं भी उस समुद्र तट पर गई हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -553,7 +536,6 @@
       "UnitTalk_THA": "ฉันมาจากเมืองปฏิวัติฟาเรนค่ะ คุณคนใหม่มาจากไหนคะ?",
       "UnitTalk_IND": "Aku datang dari kota revolusi Paren. Anda sendiri, Nona baru?",
       "UnitTalk_VIE": "Tôi đến từ thành phố cách mạng Paren. Còn cô, người mới đến?",
-      "UnitTalk_HIN": "मैं क्रांति शहर फ़ारेन से हूँ। आप कहाँ से हैं?",
       "TalkTime": 0.03
     },
     {
@@ -579,8 +561,8 @@
       "UnitTalk_THA": "เรเวนวอลล์ แนวหน้าสุดของเขตภัยพิบัติทางตะวันตก",
       "UnitTalk_IND": "Raven Wall. Garis depan Zona Bencana Barat.",
       "UnitTalk_VIE": "Bức tường Raven. Tiền tuyến của Khu Vực Thảm Họa Miền Tây.",
-      "UnitTalk_HIN": "रेवेन वॉल। पश्चिमी आपदा क्षेत्र की अंतिम पंक्ति है।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "AGREE"
     },
     {
       "Uid": 137,
@@ -615,7 +597,6 @@
       "UnitTalk_THA": "…คะ?",
       "UnitTalk_IND": " …ya?",
       "UnitTalk_VIE": "…Vâng?",
-      "UnitTalk_HIN": "…जी?",
       "TalkTime": 0.03,
       "AutoHighlight": "LIGHT"
     },
@@ -639,7 +620,6 @@
       "UnitTalk_THA": "เป็นที่ที่เสาหินแหลมคมผุดขึ้นมาทั่วทุกหนแห่ง และพื้นดินก็เป็นสีเลือด",
       "UnitTalk_IND": "Tempat di mana pilar-pilar batu tajam menjulang di mana-mana dan tanahnya merah darah.",
       "UnitTalk_VIE": "Là nơi những cột đá sắc nhọn mọc lên khắp nơi và đất đai đỏ như máu.",
-      "UnitTalk_HIN": "यह वह जगह है जहाँ नुकीले पत्थर के खंभे हर जगह उग आए हैं और ज़मीन ख़ून जैसी लाल है।",
       "TalkTime": 0.03
     },
     {
@@ -662,8 +642,8 @@
       "UnitTalk_THA": "ทรายสีเลือดปลิวไปตามลมตะวันตก พื้นที่เพาะปลูกที่เหลืออยู่ก็หดเล็กลงเรื่อยๆ แต่…",
       "UnitTalk_IND": "Pasir merah darah menyebar terbawa angin barat. Lahan pertanian yang tersisa juga sedikit demi sedikit menyusut…",
       "UnitTalk_VIE": "Cát đỏ bay theo gió tây. Những cánh đồng còn lại cũng dần thu hẹp…",
-      "UnitTalk_HIN": "ख़ून जैसी लाल रेत पश्चिमी हवा के साथ फैलती है। बची हुई कृषि भूमि भी धीरे-धीरे सिकुड़ रही है…",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 32,
@@ -684,7 +664,6 @@
       "UnitTalk_THA": "ชาวนาทางตะวันตกก็ยังคงหว่านเมล็ดพืชอย่างเงียบๆ",
       "UnitTalk_IND": "Para petani di Barat masih menanam benih dengan tenang sampai sekarang.",
       "UnitTalk_VIE": "Nhưng những nông dân Tây Bộ vẫn lặng lẽ gieo hạt.",
-      "UnitTalk_HIN": "लेकिन पश्चिम के किसान अभी भी चुपचाप बीज बो रहे हैं।",
       "TalkTime": 0.03
     },
     {
@@ -700,15 +679,15 @@
       "UnitTalk_JPN": "それが西部の人間だ。\nそうでなければ、西部では生きていけない。",
       "UnitTalk_CHN": "这就是西部人。正因如此才配称为西部人。",
       "UnitTalk_TWN": "這就是西部人。正因如此才配稱為西部人。",
-      "UnitTalk_FRA": "C'est ce qui fait d'une personne un habitant du West.",
+      "UnitTalk_FRA": "C'est un Westerner. Il faut l'être pour être un Westerner.",
       "UnitTalk_DEU": "Denn das ist ein Westler. Nur wer das kann, ist ein Westler.",
       "UnitTalk_ESP": "Porque eso es un occidental. Eso es lo que debe ser un occidental.",
-      "UnitTalk_PRT": "Porque é isso que um membro da organização ocidental faz. É preciso ser assim para ser um membro da organização ocidental.",
-      "UnitTalk_THA": "นั่นคือชาวตะวันตก ต้องทำได้ถึงจะเป็นชาวตะวันตก",
+      "UnitTalk_PRT": "Porque é assim que é um Habitante do Oeste. Só é um Habitante do Oeste quem é capaz disso.",
+      "UnitTalk_THA": "เพราะนั่นคือชาวแดนตะวันตก ถึงจะเป็นชาวแดนตะวันตกได้",
       "UnitTalk_IND": "Karena mereka orang Barat. Mereka harus bisa seperti itu untuk menjadi orang Barat.",
       "UnitTalk_VIE": "Đó là người miền Tây. Phải như vậy mới là người miền Tây.",
-      "UnitTalk_HIN": "क्योंकि वे पश्चिमी लोग हैं। उन्हें ऐसा करने में सक्षम होना चाहिए, तभी वे पश्चिमी लोग हैं।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "DENY"
     },
     {
       "Uid": 34,
@@ -734,7 +713,6 @@
       "UnitTalk_THA": "เอ่อ…",
       "UnitTalk_IND": "Eh…",
       "UnitTalk_VIE": "À…",
-      "UnitTalk_HIN": "ए…",
       "TalkTime": 0.03
     },
     {
@@ -760,7 +738,6 @@
       "UnitTalk_THA": "ฮ่าๆๆ…",
       "UnitTalk_IND": "Ahahaha…",
       "UnitTalk_VIE": "À ha ha…",
-      "UnitTalk_HIN": "हाहाहा…",
       "TalkTime": 0.03
     },
     {
@@ -781,8 +758,7 @@
       "UnitTalk_PRT": "…Será que participar do chá das damas da NOA foi um nível de dificuldade muito alto para a primeira atividade de relaxamento?",
       "UnitTalk_THA": "…การเข้าร่วมงานเลี้ยงน้ำชาของเหล่าคุณหนูโนอาเป็นการกระทำแรกที่ผ่อนคลายความตึงเครียด ซึ่งอาจจะยากเกินไป",
       "UnitTalk_IND": "…Mungkin keikutsertaan para anggota NOA perempuan dalam pesta teh sebagai tindakan pertama untuk meredakan ketegangan memiliki tingkat kesulitan yang terlalu tinggi.",
-      "UnitTalk_VIE": "…Tham gia tiệc trà của các tiểu thư NOA có lẽ là một thử thách quá khó cho hành động đầu tiên để thư giãn chăng.",
-      "UnitTalk_HIN": "…क्या तनाव कम करने के लिए NOA की लड़कियों की चाय पार्टी में पहली बार शामिल होना बहुत मुश्किल नहीं था?",
+      "UnitTalk_VIE": "…Có lẽ việc dự tiệc trà của các tiểu thư NOA là quá sức cho bước đầu thư giãn?",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -806,8 +782,7 @@
           "JumpAnchorStringId_PRT": "Ceres, por favor, espere um pouco…",
           "JumpAnchorStringId_THA": "เซเรส ขอเวลาสักครู่…",
           "JumpAnchorStringId_IND": "Ceres, sebentar saja…",
-          "JumpAnchorStringId_VIE": "Ceres, đợi một chút…",
-          "JumpAnchorStringId_HIN": "सेरेस, बस थोड़ी देर के लिए…"
+          "JumpAnchorStringId_VIE": "Ceres, đợi một chút…"
         }
       ]
     },
@@ -859,7 +834,6 @@
       "UnitTalk_THA": "…เรื่องทรายเป็นปัญหาหรือเปล่า?",
       "UnitTalk_IND": "…Apakah masalahnya ada pada cerita pasir itu?",
       "UnitTalk_VIE": "…Chuyện cát có phải là vấn đề không?",
-      "UnitTalk_HIN": "…क्या रेत की बात समस्या थी?",
       "TalkTime": 0.03
     },
     {
@@ -882,8 +856,7 @@
           "JumpAnchorStringId_PRT": "É isso, de qualquer forma…",
           "JumpAnchorStringId_THA": "อย่างนั้นเหรอ ไม่ว่ายังไงก็ตาม…",
           "JumpAnchorStringId_IND": "Ya, begitu juga…",
-          "JumpAnchorStringId_VIE": "Đúng vậy, dù sao thì…",
-          "JumpAnchorStringId_HIN": "हाँ, ठीक है…"
+          "JumpAnchorStringId_VIE": "Đúng vậy, dù sao thì…"
         }
       ]
     },
@@ -907,8 +880,8 @@
       "UnitTalk_THA": "เข้าใจแล้ว จะระวังไม่พูดเรื่องแบบนั้นอีก",
       "UnitTalk_IND": "Baik. Aku akan berhati-hati agar tidak menceritakan hal seperti itu.",
       "UnitTalk_VIE": "Tôi hiểu rồi. Tôi sẽ chú ý không nói những chuyện như vậy nữa.",
-      "UnitTalk_HIN": "समझ गई। मैं ऐसी बातें न करने का ध्यान रखूँगी।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "AGREE"
     },
     {
       "Uid": 44,
@@ -929,7 +902,6 @@
       "UnitTalk_THA": "…แล้วฉันควรจะพูดเรื่องอะไรดีล่ะ?",
       "UnitTalk_IND": "…Lalu, cerita apa yang harus aku ceritakan?",
       "UnitTalk_VIE": "…Vậy thì tôi nên nói chuyện gì đây?",
-      "UnitTalk_HIN": "…तो मुझे किस बारे में बात करनी चाहिए?",
       "TalkTime": 0.03
     },
     {
@@ -952,8 +924,7 @@
           "JumpAnchorStringId_PRT": "Que tal animais de estimação ou hobbies?",
           "JumpAnchorStringId_THA": "มีสัตว์เลี้ยงหรืองานอดิเรกอะไรบ้างไหม?",
           "JumpAnchorStringId_IND": "Bagaimana dengan hewan peliharaan atau hobi?",
-          "JumpAnchorStringId_VIE": "Thú cưng hay sở thích thì sao?",
-          "JumpAnchorStringId_HIN": "क्या आपके पास कोई पालतू जानवर या शौक हैं?"
+          "JumpAnchorStringId_VIE": "Thú cưng hay sở thích thì sao?"
         }
       ]
     },
@@ -977,7 +948,6 @@
       "UnitTalk_THA": "หืม…",
       "UnitTalk_IND": "Hmm…",
       "UnitTalk_VIE": "Hừm…",
-      "UnitTalk_HIN": "हम्म…",
       "TalkTime": 0.03
     },
     {
@@ -1027,7 +997,6 @@
       "UnitTalk_THA": "มีสัตว์เลี้ยงไหมคะ?",
       "UnitTalk_IND": "Apa kau punya hewan peliharaan?",
       "UnitTalk_VIE": "Cô có nuôi con vật nào không?",
-      "UnitTalk_HIN": "क्या आपके पास कोई पालतू जानवर है?",
       "TalkTime": 0.03
     },
     {
@@ -1054,7 +1023,6 @@
       "UnitTalk_THA": " อ๊ะ! ฉันเลี้ยงสุนัขสีขาวไว้ค่ะ เมื่อนอนบนห膝แล้วอบอุ่นและนุ่มนวล~",
       "UnitTalk_IND": "Ah! Aku punya anjing putih. Kalau tidur di pangkuan, hangat dan lembut sekali~",
       "UnitTalk_VIE": "À! Tôi đang nuôi một chú chó trắng. Khi nó nằm trên đùi, ấm áp và mềm mại lắm~",
-      "UnitTalk_HIN": "ओह! मेरे पास एक सफेद पिल्ला है। जब वह मेरी गोद में सोता है, तो वह बहुत गर्म और नरम होता है~",
       "TalkTime": 0.03
     },
     {
@@ -1077,7 +1045,6 @@
       "UnitTalk_THA": "อย่างนั้นเหรอ เราก็เคยเลี้ยงหมาตัวใหญ่เหมือนกัน",
       "UnitTalk_IND": "Begitu. Kami juga pernah memelihara anjing besar.",
       "UnitTalk_VIE": "Đúng vậy. Chúng tôi cũng từng nuôi một con chó lớn.",
-      "UnitTalk_HIN": "ऐसा है। हमने भी एक बड़ा कुत्ता पाला था।",
       "TalkTime": 0.03
     },
     {
@@ -1099,7 +1066,6 @@
       "UnitTalk_THA": "มันมีขนสีดำสนิท ตัวใหญ่มาก ลิ้นของมันใหญ่เท่าฝ่ามือฉันเลย",
       "UnitTalk_IND": "Meskipun bulunya hitam legam dan badannya besar, lidahnya hanya sebesar telapak tanganku.",
       "UnitTalk_VIE": "Dù chỉ mới ba tuổi nhưng nó đã rất to lớn, bộ lông đen tuyền và cái lưỡi của nó to bằng cả lòng bàn tay tôi.",
-      "UnitTalk_HIN": "वह एक बड़ा कुत्ता था जिसके काले बाल थे, और उसकी जीभ मेरी हथेली जितनी बड़ी थी।",
       "TalkTime": 0.03
     },
     {
@@ -1125,7 +1091,6 @@
       "UnitTalk_THA": "หึหึ คงจะรักมากเลยสินะคะ",
       "UnitTalk_IND": "Fufufu, pasti sangat disayang.",
       "UnitTalk_VIE": "Hừm, chắc là được cưng chiều lắm nhỉ.",
-      "UnitTalk_HIN": "हुह, वह बहुत प्यारा रहा होगा।",
       "TalkTime": 0.03
     },
     {
@@ -1148,11 +1113,10 @@
       "UnitTalk_FRA": "Mais si c'est au passé… Est-ce qu'il est mort de vieillesse… ?",
       "UnitTalk_DEU": "Aber wenn es Vergangenheitsform ist… Ist er vielleicht alt geworden…?",
       "UnitTalk_ESP": "Pero si es pretérito… ¿Quizás por la edad…?",
-      "UnitTalk_PRT": "Mas se estiver no passado…\nSerá que está envelhecendo…?",
+      "UnitTalk_PRT": "Mas se for um antigo… talvez eu tenha me enganado…?",
       "UnitTalk_THA": "แต่ถ้าเป็นอดีต… หรือว่าแก่แล้ว…?",
       "UnitTalk_IND": "Tapi kalau bentuknya lampau… Apa karena sudah tua…?",
       "UnitTalk_VIE": "Nhưng nếu là thì quá khứ… có lẽ là do tuổi già…?",
-      "UnitTalk_HIN": "लेकिन अगर यह भूतकाल में है… तो क्या वह बूढ़ा हो गया…?",
       "TalkTime": 0.03
     },
     {
@@ -1176,7 +1140,6 @@
       "UnitTalk_THA": "มันตายตอนอายุสามขวบ",
       "UnitTalk_IND": "Mati di usia tiga tahun.",
       "UnitTalk_VIE": "Nó chết khi mới ba tuổi.",
-      "UnitTalk_HIN": "वह तीन साल की उम्र में मर गया।",
       "TalkTime": 0.03
     },
     {
@@ -1204,7 +1167,6 @@
       "UnitTalk_THA": "…สามขวบเหรอคะ?",
       "UnitTalk_IND": "…Di usia tiga tahun?",
       "UnitTalk_VIE": "…Năm ba tuổi sao?",
-      "UnitTalk_HIN": "…तीन साल की उम्र में?",
       "TalkTime": 0.03
     },
     {
@@ -1230,7 +1192,6 @@
       "UnitTalk_THA": "เอ่อ เกิดอะไรขึ้นเหรอคะ…?",
       "UnitTalk_IND": "Eh, bagaimana bisa…?",
       "UnitTalk_VIE": "Ơ, tại sao lại…?",
-      "UnitTalk_HIN": "अह, कैसे…?",
       "TalkTime": 0.03
     },
     {
@@ -1253,7 +1214,6 @@
       "UnitTalk_THA": "วอยด์บอร์นสายพันธุ์ใหม่บุกเข้ามาในค่าย",
       "UnitTalk_IND": "Voidborn jenis baru menyerbu barak.",
       "UnitTalk_VIE": "Những thực thể Hư Không mới đã xâm nhập vào doanh trại.",
-      "UnitTalk_HIN": "नए शून्य प्राणी बैरक में घुस गए।",
       "TalkTime": 0.03
     },
     {
@@ -1275,7 +1235,6 @@
       "UnitTalk_THA": "พวกมันเป็นวอยด์บอร์นที่เชี่ยวชาญการลอบเร้น แถมยังเป็นตอนกลางคืนอีกด้วย เลยไม่มีใครตอบโต้ได้เลย",
       "UnitTalk_IND": "Mereka ahli dalam penyusupan, dan karena saat itu tengah malam, tidak ada yang bisa bereaksi.",
       "UnitTalk_VIE": "Chúng là những thực thể Hư Không chuyên đột nhập, lại là nửa đêm nên không ai kịp phản ứng.",
-      "UnitTalk_HIN": "वे घुसपैठ में माहिर शून्य प्राणी थे, और आधी रात होने के कारण कोई भी प्रतिक्रिया नहीं दे पाया।",
       "TalkTime": 0.03
     },
     {
@@ -1298,8 +1257,8 @@
       "UnitTalk_THA": "เจ้าตัวนั้นได้กลิ่นแล้ววิ่งออกไป… แล้วก็ตายแบบนั้นแหละ",
       "UnitTalk_IND": "Dia mencium baunya sendirian dan berlari keluar… lalu mati begitu saja.",
       "UnitTalk_VIE": "Nó một mình ngửi thấy mùi và lao ra… rồi chết như vậy.",
-      "UnitTalk_HIN": "वह अकेला गंध सूंघकर बाहर भागा… और ऐसे मर गया।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 62,
@@ -1325,7 +1284,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -1351,7 +1309,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -1374,8 +1331,7 @@
           "JumpAnchorStringId_PRT": "…",
           "JumpAnchorStringId_THA": "…",
           "JumpAnchorStringId_IND": "…",
-          "JumpAnchorStringId_VIE": "…",
-          "JumpAnchorStringId_HIN": "…"
+          "JumpAnchorStringId_VIE": "…"
         }
       ]
     },
@@ -1400,7 +1356,6 @@
       "UnitTalk_THA": "แม้ในวินาทีที่กำลังจะตาย เธอก็ยังตะโกนอย่างกล้าหาญเพื่อปลุกพวกเรา",
       "UnitTalk_IND": "Bahkan di saat-saat terakhirnya, dia berseru dengan gagah berani dan membangunkan kami.",
       "UnitTalk_VIE": "Ngay cả khi hấp hối, nó vẫn dũng cảm sủa để đánh thức chúng tôi.",
-      "UnitTalk_HIN": "मरते हुए भी, उसने बहादुरी से ललकारकर हमें जगाया।",
       "TalkTime": 0.03
     },
     {
@@ -1420,10 +1375,9 @@
       "UnitTalk_DEU": "Es war ein Ende, das der westlichen Blutlinie würdig war.",
       "UnitTalk_ESP": "Fue un final digno de un linaje del Oeste, como se merecía.",
       "UnitTalk_PRT": "Foi um fim digno de um linhagem do Oeste.",
-      "UnitTalk_THA": "เป็นการจากไปที่สมควรได้รับ",
-      "UnitTalk_IND": "Itu akhir yang layak bagi orang Barat.",
-      "UnitTalk_VIE": "Đó là cái chết xứng đáng với dòng máu phương Tây.",
-      "UnitTalk_HIN": "यह पश्चिमी वंश के योग्य अंत था।",
+      "UnitTalk_THA": "สมกับสายเลือดตะวันตกจริงๆ",
+      "UnitTalk_IND": "Akhir yang pantas bagi keturunan Barat.",
+      "UnitTalk_VIE": "Đó là kết cục của dòng máu phương Tây.",
       "TalkTime": 0.03
     },
     {
@@ -1474,7 +1428,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -1496,7 +1449,6 @@
       "UnitTalk_THA": "ฉัน… ฉันก็รู้สึกว่ามีบางอย่างผิดปกติทันทีที่พูดออกไปค่ะ",
       "UnitTalk_IND": "Aku, aku merasa ada yang salah begitu aku mulai bicara.",
       "UnitTalk_VIE": "Không, tôi, tôi cũng cảm thấy có gì đó không ổn ngay khi vừa mở lời.",
-      "UnitTalk_HIN": "न, न, मैंने जैसे ही बोलना शुरू किया, मुझे लगा कि कुछ गलत हो गया है।",
       "TalkTime": 0.03
     },
     {
@@ -1519,8 +1471,7 @@
           "JumpAnchorStringId_PRT": "Certo?",
           "JumpAnchorStringId_THA": "ใช่ไหมคะ?",
           "JumpAnchorStringId_IND": "Kan?",
-          "JumpAnchorStringId_VIE": "Đúng không?",
-          "JumpAnchorStringId_HIN": "है ना?"
+          "JumpAnchorStringId_VIE": "Đúng không?"
         }
       ]
     },
@@ -1546,7 +1497,6 @@
       "UnitTalk_THA": "แต่ทุกคนไม่ตอบอะไรเลย…",
       "UnitTalk_IND": "Tapi tidak ada yang menjawab...",
       "UnitTalk_VIE": "Nhưng vì không ai trả lời cả...",
-      "UnitTalk_HIN": "लेकिन सबने कोई जवाब नहीं दिया, इसलिए...",
       "TalkTime": 0.03
     },
     {
@@ -1569,7 +1519,6 @@
       "UnitTalk_THA": "ถ้าฉันเงียบไปด้วย คงจะยิ่งอึดอัดกว่าเดิม…",
       "UnitTalk_IND": "Jika aku ikut diam, sepertinya akan semakin canggung…",
       "UnitTalk_VIE": "Nếu tôi cũng im lặng thì có vẻ sẽ càng khó xử hơn nên…",
-      "UnitTalk_HIN": "अगर मैं भी चुप हो जाती तो और अजीब लगता, इसलिए...",
       "TalkTime": 0.03
     },
     {
@@ -1624,7 +1573,6 @@
       "UnitTalk_THA": "อ่า… คือว่า…",
       "UnitTalk_IND": "Eum… Itu…",
       "UnitTalk_VIE": " Ờ… cái đó…",
-      "UnitTalk_HIN": "अ... वो...",
       "TalkTime": 0.03
     },
     {
@@ -1645,11 +1593,10 @@
       "UnitTalk_FRA": "Vous vous appelez Cérès, n'est-ce pas ?",
       "UnitTalk_DEU": "Oh, Sie haben also Ceres gesagt?",
       "UnitTalk_ESP": "¿Señorita Ceres, dijo?",
-      "UnitTalk_PRT": "Você disse Seres, certo?",
+      "UnitTalk_PRT": "Você disse que era a Senhora Seres?",
       "UnitTalk_THA": "ท่านเซเรสใช่ไหมคะ?",
       "UnitTalk_IND": "Anda bilang nama Anda Ceres, kan?",
       "UnitTalk_VIE": "Cô nói là Ceres đúng không?",
-      "UnitTalk_HIN": "आपने सेरेस-जी कहा था, है ना?",
       "TalkTime": 0.03
     },
     {
@@ -1673,7 +1620,6 @@
       "UnitTalk_THA": "อืม",
       "UnitTalk_IND": "Eum.",
       "UnitTalk_VIE": "Ừm.",
-      "UnitTalk_HIN": "हम्म।",
       "TalkTime": 0.03
     },
     {
@@ -1699,7 +1645,6 @@
       "UnitTalk_THA": "คุณมีงานอดิเรกอะไรบ้างไหมคะ?",
       "UnitTalk_IND": "Apakah Anda punya hobi?",
       "UnitTalk_VIE": "Cô có sở thích nào không?",
-      "UnitTalk_HIN": "क्या आपका कोई शौक है?",
       "TalkTime": 0.03
     },
     {
@@ -1719,12 +1664,11 @@
       "UnitTalk_TWN": " 我和這位小姐最近開始學起了插花。 ",
       "UnitTalk_FRA": "Moi et cette demoiselle avons récemment commencé à faire de la fleurierie.",
       "UnitTalk_DEU": "Ich und diese junge Dame hier haben vor kurzem erst angefangen, Blumen zu schneiden.",
-      "UnitTalk_ESP": "Y-yo, esta señorita de aquí, hemos empezado a hacer arreglos florales recientemente.",
+      "UnitTalk_ESP": "Yo, esta señorita y yo empezamos a hacer arreglos florales recientemente.",
       "UnitTalk_PRT": "Eu, eu e esta jovem aqui começamos a fazer arranjos florais recentemente.",
       "UnitTalk_THA": "ฉันกับคุณหนูคนนี้เพิ่งจะเริ่มจัดดอกไม้เมื่อไม่นานมานี้เองค่ะ",
       "UnitTalk_IND": "Aku dan nona ini baru saja mulai merangkai bunga.",
-      "UnitTalk_VIE": "Tôi, tôi và cô gái đây gần đây đã bắt đầu cắm hoa.",
-      "UnitTalk_HIN": "म, मैंने और इस युवती ने हाल ही में फूल सजाना शुरू किया है।",
+      "UnitTalk_VIE": "Tôi, tiểu thư này và tôi gần đây đã bắt đầu học cắm hoa.",
       "TalkTime": 0.03
     },
     {
@@ -1748,7 +1692,6 @@
       "UnitTalk_THA": "ไม่ค่ะ งานอดิเรกอะไรนั่นไม่มี...",
       "UnitTalk_IND": "Tidak, aku tidak punya hobi…",
       "UnitTalk_VIE": "Không, tôi không có sở thích nào cả…",
-      "UnitTalk_HIN": "नहीं, मेरा कोई शौक नहीं...",
       "TalkTime": 0.03
     },
     {
@@ -1770,7 +1713,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -1790,14 +1732,13 @@
       "UnitTalk_JPN": "オホホ、やはりそうですよね？\n西部の軍人様となれば、お忙しいでしょうし…",
       "UnitTalk_CHN": " 啊哈哈，果然呢！毕竟西部军人总是公务繁忙～",
       "UnitTalk_TWN": " 啊哈哈，果然呢！畢竟西部軍人總是公務繁忙～",
-      "UnitTalk_FRA": "Ahaha, bien sûr ! Comme prévu, étant militaire de l'Ouest, vous êtes très occupée, n'est-ce pas ? ",
+      "UnitTalk_FRA": "Ahaha, bien sûr ! Comme prévu, étant militaire de l'Ouest, vous êtes très occupé, n'est-ce pas ?",
       "UnitTalk_DEU": "Ahahaha, natürlich, nicht wahr? Als Soldatin des Westens sind Sie ja sehr beschäftigt~",
       "UnitTalk_ESP": "¡Jaja, cierto! Como militar del Oeste, debe estar muy ocupada~",
-      "UnitTalk_PRT": "Ahaha, claro! Como você é uma militar do Oeste, deve estar muito ocupada~",
+      "UnitTalk_PRT": "Ahaha, como esperado, né? Como você é um soldado do Oeste, deve estar muito ocupado~",
       "UnitTalk_THA": "อฮ่าฮ่าฮ่า ก็ต้องเป็นแบบนั้นอยู่แล้วสิคะ! เป็นทหารแห่งตะวันตกนี่นา คงจะยุ่งมากเลยใช่ไหมคะ~",
-      "UnitTalk_IND": "Ahahaha, tentu saja begitu, kan? Karena Anda prajurit Barat~",
+      "UnitTalk_IND": "Ahahaha, tentu saja begitu, kan? Karena Anda prajurit Barat yang terkenal~",
       "UnitTalk_VIE": " À ha ha, quả nhiên là vậy nhỉ? Vì cô là quân nhân của Miền Tây nên chắc bận rộn lắm~",
-      "UnitTalk_HIN": "आहाहा, बिल्कुल, है ना? पश्चिमी सेना के सैनिक होने के नाते, आप बहुत व्यस्त होंगे~",
       "TalkTime": 0.03
     },
     {
@@ -1820,7 +1761,6 @@
       "UnitTalk_THA": "…ถึงจะบอกว่าเป็นงานอดิเรกก็คงไม่ใช่",
       "UnitTalk_IND": "…Mungkin tidak bisa disebut hobi.",
       "UnitTalk_VIE": "…Tuy không thể gọi là sở thích.",
-      "UnitTalk_HIN": "क, क्या इसे शौक कहा जा सकता है या नहीं...",
       "TalkTime": 0.03
     },
     {
@@ -1843,7 +1783,6 @@
       "UnitTalk_THA": "การกินของหวาน... ชะ ชะ ชอบ... อย่างนั้นเหรอคะ...",
       "UnitTalk_IND": "Makan hidangan penutup… a-a-aku suka… begitu?",
       "UnitTalk_VIE": "Ăn đồ ngọt… t, t, tôi thích… phải nói vậy không…",
-      "UnitTalk_HIN": "मिठाई खाना… प, प, पसंद है… ऐसा कहना चाहिए…",
       "TalkTime": 0.03
     },
     {
@@ -1865,11 +1804,10 @@
       "UnitTalk_FRA": "Oh, vous aimez les douceurs ! Ne pensez-vous pas que c'est un excellent passe-temps ?",
       "UnitTalk_DEU": "Oh, Sie genießen also Süßigkeiten! Könnte man das nicht auch als ein wunderbares Hobby bezeichnen?",
       "UnitTalk_ESP": "¡Vaya, así que disfruta de los dulces! ¿Eso también es un hobby bastante admirable, no cree?",
-      "UnitTalk_PRT": "Oh, você está desfrutando do doce! Isso não pode ser considerado um hobby excelente?",
+      "UnitTalk_PRT": "Oh, minha senhora! Não pode dizer que essa é uma arte deliciosa e requintada?",
       "UnitTalk_THA": "โอ้โห คุณชอบทานของว่างนี่นา! นั่นก็นับเป็นงานอดิเรกที่ยอดเยี่ยมได้เหมือนกันนะคะ?",
       "UnitTalk_IND": "Oh, Anda menikmati kudapan! Bukankah itu juga hobi yang sangat bagus?",
       "UnitTalk_VIE": " Ôi, cô thích thưởng thức đồ ngọt sao! Đó cũng là một sở thích tuyệt vời mà, phải không?",
-      "UnitTalk_HIN": "अरे, आप मिठाई का आनंद लेते हैं! क्या इसे भी एक शानदार शौक नहीं कहा जा सकता?",
       "TalkTime": 0.03
     },
     {
@@ -1893,7 +1831,6 @@
       "UnitTalk_THA": "คะ... คะ อย่างนั้นเหรอคะ...?",
       "UnitTalk_IND": "B-begitukah…?",
       "UnitTalk_VIE": "C, có thật không…?",
-      "UnitTalk_HIN": "व, क्या ऐसा है...?",
       "TalkTime": 0.03
     },
     {
@@ -1916,7 +1853,6 @@
       "UnitTalk_THA": "แล้วก็... กำลังอ่าน... หนังสืออยู่เล่มหนึ่งค่ะ",
       "UnitTalk_IND": "Dan… aku sedang… membaca sebuah buku.",
       "UnitTalk_VIE": "Và… tôi đang đọc… một cuốn sách.",
-      "UnitTalk_HIN": "और... मैं एक किताब... पढ़ रही हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -1935,10 +1871,9 @@
       "UnitTalk_DEU": "Es ist ein Buch namens 'Silberschwert-Heilige Ritter'…",
       "UnitTalk_ESP": "Es un libro llamado Los Caballeros Santos de la Espada Plateada…",
       "UnitTalk_PRT": "É um livro chamado Cavaleiros Sagrados da Espada de Prata…",
-      "UnitTalk_THA": "เป็นหนังสือชื่อว่า... อัศวินศักดิ์สิทธิ์ดาบเงิน...",
+      "UnitTalk_THA": "เป็นหนังสือเรื่องเซนต์ไนทส์แห่งดาบเงิน…",
       "UnitTalk_IND": "Buku berjudul 'Silver Sword Saint Knights'…",
       "UnitTalk_VIE": "Đó là cuốn sách tên là Hiệp Sĩ Thánh Kiếm Bạc…",
-      "UnitTalk_HIN": "यह 'सिल्वर स्वॉर्ड के सेंट नाइट्स' नाम की किताब है...",
       "TalkTime": 0.03
     },
     {
@@ -1973,7 +1908,6 @@
       "UnitTalk_THA": "…คะ?",
       "UnitTalk_IND": "…Apa?",
       "UnitTalk_VIE": "…Vâng?",
-      "UnitTalk_HIN": "…जी?",
       "TalkTime": 0.03
     },
     {
@@ -1999,7 +1933,6 @@
       "UnitTalk_THA": "หนังสือเล่มนั้นเหรอคะ?",
       "UnitTalk_IND": "Buku itu?",
       "UnitTalk_VIE": "Cuốn sách đó sao?",
-      "UnitTalk_HIN": "वह किताब?",
       "TalkTime": 0.03
     },
     {
@@ -2022,7 +1955,6 @@
       "UnitTalk_THA": "...",
       "UnitTalk_IND": "...",
       "UnitTalk_VIE": "...",
-      "UnitTalk_HIN": "...",
       "TalkTime": 0.03
     },
     {
@@ -2046,7 +1978,6 @@
       "UnitTalk_THA": "แย่แล้ว… มันแปลกไปเหรอคะ?",
       "UnitTalk_IND": "Ya, memang aneh, ya?",
       "UnitTalk_VIE": "Chà, có lẽ là lạ thật?",
-      "UnitTalk_HIN": "क्या, क्या यह अभी भी अजीब है?",
       "TalkTime": 0.03
     },
     {
@@ -2085,7 +2016,6 @@
       "UnitTalk_THA": "ไม่ ไม่ ไม่ ไม่! แค่ตกใจนิดหน่อยเองค่ะ!",
       "UnitTalk_IND": "Oh, tidak, tidak, tidak! Aku hanya terkejut, kok!",
       "UnitTalk_VIE": "Không, không không không không! Chỉ là tôi hơi bất ngờ thôi, vâng!",
-      "UnitTalk_HIN": "नहीं, नहीं, नहीं! मैं तो बस मज़ाक कर रही थी, है ना!",
       "TalkTime": 0.03
     },
     {
@@ -2111,7 +2041,6 @@
       "UnitTalk_THA": "ในที่สุดพวกเราชาวตะวันตกก็เข้าใจถึงความโรแมนติกของอัศวินแล้วสินะคะ!",
       "UnitTalk_IND": "Ternyata, romansa ksatria juga populer di kalangan orang Barat, ya!",
       "UnitTalk_VIE": "Chà, xem ra ngay cả những người ở Miền Tây cũng thích những tác phẩm lãng mạn về hiệp sĩ nhỉ!",
-      "UnitTalk_HIN": "पश्चिमी लोगों को भी शूरवीर रोमांस की उत्कृष्ट कृतियाँ समझ में आती हैं!",
       "TalkTime": 0.03
     },
     {
@@ -2136,7 +2065,6 @@
       "UnitTalk_THA": "คนโปรดของคุณเซเรสคือใครคะ?!",
       "UnitTalk_IND": "Siapa favorit Nyonya Ceres?!",
       "UnitTalk_VIE": "Thần tượng của Ceres là ai vậy?!",
-      "UnitTalk_HIN": "सेरेस-जी का पसंदीदा कौन है?!",
       "TalkTime": 0.03
     },
     {
@@ -2161,7 +2089,6 @@
       "UnitTalk_THA": "ก็ต้องเป็นหัวหน้าอัศวินกลางผมทองผู้ดื้อรั้นที่กำลังมาแรงอยู่แล้วสิคะ?!",
       "UnitTalk_IND": "Pasti itu Komandan Ksatria Pusat berambut pirang yang pemberontak, kan?!",
       "UnitTalk_VIE": "Chắc chắn là đội trưởng hiệp sĩ trung tâm tóc vàng nổi loạn đang hot rồi?!",
-      "UnitTalk_HIN": "निश्चित रूप से... सुनहरे बालों वाला विद्रोही केंद्रीय नाइट कमांडर?!",
       "TalkTime": 0.03
     },
     {
@@ -2184,7 +2111,6 @@
       "UnitTalk_THA": "ไม่สิ... ฉันเพิ่งจะเริ่มอ่านเล่มแรกเองนะ...",
       "UnitTalk_IND": "Tidak, aku baru saja mulai membaca jilid pertama…",
       "UnitTalk_VIE": "Không, tôi mới chỉ bắt đầu đọc tập đầu tiên thôi…",
-      "UnitTalk_HIN": "नहीं, मैंने अभी-अभी पहली किताब पढ़ना शुरू ही किया है...",
       "TalkTime": 0.03
     },
     {
@@ -2211,7 +2137,6 @@
       "UnitTalk_THA": "โอ้ ไม่จริงหรอกค่ะ! แค่ดูก็รู้แล้วว่าคุณเซเรสต้องชอบดยุกหญิงแห่งภาคเหนือไม่ใช่เหรอคะ?",
       "UnitTalk_IND": "Astaga, mana mungkin! Ceres sepertinya akan mendukung Sang Adipati Agung dari Utara, kan?",
       "UnitTalk_VIE": "Ôi, làm gì có chuyện đó! Nhìn Ceres là biết ngay cô ấy sẽ ủng hộ Nữ Đại Công Tước phương Bắc mà, phải không?",
-      "UnitTalk_HIN": "ओह, ऐसा है! सेरेस-जी तो उत्तरी डचेस को पसंद करती होंगी, है ना?",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -2237,7 +2162,6 @@
       "UnitTalk_THA": "เพราะคนเรามักจะถูกดึงดูดเข้าหากันกับคนที่คล้ายกันยังไงล่ะคะ!",
       "UnitTalk_IND": "Karena orang cenderung tertarik pada orang yang mirip dengannya!",
       "UnitTalk_VIE": "Vì người ta thường bị thu hút bởi những người giống mình mà!",
-      "UnitTalk_HIN": "क्योंकि लोग एक-दूसरे से मिलते-जुलते लोगों की ओर आकर्षित होते हैं!",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -2264,7 +2188,6 @@
       "UnitTalk_THA": "พูดอะไรน่ะ! คนเรามักจะถูกดึงดูดเข้าหาขั้วตรงข้ามต่างหากล่ะ! ยุคสมัยนี้ต้องเป็นพวกดื้อรั้นเท่านั้น!",
       "UnitTalk_IND": "Omong kosong! Orang cenderung tertarik pada kutub yang berlawanan! Era ini menunjuk pada pemberontak!",
       "UnitTalk_VIE": "Nói gì vậy! Người ta thường bị thu hút bởi những người đối lập mà! Thời đại đang hướng về những kẻ nổi loạn!",
-      "UnitTalk_HIN": "क्या बकवास है! लोग विपरीत ध्रुवों की ओर आकर्षित होते हैं! समय विद्रोहियों की ओर इशारा कर रहा है!",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -2294,7 +2217,6 @@
       "UnitTalk_THA": "เอาล่ะ บอกมาเลยค่ะ!",
       "UnitTalk_IND": "Ayo, katakan!",
       "UnitTalk_VIE": "Vậy, hãy nói đi!",
-      "UnitTalk_HIN": "तो, कृपया हमें बताएं!",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -2324,8 +2246,7 @@
       "UnitTalk_PRT": "Sua favorita!",
       "UnitTalk_THA": "คนโปรดของคุณน่ะ!",
       "UnitTalk_IND": "Cinta Anda!",
-      "UnitTalk_VIE": "Bạn yêu thích của bạn!",
-      "UnitTalk_HIN": "आपका पसंदीदा कौन है!",
+      "UnitTalk_VIE": "Bạn yêu nhất của bạn!",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -2349,8 +2270,8 @@
       "UnitTalk_THA": "อะไรนะ",
       "UnitTalk_IND": "Apa.",
       "UnitTalk_VIE": "Gì cơ.",
-      "UnitTalk_HIN": "क्या!",
       "TalkTime": 0.03,
+      "EmotionSound": "DOUBT",
       "AutoHighlight": "OFF"
     },
     {
@@ -2372,7 +2293,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -2395,7 +2315,6 @@
       "UnitTalk_THA": "ถ้าถามว่าคนโปรดคือใคร... ฉันก็ไม่แน่ใจเหมือนกันนะ...",
       "UnitTalk_IND": "Si, siapa favoritku… Aku tidak tahu pasti, tapi…",
       "UnitTalk_VIE": "Thần tượng của tôi là ai ư… Tôi không rõ lắm nhưng…",
-      "UnitTalk_HIN": "मेरा पसंदीदा कौन है... मुझे ठीक से नहीं पता, लेकिन...",
       "TalkTime": 0.03
     },
     {
@@ -2416,7 +2335,6 @@
       "UnitTalk_THA": "ไม่รู้ทำไม แต่เซเรสดูเหมือนจะแอบมองมาทางนี้",
       "UnitTalk_IND": "Entah mengapa, Ceres sepertinya melirik ke arah sini.",
       "UnitTalk_VIE": "Không hiểu sao Ceres lại liếc nhìn về phía này.",
-      "UnitTalk_HIN": "किसी तरह, सेरेस ने चुपके से इस ओर देखा।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -2437,9 +2355,8 @@
       "UnitTalk_ESP": "Aun así, a la gente… ¿La corromperá?",
       "UnitTalk_PRT": "Ainda assim, as pessoas… podem ser corrompidas, não é?",
       "UnitTalk_THA": "ก็คนเรานี่... ชอบทำให้เสื่อมเสียจริงๆ เลยนะ...",
-      "UnitTalk_IND": "Lagi-lagi, orang… Akan merusak, ya.",
+      "UnitTalk_IND": "Lagi-lagi, orang… Mungkin, yang merusak, ya.",
       "UnitTalk_VIE": "Dù sao thì… con người… cũng dễ bị tha hóa mà.",
-      "UnitTalk_HIN": "फिर भी, लोगों को... भ, भ्रष्ट करना है, है ना?",
       "TalkTime": 0.03
     },
     {
@@ -2464,7 +2381,6 @@
       "UnitTalk_THA": "เอะ",
       "UnitTalk_IND": " Eh.",
       "UnitTalk_VIE": " Ờ.",
-      "UnitTalk_HIN": "\" एह।\"",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -2490,7 +2406,6 @@
       "UnitTalk_THA": "โอ้",
       "UnitTalk_IND": " Oh.",
       "UnitTalk_VIE": " Ôi.",
-      "UnitTalk_HIN": " ओह।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -2510,12 +2425,11 @@
       "UnitTalk_TWN": "不、不是，當我沒說…",
       "UnitTalk_FRA": "Ah, non. Oublie…",
       "UnitTalk_DEU": "N-nein. Vergiss es…",
-      "UnitTalk_ESP": "N-no. Olvídalo…",
+      "UnitTalk_ESP": "N-no. Olvídate…",
       "UnitTalk_PRT": "Ah, não. Esqueça…",
       "UnitTalk_THA": "อ๊ะ ไม่ใช่ ลืมไปเลย...",
       "UnitTalk_IND": "Ah, bukan. Lupakan…",
       "UnitTalk_VIE": "À, không. Quên đi…",
-      "UnitTalk_HIN": "न, नहीं। भूल जाओ...",
       "TalkTime": 0.03
     },
     {
@@ -2544,14 +2458,13 @@
       "UnitTalk_JPN": " ここで「黒髪の魔塔主」カプ推しの登場！？",
       "UnitTalk_CHN": "黑发魔塔主CP派现身？！",
       "UnitTalk_TWN": "黑髮魔塔主CP派現身？！",
-      "UnitTalk_FRA": "L'apparition d'une personne qui tire le couple de la Tour Noire aux cheveux noirs ici ?!",
-      "UnitTalk_DEU": "Hier taucht die Person auf, die das Schwarzhaar-Magierturm-Paar verbindet?!",
+      "UnitTalk_FRA": "Apparaît ici une personne qui tient le couple du chef de tour aux cheveux noirs ? !",
+      "UnitTalk_DEU": "Wer ist hier der Schwarzhaar-Turmherren-Kupplungsmeister?!",
       "UnitTalk_ESP": "¡¿Alguien que empuja la pareja de la Torre Oscura de Cabello Negro aparece aquí?!",
-      "UnitTalk_PRT": "A aparição de quem está empurrando o casal da Torre Negra de Cabelos Pretos?!",
-      "UnitTalk_THA": "การปรากฏตัวของคนที่เชียร์คู่รักเวทมนตร์หอคอยผมดำที่นี่งั้นเหรอ?!",
-      "UnitTalk_IND": "Di sini, munculnya seseorang yang memasukkan pasangan menara hitam?!",
+      "UnitTalk_PRT": "E aqui surge alguém que está ativando a Torre Negra?!",
+      "UnitTalk_THA": "มีคนที่มีผมดำกำลังดึงหอคอยมารวมกันปรากฏตัว?!",
+      "UnitTalk_IND": "Munculnya seseorang yang menarik koneksi pasangan pemilik menara rambut hitam?!",
       "UnitTalk_VIE": "Lại có người hâm mộ cặp đôi Chủ Tháp Tóc Đen sao?!",
-      "UnitTalk_HIN": "यहाँ काले बालों वाले टावर लॉर्ड कपल का आगमन?!",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -2594,7 +2507,6 @@
       "UnitTalk_THA": "บทสนทนาที่จู่ ๆ ก็คึกคักขึ้นมายังไม่จบลงจนกระทั่งตะวันตกดิน",
       "UnitTalk_IND": "Percakapan yang tiba-tiba menjadi hidup itu tidak berakhir sampai matahari terbenam.",
       "UnitTalk_VIE": "Cuộc trò chuyện đột nhiên trở nên sôi nổi và không kết thúc cho đến khi mặt trời lặn.",
-      "UnitTalk_HIN": "अचानक जोश में आई बातचीत तब तक खत्म नहीं हुई जब तक सूरज ढल नहीं गया।",
       "TalkTime": 0.03
     },
     {
@@ -2649,8 +2561,7 @@
           "JumpAnchorStringId_PRT": "E então, Seres?",
           "JumpAnchorStringId_THA": "เป็นไงบ้าง เซเรส?",
           "JumpAnchorStringId_IND": "Bagaimana, Seres?",
-          "JumpAnchorStringId_VIE": "Thế nào, Seres?",
-          "JumpAnchorStringId_HIN": "कैसा रहा, सेरेस?"
+          "JumpAnchorStringId_VIE": "Thế nào, Seres?"
         }
       ]
     },
@@ -2673,7 +2584,6 @@
       "UnitTalk_THA": "…ฉันจะไม่พูดอีกแล้วว่าเคยอ่านเซนต์ไนท์แห่งดาบเงินต่อหน้าคนอื่น…",
       "UnitTalk_IND": "…Aku tidak akan pernah lagi mengatakan bahwa aku membaca Silver Saint Knights di depan orang lain…",
       "UnitTalk_VIE": "…Ta sẽ không bao giờ nói với người khác rằng ta đã đọc 'Hiệp Sĩ Thánh Kiếm Bạc' nữa…",
-      "UnitTalk_HIN": "...मैं फिर कभी किसी के सामने सिल्वर स्वॉर्ड के सेंट नाइट्स पढ़ने की बात नहीं कहूँगी...",
       "TalkTime": 0.03
     },
     {
@@ -2696,7 +2606,6 @@
       "UnitTalk_THA": "ตอนที่ถูกศัตรูล้อม ยังมีเรื่องที่ทำได้บ้างอย่างน้อยที่สุด",
       "UnitTalk_IND": "Saat dikepung musuh, setidaknya ada hal yang bisa kulakukan.",
       "UnitTalk_VIE": "Khi bị kẻ thù bao vây, ít nhất ta cũng có thể làm được gì đó.",
-      "UnitTalk_HIN": "जब दुश्मनों से घिरी थी, तब कम से कम कुछ तो कर सकती थी।",
       "TalkTime": 0.03
     },
     {
@@ -2719,8 +2628,8 @@
       "UnitTalk_THA": "แต่ในสนามรบใหม่นี้ ฉันกลับไร้พลังอย่างที่สุด…",
       "UnitTalk_IND": "Tapi di medan perang baru, aku benar-benar tidak berdaya…",
       "UnitTalk_VIE": "Nhưng ở chiến trường mới, ta lại bất lực đến không ngờ…",
-      "UnitTalk_HIN": "लेकिन इस नए युद्धक्षेत्र में, मैं पूरी तरह से शक्तिहीन हूँ…",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 124,
@@ -2742,8 +2651,7 @@
           "JumpAnchorStringId_PRT": "Mas foi uma nova experiência, não foi?",
           "JumpAnchorStringId_THA": "แต่ก็เป็นประสบการณ์ใหม่ใช่ไหมล่ะ?",
           "JumpAnchorStringId_IND": "Tapi, itu pengalaman baru, kan?",
-          "JumpAnchorStringId_VIE": "Nhưng, đó cũng là một trải nghiệm mới mẻ, đúng không?",
-          "JumpAnchorStringId_HIN": "लेकिन, यह एक नया अनुभव था, है ना?"
+          "JumpAnchorStringId_VIE": "Nhưng, đó cũng là một trải nghiệm mới mẻ, đúng không?"
         }
       ]
     },
@@ -2767,8 +2675,7 @@
           "JumpAnchorStringId_PRT": "Foi divertido?",
           "JumpAnchorStringId_THA": "สนุกไหม?",
           "JumpAnchorStringId_IND": "Menyenangkan?",
-          "JumpAnchorStringId_VIE": "Có vui không?",
-          "JumpAnchorStringId_HIN": "मज़ा आया?"
+          "JumpAnchorStringId_VIE": "Có vui không?"
         }
       ]
     },
@@ -2793,7 +2700,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -2815,8 +2721,8 @@
       "UnitTalk_THA": "อืม สนุกดีค่ะ",
       "UnitTalk_IND": "Ya. Menyenangkan.",
       "UnitTalk_VIE": "Ừ. Vui lắm.",
-      "UnitTalk_HIN": "हाँ। मज़ा आया।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "AGREE"
     },
     {
       "Uid": 128,
@@ -2856,7 +2762,6 @@
       "UnitTalk_THA": "เซเรสตอบด้วยรอยยิ้มที่สดใส",
       "UnitTalk_IND": "Ceres menjawab dengan senyum ceria.",
       "UnitTalk_VIE": "Seres đáp lại với một nụ cười mãn nguyện.",
-      "UnitTalk_HIN": "सेरेस ने एक सुखद मुस्कान के साथ जवाब दिया।",
       "TalkTime": 0.03
     },
     {
@@ -2878,7 +2783,6 @@
       "UnitTalk_THA": "ระหว่างทางกลับ พวกเราคุยกันว่าจะหาเวลาไปเยี่ยมสตรีทเบเกอร์สในครั้งหน้า",
       "UnitTalk_IND": "Dalam perjalanan pulang, mereka berbicara tentang meluangkan waktu untuk mengunjungi Street Bakers lain kali.",
       "UnitTalk_VIE": "Trên đường về, họ nói chuyện về việc lần tới sẽ dành thời gian ghé thăm Street Bakers.",
-      "UnitTalk_HIN": "वापस आते समय, उन्होंने अगली बार स्ट्रीट बेकर्स जाने के लिए समय निकालने की बात की।",
       "TalkTime": 0.03,
       "DictionaryFinalCut": true
     },

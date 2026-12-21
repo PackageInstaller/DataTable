@@ -306,6 +306,24 @@
           "HurdleNameString" : "SI_ALDEBARAN_EASY_HURDLE_09",
           "HurdleFailEvent" : 1332,
           "HurdleFailMainPhase" : "MPT_BADEND"
+        },
+        {
+          "ContentsTag" : "DEV_OPEN",
+          "HurdleId" : 10401,
+          "HurdleType" : "HT_MOVE_TOWN_ANY",
+          "HurdleTargetTurn" : 4,
+          "HurdleNameString" : "SI_ALDEBARAN_EASY_HURDLE_09",
+          "HurdleFailEvent" : 1332,
+          "HurdleFailMainPhase" : "MPT_BADEND"
+        },
+        {
+          "ContentsTag" : "DEV_OPEN",
+          "HurdleId" : 10402,
+          "HurdleType" : "HT_MOVE_TOWN_ANY",
+          "HurdleTargetTurn" : 8,
+          "HurdleNameString" : "SI_ALDEBARAN_EASY_HURDLE_09",
+          "HurdleFailEvent" : 1332,
+          "HurdleFailMainPhase" : "MPT_BADEND"
         }
     ]
 }

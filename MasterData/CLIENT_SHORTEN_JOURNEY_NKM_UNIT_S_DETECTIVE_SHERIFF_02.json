@@ -1,0 +1,32 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_02",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_JOURNEY_DETECTIVE_SHERIFF_01.png"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "그웬과 잠복 수사를 해서, NOA를 공포에 떨게 했던 <color=#F7BE45>팬티 도둑</color>을 잡아냈다.",
+      "UnitTalk_ENG": "Gwen and I went on a stakeout and caught the <color=#F7BE45>panty thief</color> who had been terrorizing NOA.",
+      "UnitTalk_JPN": "グウェンと張り込み調査を行い、NOAを恐怖に陥れた<color=#F7BE45>「パンツ泥棒」</color>を捕まえた。",
+      "UnitTalk_CHN": "和克温一起进行埋伏调查，抓住了让NOA陷入恐惧的<color=#F7BE45>内裤小偷</color>。",
+      "UnitTalk_TWN": "和克溫一起進行埋伏調查，抓住了讓NOA陷入恐懼的<color=#F7BE45>內褲小偷</color>。",
+      "UnitTalk_FRA": "J'ai arrêté le <color=#F7BE45>voleur de culottes</color> qui terrorisait NOA, en menant une enquête clandestine avec Gwen.",
+      "UnitTalk_DEU": "Ich habe mit Gwen verdeckt ermittelt und den <color=#F7BE45>Unterwäsche-Dieb</color> gefasst, der NOA in Angst und Schrecken versetzt hat.",
+      "UnitTalk_ESP": "Investigué con Gwen y atrapamos al <color=#F7BE45>ladrón de bragas</color> que aterrorizó a NOA.",
+      "UnitTalk_PRT": "Capturamos o <color=#F7BE45>ladrão de calcinhas</color> que aterrorizou a NOA com a Gwen em uma investigação secreta.",
+      "UnitTalk_THA": "ร่วมกับเกวนแฝงตัวสืบสวน จับ <color=#F7BE45>จอมโจรชุดชั้นใน</color> ที่ทำให้ NOA หวาดกลัว",
+      "UnitTalk_IND": "Bersama Gwen, kami menyamar dan menangkap <color=#F7BE45>pencuri celana dalam</color> yang meneror NOA.",
+      "UnitTalk_VIE": "Cùng Gwen điều tra bí mật và tóm được <color=#F7BE45>kẻ trộm quần lót</color> gieo rắc kinh hoàng cho NOA.",
+      "TalkTime": 0.03
+    }
+  ]
+}

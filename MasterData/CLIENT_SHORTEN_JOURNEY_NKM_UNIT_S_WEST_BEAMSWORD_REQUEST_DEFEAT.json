@@ -10,7 +10,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_CANDLE",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "ANGRY"
     },
     {
@@ -31,7 +31,6 @@
       "UnitTalk_THA": "หลังจากล้มเหลวจากภารกิจ <color=#F7BE45>[CHARACTER_NAME]</color> (เธอ) เชื่อว่าหากใช้กำลังที่แข็งแกร่งกว่านี้ก็จะสามารถทำให้ภารกิจสำเร็จได้",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> yang gagal dalam misi percaya dia bisa berhasil jika menggunakan kekuatan yang lebih besar.",
       "UnitTalk_VIE": "Mặc dù đã thất bại trong nhiệm vụ, <color=#F7BE45>[CHARACTER_NAME]</color> tin rằng mình có thể cứu vãn được nếu dùng sức mạnh lớn hơn.",
-      "UnitTalk_HIN": "खोज में विफल होने के बाद, <color=#F7BE45>[CHARACTER_NAME]</color> का मानना है कि अधिक बल का उपयोग करके वह सफल हो सकती थी।",
       "TalkTime": 0.03
     },
     {
@@ -48,14 +47,13 @@
           "JumpAnchorStringId_JPN": "とりあえず戻ろう。",
           "JumpAnchorStringId_CHN": "先回去吧。",
           "JumpAnchorStringId_TWN": "先回去吧。",
-          "JumpAnchorStringId_FRA": "Retournons pour l'instant.",
-          "JumpAnchorStringId_DEU": "Gehen wir erst einmal zurück.",
+          "JumpAnchorStringId_FRA": "Rentrons d'abord.",
+          "JumpAnchorStringId_DEU": "Lass uns erstmal gehen.",
           "JumpAnchorStringId_ESP": "Volvamos por ahora.",
-          "JumpAnchorStringId_PRT": "Vamos voltar por enquanto.",
-          "JumpAnchorStringId_THA": "กลับไปก่อนแล้วกันค่ะ",
-          "JumpAnchorStringId_IND": "Mari kita kembali dulu.",
-          "JumpAnchorStringId_VIE": "Trước mắt, hãy quay về.",
-          "JumpAnchorStringId_HIN": "चलो, अभी के लिए वापस चलते हैं।",
+          "JumpAnchorStringId_PRT": "Vamos voltar.",
+          "JumpAnchorStringId_THA": "งั้นกลับกันเถอะ",
+          "JumpAnchorStringId_IND": "Ayo kembali dulu.",
+          "JumpAnchorStringId_VIE": "Tạm thời quay lại thôi.",
           "JumpAnchorId": "REWARD_ANCHOR_1"
         },
         {
@@ -71,8 +69,7 @@
           "JumpAnchorStringId_PRT": "Entregou uma Poção de Vitalidade.",
           "JumpAnchorStringId_THA": "มอบยาเพิ่มพลังชีวิตให้",
           "JumpAnchorStringId_IND": "Memberikan Ramuan Vitalitas.",
-          "JumpAnchorStringId_VIE": "Đã đưa cho một Bình Năng Lượng.",
-          "JumpAnchorStringId_HIN": "एक जीवन शक्ति औषधि दें।",
+          "JumpAnchorStringId_VIE": "Tặng lọ thuốc sinh lực",
           "JumpAnchorId": "REWARD_ANCHOR_2"
         }
       ]
@@ -84,7 +81,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_SUCCESS",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL"
     },
     {
@@ -105,7 +102,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> (เธอ) กลับไปอย่างไม่เต็มใจนัก",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> pergi dengan enggan.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> miễn cưỡng rời đi.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> अनिच्छा से चली गई।",
       "TalkTime": 0.03
     },
     {
@@ -115,7 +111,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_FAIL",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS"
     },
     {
@@ -136,7 +132,6 @@
       "UnitTalk_THA": "ถึงแม้จะเกลี้ยกล่อมจนกลับมาด้วยกันได้ แต่ดูเหมือนว่า <color=#F7BE45>[CHARACTER_NAME]</color> (เธอ) ก็ยังไม่ค่อยพอใจนักจนถึงที่สุด",
       "UnitTalk_IND": "Entah bagaimana aku berhasil menenangkan <color=#F7BE45>[CHARACTER_NAME]</color> dan kami kembali bersama, meskipun dia tidak terlihat sepenuhnya yakin.",
       "UnitTalk_VIE": "Dù đã cố gắng trấn an <color=#F7BE45>[CHARACTER_NAME]</color> và cùng cô ấy quay về, nhưng cô ấy dường như vẫn chưa hoàn toàn bị thuyết phục.",
-      "UnitTalk_HIN": "किसी तरह <color=#F7BE45>[CHARACTER_NAME]</color> को वापस ले आया, हालांकि वह अंत तक संतुष्ट नहीं लग रही थी।",
       "TalkTime": 0.03
     },
     {
@@ -146,7 +141,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SURPRISE"
     },
     {
@@ -167,7 +162,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ที่ตอนแรกตั้งท่าจะปฏิเสธ ได้แสดงความขอบคุณอย่างไม่ค่อยเต็มใจนักเมื่อรู้ว่าโพชั่นมีรสโสมแดง",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> hampir menolak ramuan itu, tetapi ketika dia menyadari rasanya ginseng merah, dia berterima kasih—meskipun dengan enggan.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> suýt từ chối bình thuốc, nhưng khi nhận ra đó là vị nhân sâm, cô ấy đã miễn cưỡng cảm ơn tôi.",
-      "UnitTalk_HIN": "मना करने वाली <color=#F7BE45>[CHARACTER_NAME]</color> ने जब जाना कि यह जिनसेंग के स्वाद वाली औषधि है, तो उसने झिझकते हुए धन्यवाद दिया।",
       "TalkTime": 0.03
     }
   ]

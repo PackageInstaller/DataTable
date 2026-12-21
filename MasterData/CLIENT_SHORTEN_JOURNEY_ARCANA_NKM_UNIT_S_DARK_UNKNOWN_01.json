@@ -1,0 +1,157 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_DARK_UNKNOWN_01",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 3,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_DEEP_FIELD_HALL.png",
+      "UnitStrId": "NKM_UNIT_NPC_DARK_UNKNOWN",
+      "UnitMotion": "ANGRY"
+    },
+    {
+      "Uid": 11,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "편애의 마녀와 연극을 관람했다.",
+      "UnitTalk_ENG": "I watched a play with the Witch of Favoritism.",
+      "UnitTalk_JPN": "偏愛の魔女と観劇した。",
+      "UnitTalk_CHN": "与偏爱魔女一同观赏了舞台剧。",
+      "UnitTalk_TWN": "與偏愛魔女一同觀賞了舞台劇。",
+      "UnitTalk_FRA": "J'ai vu une pièce avec la Sorcière du Favoritisme.",
+      "UnitTalk_DEU": "Mit der Hexe der Bevorzugung ein Theaterstück angesehen.",
+      "UnitTalk_ESP": "Vi una obra con la Bruja del Favoritismo.",
+      "UnitTalk_PRT": "Assisti a uma peça com a Bruxa do Favoritismo.",
+      "UnitTalk_THA": "ชมละครเวทีกับแม่มดแห่งความโปรดปราน",
+      "UnitTalk_IND": "Menonton teater bersama Penyihir Favoritisme.",
+      "UnitTalk_VIE": "Đã xem kịch cùng Phù Thủy Sủng Ai.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 4,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "그녀는 우락부락한 별의 구원자 배역에 독설을 가했다.",
+      "UnitTalk_ENG": "She criticized how muscular the actor playing the Star Savior was.",
+      "UnitTalk_JPN": "彼女は、筋骨隆々の星の救援者役に毒舌を浴びせた。",
+      "UnitTalk_CHN": "她毫不留情地批评了那名肌肉发达的星之救援者演员。",
+      "UnitTalk_TWN": "她毫不留情地批評了那名肌肉發達的星之救援者演員。",
+      "UnitTalk_FRA": "Elle a fustigé le rôle du Sauveur des Étoiles baraqué.",
+      "UnitTalk_DEU": "Sie lästerte über die bullige Rolle des Sternenretters.",
+      "UnitTalk_ESP": "Criticó el rudo papel del Salvador Estelar.",
+      "UnitTalk_PRT": "Ela criticou o papel musculoso do Salvador Estelar.",
+      "UnitTalk_THA": "เธอวิจารณ์บทผู้กอบกู้ดวงดาวที่ล่ำบึ้กอย่างเผ็ดร้อน",
+      "UnitTalk_IND": "Dia mencela peran Penyelamat Bintang yang kekar.",
+      "UnitTalk_VIE": "Cô ấy chỉ trích vai Cứu Tinh của Vì Sao vạm vỡ.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 9,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "JumpAnchorData": [
+        {
+          "Uid": 1,
+          "JumpAnchorStringId_KOR": "저 정도는 되어야 강해 보이지 않아?",
+          "JumpAnchorStringId_ENG": "Doesn't that make him look strong?",
+          "JumpAnchorStringId_JPN": "あれくらい鍛えてないと、強そうに見えないんじゃないか？",
+          "JumpAnchorStringId_CHN": "那样才看起来够强吧？",
+          "JumpAnchorStringId_TWN": "那樣才看起來夠強吧？",
+          "JumpAnchorStringId_FRA": "Il faut bien ça pour avoir l'air fort, non ?",
+          "JumpAnchorStringId_DEU": "Muss man nicht so aussehen, um stark zu wirken?",
+          "JumpAnchorStringId_ESP": "¿No hay que ser así para verse fuerte?",
+          "JumpAnchorStringId_PRT": "Para parecer forte, tem que ser assim, não?",
+          "JumpAnchorStringId_THA": "ต้องขนาดนั้นถึงจะดูแข็งแกร่งไม่ใช่เหรอ?",
+          "JumpAnchorStringId_IND": "Bukankah harus begitu agar kelihatan kuat?",
+          "JumpAnchorStringId_VIE": "Trông phải cỡ đó mới mạnh chứ?",
+          "JumpAnchorId": "REWARD_ANCHOR_1"
+        },
+        {
+          "Uid": 2,
+          "JumpAnchorStringId_KOR": "조금 과장되어 보이긴 해.",
+          "JumpAnchorStringId_ENG": "It did look a little exaggerated.",
+          "JumpAnchorStringId_JPN": "少し大げさには見えるな。",
+          "JumpAnchorStringId_CHN": "看起来确实是有点夸张。",
+          "JumpAnchorStringId_TWN": "看起來確實是有點誇張。",
+          "JumpAnchorStringId_FRA": "Ça semble un peu exagéré.",
+          "JumpAnchorStringId_DEU": "Es wirkt schon etwas übertrieben.",
+          "JumpAnchorStringId_ESP": "Parece un poco exagerado.",
+          "JumpAnchorStringId_PRT": "Parece um pouco exagerado, sim.",
+          "JumpAnchorStringId_THA": "ดูเกินจริงไปนิดหน่อยเหมือนกันนะ",
+          "JumpAnchorStringId_IND": "Kelihatan agak berlebihan, sih.",
+          "JumpAnchorStringId_VIE": "Trông có hơi phóng đại đấy.",
+          "JumpAnchorId": "REWARD_ANCHOR_2"
+        }
+      ]
+    },
+    {
+      "Uid": 6,
+      "JumpAnchorInfo": "JUMPANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DARK_UNKNOWN",
+      "UnitMotion": "SAD"
+    },
+    {
+      "Uid": 13,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "그녀는 겉모습과 강함은 별개라며 일축했다.",
+      "UnitTalk_ENG": "She dismissed my opinion, emphasizing that looking strong wasn't a sign of true strength.",
+      "UnitTalk_JPN": "彼女は、見た目と強さは別物だと一蹴した。",
+      "UnitTalk_CHN": "她断言外表与实力是两回事。",
+      "UnitTalk_TWN": "她斷言外表與實力是兩回事。",
+      "UnitTalk_FRA": "Elle a répliqué que l'apparence n'indiquait pas la force.",
+      "UnitTalk_DEU": "Sie winkte ab: Aussehen und Stärke seien zweierlei.",
+      "UnitTalk_ESP": "Dijo que el aspecto y la fuerza son distintos.",
+      "UnitTalk_PRT": "Ela desdenhou, dizendo que a aparência não define a força.",
+      "UnitTalk_THA": "เธอปัดตกโดยบอกว่ารูปลักษณ์กับความแข็งแกร่งไม่เกี่ยวกัน",
+      "UnitTalk_IND": "Dia menepisnya, bilang penampilan dan kekuatan itu berbeda.",
+      "UnitTalk_VIE": "Cô gạt đi, nói ngoại hình và sức mạnh không liên quan.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 8,
+      "JumpAnchorInfo": "JUMPANCHOR_2",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DARK_UNKNOWN",
+      "UnitMotion": "NORMAL"
+    },
+    {
+      "Uid": 14,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "그녀는 조금이 아니라 많이 과장됐다며 동의했다.",
+      "UnitTalk_ENG": "She agreed, but pointed out that it was more than \"a little\" exaggerated.",
+      "UnitTalk_JPN": "彼女は、少しどころかひどく大げさだと同意した。",
+      "UnitTalk_CHN": "她表示赞同，并说那根本不只是有点夸张，而是非常夸张。",
+      "UnitTalk_TWN": "她表示贊同，並說那根本不只是有點誇張，而是非常誇張。",
+      "UnitTalk_FRA": "Elle a acquiescé, trouvant cela très exagéré, pas un peu.",
+      "UnitTalk_DEU": "Sie stimmte zu: Es sei nicht nur etwas, sondern sehr übertrieben.",
+      "UnitTalk_ESP": "Ella coincidió: fue muy exagerado.",
+      "UnitTalk_PRT": "Ela concordou, dizendo que estava muito exagerado, não só um pouco.",
+      "UnitTalk_THA": "เธอเห็นด้วยและบอกว่าไม่ได้เกินจริงแค่นิดหน่อย แต่มากต่างหาก",
+      "UnitTalk_IND": "Dia setuju, bilang itu tak cuma agak, tapi sangat berlebihan.",
+      "UnitTalk_VIE": "Cô đồng ý, nói không phải hơi mà là quá lắm rồi.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 10,
+      "JumpAnchorInfo": "JUMPANCHOR_FINISH",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARALL"
+    },
+    {
+      "Uid": 15,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "AutoHighlight": "LIGHT"
+    }
+  ]
+}

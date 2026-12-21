@@ -1,0 +1,28 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "VictoryUnderBossHpPercent": 5000,
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_RAID_BOSS_A",
+        "UnitIntroSkipType" : "DISABLE",
+        "MapCameraType": "NMCT_RAID_BATTLE_01",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_MAINSTORY_08_01", // 밤의 절망
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AddStatData": {
+              "NST_NV_RATE_HP" : 2000,
+              "NST_SUPER_ARMOR": 1,
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

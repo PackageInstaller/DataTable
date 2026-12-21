@@ -1,0 +1,85 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_CORROSIVE_CRYSTAL_BLACK_CLOISTER_10",  // 안식자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_SUN",
+            "AddStatData": {
+              "NST_NV_RATE_HP": 500,
+              "NST_NV_RATE_ATK": 2500,
+              "NST_SUPER_ARMOR": 2
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_SPREADER_BONE_BLACK_CLOISTER_10",  // 전파자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_SUN",
+            "AddStatData": {
+              "NST_NV_RATE_HP": 500,
+              "NST_NV_RATE_ATK": 2500,
+              "NST_SUPER_ARMOR": 2
+            }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_CORROSIVE_CRYSTAL_BLACK_CLOISTER_10",  // 안식자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_SUN",
+            "AddStatData": {
+              "NST_NV_RATE_HP": 500,
+              "NST_NV_RATE_ATK": 2500,
+              "NST_SUPER_ARMOR": 2
+            }
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_WANDERER_PRICKLE_BLACK_CLOISTER_10",  // 배회자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_SUN",
+            "AddStatData": {
+              "NST_NV_RATE_HP": 500,
+              "NST_NV_RATE_ATK": 2500,
+              "NST_SUPER_ARMOR": 2
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_CONSIDER_ELITEWORM_BLACK_ELITE_MU_CLOISTER_10_PASSIVE09",  // 번뇌의 숙고자(철벽의 본능)
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_SUN",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 2000,
+              "NST_SUPER_ARMOR": 2
+            }
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_WANDERER_PRICKLE_BLACK_CLOISTER_10",  // 배회자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_SUN",
+            "AddStatData": {
+              "NST_NV_RATE_HP": 500,
+              "NST_NV_RATE_ATK": 2500,
+              "NST_SUPER_ARMOR": 2
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

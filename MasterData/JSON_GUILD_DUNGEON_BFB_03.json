@@ -1,0 +1,44 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_B",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_03",
+            "ChangeAdjustType": "NUAT_STAR",
+            "AllSkillAvailable": true,
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_BRIDE_CROWBAR_WHITE_GUILDRAID_03",
+            "ChangeAdjustType": "NUAT_STAR",
+            "AllSkillAvailable": true,
+          },
+        ],
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "MapCameraType": "NMCT_RAID_BATTLE_01",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_AUTOMATON_MINIGUN_BLACK_BOSS_GUILDRAID_03",
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "ChangeAdjustType": "NUAT_STAR",
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_TURN_SPEED": -2500,
+              "NST_NV_RATE_ATK": -1750,
+              "NST_NV_RATE_HP": 8000,
+            },
+          },
+        ],
+      },
+    ],
+  },
+}

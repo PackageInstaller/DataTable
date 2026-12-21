@@ -19,7 +19,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "뭣.",
       "UnitTalk_ENG": "What?",
@@ -33,7 +33,6 @@
       "UnitTalk_THA": "อะไร!",
       "UnitTalk_IND": "Apa.",
       "UnitTalk_VIE": "Cái gì.",
-      "UnitTalk_HIN": "क्या।",
       "TalkTime": 0.03
     },
     {
@@ -42,7 +41,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "...",
       "UnitTalk_ENG": "...",
       "UnitTalk_JPN": "…",
@@ -55,7 +54,6 @@
       "UnitTalk_THA": "...",
       "UnitTalk_IND": "...",
       "UnitTalk_VIE": "...",
-      "UnitTalk_HIN": "...",
       "TalkTime": 0.03
     },
     {
@@ -64,7 +62,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "좋아, 문제는 파악했다. 다시 하자.",
       "UnitTalk_ENG": "All right. I've figured out the problem. Let's try again.",
@@ -78,7 +76,6 @@
       "UnitTalk_THA": "ดี. ปัญหาถูกระบุแล้ว. ทำอีกครั้ง.",
       "UnitTalk_IND": "Baik, masalahnya sudah teridentifikasi. Mari kita ulangi.",
       "UnitTalk_VIE": "Được rồi, đã nắm được vấn đề. Làm lại.",
-      "UnitTalk_HIN": "ठीक है, समस्या समझ आ गई। फिर से करते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -101,8 +98,7 @@
           "JumpAnchorStringId_PRT": "Qual era o problema…?",
           "JumpAnchorStringId_THA": "มีปัญหาอะไร…?",
           "JumpAnchorStringId_IND": "Apa masalahnya…?",
-          "JumpAnchorStringId_VIE": "Vấn đề là gì…?",
-          "JumpAnchorStringId_HIN": "समस्या क्या थी…?"
+          "JumpAnchorStringId_VIE": "Vấn đề là gì…?"
         }
       ]
     },
@@ -112,7 +108,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "무력이 부족했어.",
       "UnitTalk_ENG": "I lacked strength.",
       "UnitTalk_JPN": "武力が足りなかった。",
@@ -125,7 +121,6 @@
       "UnitTalk_THA": "กำลังไม่พอ",
       "UnitTalk_IND": "Kekuatan militer tidak cukup.",
       "UnitTalk_VIE": "Vũ lực không đủ.",
-      "UnitTalk_HIN": "ताकत कम थी।",
       "TalkTime": 0.03
     },
     {
@@ -134,7 +129,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "더 신속하고, 효율적이고, 압도적인 힘으로 찍어 누른다면 실패하지 않을 거다.",
       "UnitTalk_ENG": "If I strike with faster, more efficient, and overwhelming force, I won't fail again.",
       "UnitTalk_JPN": "より速く、効率的に、圧倒的な力で押し切れば…\n失敗しないはずだ。",
@@ -147,7 +142,6 @@
       "UnitTalk_THA": "ถ้าใช้กำลังที่รวดเร็ว มีประสิทธิภาพ และเหนือกว่ากดดันลงไป ก็จะไม่ล้มเหลว",
       "UnitTalk_IND": "Jika kita menekan mereka dengan kekuatan yang lebih cepat, efisien, dan luar biasa, kita tidak akan gagal.",
       "UnitTalk_VIE": "Nếu dùng sức mạnh nhanh chóng, hiệu quả và áp đảo để đè bẹp thì sẽ không thất bại.",
-      "UnitTalk_HIN": "अगर हम तेज़ी से, कुशलता से, और ज़बरदस्त ताकत से हमला करें, तो हम नाकाम नहीं होंगे।",
       "TalkTime": 0.03
     },
     {
@@ -156,7 +150,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "...힘으로 모든 걸 해결할 순 없다고?",
       "UnitTalk_ENG": "...What do you mean, brute force can't solve everything?",
       "UnitTalk_JPN": "…力では解決できないこともある、だと？",
@@ -169,7 +163,6 @@
       "UnitTalk_THA": "...บอกว่าใช้กำลังแก้ทุกอย่างไม่ได้เหรอ?",
       "UnitTalk_IND": "...Tidak bisa menyelesaikan semuanya dengan kekuatan?",
       "UnitTalk_VIE": "...Không phải lúc nào cũng giải quyết được mọi thứ bằng sức mạnh sao?",
-      "UnitTalk_HIN": "...क्या तुम कह रहे हो कि ताकत से सब कुछ हल नहीं हो सकता?",
       "TalkTime": 0.03
     },
     {
@@ -178,7 +171,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "USN_UI_TOUCH",
       "UnitTalk_KOR": "흥, 그건 다시 해보면 알 수 있겠지.",
       "UnitTalk_ENG": "Hmph. Guess we'll find out if we try again.",
@@ -192,7 +185,6 @@
       "UnitTalk_THA": "ฮึ่ม ก็ลองทำอีกทีก็รู้เองแหละ",
       "UnitTalk_IND": "Hmph, kita akan tahu jika kita mencobanya lagi.",
       "UnitTalk_VIE": "Hừ, làm lại thì sẽ biết.",
-      "UnitTalk_HIN": "हम्म, यह तो दोबारा कोशिश करने पर ही पता चलेगा।",
       "TalkTime": 0.03
     },
     {
@@ -209,14 +201,13 @@
           "JumpAnchorStringId_JPN": "とりあえず戻ろう。",
           "JumpAnchorStringId_CHN": "先回去吧。",
           "JumpAnchorStringId_TWN": "先回去吧。",
-          "JumpAnchorStringId_FRA": "Retournons-y pour l'instant.",
-          "JumpAnchorStringId_DEU": "Also gut, gehen wir zurück.",
-          "JumpAnchorStringId_ESP": "Por ahora, regresemos.",
-          "JumpAnchorStringId_PRT": "Por ora, recuaremos.",
-          "JumpAnchorStringId_THA": "กลับไปก่อน.",
-          "JumpAnchorStringId_IND": "Mari kita kembali dulu.",
-          "JumpAnchorStringId_VIE": "Được rồi. Quay lại.",
-          "JumpAnchorStringId_HIN": "ठीक है, वापस चलते हैं।",
+          "JumpAnchorStringId_FRA": "Rentrons d'abord.",
+          "JumpAnchorStringId_DEU": "Erst mal zurück.",
+          "JumpAnchorStringId_ESP": "Volvamos por ahora.",
+          "JumpAnchorStringId_PRT": "Vamos voltar.",
+          "JumpAnchorStringId_THA": "กลับกันก่อน",
+          "JumpAnchorStringId_IND": "Ayo kembali.",
+          "JumpAnchorStringId_VIE": "Quay về trước đã.",
           "JumpAnchorId": "REWARD_ANCHOR_1"
         },
         {
@@ -227,13 +218,12 @@
           "JumpAnchorStringId_CHN": "递给她活力药水。",
           "JumpAnchorStringId_TWN": "遞給她活力藥水。",
           "JumpAnchorStringId_FRA": "Je lui donne une potion de vitalité.",
-          "JumpAnchorStringId_DEU": "Ich reiche dir den Vitalitätstrank.",
+          "JumpAnchorStringId_DEU": "Vitalitätstrank überreichen.",
           "JumpAnchorStringId_ESP": "Te doy una poción de vitalidad.",
           "JumpAnchorStringId_PRT": "Entreguei a Poção de Vitalidade.",
           "JumpAnchorStringId_THA": "ยื่นโพชั่นพลังชีวิตให้.",
           "JumpAnchorStringId_IND": "Memberikan Ramuan Vitalitas.",
           "JumpAnchorStringId_VIE": "Đưa Thuốc Hồi Phục.",
-          "JumpAnchorStringId_HIN": "जीवन की औषधि दी।",
           "JumpAnchorId": "REWARD_ANCHOR_2"
         }
       ]
@@ -245,7 +235,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_SUCCESS",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "...칫.",
       "UnitTalk_ENG": "...Tch.",
@@ -259,7 +249,6 @@
       "UnitTalk_THA": "...ชิ",
       "UnitTalk_IND": "...Cih.",
       "UnitTalk_VIE": "...Chậc.",
-      "UnitTalk_HIN": "...छिह।",
       "TalkTime": 0.03
     },
     {
@@ -268,20 +257,19 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "어쩔 수 없군. 실패한 건 나고, 지휘권자는 단장이니까.",
       "UnitTalk_ENG": "I've no choice. I failed, and you're the one with command authority.",
       "UnitTalk_JPN": "仕方ない。\n失敗したのは我であり、指揮権を持つのは団長なのだからな。",
       "UnitTalk_CHN": "没办法。失败的是我，指挥权在团长手上。",
       "UnitTalk_TWN": "沒辦法。失敗的是我，指揮權在團長手上。",
       "UnitTalk_FRA": "Je n'ai pas le choix. C'est moi qui ai échoué, et le commandant, c'est le directeur.",
-      "UnitTalk_DEU": "Es gibt nichts zu tun. Ich habe versagt, und der Captain ist der Anführer.",
+      "UnitTalk_DEU": "Es ist unvermeidlich. Ich bin derjenige, der versagt hat, und der Kommandant hat das Sagen.",
       "UnitTalk_ESP": "No hay remedio. Fallé yo, y el Capitán tiene el mando.",
-      "UnitTalk_PRT": "Não há o que fazer. Eu falhei, e o comandante é o Capitão.",
-      "UnitTalk_THA": "ช่วยไม่ได้ ผู้ที่ล้มเหลวคือฉัน และผู้บัญชาการคือท่านกัปตัน",
+      "UnitTalk_PRT": "Sem escolha. Falhei, e o comando é do Capitão.",
+      "UnitTalk_THA": "ก็ช่วยไม่ได้นี่นะ ความผิดพลาดเป็นของฉัน และผู้บัญชาการก็คือหัวหน้า",
       "UnitTalk_IND": "Mau bagaimana lagi. Aku yang gagal, dan komandannya adalah Komandan.",
       "UnitTalk_VIE": "Không còn cách nào khác. Kẻ thất bại là tôi, và chỉ huy là Đội trưởng.",
-      "UnitTalk_HIN": "कोई चारा नहीं। मैं नाकाम रही, और कप्तान ही प्रभारी है।",
       "TalkTime": 0.03
     },
     {
@@ -290,7 +278,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "알겠다. 돌아가지.",
       "UnitTalk_ENG": "Got it. Let's go.",
@@ -304,7 +292,6 @@
       "UnitTalk_THA": "เข้าใจแล้ว. กลับไป.",
       "UnitTalk_IND": "Baik. Aku akan kembali.",
       "UnitTalk_VIE": "Tôi hiểu rồi. Quay lại.",
-      "UnitTalk_HIN": "ठीक है। वापस चलते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -325,7 +312,6 @@
       "UnitTalk_THA": "เซเรสดูเสียดายเล็กน้อย แต่ก็ยอมทำตามคำพูดของฉันอย่างผู้ใหญ่.",
       "UnitTalk_IND": "Ceres tampak kecewa, tapi untuk saat ini, dia patuh mengikuti perkataanku.",
       "UnitTalk_VIE": "Ceres có vẻ tiếc nuối, nhưng dù sao cũng tuân theo lời tôi.",
-      "UnitTalk_HIN": "सेरेस थोड़ी निराश लग रही थी, लेकिन उसने मेरी बात मान ली।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -342,7 +328,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_FAIL",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "뭣.",
       "UnitTalk_ENG": "What?",
@@ -356,14 +342,13 @@
       "UnitTalk_THA": "อะไร!",
       "UnitTalk_IND": "Apa.",
       "UnitTalk_VIE": "Cái gì.",
-      "UnitTalk_HIN": "क्या।",
       "TalkTime": 0.03
     },
     {
       "Uid": 32,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "어, 어째서인가! 내가 미덥지 못해서인가?",
       "UnitTalk_ENG": "Wh-why? Is it because you don't trust me?",
       "UnitTalk_JPN": "な、なぜだ！我では頼りないというのか！？",
@@ -374,9 +359,8 @@
       "UnitTalk_ESP": "¡P-por qué! ¿Es porque no confías en mí?",
       "UnitTalk_PRT": "P-por que isso? É porque não sou confiável?",
       "UnitTalk_THA": "อ๊ะ ทำไมกัน! เป็นเพราะฉันไม่น่าเชื่อถือหรือไง!",
-      "UnitTalk_IND": "K-kenapa! Apakah karena aku tidak bisa diandalkan?",
+      "UnitTalk_IND": "Kenapa begitu! Apa karena aku tidak bisa diandalkan?",
       "UnitTalk_VIE": "Ơ, tại sao chứ! Có phải vì tôi không đáng tin cậy không?",
-      "UnitTalk_HIN": "अह, ऐसा क्यों! क्या मैं भरोसे के लायक नहीं हूँ?",
       "TalkTime": 0.03
     },
     {
@@ -385,20 +369,19 @@
       "WaitTime": 0.0,
       "BgCrash": 0.4,
       "BgCrashTime": 0.4,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "납득하기 힘들다. 재고를 부탁한다, 단장!",
       "UnitTalk_ENG": "This doesn't make sense. I ask you to reconsider, Captain!",
       "UnitTalk_JPN": "納得できん！\nもう一度考え直すのだ、団長よ！",
       "UnitTalk_CHN": "我难以接受。请你重新考虑，团长！",
       "UnitTalk_TWN": "我難以接受。請你重新考慮，團長！",
-      "UnitTalk_FRA": "C'est difficile à accepter. Je vous demande de reconsidérer, Capitaine !",
+      "UnitTalk_FRA": "C'est difficile à accepter. Je vous demande de réapprovisionner, Capitaine !",
       "UnitTalk_DEU": "Das ist schwer zu akzeptieren. Bitte überdenken Sie das, Kommandant!",
       "UnitTalk_ESP": "¡Es difícil de aceptar! ¡Te pido que lo reconsideres, Capitán!",
       "UnitTalk_PRT": "É difícil aceitar. Por favor, reconsidere, Capitão!",
       "UnitTalk_THA": "ยอมรับยาก. ขอพิจารณาใหม่ด้วย กัปตัน!",
       "UnitTalk_IND": "Sulit untuk menerima ini. Mohon pertimbangkan lagi, Komandan!",
       "UnitTalk_VIE": "Khó chấp nhận. Xin Đội trưởng hãy xem xét lại!",
-      "UnitTalk_HIN": "यह स्वीकार करना मुश्किल है। कृपया पुनर्विचार करें, कप्तान!",
       "TalkTime": 0.03
     },
     {
@@ -418,7 +401,6 @@
       "UnitTalk_THA": "ถึงแม้จะปลอบและกลับไปด้วยกัน แต่เซเรสก็ดูเหมือนจะยังไม่ยอมรับจนถึงที่สุด.",
       "UnitTalk_IND": "Meskipun aku berhasil membujuknya untuk kembali bersama, Ceres tampaknya masih sulit menerima sampai akhir.",
       "UnitTalk_VIE": "Dù đã cố gắng dỗ dành và cùng quay về, nhưng Ceres có vẻ vẫn khó chấp nhận cho đến cuối cùng.",
-      "UnitTalk_HIN": "किसी तरह उसे मनाकर हम वापस चले गए, लेकिन सेरेस को अंत तक यह स्वीकार करना मुश्किल लगा।",
       "TalkTime": 0.03
     },
     {
@@ -439,7 +421,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "...이건?",
       "UnitTalk_ENG": "...What's this?",
@@ -453,7 +435,6 @@
       "UnitTalk_THA": "…นี่มันอะไรกัน?",
       "UnitTalk_IND": "...Ini?",
       "UnitTalk_VIE": "…Cái gì đây?",
-      "UnitTalk_HIN": "...यह क्या है?",
       "TalkTime": 0.03
     },
     {
@@ -462,7 +443,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "활력 포션이잖아. 달고 상쾌하기로 유명한...!",
       "UnitTalk_ENG": "A Vitality Potion? The one that's famous for its sweet and refreshing taste...!",
       "UnitTalk_JPN": "活力ポーションではないか。甘くて爽やかで有名な…！",
@@ -475,7 +456,6 @@
       "UnitTalk_THA": "โพชั่นพลังชีวิตนี่นา... ที่ขึ้นชื่อเรื่องความหวานสดชื่น...!",
       "UnitTalk_IND": "Ini kan ramuan vitalitas. Yang terkenal manis dan menyegarkan...!",
       "UnitTalk_VIE": "Đây là Thuốc Hồi Phục mà. Nổi tiếng là ngọt và sảng khoái...!",
-      "UnitTalk_HIN": "यह तो जीवन की औषधि है! मीठे और ताज़गी भरे स्वाद के लिए मशहूर...!",
       "TalkTime": 0.03
     },
     {
@@ -484,7 +464,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SPECIAL",
       "UnitTalk_KOR": "...피, 필요 없다.",
       "UnitTalk_ENG": "...I-I don't need it.",
@@ -498,7 +478,6 @@
       "UnitTalk_THA": "...ไม่... ไม่จำเป็นหรอกค่ะ.",
       "UnitTalk_IND": "...Ti, tidak perlu.",
       "UnitTalk_VIE": "…Không, không cần đâu.",
-      "UnitTalk_HIN": "...न, नहीं चाहिए।",
       "TalkTime": 0.03
     },
     {
@@ -507,7 +486,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "난 달콤한 간식으로 패배감을 달래야 할 만큼 나약하지 않으니까. ",
       "UnitTalk_ENG": "I'm not some weakling who needs sweets to cope with defeat! ",
@@ -521,7 +500,6 @@
       "UnitTalk_THA": "ฉันไม่ได้อ่อนแอถึงขนาดต้องใช้ของหวานมาปลอบใจจากความพ่ายแพ้หรอกค่ะ.",
       "UnitTalk_IND": "Aku tidak selemah itu sampai harus menghibur diri dengan camilan manis.",
       "UnitTalk_VIE": "Ta không yếu đuối đến mức phải dùng đồ ngọt để xoa dịu cảm giác thất bại đâu.",
-      "UnitTalk_HIN": "मैं इतनी कमज़ोर नहीं हूँ कि मीठे स्नैक्स से अपनी हार का दुख कम करूँ।",
       "TalkTime": 0.03
     },
     {
@@ -530,7 +508,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "응? 냄새만 먼저 맡아보라고?",
       "UnitTalk_ENG": "Huh? You want me to just smell it first?",
@@ -544,7 +522,6 @@
       "UnitTalk_THA": "อืม? ให้ลองดมกลิ่นดูก่อนเหรอคะ?",
       "UnitTalk_IND": "Hah? Coba cium baunya dulu?",
       "UnitTalk_VIE": "Hả? Ngửi thử mùi trước thôi sao?",
-      "UnitTalk_HIN": "क्या? पहले सिर्फ़ सूंघने को कह रहे हो?",
       "TalkTime": 0.03
     },
     {
@@ -553,7 +530,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "...",
       "UnitTalk_ENG": "...",
       "UnitTalk_JPN": "…",
@@ -566,7 +543,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "...",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "...",
       "TalkTime": 0.03
     },
     {
@@ -575,7 +551,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "...홍삼 냄새.",
       "UnitTalk_ENG": "...That's red ginseng.",
       "UnitTalk_JPN": "…黒酢のポーション…？",
@@ -588,7 +564,6 @@
       "UnitTalk_THA": "...กลิ่นโสมแดง.",
       "UnitTalk_IND": "...Bau ginseng merah.",
       "UnitTalk_VIE": "...Mùi hồng sâm.",
-      "UnitTalk_HIN": "...लाल जिनसेंग की गंध।",
       "TalkTime": 0.03
     },
     {
@@ -611,8 +586,7 @@
           "JumpAnchorStringId_PRT": "Foi difícil conseguir, já que foi descontinuado.",
           "JumpAnchorStringId_THA": "มันหายากมากเลยนะคะ เพราะเขาเลิกผลิตไปแล้ว.",
           "JumpAnchorStringId_IND": "Sulit mendapatkannya karena sudah dihentikan produksinya.",
-          "JumpAnchorStringId_VIE": "Nó bị ngừng sản xuất nên khó tìm lắm đó.",
-          "JumpAnchorStringId_HIN": "इसका उत्पादन बंद हो गया था, इसलिए इसे ढूँढना मुश्किल था।"
+          "JumpAnchorStringId_VIE": "Nó bị ngừng sản xuất nên khó tìm lắm đó."
         },
         {
           "Uid": 2,
@@ -627,8 +601,7 @@
           "JumpAnchorStringId_PRT": "Isso deve servir, certo?",
           "JumpAnchorStringId_THA": "ถ้าเป็นอันนี้ก็น่าจะโอเคใช่ไหมคะ?",
           "JumpAnchorStringId_IND": "Kalau ini, tidak apa-apa kan?",
-          "JumpAnchorStringId_VIE": "Cái này thì ổn chứ?",
-          "JumpAnchorStringId_HIN": "यह ठीक रहेगा, है ना?"
+          "JumpAnchorStringId_VIE": "Cái này thì ổn chứ?"
         }
       ]
     },
@@ -638,7 +611,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "아, 응…",
       "UnitTalk_ENG": "Ah, yeah...",
@@ -652,7 +625,6 @@
       "UnitTalk_THA": "อ่า… ค่ะ…",
       "UnitTalk_IND": "Ah, ya…",
       "UnitTalk_VIE": "À, ừm…",
-      "UnitTalk_HIN": "आह, हाँ…",
       "TalkTime": 0.03
     },
     {
@@ -661,7 +633,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_DEFEAT",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "...그, 일단 고맙다고 말은 해두겠다. 단장.",
       "UnitTalk_ENG": "W-well... I guess I should say thank you, Captain.",
@@ -675,7 +647,6 @@
       "UnitTalk_THA": "...คือ... อย่างแรกก็ต้องขอบคุณไว้ก่อนนะคะ กัปตัน.",
       "UnitTalk_IND": "...Baiklah, aku akan berterima kasih dulu. Komandan.",
       "UnitTalk_VIE": "…Thôi được, dù sao thì cũng cảm ơn ngươi, Đội trưởng.",
-      "UnitTalk_HIN": "...ठीक है, मैं तुम्हें धन्यवाद कहूँगा, कप्तान।",
       "TalkTime": 0.03
     },
     {
@@ -698,8 +669,7 @@
           "JumpAnchorStringId_PRT": "De nada.",
           "JumpAnchorStringId_THA": "ไม่เป็นไรหรอกค่ะ.",
           "JumpAnchorStringId_IND": "Sama-sama.",
-          "JumpAnchorStringId_VIE": "Không có gì.",
-          "JumpAnchorStringId_HIN": "कोई बात नहीं।"
+          "JumpAnchorStringId_VIE": "Không có gì."
         }
       ]
     },
@@ -721,7 +691,6 @@
       "UnitTalk_THA": "ฉันกลับมาพร้อมกับเซเรสที่สงบลงหลังจากดื่มโพชั่นโสมแดง.",
       "UnitTalk_IND": "Aku kembali bersama Ceres yang sudah tenang setelah meminum ramuan ginseng merah.",
       "UnitTalk_VIE": "Đã trở lại cùng Ceres chân thật sau khi uống Hồng Sâm.",
-      "UnitTalk_HIN": "लाल जिनसेंग पोशन पीने के बाद सेरेस शांत हो गई, और हम वापस आ गए।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },

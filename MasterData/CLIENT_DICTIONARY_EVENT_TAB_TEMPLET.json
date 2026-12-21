@@ -1,0 +1,39 @@
+﻿{
+    "$schema" :"../../../../../DataSchema/Exported.jsonc",
+    "$comment": "name: DICTIONARY_EVENT_TAB_TEMPLET",
+    "_Version": 0,
+    "Data": [
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "EventTabId" : 40101,
+          "OrderList" : 1,
+          "EventTabName" : "SI_EVENT_CASINO_TITLE",
+          "EventTabDesc" : "SI_CASINO_EVENT_DESC_01",
+          "RecommendStory" : "SI_EVENT_REPLAY_RECOMMEND_MAIN_STORY_3",
+          "RewardItemId" : 60020101,
+          "RewardFrameId" : 70020101,
+          "RewardLobbyId" : 200000001
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "EventTabId" : 40201,
+          "OrderList" : 2,
+          "EventTabName" : "SI_EVENT_ODYSSEY_TITLE",
+          "EventTabDesc" : "SI_ODYSSEY_EVENT_DESC_01",
+          "RecommendStory" : "SI_EVENT_REPLAY_RECOMMEND_MAIN_STORY_3",
+          "RewardItemId" : 60020201,
+          "RewardFrameId" : 70020201,
+          "RewardLobbyId" : 200000002
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "EventTabId" : 40301,
+          "OrderList" : 3,
+          "EventTabName" : "SI_EVENT_DRESS_TITLE",
+          "EventTabDesc" : "SI_DRESS_EVENT_DESC_01",
+          "RewardItemId" : 60020301,
+          "RewardFrameId" : 70020301,
+          "RewardLobbyId" : 200000003
+        }
+    ]
+}

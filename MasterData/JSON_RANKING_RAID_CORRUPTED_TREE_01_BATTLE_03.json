@@ -1,0 +1,32 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_RAID_BOSS_CORRUPTED_TREE",
+        "MapCameraType": "NMCT_RAID_BATTLE_01",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_TOMB_CROSS_BLACK_COSMO_03", // 기록자(공허잔멸자 전용/ 공격하지 않고 무적이기 때문에 스탯변동이 없어서 00만 사용)
+            "AllSkillAvailable": true,
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_CORRUPTED_TREE_PURPLE_BOSS_COSMO_03", // 벨그라스
+            "IsBoss": true,
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "BossHudMultiplyCount": 30,
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_WEAPON_BLADE_BLACK_COSMO_03", // 처단자(공허잔멸자 전용/ 공격하지 않고 무적이기 때문에 스탯변동이 없어서 00만 사용)
+            "AllSkillAvailable": true,
+          },
+        ],
+      },
+    ],
+  },
+}

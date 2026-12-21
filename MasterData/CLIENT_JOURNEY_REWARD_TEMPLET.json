@@ -197,6 +197,42 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 371,
+          "RewardType" : "RT_JOURNEY_BUFF",
+          "RewardId" : 371
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 381,
+          "RewardType" : "RT_JOURNEY_BUFF",
+          "RewardId" : 381,
+          "QuantityMin" : 4,
+          "QuantityMax" : 4
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 391,
+          "RewardType" : "RT_JOURNEY_BUFF",
+          "RewardId" : 391
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 400,
+          "RewardType" : "RT_JOURNEY_BUFF",
+          "RewardId" : 400,
+          "QuantityMin" : 8,
+          "QuantityMax" : 8
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 410,
+          "RewardType" : "RT_JOURNEY_BUFF",
+          "RewardId" : 410,
+          "QuantityMin" : 3,
+          "QuantityMax" : 3
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "RewardGroupId" : 400011,
           "RewardType" : "RT_JOURNEY_BUFF",
           "RewardId" : 400011,
@@ -471,6 +507,13 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 1302,
+          "RewardType" : "RT_POTEN_POINT",
+          "QuantityMin" : 2,
+          "QuantityMax" : 2
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "RewardGroupId" : 1303,
           "RewardType" : "RT_POTEN_POINT",
           "QuantityMin" : 3,
@@ -510,6 +553,13 @@
           "RewardType" : "RT_POTEN_POINT",
           "QuantityMin" : 15,
           "QuantityMax" : 15
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 1316,
+          "RewardType" : "RT_POTEN_POINT",
+          "QuantityMin" : 16,
+          "QuantityMax" : 16
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -2303,6 +2353,38 @@
           "RewardGroupId" : 201013,
           "RewardType" : "RT_JOURNEY_ITEM",
           "RewardId" : 5270003,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 201014,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5270004,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 201015,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5270005,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 201016,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5270006,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 201017,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5270007,
           "QuantityMin" : 1,
           "QuantityMax" : 1
         },
@@ -6280,6 +6362,12 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 110140,
+          "RewardType" : "RT_SE_POTEN",
+          "RewardId" : 11014
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "RewardGroupId" : 110260,
           "RewardType" : "RT_SE_POTEN",
           "RewardId" : 11026
@@ -6319,6 +6407,24 @@
           "RewardGroupId" : 110550,
           "RewardType" : "RT_SE_POTEN",
           "RewardId" : 11055
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 110600,
+          "RewardType" : "RT_SE_POTEN",
+          "RewardId" : 11060
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 110640,
+          "RewardType" : "RT_SE_POTEN",
+          "RewardId" : 11064
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 110650,
+          "RewardType" : "RT_SE_POTEN",
+          "RewardId" : 11065
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -7434,6 +7540,12 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 250040,
+          "RewardType" : "RT_SE_POTEN",
+          "RewardId" : 25004
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "RewardGroupId" : 300010,
           "RewardType" : "RT_SE_POTEN",
           "RewardId" : 30001
@@ -7488,6 +7600,12 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 310040,
+          "RewardType" : "RT_SE_POTEN",
+          "RewardId" : 31004
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "RewardGroupId" : 320010,
           "RewardType" : "RT_SE_POTEN",
           "RewardId" : 32001
@@ -7497,6 +7615,12 @@
           "RewardGroupId" : 320020,
           "RewardType" : "RT_SE_POTEN",
           "RewardId" : 32002
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 320030,
+          "RewardType" : "RT_SE_POTEN",
+          "RewardId" : 32003
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -7581,6 +7705,12 @@
           "RewardGroupId" : 350030,
           "RewardType" : "RT_SE_POTEN",
           "RewardId" : 35003
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 350040,
+          "RewardType" : "RT_SE_POTEN",
+          "RewardId" : 35004
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -7999,6 +8129,12 @@
           "RewardGroupId" : 410030,
           "RewardType" : "RT_SE_POTEN",
           "RewardId" : 41003
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 408010,
+          "RewardType" : "RT_SE_POTEN",
+          "RewardId" : 24001
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -8866,6 +9002,14 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5011020,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5011020,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "RewardGroupId" : 5011021,
           "RewardType" : "RT_JOURNEY_ITEM",
           "RewardId" : 5011021,
@@ -8957,6 +9101,22 @@
           "RewardGroupId" : 5011034,
           "RewardType" : "RT_JOURNEY_ITEM",
           "RewardId" : 5011034,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5011039,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5011039,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5011040,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5011040,
           "QuantityMin" : 1,
           "QuantityMax" : 1
         },
@@ -9077,6 +9237,46 @@
           "RewardGroupId" : 5011058,
           "RewardType" : "RT_JOURNEY_ITEM",
           "RewardId" : 5011058,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5011059,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5011059,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5011060,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5011060,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5011061,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5011061,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5011064,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5011064,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5011065,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5011065,
           "QuantityMin" : 1,
           "QuantityMax" : 1
         },
@@ -9509,6 +9709,20 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5111020,
+          "RewardType" : "RT_COIN",
+          "QuantityMin" : 20,
+          "QuantityMax" : 20
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5121020,
+          "RewardType" : "RT_POTEN_POINT",
+          "QuantityMin" : 30,
+          "QuantityMax" : 30
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "RewardGroupId" : 5111021,
           "RewardType" : "RT_JOURNEY_BUFF",
           "RewardId" : 24,
@@ -9673,6 +9887,35 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5111039,
+          "RewardType" : "RT_JOURNEY_BUFF",
+          "RewardId" : 26,
+          "QuantityMin" : 2,
+          "QuantityMax" : 2
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5121039,
+          "RewardType" : "RT_POTEN_POINT",
+          "QuantityMin" : 30,
+          "QuantityMax" : 30
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5111040,
+          "RewardType" : "RT_COIN",
+          "QuantityMin" : 20,
+          "QuantityMax" : 20
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5121040,
+          "RewardType" : "RT_POTEN_POINT",
+          "QuantityMin" : 30,
+          "QuantityMax" : 30
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "RewardGroupId" : 5111041,
           "RewardType" : "RT_STAT",
           "RewardStrId" : "JST_ENDURANCE",
@@ -9771,6 +10014,21 @@
         {
           "ContentsTag" : "MAIN_OPEN",
           "RewardGroupId" : 5121058,
+          "RewardType" : "RT_POTEN_POINT",
+          "QuantityMin" : 30,
+          "QuantityMax" : 30
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5111061,
+          "RewardType" : "RT_JOURNEY_BUFF",
+          "RewardId" : 26,
+          "QuantityMin" : 2,
+          "QuantityMax" : 2
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5121061,
           "RewardType" : "RT_POTEN_POINT",
           "QuantityMin" : 30,
           "QuantityMax" : 30
@@ -9938,6 +10196,30 @@
           "RewardType" : "RT_POTEN_POINT",
           "QuantityMin" : 30,
           "QuantityMax" : 30
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5371001,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5371001,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5371002,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5371002,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RewardGroupId" : 5371003,
+          "RewardType" : "RT_JOURNEY_ITEM",
+          "RewardId" : 5371003,
+          "QuantityMin" : 1,
+          "QuantityMax" : 1
         }
     ]
 }

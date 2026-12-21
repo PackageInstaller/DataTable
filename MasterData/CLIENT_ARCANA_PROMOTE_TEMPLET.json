@@ -5993,8 +5993,9 @@
           "UnlockLevel" : 35,
           "PromotePerLevel" : 1,
           "PromoteActiveType" : "PT_TRAINNING",
-          "PromoteValueType" : "TRAINING_CONDITION_EFFICIENCY_UP",
-          "PromoteValueRate" : 300
+          "PromoteValueType" : "TRAINING_INCREASE_VALUE_UP",
+          "PromoteStatType" : "JST_HEALTH",
+          "PromoteValue" : 1
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -6025,6 +6026,15 @@
           "PromoteValueType" : "TRAINING_INCREASE_VALUE_UP",
           "PromoteStatType" : "JST_FOCUS",
           "PromoteValue" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PromoteId" : 7102001,
+          "UnlockLevel" : 35,
+          "PromotePerLevel" : 1,
+          "PromoteActiveType" : "PT_TRAINNING",
+          "PromoteValueType" : "TRAINING_BONUS_PP",
+          "PromoteValue" : 2
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -6137,7 +6147,7 @@
           "PromotePerLevel" : 1,
           "PromoteActiveType" : "PT_TRAINNING",
           "PromoteValueType" : "TRAINING_INCREASE_VALUE_UP",
-          "PromoteStatType" : "JST_FOCUS",
+          "PromoteStatType" : "JST_ENDURANCE",
           "PromoteValue" : 1
         },
         {
@@ -6146,9 +6156,8 @@
           "UnlockLevel" : 35,
           "PromotePerLevel" : 1,
           "PromoteActiveType" : "PT_TRAINNING",
-          "PromoteValueType" : "TRAINING_INCREASE_VALUE_UP",
-          "PromoteStatType" : "JST_FOCUS",
-          "PromoteValue" : 1
+          "PromoteValueType" : "TRAINING_VALUE_UP",
+          "PromoteValueRate" : 900
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -6291,6 +6300,53 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "PromoteId" : 7105901,
+          "UnlockLevel" : 35,
+          "PromotePerLevel" : 1,
+          "PromoteActiveType" : "PT_TRAINNING",
+          "PromoteValueType" : "TRAINING_CONDITION_EFFICIENCY_UP",
+          "PromoteValueRate" : 500
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PromoteId" : 7106001,
+          "UnlockLevel" : 35,
+          "PromotePerLevel" : 1,
+          "PromoteActiveType" : "PT_TRAINNING_TAG",
+          "PromoteValueType" : "TRAINING_BONUS_TAG",
+          "PromoteValue" : 140
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PromoteId" : 7106101,
+          "UnlockLevel" : 35,
+          "PromotePerLevel" : 1,
+          "PromoteActiveType" : "PT_TRAINNING",
+          "PromoteValueType" : "TRAINING_VALUE_UP",
+          "PromoteValueRate" : 800
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PromoteId" : 7106401,
+          "UnlockLevel" : 35,
+          "PromotePerLevel" : 1,
+          "PromoteActiveType" : "PT_TRAINNING",
+          "PromoteValueType" : "TRAINING_INCREASE_VALUE_UP",
+          "PromoteStatType" : "JST_POWER",
+          "PromoteValue" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PromoteId" : 7106501,
+          "UnlockLevel" : 35,
+          "PromotePerLevel" : 1,
+          "PromoteActiveType" : "PT_TRAINNING",
+          "PromoteValueType" : "TRAINING_INCREASE_VALUE_UP",
+          "PromoteStatType" : "JST_HEALTH",
+          "PromoteValue" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "PromoteId" : 7150101,
           "UnlockLevel" : 35,
           "PromotePerLevel" : 1,
@@ -6354,6 +6410,26 @@
           "PromoteActiveType" : "PT_TRAINNING",
           "PromoteValueType" : "TRAINING_INCREASE_VALUE_UP",
           "PromoteStatType" : "JST_POWER",
+          "PromoteValue" : 2
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PromoteId" : 7300401,
+          "UnlockLevel" : 35,
+          "PromotePerLevel" : 1,
+          "PromoteActiveType" : "PT_TRAINNING",
+          "PromoteValueType" : "TRAINING_INCREASE_VALUE_UP",
+          "PromoteStatType" : "JST_HEALTH",
+          "PromoteValue" : 2
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PromoteId" : 7300601,
+          "UnlockLevel" : 35,
+          "PromotePerLevel" : 1,
+          "PromoteActiveType" : "PT_TRAINNING",
+          "PromoteValueType" : "TRAINING_INCREASE_VALUE_UP",
+          "PromoteStatType" : "JST_HEALTH",
           "PromoteValue" : 2
         },
         {

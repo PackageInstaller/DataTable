@@ -1,0 +1,39 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_07",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_JOURNEY_APOSTLE_GILLE_02.png",
+      "UnitTalk_FRA": "<color=#F7BE45>Choses précieuses</color> perdues, Guile réalisa une émotion inconnue.",
+      "UnitTalk_DEU": "Gilles erkannte eine unbekannte Emotion, nachdem er <color=#F7BE45>etwas Wertvolles</color> verloren hatte.",
+      "UnitTalk_ESP": "Gile, tras perder algo <color=#F7BE45>preciado</color>, sintió una emoción desconocida.",
+      "UnitTalk_PRT": "Gile, após perder algo <color=#F7BE45>precioso</color>, despertou um sentimento desconhecido.",
+      "UnitTalk_THA": "กิลเล่ที่สูญเสีย<color=#F7BE45>สิ่งที่รัก</color>ไป ได้ตระหนักถึงความรู้สึกที่ไม่เคยรู้มาก่อน",
+      "UnitTalk_IND": "Gile yang kehilangan <color=#F7BE45>sesuatu yang berharga</color> menyadari perasaan yang tidak pernah ia ketahui.",
+      "UnitTalk_VIE": "Gille, người đã mất đi <color=#F7BE45>thứ quý giá</color>, đã nhận ra một cảm xúc mà cô chưa từng biết."
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "<color=#F7BE45>소중한 것</color>을 잃은 길레는 모르고 있던 감정을 깨달았다.",
+      "UnitTalk_ENG": "After losing something <color=#F7BE45>precious</color>, Gille awakened to the truth of her unfamiliar feelings.",
+      "UnitTalk_JPN": "<color=#F7BE45>「大切なもの」</color>を失ったギーレは、知らなかった感情に気づいた。",
+      "UnitTalk_CHN": "吉莱失去了<color=#F7BE45>珍视之物</color>，也因此领悟到自己未曾察觉的情感。",
+      "UnitTalk_TWN": "吉萊失去了<color=#F7BE45>珍視之物</color>，也因此領悟到自己未曾察覺的情感。",
+      "UnitTalk_FRA": "Ayant perdu <color=#F7BE45>ce qu'il chérissait</color>, Gille découvrit une émotion ignorée.",
+      "UnitTalk_DEU": "Gille verlor <color=#F7BE45>etwas Kostbares</color> und entdeckte unbekannte Gefühle.",
+      "UnitTalk_ESP": "Al perder <color=#F7BE45>lo más preciado</color>, Gille sintió emociones desconocidas.",
+      "UnitTalk_PRT": "Ao perder <color=#F7BE45>algo precioso</color>, Gille apercebeu-se de emoções que desconhecia.",
+      "UnitTalk_THA": "กิลเลที่สูญเสีย<color=#F7BE45>สิ่งสำคัญ</color>ไป ได้ตระหนักถึงความรู้สึกที่ไม่เคยรู้มาก่อน",
+      "UnitTalk_IND": "Gille yang kehilangan <color=#F7BE45>hal berharga</color> menyadari emosi yang tak disadarinya.",
+      "UnitTalk_VIE": "Mất đi <color=#F7BE45>thứ quý giá</color>, Gille đã nhận ra cảm xúc chưa từng biết đến.",
+      "TalkTime": 0.03
+    }
+  ]
+}

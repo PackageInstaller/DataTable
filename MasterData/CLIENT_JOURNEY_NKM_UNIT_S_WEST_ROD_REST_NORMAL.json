@@ -12,7 +12,7 @@
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_REST",
       "StartBgmFileName": "MUSIC_CUTSCENE_17.mp3",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "뭔가… 몸이 개운한데요?",
       "UnitTalk_ENG": "I feel... surprisingly refreshed.",
@@ -26,7 +26,6 @@
       "UnitTalk_THA": "รู้สึก… สบายตัวจังเลยค่ะ?",
       "UnitTalk_IND": "Entah kenapa… tubuhku terasa segar?",
       "UnitTalk_VIE": "Sao… tôi cảm thấy người nhẹ nhõm hẳn đi?",
-      "UnitTalk_HIN": "कुछ… मेरा शरीर तरोताज़ा महसूस कर रहा है?",
       "TalkTime": 0.03
     },
     {
@@ -35,7 +34,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REST_NORMAL",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "서부에 있을 때보다 훨씬 더… 푹 잔 기분이랄까?",
       "UnitTalk_ENG": "Like I slept way better than I ever did back in the West.",
       "UnitTalk_JPN": "西部にいた時よりも…ぐっすり眠れたような感じというか？",
@@ -48,7 +47,6 @@
       "UnitTalk_THA": "รู้สึกเหมือนได้นอนเต็มอิ่ม… มากกว่าตอนอยู่ทางตะวันตกอีกนะคะ?",
       "UnitTalk_IND": "Rasanya seperti… tidur jauh lebih nyenyak daripada saat aku di Barat.",
       "UnitTalk_VIE": "Cứ như… tôi đã ngủ ngon hơn rất nhiều so với khi ở Miền Tây vậy?",
-      "UnitTalk_HIN": "पश्चिम की तुलना में कहीं ज़्यादा… जैसे मुझे गहरी नींद आई हो?",
       "TalkTime": 0.03
     },
     {
@@ -57,7 +55,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REST_NORMAL",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "USN_UI_REST_START",
       "UnitTalk_KOR": "흐응~ 새벽부터 밤늦게까지 훈련 타령하면서 깨워대는 누가 없어서 그런가?",
       "UnitTalk_ENG": "Hmm... Maybe it's because there's no one yelling at me to wake up and train from dawn till late at night?",
@@ -71,7 +69,6 @@
       "UnitTalk_THA": "หืม~ คงเป็นเพราะไม่มีใครมาคอยปลุกแล้วจู้จี้เรื่องฝึกตั้งแต่เช้ายันดึกแล้วสินะคะ?",
       "UnitTalk_IND": "Hmm~ Mungkin karena tidak ada yang membangunkanku sambil terus-menerus mengomel soal latihan dari subuh sampai larut malam?",
       "UnitTalk_VIE": "Hừm~ Có lẽ là vì không có ai cứ la hét bắt tôi dậy tập luyện từ sáng sớm đến tận đêm khuya chăng?",
-      "UnitTalk_HIN": "हम्म~ शायद इसलिए कि सुबह से देर रात तक कोई मुझे जगाकर ट्रेनिंग के लिए नहीं चिल्ला रहा है?",
       "TalkTime": 0.03
     },
     {
@@ -80,7 +77,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REST_NORMAL",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "아니면… 서부의 텁텁한 모래바람이 없어서 그런가…? ",
       "UnitTalk_ENG": "Or maybe... because there's no dry, dusty wind blowing like it did in the West...? ",
       "UnitTalk_JPN": "それとも…西部みたいに埃っぽい風が吹いてないから…？ ",
@@ -93,7 +90,6 @@
       "UnitTalk_THA": "หรือว่า… เป็นเพราะไม่มีลมทรายแห้ง ๆ แบบทางตะวันตกกันนะ…? ",
       "UnitTalk_IND": "Atau… mungkin karena tidak ada angin pasir yang pengap seperti di Barat…?",
       "UnitTalk_VIE": "Hay là… vì không có những cơn gió cát khô khốc ở Miền Tây nữa…?",
-      "UnitTalk_HIN": "या शायद… इसलिए कि पश्चिम जैसी सूखी, धूल भरी हवा नहीं चल रही है…?",
       "TalkTime": 0.03
     },
     {
@@ -102,7 +98,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REST_NORMAL",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "아무튼, 모처럼 푹 자서 기분이 좋네요. ",
       "UnitTalk_ENG": "Anyway, it was nice to finally get some real sleep. ",
@@ -116,7 +112,6 @@
       "UnitTalk_THA": "ยังไงก็ตาม ได้นอนเต็มอิ่มแบบนี้ก็รู้สึกดีจังเลยค่ะ ",
       "UnitTalk_IND": "Bagaimanapun, aku senang akhirnya bisa tidur nyenyak.",
       "UnitTalk_VIE": "Dù sao thì, cuối cùng cũng được ngủ một giấc thật ngon, tôi thấy vui lắm.",
-      "UnitTalk_HIN": "खैर, आखिरकार अच्छी नींद लेने से मुझे अच्छा महसूस हो रहा है।",
       "TalkTime": 0.03
     },
     {
@@ -137,7 +132,6 @@
       "UnitTalk_THA": "ลีเดียดูเหมือนจะอยู่ในสภาพที่ดี ",
       "UnitTalk_IND": "Lydia tampak dalam kondisi yang baik.",
       "UnitTalk_VIE": "Lydia có vẻ đang trong trạng thái tốt.",
-      "UnitTalk_HIN": "लिडिया अच्छी हालत में दिख रही है।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },

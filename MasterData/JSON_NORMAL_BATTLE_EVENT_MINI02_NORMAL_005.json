@@ -1,0 +1,45 @@
+﻿{
+    "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+    "_Version": 6,
+    "Data": {
+        "Waves": [
+            {
+                "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A", 
+                "TeamBSpawnList": [
+                    {
+                        "SpawnPosIndex": 0,
+                        "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_BLACK_MINI_EVENT_01", //고대 병졸
+                        "SpecialSkillAvailable": true,
+                        "HyperSkillAvailable": false,
+                        "ChangeAdjustType": "NUAT_CHAOS",
+                        "AddStatData": {
+                        "NST_NV_RATE_HP": 3000
+                        }
+                    },
+                    {
+                        "SpawnPosIndex": 2,
+                        "UnitStrId": "NKM_UNIT_MON_VOIDER_DAGGER_BLACK_BOSS_EVENT_01",//고대종 암살병
+                        "SpecialSkillAvailable": true,
+                        "HyperSkillAvailable": false,
+                        "IsBoss": true,
+                        "ChangeAdjustType": "NUAT_STAR",
+                        "AddStatData": {
+                        "NST_NV_RATE_ATK": -2000,
+                        "NST_NV_RATE_HP": -2000
+                        }
+                    },
+                    {
+                        "SpawnPosIndex": 4,
+                        "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_BLACK_MINI_EVENT_01", //고대 병졸
+                        "AllSkillAvailable": true,
+                        "HyperSkillAvailable": false,
+                        "ChangeAdjustType": "NUAT_CHAOS",
+                        "AddStatData": {
+                        "NST_NV_RATE_HP": 3000
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}

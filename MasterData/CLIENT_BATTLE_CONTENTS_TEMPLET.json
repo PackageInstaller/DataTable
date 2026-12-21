@@ -22,8 +22,10 @@
           "BattleContentsID" : 100,
           "OrderList" : 2,
           "IsShow" : true,
+          "MainStorySeasonId" : 1,
+          "MainStorySeasonName" : "SI_MAINSTRAM_MAINSTORY_SEASON_01",
           "BattleContentsType" : "MAINSTORY",
-          "BattleContentsIcon" : "I_CM_BG_DAILY.png",
+          "BattleContentsIcon" : "UI_MS_STORY_MAIN_SEASON_01.png",
           "BattleContentsThumbnail" : "HUB_CM_DAILY.png",
           "BattleContentsName" : "SI_MAIN_STORY",
           "BattleContentsNameENG" : "SI_MAIN_STORY_ENG",
@@ -108,7 +110,7 @@
           "ContentsTag" : "SS_EVENT_CASINO",
           "IntervalID" : "DATE_STORY_EVENT_CASINO_02",
           "BattleContentsID" : 201,
-          "OrderList" : 1,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -120,9 +122,11 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_CASINO_DESC",
           "ShopTabStrId" : "SHOP_EVENT_CASINO",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_CASINO_SHOP.png",
           "MissionTabGroupId" : 1001,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_CASINO_MISSION.png",
           "EventPointGroupId" : 1001,
           "TopbarViewItemData" : 
@@ -148,7 +152,7 @@
           "ContentsTag" : "SS_EVENT_ODYSSEY",
           "IntervalID" : "DATE_STORY_EVENT_ODYSSEY_02",
           "BattleContentsID" : 202,
-          "OrderList" : 2,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -160,9 +164,11 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_ODYSSEY_DESC",
           "ShopTabStrId" : "SHOP_EVENT_ODYSSEY",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_ODYSSEY_SHOP.png",
           "MissionTabGroupId" : 1002,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_ODYSSEY_MISSION.png",
           "EventPointGroupId" : 1002,
           "TopbarViewItemData" : 
@@ -188,7 +194,7 @@
           "ContentsTag" : "SS_EVENT_DRESS",
           "IntervalID" : "DATE_STORY_EVENT_DRESS_02",
           "BattleContentsID" : 203,
-          "OrderList" : 3,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -200,9 +206,11 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_DRESS_DESC",
           "ShopTabStrId" : "SHOP_EVENT_DRESS",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_DRESS_SHOP.png",
           "MissionTabGroupId" : 1003,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_DRESS_MISSION.png",
           "EventPointGroupId" : 1003,
           "TopbarViewItemData" : 
@@ -225,12 +233,11 @@
           ]
         },
         {
-          "ServiceRegion" : "Korea, Japan",
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_EVENT_BATTLE_TEST_WINTER",
+          "ContentsTag" : "SS_EVENT_WINTER",
+          "IntervalID" : "DATE_STORY_EVENT_WINTER_02",
           "BattleContentsID" : 204,
-          "OrderList" : 4,
-          "IsShow" : false,
+          "OrderList" : 9999,
+          "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
           "BattleContentsThumbnail" : "HUB_EC_WINTER.png",
@@ -241,15 +248,21 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_WINTER_DESC",
           "ShopTabStrId" : "SHOP_EVENT_WINTER",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_WINTER_SHOP.png",
           "MissionTabGroupId" : 1004,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_WINTER_MISSION.png",
-          "EventPointGroupId" : 4,
+          "EventPointGroupId" : 1004,
           "TopbarViewItemData" : 
           [
             {
-              "TopbarViewItemId" : 3000001
+              "TopbarViewItemId" : 2040203
+            },
+
+            {
+              "TopbarViewItemId" : 2040201
             },
 
             {
@@ -262,11 +275,10 @@
           ]
         },
         {
-          "ServiceRegion" : "Korea, Japan",
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_EPISODE_4_01",
           "BattleContentsID" : 205,
-          "OrderList" : 5,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -278,9 +290,11 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_WINTER_DESC",
           "ShopTabStrId" : "SHOP_EVENT_EPISODE_4",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_EPISODE_4_SHOP.png",
           "MissionTabGroupId" : 1005,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_EPISODE_4_MISSION.png",
           "EventPointGroupId" : 5,
           "TopbarViewItemData" : 
@@ -303,11 +317,11 @@
           ]
         },
         {
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_EVENT_BATTLE_TEST_CASINO2",
+          "ContentsTag" : "SS_EVENT_CASINO2",
+          "IntervalID" : "DATE_STORY_EVENT_CASINO2_02",
           "BattleContentsID" : 206,
-          "OrderList" : 6,
-          "IsShow" : false,
+          "OrderList" : 4,
+          "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
           "BattleContentsThumbnail" : "HUB_EC_CASINO2.png",
@@ -318,16 +332,21 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_CASINO2_DESC",
           "ShopTabStrId" : "SHOP_EVENT_CASINO2",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_CASINO2_SHOP.png",
           "MissionTabGroupId" : 1006,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_CASINO2_MISSION.png",
-          "EventPointGroupId" : 6,
-          "BingoBannerId" : 101001,
+          "EventPointGroupId" : 1006,
           "TopbarViewItemData" : 
           [
             {
-              "TopbarViewItemId" : 3000001
+              "TopbarViewItemId" : 2060203
+            },
+
+            {
+              "TopbarViewItemId" : 2060201
             },
 
             {
@@ -343,7 +362,7 @@
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_EPISODE_5_01",
           "BattleContentsID" : 207,
-          "OrderList" : 7,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -355,9 +374,11 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_EPISODE_5_DESC",
           "ShopTabStrId" : "SHOP_EVENT_EPISODE_5",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_EPISODE_5_SHOP.png",
           "MissionTabGroupId" : 1007,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_EPISODE_5_MISSION.png",
           "EventPointGroupId" : 7,
           "TopbarViewItemData" : 
@@ -383,7 +404,7 @@
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_COUNTERSIDE_01",
           "BattleContentsID" : 208,
-          "OrderList" : 8,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -395,9 +416,11 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_COUNTERSIDE_DESC",
           "ShopTabStrId" : "SHOP_EVENT_COUNTERSIDE",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_COUNTERSIDE_SHOP.png",
           "MissionTabGroupId" : 1008,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_COUNTERSIDE_MISSION.png",
           "EventPointGroupId" : 8,
           "BingoBannerId" : 1408,
@@ -421,10 +444,10 @@
           ]
         },
         {
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_STORY_EVENT_EASTERN_01",
+          "ContentsTag" : "SS_EVENT_EASTERN",
+          "IntervalID" : "DATE_STORY_EVENT_EASTERN_02_01",
           "BattleContentsID" : 209,
-          "OrderList" : 9,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -436,12 +459,13 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_EASTERN_DESC",
           "ShopTabStrId" : "SHOP_EVENT_EASTERN",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_EASTERN_SHOP.png",
           "MissionTabGroupId" : 1009,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_EASTERN_MISSION.png",
-          "EventPointGroupId" : 9,
-          "BingoBannerId" : 1409,
+          "EventPointGroupId" : 1009,
           "TopbarViewItemData" : 
           [
             {
@@ -462,11 +486,10 @@
           ]
         },
         {
-          "ServiceRegion" : "Korea, Japan",
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_MOCK_01",
           "BattleContentsID" : 210,
-          "OrderList" : 10,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -478,9 +501,11 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_MOCK_DESC",
           "ShopTabStrId" : "SHOP_EVENT_MOCK",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_MOCK_SHOP.png",
           "MissionTabGroupId" : 1010,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_MOCK_MISSION.png",
           "EventPointGroupId" : 10,
           "TopbarViewItemData" : 
@@ -503,11 +528,10 @@
           ]
         },
         {
-          "ServiceRegion" : "Korea, Japan",
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_STORY_EVENT_ORBITAL_01",
+          "ContentsTag" : "SS_EVENT_ORBITAL",
+          "IntervalID" : "DATE_STORY_EVENT_ORBITAL_02",
           "BattleContentsID" : 211,
-          "OrderList" : 11,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -519,11 +543,13 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_ORBITAL_DESC",
           "ShopTabStrId" : "SHOP_EVENT_ORBITAL",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_ORBITAL_SHOP.png",
           "MissionTabGroupId" : 1011,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_ORBITAL_MISSION.png",
-          "EventPointGroupId" : 11,
+          "EventPointGroupId" : 1011,
           "TopbarViewItemData" : 
           [
             {
@@ -547,7 +573,7 @@
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_MINI02_01",
           "BattleContentsID" : 212,
-          "OrderList" : 12,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -559,9 +585,11 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_ORBITAL_DESC",
           "ShopTabStrId" : "SHOP_EVENT_MINI02",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_MINI02_SHOP.png",
           "MissionTabGroupId" : 1012,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_MINI02_MISSION.png",
           "EventPointGroupId" : 12,
           "TopbarViewItemData" : 
@@ -587,7 +615,7 @@
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_WEDDING_01",
           "BattleContentsID" : 213,
-          "OrderList" : 13,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -599,9 +627,11 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_WEDDING_DESC",
           "ShopTabStrId" : "SHOP_EVENT_WEDDING",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_WEDDING_SHOP.png",
           "MissionTabGroupId" : 1013,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_WEDDING_MISSION.png",
           "EventPointGroupId" : 13,
           "BingoBannerId" : 1410,
@@ -628,7 +658,7 @@
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_LANTERN_01",
           "BattleContentsID" : 214,
-          "OrderList" : 14,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -640,9 +670,11 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_LANTERN_DESC",
           "ShopTabStrId" : "SHOP_EVENT_LANTERN",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_LANTERN_SHOP.png",
           "MissionTabGroupId" : 1014,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_LANTERN_MISSION.png",
           "EventPointGroupId" : 14,
           "TopbarViewItemData" : 
@@ -668,7 +700,7 @@
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_EPISODE_6_01",
           "BattleContentsID" : 215,
-          "OrderList" : 15,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -680,9 +712,11 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_EPISODE_6_DESC",
           "ShopTabStrId" : "SHOP_EVENT_EPISODE_6",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_EPISODE_6_SHOP.png",
           "MissionTabGroupId" : 1015,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_EPISODE_6_MISSION.png",
           "EventPointGroupId" : 15,
           "TopbarViewItemData" : 
@@ -708,7 +742,7 @@
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_SUMMER_01",
           "BattleContentsID" : 216,
-          "OrderList" : 16,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -720,9 +754,11 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_SUMMER_DESC",
           "ShopTabStrId" : "SHOP_EVENT_SUMMER",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_SUMMER_SHOP.png",
           "MissionTabGroupId" : 1016,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_SUMMER_MISSION.png",
           "EventPointGroupId" : 16,
           "BingoBannerId" : 1411,
@@ -749,7 +785,7 @@
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_MORREL_01",
           "BattleContentsID" : 217,
-          "OrderList" : 17,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -761,9 +797,11 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_MORREL_DESC",
           "ShopTabStrId" : "SHOP_EVENT_MORREL",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_MORREL_SHOP.png",
           "MissionTabGroupId" : 1017,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_MORREL_MISSION.png",
           "EventPointGroupId" : 17,
           "TopbarViewItemData" : 
@@ -787,9 +825,96 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_DETECTIVE_01",
+          "BattleContentsID" : 219,
+          "OrderList" : 9999,
+          "IsShow" : true,
+          "BattleContentsType" : "EVENT",
+          "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
+          "BattleContentsThumbnail" : "HUB_EC_DETECTIVE.png",
+          "BattleContentsListPrefab" : "WIDGET_EC_DETECTIVE.prefab",
+          "StoryEventBgm" : "MUSIC_DETECTIVE_01.mp3",
+          "BattleContentsName" : "SI_EVENT",
+          "BattleContentsNameENG" : "SI_EVENT_ENG",
+          "BattleContentsComment" : "SI_EVENT_COMMENT",
+          "BattleContentsDesc" : "SI_EVENT_DETECTIVE_DESC",
+          "ShopTabStrId" : "SHOP_EVENT_DETECTIVE",
+          "ShopButtonVisible" : true,
+          "ShopTabIndex" : 0,
+          "ShopThumbnail" : "EC_B_DETECTIVE_SHOP.png",
+          "MissionTabGroupId" : 1019,
+          "MissionButtonVisible" : true,
+          "MissionThumbnail" : "EC_B_DETECTIVE_MISSION.png",
+          "EventPointGroupId" : 19,
+          "BingoBannerId" : 1412,
+          "MiniGameId" : 1001,
+          "EventCubeShortCutId" : 8002,
+          "TopbarViewItemData" : 
+          [
+            {
+              "TopbarViewItemId" : 2190203
+            },
+
+            {
+              "TopbarViewItemId" : 2190201
+            },
+
+            {
+              "TopbarViewItemId" : 101
+            },
+
+            {
+              "TopbarViewItemId" : 103
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "SS_EVENT_CLASH",
+          "IntervalID" : "DATE_STORY_EVENT_CLASH_03",
+          "BattleContentsID" : 220,
+          "OrderList" : 9999,
+          "IsShow" : true,
+          "BattleContentsType" : "EVENT",
+          "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
+          "BattleContentsThumbnail" : "HUB_EC_CLASH.png",
+          "BattleContentsListPrefab" : "WIDGET_EC_CLASH.prefab",
+          "StoryEventBgm" : "MUSIC_CUTSCENE_20.mp3",
+          "BattleContentsName" : "SI_EVENT",
+          "BattleContentsNameENG" : "SI_EVENT_ENG",
+          "BattleContentsComment" : "SI_EVENT_COMMENT",
+          "BattleContentsDesc" : "SI_EVENT_CLASH_DESC",
+          "ShopTabStrId" : "SHOP_EVENT_CLASH",
+          "ShopButtonVisible" : true,
+          "ShopTabIndex" : 0,
+          "ShopThumbnail" : "EC_B_CLASH_SHOP.png",
+          "MissionTabGroupId" : 1020,
+          "MissionButtonVisible" : false,
+          "MissionThumbnail" : "EC_B_CLASH_MISSION.png",
+          "EventPointGroupId" : 20,
+          "TopbarViewItemData" : 
+          [
+            {
+              "TopbarViewItemId" : 2200203
+            },
+
+            {
+              "TopbarViewItemId" : 2200201
+            },
+
+            {
+              "TopbarViewItemId" : 101
+            },
+
+            {
+              "TopbarViewItemId" : 103
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_EPISODE_7_01",
           "BattleContentsID" : 221,
-          "OrderList" : 21,
+          "OrderList" : 9999,
           "IsShow" : true,
           "BattleContentsType" : "EVENT",
           "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
@@ -801,9 +926,11 @@
           "BattleContentsComment" : "SI_EVENT_COMMENT",
           "BattleContentsDesc" : "SI_EVENT_EPISODE_7_DESC",
           "ShopTabStrId" : "SHOP_EVENT_EPISODE_7",
+          "ShopButtonVisible" : true,
           "ShopTabIndex" : 0,
           "ShopThumbnail" : "EC_B_EPISODE_7_SHOP.png",
           "MissionTabGroupId" : 1021,
+          "MissionButtonVisible" : true,
           "MissionThumbnail" : "EC_B_EPISODE_7_MISSION.png",
           "EventPointGroupId" : 21,
           "TopbarViewItemData" : 
@@ -814,6 +941,181 @@
 
             {
               "TopbarViewItemId" : 2210201
+            },
+
+            {
+              "TopbarViewItemId" : 101
+            },
+
+            {
+              "TopbarViewItemId" : 103
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_WESTERN_01",
+          "BattleContentsID" : 222,
+          "OrderList" : 9999,
+          "IsShow" : true,
+          "BattleContentsType" : "EVENT",
+          "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
+          "BattleContentsThumbnail" : "HUB_EC_WESTERN.png",
+          "BattleContentsListPrefab" : "WIDGET_EC_WESTERN.prefab",
+          "StoryEventBgm" : "MUSIC_WESTERN_01.mp3",
+          "BattleContentsName" : "SI_EVENT",
+          "BattleContentsNameENG" : "SI_EVENT_ENG",
+          "BattleContentsComment" : "SI_EVENT_COMMENT",
+          "BattleContentsDesc" : "SI_EVENT_WESTERN_DESC",
+          "ShopTabStrId" : "SHOP_EVENT_WESTERN",
+          "ShopButtonVisible" : true,
+          "ShopTabIndex" : 0,
+          "ShopThumbnail" : "EC_B_WESTERN_SHOP.png",
+          "MissionTabGroupId" : 1022,
+          "MissionButtonVisible" : true,
+          "MissionThumbnail" : "EC_B_WESTERN_MISSION.png",
+          "EventPointGroupId" : 22,
+          "BingoBannerId" : 1413,
+          "EventCubeShortCutId" : 8002,
+          "TopbarViewItemData" : 
+          [
+            {
+              "TopbarViewItemId" : 2220203
+            },
+
+            {
+              "TopbarViewItemId" : 2220201
+            },
+
+            {
+              "TopbarViewItemId" : 101
+            },
+
+            {
+              "TopbarViewItemId" : 103
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_EXILE_01",
+          "BattleContentsID" : 223,
+          "OrderList" : 2,
+          "IsShow" : true,
+          "BattleContentsType" : "EVENT",
+          "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
+          "BattleContentsThumbnail" : "HUB_EC_EXILE.png",
+          "BattleContentsListPrefab" : "WIDGET_EC_EXILE.prefab",
+          "StoryEventBgm" : "MUSIC_GILLE.mp3",
+          "BattleContentsName" : "SI_EVENT",
+          "BattleContentsNameENG" : "SI_EVENT_ENG",
+          "BattleContentsComment" : "SI_EVENT_COMMENT",
+          "BattleContentsDesc" : "SI_EVENT_EXILE_DESC",
+          "ShopTabStrId" : "SHOP_EVENT_EXILE",
+          "ShopButtonVisible" : true,
+          "ShopTabIndex" : 0,
+          "ShopThumbnail" : "EC_B_EXILE_SHOP.png",
+          "MissionTabGroupId" : 1023,
+          "MissionButtonVisible" : false,
+          "MissionThumbnail" : "EC_B_EXILE_MISSION.png",
+          "EventPointGroupId" : 23,
+          "TopbarViewItemData" : 
+          [
+            {
+              "TopbarViewItemId" : 2230203
+            },
+
+            {
+              "TopbarViewItemId" : 2230201
+            },
+
+            {
+              "TopbarViewItemId" : 101
+            },
+
+            {
+              "TopbarViewItemId" : 103
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_EPISODE_8_01",
+          "BattleContentsID" : 224,
+          "OrderList" : 1,
+          "IsShow" : true,
+          "BattleContentsType" : "EVENT",
+          "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
+          "BattleContentsThumbnail" : "HUB_EC_EPISODE_8.png",
+          "BattleContentsListPrefab" : "WIDGET_EC_EPISODE_8.prefab",
+          "StoryEventBgm" : "MUSIC_LAVISTAR.mp3",
+          "BattleContentsName" : "SI_EVENT",
+          "BattleContentsNameENG" : "SI_EVENT_ENG",
+          "BattleContentsComment" : "SI_EVENT_COMMENT",
+          "BattleContentsDesc" : "SI_EVENT_EPISODE_8_DESC",
+          "ShopTabStrId" : "SHOP_EVENT_EPISODE_8",
+          "ShopButtonVisible" : true,
+          "ShopTabIndex" : 0,
+          "ShopThumbnail" : "EC_B_EPISODE_8_SHOP.png",
+          "MissionTabGroupId" : 1024,
+          "MissionButtonVisible" : true,
+          "MissionThumbnail" : "EC_B_EPISODE_8_MISSION.png",
+          "EventPointGroupId" : 24,
+          "BingoBannerId" : 1414,
+          "EventCubeShortCutId" : 8003,
+          "TopbarViewItemData" : 
+          [
+            {
+              "TopbarViewItemId" : 2240203
+            },
+
+            {
+              "TopbarViewItemId" : 2240201
+            },
+
+            {
+              "TopbarViewItemId" : 101
+            },
+
+            {
+              "TopbarViewItemId" : 103
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_ROYAL_01",
+          "BattleContentsID" : 225,
+          "OrderList" : 9999,
+          "IsShow" : true,
+          "BattleContentsType" : "EVENT",
+          "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
+          "BattleContentsThumbnail" : "HUB_EC_ROYAL.png",
+          "BattleContentsListPrefab" : "WIDGET_EC_ROYAL.prefab",
+          "StoryEventBgm" : "MUSIC_ROYAL_01.mp3",
+          "BattleContentsName" : "SI_EVENT",
+          "BattleContentsNameENG" : "SI_EVENT_ENG",
+          "BattleContentsComment" : "SI_EVENT_COMMENT",
+          "BattleContentsDesc" : "SI_EVENT_ROYAL_DESC",
+          "ShopTabStrId" : "SHOP_EVENT_ROYAL",
+          "ShopButtonVisible" : true,
+          "ShopTabIndex" : 0,
+          "ShopThumbnail" : "EC_B_ROYAL_SHOP.png",
+          "MissionTabGroupId" : 1025,
+          "MissionButtonVisible" : true,
+          "MissionThumbnail" : "EC_B_ROYAL_MISSION.png",
+          "EventPointGroupId" : 25,
+          "BingoBannerId" : 1415,
+          "MiniGameId" : 1002,
+          "EventCubeShortCutId" : 8003,
+          "TopbarViewItemData" : 
+          [
+            {
+              "TopbarViewItemId" : 2250203
+            },
+
+            {
+              "TopbarViewItemId" : 2250201
             },
 
             {
@@ -916,6 +1218,57 @@
               "TopbarViewItemId" : 103
             }
           ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleContentsID" : 401,
+          "OrderList" : 1,
+          "IsShow" : false,
+          "BattleContentsType" : "EVENT_REPLAY",
+          "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
+          "BattleContentsThumbnail" : "HUB_EC_CASINO.png",
+          "BattleContentsListPrefab" : "WIDGET_EC_CASINO.prefab",
+          "StoryEventBgm" : "MUSIC_CASINO_01.mp3",
+          "BattleContentsName" : "SI_EVENT",
+          "BattleContentsNameENG" : "SI_EVENT_ENG",
+          "BattleContentsComment" : "SI_EVENT_COMMENT",
+          "BattleContentsDesc" : "SI_EVENT_CASINO_DESC",
+          "MissionTabGroupId" : 100101,
+          "MissionThumbnail" : "EC_B_CASINO_MISSION.png"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleContentsID" : 402,
+          "OrderList" : 2,
+          "IsShow" : false,
+          "BattleContentsType" : "EVENT_REPLAY",
+          "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
+          "BattleContentsThumbnail" : "HUB_EC_ODYSSEY.png",
+          "BattleContentsListPrefab" : "WIDGET_EC_ODYSSEY.prefab",
+          "StoryEventBgm" : "MUSIC_ODYSSEY_01.mp3",
+          "BattleContentsName" : "SI_EVENT",
+          "BattleContentsNameENG" : "SI_EVENT_ENG",
+          "BattleContentsComment" : "SI_EVENT_COMMENT",
+          "BattleContentsDesc" : "SI_EVENT_ODYSSEY_DESC",
+          "MissionTabGroupId" : 100201,
+          "MissionThumbnail" : "EC_B_ODYSSEY_MISSION.png"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleContentsID" : 403,
+          "OrderList" : 3,
+          "IsShow" : false,
+          "BattleContentsType" : "EVENT_REPLAY",
+          "BattleContentsIcon" : "I_CM_BG_EXPLORE.png",
+          "BattleContentsThumbnail" : "HUB_EC_DRESS.png",
+          "BattleContentsListPrefab" : "WIDGET_EC_DRESS.prefab",
+          "StoryEventBgm" : "MUSIC_DRESS_01.mp3",
+          "BattleContentsName" : "SI_EVENT",
+          "BattleContentsNameENG" : "SI_EVENT_ENG",
+          "BattleContentsComment" : "SI_EVENT_COMMENT",
+          "BattleContentsDesc" : "SI_EVENT_DRESS_DESC",
+          "MissionTabGroupId" : 100301,
+          "MissionThumbnail" : "EC_B_DRESS_MISSION.png"
         }
     ]
 }

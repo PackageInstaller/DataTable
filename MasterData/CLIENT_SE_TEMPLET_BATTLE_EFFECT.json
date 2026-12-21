@@ -987,12 +987,11 @@
           "m_SEStrID" : "COND_BATTLE_EFFECT_GUILD_RAID_CASTER_BUFF_ITEM_02_02",
           "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_GUILD_RAID_CASTER_BUFF_ITEM_02_02",
           "SubShowSELog" : "True",
-          "SkillConditionId" : 1139,
+          "SkillConditionId" : 1112,
           "SeCoolTurn" : 0,
           "m_BuffTargetType" : "NSETT_SELF",
-          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_UP",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_UP_BREAK",
           "m_BuffLifeTurn" : 0,
-          "SkillCoolturnDownValue" : 1,
           "Stats" : 
           [
             {
@@ -1602,7 +1601,7 @@
           "m_Condition" : 
           {
             "m_ActiveType" : "NSEAT_SKILL_START",
-            "m_fActiveRate" : 5000
+            "m_fActiveRate" : 10000
           }
         },
         {
@@ -1674,12 +1673,11 @@
           "m_SEStrID" : "COND_BATTLE_EFFECT_GUILD_RAID_CASTER_BUFF_ITEM_PROMOTION_02_02",
           "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_GUILD_RAID_CASTER_BUFF_ITEM_PROMOTION_02_02",
           "SubShowSELog" : "True",
-          "SkillConditionId" : 1139,
+          "SkillConditionId" : 1112,
           "SeCoolTurn" : 0,
           "m_BuffTargetType" : "NSETT_SELF",
-          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_UP",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_UP_BREAK",
           "m_BuffLifeTurn" : 0,
-          "SkillCoolturnDownValue" : 1,
           "Stats" : 
           [
             {
@@ -1765,7 +1763,7 @@
           "m_BuffTargetType" : "NSETT_MYTEAM_ALL_NOT_SELF",
           "m_BuffStrID" : "BI_SPEED_GAUGE_UP",
           "m_BuffLifeTurn" : 0,
-          "SpeedGaugeRate" : 2000,
+          "SpeedGaugeRate" : 3000,
           "m_Condition" : 
           {
             "m_ActiveType" : "NSEAT_SKILL_END",
@@ -3008,7 +3006,7 @@
           "AfterChangeSkillStrId" : "NKM_UNIT_S_INCOGNITA_LANDGRAVE_SPECIAL2",
           "m_Condition" : 
           {
-            "m_ActiveType" : "NSEAT_BATTLE_START",
+            "m_ActiveType" : "NSEAT_AFTER_SPAWN",
             "m_fActiveRate" : 10000
           }
         },
@@ -3076,6 +3074,56 @@
           {
             "m_ActiveType" : "NSEAT_SKILL_END",
             "m_fActiveRate" : 5000
+          }
+        },
+        {
+          "m_SEID" : 5102001,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5102001",
+          "m_SEDesc" : "SI_CHARM_DESC_5102001",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 52209,
+          "SeCoolTurn" : 1,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_ENFORCE",
+          "m_BuffLifeTurn" : 0,
+          "EnforceSkillIndex" : "NSI_SKILL_2_SPECIAL",
+          "EnforceAutoTargetId" : 10202,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5102002,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5102002",
+          "m_SEDesc" : "SI_CHARM_DESC_5102002",
+          "SubShowSELog" : "False",
+          "SkillConditionId" : 51142,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CHARM_5011020_1",
+          "m_BuffLifeTurn" : 0,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5102003,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5102003",
+          "m_SEDesc" : "SI_CHARM_DESC_5102003",
+          "SubShowSELog" : "False",
+          "SkillConditionId" : 51143,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CHARM_5011020_1",
+          "m_BuffLifeTurn" : 0,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
           }
         },
         {
@@ -3261,17 +3309,11 @@
           "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5102701",
           "m_SEDesc" : "SI_CHARM_DESC_5102701",
           "SubShowSELog" : "True",
-          "SkillConditionId" : 51037,
+          "SkillConditionId" : 51138,
           "SeCoolTurn" : 0,
           "m_BuffTargetType" : "NSETT_SELF",
-          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_UP",
-          "m_BuffLifeTurn" : 0,
-          "Stats" : 
-          [
-            {
-              "NKM_STAT_TYPE_RATE" : 10000
-            }
-          ],
+          "m_BuffStrID" : "BI_RECON_AMULET_4",
+          "m_BuffLifeTurn" : 1,
           "m_Condition" : 
           {
             "m_ActiveType" : "NSEAT_SKILL_START",
@@ -3283,30 +3325,15 @@
           "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5102702",
           "m_SEDesc" : "SI_CHARM_DESC_5102702",
           "SubShowSELog" : "True",
-          "SkillConditionId" : 51037,
-          "SeCoolTurn" : 0,
+          "SkillConditionId" : 59026,
+          "SeCoolTurn" : 3,
           "m_BuffTargetType" : "NSETT_SELF",
-          "m_BuffStrID" : "BI_SPECIAL_COOL_TURN_DOWN_ALL",
+          "m_BuffStrID" : "BI_NOVA_FORCE_UP",
           "m_BuffLifeTurn" : 0,
+          "NovaForceValue" : 4,
           "m_Condition" : 
           {
-            "m_ActiveType" : "NSEAT_SKILL_START",
-            "m_fActiveRate" : 10000
-          }
-        },
-        {
-          "m_SEID" : 5102703,
-          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5102703",
-          "m_SEDesc" : "SI_CHARM_DESC_5102703",
-          "SubShowSELog" : "True",
-          "SkillConditionId" : 32008,
-          "SeCoolTurn" : 0,
-          "m_BuffTargetType" : "NSETT_SELF",
-          "m_BuffStrID" : "BI_EXTRA_TURN",
-          "m_BuffLifeTurn" : 0,
-          "m_Condition" : 
-          {
-            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_ActiveType" : "NSEAT_TURN_START",
             "m_fActiveRate" : 10000
           }
         },
@@ -3622,11 +3649,99 @@
           }
         },
         {
+          "m_SEID" : 5103901,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5103901",
+          "m_SEDesc" : "SI_CHARM_DESC_5103901",
+          "SubShowSELog" : "True",
+          "RepeatBuffCount" : 2,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_ADJUSTTYPE_RESOURCE_MOON",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_TURN_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5103902,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5103902",
+          "m_SEDesc" : "SI_CHARM_DESC_5103902",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 1001,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_SUPER_ARMOR_DAMAGE",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_VALUE" : 1
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5103903,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5103903",
+          "m_SEDesc" : "SI_CHARM_DESC_5103903",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 8408,
+          "SeCoolTurn" : 3,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_ENFORCE",
+          "m_BuffLifeTurn" : 0,
+          "EnforceSkillIndex" : "NSI_SKILL_3_HYPER",
+          "EnforceAutoTargetId" : 16,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5104001,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5104001",
+          "m_SEDesc" : "SI_CHARM_DESC_5104001",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_DETECTIVE_SHERIFF_2",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5104002,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5104002",
+          "m_SEDesc" : "SI_CHARM_DESC_5104002",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 1157,
+          "SeCoolTurn" : 1,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_HYPER_COOL_TURN_DOWN",
+          "m_BuffLifeTurn" : 0,
+          "SkillCoolturnDownValue" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
           "m_SEID" : 5104101,
           "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5104101",
           "m_SEDesc" : "SI_CHARM_DESC_5104101",
           "SubShowSELog" : "True",
-          "SkillConditionId" : 35032,
+          "SkillConditionId" : 5000,
           "SeCoolTurn" : 0,
           "m_BuffTargetType" : "NSETT_SELF",
           "m_BuffStrID" : "BI_ENFORCE",
@@ -4182,6 +4297,297 @@
           "m_Condition" : 
           {
             "m_ActiveType" : "NSEAT_DAMAGE_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5105901,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5105901",
+          "m_SEDesc" : "SI_CHARM_DESC_5105901",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_HALLOWEEN_BEAMSWORD_1",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_TURN_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5105902,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5105902",
+          "m_SEDesc" : "SI_CHARM_DESC_5105902",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 4001,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_ENEMY_ALL",
+          "m_BuffStrID" : "BI_POISON",
+          "m_BuffLifeTurn" : 2,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106001,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106001",
+          "m_SEDesc" : "SI_CHARM_DESC_5106001",
+          "SubShowSELog" : "True",
+          "RepeatBuffCount" : 3,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_HALLOWEEN_ROD_2",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_TURN_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106002,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106002",
+          "m_SEDesc" : "SI_CHARM_DESC_5106002",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 51073,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CHARM_5011060_1",
+          "m_BuffLifeTurn" : 0,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106003,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106003",
+          "m_SEDesc" : "SI_CHARM_DESC_5106003",
+          "SubShowSELog" : "False",
+          "SkillConditionId" : 52175,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_ENFORCE",
+          "m_BuffLifeTurn" : 0,
+          "EnforceSkillIndex" : "NSI_SKILL_1_ATTACK",
+          "EnforceAutoTargetId" : 13,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106004,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106004",
+          "m_SEDesc" : "SI_CHARM_DESC_5106004",
+          "SubShowSELog" : "False",
+          "SkillConditionId" : 52175,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SKILL_COOL_TURN_DOWN",
+          "m_BuffLifeTurn" : 0,
+          "SkillCoolturnDownValue" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106101,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106101",
+          "m_SEDesc" : "SI_CHARM_DESC_5106101",
+          "SubShowSELog" : "False",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_SUPER_ARMOR_INFINITE",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_VALUE" : 1
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_BATTLE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106102,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106102",
+          "m_SEDesc" : "SI_CHARM_DESC_5106102",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CRUSH",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106103,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106103",
+          "m_SEDesc" : "SI_CHARM_DESC_5106103",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 31069,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_SUPER_ARMOR_DAMAGE",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_VALUE" : 1
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106401,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106401",
+          "m_SEDesc" : "SI_CHARM_DESC_5106401",
+          "SubShowSELog" : "True",
+          "RepeatBuffCount" : 2,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_ADJUSTTYPE_RESOURCE_SUN",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_TURN_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106402,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106402",
+          "m_SEDesc" : "SI_CHARM_DESC_5106402",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 8002,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_ATTACK_INCREASE",
+          "m_BuffLifeTurn" : 2,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106403,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106403",
+          "m_SEDesc" : "SI_CHARM_DESC_5106403",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 2003,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SPEED_GAUGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 5000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106404,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106404",
+          "m_SEDesc" : "SI_CHARM_DESC_5106404",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 2003,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_MYTEAM_ALL_NOT_SELF",
+          "m_BuffStrID" : "BI_SPEED_GAUGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 1500,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106501,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106501",
+          "m_SEDesc" : "SI_CHARM_DESC_5106501",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_DRESS_LANTERN_1",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106502,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106502",
+          "m_SEDesc" : "SI_CHARM_DESC_5106502",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_DRESS_LANTERN_1",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_TURN_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106503,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106503",
+          "m_SEDesc" : "SI_CHARM_DESC_5106503",
+          "SubShowSELog" : "False",
+          "SkillConditionId" : 1002,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_VAMPIRISM",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 5000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5106504,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_5106504",
+          "m_SEDesc" : "SI_CHARM_DESC_5106504",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 2002,
+          "SeCoolTurn" : 4,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SPECIAL_COOL_TURN_DOWN",
+          "m_BuffLifeTurn" : 0,
+          "SkillCoolturnDownValue" : 0,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
             "m_fActiveRate" : 10000
           }
         },
@@ -5331,6 +5737,26 @@
           }
         },
         {
+          "m_SEID" : 6002101,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_BOSS_RUSH_ASSASSIN_BUFF_02",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_BOSS_RUSH_ASSASSIN_BUFF_02",
+          "SubShowSELog" : "False",
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_VAMPIRISM_INFINITE",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 1500
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_BATTLE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
           "m_SEID" : 9101101,
           "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_CHALLENGE_COSMOGATE_SET_01_01",
           "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_CHALLENGE_COSMOGATE_SET_01_01",
@@ -6339,6 +6765,48 @@
           }
         },
         {
+          "m_SEID" : 9400102,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_01_02",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_01_02",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAR_CHALLENGE_EX_1",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 400
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9400103,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_01_03",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_01_03",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAR_CHALLENGE_EX_1",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 300
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
           "m_SEID" : 9400201,
           "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_02",
           "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_02",
@@ -6352,6 +6820,50 @@
           [
             {
               "NKM_STAT_TYPE_RATE" : -500
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9400202,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_02_02",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_02_02",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_AUTO_ENEMY_ONE",
+          "AutoTargetId" : 17,
+          "m_BuffStrID" : "BI_STAR_CHALLENGE_EX_2",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : -400
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9400203,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_02_03",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_02_03",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_AUTO_ENEMY_ONE",
+          "AutoTargetId" : 17,
+          "m_BuffStrID" : "BI_STAR_CHALLENGE_EX_2",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : -300
             }
           ],
           "m_Condition" : 
@@ -6435,6 +6947,909 @@
           "m_Condition" : 
           {
             "m_ActiveType" : "NSEAT_AFTER_SPAWN",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9400701,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_07",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_07",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SPEED_GAUGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 500,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9400801,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_08",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_08",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SUPER_ARMOR_DAMAGE_BAN",
+          "m_BuffLifeTurn" : 2,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_AFTER_SPAWN",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9400901,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_09",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_09",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 2107,
+          "m_fBuffActiveRate" : 10000,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_AUTO_ENEMY",
+          "AutoTargetId" : 21,
+          "m_BuffStrID" : "BI_SPEED_GAUGE_DOWN",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 2000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END"
+          }
+        },
+        {
+          "m_SEID" : 9400902,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_09_02",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_09_02",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 2107,
+          "m_fBuffActiveRate" : 10000,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_AUTO_ENEMY",
+          "AutoTargetId" : 21,
+          "m_BuffStrID" : "BI_SPEED_GAUGE_DOWN",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 1000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END"
+          }
+        },
+        {
+          "m_SEID" : 9401001,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_10",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_10",
+          "SubShowSELog" : "True",
+          "m_fBuffActiveRate" : 10000,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_AUTO_ENEMY",
+          "AutoTargetId" : 21,
+          "m_BuffStrID" : "BI_BLEEDING",
+          "m_BuffLifeTurn" : 2,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END"
+          }
+        },
+        {
+          "m_SEID" : 9401101,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_11",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_11",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_SUPER_ARMOR_DAMAGE",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_VALUE" : 1
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9401102,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_11_02",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_11_02",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_SUPER_ARMOR_DAMAGE",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_VALUE" : 1
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9401201,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_12",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_12",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_HYPER_COOL_TURN_DOWN_ALL",
+          "m_BuffLifeTurn" : 0,
+          "SkillCoolturnDownValue" : 0,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9401301,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_13",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_13",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 6500,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAR_CHALLENGE_EX_4",
+          "m_BuffLifeTurn" : 0,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9401401,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_14",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_14",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_DELETEDEBUFF",
+          "m_BuffLifeTurn" : 0,
+          "BuffDeleteCount" : 2,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9401501,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_15",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_15",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_AUTO_ENEMY_ONE",
+          "AutoTargetId" : 4,
+          "m_BuffStrID" : "BI_NOVA_FORCE_DOWN",
+          "m_BuffLifeTurn" : 0,
+          "NovaForceValue" : 2,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9401601,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_16",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_16",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 35536,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_REDUCE",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 3000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9401701,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_17",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_17",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 35537,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SPEED_GAUGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 1000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9401801,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_18",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_18",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 32163,
+          "m_fBuffActiveRate" : 10000,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_AUTO_ENEMY",
+          "AutoTargetId" : 21,
+          "m_BuffStrID" : "BI_SPEED_GAUGE_DOWN",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 2000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END"
+          }
+        },
+        {
+          "m_SEID" : 9401901,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_19",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_19",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 55531,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SPEED_GAUGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 800,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402001,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_20",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_20",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 35538,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SPEED_GAUGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 1000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402101,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_21",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_21",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_DISPARITY_WINGS_WHITE_BOSS_COSMO_11",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 1000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402201,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_22",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_22",
+          "SubShowSELog" : "True",
+          "m_fBuffActiveRate" : 10000,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_AUTO_ENEMY",
+          "AutoTargetId" : 21,
+          "m_BuffStrID" : "BI_HYPER_COOL_TURN_UP",
+          "m_BuffLifeTurn" : 0,
+          "SkillCoolturnUpValue" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END"
+          }
+        },
+        {
+          "m_SEID" : 9402301,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_23",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_23",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 5000,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAR_CHALLENGE_EX_5",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402302,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_23_02",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 35036,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_DEBUFFBAN_CAN_NOT_DISPEL",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402303,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_23_03",
+          "SubShowSELog" : "False",
+          "SkillConditionId" : 35036,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_DELETE_SPECIFIC_BUFF",
+          "m_BuffLifeTurn" : 0,
+          "BuffDeleteCount" : 0,
+          "DeleteSpecificBuffStrId" : "BI_STAR_CHALLENGE_EX_5",
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402401,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_24",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_24",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 31010,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 2000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402501,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_25",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_25",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 32167,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_ENEMY_ALL",
+          "m_BuffStrID" : "BI_ADD_DAMAGE_1",
+          "m_BuffLifeTurn" : 0,
+          "AddDamageTargetType" : "NSETT_SELF",
+          "AddDamageStatType" : "NST_ATK",
+          "AddDamageRate" : 3000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402601,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_26",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_26",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 9800,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAR_CHALLENGE_EX_6",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 500
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DIE",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402701,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_27",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_27",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAR_CHALLENGE_EX_7",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 3000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402702,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_27_02",
+          "SubShowSELog" : "False",
+          "SkillConditionId" : 58805,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAR_CHALLENGE_EX_7",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 3000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402703,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_27_03",
+          "SubShowSELog" : "False",
+          "SkillConditionId" : 58806,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAR_CHALLENGE_EX_7",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 2000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402704,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_27_04",
+          "SubShowSELog" : "False",
+          "SkillConditionId" : 58807,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAR_CHALLENGE_EX_7",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 1000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402705,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_27_05",
+          "SubShowSELog" : "False",
+          "SkillConditionId" : 58808,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_DELETE_SPECIFIC_BUFF",
+          "m_BuffLifeTurn" : 0,
+          "BuffDeleteCount" : 0,
+          "DeleteSpecificBuffStrId" : "BI_STAR_CHALLENGE_EX_7",
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402801,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_28",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_28",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 2107,
+          "m_fBuffActiveRate" : 10000,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_AUTO_ENEMY",
+          "AutoTargetId" : 21,
+          "m_BuffStrID" : "BI_DELETEBUFF_NONEFFECTHIT",
+          "m_BuffLifeTurn" : 0,
+          "BuffDeleteCount" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9402901,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_29",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_29",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 55505,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_REDUCE_SKILL_ENEMY_ONE",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 2000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9403001,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_30",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_30",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 2002,
+          "m_fBuffActiveRate" : 10000,
+          "m_BuffTargetType" : "NSETT_ENEMY_ALL",
+          "m_BuffStrID" : "BI_CORRUPTED_TREE_BOSS_1",
+          "m_BuffLifeTurn" : 3,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END"
+          }
+        },
+        {
+          "m_SEID" : 9403101,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_31",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_31",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 1161,
+          "m_fBuffActiveRate" : 10000,
+          "m_BuffTargetType" : "NSETT_AUTO_ENEMY",
+          "AutoTargetId" : 10,
+          "m_BuffStrID" : "BI_ADD_DAMAGE_1",
+          "m_BuffLifeTurn" : 0,
+          "AddDamageTargetType" : "NSETT_SELF",
+          "AddDamageStatType" : "NST_ATK",
+          "AddDamageRate" : 3000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START"
+          }
+        },
+        {
+          "m_SEID" : 9403201,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_32",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_32",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 2000,
+          "m_fBuffActiveRate" : 10000,
+          "m_BuffTargetType" : "NSETT_MYTEAM_ALL_NOT_SELF",
+          "m_BuffStrID" : "BI_SPEED_GAUGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 2500,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END"
+          }
+        },
+        {
+          "m_SEID" : 9403301,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_33",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_33",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 5509,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_REDUCE",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 3000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9403401,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_34",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_34",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 5000,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAR_CHALLENGE_EX_8",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9403402,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_34_02",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 35037,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_ENEMY_ALL",
+          "m_BuffStrID" : "BI_ADD_DAMAGE_1",
+          "m_BuffLifeTurn" : 0,
+          "AddDamageTargetType" : "NSETT_SELF",
+          "AddDamageStatType" : "NST_ATK",
+          "AddDamageRate" : 3000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9403501,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_35",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_35",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_UP_INFINITE",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 7500
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_BATTLE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9403601,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_36",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_36",
+          "SubShowSELog" : "True",
+          "AfterActiveSkillSe" : true,
+          "SkillConditionId" : 2001,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_DEMORAIGIS_CORE_LIGHT_1",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9403602,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_36_02",
+          "AfterActiveSkillSe" : true,
+          "SkillConditionId" : 2002,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_DEMORAIGIS_CORE_LIGHT_1",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9500101,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_01_01",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_01_01",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_DEFENSE_INCREASE",
+          "m_BuffLifeTurn" : 3,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_AFTER_SPAWN",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9500201,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_02_01",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_02_01",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_SUPER_ARMOR_INFINITE",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_VALUE" : 5
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_AFTER_SPAWN",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9500301,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_03_01",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_03_01",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_REDUCE_INFINITE",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 3000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_AFTER_SPAWN",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9500401,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_04_01",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_04_01",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_UP_INFINITE",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 1500
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_AFTER_SPAWN",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9500501,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_01_02",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_01_02",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_REDUCE_INFINITE",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 3000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9500601,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_02_02",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_02_02",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_SUPER_ARMOR_INFINITE",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_VALUE" : 5
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_AFTER_SPAWN",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9500701,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_03_02",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_03_02",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_UP_INFINITE",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 1500
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9500801,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_04_02",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_04_02",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SPEED_INCREASE",
+          "m_BuffLifeTurn" : 3,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 9500901,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_05_02",
+          "m_SEDesc" : "SI_DESC_COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_05_02",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SPEED_GAUGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 5000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
             "m_fActiveRate" : 10000
           }
         },
@@ -8391,7 +9806,7 @@
           "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_50640102",
           "m_SEDesc" : "SI_CHARM_DESC_50640102",
           "SubShowSELog" : "True",
-          "SkillConditionId" : 35034,
+          "SkillConditionId" : 5000,
           "SeCoolTurn" : 0,
           "m_BuffTargetType" : "NSETT_SELF",
           "m_BuffStrID" : "BI_ENFORCE",
@@ -8630,7 +10045,7 @@
           "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_50640161",
           "m_SEDesc" : "SI_CHARM_DESC_50640161",
           "SubShowSELog" : "True",
-          "SkillConditionId" : 35034,
+          "SkillConditionId" : 5000,
           "SeCoolTurn" : 0,
           "m_bNoReuse" : true,
           "m_BuffTargetType" : "NSETT_SELF",
@@ -8650,7 +10065,7 @@
           "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_50640162",
           "m_SEDesc" : "SI_CHARM_DESC_50640162",
           "SubShowSELog" : "True",
-          "SkillConditionId" : 35034,
+          "SkillConditionId" : 5000,
           "SeCoolTurn" : 0,
           "m_bNoReuse" : true,
           "m_BuffTargetType" : "NSETT_SELF",
@@ -9341,6 +10756,624 @@
           "m_Condition" : 
           {
             "m_ActiveType" : "NSEAT_BATTLE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5750012,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_53700112",
+          "m_SEDesc" : "SI_CHARM_DESC_RATE_HIT_EVADE_BATTLE_START",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_EFFECT_HIT_INFINITE",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 400
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_BATTLE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5750013,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_53700113",
+          "m_SEDesc" : "SI_CHARM_DESC_RATE_HIT_EVADE_BATTLE_START",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_EFFECT_EVADE_INFINITE",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 400
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_BATTLE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400011,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000011",
+          "m_SEDesc" : "SI_CHARM_DESC_54000011",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CHARM_54000011",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400021,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000021",
+          "m_SEDesc" : "SI_CHARM_DESC_54000021",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 5507,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CHARM_54000021",
+          "m_BuffLifeTurn" : 0,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400031,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000031",
+          "m_SEDesc" : "SI_CHARM_DESC_54000031",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_HEAL",
+          "m_BuffLifeTurn" : 0,
+          "HealTargetType" : "NSETT_SELF",
+          "HealStatType" : "NST_HP",
+          "HealRate" : 3000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400041,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000041",
+          "m_SEDesc" : "SI_CHARM_DESC_54000041",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 2163,
+          "SeCoolTurn" : 1,
+          "m_BuffTargetType" : "NSETT_TARGET",
+          "m_BuffStrID" : "BI_ADD_DAMAGE_1",
+          "m_BuffLifeTurn" : 0,
+          "AddDamageTargetType" : "NSETT_SELF",
+          "AddDamageStatType" : "NST_ATK",
+          "AddDamageRate" : 2500,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400051,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000051",
+          "m_SEDesc" : "SI_CHARM_DESC_54000051",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 8003,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CHARM_54000051",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400061,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000061",
+          "m_SEDesc" : "SI_CHARM_DESC_54000061",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 5506,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_REDUCE",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 1500
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400071,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000071",
+          "m_SEDesc" : "SI_CHARM_DESC_54000071",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_SUPER_ARMOR_INFINITE",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_VALUE" : 3
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_BATTLE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400081,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000081",
+          "m_SEDesc" : "SI_CHARM_DESC_54000081",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 1115,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 3000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400091,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000091",
+          "m_SEDesc" : "SI_CHARM_DESC_54000091",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 5513,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_REDUCE",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 2000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400101,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000101",
+          "m_SEDesc" : "SI_CHARM_DESC_54000101",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 8003,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_BARRIER",
+          "m_BuffLifeTurn" : 2,
+          "BarrierTargetType" : "NSETT_SELF",
+          "BarrierStatType" : "NST_ATK",
+          "BarrierRate" : 5000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400111,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000111",
+          "m_SEDesc" : "SI_CHARM_DESC_54000111",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SKILL_NULLIFIER",
+          "m_BuffLifeTurn" : 1,
+          "SkillNullifierValue" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400121,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000121",
+          "m_SEDesc" : "SI_CHARM_DESC_54000121",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 9800,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SPEED_GAUGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 10000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DIE",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400122,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000122",
+          "m_SEDesc" : "SI_CHARM_DESC_54000122",
+          "SubShowSELog" : "False",
+          "SkillConditionId" : 9800,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_HYPER_COOL_TURN_DOWN",
+          "m_BuffLifeTurn" : 0,
+          "SkillCoolturnDownValue" : 0,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DIE",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400131,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000131",
+          "m_SEDesc" : "SI_CHARM_DESC_54000131",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 2166,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_TARGET",
+          "m_BuffStrID" : "BI_BURN",
+          "m_BuffLifeTurn" : 2,
+          "EffectHitCheck" : false,
+          "ForceApplyEffect" : true,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400141,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000141",
+          "m_SEDesc" : "SI_CHARM_DESC_54000141",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 8003,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_NOVA_FORCE_UP",
+          "m_BuffLifeTurn" : 0,
+          "NovaForceValue" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400151,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000151",
+          "m_SEDesc" : "SI_CHARM_DESC_54000151",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CHARM_54000151",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_BATTLE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400161,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000161",
+          "m_SEDesc" : "SI_CHARM_DESC_54000161",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 2020,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CHARM_54000161",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400171,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000171",
+          "m_SEDesc" : "SI_CHARM_DESC_54000171",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CHARM_54000171",
+          "m_BuffLifeTurn" : 1,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 300
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400181,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000181",
+          "m_SEDesc" : "SI_CHARM_DESC_54000181",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SKILL_COOL_TURN_DOWN",
+          "m_BuffLifeTurn" : 0,
+          "SkillCoolturnDownValue" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400191,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000191",
+          "m_SEDesc" : "SI_CHARM_DESC_54000191",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 1160,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CHARM_54000191",
+          "m_BuffLifeTurn" : 0,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400201,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000201",
+          "m_SEDesc" : "SI_CHARM_DESC_54000201",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 1152,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 2000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000,
+            "m_GTurnOver" : 15
+          }
+        },
+        {
+          "m_SEID" : 5400202,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000202",
+          "m_SEDesc" : "SI_CHARM_DESC_54000202",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_REDUCE",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 1000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_START",
+            "m_fActiveRate" : 10000,
+            "m_GTurnOver" : 15
+          }
+        },
+        {
+          "m_SEID" : 5400211,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000211",
+          "m_SEDesc" : "SI_CHARM_DESC_54000211",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_ATTACK_AMPLIFICATION",
+          "m_BuffLifeTurn" : 2,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400221,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000221",
+          "m_SEDesc" : "SI_CHARM_DESC_54000221",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CHARM_54000221",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400231,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000231",
+          "m_SEDesc" : "SI_CHARM_DESC_54000231",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 2020,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CHARM_54000231",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400241,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000241",
+          "m_SEDesc" : "SI_CHARM_DESC_54000241",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CHARM_54000241",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400251,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000251",
+          "m_SEDesc" : "SI_CHARM_DESC_54000251",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 3,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_BARRIER",
+          "m_BuffLifeTurn" : 1,
+          "BarrierTargetType" : "NSETT_SELF",
+          "BarrierStatType" : "NST_HP",
+          "BarrierRate" : 500,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_TURN_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400261,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000261",
+          "m_SEDesc" : "SI_CHARM_DESC_54000261",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 5021,
+          "SeCoolTurn" : 3,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SPEED_GAUGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 3000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400271,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000271",
+          "m_SEDesc" : "SI_CHARM_DESC_54000271",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_BADGE",
+          "m_BuffLifeTurn" : 2,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400272,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000272",
+          "m_SEDesc" : "SI_CHARM_DESC_54000271",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_EFFECT_HIT_AMPLIFICATION",
+          "m_BuffLifeTurn" : 2,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400281,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000281",
+          "m_SEDesc" : "SI_CHARM_DESC_54000281",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_BADGE",
+          "m_BuffLifeTurn" : 2,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400282,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000282",
+          "m_SEDesc" : "SI_CHARM_DESC_54000281",
+          "SubShowSELog" : "True",
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_EFFECT_EVADE_AMPLIFICATION",
+          "m_BuffLifeTurn" : 2,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_WAVE_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 5400291,
+          "m_SEStrID" : "COND_BATTLE_EFFECT_CHARM_54000291",
+          "m_SEDesc" : "SI_CHARM_DESC_54000291",
+          "SubShowSELog" : "True",
+          "SkillConditionId" : 4004,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CHARM_54000291",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
             "m_fActiveRate" : 10000
           }
         },

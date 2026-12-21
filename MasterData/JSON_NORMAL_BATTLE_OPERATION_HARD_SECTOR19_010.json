@@ -1,0 +1,36 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [ 
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MINION_OPERATION_08",// 추적자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_PUNISHER_ARMOR_BLACK_BOSS_HARD_19",// 공허 말살자
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "AddStatData": { //31~35 섹터 하드 대비 약화 스탯 조정
+              "NST_NV_RATE_ATK": 1000
+            },
+            "ChangeAdjustType": "NUAT_SUN" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MINION_OPERATION_08",// 추적자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER" //메인 속성 타입
+          }
+        ]
+      }
+    ]
+  }
+}

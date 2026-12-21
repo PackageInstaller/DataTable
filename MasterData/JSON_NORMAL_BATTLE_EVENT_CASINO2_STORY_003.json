@@ -1,0 +1,33 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_3_B",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_CASINO_PISTOL_BLACK_EVENT_STROY_00",//픽서
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_CASINO_FIGHTER_BLACK_EVENT_STROY_00",//바운서
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_CASINO_FIGHTER_BLACK_EVENT_STROY_00",//바운서
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_CASINO_PISTOL_BLACK_EVENT_STROY_00",//픽서
+            "AllSkillAvailable": true
+          }
+        ]
+      }
+    ]
+  }
+}

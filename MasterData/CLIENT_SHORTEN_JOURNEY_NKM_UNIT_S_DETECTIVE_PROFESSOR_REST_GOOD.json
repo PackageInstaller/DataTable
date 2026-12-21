@@ -1,0 +1,35 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_REST_GOOD",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 4,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "CURRENT_TOWN_REST",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SMILE",
+      "EmotionEffect": "FUN"
+    },
+    {
+      "Uid": 3,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "<color=#F7BE45>프로페서M</color>은 충분한 휴식 덕에 기운이 넘쳐 보인다.\r\n",
+      "UnitTalk_ENG": "<color=#F7BE45>Professor M</color> is brimming with energy after getting some high-quality rest.\n",
+      "UnitTalk_JPN": "<color=#F7BE45>プロフェッサーM</color>は、十分に休んだおかげでいつもより元気そうだ。",
+      "UnitTalk_CHN": "<color=#F7BE45>M教授</color>充分休息后，看起来精神十足。",
+      "UnitTalk_TWN": "<color=#F7BE45>M教授</color>充分休息後，看起來精神十足。",
+      "UnitTalk_FRA": "<color=#F7BE45>Professeur M</color> semble plein d'énergie grâce à son repos.\n\"",
+      "UnitTalk_DEU": "<color=#F7BE45>Professor M</color> wirkt dank ausreichender Ruhe voller Energie.\n\"",
+      "UnitTalk_ESP": "<color=#F7BE45>Profesor M</color> parece lleno de energía gracias a un descanso suficiente.\r\n",
+      "UnitTalk_PRT": "<color=#F7BE45>Professor M</color> parece cheio de energia graças ao descanso.",
+      "UnitTalk_THA": "<color=#F7BE45>ศาสตราจารย์ M</color> ดูมีพลังเต็มเปี่ยมจากการพักผ่อนอย่างเพียงพอ",
+      "UnitTalk_IND": "<color=#F7BE45>Profesor M</color> terlihat bersemangat berkat istirahat yang cukup.",
+      "UnitTalk_VIE": "<color=#F7BE45>Giáo sư M</color> trông tràn đầy năng lượng nhờ được nghỉ ngơi đầy đủ.",
+      "TalkTime": 0.03
+    }
+  ]
+}

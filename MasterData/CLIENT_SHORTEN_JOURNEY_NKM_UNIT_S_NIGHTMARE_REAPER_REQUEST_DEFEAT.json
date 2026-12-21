@@ -10,7 +10,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_CANDLE",
-      "UnitStrId": "NKM_UNIT_NPC_NIGHTMARE_REAPER",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD"
     },
     {
@@ -24,14 +24,13 @@
       "UnitTalk_JPN": "依頼を失敗した<color=#F7BE45>[CHARACTER_NAME]</color>は、これを夢の中のことにしてしまおうかと尋ねる。",
       "UnitTalk_CHN": "未能完成委托的<color=#F7BE45>[CHARACTER_NAME]</color>问我是不是对她失望了。",
       "UnitTalk_TWN": "未能完成委託的<color=#F7BE45>[CHARACTER_NAME]</color>問我是不是對她失望了。",
-      "UnitTalk_FRA": "« <color=#F7BE45>[CHARACTER_NAME]</color>, me demande-t-il si je suis déçu(e) d'elle pour avoir échoué la mission. »",
+      "UnitTalk_FRA": "Demande si <color=#F7BE45>[CHARACTER_NAME]</color> est déçu de lui-même pour avoir échoué la mission.",
       "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color> fragt sich, ob ich von ihr enttäuscht bin, weil sie die Mission nicht geschafft hat.",
-      "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> pregunta si está decepcionado por fallar la misión.",
+      "UnitTalk_ESP": "Pregunta si <color=#F7BE45>[CHARACTER_NAME]</color> está decepcionado consigo mismo por fallar la misión.",
       "UnitTalk_PRT": "O <color=#F7BE45>[CHARACTER_NAME]</color> pergunta se você está desapontado(a) por ter falhado na missão.",
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ถามว่าเธอผิดหวังในตัวเองที่ทำภารกิจล้มเหลวหรือเปล่า",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> bertanya apakah dia mengecewakanmu karena gagal dalam misi.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> hỏi liệu cô ấy có thất vọng về bản thân vì đã thất bại trong nhiệm vụ không.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> पूछती है कि क्या मैं उससे निराश हूँ क्योंकि वह खोज में विफल रही।",
       "TalkTime": 0.03
     },
     {
@@ -55,7 +54,6 @@
           "JumpAnchorStringId_THA": "ไม่เป็นไรหรอกนะ ครั้งหน้าทำให้ดีกว่านี้ก็ได้",
           "JumpAnchorStringId_IND": "Tidak apa-apa. Kamu bisa melakukan yang lebih baik lain kali.",
           "JumpAnchorStringId_VIE": "Không sao đâu. Lần sau bạn có thể làm tốt hơn mà.",
-          "JumpAnchorStringId_HIN": "कोई बात नहीं। तुम अगली बार बेहतर कर सकती हो।",
           "JumpAnchorId": "REWARD_ANCHOR_1"
         },
         {
@@ -72,7 +70,6 @@
           "JumpAnchorStringId_THA": "มอบโพชั่นพลังชีวิตให้",
           "JumpAnchorStringId_IND": "Memberikan Ramuan Vitalitas.",
           "JumpAnchorStringId_VIE": "Đã trao một Bình Thuốc Sinh Lực.",
-          "JumpAnchorStringId_HIN": "एक जीवन शक्ति औषधि देती है।",
           "JumpAnchorId": "REWARD_ANCHOR_2"
         }
       ]
@@ -84,7 +81,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_SUCCESS",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_NIGHTMARE_REAPER",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE"
     },
     {
@@ -105,7 +102,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color>ดูโล่งใจและยิ้มอย่างอ่อนโยน",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> terlihat lega dan tersenyum lembut.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> trông nhẹ nhõm và mỉm cười dịu dàng.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> राहत महसूस कर रही थी और धीरे से मुस्कुराई।",
       "TalkTime": 0.03
     },
     {
@@ -115,7 +111,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_FAIL",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_NIGHTMARE_REAPER",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "EmotionEffect": "STRESS"
     },
@@ -137,7 +133,6 @@
       "UnitTalk_THA": "ไหล่ของ<color=#F7BE45>[CHARACTER_NAME]</color>ห่อลงอย่างอ่อนแรง…",
       "UnitTalk_IND": "Bahu <color=#F7BE45>[CHARACTER_NAME]</color> terkulai lemah…",
       "UnitTalk_VIE": "Vai của <color=#F7BE45>[CHARACTER_NAME]</color> rũ xuống một cách yếu ớt…",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> के कंधे निराशा से झुक गए…",
       "TalkTime": 0.03
     },
     {
@@ -147,7 +142,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_NIGHTMARE_REAPER",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE"
     },
     {
@@ -168,7 +163,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color>ดูสดใสขึ้นหลังจากได้รับโพชั่น",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> senang setelah menerima ramuan itu.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> vui vẻ hẳn lên sau khi nhận được bình thuốc.",
-      "UnitTalk_HIN": "औषधि मिलने के बाद <color=#F7BE45>[CHARACTER_NAME]</color> खुश हुई।",
       "TalkTime": 0.03
     }
   ]

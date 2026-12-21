@@ -1,0 +1,27 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_SPREADER_ELITEBONE_BLACK_ELITE_OPERATION_08",// 맹목의 전파자
+            "AllSkillAvailable": true,
+            "IsElite": true,
+            "ChangeAdjustType": "NUAT_CHAOS" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_SPREADER_ELITEBONE_BLACK_ELITE_OPERATION_08",// 맹목의 전파자
+            "AllSkillAvailable": true,
+            "IsElite": true,
+            "ChangeAdjustType": "NUAT_CHAOS" //메인 속성 타입
+          }
+        ]
+      }
+    ]
+  }
+}

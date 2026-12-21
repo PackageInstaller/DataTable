@@ -17,7 +17,7 @@
       "Uid": 4,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "흐암~, 잠이라는 건 어찌하여 자도 자도 모자란 것인지…",
       "UnitTalk_ENG": "*Yawn* Why is it that no matter how much I sleep, it never feels like enough?",
@@ -31,14 +31,13 @@
       "UnitTalk_THA": "ฮาว~ เหตุใดหนอ การนอนหลับถึงได้ไม่เคยพอเสียที ไม่ว่าจะหลับไปเท่าใดก็ตาม...",
       "UnitTalk_IND": "Haaah~, mengapa tidur ini selalu terasa kurang, tak peduli seberapa banyak aku terlelap…",
       "UnitTalk_VIE": "Hàm~, cớ sao mà giấc ngủ, dù đã ngủ mãi, vẫn cứ thiếu thốn thế này…",
-      "UnitTalk_HIN": "हम्म~, यह निद्रा भी कैसी वस्तु है, जितना भी शयन करूँ, कभी पूर्ण नहीं होती…",
       "TalkTime": 0.03
     },
     {
       "Uid": 5,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SPECIAL",
       "UnitTalk_KOR": "그래도 푹 자서 그런지, 몸도 가볍고 머리도 맑아진 것 같구나.",
       "UnitTalk_ENG": "Still, after a good rest, my body feels lighter and my mind clearer.",
@@ -52,14 +51,13 @@
       "UnitTalk_THA": "ถึงกระนั้น พอได้หลับใหลเต็มที่แล้ว ร่างกายข้าก็เบาขึ้น ศีรษะก็ปลอดโปร่งขึ้นด้วยหนอ",
       "UnitTalk_IND": "Namun, karena telah terlelap pulas, tubuhku terasa ringan dan pikiranku pun jernih, rupanya.",
       "UnitTalk_VIE": "Có lẽ vì đã ngủ một giấc thật sâu, mà cơ thể ta cũng nhẹ nhõm và đầu óc cũng minh mẫn hơn hẳn.",
-      "UnitTalk_HIN": "फिर भी, अच्छी निद्रा के उपरांत, मेरा शरीर हल्का और मस्तिष्क स्वच्छ प्रतीत हो रहा है।",
       "TalkTime": 0.03
     },
     {
       "Uid": 6,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "USN_UI_REST_START",
       "EmotionEffect": "EMARK",
       "UnitTalk_KOR": "아, 방금 좋은 영감이 떠올랐다. 어서 적어둬야겠어!",
@@ -74,7 +72,6 @@
       "UnitTalk_THA": "โอ้! พลันบังเกิดแรงบันดาลใจอันดีงามขึ้นแล้ว! ข้าต้องรีบจารึกไว้โดยพลัน!",
       "UnitTalk_IND": "Oh! Ilham nan elok baru saja menjelma. Patutlah segera kutuliskan!",
       "UnitTalk_VIE": "À, vừa nảy ra một cảm hứng tuyệt vời! Ta phải mau chóng ghi lại mới được!",
-      "UnitTalk_HIN": "अहो, अभी-अभी एक उत्तम प्रेरणा उत्पन्न हुई है! मुझे इसे तुरंत अंकित कर लेना चाहिए!",
       "TalkTime": 0.03
     },
     {

@@ -1,0 +1,188 @@
+﻿{
+  "$schema": "../../../../../../../DataSchema/UnitScript.jsonc",
+  "_Version": 5,
+  "Data": {
+    "PresetJsonFileName": "JSON_UT_NKM_UNIT_MON_WENDIGO_SNOW_BOSS.txt",
+    "BattleStates": [
+      {
+        "StateName": "USN_ATTACK",
+        "SoundEvents": [
+          {
+            "EventFrame": 3,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_WEIRD_ATK_VOICE.wav"
+            ]
+          }, 
+          {
+            "EventFrame": 3,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_JUMP_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 16,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_STEP.wav"
+            ]
+          },
+          {
+            "EventFrame": 33,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_WHOOSH_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 37,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_VOICE_06.wav"
+            ]
+          },
+          {
+            "EventFrame": 49,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_HIT.wav"
+            ]
+          },
+          {
+            "EventFrame": 78,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_ROCK.wav"
+            ]
+          },
+          {
+            "EventFrame": 99,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_STEP_02.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_SPECIAL",
+        "SoundEvents": [
+          {
+            "EventFrame": 3,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_WEIRD_ATK_VOICE_02.wav"
+            ]
+          }, 
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_ICE_IMPACT.wav"
+            ]
+          },
+          {
+            "EventFrame": 8,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_VOICE.wav"
+            ]
+          },
+          {
+            "EventFrame": 23,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_JUMP.wav"
+            ]
+          },
+          {
+            "EventFrame": 38,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_ICE_IMPACT_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 61,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_ICE_IMPACT_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 76,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_WHOOSH.wav"
+            ]
+          },
+          {
+            "EventFrame": 93,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_GROUND_02.wav"
+            ]
+          }        
+        ]
+      },
+      {
+        "StateName": "USN_HYPER",
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 200,
+            "ReActType": "NRT_DAMAGE_A",
+            "SlowSpeedDef": 0.1,
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.3,
+            "EffectData": {
+              "EffectName": "VFX_HIT_UNIT_MON_WENDIGO_WEIRD_BLACK_HYP_HIT.prefab",
+              "EffectHeight": "BVH_BODY"            
+            },
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 20,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_WEIRD_ATK_VOICE_03.wav"
+            ]
+          }, 
+          {
+            "EventFrame": 1,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_WHOOSH_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 17,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_ICE_IMPACT_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 37,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_VOICE_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 63,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_CHEST_HIT.wav"
+            ]
+          },
+          {
+            "EventFrame": 95,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_HOWLING_WIND.wav"
+            ]
+          },
+          {
+            "EventFrame": 142,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_VOICE_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 181,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_VOICE_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 197,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_WENDIGO_SNOW_WHITE_SLASH.wav"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

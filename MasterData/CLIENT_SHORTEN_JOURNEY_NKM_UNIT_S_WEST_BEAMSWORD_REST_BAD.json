@@ -11,7 +11,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_REST",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD"
     },
     {
@@ -27,12 +27,11 @@
       "UnitTalk_TWN": "<color=#F7BE45>[CHARACTER_NAME]</color>似乎還殘留著疲勞。",
       "UnitTalk_FRA": "<color=#F7BE45>[CHARACTER_NAME]</color> semble encore fatigué.",
       "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color> scheint noch müde zu sein.",
-      "UnitTalk_ESP": "A <color=#F7BE45>[CHARACTER_NAME]</color> parece tener cansancio.",
+      "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> parece tener fatiga residual.",
       "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> ainda parece cansado.",
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ดูเหมือนจะยังเหนื่อยอยู่",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> masih terlihat lelah.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> có vẻ vẫn còn mệt mỏi.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> अभी भी थकी हुई लग रही है।",
       "TalkTime": 0.03
     }
   ]

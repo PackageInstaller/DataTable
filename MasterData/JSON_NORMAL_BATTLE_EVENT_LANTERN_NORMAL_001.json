@@ -1,0 +1,26 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_RAID_BOSS_A",
+        "MapCameraType": "NMCT_RAID_BATTLE_01",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_DISPARITY_WINGS_WHITE_BOSS_EVENT_00", // 괴리의 표상 
+            "IsBoss": true,
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -1500,
+              "NST_NV_RATE_HP": -2000,
+              "NST_NV_RATE_TURN_SPEED": -1000
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

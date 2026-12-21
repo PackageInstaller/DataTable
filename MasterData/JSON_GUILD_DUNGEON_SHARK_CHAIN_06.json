@@ -1,0 +1,43 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_B",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_06",  // 베테랑 해적단원
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_PIRATE_SWORD_RED_GUILDRAID_06",  // 베테랑 해적단원
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AllSkillAvailable": true
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_RAID_BOSS_SUMMER",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_SHARK_CHAIN_BLUE_BOSS_GUILDRAID_06",  // 심해의 폭군
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            // "ChangeAdjustType": "NUAT_SUN",
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -2000,
+              "NST_NV_RATE_HP": 5000,
+              "NST_NV_RATE_DEF": 5000
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_REQUEST_DEFEAT",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "CURRENT_TOWN_CANDLE",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "ANGRY",
+      "EmotionEffect": "DESPAIR"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "<color=#F7BE45>[CHARACTER_NAME]</color>(은)는 의뢰에 실패한 자신이 납득되지 않는 것 같다.",
+      "UnitTalk_ENG": "<color=#F7BE45>[CHARACTER_NAME]</color> is in disbelief over her failure to complete the quest.",
+      "UnitTalk_JPN": "<color=#F7BE45>[CHARACTER_NAME]</color>は、依頼に失敗した自分に納得できないようだ。",
+      "UnitTalk_CHN": "<color=#F7BE45>[CHARACTER_NAME]</color>似乎无法接受自己运行委托失败的事实。",
+      "UnitTalk_TWN": "<color=#F7BE45>[CHARACTER_NAME]</color>似乎無法接受自己執行委託失敗的事實。",
+      "UnitTalk_FRA": "<color=#F7BE45>[CHARACTER_NAME]</color> ne semble pas accepter son échec.",
+      "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color> kann das Scheitern des Auftrags wohl nicht akzeptieren.",
+      "UnitTalk_ESP": "Parece que <color=#F7BE45>[CHARACTER_NAME]</color> no acepta haber fallado la misión.",
+      "UnitTalk_PRT": "Parece que <color=#F7BE45>[CHARACTER_NAME]</color> não se conforma por ter falhado na missão.",
+      "UnitTalk_THA": "ดูเหมือน <color=#F7BE45>[CHARACTER_NAME]</color> จะยอมรับไม่ได้ที่ตัวเองทำภารกิจล้มเหลว",
+      "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> tampaknya tidak bisa menerima kegagalannya dalam komisi.",
+      "UnitTalk_VIE": "Có vẻ <color=#F7BE45>[CHARACTER_NAME]</color> không thể chấp nhận việc mình thất bại trong nhiệm vụ.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 8,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "JumpAnchorData": [
+        {
+          "Uid": 1,
+          "JumpAnchorStringId_KOR": "무리한 것 같은데, 쉬는 게 어때?",
+          "JumpAnchorStringId_ENG": "You look like you've overdone it. Why not take a break?",
+          "JumpAnchorStringId_JPN": "無理してるみたいだし、休んだらどうだ？",
+          "JumpAnchorStringId_CHN": "妳好像太勉强自己了，要不要休息一下？",
+          "JumpAnchorStringId_TWN": "妳好像太勉強自己了，要不要休息一下？",
+          "JumpAnchorStringId_FRA": "Tu as trop forcé. Et si tu te reposais ?",
+          "JumpAnchorStringId_DEU": "Du überforderst dich offenbar. Wie wäre es mit einer Pause?",
+          "JumpAnchorStringId_ESP": "Te has esforzado demasiado, ¿por qué no descansas?",
+          "JumpAnchorStringId_PRT": "Você parece ter exagerado. Que tal descansar um pouco?",
+          "JumpAnchorStringId_THA": "ดูเหมือนจะฝืนเกินไปแล้วนะ พักหน่อยดีไหม?",
+          "JumpAnchorStringId_IND": "Sepertinya kamu terlalu memaksakan diri, bagaimana kalau istirahat?",
+          "JumpAnchorStringId_VIE": "Trông cậu có vẻ quá sức rồi, hay là nghỉ ngơi chút đi?",
+          "JumpAnchorId": "REWARD_ANCHOR_1"
+        },
+        {
+          "Uid": 2,
+          "JumpAnchorStringId_KOR": "이걸 마시면 좀 나아질지도 몰라.",
+          "JumpAnchorStringId_ENG": "Maybe drinking this will help.",
+          "JumpAnchorStringId_JPN": "これを飲めば、少しは楽になるかもしれない。",
+          "JumpAnchorStringId_CHN": "喝了这个说不定会好一点。",
+          "JumpAnchorStringId_TWN": "喝了這個說不定會好一點。",
+          "JumpAnchorStringId_FRA": "Si tu bois ceci, tu te sentiras peut-être mieux.",
+          "JumpAnchorStringId_DEU": "Wenn du das trinkst, geht es dir vielleicht wieder besser.",
+          "JumpAnchorStringId_ESP": "Si bebes esto, tal vez te sientas mejor.",
+          "JumpAnchorStringId_PRT": "Talvez se sinta melhor se beber isto.",
+          "JumpAnchorStringId_THA": "ดื่มนี่สักหน่อย อาจจะรู้สึกดีขึ้นก็ได้นะ",
+          "JumpAnchorStringId_IND": "Minum ini mungkin akan membuatmu merasa lebih baik.",
+          "JumpAnchorStringId_VIE": "Uống cái này vào có lẽ sẽ thấy khá hơn đấy.",
+          "JumpAnchorId": "REWARD_ANCHOR_2"
+        }
+      ]
+    },
+    {
+      "Uid": 12,
+      "JumpAnchorInfo": "JUMPANCHOR_1_SUCCESS",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "NORMAL",
+      "EmotionEffect": "FUN"
+    },
+    {
+      "Uid": 3,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "기운을 차린 <color=#F7BE45>[CHARACTER_NAME]</color>(은)는 후일을 도모했다.",
+      "UnitTalk_ENG": "<color=#F7BE45>[CHARACTER_NAME]</color> took a short break to prepare for another attempt.",
+      "UnitTalk_JPN": "元気を取り戻した<color=#F7BE45>[CHARACTER_NAME]</color>は、再起を期した。",
+      "UnitTalk_CHN": "<color=#F7BE45>[CHARACTER_NAME]</color>打起精神，决定重整旗鼓，等下次再讨回颜面。",
+      "UnitTalk_TWN": "<color=#F7BE45>[CHARACTER_NAME]</color>打起精神，決定重整旗鼓，等下次再討回顏面。",
+      "UnitTalk_FRA": "<color=#F7BE45>[CHARACTER_NAME]</color> a repris des forces pour préparer la suite.",
+      "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color> hat wieder Mut gefasst und plant für die Zukunft.",
+      "UnitTalk_ESP": "Tras recuperar el ánimo, <color=#F7BE45>[CHARACTER_NAME]</color> planeó su próximo intento.",
+      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> recuperou o ânimo e planejou o futuro.",
+      "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ที่ฟื้นกำลังกลับมาได้ วางแผนเตรียมพร้อมสำหรับวันข้างหน้า",
+      "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> yang telah pulih kembali bersiap untuk kesempatan berikutnya.",
+      "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> lấy lại tinh thần và chuẩn bị cho cơ hội sau.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 13,
+      "JumpAnchorInfo": "JUMPANCHOR_1_FAIL",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "CURRENT_CHARACTER",
+      "EmotionEffect": "STRESS"
+    },
+    {
+      "Uid": 4,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "<color=#F7BE45>[CHARACTER_NAME]</color>(은)는 자존심이 몹시 상한 것 같다...",
+      "UnitTalk_ENG": "<color=#F7BE45>[CHARACTER_NAME]</color>'s pride was wounded...",
+      "UnitTalk_JPN": "<color=#F7BE45>[CHARACTER_NAME]</color>は、プライドがひどく傷ついたようだ…",
+      "UnitTalk_CHN": "<color=#F7BE45>[CHARACTER_NAME]</color>的自尊心似乎严重受创…",
+      "UnitTalk_TWN": "<color=#F7BE45>[CHARACTER_NAME]</color>的自尊心似乎嚴重受創…",
+      "UnitTalk_FRA": "La fierté de <color=#F7BE45>[CHARACTER_NAME]</color> semble très touchée...",
+      "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color>s Stolz scheint tief verletzt zu sein...",
+      "UnitTalk_ESP": "El orgullo de <color=#F7BE45>[CHARACTER_NAME]</color> parece estar muy herido...",
+      "UnitTalk_PRT": "Parece que o orgulho de <color=#F7BE45>[CHARACTER_NAME]</color> ficou muito ferido...",
+      "UnitTalk_THA": "ดูเหมือนศักดิ์ศรีของ <color=#F7BE45>[CHARACTER_NAME]</color> จะถูกทำลายอย่างหนัก...",
+      "UnitTalk_IND": "Harga diri <color=#F7BE45>[CHARACTER_NAME]</color> tampaknya sangat terluka...",
+      "UnitTalk_VIE": "Có vẻ lòng tự trọng của <color=#F7BE45>[CHARACTER_NAME]</color> đã bị tổn thương nghiêm trọng...",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 14,
+      "JumpAnchorInfo": "JUMPANCHOR_2",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "NORMAL",
+      "EmotionEffect": "FUN"
+    },
+    {
+      "Uid": 6,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "<color=#F7BE45>[CHARACTER_NAME]</color>(은)는 부쩍 기운을 되찾은 것 같다.",
+      "UnitTalk_ENG": "<color=#F7BE45>[CHARACTER_NAME]</color> seemed to have regained much of her energy.",
+      "UnitTalk_JPN": "<color=#F7BE45>[CHARACTER_NAME]</color>は、だいぶ元気を取り戻したようだ。",
+      "UnitTalk_CHN": "<color=#F7BE45>[CHARACTER_NAME]</color>似乎恢复了不少精神。",
+      "UnitTalk_TWN": "<color=#F7BE45>[CHARACTER_NAME]</color>似乎恢復了不少精神。",
+      "UnitTalk_FRA": "<color=#F7BE45>[CHARACTER_NAME]</color> semble avoir bien retrouvé ses forces.",
+      "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color> scheint sichtlich neue Kraft geschöpft zu haben.",
+      "UnitTalk_ESP": "Parece que <color=#F7BE45>[CHARACTER_NAME]</color> ha recuperado bastante el ánimo.",
+      "UnitTalk_PRT": "Parece que <color=#F7BE45>[CHARACTER_NAME]</color> recuperou bastante o ânimo.",
+      "UnitTalk_THA": "ดูเหมือน <color=#F7BE45>[CHARACTER_NAME]</color> จะกลับมากระปรี้กระเปร่าขึ้นมาก",
+      "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> tampaknya sudah kembali bersemangat.",
+      "UnitTalk_VIE": "Có vẻ <color=#F7BE45>[CHARACTER_NAME]</color> đã lấy lại tinh thần rất nhiều.",
+      "TalkTime": 0.03
+    }
+  ]
+}

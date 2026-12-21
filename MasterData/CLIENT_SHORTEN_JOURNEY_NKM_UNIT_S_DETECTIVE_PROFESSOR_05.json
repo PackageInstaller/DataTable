@@ -1,0 +1,35 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_05",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_OFFICE_01.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "ANGRY",
+      "EmotionEffect": "EMARK"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "교수가 내게 집착하기 시작했다.",
+      "UnitTalk_ENG": "The Professor is starting to become obsessed with me...",
+      "UnitTalk_JPN": "教授が私に執着し始めた。",
+      "UnitTalk_CHN": "教授开始对我执着起来。",
+      "UnitTalk_TWN": "教授開始對我執著起來。",
+      "UnitTalk_FRA": "Le professeur s'est mis à m'obséder.",
+      "UnitTalk_DEU": "Der Professor begann, mich zu verfolgen.",
+      "UnitTalk_ESP": "El profesor empezó a obsesionarse conmigo.",
+      "UnitTalk_PRT": "O professor começou a se obcecar por mim.",
+      "UnitTalk_THA": "อาจารย์เริ่มหมกมุ่นกับฉันแล้ว",
+      "UnitTalk_IND": "Profesor mulai terobsesi padaku.",
+      "UnitTalk_VIE": "Giáo sư bắt đầu ám ảnh tôi.",
+      "TalkTime": 0.03
+    }
+  ]
+}

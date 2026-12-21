@@ -11,7 +11,7 @@
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_TRAINING",
       "StartBgmFileName": "MUSIC_REQUEST_FAILED.mp3",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "으으… 이런 실수를…?",
       "UnitTalk_ENG": "Ugh... How could I make such a mistake...?",
@@ -25,7 +25,6 @@
       "UnitTalk_THA": "อื้อออ… พลาดได้ไงเนี่ย…?",
       "UnitTalk_IND": "Ugh… Kesalahan seperti ini…?",
       "UnitTalk_VIE": "Ư… Sao mình lại mắc lỗi như vậy chứ…?",
-      "UnitTalk_HIN": "उफ़… यह कैसी गलती…?",
       "TalkTime": 0.03
     },
     {
@@ -44,7 +43,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "쿠쿠…! 훈련 중인데 그렇게 갑자기 움직이면 어떡해.",
       "UnitTalk_ENG": "Kuku...! We're in the middle of training. You can't just move around like that.",
@@ -58,7 +57,6 @@
       "UnitTalk_THA": "คูคู…! กำลังฝึกอยู่แท้ ๆ จะขยับกะทันหันแบบนั้นไม่ได้นะ",
       "UnitTalk_IND": "Kuku…! Kita sedang latihan. Kalau kamu tiba-tiba bergerak begitu, bagaimana?",
       "UnitTalk_VIE": "Kuku…! Đang huấn luyện mà tự tiện di chuyển là sao hả?",
-      "UnitTalk_HIN": "कुकु…! हम ट्रेनिंग कर रहे हैं, तुम ऐसे अचानक कैसे हिल सकते हो?",
       "TalkTime": 0.03
     },
     {
@@ -67,7 +65,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "얌전히 있으라고 분명히 말했는데. ",
       "UnitTalk_ENG": "I told you to stay still. ",
       "UnitTalk_JPN": "大人しくしてなさいって言ったのに。 ",
@@ -80,7 +78,6 @@
       "UnitTalk_THA": "ฉันบอกให้เธออยู่นิ่ง ๆ แล้วแท้ ๆ นะ",
       "UnitTalk_IND": "Aku sudah bilang untuk diam.",
       "UnitTalk_VIE": "Chị đã bảo phải đứng yên rồi mà.",
-      "UnitTalk_HIN": "मैंने तुम्हें स्थिर रहने के लिए कहा था। ",
       "TalkTime": 0.03
     },
     {
@@ -89,7 +86,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "한번 말해서는 못 알아듣는 거야?",
       "UnitTalk_ENG": "How many times do I have to tell you the same thing?",
@@ -103,7 +100,6 @@
       "UnitTalk_THA": "พูดแค่ครั้งเดียวไม่เข้าใจเหรอ?",
       "UnitTalk_IND": "Apa kamu tidak mengerti hanya dengan sekali bicara?",
       "UnitTalk_VIE": "Chẳng lẽ nói một lần em không hiểu sao?",
-      "UnitTalk_HIN": "क्या तुम्हें एक बार में समझ नहीं आता?",
       "TalkTime": 0.03
     },
     {
@@ -112,7 +108,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "후우… 단장님, 다시 한번 가죠. ",
       "UnitTalk_ENG": "*Sigh* Captain, let's go again. ",
       "UnitTalk_JPN": "ふぅ…団長さん、もう一度やりますよ。 ",
@@ -125,7 +121,6 @@
       "UnitTalk_THA": "เฮ้อ… ผู้บัญชาการคะ เราไปกันอีกครั้งนะคะ",
       "UnitTalk_IND": "Haaah… Komandan, ayo kita ulangi lagi.",
       "UnitTalk_VIE": "Hừ… Đội trưởng, chúng ta làm lại lần nữa.",
-      "UnitTalk_HIN": "उफ़… कैप्टन, चलो फिर से करते हैं। ",
       "TalkTime": 0.03
     },
     {
@@ -134,7 +129,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "방금 건 집중이 흐트러져서 실수한 거니까 무효예요. ",
       "UnitTalk_ENG": "That last one doesn't count. I got distracted, that's all. ",
@@ -148,7 +143,6 @@
       "UnitTalk_THA": "เมื่อกี้ฉันเสียสมาธิไปนิดหน่อยเลยพลาดไป ถือว่าเป็นโมฆะนะคะ",
       "UnitTalk_IND": "Yang tadi tidak dihitung. Aku kehilangan fokus, itu saja.",
       "UnitTalk_VIE": "Vừa rồi là do em mất tập trung nên mới mắc lỗi, không tính đâu nhé.",
-      "UnitTalk_HIN": "वह पिछली बार की गलती थी क्योंकि मेरा ध्यान भटक गया था, इसलिए वह मान्य नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -165,14 +159,13 @@
           "JumpAnchorStringId_JPN": "今日はここまでにしよう。",
           "JumpAnchorStringId_CHN": "今天就到这里吧。",
           "JumpAnchorStringId_TWN": "今天就到這裡吧。",
-          "JumpAnchorStringId_FRA": "Faisons une pause pour aujourd'hui.",
-          "JumpAnchorStringId_DEU": "Heute machen wir Schluss.",
-          "JumpAnchorStringId_ESP": "Terminemos por hoy.",
-          "JumpAnchorStringId_PRT": "Vamos parar por aqui hoje.",
-          "JumpAnchorStringId_THA": "วันนี้พอแค่นี้ก่อนนะคะ",
-          "JumpAnchorStringId_IND": "Mari kita akhiri untuk hari ini.",
-          "JumpAnchorStringId_VIE": "Hôm nay đến đây thôi.",
-          "JumpAnchorStringId_HIN": "आज के लिए बस इतना ही करते हैं।",
+          "JumpAnchorStringId_FRA": "Arrêtons là.",
+          "JumpAnchorStringId_DEU": "Genug für heute.",
+          "JumpAnchorStringId_ESP": "Hasta aquí hoy.",
+          "JumpAnchorStringId_PRT": "Chega por hoje.",
+          "JumpAnchorStringId_THA": "วันนี้พอแค่นี้",
+          "JumpAnchorStringId_IND": "Cukup hari ini.",
+          "JumpAnchorStringId_VIE": "Hôm nay tới đây thôi.",
           "JumpAnchorId": "REWARD_ANCHOR_1"
         },
         {
@@ -182,14 +175,13 @@
           "JumpAnchorStringId_JPN": "本当に続けられる？",
           "JumpAnchorStringId_CHN": "还能继续吗？",
           "JumpAnchorStringId_TWN": "還能繼續嗎？",
-          "JumpAnchorStringId_FRA": "Tu es sûre de vouloir continuer ?",
-          "JumpAnchorStringId_DEU": "Bist du sicher, dass du weitermachen willst?",
-          "JumpAnchorStringId_ESP": "¿Estás seguro de que quieres continuar?",
-          "JumpAnchorStringId_PRT": "Tem certeza de que quer continuar?",
-          "JumpAnchorStringId_THA": "คุณแน่ใจนะว่าจะไปต่อ?",
-          "JumpAnchorStringId_IND": "Apa kamu yakin ingin melanjutkan?",
-          "JumpAnchorStringId_VIE": "Tiếp tục cũng được chứ?",
-          "JumpAnchorStringId_HIN": "क्या तुम वाकई जारी रखना चाहते हो?",
+          "JumpAnchorStringId_FRA": "On continue ?",
+          "JumpAnchorStringId_DEU": "Weitermachen?",
+          "JumpAnchorStringId_ESP": "¿Puedes seguir?",
+          "JumpAnchorStringId_PRT": "Quer continuar?",
+          "JumpAnchorStringId_THA": "ทำต่อจะดีเหรอ?",
+          "JumpAnchorStringId_IND": "Bisa lanjut?",
+          "JumpAnchorStringId_VIE": "Tiếp tục được chứ?",
           "JumpAnchorId": "REWARD_ANCHOR_2"
         },
         {
@@ -200,13 +192,12 @@
           "JumpAnchorStringId_CHN": "递给她活力药水。",
           "JumpAnchorStringId_TWN": "遞給她活力藥水。",
           "JumpAnchorStringId_FRA": "Donne une potion de vitalité.",
-          "JumpAnchorStringId_DEU": "Händigt einen Vitalitätstrank aus.",
+          "JumpAnchorStringId_DEU": "Vitaltrank überreichen.",
           "JumpAnchorStringId_ESP": "Entrega una poción de vitalidad.",
           "JumpAnchorStringId_PRT": "Entregue uma Poção de Vitalidade.",
           "JumpAnchorStringId_THA": "มอบน้ำยาเพิ่มพลังให้",
           "JumpAnchorStringId_IND": "Berikan Ramuan Vitalitas.",
           "JumpAnchorStringId_VIE": "Đưa Thuốc Hồi Phục.",
-          "JumpAnchorStringId_HIN": "एक जीवन शक्ति औषधि दो।",
           "JumpAnchorId": "REWARD_ANCHOR_3"
         }
       ]
@@ -218,7 +209,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_SUCCESS",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "USN_UI_REST_START",
       "UnitTalk_KOR": "흐음~ 계속해도 괜찮은데.",
       "UnitTalk_ENG": "Hmm... I could keep going.",
@@ -232,7 +223,6 @@
       "UnitTalk_THA": "อืม~ ทำต่อก็ได้นะ",
       "UnitTalk_IND": "Hmm... Aku bisa terus melanjutkan.",
       "UnitTalk_VIE": "Hừm~ Tiếp tục cũng được thôi.",
-      "UnitTalk_HIN": "हम्म… मैं तो जारी रख सकती हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -241,20 +231,19 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "…뭐, 단장님이 그렇게 말한다면야.",
       "UnitTalk_ENG": "...Well, if you say so, Captain.",
       "UnitTalk_JPN": "…まぁ、団長さんがそう言うなら。",
       "UnitTalk_CHN": "…不过团长都这么说了。",
       "UnitTalk_TWN": "…不過團長都這麼說了。",
-      "UnitTalk_FRA": "…Bon, si le Capitaine le dit.",
+      "UnitTalk_FRA": "…Bon, si le Directeur le dit.",
       "UnitTalk_DEU": "…Nun, wenn der Kommandant das sagt.",
-      "UnitTalk_ESP": "…Bueno, si usted lo dice, Capitán.",
+      "UnitTalk_ESP": "…Si el Director lo dice.",
       "UnitTalk_PRT": "…Bem, se o Comandante disser isso.",
       "UnitTalk_THA": "…ถ้าผู้บัญชาการพูดแบบนั้นล่ะก็",
       "UnitTalk_IND": "…Baiklah, jika Komandan berkata begitu.",
-      "UnitTalk_VIE": "…Thôi được, nếu Đội trưởng đã nói vậy.",
-      "UnitTalk_HIN": "…ठीक है, अगर कैप्टन ऐसा कहते हैं।",
+      "UnitTalk_VIE": "…Thôi được, nếu Chỉ huy đã nói vậy.",
       "TalkTime": 0.03
     },
     {
@@ -263,7 +252,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "그럼 남은 시간은 뭐할까요?",
       "UnitTalk_ENG": "Then what should we do with the remaining time?",
@@ -277,7 +266,6 @@
       "UnitTalk_THA": "งั้นเวลาที่เหลือเราจะทำอะไรกันดีคะ?",
       "UnitTalk_IND": "Lalu, apa yang harus kita lakukan dengan sisa waktu ini?",
       "UnitTalk_VIE": "Vậy thời gian còn lại chúng ta làm gì đây?",
-      "UnitTalk_HIN": "तो बचे हुए समय में हम क्या करें?",
       "TalkTime": 0.03
     },
     {
@@ -286,7 +274,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "저번에 봐둔 그럴듯한 디저트 카페가 있는데, 같이 가실래요?",
       "UnitTalk_ENG": "I saw a promising dessert cafe the other day. Wanna go together?",
       "UnitTalk_JPN": "この前から気になってたカフェがあるんですけど、一緒に行きます？",
@@ -299,7 +287,6 @@
       "UnitTalk_THA": "ฉันเจอร้านของหวานน่าสนใจเมื่อวันก่อน ไปด้วยกันไหมคะ?",
       "UnitTalk_IND": "Aku melihat kafe hidangan penutup yang menarik tempo hari, mau pergi bersama?",
       "UnitTalk_VIE": "Hôm trước em có thấy một quán cà phê tráng miệng khá hay, chúng ta cùng đi nhé?",
-      "UnitTalk_HIN": "मैंने पिछली बार एक अच्छी डेज़र्ट कैफे देखी थी, क्या हम साथ चलेंगे?",
       "TalkTime": 0.03
     },
     {
@@ -315,12 +302,11 @@
       "UnitTalk_TWN": "吞了吞口水的莉迪亞離開了訓練場。",
       "UnitTalk_FRA": "Lydia a changé son goût et est sortie du terrain d'entraînement.",
       "UnitTalk_DEU": "Lydia leckte sich die Lippen und verließ den Trainingsplatz.",
-      "UnitTalk_ESP": "Lydia se relamió y salió del campo de entrenamiento.",
-      "UnitTalk_PRT": "Lydia lambeu os lábios e saiu do campo de treinamento.",
+      "UnitTalk_ESP": "Lidia se relamió y salió del campo.",
+      "UnitTalk_PRT": "Lídia, com água na boca, saiu do campo.",
       "UnitTalk_THA": "ลิเดียถอนหายใจแล้วเดินออกจากสนามฝึก",
-      "UnitTalk_IND": "Lydia mengganti rasa lidahnya dan pergi dari tempat latihan.",
+      "UnitTalk_IND": "Lydia yang menggigit bibirnya pergi keluar dari lapangan latihan.",
       "UnitTalk_VIE": "Lydia đã thay đổi khẩu vị và rời khỏi sân huấn luyện.",
-      "UnitTalk_HIN": "लिडया ने अपने होंठ चाटे और ट्रेनिंग ग्राउंड से चली गई।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -338,7 +324,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_FAIL",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "EmotionEffect": "QMARK",
       "UnitTalk_KOR": "…정말요? 여기서 그만해도 된다구요?",
       "UnitTalk_ENG": "...Really? You're saying we can stop here?",
@@ -352,7 +338,6 @@
       "UnitTalk_THA": "…จริงเหรอคะ? บอกว่าพอแค่นี้ก็ได้แล้วเหรอคะ?",
       "UnitTalk_IND": "…Benarkah? Kamu bilang kita bisa berhenti di sini?",
       "UnitTalk_VIE": "…Thật sao? Chúng ta có thể dừng lại ở đây ư?",
-      "UnitTalk_HIN": "…सच में? क्या आप कह रहे हैं कि हम यहीं रुक सकते हैं?",
       "TalkTime": 0.03
     },
     {
@@ -361,7 +346,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "아뇨… 뭐, 저야 편하고 좋은데.",
       "UnitTalk_ENG": "Well... not that I'm complaining.",
@@ -375,7 +360,6 @@
       "UnitTalk_THA": "เปล่าค่ะ… ฉันก็สบายดีค่ะ",
       "UnitTalk_IND": "Tidak… Yah, aku sih santai saja.",
       "UnitTalk_VIE": "À không… Chà, tôi thì thấy thoải mái và tốt thôi.",
-      "UnitTalk_HIN": "नहीं… खैर, मुझे तो आराम है।",
       "TalkTime": 0.03
     },
     {
@@ -384,7 +368,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "세레스 대장의 무지막지한 훈련 방식이 몸에 베어 버렸나…?",
       "UnitTalk_ENG": "Guess the rigorous training under Commander Ceres really got to me...?",
       "UnitTalk_JPN": "セレス隊長の無茶なトレーニングが、体に染みついちゃったとか…？",
@@ -397,7 +381,6 @@
       "UnitTalk_THA": "สงสัยวิธีการฝึกโหด ๆ ของผู้บัญชาการเซเรสจะติดตัวฉันไปแล้ว…?",
       "UnitTalk_IND": "Sepertinya metode latihan Komandan Ceres yang brutal sudah mendarah daging…?",
       "UnitTalk_VIE": "Chắc là do phương pháp huấn luyện tàn bạo của Đội trưởng Ceres đã ngấm vào người rồi…?",
-      "UnitTalk_HIN": "लगता है कमांडर सेरेस की कठोर ट्रेनिंग मुझ पर हावी हो गई है…?",
       "TalkTime": 0.03
     },
     {
@@ -406,7 +389,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "뭔가 덜 끝난 느낌이랄까…",
       "UnitTalk_ENG": "Feels like something's unfinished...",
@@ -420,7 +403,6 @@
       "UnitTalk_THA": "รู้สึกเหมือนมีอะไรยังไม่เสร็จสิ้นเลยค่ะ…",
       "UnitTalk_IND": "Rasanya seperti ada yang belum selesai…",
       "UnitTalk_VIE": "Cứ thấy thiếu thiếu gì đó…",
-      "UnitTalk_HIN": "कुछ अधूरा सा महसूस हो रहा है…",
       "TalkTime": 0.03
     },
     {
@@ -441,7 +423,6 @@
       "UnitTalk_THA": "ลีเดียเหลือบมองด้วยสีหน้าไม่พอใจเล็กน้อยแล้วจึงพักผ่อน",
       "UnitTalk_IND": "Lydia tampak agak tidak nyaman saat melirik dan beristirahat.",
       "UnitTalk_VIE": "Lydia liếc nhìn với vẻ hơi khó chịu rồi nghỉ ngơi.",
-      "UnitTalk_HIN": "लिडिया ने कुछ असंतुष्ट नज़र से देखा और फिर आराम किया।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -459,7 +440,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2_SUCCESS",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "그럼요.",
       "UnitTalk_ENG": "Of course.",
@@ -473,7 +454,6 @@
       "UnitTalk_THA": "แน่นอนค่ะ",
       "UnitTalk_IND": "Tentu saja.",
       "UnitTalk_VIE": "Tất nhiên rồi.",
-      "UnitTalk_HIN": "ज़रूर।",
       "TalkTime": 0.03
     },
     {
@@ -482,7 +462,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "같은 실수를 두 번이나 반복할 리가 없잖아요?",
       "UnitTalk_ENG": "There's no way I'd repeat the same mistake twice, right?",
       "UnitTalk_JPN": "同じミスを二回もする訳ないじゃないですか？",
@@ -495,7 +475,6 @@
       "UnitTalk_THA": "ฉันไม่ทำผิดพลาดซ้ำสองหรอกค่ะ จริงไหมคะ?",
       "UnitTalk_IND": "Tidak mungkin saya mengulangi kesalahan yang sama dua kali, kan?",
       "UnitTalk_VIE": "Làm sao tôi có thể lặp lại cùng một sai lầm đến hai lần được chứ?",
-      "UnitTalk_HIN": "मैं एक ही गलती दो बार क्यों दोहराऊँगी?",
       "TalkTime": 0.03
     },
     {
@@ -504,7 +483,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "이번에야말로 완벽하게 상황을 통제하는 모습을 보여드릴게요.",
       "UnitTalk_ENG": "This time, I'll show you how perfectly I can stay in control.",
@@ -518,7 +497,6 @@
       "UnitTalk_THA": "ครั้งนี้แหละค่ะ ฉันจะแสดงให้ดูว่าฉันควบคุมสถานการณ์ได้อย่างสมบูรณ์แบบ",
       "UnitTalk_IND": "Kali ini, saya akan menunjukkan kepada Anda bagaimana saya dapat mengendalikan situasi dengan sempurna.",
       "UnitTalk_VIE": "Lần này, tôi sẽ cho ngài thấy tôi kiểm soát tình hình hoàn hảo đến mức nào.",
-      "UnitTalk_HIN": "इस बार, मैं आपको दिखाऊँगी कि मैं स्थिति को कितनी अच्छी तरह नियंत्रित कर सकती हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -539,7 +517,6 @@
       "UnitTalk_THA": "ลีเดียตอบอย่างมั่นใจ และพิสูจน์คำพูดของเธอในการฝึกซ้อมครั้งต่อไป",
       "UnitTalk_IND": "Dengan jawaban yang percaya diri, Lydia membuktikan perkataannya dalam sesi latihan berikutnya.",
       "UnitTalk_VIE": "Lydia tự tin trả lời và đã chứng minh lời nói của mình trong buổi huấn luyện tiếp theo.",
-      "UnitTalk_HIN": "आत्मविश्वास से जवाब देते हुए, लिडिया ने अगले प्रशिक्षण सत्र में अपनी बात साबित कर दी।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -557,7 +534,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2_FAIL",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "후우… 괜찮아요.",
       "UnitTalk_ENG": "Whew... I can do it.",
       "UnitTalk_JPN": "ふぅ…大丈夫です。",
@@ -570,7 +547,6 @@
       "UnitTalk_THA": "ฮู่ว… ไม่เป็นไรค่ะ",
       "UnitTalk_IND": "Huuu… Tidak apa-apa.",
       "UnitTalk_VIE": "Phù… Không sao đâu.",
-      "UnitTalk_HIN": "हफ़… ठीक है।",
       "TalkTime": 0.03
     },
     {
@@ -579,7 +555,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "ANGRY",
       "EmotionEffect": "STRESS",
       "UnitTalk_KOR": "쿠쿠, 이번에는 말썽부리지 말고 한 번에 가자.",
@@ -594,7 +570,6 @@
       "UnitTalk_THA": "คูคู ครั้งนี้อย่าก่อเรื่องนะ ไปกันทีเดียวเลย",
       "UnitTalk_IND": "Kuku, kali ini jangan nakal dan ayo kita selesaikan sekaligus.",
       "UnitTalk_VIE": "Kuku, lần này đừng gây rắc rối nữa, chúng ta cùng làm một lần thôi.",
-      "UnitTalk_HIN": "कुकु, इस बार गड़बड़ मत करना और एक बार में ही कर लेते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -603,7 +578,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "또 귀찮게 굴면 혼낼 거니까.",
       "UnitTalk_ENG": "If you act up again, you're in for it.",
       "UnitTalk_JPN": "また余計なことしたら、ただじゃおかないからね。",
@@ -616,7 +591,6 @@
       "UnitTalk_THA": "ถ้าก่อกวนอีก ฉันจะลงโทษนะ",
       "UnitTalk_IND": "Kalau kamu merepotkan lagi, aku akan menghukummu.",
       "UnitTalk_VIE": "Nếu còn làm phiền nữa, tôi sẽ phạt đấy.",
-      "UnitTalk_HIN": "अगर तुमने फिर से परेशान किया, तो तुम्हें सज़ा मिलेगी।",
       "TalkTime": 0.03
     },
     {
@@ -637,7 +611,6 @@
       "UnitTalk_THA": "แม้จะกังวลที่ลีเดียหอบหายใจ แต่การฝึกซ้อมก็ดำเนินไปจนจบ",
       "UnitTalk_IND": "Meskipun napas Lydia terengah-engah, latihan tetap dilanjutkan sampai selesai.",
       "UnitTalk_VIE": "Dù lo lắng khi thấy Lydia thở hổn hển, buổi huấn luyện vẫn tiếp tục đến cùng.",
-      "UnitTalk_HIN": "लिडिया की तेज़ साँसें चिंताजनक थीं, लेकिन प्रशिक्षण अंत तक जारी रहा।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -655,7 +628,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_3",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "…음? 이거, 꽤 비싸지 않나요?",
       "UnitTalk_ENG": "...Huh? Isn't this kind of expensive?",
@@ -669,7 +642,6 @@
       "UnitTalk_THA": "…อืม? นี่มันค่อนข้างแพงไม่ใช่เหรอคะ?",
       "UnitTalk_IND": "…Hmm? Ini, bukankah cukup mahal?",
       "UnitTalk_VIE": "…Ưm? Cái này, khá đắt tiền đấy chứ?",
-      "UnitTalk_HIN": "…उम्म? क्या यह बहुत महंगा नहीं है?",
       "TalkTime": 0.03
     },
     {
@@ -678,7 +650,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "확실히, 이게 있으면 살짝 삐끗한 정도는 금방 낫겠네요.",
       "UnitTalk_ENG": "Well, this would definitely help with minor injuries.",
       "UnitTalk_JPN": "たしかに、ちょっとした怪我ならすぐ治りそうですね。",
@@ -691,7 +663,6 @@
       "UnitTalk_THA": "แน่นอนค่ะ ถ้ามีสิ่งนี้ อาการบาดเจ็บเล็กน้อยก็จะหายเร็วขึ้น",
       "UnitTalk_IND": "Pasti, jika ada ini, sedikit terkilir pun akan cepat sembuh.",
       "UnitTalk_VIE": "Chắc chắn rồi, có cái này thì những vết thương nhỏ sẽ lành nhanh thôi.",
-      "UnitTalk_HIN": "निश्चित रूप से, अगर यह है, तो हल्की चोटें तुरंत ठीक हो जाएँगी।",
       "TalkTime": 0.03
     },
     {
@@ -700,7 +671,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "후후. 앞으로도 훈련할 때마다 부탁해요, 단장님~?",
       "UnitTalk_ENG": "Hehe. You'll bring me one every time we train, okay, Captain?",
@@ -709,12 +680,11 @@
       "UnitTalk_TWN": "呵呵。以後訓練也拜託你準備給我囉，團長～？",
       "UnitTalk_FRA": "Huhu. À l'avenir, je vous le demanderai à chaque entraînement, Capitaine~ ?",
       "UnitTalk_DEU": "Hehe. Bitte bringen Sie mir auch in Zukunft bei jedem Training eines mit, Kommandant~?",
-      "UnitTalk_ESP": "Jeje. Por favor, tráigame uno cada vez que entrenemos, ¿Capitán~?",
+      "UnitTalk_ESP": "¡Jeje! ¿También me entrenará después, Capitán?",
       "UnitTalk_PRT": "Hehe. Por favor, traga-me sempre que treinarmos, Comandante~?",
       "UnitTalk_THA": "ฮิฮิ ฝากด้วยนะคะหัวหน้า~ ทุกครั้งที่เราฝึกซ้อมกันเลยนะคะ?",
       "UnitTalk_IND": "Hehe. Mohon bantuannya setiap kali kita berlatih nanti, Komandan~?",
       "UnitTalk_VIE": "Hì hì. Sau này mỗi lần huấn luyện, ngài cũng mang đến cho tôi nhé, Đội trưởng~?",
-      "UnitTalk_HIN": "हँसते हुए। कृपया हर बार प्रशिक्षण के दौरान मुझे यह दें, कैप्टन~?",
       "TalkTime": 0.03
     },
     {
@@ -723,7 +693,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "에이에이, 농담이에요 농담.",
       "UnitTalk_ENG": "I'm kidding, I'm kidding.",
@@ -737,7 +707,6 @@
       "UnitTalk_THA": "เอ๊ะเอ๋ ล้อเล่นค่ะ ล้อเล่น",
       "UnitTalk_IND": "Ayayay, bercanda kok, bercanda.",
       "UnitTalk_VIE": "Ấy ấy, đùa thôi mà, đùa thôi.",
-      "UnitTalk_HIN": "अरे-अरे, मज़ाक कर रही हूँ, मज़ाक।",
       "TalkTime": 0.03
     },
     {
@@ -746,7 +715,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_TRAINING_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "고마워요 단장님. 잘 마실게요.",
       "UnitTalk_ENG": "Thanks, Captain. I'll drink it well.",
       "UnitTalk_JPN": "ありがとうございます、団長さん。いただきますね。",
@@ -759,7 +728,6 @@
       "UnitTalk_THA": "ขอบคุณค่ะหัวหน้า ฉันจะดื่มให้หมดเลยนะคะ",
       "UnitTalk_IND": "Terima kasih, Komandan. Saya akan meminumnya dengan baik.",
       "UnitTalk_VIE": "Cảm ơn Đội trưởng. Tôi sẽ uống hết.",
-      "UnitTalk_HIN": "धन्यवाद, कप्तान। मैं इसे अच्छे से पीऊंगा।",
       "TalkTime": 0.03
     },
     {
@@ -780,7 +748,6 @@
       "UnitTalk_THA": "หลังจากดื่มยาโพชั่น สีหน้าของลีเดียก็สดใสขึ้นมาก",
       "UnitTalk_IND": "Setelah meminum ramuan, raut wajah Lydia menjadi jauh lebih cerah.",
       "UnitTalk_VIE": "Sau khi uống thuốc, sắc mặt của Lydia đã tươi tỉnh hơn hẳn.",
-      "UnitTalk_HIN": "पोशन पीने के बाद, लिडिया का रंग बहुत बेहतर हो गया।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },

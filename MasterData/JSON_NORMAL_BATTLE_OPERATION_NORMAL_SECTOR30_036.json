@@ -1,0 +1,39 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_WANDERER_PRICKLE_BLACK_MINION_OPERATION_07",// 배회자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_SUN" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_TUNER_CROWN_BLACK_BOSS_OP_30",// 공허 조율자
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "AddStatData": { //25 섹터부터 엘리트와 보스의 스탯 강화, 2.6.0 버전 난이도 완화 대상 섹터 (ATK: 4000 → 2500)
+              "NST_NV_RATE_ATK": 2500,
+              "NST_NV_RATE_HP": 3000,
+              "NST_TURN_SPEED" : 10, 
+              "NST_SUPER_ARMOR": 2 
+            },
+            "ChangeAdjustType": "NUAT_CHAOS" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_WANDERER_PRICKLE_BLACK_MINION_OPERATION_07",// 배회자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_SUN" //메인 속성 타입
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -10,13 +10,13 @@
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_REST",
       "StartBgmFileName": "MUSIC_CUTSCENE_17.mp3",
-      "UnitStrId": "NKM_UNIT_NPC_MAID_LANTERN"
+      "UnitStrId": "CURRENT_CHARACTER"
     },
     {
       "Uid": 2,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_MAID_LANTERN",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "간밤엔 무탈하셨나요, 단장님.",
       "UnitTalk_ENG": "Did you rest well through the night, Captain?",
       "UnitTalk_JPN": "昨夜はゆっくりお休みになれましたか、団長。",
@@ -28,14 +28,14 @@
       "UnitTalk_PRT": "Você passou bem a noite, Chefe?",
       "UnitTalk_THA": "เมื่อคืนนี้คุณปลอดภัยหรือไม่ครับ ท่านผู้บัญชาการ",
       "UnitTalk_IND": "Apakah Anda selamat semalam, Komandan?",
-      "UnitTalk_VIE": "Đêm qua cô an toàn phải không, Đại úy?",
+      "UnitTalk_VIE": "Đêm qua có an toàn không, Chỉ huy?",
       "TalkTime": 0.03
     },
     {
       "Uid": 3,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_MAID_LANTERN",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "아침에 시간이 조금 남아서, 오늘 필요한 것을 미리 준비해 두었답니다.",
       "UnitTalk_ENG": "I had a little time this morning, so I prepared what we'll need for today in advance.",
       "UnitTalk_JPN": "今朝は少し時間がありましたので、必要なものをあらかじめ準備しておきました。",
@@ -91,7 +91,7 @@
       "Uid": 6,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_MAID_LANTERN",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SPECIAL",
       "UnitTalk_KOR": "네, 단장님께서 신경 써주신 덕입니다.",
       "UnitTalk_ENG": "Yes, thanks to your concern, Captain.",
@@ -111,7 +111,7 @@
       "Uid": 7,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_MAID_LANTERN",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "평소와 다름없이 잘 수 있어 다행이랄까요.",
       "UnitTalk_ENG": "I'm glad I was able to sleep just as well as always.",
@@ -131,7 +131,7 @@
       "Uid": 8,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_MAID_LANTERN",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "이런 삶이 일상이 된 것이... 어쩐지 기쁘네요.",
       "UnitTalk_ENG": "It makes me oddly happy... that days like these have become my everyday.",
       "UnitTalk_JPN": "こんな日常を過ごせるようになったことに気づいたら…不思議と、嬉しくて。",
@@ -188,7 +188,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "CutsceneClear": "CLEARTEXT",
-      "UnitStrId": "NKM_UNIT_NPC_MAID_LANTERN",
+      "UnitStrId": "CURRENT_CHARACTER",
       "AutoHighlight": "LIGHT"
     }
   ]

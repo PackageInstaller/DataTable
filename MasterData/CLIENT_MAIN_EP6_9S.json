@@ -506,7 +506,7 @@
           "JumpAnchorStringId_JPN": "君にもよく分かって\nいないんだな？",
           "JumpAnchorStringId_CHN": "…意思是你也不太清楚吧？",
           "JumpAnchorStringId_TWN": "…意思是你也不太清楚吧？",
-          "JumpAnchorStringId_FRA": "…Tu ne sais pas bien non plus, c'est ce que tu dis ?",
+          "JumpAnchorStringId_FRA": "…Tu ne sais pas non plus, c'est ce que tu dis ?",
           "JumpAnchorStringId_DEU": "…Du kennst dich da auch nicht so gut aus, oder?",
           "JumpAnchorStringId_ESP": "…¿Así que tú tampoco lo sabes bien, verdad?",
           "JumpAnchorStringId_PRT": "…Você também não sabe bem, é?",
@@ -686,7 +686,7 @@
       "UnitTalk_JPN": "ええ。時間がリセットされた後、クゥクゥが教えてくれるんです。",
       "UnitTalk_CHN": "对，时间重置之后，是库库告诉我的。",
       "UnitTalk_TWN": "對，時間重置之後，是庫庫告訴我的。",
-      "UnitTalk_FRA": "Oui, le temps s'est réinitialisé et Coucou me l'a dit.",
+      "UnitTalk_FRA": "…Après que le temps ait été réinitialisé, Coucu m'a révélé.",
       "UnitTalk_DEU": "Ja, nachdem die Zeit zurückgesetzt wurde, hat Kuku es mir gesagt.",
       "UnitTalk_ESP": "Sí, el tiempo se reinició y luego Cuco me lo contó.",
       "UnitTalk_PRT": "Sim, depois que o tempo foi resetado, o Cuckoo me contou.",
@@ -706,7 +706,7 @@
       "UnitTalk_JPN": "前回、何が起きたのかを。",
       "UnitTalk_CHN": "连上一次发生过什么事都告诉我了。",
       "UnitTalk_TWN": "連上一次發生過什麼事都告訴我了。",
-      "UnitTalk_FRA": "Jusqu'à ce que quelque chose se soit passé la dernière fois.",
+      "UnitTalk_FRA": "Jusqu'à ce qui s'est passé la dernière fois.",
       "UnitTalk_DEU": "Bis zu dem Punkt, an dem letzte Woche etwas passiert ist.",
       "UnitTalk_ESP": "¿Qué pasó la última vez?",
       "UnitTalk_PRT": "O que aconteceu na última vez?",
@@ -732,7 +732,7 @@
       "UnitTalk_PRT": "Esse livro... você consegue se comunicar com ele?",
       "UnitTalk_THA": "หนังสือเล่มนั้น…สามารถสื่อสารกับคุณได้จริงๆ ใช่ไหม?",
       "UnitTalk_IND": "Buku itu… bisa berkomunikasi denganmu, maksudnya?",
-      "UnitTalk_VIE": "Ngươi… đang nói chuyện với ta sao?",
+      "UnitTalk_VIE": "Ý thuyền trưởng là… có thể giao tiếp với cuốn sách đó sao?",
       "TalkTime": 0.03,
       "TalkVoice": "MAIN_6_UNIT_S_VOYAGER_STRANIS_155.wav"
     },
@@ -899,12 +899,12 @@
           "JumpAnchorStringId_JPN": "クゥクゥを介してループの存在を認識している、という\n点は理解した。",
           "JumpAnchorStringId_CHN": "透过库库知道时间重复这点我理解了。",
           "JumpAnchorStringId_TWN": "透過庫庫知道時間重複這點我理解了。",
-          "JumpAnchorStringId_FRA": "J'ai compris que tu savais que Coco pouvait répéter le temps.",
+          "JumpAnchorStringId_FRA": "Je comprends que tu connaisses la répétition du temps grâce à Kuku.",
           "JumpAnchorStringId_DEU": "Ich verstehe, dass du durch Koko weißt, dass die Zeit sich wiederholt.",
-          "JumpAnchorStringId_ESP": "Entiendo que Coco conoce el ciclo del tiempo.",
-          "JumpAnchorStringId_PRT": "Entendi que você sabe sobre a repetição do tempo através de Coco.",
+          "JumpAnchorStringId_ESP": "Entiendo que sabes sobre el bucle temporal por Kuku.",
+          "JumpAnchorStringId_PRT": "Entendi que você sabe sobre o loop temporal pelo Kuku.",
           "JumpAnchorStringId_THA": "ฉันเข้าใจแล้วว่าคุณรู้เรื่องการวนซ้ำของเวลาผ่านทาง Cuckoo",
-          "JumpAnchorStringId_IND": "Aku mengerti bahwa kamu tahu pengulangan waktu melalui Kuku.",
+          "JumpAnchorStringId_IND": "Aku mengerti kau tahu tentang pengulangan waktu lewat Kuku.",
           "JumpAnchorStringId_VIE": "Tôi hiểu rằng bạn biết về vòng lặp thời gian thông qua Kuku."
         }
       ]
@@ -927,7 +927,7 @@
           "JumpAnchorStringId_PRT": "Então… agora me diga por que você está deliberadamente sabotando a operação.",
           "JumpAnchorStringId_THA": "แล้ว… ตอนนี้บอกฉันสิว่าทำไมถึงต้องทำลายแผนการโดยเจตนา",
           "JumpAnchorStringId_IND": "Jadi… sekarang katakan padaku mengapa kamu sengaja menggagalkan operasi ini.",
-          "JumpAnchorStringId_VIE": "Vậy… bây giờ tại sao không cố ý phá hoại?"
+          "JumpAnchorStringId_VIE": "Vậy… giờ tại sao lại cố ý phá hoại?"
         }
       ]
     },
@@ -1137,7 +1137,7 @@
       "UnitTalk_PRT": "Eu não sou como outras pessoas do Oeste ou... especialmente como o Capitão Ceres, alguém obcecado em destruir o Núcleo Vazio.",
       "UnitTalk_THA": "ฉันไม่ใช่คนตะวันตกทั่วไป… โดยเฉพาะอย่างยิ่ง ไม่ใช่คนที่หมกมุ่นกับการทำลายแกนว่างเปล่าเหมือนผู้บัญชาการเซเรส",
       "UnitTalk_IND": "Saya bukan orang biasa seperti orang-orang barat lainnya, terutama bukan orang seperti Kapten Selerus yang terus-menerus terobsesi menghancurkan inti kekosongan.",
-      "UnitTalk_VIE": "Tướng Ceres",
+      "UnitTalk_VIE": "Tôi không giống những người khác ở vùng Tây… Đặc biệt là những người như Đại trưởng Ceres, không phải sống bằng cách bám víu vào sự hủy diệt trống rỗng.",
       "TalkTime": 0.03,
       "TalkVoice": "MAIN_6_UNIT_S_WEST_ROD_88.wav"
     },
@@ -1486,9 +1486,9 @@
           "JumpAnchorStringId_JPN": "君がそんなことで…",
           "JumpAnchorStringId_CHN": "你要是真的那样想…",
           "JumpAnchorStringId_TWN": "你要是真的那樣想…",
-          "JumpAnchorStringId_FRA": "Je pense vraiment que…",
+          "JumpAnchorStringId_FRA": "Vraiment, tu penses ça…",
           "JumpAnchorStringId_DEU": "Ich dachte wirklich, dass du so denkst…",
-          "JumpAnchorStringId_ESP": "Realmente, pienso que…",
+          "JumpAnchorStringId_ESP": "De verdad, tú tienes esa idea…",
           "JumpAnchorStringId_PRT": "Na verdade, eu penso assim…",
           "JumpAnchorStringId_THA": "จริงๆ ที่เธอคิดแบบนั้น…",
           "JumpAnchorStringId_IND": "Aku benar-benar berpikir kamu berpikir seperti itu…",
@@ -1501,13 +1501,13 @@
           "JumpAnchorStringId_JPN": "作戦を台無しにするはずがないんだ。",
           "JumpAnchorStringId_CHN": "是不可能去搞砸作战的。",
           "JumpAnchorStringId_TWN": "是不可能去搞砸作戰的。",
-          "JumpAnchorStringId_FRA": "Il n'y a aucune chance que l'opération échoue.",
-          "JumpAnchorStringId_DEU": "Es ist unmöglich, dass die Operation gescheitert ist.",
-          "JumpAnchorStringId_ESP": "No es posible que haya fracasado la operación.",
-          "JumpAnchorStringId_PRT": "Não há como ter falhado na operação.",
-          "JumpAnchorStringId_THA": "ไม่มีทางที่ปฏิบัติการจะล้มเหลว",
-          "JumpAnchorStringId_IND": "Tidak mungkin operasi itu gagal.",
-          "JumpAnchorStringId_VIE": "Không thể là tôi đã làm hỏng kế hoạch."
+          "JumpAnchorStringId_FRA": "Il n'y a pas de chance que l'opération échoue.",
+          "JumpAnchorStringId_DEU": "Der Kampf ist vorbei.",
+          "JumpAnchorStringId_ESP": "No habrá fracaso en la operación.",
+          "JumpAnchorStringId_PRT": "Não houve falha na operação.",
+          "JumpAnchorStringId_THA": "การต่อสู้จบลงแล้ว",
+          "JumpAnchorStringId_IND": "Pertarungan berakhir sia-sia.",
+          "JumpAnchorStringId_VIE": "Trận chiến đã kết thúc."
         }
       ]
     },
@@ -1547,7 +1547,7 @@
       "UnitTalk_PRT": "Se Lydia realmente tivesse esse pensamento, então seria uma situação impossível de alcançar o resultado <color=#F7BE45>[Aniquilação da Ala Oeste]</color>. Mesmo sabendo disso, ela não poderia continuar repetindo as mesmas ações.",
       "UnitTalk_THA": "ถ้าลิเดียคิดแบบนั้นจริง ๆ เธอก็จะรู้ว่าไม่สามารถบรรลุผลลัพธ์ <color=#F7BE45>[การกวาดล้างกองกำลังตะวันตก]</color> ได้ แต่เธอก็ยังคงทำการกระทำแบบเดียวกันซ้ำ ๆ ต่อไป ซึ่งเป็นไปไม่ได้",
       "UnitTalk_IND": "Jika Lydia benar-benar berpikir seperti itu, maka meskipun dia tahu bahwa <color=#F7BE45>[Pemberontakan Barat Hancur Total]</color> adalah hasil yang tidak mungkin dicapai dalam situasi seperti itu, dia tidak mungkin mengulangi tindakan yang sama.",
-      "UnitTalk_VIE": "Nếu Lydia thực sự nghĩ như vậy, thì dù biết rằng chúng ta không bao giờ có thể đạt được kết quả <color=#F7BE45>[Tây Bộ Thoát Vòng Trước Hết]</color>, cô ấy cũng không thể cứ lặp đi lặp lại những hành động tương tự.",
+      "UnitTalk_VIE": "Nếu Lidia thực sự nghĩ như vậy, cô ấy sẽ không lặp đi lặp lại hành động đó dù biết rằng tình huống này không thể dẫn đến kết quả <color=#F7BE45>[Đội Chinh Phạt Miền Tây bị tiêu diệt]</color>.",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1565,7 +1565,7 @@
           "JumpAnchorStringId_TWN": "像妳這麼聰明，既然早就知道這點…",
           "JumpAnchorStringId_FRA": "Toi qui es intelligent, tu le savais pourtant…",
           "JumpAnchorStringId_DEU": "Du bist intelligent, aber du weißt das trotzdem…",
-          "JumpAnchorStringId_ESP": "Aunque sabes que eres inteligente…",
+          "JumpAnchorStringId_ESP": "Tú, tan listo, y sabiéndolo…",
           "JumpAnchorStringId_PRT": "Você, que é inteligente, sabe disso e ainda assim…",
           "JumpAnchorStringId_THA": "เธอที่ฉลาดขนาดนี้ยังทำแบบนั้นเหรอ…",
           "JumpAnchorStringId_IND": "Padahal kamu yang pintar seharusnya tahu itu…",
@@ -1578,13 +1578,13 @@
           "JumpAnchorStringId_JPN": "無意味な行動を繰り返したりはしないはずだ。",
           "JumpAnchorStringId_CHN": "就不会一再重蹈那些毫无意义的行为。",
           "JumpAnchorStringId_TWN": "就不會一再重蹈那些毫無意義的行為。",
-          "JumpAnchorStringId_FRA": "Je ne répéterai pas une action stupide.",
-          "JumpAnchorStringId_DEU": "Ich werde keine dummen Dinge wiederholen.",
-          "JumpAnchorStringId_ESP": "No repetiré acciones sin sentido.",
-          "JumpAnchorStringId_PRT": "Não vou repetir ações sem sentido.",
-          "JumpAnchorStringId_THA": "คงไม่ทำอะไรซ้ำซากหรอกนะ",
-          "JumpAnchorStringId_IND": "Tidak akan mengulangi tindakan yang tidak berarti.",
-          "JumpAnchorStringId_VIE": "Nó sẽ không lặp lại hành động vô nghĩa."
+          "JumpAnchorStringId_FRA": "Vous ne répéterez pas ces actes vains.",
+          "JumpAnchorStringId_DEU": "Du wirst sinnlose Taten wohl kaum wiederholen.",
+          "JumpAnchorStringId_ESP": "No repetirás una acción inútil.",
+          "JumpAnchorStringId_PRT": "Não repetirá ações inúteis.",
+          "JumpAnchorStringId_THA": "คงไม่ทำเรื่องไร้ความหมายซ้ำอีกนะ",
+          "JumpAnchorStringId_IND": "Takkan mengulangi tindakan sia-sia, kan?",
+          "JumpAnchorStringId_VIE": "Sẽ không lặp lại hành động vô nghĩa chứ."
         }
       ]
     },
@@ -1603,7 +1603,7 @@
       "UnitTalk_ESP": "¿Hmm? ¿De dónde escuchaste que tengo una buena cabeza/soy inteligente?",
       "UnitTalk_PRT": "Hã? De onde você ouviu falar que sou inteligente?",
       "UnitTalk_THA": "ฮึ่ม? เรื่องที่ว่าฉันฉลาดนั่นคุณได้ยินมาจากไหน?",
-      "UnitTalk_IND": "Hmm? Di mana Anda mendengar bahwa saya cerdas?",
+      "UnitTalk_IND": "Hah? Dari mana kau dengar soal 'otak bagus'?",
       "UnitTalk_VIE": "Hừm? Bạn nghe nói tôi thông minh từ đâu vậy?",
       "TalkTime": 0.03,
       "TalkVoice": "MAIN_6_UNIT_S_WEST_ROD_103.wav"
@@ -1691,7 +1691,7 @@
           "JumpAnchorStringId_PRT": "Você também abriu a porta trancada?",
           "JumpAnchorStringId_THA": "คุณเปิดประตูที่ล็อกไว้ให้ฉันด้วยใจหรือ?",
           "JumpAnchorStringId_IND": "Apakah membuka pintu kamar tadi juga karena Anda?",
-          "JumpAnchorStringId_VIE": "Cũng là bạn mở cửa bị khóa không?"
+          "JumpAnchorStringId_VIE": "Chẳng phải cậu đã mở cánh cửa đó sao?"
         }
       ]
     },
@@ -1918,7 +1918,7 @@
       "UnitTalk_DEU": "Wenn man versucht, eine zu starke Kraft zu absorbieren, könnte man stattdessen aufgefressen werden… aber wenn Kuku selbst nur ein wenig Information entschlüsseln könnte, wäre das gut.",
       "UnitTalk_ESP": "Si intentara absorber un poder demasiado fuerte, podría ser devorado en cambio… pero si Cuckoo pudiera interpretar al menos algo de información, sería mejor.",
       "UnitTalk_PRT": "Se tentasse absorver um poder tão forte, poderia ser devorado ao contrário… mas se Cuko conseguisse decodificar até mesmo pequenas informações, seria ótimo.",
-      "UnitTalk_THA": "ถ้าคุณพยายามดูดพลังที่แข็งแกร่งเกินไป ก็อาจถูกดูดกลับเข้าไปได้ แต่ถ้าคูโค้สามารถวิเคราะห์ข้อมูลได้แม้เพียงเล็กน้อย ก็จะดีมากเลย…",
+      "UnitTalk_THA": "ถ้าพยายามดูดซับพลังที่แข็งแกร่งเกินไป อาจถูกดูดกลืนกลับมาได้ แต่ถ้าคูคูแปลข้อมูลเล็กน้อยได้ก็คงดี",
       "UnitTalk_IND": "Terlalu kuat kekuatan yang dicoba diserap, bisa dimakan balik… tapi kalau Kuku bisa menafsirkan sedikit informasi, itu bagus.",
       "UnitTalk_VIE": "Nếu cố gắng hấp thụ một sức mạnh quá mạnh mẽ, có thể bị nó nuốt chửng ngược lại… nhưng nếu Cuckoo có thể giải mã dù chỉ một chút thông tin thì sẽ tốt.",
       "TalkTime": 0.03,
@@ -1940,7 +1940,7 @@
       "UnitTalk_PRT": "Naquele momento em que Cuckoo faz <color=#F7BE45>[contato]</color> com Cerberus-",
       "UnitTalk_THA": "ดังนั้น ในช่วงเวลาที่คูคูสัมผัส <color=#F7BE45>[接触]</color> กับอัลเบรอส-",
       "UnitTalk_IND": "Saat Kuku dan Olberos <color=#F7BE45>[bersentuhan]</color> pada saat itu-",
-      "UnitTalk_VIE": "Lúc đó, Cuckoo tiếp xúc với Olberos và <color=#F7BE45>tiếp xúc</color> trong một khoảnh khắc-",
+      "UnitTalk_VIE": "Thế rồi, khoảnh khắc Kuku <color=#F7BE45>[Tiếp xúc]</color> với Olberos-",
       "TalkTime": 0.03,
       "TalkVoice": "MAIN_6_UNIT_S_WEST_ROD_114.wav"
     },
@@ -1957,8 +1957,8 @@
       "UnitTalk_TWN": "歐貝洛斯<color=#F7BE45>「展現」</color>給我了。",
       "UnitTalk_FRA": "Olbelos m'a <color=#F7BE45>[montré]</color> quelque chose.",
       "UnitTalk_DEU": "Olberos hat mir <color=#F7BE45>[gezeigt]</color>.",
-      "UnitTalk_ESP": "Olberos me <color=#F7BE45>[mostró]</color> esto.",
-      "UnitTalk_PRT": "Alberos me mostrou <color=#F7BE45>[mostrou]</color>.",
+      "UnitTalk_ESP": "Olberos me lo <color=#F7BE45>[mostró]</color>.",
+      "UnitTalk_PRT": "Olberos <color=#F7BE45>[mostrou]</color>-me.",
       "UnitTalk_THA": "อลเบโรสได้ <color=#F7BE45>[แสดง]</color> ให้ฉันเห็นค่ะ",
       "UnitTalk_IND": "Olberos menunjukkan <color=#F7BE45>[sesuatu]</color> kepada saya.",
       "UnitTalk_VIE": "Olberos đã <color=#F7BE45>[cho tôi xem]</color> rồi.",
@@ -2020,11 +2020,11 @@
       "UnitTalk_TWN": "…伴隨著虛空之核被破壞而開始的，<color=#F7BE45>「拉維斯塔的末日」</color>。",
       "UnitTalk_FRA": "…le commencement de la destruction du noyau du vide, <color=#F7BE45>[la fin de Lavista]</color>.",
       "UnitTalk_DEU": "…wenn der Hohlkern zerstört wird, beginnt <color=#F7BE45>[Labistas Ende]</color>.",
-      "UnitTalk_ESP": "…Cuando la grieta se destruye y comienza, <color=#F7BE45>[EL FIN DE RABISTA]</color>.",
-      "UnitTalk_PRT": "…Quando a rachadura se abre, começa o fim de <color=#F7BE45>Lavista</color>.",
+      "UnitTalk_ESP": "…Cuando el núcleo de vacío se destruye y comienza, <color=#F7BE45>[EL FIN DE RABISTA]</color>.",
+      "UnitTalk_PRT": "…o <color=#F7BE45>fim de Lavistar</color> que começa com a destruição do núcleo do vazio.",
       "UnitTalk_THA": "…เมื่อช่องว่างแตกหักและเริ่มต้นขึ้น <color=#F7BE45>[จุดสิ้นสุดของลาวิสตา]</color>ครับ",
-      "UnitTalk_IND": "…Ketika kegelapan hancur dan dimulai, <color=#F7BE45>[Akhir Lavistar]</color>.",
-      "UnitTalk_VIE": "…Khi lỗ không gian bị phá hủy, nó bắt đầu, <color=#F7BE45>[Sự Kết Thúc Của Rabisuta]</color>.",
+      "UnitTalk_IND": "…Ketika inti kehampaan hancur dan dimulai, <color=#F7BE45>[Akhir Lavistar]</color>.",
+      "UnitTalk_VIE": "…Chính là <color=#F7BE45>[sự diệt vong của Lavistar]</color>, thứ bắt đầu khi Lõi Hư Không bị phá hủy đó ạ.",
       "TalkTime": 0.03,
       "TalkVoice": "MAIN_6_UNIT_S_WEST_ROD_117.wav"
     },
@@ -2517,7 +2517,7 @@
       "UnitTalk_PRT": "Não consegui infligir nenhum dano ao corpo de Olberos.",
       "UnitTalk_THA": "ไม่สามารถสร้างบาดแผลใดๆ บนตัวอัลเบโรสได้เลย",
       "UnitTalk_IND": "Tidak ada luka pada tubuh Ollberos.",
-      "UnitTalk_VIE": "Tôi không thể gây bất kỳ vết thương nào trên cơ thể Ollberos.",
+      "UnitTalk_VIE": "Tôi không thể gây bất kỳ vết thương nào lên cơ thể Ollberos.",
       "TalkTime": 0.03,
       "TalkVoice": "MAIN_6_UNIT_S_WEST_ROD_133.wav"
     },
@@ -2596,7 +2596,7 @@
       "UnitTalk_ESP": "Fue suerte que estuviéramos en un estado vinculado con Cuckoo para analizar el poder de Olberos.",
       "UnitTalk_PRT": "Ter um estado conectado a Cuckoo para analisar o poder de Olberos também foi sorte.",
       "UnitTalk_THA": "การที่เชื่อมโยงกับคูคูในขณะนั้นก็ช่วยให้ฉันสามารถตีความพลังของอัลเบโรสได้ นั่นก็เป็นเรื่องโชคดีเหมือนกัน",
-      "UnitTalk_IND": "Keberuntungan bahwa dalam kondisi terhubung dengan Kuku membantu menganalisis kekuatan Ollberos.",
+      "UnitTalk_IND": "Aku terhubung dengan Kuku untuk memahami kekuatan Obeuros. Itu keberuntungan yang bagus.",
       "UnitTalk_VIE": "May mắn là, trạng thái liên kết với Cuckoo để giải mã sức mạnh của Ollberos cũng có.",
       "TalkTime": 0.03,
       "TalkVoice": "MAIN_6_UNIT_S_WEST_ROD_137.wav"
@@ -2635,7 +2635,7 @@
       "UnitTalk_DEU": "Als ich dann wieder zu mir kam-",
       "UnitTalk_ESP": "Así que cuando recobré la conciencia-",
       "UnitTalk_PRT": "Então acordei e percebi-",
-      "UnitTalk_THA": "ดังนั้นเมื่อฉันมาสติได้-",
+      "UnitTalk_THA": "แล้วพอรู้สึกตัวอีกทีก็-",
       "UnitTalk_IND": "Jadi aku sadar-",
       "UnitTalk_VIE": "Vậy nên tôi đã tỉnh lại và thấy-",
       "TalkTime": 0.03,
@@ -2763,7 +2763,7 @@
       "UnitTalk_ESP": "Lo siento, de ahora en adelante subiré un nivel en mi evaluación del Director.",
       "UnitTalk_PRT": "Desculpe, daqui em diante vou elevar minha avaliação do Senhor Diretor um degrau.",
       "UnitTalk_THA": "ขอโทษนะ ต่อไปนี้ฉันจะยกระดับการประเมินต่อหัวหน้าในใจของฉันขึ้นไปหนึ่งขั้น",
-      "UnitTalk_IND": "Maaf, mulai sekarang saya akan meningkatkan penilaian saya terhadap Kapten Merlin.",
+      "UnitTalk_IND": "Maaf, kelak penilaian Kapten di benakku akan kunaikkan setingkat.",
       "UnitTalk_VIE": "Xin lỗi, từ nay tôi sẽ nâng cao đánh giá về vị trưởng phòng trong đầu tôi lên một bậc.",
       "TalkTime": 0.03,
       "TalkVoice": "MAIN_6_UNIT_S_WEST_ROD_143.wav"
@@ -2786,7 +2786,7 @@
           "JumpAnchorStringId_PRT": "…Espero que não estivesse no nível de idiota.",
           "JumpAnchorStringId_THA": "…หวังว่าคุณไม่ได้ตั้งไว้ในระดับที่ไม่เหมาะสม",
           "JumpAnchorStringId_IND": "…Semoga bukan karena levelnya yang bodoh.",
-          "JumpAnchorStringId_VIE": "…Chắc là tôi không cố ý làm như vậy."
+          "JumpAnchorStringId_VIE": "…Mong là không phải mức cho kẻ ngốc."
         }
       ]
     },
@@ -2824,8 +2824,8 @@
       "UnitTalk_DEU": "Ich habe versucht zu gewinnen, habe auch absichtlich schnell zu scheitern versucht, um zu sehen, was passiert…",
       "UnitTalk_ESP": "Intenté esforzarme, incluso intenté perder deliberadamente para ver qué pasaba…",
       "UnitTalk_PRT": "Tentei aprender, treinar, e até tentei falhar propositalmente para ver o que acontecia…",
-      "UnitTalk_THA": "ลองชนะ และลองแพ้เร็วๆ อย่างตั้งใจดู…",
-      "UnitTalk_IND": "Saya mencoba belajar dan berusaha, dan juga mencoba gagal dengan sengaja untuk melihat apa yang terjadi…",
+      "UnitTalk_THA": "ลองพยายามที่จะเอาชนะดูก็ทำมาแล้ว ลองตั้งใจแพ้ให้เร็วเพื่อดูว่าจะเกิดอะไรขึ้นดูก็ทำมาแล้วเหมือนกันค่ะ…",
+      "UnitTalk_IND": "Aku sudah mencoba menang, dan juga mencoba kalah secara sengaja untuk melihat apa yang terjadi…",
       "UnitTalk_VIE": "Tôi đã cố gắng, nỗ lực, và thậm chí cố ý thất bại để xem điều gì sẽ xảy ra…",
       "TalkTime": 0.03,
       "TalkVoice": "MAIN_6_UNIT_S_WEST_ROD_145.wav"
@@ -2902,7 +2902,7 @@
       "UnitTalk_FRA": "Vous n'avez rien compris ?",
       "UnitTalk_DEU": "Kann ich dir nicht helfen?",
       "UnitTalk_ESP": "¿No entiendes lo que digo?",
-      "UnitTalk_PRT": "Não fiz nada de errado, fiz?",
+      "UnitTalk_PRT": "Acha mesmo que eu não tentei falar?",
       "UnitTalk_THA": "ฉันไม่ได้พูดเรื่องนี้มาก่อนใช่ไหม?",
       "UnitTalk_IND": "Apakah aku tidak seharusnya mengatakan sesuatu?",
       "UnitTalk_VIE": "Tôi không thể nói gì được sao?",
@@ -3046,7 +3046,7 @@
       "UnitTalk_JPN": "オルベロスが私に見せた光景を信じるのか、という話でしたよね？",
       "UnitTalk_CHN": "你是在问我信不信欧贝洛斯让我看到的幻象对吧？",
       "UnitTalk_TWN": "你是在問我信不信歐貝洛斯讓我看到的幻象對吧？",
-      "UnitTalk_FRA": "Était-ce la vision que Volleros vous a montrée ?",
+      "UnitTalk_FRA": "Vous me demandiez si je croyais à l'illusion qu'Olberos m'a montrée, n'est-ce pas ?",
       "UnitTalk_DEU": "War das die Illusion, die Ollberos dir gezeigt hat?",
       "UnitTalk_ESP": "¿Entonces fue sobre si creías en la ilusión que Olberos me mostró?",
       "UnitTalk_PRT": "Você está perguntando se eu acreditava na ilusão que Ollveros me mostrou?",
@@ -3376,7 +3376,7 @@
       "UnitTalk_PRT": "…Para chegar aqui sozinho em segurança, preciso da ajuda da Tropa de Resgate.",
       "UnitTalk_THA": "…จนถึงตรงนี้ ฉันต้องการความช่วยเหลือจากกองทัพตะวันตกเพื่อมาถึงที่นี่อย่างปลอดภัยเพียงลำพัง",
       "UnitTalk_IND": "…Untuk sampai ke sini sendirian dengan selamat, saya memang memerlukan bantuan dari pasukan pemulihan.",
-      "UnitTalk_VIE": "…Để tôi có thể đến đây an toàn một mình, tôi sẽ cần sự giúp đỡ của Tây Bộ.",
+      "UnitTalk_VIE": "…Dù vậy, để một mình tôi đến được đây an toàn thì vẫn cần sự giúp đỡ của Đội Thu Hồi đấy chứ.",
       "TalkTime": 0.03,
       "TalkVoice": "MAIN_6_UNIT_S_WEST_ROD_164.wav"
     },
@@ -3432,7 +3432,7 @@
       "UnitTalk_TWN": "與那股力量相比，從歐貝洛斯身上觀測到的能量簡直少得可憐。",
       "UnitTalk_FRA": "Comparé à cette force, l'énergie d'Olberos est infime.",
       "UnitTalk_DEU": "Im Vergleich zu dieser Kraft ist die bei Olberos beobachtete Energiemenge unerklärlich gering.",
-      "UnitTalk_ESP": "Glubelos",
+      "UnitTalk_ESP": "La energía observada en Olberos es increíblemente poca en comparación con esa fuerza.",
       "UnitTalk_PRT": "Comparado a isso, a quantidade de energia observada em Olberos é insignificante.",
       "UnitTalk_THA": "เมื่อเทียบกับพลังนั้น ปริมาณพลังงานที่สังเกตได้จาก Alberos นั้นน้อยเกินไป",
       "UnitTalk_IND": "Dibandingkan dengan kekuatan itu, jumlah energi yang diamati dari Olberos sangat sedikit.",
@@ -3453,7 +3453,7 @@
       "UnitTalk_FRA": "Olbelos lui-même n'est pas un noyau vide, mais plutôt une entité qui enveloppe l'énergie vide, comme une coquille.",
       "UnitTalk_DEU": "Wenn Albeross selbst kein Hohlkern ist, sondern eher eine Existenz, die Hohlenergie wie eine Schale umhüllt, ergibt das Sinn.",
       "UnitTalk_ESP": "Si Glubelos mismo no es un núcleo vacío, sino un ser que envuelve la energía del vacío como una cáscara, tendría sentido.",
-      "UnitTalk_PRT": "Olbelos em si não é uma entidade vazia, mas sim uma que envolve energia vazio como uma casca, mantendo-a envolta.",
+      "UnitTalk_PRT": "Mas isso explicaria tudo se o próprio Olveros não fosse o Núcleo do Vazio, e sim um ser que envolve a energia do Vazio como uma casca.",
       "UnitTalk_THA": "อัลเบลอสเองไม่ใช่พลังงานแห่งความว่างเปล่า แต่เป็นสิ่งที่กำลังห่อหุ้มพลังงานแห่งความว่างเปล่าไว้เหมือนเปลือกอยู่",
       "UnitTalk_IND": "Jika Alberos sendiri bukan inti kekosongan, melainkan entitas yang membungkus energi kekosongan seperti cangkang, maka penjelasannya akan lebih jelas.",
       "UnitTalk_VIE": "Nếu Alberos không phải là lõi rỗng, mà là một lớp vỏ bao bọc năng lượng rỗng, thì nó sẽ được giải thích.",
@@ -3644,7 +3644,7 @@
       "UnitTalk_PRT": "…estava chamando o Capitão Ceres. Especificamente, <color=#F7BE45>[Ceres]</color>, disse.",
       "UnitTalk_THA": "…กำลังเรียกหัวหน้า[เซเรส]อยู่ ตรงตามตัวอักษร <color=#F7BE45>[เซเรส]</color> นั่นเอง",
       "UnitTalk_IND": "…mereka sedang memanggil Kapten Sereles. Tepatnya <color=#F7BE45>[Sereles]</color>, begitu.",
-      "UnitTalk_VIE": "…tôi đã gọi chỉ huy Sereles. Chính xác là <color=#F7BE45>[Sereles]</color>, đó ạ.",
+      "UnitTalk_VIE": "…Em đang gọi Đại trưởng Ceres. Chính xác là <color=#F7BE45>[Ceres]</color>.",
       "TalkTime": 0.03,
       "TalkVoice": "MAIN_6_UNIT_S_WEST_ROD_173.wav"
     },
@@ -3724,11 +3724,11 @@
       "UnitTalk_TWN": "前隊長<color=#F7BE45>「貝涅拉」</color>的聲音。",
       "UnitTalk_FRA": "C'était la voix de l'ancienne commandante <color=#F7BE45>[Venera]</color>.",
       "UnitTalk_DEU": "<color=#F7BE45>[Venera]</color> Stimme des ehemaligen Kommandanten.",
-      "UnitTalk_ESP": "La voz de la ex capitana <color=#F7BE45>[Venera]</color>.",
+      "UnitTalk_ESP": "Era la voz de la anterior capitana, <color=#F7BE45>[Venera]</color>.",
       "UnitTalk_PRT": "<color=#F7BE45>[Venera]</color> Era a voz da ex-comandante.",
       "UnitTalk_THA": "<color=#F7BE45>[เวเนลา]</color> เป็นเสียงของผู้บัญชาการเดิม",
       "UnitTalk_IND": "<color=#F7BE45>[Venera]</color> adalah suara mantan kapten.",
-      "UnitTalk_VIE": "Giọng của cựu Đại đội trưởng <color=#F7BE45>[Benera]</color>.",
+      "UnitTalk_VIE": "Đó là giọng nói của cựu Đội trưởng <color=#F7BE45>[Venera]</color> đấy.",
       "TalkTime": 0.03,
       "TalkVoice": "MAIN_6_UNIT_S_WEST_ROD_176.wav"
     }

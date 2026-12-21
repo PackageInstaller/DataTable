@@ -1,0 +1,42 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_MONUMENT_OBELISK_BLACK_OPERATION_10",// 숭배자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_STAR", //메인 속성 타입
+            "AddStatData": {
+              "NST_SUPER_ARMOR": 3
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_PUNISHER_HANDS_BLACK_BOSS_OPERATION_10",// 공허말살자
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_STAR", //메인 속성 타입
+            "AddStatData": {
+              "NST_SUPER_ARMOR": 4
+            }
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_MONUMENT_OBELISK_BLACK_OPERATION_10",// 숭배자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_STAR", //메인 속성 타입
+            "AddStatData": {
+              "NST_SUPER_ARMOR": 3
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

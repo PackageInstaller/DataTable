@@ -1,0 +1,39 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_08",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_JOURNEY_DARK_UNKNOWN_02.png",
+      "UnitTalk_FRA": "Elle finit par tout avouer dans les bras du Capitaine.",
+      "UnitTalk_DEU": "Sie gestand dem Kapitän alles ein.",
+      "UnitTalk_ESP": "Al final, confesó todo en brazos del Capitán.",
+      "UnitTalk_PRT": "Ela acabou confessando tudo nos braços do Capitão.",
+      "UnitTalk_THA": "ในที่สุดเธอก็สารภาพทุกอย่างในอ้อมกอดของท่านผู้นำ",
+      "UnitTalk_IND": "Dia akhirnya mengakui segalanya dalam pelukan Kapten.",
+      "UnitTalk_VIE": "Cuối cùng cô ấy đã thú nhận mọi chuyện trong vòng tay của thuyền trưởng."
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "그녀는 결국 단장의 품에서 모든 것을 고백하고 말았다.",
+      "UnitTalk_ENG": "Despite her attempts to stay strong, she ultimately breaks down and confesses everything in the Captain's arms.",
+      "UnitTalk_JPN": "彼女はついに、団長の腕の中ですべてを打ち明けてしまった。",
+      "UnitTalk_CHN": "最后，她终于在团长的怀中坦白了一切。",
+      "UnitTalk_TWN": "最後，她終於在團長的懷中坦白了一切。",
+      "UnitTalk_FRA": "Elle a fini par tout avouer dans les bras du commandant.",
+      "UnitTalk_DEU": "Sie gestand ihm schließlich alles.",
+      "UnitTalk_ESP": "Al final, confesó todo en brazos del Capitán.",
+      "UnitTalk_PRT": "Ela acabou confessando tudo.",
+      "UnitTalk_THA": "ในที่สุดเธอก็ยอมรับทุกอย่างในอ้อมกอดของท่านผู้นำ",
+      "UnitTalk_IND": "Dia akhirnya mengaku segalanya dalam pelukan sang Jenderal.",
+      "UnitTalk_VIE": "Cô ấy cuối cùng đã thú nhận mọi chuyện trong vòng tay của người chỉ huy.",
+      "TalkTime": 0.03
+    }
+  ]
+}

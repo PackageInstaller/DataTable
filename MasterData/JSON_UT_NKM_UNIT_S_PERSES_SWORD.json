@@ -1,0 +1,227 @@
+﻿{
+  "$schema": "../../../../../../../DataSchema/UnitScript.jsonc",
+  "_Version": 5,
+  "Data": {
+    "PresetJsonFileName": "JSON_UT_NKM_UNIT_MON_PERSES_SWORD_BOSS.txt",
+    "UiStates": [],
+
+    "UseRespawnFocus": false,
+
+    "BattleStates": [
+      {
+        "StateName": "USN_ASTAND_ATTACK_READY",
+        "UseInternalCamera": true,
+        "InternalCameraShowUI": true,
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_PERSES_SWORD_ATTACK_READY.wav"
+            ]
+          },
+          {
+            "EventFrame": 32,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_PERSES_SWORD_ATTACK_READY_02.wav"
+            ]
+          }
+        ],
+        // "VoiceSeries": [
+        //   {
+        //     "Repeatable": false,
+        //     "DataList_KOR": [
+        //       {
+        //         "EventFrame": 0,
+        //         "VoiceName": "UNIT_1053_BT_TURN_START_1.wav"
+        //       }
+        //     ],
+        //     "DataList_JPN": [
+        //       {
+        //         "EventFrame": 0,
+        //         "VoiceName": "UNIT_1053_BT_TURN_START_1.wav"
+        //       }
+        //     ]
+        //   },
+        //   {
+        //     "Repeatable": false,
+        //     "DataList_KOR": [
+        //       {
+        //         "EventFrame": 0,
+        //         "VoiceName": "UNIT_1053_BT_TURN_START_2.wav"
+        //       }
+        //     ],
+        //     "DataList_JPN": [
+        //       {
+        //         "EventFrame": 0,
+        //         "VoiceName": "UNIT_1053_BT_TURN_START_2.wav"
+        //       }
+        //     ]
+        //   },
+        //   {
+        //     "Speed2x": true,
+        //     "Repeatable": false,
+        //     "DataList_KOR": [
+        //       {
+        //       }
+        //     ],
+        //     "DataList_JPN": [
+        //       {
+        //       }
+        //     ]
+        //   }
+        // ]
+      },
+      {
+        "StateName": "USN_ASTAND_SPECIAL_READY",
+        "StartUnitShow": {
+          "ShowOnEnemy": true,
+          "ShowOffMyTeam": true,
+          "ShowOnTarget": true,
+          // "FormationEnemy": "SFT_CENTER_TARGET_ONLY"
+        },
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_PERSES_SWORD_SPECIAL_READY.wav"
+            ]
+          },
+          {
+            "EventFrame": 43,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_PERSES_SWORD_SPECIAL_READY_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 43,
+            "IsLoop": true,
+            "StopSoundControl": "EXCEPT_END_STATE",
+            "listSoundName": [
+              "SFX_BT_UNIT_S_PERSES_SWORD_SPECIAL_READY_LOOP.wav"
+            ]
+          }
+        ],
+        // "VoiceSeries": [
+        //   {
+        //     "Repeatable": false,
+        //     "DataList_KOR": [
+        //       {
+        //         "EventFrame": 0,
+        //         "VoiceName": "UNIT_1053_BT_SKILL2_READY_1.wav"
+        //       }
+        //     ],
+        //     "DataList_JPN": [
+        //       {
+        //         "EventFrame": 0,
+        //         "VoiceName": "UNIT_1053_BT_SKILL2_READY_1.wav"
+        //       }
+        //     ]
+        //   },
+        //   {
+        //     "Repeatable": false,
+        //     "DataList_KOR": [
+        //       {
+        //         "EventFrame": 0,
+        //         "VoiceName": "UNIT_1053_BT_SKILL2_READY_2.wav"
+        //       }
+        //     ],
+        //     "DataList_JPN": [
+        //       {
+        //         "EventFrame": 0,
+        //         "VoiceName": "UNIT_1053_BT_SKILL2_READY_2.wav"
+        //       }
+        //     ]
+        //   },
+        //   {
+        //     "Speed2x": true,
+        //     "Repeatable": false,
+        //     "DataList_KOR": [
+        //       {
+        //       }
+        //     ],
+        //     "DataList_JPN": [
+        //       {
+        //       }
+        //     ]
+        //   }
+        // ]
+      },
+      {
+        "StateName": "USN_ASTAND_HYPER_READY",    
+        "InternalCameraTrackingTime": 0,
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_PERSES_SWORD_HYPER_READY.wav"
+            ]
+          },
+          {
+            "EventFrame": 38,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_PERSES_SWORD_HYPER_READY_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 71,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_PERSES_SWORD_HYPER_READY_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 76,
+            "IsLoop": true,
+            "StopSoundControl": "EXCEPT_END_STATE",
+            "listSoundName": [
+              "SFX_BT_UNIT_S_PERSES_SWORD_HYPER_READY_LOOP.wav"
+            ]
+          }
+        ],
+        // "VoiceSeries": [
+        //   {
+        //     "Repeatable": false,
+        //     "DataList_KOR": [
+        //       {
+        //         "EventFrame": 7,
+        //         "VoiceName": "UNIT_1053_BT_SKILL3_READY_1.wav"
+        //       }
+        //     ],
+        //     "DataList_JPN": [
+        //       {
+        //         "EventFrame": 7,
+        //         "VoiceName": "UNIT_1053_BT_SKILL3_READY_1.wav"
+        //       }
+        //     ]
+        //   },
+        //   {
+        //     "Repeatable": false,
+        //     "DataList_KOR": [
+        //       {
+        //         "EventFrame": 7,
+        //         "VoiceName": "UNIT_1053_BT_SKILL3_READY_2.wav"
+        //       }
+        //     ],
+        //     "DataList_JPN": [
+        //       {
+        //         "EventFrame": 7,
+        //         "VoiceName": "UNIT_1053_BT_SKILL3_READY_2.wav"
+        //       }
+        //     ]
+        //   },
+        //   {
+        //     "Speed2x": true,
+        //     "Repeatable": false,
+        //     "DataList_KOR": [
+        //       {
+        //       }
+        //     ],
+        //     "DataList_JPN": [
+        //       {
+        //       }
+        //     ]
+        //   }
+        // ]
+      },      
+    ]
+  }
+}

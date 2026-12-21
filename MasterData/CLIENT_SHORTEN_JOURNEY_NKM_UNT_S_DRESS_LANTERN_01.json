@@ -1,0 +1,32 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNT_S_DRESS_LANTERN_01",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_JOURNEY_DRESS_LANTERN_01_2.png"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "준비한 무도회는 실패했지만, 카넬리아의 어린 시절 꿈은 이루어졌다.",
+      "UnitTalk_ENG": "The ball I'd planned fell through, but Carnelia's childhood dream came true.",
+      "UnitTalk_JPN": "用意した舞踏会は失敗に終わったが、カネリアの幼い頃の夢は叶った。",
+      "UnitTalk_CHN": "虽然准备的舞会失败了，但卡奈莉亚的童年梦想依然实现了。",
+      "UnitTalk_TWN": "雖然準備的舞會失敗了，但卡奈莉亞的童年夢想依然實現了。",
+      "UnitTalk_FRA": "Le bal préparé a échoué, mais le rêve d'enfance de Carnelia s'est réalisé.",
+      "UnitTalk_DEU": "Der vorbereitete Ball scheiterte, doch Carnelias Kindheitstraum erfüllte sich.",
+      "UnitTalk_ESP": "Aunque el baile preparado fracasó, el sueño de infancia de Carnelia se cumplió.",
+      "UnitTalk_PRT": "O baile preparado falhou, mas o sonho de infância de Carnelia realizou-se.",
+      "UnitTalk_THA": "แม้งานเต้นรำที่เตรียมไว้จะล้มเหลว แต่ความฝันในวัยเด็กของคาร์เนเลียก็เป็นจริง",
+      "UnitTalk_IND": "Pesta dansa yang disiapkan gagal, tetapi mimpi masa kecil Carnelia terwujud.",
+      "UnitTalk_VIE": "Tuy buổi dạ hội thất bại, nhưng giấc mơ thời thơ ấu của Carnelia đã thành hiện thực.",
+      "TalkTime": 0.03
+    }
+  ]
+}

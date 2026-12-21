@@ -100,12 +100,12 @@
           "m_SEID" : 10010001,
           "m_SEStrID" : "COND_VOYAGER_STRANIS_NOVA_BURST_01_01",
           "m_BuffTargetType" : "NSETT_SELF",
-          "m_BuffStrID" : "BI_STAT_NST_RATE_CRITICAL",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_UP",
           "m_BuffLifeTurn" : 0,
           "Stats" : 
           [
             {
-              "NKM_STAT_TYPE_RATE" : 3000
+              "NKM_STAT_TYPE_RATE" : 2000
             }
           ],
           "m_Condition" : 
@@ -227,7 +227,7 @@
           "m_BuffTargetType" : "NSETT_AUTO_ALLY_ONE",
           "AutoTargetId" : 2,
           "m_BuffStrID" : "BI_BARRIER",
-          "m_BuffLifeTurn" : 1,
+          "m_BuffLifeTurn" : 2,
           "BarrierTargetType" : "NSETT_SELF",
           "BarrierStatType" : "NST_HP",
           "BarrierRate" : 1800,
@@ -327,6 +327,18 @@
           }
         },
         {
+          "m_SEID" : 10200001,
+          "m_SEStrID" : "COND_APOSTLE_GILLE_NOVA_BURST_01_01",
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_CRUSH",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
           "m_SEID" : 10210001,
           "m_SEStrID" : "COND_MAGICIAN_DRUID_NOVA_BURST_01_01",
           "m_BuffTargetType" : "NSETT_SELF",
@@ -398,15 +410,26 @@
         },
         {
           "m_SEID" : 10270001,
-          "SEGroupID" : 102722,
-          "SEOrderList" : 11,
           "m_SEStrID" : "COND_RECON_AMULET_NOVA_BURST_01_01",
+          "SkillConditionId" : 52192,
           "m_BuffTargetType" : "NSETT_SELF",
-          "m_BuffStrID" : "BI_SPEED_INCREASE",
-          "m_BuffLifeTurn" : 2,
+          "m_BuffStrID" : "BI_EXTRA_TURN",
+          "m_BuffLifeTurn" : 0,
           "m_Condition" : 
           {
             "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 10270002,
+          "m_SEStrID" : "COND_RECON_AMULET_NOVA_BURST_01_02",
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_RECON_AMULET_8",
+          "m_BuffLifeTurn" : 0,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_INSTANT",
             "m_fActiveRate" : 10000
           }
         },
@@ -493,11 +516,38 @@
           "m_SEID" : 10340001,
           "m_SEStrID" : "COND_WEST_ROD_NOVA_BURST_01_01",
           "m_BuffTargetType" : "NSETT_TARGET",
-          "m_BuffStrID" : "BI_WEST_ROD_1",
-          "m_BuffLifeTurn" : 1,
+          "m_BuffStrID" : "BI_SPEED_GAUGE_DOWN",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 1500,
           "m_Condition" : 
           {
             "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 10390001,
+          "m_SEStrID" : "COND_DETECTIVE_PROFESSOR_NOVA_BURST_01_01",
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SPEED_GAUGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 2000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 10400001,
+          "m_SEStrID" : "COND_DETECTIVE_SHERIFF_NOVA_BURST_01_01",
+          "RepeatBuffCount" : 2,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_DETECTIVE_SHERIFF_2",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
             "m_fActiveRate" : 10000
           }
         },
@@ -654,7 +704,7 @@
         },
         {
           "m_SEID" : 10520001,
-          "SEGroupID" : 105231,
+          "SEGroupID" : 105232,
           "SEOrderList" : 11,
           "m_SEStrID" : "COND_DETECTIVE_WATSON_NOVA_BURST_01_01",
           "m_fBuffActiveRate" : 10000,
@@ -753,6 +803,99 @@
           "m_Condition" : 
           {
             "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 10590001,
+          "SEGroupID" : 105932,
+          "SEOrderList" : 11,
+          "m_SEStrID" : "COND_HALLOWEEN_BEAMSWORD_NOVA_BURST_01_01",
+          "m_BuffTargetType" : "NSETT_MYTEAM_ALL",
+          "m_BuffStrID" : "BI_ATTACK_INCREASE",
+          "m_BuffLifeTurn" : 3,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 10600001,
+          "m_SEStrID" : "COND_HALLOWEEN_ROD_NOVA_BURST_01_01",
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_DAMAGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 1000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 10600002,
+          "m_SEStrID" : "COND_HALLOWEEN_ROD_NOVA_BURST_01_02",
+          "RepeatBuffCount" : 2,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_HALLOWEEN_ROD_1",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 10610001,
+          "m_SEStrID" : "COND_DARK_UNKNOWN_NOVA_BURST_01_01",
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_SUPER_ARMOR_TRUE_DAMAGE",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_VALUE" : 1
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 10640001,
+          "m_SEStrID" : "COND_DRESS_DRAGON_NOVA_BURST_01_01",
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_ATTACK_AMPLIFICATION",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "m_SEID" : 10650001,
+          "m_SEStrID" : "COND_DRESS_LANTERN_NOVA_BURST_01_01",
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_STAT_NST_RATE_PENETRATE_DEF",
+          "m_BuffLifeTurn" : 0,
+          "Stats" : 
+          [
+            {
+              "NKM_STAT_TYPE_RATE" : 2000
+            }
+          ],
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
             "m_fActiveRate" : 10000
           }
         },

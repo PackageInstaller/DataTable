@@ -1,0 +1,136 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_HALLOWEEN_BEAMSWORD_01",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 21,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_MEDICAL_OFFICE.png",
+      "UnitStrId": " NKM_UNIT_NPT_HALLOWEEN_BEAMSWORD"
+    },
+    {
+      "Uid": 27,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "늦은 밤, 세레스가 온기를 나눠주기 위해 침대에 같이 눕자고 했다.",
+      "UnitTalk_ENG": "Late that night, Ceres suggested we lie in bed together so she could share her warmth with me.",
+      "UnitTalk_JPN": "夜更け、ベッドを温めていたセレスに、一緒に横になるよう促された。",
+      "UnitTalk_CHN": "深夜，瑟莱丝为了把体温分给我，提议一起躺在床上。",
+      "UnitTalk_TWN": "深夜，瑟萊絲為了把體溫分給我，提議一起躺在床上。",
+      "UnitTalk_FRA": "La nuit, Cérès a proposé de s'allonger ensemble sur son lit pour me réchauffer.",
+      "UnitTalk_DEU": "Spät in der Nacht bot Ceres an, sich auf das Bett zu legen, um Wärme zu teilen.",
+      "UnitTalk_ESP": "Buenas noches, Ceres se acostó en la cama para que pudiera acostarse con ella.",
+      "UnitTalk_PRT": "Tarde da noite, Ceres sugeriu deitar juntos para compartilhar calor.",
+      "UnitTalk_THA": "ค่ำคืนนี้ เซเรสมาถึงเพื่อจะให้เรานอนลงบนเตียง",
+      "UnitTalk_IND": "Pada malam hari, Ceres mengusulkan untuk berbaring di ranjang agar bisa berbagi kehangatan.",
+      "UnitTalk_VIE": "Đêm khuya, Ceres đề nghị cùng nằm xuống giường để chia sẻ hơi ấm.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 22,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "JumpAnchorData": [
+        {
+          "Uid": 1,
+          "JumpAnchorStringId_KOR": "괜찮아. 이제 나 혼자 있어도 돼.",
+          "JumpAnchorStringId_ENG": "Look, it's okay. I'll be fine on my own now.",
+          "JumpAnchorStringId_JPN": "大丈夫。もう一人でも平気だよ。",
+          "JumpAnchorStringId_CHN": "没关系，现在我自己一个人也可以了。",
+          "JumpAnchorStringId_TWN": "沒關係，現在我自己一個人也可以了。",
+          "JumpAnchorStringId_FRA": "Ça va. Maintenant, je peux rester seul.",
+          "JumpAnchorStringId_DEU": "Es ist in Ordnung. Jetzt kann ich allein bleiben.",
+          "JumpAnchorStringId_ESP": "Está bien. Ahora puedo estar solo.",
+          "JumpAnchorStringId_PRT": "Tudo bem. Agora posso ficar sozinho.",
+          "JumpAnchorStringId_THA": "ไม่เป็นไร ตอนนี้ฉันสามารถอยู่คนเดียวได้",
+          "JumpAnchorStringId_IND": "Baik. Sekarang aku bisa sendirian.",
+          "JumpAnchorStringId_VIE": "Không sao. Bây giờ mình có thể ở một mình được rồi.",
+          "JumpAnchorId": "REWARD_ANCHOR_1"
+        },
+        {
+          "Uid": 2,
+          "JumpAnchorStringId_KOR": "응, 고마워.",
+          "JumpAnchorStringId_ENG": "Yeah, thanks.",
+          "JumpAnchorStringId_JPN": "うん、ありがとう。",
+          "JumpAnchorStringId_CHN": "嗯，谢谢妳。",
+          "JumpAnchorStringId_TWN": "嗯，謝謝妳。",
+          "JumpAnchorStringId_FRA": "Oui, merci.",
+          "JumpAnchorStringId_DEU": "Neu wählen. uid:2",
+          "JumpAnchorStringId_ESP": "Sí, gracias.",
+          "JumpAnchorStringId_PRT": "Novo set. uid:2",
+          "JumpAnchorStringId_THA": "เลือกใหม่. uid:2",
+          "JumpAnchorStringId_IND": "Pilih baru. uid:2",
+          "JumpAnchorStringId_VIE": "Okay, thanks.",
+          "JumpAnchorId": "REWARD_ANCHOR_2"
+        }
+      ]
+    },
+    {
+      "Uid": 24,
+      "JumpAnchorInfo": "JUMPANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": " NKM_UNIT_NPT_HALLOWEEN_BEAMSWORD",
+      "UnitMotion": "SAD"
+    },
+    {
+      "Uid": 28,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "침대 안에 남은 세레스의 온기로 편안히 잠에 들었다.",
+      "UnitTalk_ENG": "I drifted peacefully to sleep in the warmth Ceres had left behind.",
+      "UnitTalk_JPN": "ベッドに残るセレスの温もりに包まれ、心地よく眠りに落ちた。",
+      "UnitTalk_CHN": "感受着床上残留的瑟莱丝体温，安然入睡了。",
+      "UnitTalk_TWN": "感受著床上殘留的瑟萊絲體溫，安然入睡了。",
+      "UnitTalk_FRA": "Je m'endormis paisiblement dans la chaleur de Ceres.",
+      "UnitTalk_DEU": "Ich schlief friedlich in meinem Zelt, eingehüllt in Ceres' Wärme.",
+      "UnitTalk_ESP": "Con el calor de Ceres, dormí tranquilamente en la cama.",
+      "UnitTalk_PRT": "Em nosso acampamento, dormimos pacificamente com o calor de Ceres.",
+      "UnitTalk_THA": "นอนลงบนเตียงอย่างสบายใจด้วยความอบอุ่นจากเซเรส",
+      "UnitTalk_IND": "Nyenyak tertidur oleh sisa panas Ceres di ranjang.",
+      "UnitTalk_VIE": "Ceres đã ngủ thiếp đi trong sự bình yên, trên chiếc giường ấm áp.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 26,
+      "JumpAnchorInfo": "JUMPANCHOR_2",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": " NKM_UNIT_NPT_HALLOWEEN_BEAMSWORD",
+      "UnitMotion": "SMILE"
+    },
+    {
+      "Uid": 29,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "머리를 쓰다듬어주는 세레스의 손길을 느끼며 편안히 잠에 들었다.",
+      "UnitTalk_ENG": "I drifted peacefully to sleep as Ceres gently stroked my head.",
+      "UnitTalk_JPN": "頭を撫でてくれるセレスの手を感じながら、心地よく眠りに落ちた。",
+      "UnitTalk_CHN": "感受着瑟莱丝抚摸头发的手，安然入睡了。",
+      "UnitTalk_TWN": "感受著瑟萊絲撫摸頭髮的手，安然入睡了。",
+      "UnitTalk_FRA": "Je me suis endormie paisiblement, sentant les mains de Cérès me coiffer.",
+      "UnitTalk_DEU": "Ich spürte Ceres' Hände, die mein Haar zerzausten, und schlief friedlich ein.",
+      "UnitTalk_ESP": "Sentí las manos de Ceres que me revolvían el pelo y me quedé dormida tranquilamente.",
+      "UnitTalk_PRT": "Sentindo o calor das mãos de Ceres que afagam minha cabeça, dormi pacificamente.",
+      "UnitTalk_THA": "สัมผัสถึงมือของเซเรสที่ลูบหัวและนอนหลับอย่างสบายใจ",
+      "UnitTalk_IND": "Merasa nyaman di tangan Ceres, aku tertidur pulas.",
+      "UnitTalk_VIE": "Cảm nhận được bàn tay của Ceres đang vuốt ve mái tóc mình, tôi đã ngủ thiếp đi trong sự bình yên.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 23,
+      "JumpAnchorInfo": "JUMPANCHOR_FINISH",
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARALL"
+    },
+    {
+      "Uid": 25,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitStrId": "CURRENT_CHARACTER"
+    }
+  ]
+}

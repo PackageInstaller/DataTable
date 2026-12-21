@@ -1,0 +1,41 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_03",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_FIELD_PLAIN.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SAD",
+      "UnitTalk_FRA": "Elle qui avait sauvé le Capitaine en danger était sûre que cet endroit était un rêve.",
+      "UnitTalk_DEU": "Sie rettete den in Gefahr geratenen Captain und war überzeugt, dass dies ein Traum sei.",
+      "UnitTalk_ESP": "La salvó del peligro y creyó que era un sueño.",
+      "UnitTalk_PRT": "Ela, que salvou o Capitão em perigo, tinha certeza de que este lugar era um sonho.",
+      "UnitTalk_THA": "เธอช่วยชีวิตผู้บังคับบัญชาที่ตกอยู่ในอันตรายไว้ได้ และเชื่อมั่นว่าที่นี่คือความฝัน",
+      "UnitTalk_IND": "Dia yakin tempat ini adalah mimpi, setelah menyelamatkan sang Kapten yang dalam bahaya.",
+      "UnitTalk_VIE": "Cô ấy đã cứu thuyền trưởng gặp nguy hiểm và tin rằng nơi này là mơ."
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "위험에 처한 단장을 구해준 그녀는 이곳이 꿈이라고 확신했다.",
+      "UnitTalk_ENG": "After saving the Captain from danger, she realizes that she is inside a dream.",
+      "UnitTalk_JPN": "窮地に陥った団長を助けた彼女は、ここが夢だと確信した。",
+      "UnitTalk_CHN": "救下陷入危险的团长后，她确信这里只是一场梦。",
+      "UnitTalk_TWN": "救下陷入危險的團長後，她確信這裡只是一場夢。",
+      "UnitTalk_FRA": "Ayant sauvé le Capitaine en danger, elle était convaincue que ce lieu était un rêve.",
+      "UnitTalk_DEU": "Sie rettete den in Not geratenen Kommandanten und war sich sicher, dass dies ein Traum war.",
+      "UnitTalk_ESP": "Ella, que salvó al caballero en peligro, estaba segura de que este lugar era un sueño.",
+      "UnitTalk_PRT": "Ela salvou o capitão em perigo e teve certeza de que era um sonho.",
+      "UnitTalk_THA": "เธอที่ช่วยกัปตันจากอันตราย มั่นใจว่าที่นี่คือความฝัน",
+      "UnitTalk_IND": "Dia yakin tempat ini adalah mimpi setelah menyelamatkan sang kapten yang dalam bahaya.",
+      "UnitTalk_VIE": "Cô ấy đã cứu vị chỉ huy đang gặp nguy hiểm và tin rằng nơi này là mơ.",
+      "TalkTime": 0.03
+    }
+  ]
+}

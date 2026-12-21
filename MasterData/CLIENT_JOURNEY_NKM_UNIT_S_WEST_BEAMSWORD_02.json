@@ -33,10 +33,9 @@
       "UnitTalk_DEU": "Haa-!",
       "UnitTalk_ESP": "¡Ja!",
       "UnitTalk_PRT": "Haa-!",
-      "UnitTalk_THA": "ฮ่าห์-!",
+      "UnitTalk_THA": "ฮ่า-!",
       "UnitTalk_IND": "Haaah—!",
-      "UnitTalk_VIE": "Hự—!",
-      "UnitTalk_HIN": "हाअत-!",
+      "UnitTalk_VIE": "Haa-!",
       "TalkTime": 0.03
     },
     {
@@ -93,8 +92,8 @@
       "UnitTalk_THA": "เชอะ ดาบหักอีกแล้ว",
       "UnitTalk_IND": "Cih, pedangku patah lagi.",
       "UnitTalk_VIE": "Chậc, kiếm lại gãy rồi.",
-      "UnitTalk_HIN": "उफ़, तलवार फिर टूट गई।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SERIOUS"
     },
     {
       "Uid": 7,
@@ -117,7 +116,6 @@
       "UnitTalk_THA": "กัปตัน! อาวุธต่อไป!",
       "UnitTalk_IND": "Kapten! Senjata berikutnya!",
       "UnitTalk_VIE": "Đội trưởng! Vũ khí tiếp theo!",
-      "UnitTalk_HIN": "कप्तान! अगला हथियार!",
       "TalkTime": 0.03
     },
     {
@@ -141,8 +139,7 @@
           "JumpAnchorStringId_PRT": "De novo?!",
           "JumpAnchorStringId_THA": "อีกแล้วเหรอ?!",
           "JumpAnchorStringId_IND": "Lagi?!",
-          "JumpAnchorStringId_VIE": "Lại nữa à?!",
-          "JumpAnchorStringId_HIN": "फिर?!"
+          "JumpAnchorStringId_VIE": "Lại nữa à?!"
         }
       ]
     },
@@ -169,7 +166,6 @@
       "UnitTalk_THA": "เดี๋ยวนี้!",
       "UnitTalk_IND": "Sekarang!",
       "UnitTalk_VIE": "Ngay!",
-      "UnitTalk_HIN": "अभी!",
       "TalkTime": 0.03
     },
     {
@@ -191,7 +187,6 @@
       "UnitTalk_THA": "ฉันหยิบดาบฝึกซ้อมอันสุดท้ายในกล่องแล้วโยนให้เซเรส",
       "UnitTalk_IND": "Aku mengambil pedang latihan terakhir dari kotak dan melemparkannya ke Ceres.",
       "UnitTalk_VIE": "Tôi lấy thanh kiếm tập cuối cùng trong hộp và ném cho Ceres.",
-      "UnitTalk_HIN": "मैंने बक्से में बची आखिरी अभ्यास तलवार निकाली और सेरेस की ओर फेंक दी।",
       "TalkTime": 0.03
     },
     {
@@ -213,7 +208,6 @@
       "UnitTalk_THA": "เซเรสรับดาบที่ลอยมาอย่างสง่างามแล้วฟาดลงบนแท่นฝึก…",
       "UnitTalk_IND": "Ceres dengan anggun menangkap pedang yang terbang dan mengayunkannya ke target…",
       "UnitTalk_VIE": "Ceres đỡ thanh kiếm đang bay tới một cách điệu nghệ rồi giáng xuống bệ đỡ…",
-      "UnitTalk_HIN": "सेरेस ने उड़ती हुई तलवार को शानदार ढंग से पकड़ा और उसे लक्ष्य पर मारा…",
       "TalkTime": 0.03
     },
     {
@@ -238,7 +232,6 @@
       "UnitTalk_THA": "เพล้ง!!",
       "UnitTalk_IND": "CRASH—!!",
       "UnitTalk_VIE": "Rắc—!!",
-      "UnitTalk_HIN": "क्रैश-!!",
       "TalkTime": 0.03
     },
     {
@@ -259,7 +252,6 @@
       "UnitTalk_THA": "เขาใช้ชีวิตที่สั้นมากในความมืด",
       "UnitTalk_IND": "Pedang itu mengakhiri hidupnya yang singkat.",
       "UnitTalk_VIE": "Nó đã kết thúc cuộc đời ngắn ngủi như vậy.",
-      "UnitTalk_HIN": "तलवार ने इस तरह अपना छोटा जीवन समाप्त कर दिया।",
       "TalkTime": 0.03
     },
     {
@@ -283,7 +275,6 @@
       "UnitTalk_THA": "เชอะ… กัปตัน! อีกอัน!",
       "UnitTalk_IND": "Cih… Kapten! Satu lagi!",
       "UnitTalk_VIE": "Chậc… Đội trưởng! Một cái nữa!",
-      "UnitTalk_HIN": "उफ़… कप्तान! एक और!",
       "TalkTime": 0.03
     },
     {
@@ -304,7 +295,6 @@
       "UnitTalk_THA": "ดาบฝึกซ้อมที่ผู้กอบกู้คนอื่นใช้ได้เป็นปี…",
       "UnitTalk_IND": "Pedang latihan yang bisa digunakan Penyelamat lain selama setahun…",
       "UnitTalk_VIE": "Những thanh kiếm tập mà các Cứu Thế Chủ khác dùng cả năm mới hết một cái…",
-      "UnitTalk_HIN": "अभ्यास तलवारें, जिन्हें अन्य उद्धारकर्ता एक साल तक इस्तेमाल करते थे…",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -326,7 +316,6 @@
       "UnitTalk_THA": "กำลังถูกใช้หมดไปเหมือนกระสุน…!",
       "UnitTalk_IND": "Habis seperti peluru yang habis…!",
       "UnitTalk_VIE": "đang bị tiêu hao như đạn vậy…!",
-      "UnitTalk_HIN": "गोलियों की तरह खर्च हो रही थीं…!",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -350,8 +339,7 @@
           "JumpAnchorStringId_PRT": "Pare! Apenas pare!",
           "JumpAnchorStringId_THA": "หยุด! หยุดก่อน!",
           "JumpAnchorStringId_IND": "Hentikan! Hentikan dulu!",
-          "JumpAnchorStringId_VIE": "Dừng lại! Dừng lại ngay!",
-          "JumpAnchorStringId_HIN": "रुको! बस रुको!"
+          "JumpAnchorStringId_VIE": "Dừng lại! Dừng lại ngay!"
         }
       ]
     },
@@ -404,7 +392,6 @@
       "UnitTalk_THA": "ทำไมถึงหยุดกะทันหันล่ะ?",
       "UnitTalk_IND": "Kenapa tiba-tiba berhenti?",
       "UnitTalk_VIE": "Sao tự nhiên lại dừng?",
-      "UnitTalk_HIN": "अचानक क्यों रुक गए?",
       "TalkTime": 0.03
     },
     {
@@ -426,7 +413,6 @@
       "UnitTalk_THA": "ไม่ใช่กัปตันหรอกเหรอที่บอกให้แสดงฝีมือตามปกติ",
       "UnitTalk_IND": "Bukankah Kapten yang memintaku menunjukkan kemampuanku yang biasa?",
       "UnitTalk_VIE": "Chẳng phải Đội trưởng đã bảo tôi thể hiện thực lực thường ngày sao?",
-      "UnitTalk_HIN": "क्या कप्तान ने ही मुझसे अपना सामान्य कौशल दिखाने के लिए नहीं कहा था?",
       "TalkTime": 0.03
     },
     {
@@ -445,12 +431,11 @@
           "JumpAnchorStringId_TWN": "誰知道你把劍當免洗筷在用啊！",
           "JumpAnchorStringId_FRA": "Je ne savais pas que vous utiliseriez les épées comme si elles étaient en paille !",
           "JumpAnchorStringId_DEU": "Ich wusste nicht, dass man ein Schwert so benutzen kann!",
-          "JumpAnchorStringId_ESP": "¡No esperaba usar espadas como si fueran de algodón de azúcar!",
+          "JumpAnchorStringId_ESP": "¡No sabías cómo blandir la espada así!",
           "JumpAnchorStringId_PRT": "Não sabia que a espada seria usada como um brinquedo!",
-          "JumpAnchorStringId_THA": "ไม่รู้ว่าเธอจะใช้ดาบได้เก่งขนาดนี้!",
+          "JumpAnchorStringId_THA": "ไม่เคยคิดเลยว่าจะใช้ดาบเหมือนกิ่งไม้แห้ง!",
           "JumpAnchorStringId_IND": "Aku tidak menyangka kau akan menggunakan pedang seperti permen kapas!",
-          "JumpAnchorStringId_VIE": "Tôi không biết cô dùng kiếm như kẹo bông gòn!",
-          "JumpAnchorStringId_HIN": "मुझे नहीं पता था कि तलवार ऐसे इस्तेमाल हो सकती है!"
+          "JumpAnchorStringId_VIE": "Tôi không ngờ cậu lại dùng kiếm như đồ chơi!"
         }
       ]
     },
@@ -474,8 +459,8 @@
       "UnitTalk_THA": "หึ นั่นก็เพราะอุปกรณ์ของ NOA มันห่วยแตกไง",
       "UnitTalk_IND": "Hmph, itu karena peralatan NOA sangat payah.",
       "UnitTalk_VIE": "Hừ, đó là do trang bị của NOA quá sơ sài thôi.",
-      "UnitTalk_HIN": "हुंह, वह तो NOA के उपकरणों की घटिया गुणवत्ता के कारण है।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "DENY"
     },
     {
       "Uid": 25,
@@ -496,7 +481,6 @@
       "UnitTalk_THA": "ถึงจะเป็นดาบฝึกซ้อมก็เถอะ แต่มันไม่เปราะบางเกินไปหน่อยเหรอ",
       "UnitTalk_IND": "Meskipun ini pedang latihan, bukankah terlalu lemah?",
       "UnitTalk_VIE": "Dù là kiếm tập thì cũng không nên yếu đến mức này chứ?",
-      "UnitTalk_HIN": "अभ्यास तलवार होने के बावजूद, यह बहुत कमजोर नहीं है क्या?",
       "TalkTime": 0.03
     },
     {
@@ -518,7 +502,6 @@
       "UnitTalk_THA": "จะไปฝึกอะไรได้ ในเมื่อดาบหักทุกครั้งที่ฟันออกไป",
       "UnitTalk_IND": "Bagaimana kau bisa berlatih dengan pedang yang hancur setiap kali diayunkan?",
       "UnitTalk_VIE": "Làm sao mà luyện tập được với một thanh kiếm vung một cái là gãy chứ.",
-      "UnitTalk_HIN": "जिस तलवार से हर वार में टूट जाती है, उससे क्या अभ्यास कर सकते हो।",
       "TalkTime": 0.03
     },
     {
@@ -539,7 +522,6 @@
       "UnitTalk_THA": "ฉันมองไปรอบ ๆ สนามฝึก",
       "UnitTalk_IND": "Aku melihat-lihat tempat latihan.",
       "UnitTalk_VIE": "Tôi nhìn quanh sân tập.",
-      "UnitTalk_HIN": "मैंने प्रशिक्षण मैदान का जायजा लिया।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -561,7 +543,6 @@
       "UnitTalk_THA": "ราวกับมีเครื่องบินทิ้งระเบิดผ่านมา หลุมอุกกาบาตปรากฏอยู่ทั่วไป และซากยานรบที่แหลกละเอียดก็กระจัดกระจายอย่างน่าเวทนา",
       "UnitTalk_IND": "Kawah-kawah menganga di sana-sini seolah-olah pesawat pengebom telah lewat, dan di antaranya, sisa-sisa target latihan yang hancur berserakan dengan menyedihkan.",
       "UnitTalk_VIE": "Khắp nơi có những Hố Thiên Thạch như thể một chiếc máy bay ném bom vừa bay qua, và giữa chúng là những mảnh vỡ của bệ đỡ bị phá hủy nằm rải rác một cách đáng thương.",
-      "UnitTalk_HIN": "प्रशिक्षण मैदान में जगह-जगह ऐसे क्रेटर बने हुए थे जैसे कोई बमवर्षक विमान गुजरा हो, और उनके बीच टूटे हुए लक्ष्य के अवशेष दयनीय ढंग से बिखरे पड़े थे।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -585,8 +566,7 @@
           "JumpAnchorStringId_PRT": "Acho que não é culpa da espada…",
           "JumpAnchorStringId_THA": "นี่มันไม่ใช่ความผิดของดาบนะ…",
           "JumpAnchorStringId_IND": "Ini bukan salah pedangnya, tapi…",
-          "JumpAnchorStringId_VIE": "Tôi nghĩ đây không phải lỗi của thanh kiếm…",
-          "JumpAnchorStringId_HIN": "मुझे लगता है कि यह तलवार की गलती नहीं है…"
+          "JumpAnchorStringId_VIE": "Tôi nghĩ đây không phải lỗi của thanh kiếm…"
         }
       ]
     },
@@ -607,13 +587,13 @@
       "UnitTalk_TWN": "太鬆懈了！你以為虛空體會理解你這種棉花糖般的天真想法嗎？",
       "UnitTalk_FRA": "Retire-toi ! Les créatures du Vide comprendraient bien une pensée aussi mièvre !",
       "UnitTalk_DEU": "Zurück! Die Leere-Wesen werden solche zuckerwatteartigen Gedanken sicher gut verstehen!",
-      "UnitTalk_ESP": "¡Apártate! ¡Los entes del Vacío entenderán pensamientos tan dulces como el algodón de azúcar!",
-      "UnitTalk_PRT": "Recuem! Os Entes do Vazio certamente entenderão esses pensamentos doce como um doce!",
+      "UnitTalk_ESP": "¡Retírate! ¡Los entes del Vacío entenderán pensamientos tan dulces como el algodón de azúcar!",
+      "UnitTalk_PRT": "Saia! Eles entenderão esses pensamentos frágeis como o caramelo!",
       "UnitTalk_THA": "ถอยไป! พวกวอยด์คงจะเข้าใจความคิดหวาน ๆ แบบนั้นดีเลยล่ะ!",
-      "UnitTalk_IND": "Mundur! Makhluk Void pasti memahami pikiran manis seperti permen kapas!",
-      "UnitTalk_VIE": "Bọn kẻ Void sẽ hiểu cái suy nghĩ yếu đuối như kẹo bông gòn đó của ngươi sao!",
-      "UnitTalk_HIN": "पीछे हटो! क्या खोखले प्राणी ऐसी मीठी सोच को समझेंगे!",
-      "TalkTime": 0.03
+      "UnitTalk_IND": "Menyingkir! Para Void pasti mengerti pikiran lemah seperti itu!",
+      "UnitTalk_VIE": "Cút đi! Bọn Void sẽ hiểu rõ suy nghĩ yếu đuối như kẹo bông gòn đó của ngươi chứ!",
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_1"
     },
     {
       "Uid": 31,
@@ -635,7 +615,6 @@
       "UnitTalk_THA": "ถามว่าทางตะวันตกแก้ไขยังไงน่ะเหรอ?",
       "UnitTalk_IND": "Bagaimana cara mengatasinya di Barat?",
       "UnitTalk_VIE": "Ngươi hỏi ở Miền Tây đã giải quyết thế nào ư?",
-      "UnitTalk_HIN": "पश्चिम में इसे कैसे हल किया गया था?",
       "TalkTime": 0.03
     },
     {
@@ -657,7 +636,6 @@
       "UnitTalk_THA": "ไม่จำเป็นต้องแก้ไขเลย เพราะดาบของฉันไม่เคยหัก",
       "UnitTalk_IND": "Tidak perlu diatasi. Pedangku tidak pernah patah.",
       "UnitTalk_VIE": "Không cần phải giải quyết. Vì kiếm của ta chưa bao giờ gãy cả.",
-      "UnitTalk_HIN": "इसे हल करने की कोई आवश्यकता नहीं थी। मेरी तलवार कभी टूटी नहीं।",
       "TalkTime": 0.03
     },
     {
@@ -677,9 +655,8 @@
       "UnitTalk_ESP": "Es una espada forjada directamente por el mejor herrero del Oeste, usando hierro meteórico como material principal.",
       "UnitTalk_PRT": "É uma espada forjada pelo melhor ferreiro do Oeste, usando ferro meteórico como matéria-prima principal.",
       "UnitTalk_THA": "นี่คือดาบที่ช่างตีเหล็กที่เก่งที่สุดในตะวันตกตีขึ้นเอง โดยมีเหล็กอุกกาบาตเป็นวัตถุดิบหลัก",
-      "UnitTalk_IND": "Pedang yang terbuat dari logam langka, dibuat oleh pengrajin terbaik di Barat.",
-      "UnitTalk_VIE": "Đây là thanh kiếm được rèn từ vận chì vùng Tây bởi nghệ nhân đại trưởng giả của vùng Tây.",
-      "UnitTalk_HIN": "यह उल्कापिंड को मुख्य सामग्री के रूप में उपयोग करके पश्चिम के सर्वश्रेष्ठ लोहार द्वारा गढ़ी गई तलवार है।",
+      "UnitTalk_IND": "Pedang tempa pandai besi terbaik barat dari bahan utama besi langit.",
+      "UnitTalk_VIE": "Thanh kiếm do thợ rèn giỏi nhất miền Tây tự tay rèn từ vận sắt.",
       "TalkTime": 0.03
     },
     {
@@ -694,14 +671,13 @@
       "UnitTalk_JPN": "西部奪還隊の団長でも、\n一振ずつしか貰えないほどの名剣なのだぞ。",
       "UnitTalk_CHN": "连西部收复部队的队长们都难得配发一把的名剑。",
       "UnitTalk_TWN": "連西部收復部隊的隊長們都難得配發一把的名劍。",
-      "UnitTalk_FRA": "C'est une rumeur qui dit que les chefs de la Guilde de l'Ouest ont reçu un seul épée.",
+      "UnitTalk_FRA": "C'est une épée de qualité exceptionnelle que les chefs de la Guilde de l'Ouest ne peuvent obtenir qu'une par un.",
       "UnitTalk_DEU": "Ein berühmtes Schwert, das nur die Anführer der Westlichen Rückeroberungseinheit erhalten können.",
       "UnitTalk_ESP": "Es una espada legendaria que solo los capitanes del Escuadrón de Recuperación del Oeste pueden obtener, con dificultad, una por una.",
       "UnitTalk_PRT": "Uma lâmina lendária que apenas os Capitães da Tropa de Reconquista do Oeste conseguem obter, uma de cada vez.",
       "UnitTalk_THA": "เป็นดาบวิเศษที่แม้แต่หัวหน้าหน่วยทวงคืนตะวันตกก็ยังได้รับเพียงเล่มเดียวเท่านั้น",
       "UnitTalk_IND": "Ini adalah pedang terkenal yang hanya bisa didapatkan oleh para Kapten Pasukan Reklamasi Barat, satu per satu.",
-      "UnitTalk_VIE": "Là một thanh danh kiếm mà ngay cả các Đội trưởng của Đội Thu Hồi Miền Tây cũng chỉ có thể nhận được một thanh.",
-      "UnitTalk_HIN": "यह एक प्रसिद्ध तलवार है जो पश्चिम पुनर्ग्रहण दल के कप्तानों को मुश्किल से एक-एक करके मिलती है।",
+      "UnitTalk_VIE": "Là một thanh kiếm danh tiếng mà ngay cả các đội trưởng của đội thu hồi miền Tây cũng chỉ có thể nhận được một thanh.",
       "TalkTime": 0.03
     },
     {
@@ -725,8 +701,7 @@
           "JumpAnchorStringId_PRT": "Você usa duas espadas?",
           "JumpAnchorStringId_THA": "นายใช้ดาบคู่เหรอ?",
           "JumpAnchorStringId_IND": "Kau menggunakan dua pedang?",
-          "JumpAnchorStringId_VIE": "Ngươi dùng hai thanh kiếm à?",
-          "JumpAnchorStringId_HIN": "तुम दो तलवारें इस्तेमाल करती हो?"
+          "JumpAnchorStringId_VIE": "Ngươi dùng hai thanh kiếm à?"
         }
       ]
     },
@@ -749,8 +724,7 @@
       "UnitTalk_PRT": "Ah, uma delas foi herdada do antigo Capitão…",
       "UnitTalk_THA": "อ่า... เล่มหนึ่งได้รับสืบทอดมาจากหัวหน้าคนก่อน...",
       "UnitTalk_IND": "Ah, salah satunya diwarisi dari mantan pemimpin...",
-      "UnitTalk_VIE": "À, một thanh là được thừa kế từ đội trưởng tiền nhiệm...",
-      "UnitTalk_HIN": "आह, एक मुझे पिछले कप्तान से विरासत में मिली थी...",
+      "UnitTalk_VIE": "À, một thanh là ta được truyền lại từ cựu đội trưởng...",
       "TalkTime": 0.03
     },
     {
@@ -773,7 +747,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -796,8 +769,7 @@
           "JumpAnchorStringId_PRT": "Você recebeu isso…",
           "JumpAnchorStringId_THA": "ที่ว่าได้รับสืบทอดมาน่ะ…",
           "JumpAnchorStringId_IND": "Kamu mewarisi, maksudmu…",
-          "JumpAnchorStringId_VIE": "Thừa kế ư…",
-          "JumpAnchorStringId_HIN": "विरासत में मिली थी, मतलब…"
+          "JumpAnchorStringId_VIE": "Thừa kế ư…"
         }
       ]
     },
@@ -813,15 +785,15 @@
       "UnitTalk_JPN": "…そうだ、戦死した。",
       "UnitTalk_CHN": "…没错，他战死了。",
       "UnitTalk_TWN": "…沒錯，他戰死了。",
-      "UnitTalk_FRA": "…Oui. Elle a combattu.",
+      "UnitTalk_FRA": "…Oui. Tombé au combat.",
       "UnitTalk_DEU": "…Richtig. Sie ist gefallen.",
       "UnitTalk_ESP": "…Así es. Cayó en combate.",
-      "UnitTalk_PRT": "…Isso mesmo. Ele caiu em batalha.",
+      "UnitTalk_PRT": "…Caiu em batalha.",
       "UnitTalk_THA": "…ใช่แล้ว เขาเสียชีวิตแล้ว",
       "UnitTalk_IND": "…Benar. Dia tewas.",
       "UnitTalk_VIE": "…Đúng vậy. Đã hy sinh.",
-      "UnitTalk_HIN": "…सही है। वह युद्ध में शहीद हो गई थी।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 40,
@@ -839,10 +811,9 @@
       "UnitTalk_DEU": "Am Ende der ersten Expedition, durch die Leere-Wesen.",
       "UnitTalk_ESP": "Al final de la primera expedición, a manos de los entes del Vacío.",
       "UnitTalk_PRT": "No final da primeira expedição, para os Void.",
-      "UnitTalk_THA": "ในช่วงท้ายของการสำรวจครั้งแรก พวกวอยด์",
-      "UnitTalk_IND": "Di akhir ekspedisi pertama, oleh para makhluk Void.",
-      "UnitTalk_VIE": "Vào cuối cuộc viễn chinh đầu tiên, bởi những sinh vật Hư Vô.",
-      "UnitTalk_HIN": "पहले अभियान के अंत में, खोखले प्राणियों द्वारा।",
+      "UnitTalk_THA": "ในช่วงสุดท้ายของการเดินทางครั้งที่ 1 ให้กับเหล่า Void beings",
+      "UnitTalk_IND": "Di akhir ekspedisi pertama, pada Void.",
+      "UnitTalk_VIE": "Ở cuối hành trình đầu tiên, bởi những sinh vật Hư Vô.",
       "TalkTime": 0.03
     },
     {
@@ -861,10 +832,9 @@
       "UnitTalk_DEU": "Die überlebenden Rückeroberer konnten nur die Schwerter bergen und mit Mühe zurückkehren.",
       "UnitTalk_ESP": "Los miembros supervivientes del escuadrón apenas lograron regresar, recuperando solo la espada.",
       "UnitTalk_PRT": "Os membros sobreviventes da Tropa de Reconquista mal conseguiram retornar, recuperando apenas a espada.",
-      "UnitTalk_THA": "หน่วยทวงคืนที่รอดชีวิตเก็บได้แค่ดาบแล้วกลับมาอย่างยากลำบาก",
+      "UnitTalk_THA": "ทหารหน่วยกู้คืนที่รอดชีวิตเก็บดาบได้แค่ดาบแล้วก็กลับมาได้แบบหวุดหวิด",
       "UnitTalk_IND": "Anggota Pasukan Pembebasan yang selamat hanya berhasil mengumpulkan senjata dan kembali.",
       "UnitTalk_VIE": "Các thành viên còn sống sót của đội thu hồi chỉ kịp thu lại thanh kiếm và khó khăn lắm mới trở về.",
-      "UnitTalk_HIN": "जीवित बचे पुनर्ग्रहण दल के सदस्यों ने केवल तलवारें बरामद कीं और मुश्किल से लौट पाए।",
       "TalkTime": 0.03
     },
     {
@@ -879,14 +849,13 @@
       "UnitTalk_JPN": "それ以来、奪還隊を率いるのは我の役目となったのだ。",
       "UnitTalk_CHN": "从那之后，领导收复部队就成了我的责任。",
       "UnitTalk_TWN": "從那之後，領導收復部隊就成了我的責任。",
-      "UnitTalk_FRA": "Après cela, c'est devenu mon travail de diriger la Guilde de l'Ouest.",
+      "UnitTalk_FRA": "Depuis lors, mener la Force de reconquête est devenu mon devoir.",
       "UnitTalk_DEU": "Danach wurde es meine Aufgabe, die Rückeroberungseinheit zu führen.",
       "UnitTalk_ESP": "Desde entonces, liderar el Escuadrón de Recuperación se convirtió en mi tarea.",
       "UnitTalk_PRT": "Depois disso, liderar a Tropa de Reconquista tornou-se meu dever.",
       "UnitTalk_THA": "หลังจากนั้น การนำหน่วยทวงคืนก็กลายเป็นหน้าที่ของฉัน",
       "UnitTalk_IND": "Setelah itu, memimpin Pasukan Pembebasan menjadi tugasku.",
       "UnitTalk_VIE": "Sau đó, việc dẫn dắt đội thu hồi trở thành nhiệm vụ của ta.",
-      "UnitTalk_HIN": "उसके बाद, पुनर्ग्रहण दल का नेतृत्व करना मेरा काम बन गया।",
       "TalkTime": 0.03
     },
     {
@@ -909,8 +878,7 @@
           "JumpAnchorStringId_PRT": "É isso aí…",
           "JumpAnchorStringId_THA": "อย่างนั้นเหรอ…",
           "JumpAnchorStringId_IND": "Begitulah…",
-          "JumpAnchorStringId_VIE": "Là vậy đó…",
-          "JumpAnchorStringId_HIN": "ऐसा ही था…"
+          "JumpAnchorStringId_VIE": "Là vậy đó…"
         }
       ]
     },
@@ -929,12 +897,11 @@
       "UnitTalk_TWN": "…扯遠了。",
       "UnitTalk_FRA": "…l'histoire s'est échappée.",
       "UnitTalk_DEU": "…Das Gespräch ist entgleist.",
-      "UnitTalk_ESP": "…se me escapó.",
+      "UnitTalk_ESP": "…se me escapó la historia.",
       "UnitTalk_PRT": "…a história saiu do rumo.",
       "UnitTalk_THA": "…เรื่องมันออกนอกประเด็นไปแล้วค่ะ",
-      "UnitTalk_IND": "…cerita bocor, ya.",
+      "UnitTalk_IND": "…Cerita itu bocor.",
       "UnitTalk_VIE": "…chỉ là tôi đã lạc đề rồi.",
-      "UnitTalk_HIN": "…बात भटक गई।",
       "TalkTime": 0.03
     },
     {
@@ -956,7 +923,6 @@
       "UnitTalk_THA": "อย่างไรก็ตาม หน่วยทวงคืนตะวันตกมีกำลังพลและเสบียงที่จำกัดมาก หนึ่งคนต้องรับมือกับศัตรูถึง 50 ตัว",
       "UnitTalk_IND": "Bagaimanapun, Pasukan Reklamasi Barat mengalami kekurangan yang sangat signifikan dalam tenaga dan pasokan. Satu orang harus menghadapi 50 musuh agar jumlahnya seimbang.",
       "UnitTalk_VIE": "Dù sao thì, Đội Thu Hồi Miền Tây đang trong tình thế cực kỳ khốn khó về nhân lực và tiếp tế. Mỗi người phải đối phó với khoảng 50 kẻ địch.",
-      "UnitTalk_HIN": "खैर, पश्चिम पुनर्ग्रहण दल के पास सीमित जनशक्ति और आपूर्ति है। हमें एक व्यक्ति के रूप में 50 का सामना करने में सक्षम होना चाहिए।",
       "TalkTime": 0.03
     },
     {
@@ -978,7 +944,6 @@
       "UnitTalk_THA": "ดังนั้นเราจึงต้องมุ่งเน้นไปที่พลังที่เหนือกว่าและการทำลายล้างอย่างเด็ดขาด",
       "UnitTalk_IND": "Jadi, kita harus fokus pada kekuatan yang luar biasa dan kehancuran total.",
       "UnitTalk_VIE": "Vì vậy, chúng ta phải tập trung vào sức mạnh áp đảo và sự hủy diệt triệt để.",
-      "UnitTalk_HIN": "इसलिए, हमें जबरदस्त शक्ति और पूर्ण विनाश पर ध्यान केंद्रित करना चाहिए।",
       "TalkTime": 0.03
     },
     {
@@ -1001,8 +966,7 @@
           "JumpAnchorStringId_PRT": "Eu entendi a situação.",
           "JumpAnchorStringId_THA": "ฉันเข้าใจสถานการณ์แล้วค่ะ",
           "JumpAnchorStringId_IND": "Aku mengerti situasinya.",
-          "JumpAnchorStringId_VIE": "Tôi hiểu rồi.",
-          "JumpAnchorStringId_HIN": "मैं स्थिति समझ गई।"
+          "JumpAnchorStringId_VIE": "Tôi hiểu rồi."
         }
       ]
     },
@@ -1026,8 +990,7 @@
           "JumpAnchorStringId_PRT": "Mas, hum…",
           "JumpAnchorStringId_THA": "แต่ว่า… อืมมม…",
           "JumpAnchorStringId_IND": "Tapi, um…",
-          "JumpAnchorStringId_VIE": "Nhưng mà, ừm…",
-          "JumpAnchorStringId_HIN": "लेकिन, उम्म…"
+          "JumpAnchorStringId_VIE": "Nhưng mà, ừm…"
         }
       ]
     },
@@ -1051,8 +1014,8 @@
       "UnitTalk_THA": "มีปัญหาอะไรหรือเปล่าคะ?",
       "UnitTalk_IND": "Apakah ada masalah?",
       "UnitTalk_VIE": "Có vấn đề gì sao?",
-      "UnitTalk_HIN": "क्या कोई समस्या है?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_4"
     },
     {
       "Uid": 50,
@@ -1074,8 +1037,7 @@
           "JumpAnchorStringId_PRT": "Problema… Não sei se é um problema, mas…",
           "JumpAnchorStringId_THA": "ปัญหา… ฉันก็ไม่รู้เหมือนกันว่ามีหรือเปล่า…",
           "JumpAnchorStringId_IND": "Masalah… Aku tidak yakin, tapi…",
-          "JumpAnchorStringId_VIE": "Vấn đề… thì tôi không chắc lắm…",
-          "JumpAnchorStringId_HIN": "समस्या… मुझे ठीक से नहीं पता, लेकिन…"
+          "JumpAnchorStringId_VIE": "Vấn đề… thì tôi không chắc lắm…"
         }
       ]
     },
@@ -1097,7 +1059,6 @@
       "UnitTalk_THA": "ฉันอยากจะบอกว่าการตึงเครียดตลอดเวลามันไม่ดีเสมอไป แต่ดูเหมือนเซเรสในตอนนี้คงไม่ฟังหรอก",
       "UnitTalk_IND": "Aku ingin mengatakan bahwa tidak selalu baik untuk selalu tegang, tetapi Ceres saat ini sepertinya tidak akan mendengarkan.",
       "UnitTalk_VIE": "Dù tôi muốn nói rằng việc lúc nào cũng căng thẳng không phải là tốt, nhưng Ceres hiện tại có lẽ sẽ không nghe lọt tai đâu.",
-      "UnitTalk_HIN": "मैं यह कहना चाहती थी कि हमेशा तनाव में रहना अच्छा नहीं है, लेकिन मुझे नहीं लगता कि सेरेस अभी मेरी बात सुनेगी।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1121,7 +1082,6 @@
       "UnitTalk_THA": "ตอนนี้คงเข้าใจแล้วสินะคะ กัปตัน?",
       "UnitTalk_IND": "Sekarang kau mengerti, Kapten?",
       "UnitTalk_VIE": "Giờ thì ngươi đã hiểu rồi chứ, Đội trưởng?",
-      "UnitTalk_HIN": "अब समझ गए, कप्तान?",
       "TalkTime": 0.03
     },
     {
@@ -1140,10 +1100,9 @@
       "UnitTalk_DEU": "Bis wir das Land jenseits der Rabenmauer zurückerobert haben …",
       "UnitTalk_ESP": "Hasta que recuperemos lo que hay más allá del Muro del Cuervo…",
       "UnitTalk_PRT": "Até que recuperemos o que está além da Muralha Corvo…",
-      "UnitTalk_THA": "จนกว่าจะทวงคืนเรเวนวอลได้...",
+      "UnitTalk_THA": "จนกว่าจะทวงคืนดินแดนอีกฟากของเรเวนวอลล์กลับมาได้...",
       "UnitTalk_IND": "Sampai kita merebut kembali apa yang ada di balik Tembok Raven…",
       "UnitTalk_VIE": "Cho đến khi chúng ta giành lại được vùng đất bên kia Bức tường Raven...",
-      "UnitTalk_HIN": "जब तक हम रेवेन वॉल के पार की भूमि को पुनः प्राप्त नहीं कर लेते…",
       "TalkTime": 0.03
     },
     {
@@ -1168,7 +1127,6 @@
       "UnitTalk_THA": "ทุกคนในหน่วยทวงคืนตะวันตกจะต้องอุทิศทุกสิ่งในชีวิต เพื่อเป็นหอกที่แทงทะลุศัตรู!",
       "UnitTalk_IND": "Setiap anggota Pasukan Reklamasi Barat harus menjadi tombak yang menusuk musuh dengan mengorbankan segalanya dalam hidup mereka!",
       "UnitTalk_VIE": "Tất cả thành viên của Đội Thu Hồi Miền Tây phải trở thành ngọn giáo đâm xuyên kẻ thù, cống hiến tất cả cuộc đời mình!",
-      "UnitTalk_HIN": "पश्चिम पुनर्ग्रहण दल के सभी सदस्यों को अपना पूरा जीवन समर्पित करके दुश्मन को भेदने वाला भाला बनना होगा!",
       "TalkTime": 0.03
     },
     {
@@ -1190,7 +1148,6 @@
       "UnitTalk_THA": "การประมาทแม้เพียงชั่วขณะเดียวก็ไม่ควรมี—",
       "UnitTalk_IND": "Satu momen pun kelengahan tidak boleh ada—",
       "UnitTalk_VIE": "Dù chỉ một khoảnh khắc lơ là cũng không được phép-",
-      "UnitTalk_HIN": "एक पल की भी लापरवाही हुई तो—",
       "TalkTime": 0.03
     },
     {
@@ -1225,8 +1182,8 @@
       "UnitTalk_THA": "…แล้วก็เอาแต่พูดเรื่องน่าอึดอัดแบบนี้ทุกครั้งเลยนะคะ",
       "UnitTalk_IND": "…Begitulah, dia selalu mengatakan hal-hal yang menyesakkan.",
       "UnitTalk_VIE": "…cứ thế này thì tôi nghẹt thở mất.",
-      "UnitTalk_HIN": "…और वह हमेशा ऐसी घुटन भरी बातें करती रहती है।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SERIOUS"
     },
     {
       "Uid": 58,
@@ -1256,8 +1213,8 @@
       "UnitTalk_THA": "ลิ… ลิเดีย?",
       "UnitTalk_IND": "Li-Lydia?",
       "UnitTalk_VIE": "Li, Lydia?",
-      "UnitTalk_HIN": "लि, लिडिया?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SURPRISE"
     },
     {
       "Uid": 60,
@@ -1278,7 +1235,6 @@
       "UnitTalk_THA": "เธอมาทำอะไรที่นี่?",
       "UnitTalk_IND": "Kenapa kau ada di sini?",
       "UnitTalk_VIE": "Sao ngươi lại ở đây?",
-      "UnitTalk_HIN": "तुम यहाँ क्या कर रही हो?",
       "TalkTime": 0.03
     },
     {
@@ -1301,8 +1257,8 @@
       "UnitTalk_THA": "ทำไมฉันถึงมาอยู่ที่นี่น่ะเหรอคะ? ก็ฉันมาเป็นผู้ช่วย เพราะหัวหน้าต้องการคนช่วยระหว่างการเดินทางไงคะ",
       "UnitTalk_IND": "Kenapa aku ada di sini? Aku datang sebagai ajudan karena Komandan membutuhkan bantuanku selama perjalanan.",
       "UnitTalk_VIE": "Sao tôi lại ở đây ư? Tôi đến đây với tư cách là Phó chỉ huy vì trong chuyến Hành trình này, Chỉ huy cần người hỗ trợ mà.",
-      "UnitTalk_HIN": "मैं यहाँ क्यों नहीं हूँगी? मैं तो यात्रा के दौरान कप्तान की सहायता के लिए उप-कप्तान के रूप में आई हूँ।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "DENY"
     },
     {
       "Uid": 62,
@@ -1323,7 +1279,6 @@
       "UnitTalk_THA": "ยังไงซะ ถ้าไม่มีฉัน หัวหน้าก็หาทางไม่เจอ กินข้าวไม่เป็น แถมงานธุรการง่าย ๆ ก็ทำไม่เป็นเลย—",
       "UnitTalk_IND": "Pokoknya, jika tidak ada aku, dia tidak bisa menemukan jalan, tidak bisa makan dengan benar, bahkan tidak bisa melakukan tugas administrasi sederhana—",
       "UnitTalk_VIE": "Dù sao thì, nếu không có tôi, Chỉ huy sẽ không tìm được đường, không ăn uống tử tế được, thậm chí còn không biết làm những công việc hành chính đơn giản-",
-      "UnitTalk_HIN": "वैसे भी, अगर मैं नहीं होती, तो आप रास्ता नहीं ढूंढ पाते, ठीक से खाना नहीं खा पाते, और यहां तक कि साधारण प्रशासनिक कार्य भी नहीं कर पाते—",
       "TalkTime": 0.03
     },
     {
@@ -1345,7 +1300,6 @@
       "UnitTalk_THA": "อะ… ไม่ใช่! ฉันไม่ได้หมายถึงเรื่องนั้น!",
       "UnitTalk_IND": "Ti-tidak! Bukan itu maksudku!",
       "UnitTalk_VIE": "Không, không phải! Không phải chuyện đó!",
-      "UnitTalk_HIN": "न, नहीं! मैं वह नहीं कह रही हूँ!",
       "TalkTime": 0.03
     },
     {
@@ -1367,7 +1321,6 @@
       "UnitTalk_THA": "ตอนที่ฉันกำลังฝึกอยู่ ฉันบอกให้ไปสำรวจ NOA ว่ามีอะไรที่จะช่วยทางตะวันตกได้บ้างไม่ใช่เหรอคะ...",
       "UnitTalk_IND": "Saat aku berlatih, aku memerintahkanmu untuk memeriksa apakah ada hal-hal di NOA yang bisa membantu Barat...",
       "UnitTalk_VIE": "Trong lúc tôi đang huấn luyện, tôi đã bảo cô đi vòng quanh NOA xem có gì giúp ích cho miền Tây không mà…",
-      "UnitTalk_HIN": "जब मैं प्रशिक्षण कर रही थी, तो मैंने NOA के चारों ओर घूमने और यह देखने का आदेश दिया था कि क्या पश्चिम के लिए कुछ भी उपयोगी हो सकता है...",
       "TalkTime": 0.03
     },
     {
@@ -1393,7 +1346,6 @@
       "UnitTalk_THA": "ทำไมถึงมาอยู่ที่นี่น่ะ!",
       "UnitTalk_IND": "Kenapa kau di sini?!",
       "UnitTalk_VIE": "Sao lại ở đây chứ!",
-      "UnitTalk_HIN": "तुम यहाँ क्या कर रही हो!",
       "TalkTime": 0.03
     },
     {
@@ -1416,7 +1368,6 @@
       "UnitTalk_THA": "ข้าวกล่อง.",
       "UnitTalk_IND": "Bekal makan siang.",
       "UnitTalk_VIE": "Hộp cơm.",
-      "UnitTalk_HIN": "लंच बॉक्स।",
       "TalkTime": 0.03
     },
     {
@@ -1439,8 +1390,8 @@
       "UnitTalk_THA": "…หือ?",
       "UnitTalk_IND": "…Hah?",
       "UnitTalk_VIE": "…Hả?",
-      "UnitTalk_HIN": "…क्या?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "DOUBT"
     },
     {
       "Uid": 68,
@@ -1455,14 +1406,13 @@
       "UnitTalk_JPN": "忘れたこと、気づいてなかったでしょう？",
       "UnitTalk_CHN": "你完全没发现自己忘记带了吧？",
       "UnitTalk_TWN": "你完全沒發現自己忘記帶了吧？",
-      "UnitTalk_FRA": "Vous êtes parti précipitamment, n'est-ce pas ?",
+      "UnitTalk_FRA": "Vous êtes parti sans prévenir ?",
       "UnitTalk_DEU": "Hast du es vergessen, oder hast du es nicht bemerkt?",
-      "UnitTalk_ESP": "¿Lo olvidaste, verdad?",
+      "UnitTalk_ESP": "¿Se le olvidó, verdad?",
       "UnitTalk_PRT": "Você esqueceu, não foi?",
       "UnitTalk_THA": "ลืมไปแล้วรึไง?",
-      "UnitTalk_IND": "Apakah Anda tidak tahu, kan?",
+      "UnitTalk_IND": "Lupa ya, kan?",
       "UnitTalk_VIE": "Cô quên rồi à, hay là không để ý?",
-      "UnitTalk_HIN": "क्या तुम भूल गई थी, या तुम्हें पता नहीं था?",
       "TalkTime": 0.03
     },
     {
@@ -1480,11 +1430,10 @@
       "UnitTalk_FRA": "Tenez. Vous l'avez laissé à l'auberge ce matin.",
       "UnitTalk_DEU": "Ja. Du hast es heute Morgen im Quartier gelassen.",
       "UnitTalk_ESP": "Aquí tiene. Lo dejó en el alojamiento esta mañana.",
-      "UnitTalk_PRT": "Aqui está. Deixei na pousada de manhã.",
-      "UnitTalk_THA": "ค่ะ ฉันเอาไปไว้ที่ที่พักเมื่อเช้านี้ค่ะ",
-      "UnitTalk_IND": "Ya. Kau meninggalkannya di penginapan pagi ini.",
+      "UnitTalk_PRT": "Aqui tem. Deixou isto nos aposentos esta manhã.",
+      "UnitTalk_THA": "นี่ค่ะ เมื่อเช้าคุณลืมไว้ที่ที่พักน่ะค่ะ",
+      "UnitTalk_IND": "Baiklah. Aku sudah menyimpannya di kamar dan pergi.",
       "UnitTalk_VIE": "Vâng. Tôi đã để ở nhà trọ vào buổi sáng rồi.",
-      "UnitTalk_HIN": "लीजिए। आप इसे सुबह ही आवास में छोड़ गई थीं।",
       "TalkTime": 0.03
     },
     {
@@ -1506,7 +1455,6 @@
       "UnitTalk_THA": "อึก…",
       "UnitTalk_IND": "Ugh…",
       "UnitTalk_VIE": "Khụ…",
-      "UnitTalk_HIN": "उह…",
       "TalkTime": 0.03
     },
     {
@@ -1529,7 +1477,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -1551,7 +1498,6 @@
       "UnitTalk_THA": "ขะ...ขอโทษที ทำให้เป็นห่วง.",
       "UnitTalk_IND": "M-maaf. Aku membuatmu khawatir.",
       "UnitTalk_VIE": "X-xin lỗi. Đã làm cô bận tâm.",
-      "UnitTalk_HIN": "मा, माफ़ करना। मैंने तुम्हें परेशान किया।",
       "TalkTime": 0.03
     },
     {
@@ -1574,7 +1520,6 @@
       "UnitTalk_THA": "ก็ไม่เป็นไรหรอกค่ะ เพราะได้เห็นท่านหัวหน้าฝึกด้วย...แต่ว่า",
       "UnitTalk_IND": "Berkat itu, aku bisa melihat latihan Komandan, jadi tidak masalah…",
       "UnitTalk_VIE": "Nhờ đó mà tôi cũng được xem Đại trưởng huấn luyện, nên cũng không sao…",
-      "UnitTalk_HIN": "आपकी वजह से मुझे कप्तान का प्रशिक्षण देखने को मिला, तो कोई बात नहीं…।",
       "TalkTime": 0.03
     },
     {
@@ -1597,8 +1542,8 @@
       "UnitTalk_THA": "ทำไมถึงต้องพกข้าวกล่องรสชาติแย่ ๆ แบบนี้มากินด้วยล่ะคะ?",
       "UnitTalk_IND": "Apa kau harus membawa bekal makan siang hambar seperti ini?",
       "UnitTalk_VIE": "Có cần thiết phải mang theo hộp cơm dở tệ này để ăn không?",
-      "UnitTalk_HIN": "क्या आपको सच में यह बेस्वाद लंच बॉक्स अलग से पैक करके खाना होगा?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SERIOUS"
     },
     {
       "Uid": 75,
@@ -1619,7 +1564,6 @@
       "UnitTalk_THA": "มื้ออาหารที่แคนเดิลสแควร์...",
       "UnitTalk_IND": "Untuk makan, di Candle Square saja—",
       "UnitTalk_VIE": "Ít nhất thì bữa ăn ở Candle Square-",
-      "UnitTalk_HIN": "खाने के लिए कम से कम कैंडल स्क्वायर में—",
       "TalkTime": 0.03
     },
     {
@@ -1642,7 +1586,6 @@
       "UnitTalk_THA": "พูดอะไรน่ะ ลิเดีย",
       "UnitTalk_IND": "Apa yang kau bicarakan, Lydia?",
       "UnitTalk_VIE": "Cô nói gì vậy, Lydia?",
-      "UnitTalk_HIN": "यह क्या बकवास है, लिडिया!",
       "TalkTime": 0.03
     },
     {
@@ -1665,7 +1608,6 @@
       "UnitTalk_THA": "เธอรู้หรือเปล่าว่าอาหารของ NOA นั้นฟุ่มเฟือยและไร้การควบคุมแค่ไหน!",
       "UnitTalk_IND": "Apa kau tahu betapa mewah dan tidak terkendali makanan di NOA?",
       "UnitTalk_VIE": "Cô có biết bữa ăn của NOA xa hoa và vô độ đến mức nào không hả!",
-      "UnitTalk_HIN": "क्या तुम्हें पता है कि NOA का भोजन कितना शानदार और अनियंत्रित है!",
       "TalkTime": 0.03
     },
     {
@@ -1687,7 +1629,6 @@
       "UnitTalk_THA": "ข้าง ๆ ที่กินข้าวก็มีวงดนตรีเล่นเพลง และมาการองโรยทองคำเป็นของหวาน...",
       "UnitTalk_IND": "Di samping orang-orang yang makan, ada orkestra yang memainkan musik, dan makaron bertabur emas sebagai hidangan penutup—",
       "UnitTalk_VIE": "Bên cạnh bàn ăn thì có ban nhạc chơi nhạc, còn món tráng miệng là macaron rắc vàng-",
-      "UnitTalk_HIN": "खाने के बगल में एक ऑर्केस्ट्रा संगीत बजाता है, और मिठाई के लिए सोने की पत्ती वाले मैकरॉन—",
       "TalkTime": 0.03
     },
     {
@@ -1710,8 +1651,7 @@
           "JumpAnchorStringId_PRT": "Não, não, não é nada disso.",
           "JumpAnchorStringId_THA": "ไม่ ไม่ใช่แบบนั้นหรอกค่ะ",
           "JumpAnchorStringId_IND": "Tidak, tidak, tidak ada yang seperti itu.",
-          "JumpAnchorStringId_VIE": "Không không, không có chuyện đó đâu.",
-          "JumpAnchorStringId_HIN": "नहीं, नहीं, ऐसा कुछ नहीं है।"
+          "JumpAnchorStringId_VIE": "Không không, không có chuyện đó đâu."
         }
       ]
     },
@@ -1735,7 +1675,6 @@
       "UnitTalk_THA": "…แม้จะอยู่ที่ NOA ก็ตาม แต่เราต้องไม่ลืมผู้คนที่กำลังใช้ชีวิตอย่างยากลำบากในทางตะวันตก",
       "UnitTalk_IND": "…Meskipun kita berada di NOA, kita tidak boleh melupakan mereka yang berjuang keras di Barat.",
       "UnitTalk_VIE": "…Dù có ở NOA đi chăng nữa, cũng không được quên những người đang vất vả sống sót ở miền Tây.",
-      "UnitTalk_HIN": "…भले ही हम NOA में हों, हमें उन लोगों को नहीं भूलना चाहिए जो पश्चिम में मुश्किल से जी रहे हैं।",
       "TalkTime": 0.03
     },
     {
@@ -1768,8 +1707,8 @@
       "UnitTalk_THA": "เข้าใจแล้วใช่ไหม!",
       "UnitTalk_IND": "Mengerti?!",
       "UnitTalk_VIE": "Rõ chưa!",
-      "UnitTalk_HIN": "समझ गई!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_3"
     },
     {
       "Uid": 83,
@@ -1788,9 +1727,8 @@
       "UnitTalk_ESP": "¡Lydia, tú también, no pienses en cosas innecesarias y mantén la dieta de la Unidad de Recuperación del Oeste!",
       "UnitTalk_PRT": "Lydia, você também, sem pensar em bobagens, mantenha a dieta da Unidade de Reconquista Ocidental!",
       "UnitTalk_THA": "ลีเดีย! เธออย่าคิดอะไรนอกลู่นอกทาง แล้วรักษาระเบียบการกินของหน่วยทวงคืนตะวันตกด้วย!",
-      "UnitTalk_IND": "Lydia, kamu juga jangan memikirkan hal lain dan pastikan untuk menjaga makanan Pasukan Reklamasi Barat!",
+      "UnitTalk_IND": "Lydia, jangan pikirkan hal lain dan pertahankan tradisi Pasukan Pembebasan Barat!",
       "UnitTalk_VIE": "Lydia, cô cũng đừng nghĩ ngợi lung tung mà hãy duy trì khẩu phần ăn của Đội Phục Hồi Miền Tây!",
-      "UnitTalk_HIN": "लिडिया, तुम भी कुछ सोचने के बजाय पश्चिमी पुनर्गठन दल के भोजन को बनाए रखो!",
       "TalkTime": 0.03
     },
     {
@@ -1812,7 +1750,6 @@
       "UnitTalk_THA": "เอ๊ะ—",
       "UnitTalk_IND": "Ehek-.",
       "UnitTalk_VIE": "Ê ê-.",
-      "UnitTalk_HIN": "एह-।",
       "TalkTime": 0.03
     },
     {
@@ -1830,11 +1767,10 @@
       "UnitTalk_FRA": "Ceres s'assit dans un coin du terrain d'entraînement, disant qu'elle mangerait le repas que Lydia lui avait apporté.",
       "UnitTalk_DEU": "Ceres setzte sich an den Rand des Trainingsplatzes und sagte, sie würde das Mittagessen essen, das Lydia ihr gebracht hatte.",
       "UnitTalk_ESP": "Ceres dijo que comería el almuerzo que Lydia le trajo y se sentó en un rincón del campo de entrenamiento.",
-      "UnitTalk_PRT": "Ceres disse que almoçaria com o que Lydia trouxe e sentou-se em um canto do campo de treinamento.",
+      "UnitTalk_PRT": "Ceres sentou-se num canto do campo de treino, aproveitando o almoço de Lydia.",
       "UnitTalk_THA": "เซเรสบอกว่าจะกินข้าวกล่องที่ลีเดียนำมาให้ แล้วนั่งลงตรงมุมหนึ่งของลานฝึก",
       "UnitTalk_IND": "Ceres berkata bahwa dia akan makan bekal yang dibawa Lydia, lalu duduk di samping tempat latihan.",
       "UnitTalk_VIE": "Ceres nói sẽ ăn hộp cơm Lydia mang đến, rồi ngồi xuống một góc trong sân tập.",
-      "UnitTalk_HIN": "सेरेस ने कहा कि वह लिडिया द्वारा लाए गए लंच को खाएगी और प्रशिक्षण मैदान के एक कोने में बैठ गई।",
       "TalkTime": 0.03
     },
     {
@@ -1855,7 +1791,6 @@
       "UnitTalk_THA": "ข้างในข้าวกล่อง… เป็นอาหารแห้งที่ดูเหมือนเศษไม้ที่เคยเห็นเมื่อวันก่อน",
       "UnitTalk_IND": "Isi bekalnya… adalah makanan awetan seperti potongan kayu yang sudah sering kulihat sebelumnya.",
       "UnitTalk_VIE": "Nội dung hộp cơm… là lương khô giống như khúc gỗ đã thấy trước đó.",
-      "UnitTalk_HIN": "लंच में… वही संरक्षित भोजन था जो मैंने पहले देखा था, जो लकड़ी के टुकड़े जैसा दिखता था।",
       "TalkTime": 0.03
     },
     {
@@ -1881,8 +1816,8 @@
       "UnitTalk_THA": "…เฮ้อ อย่างที่บอกไปเมื่อกี้ ฉันคือลีเดีย รองหัวหน้าหน่วยของหัวหน้าเซเรสค่ะ",
       "UnitTalk_IND": "…Fuh. Seperti yang kubilang tadi, aku Lydia, wakil kapten Ceres.",
       "UnitTalk_VIE": "…Phù. Như tôi đã nói lúc nãy, tôi là Lydia, Phó chỉ huy của Chỉ huy Ceres.",
-      "UnitTalk_HIN": "…हफ़, जैसा कि मैंने पहले कहा, मैं लिडिया हूँ, कमांडर सेरेस की उप-कप्तान।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "GREETING_2"
     },
     {
       "Uid": 88,
@@ -1904,8 +1839,7 @@
           "JumpAnchorStringId_PRT": "Prazer em conhecê-lo.",
           "JumpAnchorStringId_THA": "ฝากตัวด้วยนะคะ.",
           "JumpAnchorStringId_IND": "Senang bertemu denganmu.",
-          "JumpAnchorStringId_VIE": "Rất hân hạnh.",
-          "JumpAnchorStringId_HIN": "आपसे मिलकर अच्छा लगा।"
+          "JumpAnchorStringId_VIE": "Rất hân hạnh."
         }
       ]
     },
@@ -1923,12 +1857,11 @@
       "UnitTalk_TWN": "團長也很辛苦吧，得在我們隊長身邊待滿一年呢。",
       "UnitTalk_FRA": "Le Capitaine doit aussi être épuisé. Il faut passer un an à côté de notre Capitaine.",
       "UnitTalk_DEU": "Kommandant, Sie haben es auch schwer, ein Jahr an der Seite unserer Kommandantin zu verbringen.",
-      "UnitTalk_ESP": "Usted también debe estar cansado, Señor Director. Dicen que hay que pasar un año al lado de nuestro Director.",
+      "UnitTalk_ESP": "Debe de ser muy duro para usted, Capitán, tener que pasar todo un año al lado de nuestra capitana.",
       "UnitTalk_PRT": "O Capitão também deve estar sofrendo, tendo que passar um ano ao lado da nossa Capitã.",
       "UnitTalk_THA": "หัวหน้าก็ลำบากเหมือนกันนะคะ ที่ต้องอยู่ข้างหัวหน้าของเราถึง 1 ปี",
       "UnitTalk_IND": "Kapten juga pasti lelah, ya. Katanya harus menghabiskan satu tahun di samping Kapten kita.",
       "UnitTalk_VIE": "Đội trưởng cũng vất vả nhỉ, phải ở bên cạnh Đội trưởng của chúng ta suốt 1 năm.",
-      "UnitTalk_HIN": "कप्तान को भी बहुत मुश्किल होती है, उन्हें हमारी कप्तान के बगल में एक साल बिताना पड़ता है।",
       "TalkTime": 0.03
     },
     {
@@ -1951,7 +1884,6 @@
       "UnitTalk_THA": "ไม่ใช่คนไม่ดีหรอกค่ะ แต่ก็หัวแข็งเกินไปหน่อยนะคะ.",
       "UnitTalk_IND": "Dia bukan orang jahat, tapi terlalu kaku.",
       "UnitTalk_VIE": "Không phải là người xấu đâu, nhưng mà cứng nhắc quá.",
-      "UnitTalk_HIN": "वह बुरी इंसान नहीं है, लेकिन वह बहुत जिद्दी है।",
       "TalkTime": 0.03
     },
     {
@@ -1972,9 +1904,8 @@
       "UnitTalk_ESP": "¿No será difícil si no te haces un agujero en el costado para respirar profundamente de vez en cuando?",
       "UnitTalk_PRT": "Se não te espetar de lado, vais ter dificuldades?",
       "UnitTalk_THA": "บางทีถ้าไม่พักหายใจบ้าง ก็คงจะเหนื่อยแย่เลยใช่ไหมคะ?",
-      "UnitTalk_IND": "Kadang-kadang, kalau tidak memberi ruang untuk napas, akan terasa sulit, ya?",
+      "UnitTalk_IND": "Bakal sulit kan, kalau tidak sesekali ditusuk dalam-dalam di rusuknya agar bisa bernapas lega?",
       "UnitTalk_VIE": "Thỉnh thoảng không thở sâu một chút thì sẽ mệt lắm đó?",
-      "UnitTalk_HIN": "क्या कभी-कभी साँस लेने के लिए थोड़ा आराम करना मुश्किल होता है?",
       "TalkTime": 0.03
     },
     {
@@ -2009,7 +1940,6 @@
       "UnitTalk_THA": "ลีเดีย! เธอแอบกระซิบอะไรกับหัวหน้าหน่วย!",
       "UnitTalk_IND": "Lydia! Apa yang kau bisikkan pada Kapten!",
       "UnitTalk_VIE": "Lydia! Cô đang thì thầm gì với Đội trưởng vậy!",
-      "UnitTalk_HIN": "लिडिया! तुम कप्तान से क्या फुसफुसा रही हो!",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -2034,7 +1964,6 @@
       "UnitTalk_THA": "พูดออกมาดัง ๆ ให้ฉันได้ยินด้วย!",
       "UnitTalk_IND": "Bicaralah dengan suara keras agar aku juga bisa mendengarnya!",
       "UnitTalk_VIE": "Nói to lên để tôi còn nghe thấy!",
-      "UnitTalk_HIN": "मुझसे भी ज़ोर से बात करो ताकि मैं सुन सकूँ!",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -2058,8 +1987,8 @@
       "UnitTalk_THA": "ฮ่า— ฉันเหนื่อยแล้ว ขอตัวกลับก่อนนะคะ.",
       "UnitTalk_IND": "Haa-. Aku sudah lelah, jadi aku akan kembali sekarang.",
       "UnitTalk_VIE": "Haizzz-. Tôi mệt rồi nên xin phép về trước đây.",
-      "UnitTalk_HIN": "हाँ-। मैं थक गया हूँ, तो अब वापस जाता हूँ।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SERIOUS"
     },
     {
       "Uid": 96,
@@ -2081,7 +2010,6 @@
       "UnitTalk_THA": "ได้ยินมาว่าร้านเบเกอรีชื่อสตรีทเบเกอรีที่ NOA ค่อนข้างดังเลยค่ะ ฉันว่าจะแวะระหว่างทางกลับ.",
       "UnitTalk_IND": "Kudengar ada toko roti bernama Street Bakers di NOA yang cukup terkenal, jadi aku berencana mampir dalam perjalanan pulang.",
       "UnitTalk_VIE": "Nghe nói có một tiệm bánh tên là Street Bakers ở NOA khá nổi tiếng, tôi định ghé qua trên đường về.",
-      "UnitTalk_HIN": "मैंने सुना है कि NOA में स्ट्रीट बेकर्स नाम की बेकरी बहुत मशहूर है, तो मैं वापस जाते समय वहाँ रुकने की सोच रही हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -2108,7 +2036,6 @@
       "UnitTalk_THA": "ลิเดีย! เรื่องที่ฉันพูดไปเมื่อกี้นี่-",
       "UnitTalk_IND": "Lidia! Apa yang baru saja aku katakan-",
       "UnitTalk_VIE": "Lidia! Cái mà tôi vừa nói-",
-      "UnitTalk_HIN": "लिडिया! तुमने अभी-अभी मेरी बात—",
       "TalkTime": 0.03
     },
     {
@@ -2131,8 +2058,8 @@
       "UnitTalk_THA": "...จะซื้อของหัวหน้าด้วยดีไหมคะ?",
       "UnitTalk_IND": "...Apa aku harus membelikan untuk Komandan juga?",
       "UnitTalk_VIE": "…Tôi mua phần của Đội trưởng luôn nhé?",
-      "UnitTalk_HIN": "…क्या मैं कप्तान के लिए भी कुछ खरीद लूँ?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "LAUGH"
     },
     {
       "Uid": 99,
@@ -2154,8 +2081,8 @@
       "UnitTalk_THA": "…อึก?!",
       "UnitTalk_IND": "…kuh?!",
       "UnitTalk_VIE": "…Khụ?!",
-      "UnitTalk_HIN": "…कुह?!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SURPRISE"
     },
     {
       "Uid": 100,
@@ -2176,7 +2103,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -2198,7 +2124,6 @@
       "UnitTalk_THA": "...ปิ๊ด.",
       "UnitTalk_IND": "…Pfft.",
       "UnitTalk_VIE": "…Pff.",
-      "UnitTalk_HIN": "…पी।",
       "TalkTime": 0.03
     },
     {
@@ -2223,7 +2148,6 @@
       "UnitTalk_THA": "ไม่จำเป็นค่ะ!!",
       "UnitTalk_IND": "Tidak perlu!!",
       "UnitTalk_VIE": "Không cần đâu!!",
-      "UnitTalk_HIN": "ज़रूरत नहीं है!!",
       "TalkTime": 0.03
     },
     {
@@ -2240,12 +2164,11 @@
       "UnitTalk_TWN": "要是敢去麵包店丟人現眼，我絕不饒你，莉迪亞！",
       "UnitTalk_FRA": "Si tu montres de la paresse en allant à la boulangerie, je ne te pardonnerai pas, Lydia !",
       "UnitTalk_DEU": "Wenn du dich weiter in die Bäckerei schleichst, werde ich dir nicht verzeihen, Lydia!",
-      "UnitTalk_ESP": "¡Si te veo yendo a la panadería, no te perdonaré, Lydia!",
+      "UnitTalk_ESP": "Si te veo yendo a la panadería, no te perdonaré, Lydia.",
       "UnitTalk_PRT": "Não vou perdoar se você continuar com essa moleza de ir à padaria, Lydia!",
       "UnitTalk_THA": "ถ้าเห็นเธอแอบไปร้านเบเกอรี่อีกครั้ง ฉันจะไม่ให้อภัยเธอแน่ ลิเดีย!",
       "UnitTalk_IND": "Jika kau menunjukkan kemalasan seperti pergi ke toko roti, aku tidak akan memaafkanmu, Lydia!",
       "UnitTalk_VIE": "Nếu cô còn lảng vảng quanh tiệm bánh, tôi sẽ không tha thứ đâu, Lydia!",
-      "UnitTalk_HIN": "अगर तुम बेकरी जाने की कोशिश करोगी, तो मैं तुम्हें माफ़ नहीं करूँगी, लिडिया!",
       "TalkTime": 0.03
     },
     {
@@ -2268,7 +2191,6 @@
       "UnitTalk_THA": "ค่าาา~",
       "UnitTalk_IND": "Ya, ya, ya, ya~",
       "UnitTalk_VIE": "Vâng, vâng, vâng, vâng~",
-      "UnitTalk_HIN": "हाँ, हाँ, हाँ, हाँ~",
       "TalkTime": 0.03
     },
     {
@@ -2310,7 +2232,6 @@
       "UnitTalk_THA": "เซเรสที่ยัดสิ่งที่เหลือเข้าปากอย่างรวดเร็ว กล่าวว่าเธอไม่มีเวลาแม้แต่จะพักผ่อน และหลังจากนั้นก็ยังคงทุ่มเทกับการฝึกฝนต่อไป",
       "UnitTalk_IND": "Ceres, yang menyuapkan sisa makanan ke mulutnya, mengatakan bahwa dia tidak punya waktu untuk beristirahat dan terus berlatih setelah itu.",
       "UnitTalk_VIE": "Ceres, người đã nhét phần còn lại vào miệng, nói rằng cô ấy không có thời gian để nghỉ ngơi và tiếp tục tập luyện sau đó.",
-      "UnitTalk_HIN": "सेरेस, जिसने बाकी बचा हुआ खाना अपने मुँह में ठूँस लिया था, ने कहा कि आराम करने का समय बर्बाद नहीं करना चाहिए और उसके बाद लगातार प्रशिक्षण में लगी रही।",
       "TalkTime": 0.03,
       "DictionaryFinalCut": true
     },

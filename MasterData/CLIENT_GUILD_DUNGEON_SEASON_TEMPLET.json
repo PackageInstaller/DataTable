@@ -407,6 +407,141 @@
               "NormalBuffIcon" : "GUILD_BATTLE_DG_BUFF_PARTY_MOUNTAIN.png"
             }
           ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GuildDungeonSeasonId" : 30110,
+          "PlayableIntervalId" : "DATE_GUILD_DUNGEON_SEASON_P3",
+          "IntervalId" : "DATE_GUILD_DUNGEON_REWARD_SEASON_P3",
+          "BattleTabId" : 30110,
+          "PersonalPointRewardGroupId" : 3011001,
+          "GuildPointRewardGroupId" : 3011002,
+          "RankingRewardGroupId" : 3011003,
+          "SpecialBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_STRIKER_BUFF_ITEM_PROMOTION_01_02",
+          "SpecialBuffName" : "SI_GUILD_DUNGEON_BUFF_STRIKER_S_01",
+          "SpecialBuffDesc" : "SI_GUILD_DUNGEON_BUFF_STRIKER_S_01_DESC",
+          "SpecialBuffIcon" : "GUILD_BATTLE_DG_BUFF_STRIKER_S.png",
+          "ReqNormalItem" : 409,
+          "GuildDungeonSeasonBuff" : 
+          [
+            {
+              "NormalBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_RANGER_BUFF_ITEM_01_01",
+              "NormalBuffName" : "SI_GUILD_DUNGEON_BUFF_RANGER",
+              "NormalBuffDesc" : "SI_GUILD_DUNGEON_BUFF_RANGER_DESC",
+              "NormalBuffIcon" : "GUILD_BATTLE_DG_BUFF_RANGER.png"
+            },
+
+            {
+              "NormalBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_ASSASSIN_BUFF_ITEM_01_03",
+              "NormalBuffName" : "SI_GUILD_DUNGEON_BUFF_ASSASSIN_02",
+              "NormalBuffDesc" : "SI_GUILD_DUNGEON_BUFF_ASSASSIN_02_DESC",
+              "NormalBuffIcon" : "GUILD_BATTLE_DG_BUFF_ASSASSIN.png"
+            },
+
+            {
+              "NormalBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_PARTY_BUFF_ITEM_02_01",
+              "NormalBuffName" : "SI_GUILD_DUNGEON_BUFF_PARTY_FOREST",
+              "NormalBuffDesc" : "SI_GUILD_DUNGEON_BUFF_PARTY_FOREST_DESC",
+              "NormalBuffIcon" : "GUILD_BATTLE_DG_BUFF_PARTY_FOREST.png"
+            },
+
+            {
+              "NormalBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_PARTY_BUFF_ITEM_03_01",
+              "NormalBuffName" : "SI_GUILD_DUNGEON_BUFF_PARTY_WIND",
+              "NormalBuffDesc" : "SI_GUILD_DUNGEON_BUFF_PARTY_WIND_DESC",
+              "NormalBuffIcon" : "GUILD_BATTLE_DG_BUFF_PARTY_WIND.png"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GuildDungeonSeasonId" : 30111,
+          "PlayableIntervalId" : "DATE_GUILD_DUNGEON_SEASON_P4",
+          "IntervalId" : "DATE_GUILD_DUNGEON_REWARD_SEASON_P4",
+          "BattleTabId" : 30111,
+          "PersonalPointRewardGroupId" : 3011101,
+          "GuildPointRewardGroupId" : 3011102,
+          "RankingRewardGroupId" : 3011103,
+          "SpecialBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_SUPPORTER_BUFF_ITEM_PROMOTION_01_02",
+          "SpecialBuffName" : "SI_GUILD_DUNGEON_BUFF_SUPPORTER_S_01",
+          "SpecialBuffDesc" : "SI_GUILD_DUNGEON_BUFF_SUPPORTER_S_01_DESC",
+          "SpecialBuffIcon" : "GUILD_BATTLE_DG_BUFF_SUPPORTER_S.png",
+          "ReqNormalItem" : 409,
+          "GuildDungeonSeasonBuff" : 
+          [
+            {
+              "NormalBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_CASTER_BUFF_ITEM_01_01",
+              "NormalBuffName" : "SI_GUILD_DUNGEON_BUFF_CASTER",
+              "NormalBuffDesc" : "SI_GUILD_DUNGEON_BUFF_CASTER_DESC",
+              "NormalBuffIcon" : "GUILD_BATTLE_DG_BUFF_CASTER.png"
+            },
+
+            {
+              "NormalBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_STRIKER_BUFF_ITEM_01_02",
+              "NormalBuffName" : "SI_GUILD_DUNGEON_BUFF_STRIKER_01",
+              "NormalBuffDesc" : "SI_GUILD_DUNGEON_BUFF_STRIKER_01_DESC",
+              "NormalBuffIcon" : "GUILD_BATTLE_DG_BUFF_STRIKER.png"
+            },
+
+            {
+              "NormalBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_PARTY_BUFF_ITEM_04_01",
+              "NormalBuffName" : "SI_GUILD_DUNGEON_BUFF_PARTY_MOUNTAIN",
+              "NormalBuffDesc" : "SI_GUILD_DUNGEON_BUFF_PARTY_MOUNTAIN_DESC",
+              "NormalBuffIcon" : "GUILD_BATTLE_DG_BUFF_PARTY_MOUNTAIN.png"
+            },
+
+            {
+              "NormalBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_PARTY_BUFF_ITEM_01_01",
+              "NormalBuffName" : "SI_GUILD_DUNGEON_BUFF_PARTY_FIRE",
+              "NormalBuffDesc" : "SI_GUILD_DUNGEON_BUFF_PARTY_FIRE_DESC",
+              "NormalBuffIcon" : "GUILD_BATTLE_DG_BUFF_PARTY_FIRE.png"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GuildDungeonSeasonId" : 30112,
+          "PlayableIntervalId" : "DATE_GUILD_DUNGEON_SEASON_P5",
+          "IntervalId" : "DATE_GUILD_DUNGEON_REWARD_SEASON_P5",
+          "BattleTabId" : 30112,
+          "PersonalPointRewardGroupId" : 3011201,
+          "GuildPointRewardGroupId" : 3011202,
+          "RankingRewardGroupId" : 3011203,
+          "SpecialBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_STRIKER_BUFF_ITEM_PROMOTION_01_02",
+          "SpecialBuffName" : "SI_GUILD_DUNGEON_BUFF_STRIKER_S_01",
+          "SpecialBuffDesc" : "SI_GUILD_DUNGEON_BUFF_STRIKER_S_01_DESC",
+          "SpecialBuffIcon" : "GUILD_BATTLE_DG_BUFF_STRIKER_S.png",
+          "ReqNormalItem" : 409,
+          "GuildDungeonSeasonBuff" : 
+          [
+            {
+              "NormalBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_CASTER_BUFF_ITEM_01_02",
+              "NormalBuffName" : "SI_GUILD_DUNGEON_BUFF_CASTER_01",
+              "NormalBuffDesc" : "SI_GUILD_DUNGEON_BUFF_CASTER_01_DESC",
+              "NormalBuffIcon" : "GUILD_BATTLE_DG_BUFF_CASTER.png"
+            },
+
+            {
+              "NormalBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_SUPPORTER_BUFF_ITEM_01_01",
+              "NormalBuffName" : "SI_GUILD_DUNGEON_BUFF_SUPPORTER",
+              "NormalBuffDesc" : "SI_GUILD_DUNGEON_BUFF_SUPPORTER_DESC",
+              "NormalBuffIcon" : "GUILD_BATTLE_DG_BUFF_SUPPORTER.png"
+            },
+
+            {
+              "NormalBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_PARTY_BUFF_ITEM_02_01",
+              "NormalBuffName" : "SI_GUILD_DUNGEON_BUFF_PARTY_FOREST",
+              "NormalBuffDesc" : "SI_GUILD_DUNGEON_BUFF_PARTY_FOREST_DESC",
+              "NormalBuffIcon" : "GUILD_BATTLE_DG_BUFF_PARTY_FOREST.png"
+            },
+
+            {
+              "NormalBuffStrId" : "BATTLE_EFFECT_GUILD_RAID_PARTY_BUFF_ITEM_03_01",
+              "NormalBuffName" : "SI_GUILD_DUNGEON_BUFF_PARTY_WIND",
+              "NormalBuffDesc" : "SI_GUILD_DUNGEON_BUFF_PARTY_WIND_DESC",
+              "NormalBuffIcon" : "GUILD_BATTLE_DG_BUFF_PARTY_WIND.png"
+            }
+          ]
         }
     ]
 }

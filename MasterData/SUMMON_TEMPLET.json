@@ -1,0 +1,1106 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/Summon.jsonc",
+  "_Version": 1,
+  "Data": [
+    {
+      "SummonGroupId": 9999, // 테스트용 데이터
+      "SummonData": [
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_KNIGHT_SWORD_RED_06",
+          "SpecialSkillAvailable": true,
+          "ChangeAdjustType": "NUAT_ORDER",
+          "UnitLevel": 30,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": -2500,
+            "NST_NV_RATE_HP": -2000,
+            "NST_NV_RATE_TURN_SPEED": -2000
+          }
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_KNIGHT_SWORD_RED_06",
+          "ChangeAdjustType": "NUAT_ORDER",
+          "UnitLevel": 30,
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": -2500,
+            "NST_NV_RATE_HP": -2000,
+            "NST_NV_RATE_TURN_SPEED": -2000
+          }
+        }
+      ]
+    },
+    //////////////////////////////////////////////////////////////////////
+    //                      메인 스토리 4 페르세스
+    //////////////////////////////////////////////////////////////////////
+    {
+      "SummonGroupId": 1001004008, // 메인 스토리 4-8 페르세스1 (배틀 아이디 값 가져옴)
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_MAINSTORY_04",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_MAINSTORY_04",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    //////////////////////////////////////////////////////////////////////
+    //                      토벌 페르세스
+    //////////////////////////////////////////////////////////////////////
+    {
+      "SummonGroupId": 1001, // 특수 토벌 페르세스_01
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_01",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_01",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1002, // 특수 토벌 페르세스_02
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_02",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_02",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1003, // 특수 토벌 페르세스_03
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_03",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_03",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1004, // 특수 토벌 페르세스_04
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_04",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_04",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1005, // 특수 토벌 페르세스_05
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_05",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_05",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1006, // 특수 토벌 페르세스_06
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_06",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_06",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1007, // 특수 토벌 페르세스_07
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_07",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_07",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1008, // 특수 토벌 페르세스_08
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_08",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_08",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1009, // 특수 토벌 페르세스_09
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_09",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_09",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1010, // 특수 토벌 페르세스_10
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_10",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_10",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1011, // 특수 토벌 페르세스_11
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_11",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_11",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1012, // 특수 토벌 페르세스_12
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_12",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_12",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1013, // 특수 토벌 페르세스_13
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_13",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_13",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1014, // 특수 토벌 페르세스_14
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_14",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_14",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            //"NST_NV_RATE_HP": -3000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1015, // 특수 토벌 페르세스_15
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_15",
+          "SpecialSkillAvailable": true
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_15",
+          "SpecialSkillAvailable": true
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1016, // 특수 토벌 페르세스_16
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_16",
+          "SpecialSkillAvailable": true
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_16",
+          "SpecialSkillAvailable": true
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1017, // 특수 토벌 페르세스_17
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_17",
+          "SpecialSkillAvailable": true
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_17",
+          "SpecialSkillAvailable": true
+        }
+      ]
+    },
+        {
+      "SummonGroupId": 1018, // 특수 토벌 페르세스_18
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_18",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": 5000,
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_18",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": 5000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1019, // 특수 토벌 페르세스_19
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_19",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": 5000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_19",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": 5000
+          }
+        }
+      ]
+    },
+        {
+      "SummonGroupId": 1020, // 특수 토벌 페르세스_20
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_20",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": 5000
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_20",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": 5000
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1021, // 특수 토벌 페르세스_21
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_21",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": 5000,
+            "NST_SUPER_ARMOR": 1
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_21",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": 5000,
+            "NST_SUPER_ARMOR": 1
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1022, // 특수 토벌 페르세스_22
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_22",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": 5000,
+            "NST_SUPER_ARMOR": 2
+          }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN_EQUIP3_22",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": 5000,
+            "NST_SUPER_ARMOR": 2
+          }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1301, // 격전 의뢰 페르세스_01
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_01",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": -1500,
+            "NST_NV_RATE_HP": -6500,
+            "NST_NV_RATE_DEF": -1500
+                        }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_01",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": -1500,
+            "NST_NV_RATE_HP": -6500,
+            "NST_NV_RATE_DEF": -1500
+                        }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1302, // 격전 의뢰 페르세스_02
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_02",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": -500,
+            "NST_NV_RATE_HP": -5500,
+            "NST_NV_RATE_DEF": -500    
+                        }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_02",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": -500,
+            "NST_NV_RATE_HP": -5500,
+            "NST_NV_RATE_DEF": -500
+                        }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1303, // 격전 의뢰 페르세스_03
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_03",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+            "NST_NV_RATE_ATK": 3000,
+            "NST_NV_RATE_HP": -2000
+                        }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_03",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+          "NST_NV_RATE_ATK": 5000
+                        }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1304, // 격전 의뢰 페르세스_04
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_04",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+          "NST_NV_RATE_ATK": 5000
+                        }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_04",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+          "NST_NV_RATE_ATK": 5000
+                        }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1305, // 격전 의뢰 페르세스_05
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_05",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+          "NST_NV_RATE_ATK": 5000
+                        }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_05",
+          "SpecialSkillAvailable": true,
+          "AddStatData": {
+          "NST_NV_RATE_ATK": 5000
+                        }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1306, // 격전 의뢰 페르세스_06
+      "SummonData": [
+         {
+           "SpawnPosIndex": 0,
+           "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_06",
+           "SpecialSkillAvailable": true,
+           "AddStatData": {
+           "NST_NV_RATE_ATK": 5000
+                         }
+         },
+         {
+           "SpawnPosIndex": 4,
+           "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_06",
+           "SpecialSkillAvailable": true,
+           "AddStatData": {
+           "NST_NV_RATE_ATK": 5000
+                         }
+         }
+       ]
+    },
+    //////////////////////////////////////////////////////////////////////
+    //                      풍월당 이벤트
+    //////////////////////////////////////////////////////////////////////
+    {
+      "SummonGroupId": 1100, // 원한맹 문주 스토리 이벤트
+      "SummonData": [
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_EVENT_STORY_00",
+          "SpecialSkillAvailable": true
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_EVENT_STORY_00",
+          "SpecialSkillAvailable": true
+        }
+      ]
+    },
+    //////////////////////////////////////////////////////////////////////
+    //                      코스모 게이트 티리아
+    //////////////////////////////////////////////////////////////////////
+    {
+      "SummonGroupId": 1200, // 코스모 게이트 티리아 1
+      "SummonData": [
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_DOLL_BOMBER_BLACK_COSMO_01"
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_DOLL_BOMBER_BLACK_COSMO_01"
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1201, // 코스모 게이트 티리아 2
+      "SummonData": [
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_DOLL_BOMBER_BLACK_COSMO_02"
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_DOLL_BOMBER_BLACK_COSMO_02"
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1202, // 코스모 게이트 티리아 3
+      "SummonData": [
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_DOLL_BOMBER_BLACK_COSMO_03"
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_DOLL_BOMBER_BLACK_COSMO_03"
+        }
+      ]
+    },
+    //////////////////////////////////////////////////////////////////////
+    //                      올베로스 이벤트 및 코스모 게이트
+    //////////////////////////////////////////////////////////////////////
+    {
+      "SummonGroupId": 1210, // 올베로스 이벤트
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_MAINSTORY_06",
+          "ChangeAdjustType": "NUAT_ORDER",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000, 
+              "NST_SUPER_ARMOR": -1 
+            }
+        },
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_MAINSTORY_06",
+          "ChangeAdjustType": "NUAT_SUN",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000, 
+              "NST_SUPER_ARMOR": -1 
+            }
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_MAINSTORY_06",
+          "ChangeAdjustType": "NUAT_STAR",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000, 
+              "NST_SUPER_ARMOR": -1 
+            }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_MAINSTORY_06",
+          "ChangeAdjustType": "NUAT_CHAOS",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000, 
+              "NST_SUPER_ARMOR": -1 
+            }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1211, // 올베로스 이벤트
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_00",
+          "ChangeAdjustType": "NUAT_ORDER",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000
+            }
+        },
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_00",
+          "ChangeAdjustType": "NUAT_SUN",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000
+            }
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_00",
+          "ChangeAdjustType": "NUAT_STAR",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000
+            }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_00",
+          "ChangeAdjustType": "NUAT_CHAOS",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000
+            }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1212, // 올베로스 이벤트
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_01",
+          "ChangeAdjustType": "NUAT_ORDER",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000
+            }
+        },
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_01",
+          "ChangeAdjustType": "NUAT_SUN",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000
+            }
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_01",
+          "ChangeAdjustType": "NUAT_STAR",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000
+            }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_01",
+          "ChangeAdjustType": "NUAT_CHAOS",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000
+            }
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1213, // 올베로스 이벤트
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_02",
+          "ChangeAdjustType": "NUAT_ORDER"
+        },
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_02",
+          "ChangeAdjustType": "NUAT_SUN"
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_02",
+          "ChangeAdjustType": "NUAT_STAR"
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_02",
+          "ChangeAdjustType": "NUAT_CHAOS"
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1214, // 올베로스 이벤트
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_03",
+          "ChangeAdjustType": "NUAT_ORDER"
+        },
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_03",
+          "ChangeAdjustType": "NUAT_SUN"
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_03",
+          "ChangeAdjustType": "NUAT_STAR"
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_03",
+          "ChangeAdjustType": "NUAT_CHAOS"
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1215, // 올베로스 이벤트
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_04",
+          "ChangeAdjustType": "NUAT_ORDER"
+        },
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_04",
+          "ChangeAdjustType": "NUAT_SUN"
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_04",
+          "ChangeAdjustType": "NUAT_STAR"
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_04",
+          "ChangeAdjustType": "NUAT_CHAOS"
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1216, // 올베로스 이벤트
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_05",
+          "ChangeAdjustType": "NUAT_ORDER"
+        },
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_05",
+          "ChangeAdjustType": "NUAT_SUN"
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_05",
+          "ChangeAdjustType": "NUAT_STAR"
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_05",
+          "ChangeAdjustType": "NUAT_CHAOS"
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1217, // 올베로스 이벤트
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_06",
+          "ChangeAdjustType": "NUAT_ORDER"
+        },
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_06",
+          "ChangeAdjustType": "NUAT_SUN"
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_06",
+          "ChangeAdjustType": "NUAT_STAR"
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_06",
+          "ChangeAdjustType": "NUAT_CHAOS"
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1218, // 올베로스 이벤트
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_07",
+          "ChangeAdjustType": "NUAT_ORDER"
+        },
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_07",
+          "ChangeAdjustType": "NUAT_SUN"
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_07",
+          "ChangeAdjustType": "NUAT_STAR"
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_07",
+          "ChangeAdjustType": "NUAT_CHAOS"
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1219, // 올베로스 코스모
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_01",
+          "ChangeAdjustType": "NUAT_ORDER"
+        },
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_01",
+          "ChangeAdjustType": "NUAT_SUN"
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_01",
+          "ChangeAdjustType": "NUAT_STAR"
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_01",
+          "ChangeAdjustType": "NUAT_CHAOS"
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1220, // 올베로스 코스모
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_02",
+          "ChangeAdjustType": "NUAT_ORDER"
+        },
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_02",
+          "ChangeAdjustType": "NUAT_SUN"
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_02",
+          "ChangeAdjustType": "NUAT_STAR"
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_02",
+          "ChangeAdjustType": "NUAT_CHAOS"
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1221, // 올베로스 코스모
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_03",
+          "ChangeAdjustType": "NUAT_ORDER"
+        },
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_03",
+          "ChangeAdjustType": "NUAT_SUN"
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_03",
+          "ChangeAdjustType": "NUAT_STAR"
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_03",
+          "ChangeAdjustType": "NUAT_CHAOS"
+        }
+      ]
+    },
+    {
+      "SummonGroupId": 1222, // 메인스토리 6 올베로스
+      "SummonData": [
+        {
+          "SpawnPosIndex": 0,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_MAINSTORY_06",
+          "ChangeAdjustType": "NUAT_ORDER",
+          "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -5000,
+              "NST_SUPER_ARMOR": -1 
+            }
+        },
+        {
+          "SpawnPosIndex": 1,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_MAINSTORY_06",
+          "ChangeAdjustType": "NUAT_SUN",
+          "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -5000,
+              "NST_SUPER_ARMOR": -1 
+            }
+        },
+        {
+          "SpawnPosIndex": 3,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_MAINSTORY_06",
+          "ChangeAdjustType": "NUAT_STAR",
+          "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -5000,
+              "NST_SUPER_ARMOR": -1 
+            }
+        },
+        {
+          "SpawnPosIndex": 4,
+          "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_MAINSTORY_06",
+          "ChangeAdjustType": "NUAT_CHAOS",
+          "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -5000,
+              "NST_SUPER_ARMOR": -1
+            }
+        }
+      ]
+    }
+
+  ]
+}

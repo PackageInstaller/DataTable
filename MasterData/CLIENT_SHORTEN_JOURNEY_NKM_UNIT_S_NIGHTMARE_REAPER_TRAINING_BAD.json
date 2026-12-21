@@ -10,7 +10,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_TRAINING",
-      "UnitStrId": "NKM_UNIT_NPC_NIGHTMARE_REAPER",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD"
     },
     {
@@ -31,7 +31,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> สารภาพว่าเธอสะดุดขณะไล่ตามผีเสื้อ",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> dikatakan tersandung saat mengejar kupu-kupu.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> thú nhận mình đã vấp ngã khi đuổi theo con bướm.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> ने कबूल किया कि वह तितली का पीछा करते हुए ठोकर खा गई थी।",
       "TalkTime": 0.03
     },
     {
@@ -55,7 +54,6 @@
           "JumpAnchorStringId_THA": "ดูเหมือนว่าผีเสื้อก็ต้องการพักผ่อนเช่นกันค่ะ",
           "JumpAnchorStringId_IND": "Sepertinya kupu-kupu juga butuh istirahat.",
           "JumpAnchorStringId_VIE": "Có vẻ như cả bướm cũng cần nghỉ ngơi.",
-          "JumpAnchorStringId_HIN": "लगता है तितली को भी आराम की ज़रूरत है।",
           "JumpAnchorId": "REWARD_ANCHOR_1"
         },
         {
@@ -72,7 +70,6 @@
           "JumpAnchorStringId_THA": "ถ้าอย่างนั้น ลองอีกครั้งไหมคะ?",
           "JumpAnchorStringId_IND": "Kalau begitu, mau coba lagi?",
           "JumpAnchorStringId_VIE": "Vậy, chúng ta thử lại nhé?",
-          "JumpAnchorStringId_HIN": "तो, क्या तुम फिर से कोशिश करना चाहती हो?",
           "JumpAnchorId": "REWARD_ANCHOR_2"
         },
         {
@@ -89,7 +86,6 @@
           "JumpAnchorStringId_THA": "มอบโพชั่นพลังชีวิตให้",
           "JumpAnchorStringId_IND": "Memberikan Ramuan Vitalitas.",
           "JumpAnchorStringId_VIE": "Đưa ra một Bình Thuốc Sức Sống.",
-          "JumpAnchorStringId_HIN": "एक जीवन शक्ति औषधि दी।",
           "JumpAnchorId": "REWARD_ANCHOR_3"
         }
       ]
@@ -101,7 +97,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_SUCCESS",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_NIGHTMARE_REAPER",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE"
     },
     {
@@ -122,7 +118,6 @@
       "UnitTalk_THA": "ฉันออกจากสนามฝึกพร้อมกับ <color=#F7BE45>[CHARACTER_NAME]</color> ที่ดูมุ่งมั่นว่าจะทำให้สำเร็จในครั้งหน้า",
       "UnitTalk_IND": "Aku meninggalkan tempat latihan bersama <color=#F7BE45>[CHARACTER_NAME]</color>, yang tampak bertekad untuk berhasil lain kali.",
       "UnitTalk_VIE": "Tôi rời khỏi sân tập cùng <color=#F7BE45>[CHARACTER_NAME]</color>, người đang dốc hết sức cho lần tới.",
-      "UnitTalk_HIN": "मैं <color=#F7BE45>[CHARACTER_NAME]</color> के साथ प्रशिक्षण मैदान से निकल गया, जो अगली बार सफल होने के लिए दृढ़ संकल्पित लग रही थी।",
       "TalkTime": 0.03
     },
     {
@@ -132,7 +127,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_FAIL",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_NIGHTMARE_REAPER",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD"
     },
     {
@@ -151,7 +146,6 @@
       "UnitTalk_THA": "ฉันออกจากสนามฝึกพร้อมกับ <color=#F7BE45>[CHARACTER_NAME]</color> ที่ดูเหมือนอยากจะพูดอะไรบางอย่าง...",
       "UnitTalk_IND": "Aku meninggalkan tempat latihan bersama <color=#F7BE45>[CHARACTER_NAME]</color>, yang sepertinya ingin mengatakan sesuatu...",
       "UnitTalk_VIE": "Tôi rời khỏi sân tập cùng <color=#F7BE45>[CHARACTER_NAME]</color>, người có vẻ ngập ngừng muốn nói điều gì đó...",
-      "UnitTalk_HIN": "मैं <color=#F7BE45>[CHARACTER_NAME]</color> के साथ प्रशिक्षण मैदान से निकल गया, जो कुछ कहना चाहती हुई लग रही थी...",
       "TalkTime": 0.03
     },
     {
@@ -161,7 +155,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2_SUCCESS",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_NIGHTMARE_REAPER",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE"
     },
     {
@@ -182,7 +176,6 @@
       "UnitTalk_THA": "ด้วยความมุ่งมั่น <color=#F7BE45>[CHARACTER_NAME]</color> ได้ฝึกฝนจนจบ",
       "UnitTalk_IND": "Dengan tekad membara, <color=#F7BE45>[CHARACTER_NAME]</color> menyelesaikan latihannya sampai akhir.",
       "UnitTalk_VIE": "Với quyết tâm sục sôi, <color=#F7BE45>[CHARACTER_NAME]</color> đã hoàn thành buổi tập của mình đến cùng.",
-      "UnitTalk_HIN": "दृढ़ संकल्प से भरी <color=#F7BE45>[CHARACTER_NAME]</color> ने आज का प्रशिक्षण अंत तक पूरा किया।",
       "TalkTime": 0.03
     },
     {
@@ -192,7 +185,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2_FAIL",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_NIGHTMARE_REAPER",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD"
     },
     {
@@ -211,7 +204,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ฝึกต่อไปด้วยท่าทางหดหู่…",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> melanjutkan latihan, tampak sangat patah semangat…",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> tiếp tục tập luyện, trông hoàn toàn chán nản…",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> पूरी तरह से निराश दिखते हुए प्रशिक्षण जारी रखा…",
       "TalkTime": 0.03
     },
     {
@@ -221,7 +213,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_3",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_NIGHTMARE_REAPER",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE"
     },
     {
@@ -242,7 +234,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> สดใสขึ้นหลังจากได้รับโพชั่น",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> senang setelah menerima ramuan.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> tươi tỉnh hẳn lên sau khi nhận được bình thuốc.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> औषधि मिलने के बाद खुश हो गई।",
       "TalkTime": 0.03
     }
   ]

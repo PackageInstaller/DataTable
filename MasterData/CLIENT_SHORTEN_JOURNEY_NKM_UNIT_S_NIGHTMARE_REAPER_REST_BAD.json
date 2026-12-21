@@ -11,7 +11,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_REST",
-      "UnitStrId": "NKM_UNIT_NPC_NIGHTMARE_REAPER",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD"
     },
     {
@@ -32,7 +32,6 @@
       "UnitTalk_THA": "อาจเป็นเพราะฝันร้ายเมื่อคืนนี้ <color=#F7BE45>[CHARACTER_NAME]</color> เลยดูอ่อนเพลีย…",
       "UnitTalk_IND": "Mungkin karena mimpi buruk semalam, <color=#F7BE45>[CHARACTER_NAME]</color> terlihat lesu…",
       "UnitTalk_VIE": "Có lẽ vì cơn ác mộng đêm qua mà <color=#F7BE45>[CHARACTER_NAME]</color> trông có vẻ uể oải…",
-      "UnitTalk_HIN": "शायद पिछली रात के बुरे सपने के कारण, <color=#F7BE45>[CHARACTER_NAME]</color> निस्तेज लग रहा है…",
       "TalkTime": 0.03
     }
   ]

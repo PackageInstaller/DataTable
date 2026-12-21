@@ -29,7 +29,6 @@
       "UnitTalk_THA": "พี่ชาย! พี่ชาย!",
       "UnitTalk_IND": "Kakak! Kakak!",
       "UnitTalk_VIE": "Anh ơi! Anh ơi!",
-      "UnitTalk_HIN": "भाई! भाई!",
       "TalkTime": 0.03
     },
     {
@@ -49,8 +48,8 @@
       "UnitTalk_THA": "โอเมก้ามาตามสัญญาแล้วนะ!",
       "UnitTalk_IND": "Omega datang untuk menepati janji!",
       "UnitTalk_VIE": "Omega đến để giữ lời hứa đây!",
-      "UnitTalk_HIN": "ओमेगा अपना वादा निभाने आई है!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "LAUGH"
     },
     {
       "Uid": 6,
@@ -69,7 +68,6 @@
       "UnitTalk_THA": "วันนี้คือ<color=#F7BE45>วันนั้น</color>แล้วนะ!",
       "UnitTalk_IND": "Hari ini adalah <color=#F7BE45>hari itu</color>!",
       "UnitTalk_VIE": "Hôm nay chính là <color=#F7BE45>ngày đó</color>!",
-      "UnitTalk_HIN": "आज <color=#F7BE45>वह दिन</color> है!",
       "TalkTime": 0.03
     },
     {
@@ -90,8 +88,7 @@
           "JumpAnchorStringId_PRT": "Ah, é aquele dia…!",
           "JumpAnchorStringId_THA": "วันนี้คือวันนั้นเหรอ…!",
           "JumpAnchorStringId_IND": "Hari itu ya…!",
-          "JumpAnchorStringId_VIE": "Hôm nay là ngày đó sao…!",
-          "JumpAnchorStringId_HIN": "आज <color=#F7BE45>वही दिन</color> है, है ना...!"
+          "JumpAnchorStringId_VIE": "Hôm nay là ngày đó sao…!"
         },
         {
           "Uid": 2,
@@ -106,8 +103,7 @@
           "JumpAnchorStringId_PRT": "...Que dia era mesmo?",
           "JumpAnchorStringId_THA": "...วันอะไรเหรอ?",
           "JumpAnchorStringId_IND": "...Eh, hari apa ya?",
-          "JumpAnchorStringId_VIE": "…Ơ, ngày gì ấy nhỉ?",
-          "JumpAnchorStringId_HIN": "...उह, वह कौन सा दिन था?"
+          "JumpAnchorStringId_VIE": "…Ơ, ngày gì ấy nhỉ?"
         }
       ]
     },
@@ -129,8 +125,8 @@
       "UnitTalk_THA": "ใช่! คิวบ์พาเลซส่งเสียงปิ๊งมาแล้ว!",
       "UnitTalk_IND": "Iya! Cube Palace mengirimkan 'ping!'.",
       "UnitTalk_VIE": "Ưm! Cube Palace đã gửi một tiếng “ping!”",
-      "UnitTalk_HIN": "क्यूब पैलेस ने पिंग भेजा!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "AGREE"
     },
     {
       "Uid": 10,
@@ -149,7 +145,6 @@
       "UnitTalk_THA": "เขาบอกว่ามีพลังงานกลับมาแล้วนะ! พูดได้นิดหน่อยแล้วนะ!",
       "UnitTalk_IND": "Katanya tenaganya sudah pulih! Sudah bisa bicara sedikit!",
       "UnitTalk_VIE": "Cậu ấy nói đã hồi phục năng lượng rồi! Giờ có thể nói chuyện một chút!",
-      "UnitTalk_HIN": "उसने कहा कि उसे थोड़ी ऊर्जा वापस मिल गई है! वह अब थोड़ा बात कर सकता है!",
       "TalkTime": 0.03
     },
     {
@@ -170,7 +165,6 @@
       "UnitTalk_THA": "รีบไปถามกันเถอะ!",
       "UnitTalk_IND": "Ayo cepat kita tanya!",
       "UnitTalk_VIE": "Chúng ta mau đi hỏi thôi!",
-      "UnitTalk_HIN": "चलो जल्दी से जाकर पूछते हैं!",
       "TalkTime": 0.03
     },
     {
@@ -189,7 +183,6 @@
       "UnitTalk_THA": "ตอนที่คุยกับคิวบ์พาเลซ ผมต้องเข้าร่วมด้วยเสมอครับ",
       "UnitTalk_IND": "Aku berjanji akan selalu hadir saat Cube Palace berbicara.",
       "UnitTalk_VIE": "Khi trò chuyện với Cube Palace, tôi đã thống nhất rằng tôi phải tham gia trực tiếp.",
-      "UnitTalk_HIN": "क्यूब पैलेस से बात करते समय, यह तय हुआ था कि मैं हमेशा उपस्थित रहूँगा।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -209,7 +202,6 @@
       "UnitTalk_THA": "ดูเหมือนว่าโอเมก้าจะพูดถึงสัญญานั้นครับ",
       "UnitTalk_IND": "Sepertinya dia membicarakan janji itu.",
       "UnitTalk_VIE": "Có vẻ như Omega đang nhắc đến lời hứa đó.",
-      "UnitTalk_HIN": "लगता है वह उसी वादे की बात कर रही है।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -231,8 +223,7 @@
           "JumpAnchorStringId_PRT": "Certo. Vamos voltar por enquanto.",
           "JumpAnchorStringId_THA": "อืม กลับไปกันก่อนเถอะ",
           "JumpAnchorStringId_IND": "Baiklah. Ayo kita kembali dulu.",
-          "JumpAnchorStringId_VIE": "Được rồi. Chúng ta quay về thôi.",
-          "JumpAnchorStringId_HIN": "ठीक है। चलो वापस चलते हैं।"
+          "JumpAnchorStringId_VIE": "Được rồi. Chúng ta quay về thôi."
         }
       ]
     },
@@ -255,7 +246,6 @@
       "UnitTalk_THA": "อื้อ!",
       "UnitTalk_IND": "Iya!",
       "UnitTalk_VIE": "Ưm!",
-      "UnitTalk_HIN": "हाँ!",
       "TalkTime": 0.03
     },
     {
@@ -296,7 +286,6 @@
       "UnitTalk_THA": "ผมกลับมาที่ห้องพักพร้อมกับโอเมก้าครับ",
       "UnitTalk_IND": "Aku kembali ke penginapan bersama Omega.",
       "UnitTalk_VIE": "Tôi cùng Omega quay về phòng.",
-      "UnitTalk_HIN": "मैं ओमेगा के साथ क्वार्टर में वापस आ गया।",
       "TalkTime": 0.03
     },
     {
@@ -317,7 +306,6 @@
       "UnitTalk_THA": "คิวบ์ ตื่นได้แล้ว!",
       "UnitTalk_IND": "Cube, bangun!",
       "UnitTalk_VIE": "Cube, dậy đi!",
-      "UnitTalk_HIN": "क्यूब, जागो!",
       "TalkTime": 0.03
     },
     {
@@ -351,7 +339,6 @@
       "UnitTalk_THA": "…ยืนยัน<color=#F7BE45>โอเมก้าคอนโทรล</color>",
       "UnitTalk_IND": "…<color=#F7BE45>Kontrol Omega</color> terverifikasi.",
       "UnitTalk_VIE": "…Đã xác nhận <color=#F7BE45>Omega Control</color>.",
-      "UnitTalk_HIN": "… <color=#F7BE45>ओमेगा कंट्रोल</color> की पुष्टि हुई।",
       "TalkTime": 0.03
     },
     {
@@ -374,7 +361,6 @@
       "UnitTalk_THA": "โหมดสแตนด์บายสิ้นสุดลง เปิดใช้งานอินเทอร์เฟซการสนทนา",
       "UnitTalk_IND": "Mode siaga berakhir. Antarmuka percakapan aktif.",
       "UnitTalk_VIE": "Chế độ chờ đã kết thúc. Giao diện hội thoại đã khởi động.",
-      "UnitTalk_HIN": "स्टैंडबाय मोड निष्क्रिय। वार्तालाप इंटरफ़ेस ऑनलाइन।",
       "TalkTime": 0.03
     },
     {
@@ -395,7 +381,6 @@
       "UnitTalk_THA": "หายดีแล้วเหรอ? ตอบได้แล้วใช่ไหม?",
       "UnitTalk_IND": "Sudah sembuh total? Bisa menjawab?",
       "UnitTalk_VIE": "Giờ cậu đã khỏe hơn chưa? Cậu có thể trả lời không?",
-      "UnitTalk_HIN": "क्या तुम अब ठीक हो? क्या तुम बात कर सकते हो?",
       "TalkTime": 0.03
     },
     {
@@ -418,7 +403,6 @@
       "UnitTalk_THA": "เปลี่ยนพลังงานทั้งหมดไปที่การประมวลผลเชิงตรรกะและอินเทอร์เฟซการสนทนา",
       "UnitTalk_IND": "Mengalihkan semua energi ke operasi logis dan antarmuka percakapan.",
       "UnitTalk_VIE": "Chuyển toàn bộ năng lượng sang xử lý logic và giao diện hội thoại.",
-      "UnitTalk_HIN": "तार्किक प्रसंस्करण और संवाद प्रणालियों में सभी ऊर्जा को पुनर्निर्देशित किया जा रहा है।",
       "TalkTime": 0.03
     },
     {
@@ -441,7 +425,6 @@
       "UnitTalk_THA": "สามารถตอบคำถามในหัวข้อทั่วไปได้",
       "UnitTalk_IND": "Bisa menjawab pertanyaan tentang topik sehari-hari.",
       "UnitTalk_VIE": "Có thể trả lời các câu hỏi về chủ đề thông thường.",
-      "UnitTalk_HIN": "सामान्य विषयों पर प्रश्नों का उत्तर दे सकता हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -464,7 +447,6 @@
       "UnitTalk_THA": "แจ้งให้ทราบล่วงหน้า เนื่องจากความเสื่อมสภาพและความเสียหายของวงจรตรรกะและหน่วยความจำบางส่วน ขอบเขตการตอบคำถามอาจถูกจำกัด",
       "UnitTalk_IND": "Pemberitahuan awal. Karena penuaan dan banyaknya kerusakan sirkuit logika, serta kerusakan memori, jangkauan jawaban mungkin terbatas.",
       "UnitTalk_VIE": "Thông báo trước. Do bị lão hóa, nhiều mạch logic và bộ nhớ bị hỏng, phạm vi trả lời có thể bị hạn chế.",
-      "UnitTalk_HIN": "पूर्व सूचना। जीर्णता और कई लॉजिक सर्किट क्षति, मेमोरी क्षति के कारण उत्तर की सीमा सीमित हो सकती है।",
       "TalkTime": 0.03
     },
     {
@@ -485,7 +467,6 @@
       "UnitTalk_THA": "อืม แล้วฉันจะถามนะ",
       "UnitTalk_IND": "Uhm, kalau begitu aku akan bertanya.",
       "UnitTalk_VIE": "Ưm, vậy tớ hỏi nhé.",
-      "UnitTalk_HIN": "हम्म, तो मैं पूछूँगी।",
       "TalkTime": 0.03
     },
     {
@@ -524,7 +505,6 @@
       "UnitTalk_THA": "โอเมก้าอธิบายเกี่ยวกับความฝันที่ตัวเองเห็น",
       "UnitTalk_IND": "Omega menjelaskan tentang mimpi yang dialaminya.",
       "UnitTalk_VIE": "Omega đã giải thích về những giấc mơ mà cô bé đang có.",
-      "UnitTalk_HIN": "ओमेगा ने अपने सपनों के बारे में बताया।",
       "TalkTime": 0.03
     },
     {
@@ -560,7 +540,6 @@
       "UnitTalk_THA": "คำตอบ <color=#F7BE45>ความฝัน</color>ของโอเมก้าคอนโทรล มีแนวโน้มสูงที่จะเป็นผลพลอยได้จากกระบวนการกู้คืนข้อมูล",
       "UnitTalk_IND": "Jawaban. <color=#F7BE45>Mimpi</color> Omega Control kemungkinan besar adalah produk sampingan dari proses pemulihan data.",
       "UnitTalk_VIE": "Trả lời. <color=#F7BE45>Giấc mơ</color> của Omega Control rất có thể là sản phẩm phụ của quá trình khôi phục dữ liệu.",
-      "UnitTalk_HIN": "उत्तर। ओमेगा कंट्रोल के <color=#F7BE45>सपने</color> डेटा रिकवरी प्रक्रिया के उप-उत्पाद होने की संभावना है।",
       "TalkTime": 0.03
     },
     {
@@ -582,8 +561,7 @@
       "UnitTalk_PRT": "Pergunta. Quanto a Omega Control se lembra de si mesma?",
       "UnitTalk_THA": "คำถาม โอเมก้าคอนโทรลจำเรื่องราวเกี่ยวกับตัวเองได้มากแค่ไหน",
       "UnitTalk_IND": "Pertanyaan. Seberapa banyak Omega Control mengingat tentang dirinya?",
-      "UnitTalk_VIE": "Câu hỏi. Omega Control nhớ được bao nhiêu về bản thân?",
-      "UnitTalk_HIN": "प्रश्न। ओमेगा कंट्रोल को अपने बारे में कितना याद है?",
+      "UnitTalk_VIE": "Hỏi. Omega Control nhớ bao nhiêu về bản thân?",
       "TalkTime": 0.03
     },
     {
@@ -606,7 +584,6 @@
       "UnitTalk_THA": "หือ? เรื่องของโอเมก้าเหรอ?",
       "UnitTalk_IND": "Hah? Tentang Omega?",
       "UnitTalk_VIE": "Hả? Về Omega ư?",
-      "UnitTalk_HIN": "हूँ? ओमेगा के बारे में?",
       "TalkTime": 0.03
     },
     {
@@ -627,7 +604,6 @@
       "UnitTalk_THA": "โอเมก้าก็… แค่โอเมก้าเองนะ…",
       "UnitTalk_IND": "Omega… hanya Omega saja…",
       "UnitTalk_VIE": "Omega… chỉ là Omega thôi mà…",
-      "UnitTalk_HIN": "ओमेगा तो… बस ओमेगा है…",
       "TalkTime": 0.03
     },
     {
@@ -651,7 +627,6 @@
       "UnitTalk_THA": "โอเมก้าคอนโทรลถูกสร้างขึ้นเพื่อเตรียมรับมือกับสถานการณ์การล่มสลายของโลกในระดับหายนะ",
       "UnitTalk_IND": "Omega Control adalah entitas yang diciptakan untuk menghadapi skenario kiamat dunia.",
       "UnitTalk_VIE": "Omega Control là một thực thể được tạo ra để đối phó với kịch bản hủy diệt thế giới cấp độ tận thế.",
-      "UnitTalk_HIN": "ओमेगा कंट्रोल को सर्वनाशकारी विश्व विनाश परिदृश्यों से निपटने के लिए बनाया गया था।",
       "TalkTime": 0.03
     },
     {
@@ -674,7 +649,6 @@
       "UnitTalk_THA": "มีผู้สร้างคนเดียวกันกับเครื่องนี้ และมีภารกิจเดียวกัน",
       "UnitTalk_IND": "Kami berbagi pencipta yang sama dan misi yang sama dengan unit ini.",
       "UnitTalk_VIE": "Chúng tôi có cùng người tạo ra và cùng một sứ mệnh.",
-      "UnitTalk_HIN": "हम एक ही निर्माता और एक ही मिशन साझा करते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -695,8 +669,7 @@
           "JumpAnchorStringId_PRT": "Então era isso que ela era...",
           "JumpAnchorStringId_THA": "เป็นสิ่งมีชีวิตแบบนั้นเหรอ...",
           "JumpAnchorStringId_IND": "Jadi, dia adalah entitas seperti itu…",
-          "JumpAnchorStringId_VIE": "Thì ra là vậy…",
-          "JumpAnchorStringId_HIN": "तो वह ऐसी है…"
+          "JumpAnchorStringId_VIE": "Thì ra là vậy…"
         }
       ]
     },
@@ -718,7 +691,6 @@
       "UnitTalk_THA": "ถึงจะพอเดาได้ลาง ๆ แล้ว… แต่พอได้ยินตรง ๆ ก็รู้สึกแปลก ๆ เหมือนกันครับ",
       "UnitTalk_IND": "Aku sudah menduganya… tapi mendengarnya secara langsung tetap terasa aneh.",
       "UnitTalk_VIE": "Dù đã lờ mờ đoán được… nhưng nghe trực tiếp vẫn thấy lạ lùng.",
-      "UnitTalk_HIN": "मुझे कुछ-कुछ अंदाज़ा था… लेकिन सीधे सुनकर अजीब लगा।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -745,7 +717,6 @@
       "UnitTalk_THA": "ผมแอบมองไปทางโอเมก้า แต่เธอก็ไม่ได้แสดงอาการอะไร",
       "UnitTalk_IND": "Aku melirik Omega, tapi dia tidak menunjukkan reaksi apa pun.",
       "UnitTalk_VIE": "Tôi liếc nhìn Omega, nhưng cô bé không hề nao núng.",
-      "UnitTalk_HIN": "मैंने चुपके से ओमेगा की तरफ देखा, लेकिन वह अप्रभावित थी।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -767,7 +738,6 @@
       "UnitTalk_THA": "ไม่เข้าใจความหมาย… หรือว่าเดาได้อยู่แล้วกันนะ",
       "UnitTalk_IND": "Mungkin dia tidak mengerti artinya… atau mungkin dia sudah tahu.",
       "UnitTalk_VIE": "Có thể cô bé không hiểu ý nghĩa… hoặc đã đoán được rồi.",
-      "UnitTalk_HIN": "शायद उसे इसका मतलब समझ नहीं आया… या शायद उसे पहले से ही पता था।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -793,7 +763,6 @@
       "UnitTalk_THA": "ฐานข้อมูลความทรงจำของโอเมก้าคอนโทรลเสียหายจากการหยุดทำงานเป็นเวลานาน",
       "UnitTalk_IND": "Basis data memori Omega Control rusak karena tidak aktif dalam waktu lama.",
       "UnitTalk_VIE": "Cơ sở dữ liệu ký ức của Omega Control đã bị hỏng do thời gian dài không hoạt động.",
-      "UnitTalk_HIN": "ओमेगा कंट्रोल का मेमोरी डेटाबेस लंबे समय तक निष्क्रिय रहने के कारण क्षतिग्रस्त हो गया है।",
       "TalkTime": 0.03
     },
     {
@@ -816,7 +785,6 @@
       "UnitTalk_THA": "ปัจจุบันอยู่ในสภาพที่ไม่สามารถกู้คืนได้หากไม่มีสิ่งกระตุ้นภายนอก",
       "UnitTalk_IND": "Saat ini, pemulihan tidak mungkin dilakukan tanpa stimulasi eksternal.",
       "UnitTalk_VIE": "Hiện tại, không thể khôi phục nếu không có kích thích bên ngoài.",
-      "UnitTalk_HIN": "वर्तमान में, बाहरी उत्तेजना के बिना रिकवरी असंभव है।",
       "TalkTime": 0.03
     },
     {
@@ -839,7 +807,6 @@
       "UnitTalk_THA": "กำลังกู้คืนข้อมูลผ่านการเชื่อมโยงข้อมูลกับเครื่องนี้",
       "UnitTalk_IND": "Data sedang dipulihkan melalui tautan data dengan unit ini.",
       "UnitTalk_VIE": "Dữ liệu đang được khôi phục thông qua liên kết dữ liệu với hệ thống này.",
-      "UnitTalk_HIN": "इस इकाई के साथ डेटा लिंक के माध्यम से डेटा रिकवर किया जा रहा है।",
       "TalkTime": 0.03
     },
     {
@@ -860,8 +827,7 @@
           "JumpAnchorStringId_PRT": "Então, você e a Omega estão conectadas por um link de dados…",
           "JumpAnchorStringId_THA": "นั่นหมายความว่าเธอและโอเมก้าเชื่อมโยงข้อมูลกันอยู่สินะ…",
           "JumpAnchorStringId_IND": "Jadi, itu berarti kamu dan Omega terhubung melalui tautan data…",
-          "JumpAnchorStringId_VIE": "Vậy là, cậu và Omega đang liên kết dữ liệu với nhau…",
-          "JumpAnchorStringId_HIN": "तो, इसका मतलब है कि तुम और ओमेगा डेटा लिंक से जुड़े हो…"
+          "JumpAnchorStringId_VIE": "Vậy là, cậu và Omega đang liên kết dữ liệu với nhau…"
         },
         {
           "Uid": 2,
@@ -876,8 +842,7 @@
           "JumpAnchorStringId_PRT": "Então é assim que a Omega recupera as memórias, né?",
           "JumpAnchorStringId_THA": "โอเมก้ากำลังฟื้นความทรงจำอยู่เหรอครับ?",
           "JumpAnchorStringId_IND": "Omega sedang memulihkan ingatannya?",
-          "JumpAnchorStringId_VIE": "Omega đang lấy lại ký ức của mình sao?",
-          "JumpAnchorStringId_HIN": "ओमेगा अपनी याददाश्त वापस पा रही है, है ना?"
+          "JumpAnchorStringId_VIE": "Omega đang lấy lại ký ức của mình sao?"
         }
       ]
     },
@@ -899,7 +864,6 @@
       "UnitTalk_THA": "แบบนั้นเหรอครับ?",
       "UnitTalk_IND": "Begitukah caranya?",
       "UnitTalk_VIE": "Là vậy sao?",
-      "UnitTalk_HIN": "क्या ऐसा ही है?",
       "TalkTime": 0.03
     },
     {
@@ -920,7 +884,6 @@
       "UnitTalk_THA": "แต่ว่าในฐานข้อมูลยังมีอีกเยอะเลยที่อ่านไม่ได้…",
       "UnitTalk_IND": "Tapi masih banyak yang tidak bisa dibaca di database…",
       "UnitTalk_VIE": "Nhưng vẫn còn nhiều thứ chưa thể đọc được trong cơ sở dữ liệu…",
-      "UnitTalk_HIN": "लेकिन डेटाबेस में अभी भी बहुत कुछ है जो ओमेगा पढ़ नहीं सकती…",
       "TalkTime": 0.03
     },
     {
@@ -943,7 +906,6 @@
       "UnitTalk_THA": "การฟื้นฟูต้องใช้เวลา",
       "UnitTalk_IND": "Pemulihan membutuhkan waktu.",
       "UnitTalk_VIE": "Việc khôi phục cần thời gian.",
-      "UnitTalk_HIN": "बहाली में समय लगता है।",
       "TalkTime": 0.03
     },
     {
@@ -966,7 +928,6 @@
       "UnitTalk_THA": "นอกจากนี้ การฟื้นฟูผ่านการเชื่อมโยงข้อมูลก็มีข้อจำกัด",
       "UnitTalk_IND": "Selain itu, ada batasan untuk pemulihan melalui tautan data.",
       "UnitTalk_VIE": "Ngoài ra, việc khôi phục thông qua liên kết dữ liệu có giới hạn.",
-      "UnitTalk_HIN": "और डेटा लिंक के माध्यम से होने वाली बहाली की भी सीमाएँ हैं।",
       "TalkTime": 0.03
     },
     {
@@ -989,7 +950,6 @@
       "UnitTalk_THA": "ในการฟื้นฟูความทรงจำและฟังก์ชันการทำงานให้สมบูรณ์ จำเป็นต้องมีแหล่งพลังงานมหาศาล",
       "UnitTalk_IND": "Untuk memulihkan memori dan fungsi sepenuhnya, dibutuhkan sumber energi yang sangat besar.",
       "UnitTalk_VIE": "Để khôi phục hoàn toàn bộ nhớ và chức năng, cần một nguồn năng lượng khổng lồ.",
-      "UnitTalk_HIN": "याददाश्त और कार्यक्षमता को पूरी तरह से बहाल करने के लिए, एक विशाल ऊर्जा स्रोत की आवश्यकता है।",
       "TalkTime": 0.03
     },
     {
@@ -1009,7 +969,6 @@
       "UnitTalk_THA": "แหล่งพลังงานมหาศาล…",
       "UnitTalk_IND": "Sumber energi yang sangat besar…",
       "UnitTalk_VIE": "Nguồn năng lượng khổng lồ…",
-      "UnitTalk_HIN": "एक विशाल ऊर्जा स्रोत…",
       "TalkTime": 0.03
     },
     {
@@ -1025,13 +984,12 @@
       "UnitTalk_CHN": "难道要吃一百碗炖汤吗？！",
       "UnitTalk_TWN": "難道要吃一百碗燉湯嗎？！",
       "UnitTalk_FRA": "Il faut que je mange cent bols de ragoût ?!",
-      "UnitTalk_DEU": "Muss man Omega hundert Schüsseln Eintopf essen?!",
+      "UnitTalk_DEU": "Muss man wirklich hundert Schüsseln Stew essen?!",
       "UnitTalk_ESP": "¿Debo comer cien tazones de sopa?!",
-      "UnitTalk_PRT": "Será que a Omega tem que comer cem tigelas de ensopado?",
+      "UnitTalk_PRT": "Será que a Omega tem que comer cem tigelas de sopa?",
       "UnitTalk_THA": "หรือว่าต้องกินสตูว์ร้อยถ้วยเหรอ?!",
       "UnitTalk_IND": "Apa kamu harus minum seratus mangkuk sup?",
       "UnitTalk_VIE": "Hay là phải ăn một trăm bát súp vậy?!",
-      "UnitTalk_HIN": "क्या ओमेगा को सौ कटोरे स्टू खाने होंगे?!",
       "TalkTime": 0.03
     },
     {
@@ -1053,7 +1011,6 @@
       "UnitTalk_THA": "ปฏิเสธ กินสตูว์ร้อยถ้วยร้อยครั้งก็ยังไม่พอ",
       "UnitTalk_IND": "Negatif. Makan seratus mangkuk sup seratus kali pun masih tidak cukup.",
       "UnitTalk_VIE": "Phủ định. Ăn một trăm bát súp một trăm lần vẫn không đủ.",
-      "UnitTalk_HIN": "नकारात्मक। सौ कटोरे स्टू सौ बार खाने पर भी अपर्याप्त होगा।",
       "TalkTime": 0.03
     },
     {
@@ -1074,8 +1031,8 @@
       "UnitTalk_THA": "งั้นก็ร้อยถ้วยร้อยครั้งแล้วก็อีกร้อยครั้ง…!",
       "UnitTalk_IND": "Kalau begitu, seratus mangkuk seratus kali, lalu seratus kali lagi…!",
       "UnitTalk_VIE": "Vậy thì một trăm bát súp một trăm lần mỗi lần… rồi một trăm lần nữa…!",
-      "UnitTalk_HIN": "तो सौ कटोरे सौ बार… और फिर सौ और…!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SERIOUS"
     },
     {
       "Uid": 133,
@@ -1091,12 +1048,11 @@
           "JumpAnchorStringId_TWN": "女僕們會哭的，所以還是別那樣了…",
           "JumpAnchorStringId_FRA": "Les domestiques vont pleurer, alors ne faisons pas ça…",
           "JumpAnchorStringId_DEU": "Die Maids würden weinen, also lassen wir das lieber …",
-          "JumpAnchorStringId_ESP": "No, no. Mejor no hagamos llorar a las criadas…",
-          "JumpAnchorStringId_PRT": "É, deixa pra lá. Talvez seja melhor poupar a equipe da cozinha.",
+          "JumpAnchorStringId_ESP": "No hagamos eso, las sirvientas llorarán…",
+          "JumpAnchorStringId_PRT": "As criadas vão chorar, não façamos isso…",
           "JumpAnchorStringId_THA": "ไม่เป็นไรหรอก เดี๋ยวพวกเมดจะร้องไห้เอา…",
           "JumpAnchorStringId_IND": "Para pelayan akan menangis, jadi jangan lakukan itu…",
-          "JumpAnchorStringId_VIE": "Thôi bỏ qua đi, đừng để các hầu gái phải khóc…",
-          "JumpAnchorStringId_HIN": "ठीक है, छोड़ो। शायद रसोई के कर्मचारियों को बख्श दें…"
+          "JumpAnchorStringId_VIE": "Thôi bỏ qua đi, đừng để các hầu gái phải khóc…"
         }
       ]
     },
@@ -1121,7 +1077,6 @@
       "UnitTalk_THA": "ข้อเสนอ มีวิธีที่จะได้รับแหล่งพลังงานอย่างรวดเร็ว",
       "UnitTalk_IND": "Saran. Ada cara untuk mendapatkan sumber energi dengan cepat.",
       "UnitTalk_VIE": "Đề xuất. Có một phương pháp để nhanh chóng có được nguồn năng lượng.",
-      "UnitTalk_HIN": "प्रस्ताव। आवश्यक ऊर्जा को तेज़ी से प्राप्त करने का एक तरीका है।",
       "TalkTime": 0.03
     },
     {
@@ -1142,7 +1097,6 @@
       "UnitTalk_THA": "เอ๊ะ? อะไรเหรอ?",
       "UnitTalk_IND": "Hah? Apa itu?",
       "UnitTalk_VIE": "Hả? Là gì vậy?",
-      "UnitTalk_HIN": "हम्म? वह क्या है?",
       "TalkTime": 0.03
     },
     {
@@ -1162,12 +1116,11 @@
       "UnitTalk_TWN": "第1案，立即攻擊星塵要塞。",
       "UnitTalk_FRA": "Option 1. Attaquer immédiatement la Forteresse de Poussière d'Étoiles.",
       "UnitTalk_DEU": "Vorschlag 1. Greifen Sie sofort die Sternenstaubfestung an.",
-      "UnitTalk_ESP": "1ª Propuesta. Atacar inmediatamente la Fortaleza de las Estrellas.",
+      "UnitTalk_ESP": "Propuesta 1. ¡Atacamos la Fortaleza del Star Savior de inmediato!",
       "UnitTalk_PRT": "Primeira proposta. Atacar imediatamente a Fortaleza Poeira Estelar.",
       "UnitTalk_THA": "ข้อเสนอที่ 1 โจมตีป้อมปราการเศษดาวทันที",
       "UnitTalk_IND": "Saran 1. Segera serang Benteng Debu Bintang.",
       "UnitTalk_VIE": "Phương án 1. Tấn công Pháo đài Vụn Sao ngay lập tức.",
-      "UnitTalk_HIN": "पहला प्रस्ताव। स्टारडस्ट किले पर तुरंत हमला करें।",
       "TalkTime": 0.03
     },
     {
@@ -1190,7 +1143,6 @@
       "UnitTalk_THA": "ทำให้กองกำลังต่อต้านเป็นอัมพาตอย่างรวดเร็ว และยึดหัวใจแห่งดวงดาวกลับคืนมาค่ะ",
       "UnitTalk_IND": "Melumpuhkan pasukan perlawanan dengan cepat dan merebut kembali Jantung Bintang.",
       "UnitTalk_VIE": "Nhanh chóng vô hiệu hóa lực lượng kháng chiến và giành lại Trái tim của Sao.",
-      "UnitTalk_HIN": "किसी भी प्रतिरोध को बेअसर करें और स्टार के दिल को पुनः प्राप्त करें।",
       "TalkTime": 0.03
     },
     {
@@ -1213,7 +1165,6 @@
       "UnitTalk_THA": "หากใช้หัวใจแห่งดวงดาว โอเมก้าคอนโทรลจะสามารถกู้คืนฟังก์ชันการทำงานและความทรงจำทั้งหมดได้ค่ะ",
       "UnitTalk_IND": "Dengan menggunakan Jantung Bintang, Omega Control dapat memulihkan semua fungsi dan ingatannya.",
       "UnitTalk_VIE": "Sử dụng Trái tim của Sao, Omega Control có thể khôi phục tất cả chức năng và ký ức.",
-      "UnitTalk_HIN": "स्टार के दिल के साथ, ओमेगा कंट्रोल सभी यादों और कार्यों को पुनः प्राप्त कर लेगा।",
       "TalkTime": 0.03
     },
     {
@@ -1236,7 +1187,6 @@
       "UnitTalk_THA": "แผนการต่อมา. หลังจากยึด NOA ด้วยกำลังแล้ว จะเปลี่ยนเป็นระบบสงคราม ระดมพลพลเมืองทั้งหมดเพื่อแผนรับมือการล่มสลาย…",
       "UnitTalk_IND": "Rencana lanjutan. Setelah mengambil alih NOA secara paksa, beralih ke sistem perang, dan memobilisasi semua warga untuk rencana persiapan kiamat…",
       "UnitTalk_VIE": "Kế hoạch tiếp theo. Chiếm NOA bằng vũ lực, chuyển sang chế độ thời chiến, huy động toàn bộ công dân để chuẩn bị cho sự diệt vong…",
-      "UnitTalk_HIN": "अगली योजना। बलपूर्वक NOA को सुरक्षित करें, युद्धकालीन प्रोटोकॉल घोषित करें, और विलुप्ति की रोकथाम के लिए सभी नागरिकों को जुटाएँ—",
       "TalkTime": 0.03
     },
     {
@@ -1260,7 +1210,6 @@
       "UnitTalk_THA": "นั่นไม่ได้นะ!",
       "UnitTalk_IND": "Itu tidak boleh!",
       "UnitTalk_VIE": "Không được đâu!",
-      "UnitTalk_HIN": "नहीं! ऐसा नहीं होगा!",
       "TalkTime": 0.03
     },
     {
@@ -1276,12 +1225,11 @@
       "UnitTalk_TWN": "聯絡官姊姊說過，NOA晚上那麼亮都是多虧了星之核心。",
       "UnitTalk_FRA": "Lisa m'a dit que NOA reste brillant la nuit grâce au Cœur de l'Étoile.",
       "UnitTalk_DEU": "Kontaktbeamtin sagte, dass NOA nachts hell ist, dank des Sternenherzens.",
-      "UnitTalk_ESP": "Lisa le dijo a Omega que NOA brilla incluso de noche gracias al Corazón de la Estrella.",
-      "UnitTalk_PRT": "A NOA brilha à noite graças ao Coração Estelar.",
+      "UnitTalk_ESP": "La hermana de enlace lo dijo. NOA brilla de noche gracias al Corazón Estelar.",
+      "UnitTalk_PRT": "A irmã Oficial de Ligação me disse! É graças ao Coração da Estrela que a NOA fica clara até de noite!",
       "UnitTalk_THA": "พี่ลีซ่าบอกว่า NOA สว่างไสวแม้ในตอนกลางคืนเพราะหัวใจแห่งดวงดาวไงล่ะ!",
       "UnitTalk_IND": "Lisa bilang NOA tetap terang karena jantung bintang.",
       "UnitTalk_VIE": "Chị Liên lạc viên nói vậy đó. NOA sáng rực rỡ vào ban đêm là nhờ Trái tim của Ngôi sao mà.",
-      "UnitTalk_HIN": "लिसा दीदी ने कहा था। NOA रात में भी चमकता है, स्टार के दिल की वजह से।",
       "TalkTime": 0.03
     },
     {
@@ -1301,7 +1249,6 @@
       "UnitTalk_THA": "ถ้าจู่ ๆ หายไป ทุกคนต้องเสียใจแน่ ๆ เลยนะ",
       "UnitTalk_IND": "Kalau hilang, semua orang akan sedih.",
       "UnitTalk_VIE": "Nếu nó đột nhiên biến mất, mọi người sẽ buồn lắm.",
-      "UnitTalk_HIN": "अगर यह चला गया, तो सब दुखी होंगे।",
       "TalkTime": 0.03
     },
     {
@@ -1325,7 +1272,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -1343,12 +1289,11 @@
       "UnitTalk_TWN": "評估，奧米嘉控制拒絕。",
       "UnitTalk_FRA": "Évaluation. Le contrôle d'Omega est dangereux.",
       "UnitTalk_DEU": "Bewertung. Omega Control ist schwach.",
-      "UnitTalk_ESP": "Evaluación. Omega se atreve.",
-      "UnitTalk_PRT": "Avaliação. O Controle Omega é fraco.",
+      "UnitTalk_ESP": "Evaluación. Omega se atreve a controlar.",
+      "UnitTalk_PRT": "Avaliação. O Controle Ômega é perigoso.",
       "UnitTalk_THA": "ประเมินผล โอเมก้าคอนโทรลมีความอ่อนไหวทางอารมณ์",
-      "UnitTalk_IND": "Evaluasi. Kontrol Omega berani.",
+      "UnitTalk_IND": "Penilaian. Kontrol Omega berani dilakukan.",
       "UnitTalk_VIE": "Đánh giá. Omega Control thể hiện sự yếu đuối về cảm xúc.",
-      "UnitTalk_HIN": "मूल्यांकन। ओमेगा कंट्रोल भावनात्मक कमजोरी दिखाता है।",
       "TalkTime": 0.03
     },
     {
@@ -1371,7 +1316,6 @@
       "UnitTalk_THA": "อนาคตนั้นโหดร้าย ด้วยทัศนคติเช่นนั้นไม่สามารถรับมือกับการล่มสลายได้",
       "UnitTalk_IND": "Masa depan itu kejam. Kelembutan seperti itu tidak bisa mencegah kehancuran.",
       "UnitTalk_VIE": "Tương lai thật tàn khốc. Với thái độ như vậy, không thể đối phó với sự diệt vong.",
-      "UnitTalk_HIN": "भविष्य कठोर है। ऐसी कोमलता विनाश को रोक नहीं सकती।",
       "TalkTime": 0.03
     },
     {
@@ -1394,7 +1338,6 @@
       "UnitTalk_THA": "…ประนีประนอม หากความทรงจำได้รับการฟื้นฟูอย่างสมบูรณ์ โอเมก้าคอนโทรลก็จะเข้าใจได้",
       "UnitTalk_IND": "…Kompromi. Kontrol Omega akan bisa dipahami setelah ingatan dipulihkan sepenuhnya.",
       "UnitTalk_VIE": "…Thỏa hiệp. Khi ký ức được phục hồi hoàn toàn, Omega Control cũng sẽ có thể hiểu được.",
-      "UnitTalk_HIN": "…समझौता। एक बार यादें बहाल हो जाएँ, तो ओमेगा कंट्रोल भी समझ जाएगा।",
       "TalkTime": 0.03
     },
     {
@@ -1418,7 +1361,6 @@
       "UnitTalk_THA": "ข้อเสนอที่ 2 ทำภารกิจการเดินทางให้สำเร็จ",
       "UnitTalk_IND": "Proposal kedua. Selesaikan Perjalanan.",
       "UnitTalk_VIE": "Phương án 2. Hoàn thành Hành trình.",
-      "UnitTalk_HIN": "प्रस्ताव दो। यात्रा पूरी करें।",
       "TalkTime": 0.03
     },
     {
@@ -1441,7 +1383,6 @@
       "UnitTalk_THA": "คำอธิบายเพิ่มเติม สเตลลาร์อาร์ไคฟ์ ซึ่งเป็นรางวัลของการเดินทาง มีพลังงานมหาศาลเก็บไว้",
       "UnitTalk_IND": "Catatan tambahan. Arsip Stella, hadiah dari Perjalanan, menyimpan energi yang sangat besar.",
       "UnitTalk_VIE": "Giải thích bổ sung. Kho Lưu Trữ Tinh Tú, phần thưởng của Hành trình, chứa một lượng năng lượng khổng lồ.",
-      "UnitTalk_HIN": "अतिरिक्त नोट। यात्रा के अंत में प्राप्त स्टेलर आर्काइव में भारी ऊर्जा है।",
       "TalkTime": 0.03
     },
     {
@@ -1464,7 +1405,6 @@
       "UnitTalk_THA": "ด้วยพลังนั้น จะสามารถฟื้นฟูความทรงจำและฟังก์ชันการทำงานได้",
       "UnitTalk_IND": "Dengan kekuatan itu, ingatan dan fungsi dapat dipulihkan.",
       "UnitTalk_VIE": "Với sức mạnh đó, có thể phục hồi ký ức và chức năng.",
-      "UnitTalk_HIN": "उस शक्ति से, ओमेगा कंट्रोल सभी स्मृतियों और कार्यों को पुनः स्थापित कर सकता है।",
       "TalkTime": 0.03
     },
     {
@@ -1485,8 +1425,7 @@
           "JumpAnchorStringId_PRT": "Certo, então se terminarmos a Jornada, posso recuperar as memórias, não é?",
           "JumpAnchorStringId_THA": "ดีเลย! ถ้าจบการเดินทางก็จะจำทุกอย่างได้ใช่ไหมนะ?",
           "JumpAnchorStringId_IND": "Oke. Jadi setelah kita menyelesaikan Perjalanan, Omega bisa mendapatkan ingatannya kembali, kan?",
-          "JumpAnchorStringId_VIE": "Được rồi, vậy là chỉ cần hoàn thành Hành trình thì Omega có thể lấy lại ký ức, đúng không?",
-          "JumpAnchorStringId_HIN": "ठीक है। तो एक बार जब हम यात्रा पूरी कर लेंगे, तो ओमेगा को उसकी यादें वापस मिल सकती हैं, है ना?"
+          "JumpAnchorStringId_VIE": "Được rồi, vậy là chỉ cần hoàn thành Hành trình thì Omega có thể lấy lại ký ức, đúng không?"
         }
       ]
     },
@@ -1526,7 +1465,6 @@
       "UnitTalk_THA": "ความฝันที่โอเมก้าเห็นน่าจะเป็นเศษเสี้ยวของข้อมูลและความทรงจำ",
       "UnitTalk_IND": "Mimpi yang Omega lihat mungkin adalah fragmen ingatan dan informasi.",
       "UnitTalk_VIE": "Những giấc mơ mà Omega thấy có lẽ là những mảnh thông tin và ký ức.",
-      "UnitTalk_HIN": "ओमेगा जो सपने देखती है, वे शायद यादों और जानकारी के टुकड़े हैं।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1546,7 +1484,6 @@
       "UnitTalk_THA": "ถ้าได้ความทรงจำกลับมาทั้งหมด ความสับสนก็จะหายไปใช่ไหมนะ?",
       "UnitTalk_IND": "Jika ingatannya kembali sepenuhnya, kebingungan juga akan hilang.",
       "UnitTalk_VIE": "Nếu lấy lại được hoàn toàn ký ức, sự hỗn loạn cũng sẽ biến mất thôi.",
-      "UnitTalk_HIN": "अगर उसकी यादें वापस आ जाती हैं, तो भ्रम दूर हो जाना चाहिए।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1567,7 +1504,6 @@
       "UnitTalk_THA": "ฉันสรุปเช่นนั้นและตั้งใจจะจบการสนทนา",
       "UnitTalk_IND": "Dengan kesimpulan itu, aku bersiap untuk mengakhiri percakapan.",
       "UnitTalk_VIE": "Tôi đã kết luận như vậy và định kết thúc cuộc trò chuyện.",
-      "UnitTalk_HIN": "इस निष्कर्ष के साथ, मैंने बातचीत समाप्त करने की तैयारी की।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1601,7 +1537,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -1621,7 +1556,6 @@
       "UnitTalk_THA": "…นี่ ลูกบาศก์ ฉันขอถามอีกคำถามได้ไหม?",
       "UnitTalk_IND": "…Hei, Kubus. Aku hanya ingin bertanya satu hal lagi.",
       "UnitTalk_VIE": "…Này, Cube. Chỉ hỏi thêm một câu.",
-      "UnitTalk_HIN": "…हे, घन। ओमेगा एक और बात पूछना चाहती है।",
       "TalkTime": 0.03
     },
     {
@@ -1642,7 +1576,6 @@
       "UnitTalk_THA": "คนที่โอเมก้าเห็นในความฝัน… คือคุณพ่อใช่ไหมนะ?",
       "UnitTalk_IND": "Orang yang Omega lihat dalam mimpinya... apakah itu Ayah?",
       "UnitTalk_VIE": "Người mà Omega thấy trong giấc mơ... là bố đúng không?",
-      "UnitTalk_HIN": "ओमेगा अपने सपनों में जिस व्यक्ति को देखती है... क्या वह ओमेगा का पापा है?",
       "TalkTime": 0.03
     },
     {
@@ -1662,7 +1595,6 @@
       "UnitTalk_THA": "คุณพ่อไปไหนนะ? ทำไมโอเมก้าถึงถูกทิ้งให้อยู่คนเดียว?",
       "UnitTalk_IND": "Ke mana Ayah pergi? Kenapa Omega ditinggalkan sendirian?",
       "UnitTalk_VIE": "Bố đi đâu rồi? Tại sao chỉ có Omega ở lại một mình?",
-      "UnitTalk_HIN": "पापा कहाँ गए? ओमेगा को अकेला क्यों छोड़ दिया गया?",
       "TalkTime": 0.03
     },
     {
@@ -1688,7 +1620,6 @@
       "UnitTalk_THA": "กำลังอ้างอิงบันทึกเพื่อตอบคำถาม",
       "UnitTalk_IND": "Mengakses log untuk memberikan jawaban.",
       "UnitTalk_VIE": "Tham chiếu nhật ký để trả lời.",
-      "UnitTalk_HIN": "उत्तर देने के लिए लॉग एक्सेस कर रहा हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -1711,7 +1642,6 @@
       "UnitTalk_THA": "คำตอบที่หนึ่ง: ชะตากรรมของผู้สร้างนั้นไม่อาจทราบได้ เราได้หลุดพ้นจากขอบเขตของเวลาที่คาดเดาได้แล้ว",
       "UnitTalk_IND": "Jawaban pertama. Keberadaan pencipta tidak diketahui. Rentang waktu yang berlalu jauh melampaui semua perkiraan.",
       "UnitTalk_VIE": "Trả lời một. Không rõ tung tích của người tạo ra. Thời gian trôi qua vượt quá mọi phạm vi có thể ước tính.",
-      "UnitTalk_HIN": "पहला जवाब। निर्माता का ठिकाना अज्ञात है। अनुमानित समय सीमा से बहुत अधिक समय बीत चुका है।",
       "TalkTime": 0.03
     },
     {
@@ -1734,7 +1664,6 @@
       "UnitTalk_THA": "ข้อสังเกตเพิ่มเติม บันทึกสุดท้ายเกี่ยวกับผู้สร้างระบุว่าเขาเข้าร่วมในสงครามครั้งใหญ่ในยุคนั้นค่ะ",
       "UnitTalk_IND": "Catatan tambahan. Menurut catatan terakhir, pencipta berpartisipasi dalam perang besar pada masa itu.",
       "UnitTalk_VIE": "Ghi chú bổ sung. Hồ sơ cuối cùng về người tạo ra cho thấy anh ấy đã tham gia vào một cuộc đại chiến của thời đại đó.",
-      "UnitTalk_HIN": "अतिरिक्त टिप्पणी। निर्माता के बारे में अंतिम रिकॉर्ड बताता है कि उसने उस युग के एक महान युद्ध में भाग लिया था।",
       "TalkTime": 0.03
     },
     {
@@ -1757,7 +1686,6 @@
       "UnitTalk_THA": "ไม่มีบันทึกใด ๆ หลังจากนั้นค่ะ",
       "UnitTalk_IND": "Setelah itu, jejak pencipta tidak diketahui.",
       "UnitTalk_VIE": "Không có thông tin nào về hành động của Tạo vật sau thời điểm đó.",
-      "UnitTalk_HIN": "उस बिंदु के बाद कोई रिकॉर्ड मौजूद नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -1780,7 +1708,6 @@
       "UnitTalk_THA": "คำตอบที่สอง โอเมก้าคอนโทรลถูกนำเข้าสู่โหมดจำศีลตามระเบียบการอย่างเป็นทางการค่ะ",
       "UnitTalk_IND": "Jawaban kedua. Kontrol Omega ditidurkan melalui protokol resmi.",
       "UnitTalk_VIE": "Trả lời hai. Omega Control đã được đưa vào trạng thái ngủ đông thông qua một giao thức chính thức.",
-      "UnitTalk_HIN": "दूसरा जवाब। ओमेगा कंट्रोल को एक आधिकारिक प्रोटोकॉल के माध्यम से निष्क्रिय कर दिया गया था।",
       "TalkTime": 0.03
     },
     {
@@ -1803,7 +1730,6 @@
       "UnitTalk_THA": "สรุปได้ว่า การแยกโอเมก้าคอนโทรลออกจากกันนั้นเป็นความตั้งใจค่ะ",
       "UnitTalk_IND": "Kesimpulan. Omega Control ditinggalkan sendirian adalah kehendak pencipta.",
       "UnitTalk_VIE": "Tức là Omega Control bị bỏ lại là ý định của Đấng Tạo Hóa.",
-      "UnitTalk_HIN": "निष्कर्ष। ओमेगा कंट्रोल का अकेला छोड़ा जाना निर्माता का इरादा था।",
       "TalkTime": 0.03
     },
     {
@@ -1822,11 +1748,10 @@
       "UnitTalk_FRA": "Papa... a-t-il réveillé Omega exprès ?",
       "UnitTalk_DEU": "Papa… hat Omega absichtlich einschlafen lassen?",
       "UnitTalk_ESP": "¿Papá... puso a Omega a dormir a propósito?",
-      "UnitTalk_PRT": "Papai... colocou a Ômega para dormir de propósito?",
+      "UnitTalk_PRT": "Quer dizer que o Papai colocou a Ômega para dormir de propósito?",
       "UnitTalk_THA": "คุณพ่อ… จงใจให้โอเมก้านอนหลับเหรอ?",
       "UnitTalk_IND": "Ayah… sengaja menidurkan Omega?",
       "UnitTalk_VIE": "Ba... Ba cố tình cho Omega ngủ sao?",
-      "UnitTalk_HIN": "पापा ने जानबूझकर ओमेगा को सुला दिया था?",
       "TalkTime": 0.03
     },
     {
@@ -1846,7 +1771,6 @@
       "UnitTalk_THA": "ดะ… เดี๋ยวสิ โอเมก้าไม่เข้าใจเลยนะ",
       "UnitTalk_IND": "T-tunggu sebentar. Omega tidak mengerti.",
       "UnitTalk_VIE": "Khoan đã. Omega không hiểu rõ.",
-      "UnitTalk_HIN": "रुकिए, ज़रा रुकिए। ओमेगा को समझ नहीं आ रहा है।",
       "TalkTime": 0.03
     },
     {
@@ -1861,12 +1785,11 @@
       "UnitTalk_TWN": "爸爸參加了不知道是什麼但很大的戰鬥對吧？",
       "UnitTalk_FRA": "Papa, tu as combattu dans une très grande bataille, n'est-ce pas ?",
       "UnitTalk_DEU": "Papa hat doch in einem wirklich großen Kampf gekämpft, oder?",
-      "UnitTalk_ESP": "Papá, ¿qué fue lo que pasó? ¿Luchaste en una gran batalla?",
+      "UnitTalk_ESP": "Papá, ¿no te parece que esto es una gran lucha?",
       "UnitTalk_PRT": "Papai lutou em uma batalha muito grande, não foi?",
       "UnitTalk_THA": "คุณพ่อ… ไม่รู้ว่าเรื่องอะไร แต่คุณพ่อสู้ศึกใหญ่มาใช่ไหมนะ?",
-      "UnitTalk_IND": "Ayah, meskipun tidak tahu apa-apa, Ayah berada dalam pertempuran besar, kan?",
+      "UnitTalk_IND": "Ayah, meskipun tidak tahu apa-apa, Ayah terlibat dalam pertempuran besar, kan?",
       "UnitTalk_VIE": "Ba, không biết là gì nhưng đã tham gia vào một trận chiến rất lớn, đúng không?",
-      "UnitTalk_HIN": "पापा ने किसी बहुत बड़ी लड़ाई में भाग लिया था, है ना?",
       "TalkTime": 0.03
     },
     {
@@ -1886,7 +1809,6 @@
       "UnitTalk_THA": "แล้วทำไมโอเมก้าถึงไม่อยู่ที่นั่นล่ะ? ทำไมโอเมก้าถึงหลับไปล่ะ?",
       "UnitTalk_IND": "Tapi kenapa Omega tidak ada di sana? Kenapa Omega tertidur?",
       "UnitTalk_VIE": "Nhưng tại sao Omega lại không ở đó? Tại sao Omega lại ngủ?",
-      "UnitTalk_HIN": "लेकिन ओमेगा वहाँ क्यों नहीं थी? ओमेगा क्यों सो रही थी?",
       "TalkTime": 0.03
     },
     {
@@ -1917,7 +1839,6 @@
       "UnitTalk_THA": "คำตอบ ไม่ทราบค่ะ",
       "UnitTalk_IND": "Jawaban. Tidak diketahui.",
       "UnitTalk_VIE": "Trả lời. Không rõ.",
-      "UnitTalk_HIN": "जवाब। अज्ञात।",
       "TalkTime": 0.03
     },
     {
@@ -1940,7 +1861,6 @@
       "UnitTalk_THA": "อนุมาน ผู้ร่ายได้ต่อสู้กับการล่มสลายของโลกแล้ว",
       "UnitTalk_IND": "Inferensi. Pencipta bertarung melawan kehancuran dunia.",
       "UnitTalk_VIE": "Suy luận. Người tạo ra đã chiến đấu chống lại sự hủy diệt của thế giới.",
-      "UnitTalk_HIN": "अनुमान। निर्माता ने दुनिया के विनाश के खिलाफ लड़ाई लड़ी।",
       "TalkTime": 0.03
     },
     {
@@ -1963,7 +1883,6 @@
       "UnitTalk_THA": "ดังนั้น มีความเป็นไปได้สูงที่ AI ที่เปราะบางจะไม่ถูกพิจารณาว่าเป็นกำลังรบที่เชื่อถือได้ค่ะ",
       "UnitTalk_IND": "Artinya, kemungkinan besar AI yang rapuh tidak dianggap sebagai kekuatan tempur yang dapat diandalkan.",
       "UnitTalk_VIE": "Do đó, rất có thể một AI yếu ớt không được coi là lực lượng chiến đấu đáng tin cậy.",
-      "UnitTalk_HIN": "इस प्रकार, यह अत्यधिक संभावना है कि एक नाजुक AI को विश्वसनीय युद्ध शक्ति नहीं माना गया था।",
       "TalkTime": 0.03
     },
     {
@@ -1984,7 +1903,6 @@
       "UnitTalk_THA": "เอ๊ะ… นั่นมัน…",
       "UnitTalk_IND": "Uh... itu berarti...",
       "UnitTalk_VIE": "Ư… vậy là…",
-      "UnitTalk_HIN": "उह... इसका मतलब है...",
       "TalkTime": 0.03
     },
     {
@@ -2004,7 +1922,6 @@
       "UnitTalk_THA": "โอเมก้า… ถูกทำให้หลับเพราะเป็นเด็กไร้ประโยชน์เหรอ?",
       "UnitTalk_IND": "Jadi Omega… ditidurkan karena dia tidak berguna?",
       "UnitTalk_VIE": "Omega... bị cho ngủ vì vô dụng sao?",
-      "UnitTalk_HIN": "क्या इसका मतलब है कि ओमेगा को इसलिए सुला दिया गया क्योंकि वह बेकार थी?",
       "TalkTime": 0.03
     },
     {
@@ -2027,7 +1944,6 @@
       "UnitTalk_THA": "คำตอบ ไม่ทราบค่ะ",
       "UnitTalk_IND": "Jawaban. Tidak diketahui.",
       "UnitTalk_VIE": "Trả lời. Không rõ.",
-      "UnitTalk_HIN": "जवाब। अज्ञात।",
       "TalkTime": 0.03
     },
     {
@@ -2050,7 +1966,6 @@
       "UnitTalk_THA": "อนุมาน ระบบนี้พิจารณาว่าสถานการณ์นั้นมีความเป็นไปได้สูงค่ะ",
       "UnitTalk_IND": "Inferensi. Sistem ini menganggap kemungkinan tersebut sangat tinggi.",
       "UnitTalk_VIE": "Suy luận. Hệ thống này coi kịch bản đó là rất có khả năng.",
-      "UnitTalk_HIN": "अनुमान। यह प्रणाली उस परिदृश्य को अत्यधिक संभावित मानती है।",
       "TalkTime": 0.03
     },
     {
@@ -2071,7 +1986,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -2087,11 +2001,10 @@
       "UnitTalk_FRA": "Il le savait…",
       "UnitTalk_DEU": "Das wusste Omega doch...",
       "UnitTalk_ESP": "Así que era eso…",
-      "UnitTalk_PRT": "A Ômega sabia que isso ia acontecer...",
+      "UnitTalk_PRT": "Sabia que isto ia acontecer…",
       "UnitTalk_THA": "เป็นอย่างนั้นจริง ๆ ด้วยสินะ…",
       "UnitTalk_IND": "…Memang begitu, ya…",
       "UnitTalk_VIE": "Đúng là như vậy mà…",
-      "UnitTalk_HIN": "ओमेगा को पता था…",
       "TalkTime": 0.03
     },
     {
@@ -2111,7 +2024,6 @@
       "UnitTalk_THA": "โอเมก้าถูกทิ้งไว้คนเดียวเพราะโอเมก้าไม่มีประโยชน์ใช่ไหมนะ…",
       "UnitTalk_IND": "Omega ditinggalkan karena dia tidak berguna…",
       "UnitTalk_VIE": "Omega bị bỏ lại vì không giúp ích được gì sao...?",
-      "UnitTalk_HIN": "ओमेगा को इसलिए छोड़ दिया गया क्योंकि वह मददगार नहीं थी...",
       "TalkTime": 0.03
     },
     {
@@ -2132,8 +2044,7 @@
           "JumpAnchorStringId_PRT": "Ômega, é só uma especulação.",
           "JumpAnchorStringId_THA": "โอเมก้า นั่นเป็นแค่การคาดเดาเท่านั้นนะ",
           "JumpAnchorStringId_IND": "Omega, itu hanya spekulasi.",
-          "JumpAnchorStringId_VIE": "Omega, đó chỉ là suy đoán thôi.",
-          "JumpAnchorStringId_HIN": "ओमेगा, यह सिर्फ़ एक अनुमान है।"
+          "JumpAnchorStringId_VIE": "Omega, đó chỉ là suy đoán thôi."
         },
         {
           "Uid": 2,
@@ -2148,8 +2059,7 @@
           "JumpAnchorStringId_PRT": "Ninguém sabe ao certo.",
           "JumpAnchorStringId_THA": "ยังไม่มีใครรู้แน่ชัดนะ",
           "JumpAnchorStringId_IND": "Tidak ada yang tahu pasti.",
-          "JumpAnchorStringId_VIE": "Không ai biết chắc cả.",
-          "JumpAnchorStringId_HIN": "कोई निश्चित रूप से नहीं जानता।"
+          "JumpAnchorStringId_VIE": "Không ai biết chắc cả."
         }
       ]
     },
@@ -2170,7 +2080,6 @@
       "UnitTalk_THA": "แต่โอเมก้าก็ยังคงคิดแบบนั้นอยู่ตลอดเลยนะ",
       "UnitTalk_IND": "Tapi Omega terus memikirkan hal yang sama.",
       "UnitTalk_VIE": "Nhưng Omega cũng cứ nghĩ mãi về điều đó.",
-      "UnitTalk_HIN": "लेकिन ओमेगा वही बात सोचती रही।",
       "TalkTime": 0.03
     },
     {
@@ -2190,7 +2099,6 @@
       "UnitTalk_THA": "ทำไมโอเมก้าถึงถูกทิ้งไว้คนเดียวล่ะ",
       "UnitTalk_IND": "Mengapa hanya Omega yang ditinggalkan?",
       "UnitTalk_VIE": "Tại sao chỉ có Omega bị bỏ lại một mình chứ?",
-      "UnitTalk_HIN": "ओमेगा को अकेला क्यों छोड़ दिया गया?",
       "TalkTime": 0.03
     },
     {
@@ -2210,7 +2118,6 @@
       "UnitTalk_THA": "บางที… โอเมก้าอาจจะถูกทิ้งจริง ๆ ก็ได้นะ",
       "UnitTalk_IND": "Mungkin… Omega benar-benar ditinggalkan.",
       "UnitTalk_VIE": "Có lẽ... Omega thật sự đã bị bỏ rơi.",
-      "UnitTalk_HIN": "शायद... ओमेगा को सच में छोड़ दिया गया था।",
       "TalkTime": 0.03
     },
     {
@@ -2230,7 +2137,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -2251,7 +2157,6 @@
       "UnitTalk_THA": "ลูกบาศก์ ถ้าโอเมก้าได้ความทรงจำกับพลังกลับมา โอเมก้าก็จะแข็งแกร่งขึ้นใช่ไหมนะ?",
       "UnitTalk_IND": "Kubus... jika Omega mendapatkan kembali ingatan dan kekuatannya, Omega akan menjadi lebih kuat, kan?",
       "UnitTalk_VIE": "Cube. Nếu Omega lấy lại được ký ức và sức mạnh, Omega sẽ mạnh hơn, đúng không?",
-      "UnitTalk_HIN": "घन... अगर ओमेगा को उसकी यादें और शक्तियाँ वापस मिल जाती हैं, तो ओमेगा और मजबूत हो जाएगी, है ना?",
       "TalkTime": 0.03
     },
     {
@@ -2274,7 +2179,6 @@
       "UnitTalk_THA": "ตอบ ถูกต้องครับ",
       "UnitTalk_IND": "Jawaban. Benar.",
       "UnitTalk_VIE": "Trả lời. Đúng vậy.",
-      "UnitTalk_HIN": "उत्तर। सही है।",
       "TalkTime": 0.03
     },
     {
@@ -2294,7 +2198,6 @@
       "UnitTalk_THA": "…อืม เข้าใจแล้วนะ",
       "UnitTalk_IND": "…Baiklah.",
       "UnitTalk_VIE": "...Ừm, Omega hiểu rồi.",
-      "UnitTalk_HIN": "…ठीक है।",
       "TalkTime": 0.03
     },
     {
@@ -2315,7 +2218,6 @@
       "UnitTalk_THA": "โอเมก้าไม่มีเวลาแบบนี้แล้ว!",
       "UnitTalk_IND": "Omega tidak bisa membuang waktu lagi!",
       "UnitTalk_VIE": "Omega không có thời gian để làm những việc này!",
-      "UnitTalk_HIN": "ओमेगा के पास ऐसा समय नहीं है!",
       "TalkTime": 0.03
     },
     {
@@ -2335,8 +2237,8 @@
       "UnitTalk_THA": "ต้องกินให้เยอะขึ้น พยายามให้มากขึ้น แล้วก็รีบแข็งแกร่งขึ้นให้เร็วที่สุด!",
       "UnitTalk_IND": "Makan lebih banyak, bekerja keras, dan segera jadi lebih kuat!",
       "UnitTalk_VIE": "Omega phải ăn thật nhiều! Cố gắng thật nhiều! Để mau mạnh lên!",
-      "UnitTalk_HIN": "ओमेगा को और खाना है, खूब मेहनत करनी है, और जल्दी से मज़बूत बनना है!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "AGREE"
     },
     {
       "Uid": 111,
@@ -2355,7 +2257,6 @@
       "UnitTalk_THA": "พี่! โอเมก้าจะไปโรงอาหาร!",
       "UnitTalk_IND": "Kakak! Omega akan pergi ke ruang makan!",
       "UnitTalk_VIE": "Anh ơi! Omega đi đến nhà ăn đây!",
-      "UnitTalk_HIN": "भैया! ओमेगा डाइनिंग हॉल जा रही है!",
       "TalkTime": 0.03
     },
     {
@@ -2394,7 +2295,6 @@
       "UnitTalk_THA": "โอเมก้าเปิดประตูแล้ววิ่งออกไป",
       "UnitTalk_IND": "Omega mendobrak pintu dan lari.",
       "UnitTalk_VIE": "Omega mở cửa và chạy ra ngoài.",
-      "UnitTalk_HIN": "ओमेगा दरवाज़ा खोलकर भाग गया।",
       "TalkTime": 0.03
     },
     {
@@ -2428,8 +2328,7 @@
           "JumpAnchorStringId_PRT": "Omega!",
           "JumpAnchorStringId_THA": "โอเมก้า!",
           "JumpAnchorStringId_IND": "Omega!",
-          "JumpAnchorStringId_VIE": "Omega!",
-          "JumpAnchorStringId_HIN": "ओमेगा!"
+          "JumpAnchorStringId_VIE": "Omega!"
         },
         {
           "Uid": 2,
@@ -2444,8 +2343,7 @@
           "JumpAnchorStringId_PRT": "Cube Palace, não diga coisas das quais você nem tem certeza…",
           "JumpAnchorStringId_THA": "คิวบ์พาเลซ อย่าพูดเรื่องที่ไม่แน่ใจสิ!",
           "JumpAnchorStringId_IND": "Cube Palace, jangan berkata hal-hal yang kamu sendiri tidak yakin...",
-          "JumpAnchorStringId_VIE": "Cube Palace, đừng nói những điều mà ngươi còn không chắc chắn chứ…",
-          "JumpAnchorStringId_HIN": "क्यूब पैलेस, ऐसी बातें मत कहो जिनके बारे में तुम्हें खुद भी यकीन नहीं है..."
+          "JumpAnchorStringId_VIE": "Cube Palace, đừng nói những điều mà ngươi còn không chắc chắn chứ…"
         }
       ]
     },
@@ -2469,7 +2367,6 @@
       "UnitTalk_THA": "โต้แย้ง เป็นการอนุมานที่มีความเป็นไปได้สูง",
       "UnitTalk_IND": "Sanggahan. Itu adalah kesimpulan yang sangat mungkin.",
       "UnitTalk_VIE": "Phản bác. Đây là một suy luận có khả năng cao.",
-      "UnitTalk_HIN": "खंडन। यह अत्यधिक संभावित अनुमान है।",
       "TalkTime": 0.03
     },
     {
@@ -2492,7 +2389,6 @@
       "UnitTalk_THA": "พฤติกรรมทางอารมณ์และมนุษย์ของโอเมก้าคอนโทรล อาจกลายเป็นจุดอ่อนสำคัญในสนามรบได้",
       "UnitTalk_IND": "Perilaku emosional dan seperti manusia Omega Control dapat menjadi kelemahan utama di medan perang.",
       "UnitTalk_VIE": "Hành vi cảm xúc, mang tính con người của Omega Control có thể trở thành một điểm yếu lớn trên chiến trường.",
-      "UnitTalk_HIN": "ओमेगा कंट्रोल का भावनात्मक, मानवीय व्यवहार युद्ध के मैदान में एक बड़ी कमज़ोरी बन सकता है।",
       "TalkTime": 0.03
     },
     {
@@ -2513,8 +2409,7 @@
           "JumpAnchorStringId_PRT": "Então você acha que Ômega é fraca?",
           "JumpAnchorStringId_THA": "โอเมก้าอ่อนแออย่างนั้นเหรอ?",
           "JumpAnchorStringId_IND": "Jadi, menurutmu Omega itu lemah?",
-          "JumpAnchorStringId_VIE": "Vậy là cậu nghĩ Omega yếu sao?",
-          "JumpAnchorStringId_HIN": "तो तुम्हें लगता है कि वह कमज़ोर है?"
+          "JumpAnchorStringId_VIE": "Vậy là cậu nghĩ Omega yếu sao?"
         }
       ]
     },
@@ -2538,7 +2433,6 @@
       "UnitTalk_THA": "...ปัจจุบัน โอเมก้าคอนโทรลเปราะบางค่ะ",
       "UnitTalk_IND": "…Kontrol Omega saat ini rapuh.",
       "UnitTalk_VIE": "…Hiện tại, Omega Control rất mong manh.",
-      "UnitTalk_HIN": "…वर्तमान में, ओमेगा कंट्रोल नाज़ुक है।",
       "TalkTime": 0.03
     },
     {
@@ -2561,7 +2455,6 @@
       "UnitTalk_THA": "และพันธมิตรที่เปราะบางก็อันตรายพอๆ กับศัตรูที่เจ้าเล่ห์ค่ะ",
       "UnitTalk_IND": "Dan sekutu yang rapuh bisa sama berbahayanya dengan musuh yang licik.",
       "UnitTalk_VIE": "Một đồng minh mong manh cũng nguy hiểm như một kẻ thù xảo quyệt.",
-      "UnitTalk_HIN": "एक नाज़ुक सहयोगी उतना ही ख़तरनाक हो सकता है जितना एक चालाक दुश्मन।",
       "TalkTime": 0.03
     },
     {
@@ -2584,7 +2477,6 @@
       "UnitTalk_THA": "ไม่แน่ใจว่าโอเมก้าคอนโทรลในปัจจุบันจะทำภารกิจสำเร็จหรือไม่ค่ะ",
       "UnitTalk_IND": "Tidak pasti apakah Kontrol Omega saat ini dapat memenuhi misinya.",
       "UnitTalk_VIE": "Không chắc liệu Omega Control hiện tại có thể hoàn thành nhiệm vụ của mình không.",
-      "UnitTalk_HIN": "यह अनिश्चित है कि क्या वर्तमान ओमेगा कंट्रोल अपना मिशन पूरा कर पाएगी।",
       "TalkTime": 0.03
     },
     {
@@ -2605,8 +2497,7 @@
           "JumpAnchorStringId_PRT": "…Essa é só a sua opinião.",
           "JumpAnchorStringId_THA": "…นั่นเป็นแค่ความคิดของคุณเท่านั้นแหละค่ะ",
           "JumpAnchorStringId_IND": "…Itu hanya pendapatmu.",
-          "JumpAnchorStringId_VIE": "…Đó chỉ là ý kiến của cậu thôi.",
-          "JumpAnchorStringId_HIN": "…वह बस तुम्हारी राय है।"
+          "JumpAnchorStringId_VIE": "…Đó chỉ là ý kiến của cậu thôi."
         }
       ]
     },
@@ -2644,7 +2535,6 @@
       "UnitTalk_THA": "ทิ้งคิวบ์พาเลซไว้ข้างหลัง ฉันออกตามหาโอเมก้าค่ะ",
       "UnitTalk_IND": "Meninggalkan Cube Palace, aku pergi mencari Omega.",
       "UnitTalk_VIE": "Để lại Cube Palace, tôi đi tìm Omega.",
-      "UnitTalk_HIN": "क्यूब पैलेस को पीछे छोड़कर, मैं ओमेगा को खोजने गया।",
       "TalkTime": 0.03
     },
     {
@@ -2663,7 +2553,6 @@
       "UnitTalk_THA": "แต่ว่า…",
       "UnitTalk_IND": "Tapi…",
       "UnitTalk_VIE": "Nhưng…",
-      "UnitTalk_HIN": "लेकिन…",
       "TalkTime": 0.03
     },
     {
@@ -2685,7 +2574,6 @@
       "UnitTalk_THA": "ไม่แน่ใจว่าโอเมก้าคอนโทรลในปัจจุบันจะทำภารกิจสำเร็จหรือไม่ค่ะ",
       "UnitTalk_IND": "Tidak pasti apakah Kontrol Omega saat ini dapat memenuhi misinya.",
       "UnitTalk_VIE": "Không chắc liệu Omega Control hiện tại có thể hoàn thành nhiệm vụ của mình không.",
-      "UnitTalk_HIN": "यह अनिश्चित है कि क्या वर्तमान ओमेगा कंट्रोल अपना मिशन पूरा कर पाएगी।",
       "TalkTime": 0.03
     },
     {
@@ -2705,7 +2593,6 @@
       "UnitTalk_THA": "คำพูดของคิวบ์พาเลซยังคงก้องอยู่ในใจฉันนานเลยค่ะ",
       "UnitTalk_IND": "Kata-kata Cube Palace bergema di benakku untuk waktu yang lama.",
       "UnitTalk_VIE": "Lời của Cube Palace cứ vang vọng trong đầu tôi mãi.",
-      "UnitTalk_HIN": "क्यूब पैलेस के शब्द मेरे दिमाग में देर तक गूँजते रहे।",
       "TalkTime": 0.03
     },
     {

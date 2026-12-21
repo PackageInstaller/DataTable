@@ -1,0 +1,2221 @@
+﻿{
+    "$schema" :"../../../../../DataSchema/Exported.jsonc",
+    "$comment": "name: ASYNC_TOURNAMENT/ASYNC_TOURNAMENT_TIER_GROUP_TEMPLET",
+    "_Version": 0,
+    "Data": [
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 0,
+          "TierType" : "TT_BRONZE",
+          "TierNumber" : 6,
+          "TierDemote" : false,
+          "WeeklyScoreDown" : 0,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 102,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 120
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 10
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 25,
+          "TierType" : "TT_BRONZE",
+          "TierNumber" : 5,
+          "TierDemote" : false,
+          "WeeklyScoreDown" : 0,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 102,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 120
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 10
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 50,
+          "TierType" : "TT_BRONZE",
+          "TierNumber" : 4,
+          "TierDemote" : false,
+          "WeeklyScoreDown" : 0,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 103,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 140
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 20
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 100,
+          "TierType" : "TT_BRONZE",
+          "TierNumber" : 3,
+          "TierDemote" : false,
+          "WeeklyScoreDown" : 0,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 104,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 160
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 30
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 150,
+          "TierType" : "TT_BRONZE",
+          "TierNumber" : 2,
+          "TierDemote" : false,
+          "WeeklyScoreDown" : 0,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 105,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 40
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 200,
+          "TierType" : "TT_BRONZE",
+          "TierNumber" : 1,
+          "TierDemote" : false,
+          "WeeklyScoreDown" : 0,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 105,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 50
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 400,
+          "TierType" : "TT_SILVER",
+          "TierNumber" : 5,
+          "TierDemote" : false,
+          "WeeklyScoreDown" : 10,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 105,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 600,
+          "TierType" : "TT_SILVER",
+          "TierNumber" : 4,
+          "TierDemote" : false,
+          "WeeklyScoreDown" : 10,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 105,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 800,
+          "TierType" : "TT_SILVER",
+          "TierNumber" : 3,
+          "TierDemote" : false,
+          "WeeklyScoreDown" : 10,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 105,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 1000,
+          "TierType" : "TT_SILVER",
+          "TierNumber" : 2,
+          "TierDemote" : false,
+          "WeeklyScoreDown" : 10,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 105,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 1200,
+          "TierType" : "TT_SILVER",
+          "TierNumber" : 1,
+          "TierDemote" : false,
+          "WeeklyScoreDown" : 10,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 105,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 1400,
+          "TierType" : "TT_GOLD",
+          "TierNumber" : 5,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 10,
+          "SeasonResetTierType" : "TT_SILVER",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 105,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 1600,
+          "TierType" : "TT_GOLD",
+          "TierNumber" : 4,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 10,
+          "SeasonResetTierType" : "TT_SILVER",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 105,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 1800,
+          "TierType" : "TT_GOLD",
+          "TierNumber" : 3,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 10,
+          "SeasonResetTierType" : "TT_SILVER",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 105,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 2000,
+          "TierType" : "TT_GOLD",
+          "TierNumber" : 2,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 10,
+          "SeasonResetTierType" : "TT_SILVER",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 105,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 2200,
+          "TierType" : "TT_GOLD",
+          "TierNumber" : 1,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 10,
+          "SeasonResetTierType" : "TT_SILVER",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "PvpNpcGroupId" : 105,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 2400,
+          "TierType" : "TT_PLATINUM",
+          "TierNumber" : 5,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 20,
+          "SeasonResetTierType" : "TT_GOLD",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 2600,
+          "TierType" : "TT_PLATINUM",
+          "TierNumber" : 4,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 20,
+          "SeasonResetTierType" : "TT_GOLD",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 2800,
+          "TierType" : "TT_PLATINUM",
+          "TierNumber" : 3,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 20,
+          "SeasonResetTierType" : "TT_GOLD",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 3000,
+          "TierType" : "TT_PLATINUM",
+          "TierNumber" : 2,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 20,
+          "SeasonResetTierType" : "TT_GOLD",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 3200,
+          "TierType" : "TT_PLATINUM",
+          "TierNumber" : 1,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 20,
+          "SeasonResetTierType" : "TT_GOLD",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 100
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 3400,
+          "TierType" : "TT_DIAMOND",
+          "TierNumber" : 5,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 20,
+          "SeasonResetTierType" : "TT_GOLD",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 3600,
+          "TierType" : "TT_DIAMOND",
+          "TierNumber" : 4,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 20,
+          "SeasonResetTierType" : "TT_GOLD",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 3800,
+          "TierType" : "TT_DIAMOND",
+          "TierNumber" : 3,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 20,
+          "SeasonResetTierType" : "TT_GOLD",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 4000,
+          "TierType" : "TT_DIAMOND",
+          "TierNumber" : 2,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 20,
+          "SeasonResetTierType" : "TT_GOLD",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 4200,
+          "TierType" : "TT_DIAMOND",
+          "TierNumber" : 1,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 20,
+          "SeasonResetTierType" : "TT_GOLD",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 4400,
+          "TierType" : "TT_MASTER",
+          "TierNumber" : 5,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 30,
+          "SeasonResetTierType" : "TT_PLATINUM",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 4600,
+          "TierType" : "TT_MASTER",
+          "TierNumber" : 4,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 30,
+          "SeasonResetTierType" : "TT_PLATINUM",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 4800,
+          "TierType" : "TT_MASTER",
+          "TierNumber" : 3,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 30,
+          "SeasonResetTierType" : "TT_PLATINUM",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 5000,
+          "TierType" : "TT_MASTER",
+          "TierNumber" : 2,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 30,
+          "SeasonResetTierType" : "TT_PLATINUM",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 5200,
+          "TierType" : "TT_MASTER",
+          "TierNumber" : 1,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 30,
+          "SeasonResetTierType" : "TT_PLATINUM",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 5400,
+          "TierType" : "TT_GRANDMASTER",
+          "TierNumber" : 5,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 30,
+          "SeasonResetTierType" : "TT_PLATINUM",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 5600,
+          "TierType" : "TT_GRANDMASTER",
+          "TierNumber" : 4,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 30,
+          "SeasonResetTierType" : "TT_PLATINUM",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 5800,
+          "TierType" : "TT_GRANDMASTER",
+          "TierNumber" : 3,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 30,
+          "SeasonResetTierType" : "TT_PLATINUM",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 6000,
+          "TierType" : "TT_GRANDMASTER",
+          "TierNumber" : 2,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 30,
+          "SeasonResetTierType" : "TT_PLATINUM",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 6200,
+          "TierType" : "TT_GRANDMASTER",
+          "TierNumber" : 1,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 30,
+          "SeasonResetTierType" : "TT_PLATINUM",
+          "SeasonResetTierNumber" : 1,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 200
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpTierGroupId" : 900,
+          "TierScoreMin" : 6400,
+          "TierType" : "TT_ETERNIUM",
+          "TierNumber" : 1,
+          "TierDemote" : true,
+          "WeeklyScoreDown" : 30,
+          "SeasonResetTierType" : "TT_DIAMOND",
+          "SeasonResetTierNumber" : 3,
+          "RotationBan" : false,
+          "AttackWinScorePlus" : 22,
+          "AttackLoseScorePlus" : 38,
+          "DefenceWinScorePlus" : 5,
+          "WinTournamentPointValue" : 30,
+          "LoseTournamentPointValue" : 5,
+          "RepeatBonusData" : 
+          [
+            {
+              "RepeatBonusMinCount" : 2,
+              "RepeatBonusScore" : 10
+            },
+
+            {
+              "RepeatBonusMinCount" : 5,
+              "RepeatBonusScore" : 15
+            },
+
+            {
+              "RepeatBonusMinCount" : 7,
+              "RepeatBonusScore" : 20
+            },
+
+            {
+              "RepeatBonusMinCount" : 10,
+              "RepeatBonusScore" : 30
+            }
+          ],
+          "SeasonRewardData" : 
+          [
+            {
+              "SeasonRewardId" : 103,
+              "SeasonRewardValue" : 180
+            }
+          ],
+          "WeeklyRewardData" : 
+          [
+            {
+              "WeeklyRewardId" : 103,
+              "WeeklyRewardValue" : 500
+            }
+          ],
+          "FirstArrivalRewardData" : 
+          [
+            {
+              "FirstArrivalRewardId" : 103,
+              "FirstArrivalRewardValue" : 60
+            }
+          ]
+        }
+    ]
+}

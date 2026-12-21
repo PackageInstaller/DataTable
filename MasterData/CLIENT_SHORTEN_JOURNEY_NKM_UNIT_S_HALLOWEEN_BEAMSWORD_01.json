@@ -1,0 +1,32 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_HALLOWEEN_BEAMSWORD_01",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_JOURNEY_HALLOWEEN_BEAMSWORD_01.png"
+    },
+    {
+      "Uid": 3,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "세레스와 일일 메이드 체험을 해보았다.",
+      "UnitTalk_ENG": "I spent a day with Ceres as she tried being my maid for a day.",
+      "UnitTalk_JPN": "セレスの一日メイド体験に付き合った。",
+      "UnitTalk_CHN": "和瑟莱丝一起体验了一日女仆。",
+      "UnitTalk_TWN": "和瑟萊絲一起體驗了一日女僕。",
+      "UnitTalk_FRA": "J'ai fait l'expérience d'une journée de femme de chambre avec Ceres.",
+      "UnitTalk_DEU": "Ich habe einen Tag als Ceres' Dienstmädchen verbracht.",
+      "UnitTalk_ESP": "Probé la experiencia de ser doncella de Ceres.",
+      "UnitTalk_PRT": "Fiz um dia de empregada com a Ceres.",
+      "UnitTalk_THA": "ได้ลองเป็นเมดหนึ่งวันกับเซเรส",
+      "UnitTalk_IND": "Mencoba jadi pelayan Ceres sehari.",
+      "UnitTalk_VIE": "Đã thử làm người giúp việc cho Ceres.",
+      "TalkTime": 0.03
+    }
+  ]
+}

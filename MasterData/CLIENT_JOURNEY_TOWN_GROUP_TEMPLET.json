@@ -144,6 +144,26 @@
           "MenuButtonSubTitle" : "SI_NOA_TRAIN_STATION_ENG",
           "MenuButtonDesc" : "SI_MOVETOWN_DESC",
           "TownId" : 13
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TownGroupId" : 21,
+          "TownMoveMap" : "MAP_UI_JOURNEY_CANDLE_TRAIN_STATION",
+          "MenuButtonIcon" : "UI_JOURNEY_MENU_ICON_DYNAMIC.png",
+          "MenuButtonTitle" : "SI_TOWN_MOVE",
+          "MenuButtonSubTitle" : "SI_NOA_TRAIN_STATION_ENG",
+          "MenuButtonDesc" : "SI_MOVETOWN_DESC",
+          "TownId" : 12
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "TownGroupId" : 31,
+          "TownMoveMap" : "MAP_UI_JOURNEY_CANDLE_TRAIN_STATION",
+          "MenuButtonIcon" : "UI_JOURNEY_MENU_ICON_DYNAMIC.png",
+          "MenuButtonTitle" : "SI_TOWN_MOVE",
+          "MenuButtonSubTitle" : "SI_NOA_TRAIN_STATION_ENG",
+          "MenuButtonDesc" : "SI_MOVETOWN_DESC",
+          "TownId" : 13
         }
     ]
 }

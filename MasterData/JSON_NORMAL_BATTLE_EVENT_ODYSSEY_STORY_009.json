@@ -1,0 +1,36 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_ODYSSEY",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_HOODLUM_TORCH_BLACK_EVENT_04", // 방화범
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_CARBONPUNK_LORD_BLACK_BOSS_EVENT_STORY_01",  // 카본펑크 칸
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            "AddStatData": {
+              //"NST_NV_RATE_ATK": -4000,
+              //"NST_NV_RATE_HP": -2000,
+              //"NST_TURN_SPEED" : 60
+            }
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_HOODLUM_TORCH_BLACK_EVENT_04", // 방화범
+            "AllSkillAvailable": true
+          }
+        ]
+      }
+    ]
+  }
+}

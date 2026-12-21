@@ -56,7 +56,7 @@
       "UnitTalk_FRA": "Après que la légère brise soufflée sur la place aux chandelles se soit calmée.",
       "UnitTalk_DEU": "Nachdem ein leichter Wind, der über den Kerzenplatz wehte, etwas nachgelassen hatte.",
       "UnitTalk_ESP": "Después de que la brisa ligera que soplaba sobre la Plaza de Velas se calmara un poco.",
-      "UnitTalk_PRT": "Após um vento suave que soprou sobre a Praça das Velas diminuir um pouco.",
+      "UnitTalk_PRT": "Após a brisa em Candle Square diminuir.",
       "UnitTalk_THA": "หลังจากลมเล็กน้อยที่พัดเข้ามาที่แคนเดิลสแควร์ยุติลงไปบ้าง",
       "UnitTalk_IND": "Setelah angin kecil yang bertiup di Alun-alun Kandel mereda cukup banyak.",
       "UnitTalk_VIE": "Sau khi gió nhẹ thổi vào Candle Square đã yên tĩnh lại phần nào.",
@@ -154,7 +154,7 @@
       "UnitTalk_DEU": "Ich bin es gewohnt, früh aufzustehen, aber...",
       "UnitTalk_ESP": "Siempre he tenido la costumbre de despertarme temprano, pero...",
       "UnitTalk_PRT": "Eu sempre tive o hábito de acordar cedo de manhã, mas...",
-      "UnitTalk_THA": "ฉันเคยตื่นแต่เช้ามาแล้ว แต่ตอนนี้ยากขึ้นมาก... หรือ ฉันเป็นคนตื่นแต่เช้าตามปกติ แต่...",
+      "UnitTalk_THA": "ดิฉันเองก็คุ้นชินกับการตื่นแต่เช้าตรู่อยู่แล้วก็จริงค่ะ แต่ว่า...",
       "UnitTalk_IND": "Saya selalu bangun pagi sejak dulu, tapi...",
       "UnitTalk_VIE": "Tôi từ xưa đã có thói quen thức dậy sớm vào buổi sáng, nhưng...",
       "TalkTime": 0.03
@@ -210,13 +210,13 @@
           "JumpAnchorStringId_JPN": "カネリアがあまりにもよくついてきてくれるから…",
           "JumpAnchorStringId_CHN": "卡奈莉亚都很跟上进度…",
           "JumpAnchorStringId_TWN": "卡奈莉亞都很跟上進度…",
-          "JumpAnchorStringId_FRA": "Canelia vous suit tellement bien...",
-          "JumpAnchorStringId_DEU": "Canelia folgt mir so gut...",
-          "JumpAnchorStringId_ESP": "Carnelia me ha seguido tan bien...",
-          "JumpAnchorStringId_PRT": "Canélia me seguiu tão bem...",
-          "JumpAnchorStringId_THA": "คาเนเลียตามหลังฉันได้ดีมากเลย...",
-          "JumpAnchorStringId_IND": "Kandelia mengikuti saya dengan sangat baik...",
-          "JumpAnchorStringId_VIE": "Casneeria đã theo sát tôi rất tốt..."
+          "JumpAnchorStringId_FRA": "Carnelia me suit si bien...",
+          "JumpAnchorStringId_DEU": "Weil Carnelia so gut mitkam...",
+          "JumpAnchorStringId_ESP": "Carnelia me siguió tan bien...",
+          "JumpAnchorStringId_PRT": "A Canelia me segue tão bem...",
+          "JumpAnchorStringId_THA": "เพราะคาเนเลียตามมาดีมาก...",
+          "JumpAnchorStringId_IND": "Karena Carnelia mengikutiku dengan baik...",
+          "JumpAnchorStringId_VIE": "Carnelia đã theo sát tôi quá..."
         },
         {
           "Uid": 2,
@@ -225,13 +225,13 @@
           "JumpAnchorStringId_JPN": "トレーニング日程もずっと進めやすくなったよ。",
           "JumpAnchorStringId_CHN": "训练进程也变得非常顺利。",
           "JumpAnchorStringId_TWN": "訓練行程也變得非常順利。",
-          "JumpAnchorStringId_FRA": "Les entraînements sont désormais bien plus faciles.",
-          "JumpAnchorStringId_DEU": "Die Trainingsplanung ist viel einfacher geworden.",
-          "JumpAnchorStringId_ESP": "Ahora el entrenamiento será mucho más fácil.",
-          "JumpAnchorStringId_PRT": "O treino ficou muito mais fácil.",
-          "JumpAnchorStringId_THA": "การฝึกฝนก็ง่ายขึ้นมากเลย",
-          "JumpAnchorStringId_IND": "Latihan jadwal jadi lebih mudah.",
-          "JumpAnchorStringId_VIE": "Thôi nào, tôi đã hoàn thành việc học rồi."
+          "JumpAnchorStringId_FRA": "L'entraînement est plus facile.",
+          "JumpAnchorStringId_DEU": "Training ist viel leichter.",
+          "JumpAnchorStringId_ESP": "Entrenar es más fácil.",
+          "JumpAnchorStringId_PRT": "O treino ficou mais fácil.",
+          "JumpAnchorStringId_THA": "ตารางฝึกเบาลงเยอะเลย",
+          "JumpAnchorStringId_IND": "Jadwal latihan jauh lebih mudah.",
+          "JumpAnchorStringId_VIE": "Lịch tập cũng dễ hơn nhiều."
         }
       ]
     },
@@ -324,13 +324,13 @@
       "UnitTalk_JPN": "<color=#F7BE45>キャンドル・スクエアで最も優れたメイド長</color>という世間の評価が誇張ではなかったとすぐに分かるほど、カネリアは優れた救援者だった。",
       "UnitTalk_CHN": "光是看上一眼，就足以明白，世人称呼她是<color=#F7BE45>烛光广场最优秀的女仆长</color>这项评价并非夸大。",
       "UnitTalk_TWN": "光是看上一眼，就足以明白，世人稱呼她是<color=#F7BE45>燭光廣場最優秀的女僕長</color>這項評價並非誇大。",
-      "UnitTalk_FRA": "<color=#F7BE45>La meilleure Maîtresse de Caneleria</color> était une ressource précieuse pour le monde, au point que la réputation du monde selon laquelle elle était « la meilleure Maîtresse de Caneleria » n'était pas une exagération.",
+      "UnitTalk_FRA": "On a pu constater que Kanelia était une excellente <color=#F7BE45>Sauveuse</color>, à tel point que les rumeurs la décrivant comme la meilleure Maîtresse des servantes de Candle Square n'étaient pas exagérées.",
       "UnitTalk_DEU": "<color=#F7BE45>Die hervorragendste Magd des Candle Square</color> war eine so brillante Retterin, dass man sofort erkennen konnte, dass die weltliche Bewertung nicht übertrieben war.",
       "UnitTalk_ESP": "<color=#F7BE45>La doncella más destacada de la Plaza Candela</color> no era una exageración de lo que la gente decía, y Kasnelia fue verdaderamente una gran salvadora.",
       "UnitTalk_PRT": "A ponto de se perceber imediatamente que a reputação pública de ser a <color=#F7BE45>chefe das criadas mais notável de Candle Square</color> não era um exagero, Carnelia era uma excelente Salvadora.",
       "UnitTalk_THA": "<color=#F7BE45>แม่บ้านหัวหน้าที่เก่งที่สุดของจัตุรัสแคนเดิล</color>นั้นไม่ใช่เรื่องพูดเกินจริง ดังที่เห็นได้ชัดเจน คาเนเลีย จึงเป็นผู้ช่วยเหลือที่มีความสามารถโดดเด่น",
       "UnitTalk_IND": "<color=#F7BE45>Kepala Pelayan Terbaik di Candle Square</color> bukanlah pujian yang berlebihan, dan Kaneelia terbukti adalah seorang penyelamat yang luar biasa.",
-      "UnitTalk_VIE": "Carnelia là một vị cứu tinh xuất sắc, đến mức có thể nhận ra ngay lời đồn đại cô là <color=#F7BE45>Hầu gái trưởng xuất sắc nhất của Quảng trường Nến</color> không hề phóng đại.",
+      "UnitTalk_VIE": "Đến mức có thể nhận ra ngay đánh giá của thế gian về việc cô là <color=#F7BE45>Trưởng hầu gái xuất sắc nhất Quảng trường Candle</color> không hề là lời phóng đại, Carnelia là một Cứu Thế Chủ vô cùng xuất sắc.",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -424,7 +424,7 @@
       "UnitTalk_ESP": "Incluso cosas preparadas para situaciones de emergencia previstas.",
       "UnitTalk_PRT": "Até mesmo suprimentos preparados como contingência para situações de emergência.",
       "UnitTalk_THA": "แถมยังเตรียมของสำรองไว้เผื่อฉุกเฉินอีกด้วย",
-      "UnitTalk_IND": "Bahkan barang untuk antisipasi situasi cadangan juga.",
+      "UnitTalk_IND": "Bahkan, barang-barang untuk cadangan cadangan.",
       "UnitTalk_VIE": "Thậm chí cả những vật dụng dự phòng cho các tình huống dự phòng nữa.",
       "TalkTime": 0.03
     },
@@ -792,13 +792,13 @@
           "JumpAnchorStringId_JPN": "それはむしろ私が聞きたいんだけど…",
           "JumpAnchorStringId_CHN": "那是我想问的…",
           "JumpAnchorStringId_TWN": "那是我想問的…",
-          "JumpAnchorStringId_FRA": "J'aimerais plutôt vous poser des questions...",
-          "JumpAnchorStringId_DEU": "Ich wollte dich eigentlich fragen...",
-          "JumpAnchorStringId_ESP": "Más bien, yo quisiera preguntar...",
-          "JumpAnchorStringId_PRT": "Na verdade, eu é que gostaria de perguntar...",
-          "JumpAnchorStringId_THA": "แต่ว่าฉันอยากจะถามอะไรบางอย่าง...",
-          "JumpAnchorStringId_IND": "Sebenarnya saya ingin bertanya...",
-          "JumpAnchorStringId_VIE": "Tôi muốn hỏi anh chứ..."
+          "JumpAnchorStringId_FRA": "C'est plutôt à moi de demander...",
+          "JumpAnchorStringId_DEU": "Das sollte eher ich fragen...",
+          "JumpAnchorStringId_ESP": "Más bien pregunto yo...",
+          "JumpAnchorStringId_PRT": "Eu é que pergunto...",
+          "JumpAnchorStringId_THA": "ฉันสิที่อยากถาม...",
+          "JumpAnchorStringId_IND": "Malah aku yang mau tanya...",
+          "JumpAnchorStringId_VIE": "Tôi mới là người muốn hỏi..."
         },
         {
           "Uid": 2,
@@ -810,9 +810,9 @@
           "JumpAnchorStringId_FRA": "C'est comme ça qu'on commence la journée ?",
           "JumpAnchorStringId_DEU": "Was machst du schon so früh am Morgen?",
           "JumpAnchorStringId_ESP": "¿Qué haces tan temprano?",
-          "JumpAnchorStringId_PRT": "É assim que você chama a manhã?",
+          "JumpAnchorStringId_PRT": "O que faz tão cedo?",
           "JumpAnchorStringId_THA": "แบบนี้ก็เรียกว่าอรุณสวัสดิ์ได้เลยนะ?",
-          "JumpAnchorStringId_IND": "Mengapa kamu memanggilnya begitu pagi?",
+          "JumpAnchorStringId_IND": "Sudah melakukan apa sepagi ini?",
           "JumpAnchorStringId_VIE": "Vậy là bắt đầu buổi sáng từ đây ư?"
         }
       ]
@@ -965,7 +965,7 @@
       "UnitTalk_FRA": "Hum hum, difficile, dites-vous ? C'est un niveau que je peux gérer sans problème.",
       "UnitTalk_DEU": "Hehe, anstrengend, sagst du? Das ist für mich ein Kinderspiel.",
       "UnitTalk_ESP": "Jeje, ¿difícil? Este nivel es pan comido.",
-      "UnitTalk_PRT": "Hehe, difícil? Este nível é moleza para mim.",
+      "UnitTalk_PRT": "Hehe, difícil? Este nível é fácil para mim.",
       "UnitTalk_THA": "หึม ยากจริงๆ ระดับนี้ไม่เป็นไร",
       "UnitTalk_IND": "Hehe, lelah katanya? Tingkat ini mudah saja bagi saya.",
       "UnitTalk_VIE": "Hừm, khó đấy. Mức độ này khá đáng gờm.",
@@ -1022,11 +1022,11 @@
       "UnitTalk_TWN": "不管是對團長，還是對燭光廣場而言。",
       "UnitTalk_FRA": "Au Commandant aussi, à Candle Square également.",
       "UnitTalk_DEU": "Auch dem Kapitän und dem Kerzenquadrat.",
-      "UnitTalk_ESP": "Incluso al Comandante, y a Candle Square.",
-      "UnitTalk_PRT": "Também para o Comandante e para a Candle Square.",
+      "UnitTalk_ESP": "Al Capitán, y también a Candle Square.",
+      "UnitTalk_PRT": "Ao Capitão e à Candle Square também.",
       "UnitTalk_THA": "แม้แต่ท่านผู้บัญชาการ แม้แต่แคนเดิลสแควร์ก็ต้องการความช่วยเหลือ",
       "UnitTalk_IND": "Kepada Bapak Direktur juga, kepada Candle Square juga.",
-      "UnitTalk_VIE": "Cả với trưởng phòng lẫn đội Candle Squad.",
+      "UnitTalk_VIE": "Cho cả Đội trưởng và Candle Square.",
       "TalkTime": 0.03
     },
     {
@@ -1100,7 +1100,7 @@
       "UnitTalk_DEU": "Falls trotzdem ein Problem von der Seite des Candela-Quadrats aufgeworfen werden sollte...",
       "UnitTalk_ESP": "Si acaso surge algún problema desde el lado de Candle Square...",
       "UnitTalk_PRT": "Mesmo assim, se por acaso houver algum problema levantado pelo lado de Candle Square...",
-      "UnitTalk_THA": "กระนั้นหากมีปัญหาเกิดขึ้นที่แควร์ด้านหนึ่ง...",
+      "UnitTalk_THA": "ถึงกระนั้น หากเกิดว่าทางแคนเดิลสแควร์หยิบยกประเด็นปัญหาขึ้นมาล่ะก็...",
       "UnitTalk_IND": "Jika dalam satu dari sejuta kemungkinan ada masalah yang diajukan dari pihak Candle Square...",
       "UnitTalk_VIE": "Nhưng nếu có vấn đề được đặt ra từ phía Candle Square...",
       "TalkTime": 0.03
@@ -1473,7 +1473,7 @@
       "UnitTalk_ESP": "Incluso ahora sigo así… pero si fuera el Comandante, me parecería que se preocuparía por algo.",
       "UnitTalk_PRT": "Ainda agora está assim… mas se fosse o Comandante, eu apenas achei que ele se importaria de alguma forma.",
       "UnitTalk_THA": "ตอนนี้ก็เช่นกัน แต่... ถ้าเป็นท่านผู้บัญชาการ ฉันคิดว่าท่านคงจะสนใจ",
-      "UnitTalk_IND": "Bahkan sekarang juga begitu... tetapi jika Anda adalah Komandan, saya pikir Anda pasti akan peduli tentang hal itu.",
+      "UnitTalk_IND": "Meskipun saat ini Kapten sudah begitu... Saya hanya merasa kalau itu Kapten, entah kenapa pasti akan memikirkannya.",
       "UnitTalk_VIE": "Ngay bây giờ cũng vậy... nếu là Thủ lĩnh, tôi nghĩ bạn sẽ quan tâm đến điều đó.",
       "TalkTime": 0.03
     },
@@ -1491,7 +1491,7 @@
       "UnitTalk_FRA": "J'ai commencé cette habitude faute de mieux quand je me réveillais avant l'heure d'entraînement... Il n'y avait rien d'autre à faire que d'attendre.",
       "UnitTalk_DEU": "Ich habe damit angefangen, weil ich nichts anderes zu tun hatte, wenn ich früher aufwachte als die Trainingszeit begann…",
       "UnitTalk_ESP": "Comencé esto porque no tenía nada que hacer excepto esperar cuando me despertaba antes de la hora de entrenamiento...",
-      "UnitTalk_PRT": "Comecei um trabalho que não deveria ter começado, pois quando acordava mais cedo do que o horário de treinamento, não havia nada a fazer além de esperar...",
+      "UnitTalk_PRT": "Quando acordava antes da hora do treino, não tinha nada a fazer além de esperar, por isso foi algo que comecei a fazer...",
       "UnitTalk_THA": "เมื่อตาเบิ่งก่อนเวลาฝึกซ้อม ฉันก็ไม่มีอะไรทำนอกจากรอคอย... นั่นคือวิธีที่ฉันเริ่มงานนี้",
       "UnitTalk_IND": "Saya memulai pekerjaan ini karena tidak ada yang bisa saya lakukan selain menunggu ketika mata saya terbuka lebih awal dari waktu latihan...",
       "UnitTalk_VIE": "Tôi bắt đầu công việc này vì không có gì khác để làm ngoài việc chờ đợi khi thức dậy sớm hơn thời gian huấn luyện...",
@@ -1568,7 +1568,7 @@
       "UnitTalk_JPN": "ですが、団長とカネリア様であれば…<color=#F7BE45>関係者</color>ではないとは言えません。",
       "UnitTalk_CHN": "不过，如果是团长和卡奈莉亚小姐…应该也不能说不是<color=#F7BE45>相关人士</color>吧。",
       "UnitTalk_TWN": "不過，如果是團長和卡奈莉亞小姐…應該也不能說不是<color=#F7BE45>相關人士</color>吧。",
-      "UnitTalk_FRA": "Cependant, si c'est le Commandant et Cassandra... je ne peux pas dire que vous n'êtes pas des <color=#F7BE45>personnes concernées</color>.",
+      "UnitTalk_FRA": "Cependant, s'il s'agit de vous, Capitaine, et de Dame Carnelia... on ne saurait dire que vous n'êtes pas des <color=#F7BE45>personnes concernées</color>.",
       "UnitTalk_DEU": "Aber wenn es der Meister und Canelia sind... dann kann ich nicht sagen, dass Sie <color=#F7BE45>nicht beteiligt</color> sind.",
       "UnitTalk_ESP": "Sin embargo, si el Comandante y Canelia lo dicen... No puedo negar que sean <color=#F7BE45>personas autorizadas</color>.",
       "UnitTalk_PRT": "Porém, se o Comandante e Casneeria forem... não posso deixar de dizer que são <color=#F7BE45>pessoas autorizadas</color>.",
@@ -1662,7 +1662,7 @@
       "UnitTalk_DEU": "Wenn Canelia sich nicht direkt eingemischt hätte, wäre es nicht so weit gekommen.",
       "UnitTalk_ESP": "Si la Sra. Canelia no se hubiera movido directamente, esto no habría sucedido.",
       "UnitTalk_PRT": "Se a Senhora Canelia não tivesse se movido, isso não teria acontecido.",
-      "UnitTalk_THA": "หากคาสเนเรียท่านไม่ได้ดำเนินการโดยตรง สิ่งนี้ก็คงจะไม่เกิดขึ้น",
+      "UnitTalk_THA": "คาเนเลียท่านไม่ทรงขยับด้วยพระองค์เอง เรื่องก็คงไม่เป็นเช่นนี้",
       "UnitTalk_IND": "Jika Kanelia tidak bergerak langsung, hal ini mungkin tidak akan terjadi seperti ini.",
       "UnitTalk_VIE": "Nếu bà Casneeria không trực tiếp hành động, điều này cũng không thể xảy ra như vậy.",
       "TalkTime": 0.03
@@ -1683,7 +1683,7 @@
       "UnitTalk_PRT": "Vou apenas oferecer apoio como <color=#F7BE45>substituta da chefe de criadas</color>.",
       "UnitTalk_THA": "ฉันจะให้การสนับสนุนในฐานะ <color=#F7BE45>ผู้จัดการเมด</color> เท่านั้น",
       "UnitTalk_IND": "Saya hanya akan memberikan dukungan sebagai <color=#F7BE45>Wakil Kepala Maid</color>.",
-      "UnitTalk_VIE": "Tôi chỉ hỗ trợ với tư cách là <color=#F7BE45>Quyền Hầu gái trưởng</color> mà thôi.",
+      "UnitTalk_VIE": "Tôi chỉ hỗ trợ với tư cách là <color=#F7BE45>Phó trưởng phục vụ</color> mà thôi.",
       "TalkTime": 0.03
     },
     {
@@ -1746,7 +1746,7 @@
       "UnitTalk_PRT": "Desculpe. Capitão, e também Canellia.",
       "UnitTalk_THA": "ขอโทษครับ ท่านผู้บัญชาการ และท่านคาเนลเรีย",
       "UnitTalk_IND": "Maaf atas ketidaksopanan saya. Tuan Komandan, dan Nona Kanelia.",
-      "UnitTalk_VIE": "Xin lỗi đã làm phiền. Đại đội trưởng, và cả Kanelia.",
+      "UnitTalk_VIE": "Xin lỗi đã làm phiền. Đại trưởng, và cả Kanelia-san.",
       "TalkTime": 0.03
     },
     {
@@ -1815,7 +1815,7 @@
       "UnitTalk_JPN": "クレアは…見ない間に、ずっと立派なメイド長になりましたね。",
       "UnitTalk_CHN": "克莱儿…在我没注意的时候，已经成长为非常优秀的女仆长了呢。",
       "UnitTalk_TWN": "克萊兒…在我沒注意的時候，已經成長為非常優秀的女僕長了呢。",
-      "UnitTalk_FRA": "Clair est… devenue une excellente gouvernante depuis mon absence.",
+      "UnitTalk_FRA": "Claire... est devenue une maîtresse servante bien plus accomplie depuis la dernière fois.",
       "UnitTalk_DEU": "Klaire ist… in der Zeit, in der ich sie nicht gesehen habe, zu einer viel besseren Hausmädchenführerin geworden.",
       "UnitTalk_ESP": "Claire se ha convertido en una jefa de doncellas mucho más excelente de lo que no había visto en un tiempo.",
       "UnitTalk_PRT": "Clere... tornou-se uma chefe de criadas muito mais excelente do que eu lembrava.",
@@ -2091,7 +2091,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "CutsceneClear": "CLEARTEXT",
-      "UnitStrId": "NKM_UNIT_NPC_MAID_LANTERN",
+      "UnitStrId": "CURRENT_CHARACTER",
       "CameraOffset": "TWIN_6",
       "UnitPos": "POS3",
       "AutoHighlight": "LIGHT"

@@ -1346,6 +1346,28 @@
           }
         },
         {
+          "m_StatStrID" : "NKM_UNIT_MON_VOYAGER_STRANIS_BOSS_EASY_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_VOYAGER_STRANIS_BOSS_EASY_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 10560,
+            "NST_TURN_SPEED" : 135,
+            "NST_SUPER_ARMOR" : 5,
+            "NST_ATK" : 592,
+            "NST_DEF" : 368,
+            "NST_RATE_HIT" : 13000,
+            "NST_RATE_CRITICAL" : 3500,
+            "NST_RATE_CRITICAL_DAMAGE" : 2500,
+            "NST_RATE_EFFECT_HIT" : 15000,
+            "NST_RATE_EFFECT_EVADE" : 5000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
           "m_StatStrID" : "NKM_UNIT_MON_MAID_SCISSORS_BOSS_NORMAL_01",
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MAID_SCISSORS_BOSS_NORMAL_01",
           "m_StatData" : 
@@ -1832,6 +1854,28 @@
         {
           "m_StatStrID" : "NKM_UNIT_MON_COUNTERSIDE_ROSARIA_BOSS_NORMAL_01",
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_COUNTERSIDE_ROSARIA_BOSS_NORMAL_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 24290,
+            "NST_TURN_SPEED" : 135,
+            "NST_SUPER_ARMOR" : 6,
+            "NST_ATK" : 1281,
+            "NST_DEF" : 557,
+            "NST_RATE_HIT" : 13000,
+            "NST_RATE_CRITICAL" : 3500,
+            "NST_RATE_CRITICAL_DAMAGE" : 2500,
+            "NST_RATE_EFFECT_HIT" : 15000,
+            "NST_RATE_EFFECT_EVADE" : 5000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_VOYAGER_STRANIS_BOSS_NORMAL_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_VOYAGER_STRANIS_BOSS_NORMAL_01",
           "m_StatData" : 
           {
             "NST_HP" : 24290,
@@ -2360,6 +2404,28 @@
         {
           "m_StatStrID" : "NKM_UNIT_MON_COUNTERSIDE_ROSARIA_BOSS_HARD_01",
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_COUNTERSIDE_ROSARIA_BOSS_HARD_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 38440,
+            "NST_TURN_SPEED" : 135,
+            "NST_SUPER_ARMOR" : 7,
+            "NST_ATK" : 1964,
+            "NST_DEF" : 697,
+            "NST_RATE_HIT" : 13000,
+            "NST_RATE_CRITICAL" : 3500,
+            "NST_RATE_CRITICAL_DAMAGE" : 2500,
+            "NST_RATE_EFFECT_HIT" : 15000,
+            "NST_RATE_EFFECT_EVADE" : 5000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_VOYAGER_STRANIS_BOSS_HARD_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_VOYAGER_STRANIS_BOSS_HARD_01",
           "m_StatData" : 
           {
             "NST_HP" : 38440,
@@ -4822,6 +4888,226 @@
           }
         },
         {
+          "m_StatStrID" : "NKM_UNIT_MON_BELLWETHER_HORN_BLACK_BOSS_OP_41",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_BELLWETHER_HORN_BLACK_BOSS_OP_41",
+          "m_StatData" : 
+          {
+            "NST_HP" : 86000,
+            "NST_TURN_SPEED" : 225,
+            "NST_SUPER_ARMOR" : 18,
+            "NST_ATK" : 560,
+            "NST_DEF" : 2000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_USURPER_CHAIR_BLACK_BOSS_OP_42",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_USURPER_CHAIR_BLACK_BOSS_OP_42",
+          "m_StatData" : 
+          {
+            "NST_HP" : 86000,
+            "NST_TURN_SPEED" : 225,
+            "NST_SUPER_ARMOR" : 18,
+            "NST_ATK" : 560,
+            "NST_DEF" : 2000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_PILGRIM_ALIEN_BLACK_BOSS_OP_43",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_PILGRIM_ALIEN_BLACK_BOSS_OP_43",
+          "m_StatData" : 
+          {
+            "NST_HP" : 86000,
+            "NST_TURN_SPEED" : 225,
+            "NST_SUPER_ARMOR" : 18,
+            "NST_ATK" : 560,
+            "NST_DEF" : 2000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_PUNISHER_ARMOR_BLACK_BOSS_OP_44",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_PUNISHER_ARMOR_BLACK_BOSS_OP_44",
+          "m_StatData" : 
+          {
+            "NST_HP" : 86000,
+            "NST_TURN_SPEED" : 225,
+            "NST_SUPER_ARMOR" : 18,
+            "NST_ATK" : 560,
+            "NST_DEF" : 2000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_TUNER_CROWN_PURPLE_BOSS_OP_45",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_TUNER_CROWN_PURPLE_BOSS_OP_45",
+          "m_StatData" : 
+          {
+            "NST_HP" : 86000,
+            "NST_TURN_SPEED" : 225,
+            "NST_SUPER_ARMOR" : 18,
+            "NST_ATK" : 560,
+            "NST_DEF" : 2000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_FALLEN_SHIELD_BLACK_BOSS_OP_46",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_FALLEN_SHIELD_BLACK_BOSS_OP_46",
+          "m_StatData" : 
+          {
+            "NST_HP" : 86000,
+            "NST_TURN_SPEED" : 225,
+            "NST_SUPER_ARMOR" : 18,
+            "NST_ATK" : 560,
+            "NST_DEF" : 2000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_PUNISHER_HANDS_BLACK_BOSS_OP_47",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_PUNISHER_HANDS_BLACK_BOSS_OP_47",
+          "m_StatData" : 
+          {
+            "NST_HP" : 86000,
+            "NST_TURN_SPEED" : 225,
+            "NST_SUPER_ARMOR" : 18,
+            "NST_ATK" : 560,
+            "NST_DEF" : 2000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_EXCEED_EYES_BLACK_BOSS_OP_48",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_EXCEED_EYES_BLACK_BOSS_OP_48",
+          "m_StatData" : 
+          {
+            "NST_HP" : 86000,
+            "NST_TURN_SPEED" : 225,
+            "NST_SUPER_ARMOR" : 18,
+            "NST_ATK" : 560,
+            "NST_DEF" : 2000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_BELLWETHER_HORN_BLACK_BOSS_OP_49",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_BELLWETHER_HORN_BLACK_BOSS_OP_49",
+          "m_StatData" : 
+          {
+            "NST_HP" : 86000,
+            "NST_TURN_SPEED" : 225,
+            "NST_SUPER_ARMOR" : 18,
+            "NST_ATK" : 560,
+            "NST_DEF" : 2000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_USURPER_CHAIR_BLACK_BOSS_OP_50",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_USURPER_CHAIR_BLACK_BOSS_OP_50",
+          "m_StatData" : 
+          {
+            "NST_HP" : 86000,
+            "NST_TURN_SPEED" : 225,
+            "NST_SUPER_ARMOR" : 18,
+            "NST_ATK" : 560,
+            "NST_DEF" : 2000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
           "m_StatStrID" : "NKM_UNIT_MON_STALKER_SKELETON_BLACK_MAINSTORY_00",
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_00",
           "m_StatData" : 
@@ -4892,11 +5178,11 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_01",
           "m_StatData" : 
           {
-            "NST_HP" : 280,
-            "NST_TURN_SPEED" : 85,
-            "NST_SUPER_ARMOR" : 2,
+            "NST_HP" : 810,
+            "NST_TURN_SPEED" : 75,
+            "NST_SUPER_ARMOR" : 3,
             "NST_ATK" : 100,
-            "NST_DEF" : 35,
+            "NST_DEF" : 90,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1000,
             "NST_RATE_CRITICAL_DAMAGE" : 1500,
@@ -4914,11 +5200,11 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_01",
           "m_StatData" : 
           {
-            "NST_HP" : 500,
-            "NST_TURN_SPEED" : 85,
-            "NST_SUPER_ARMOR" : 2,
+            "NST_HP" : 810,
+            "NST_TURN_SPEED" : 75,
+            "NST_SUPER_ARMOR" : 3,
             "NST_ATK" : 100,
-            "NST_DEF" : 35,
+            "NST_DEF" : 90,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1000,
             "NST_RATE_CRITICAL_DAMAGE" : 1500,
@@ -4936,16 +5222,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_02",
           "m_StatData" : 
           {
-            "NST_HP" : 800,
-            "NST_TURN_SPEED" : 85,
-            "NST_SUPER_ARMOR" : 2,
-            "NST_ATK" : 100,
-            "NST_DEF" : 38,
+            "NST_HP" : 1620,
+            "NST_TURN_SPEED" : 90,
+            "NST_SUPER_ARMOR" : 3,
+            "NST_ATK" : 140,
+            "NST_DEF" : 135,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1000,
             "NST_RATE_CRITICAL_DAMAGE" : 1500,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 0,
+            "NST_RATE_EFFECT_HIT" : 11000,
+            "NST_RATE_EFFECT_EVADE" : 1000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -4958,16 +5244,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_03",
           "m_StatData" : 
           {
-            "NST_HP" : 500,
-            "NST_TURN_SPEED" : 85,
-            "NST_SUPER_ARMOR" : 2,
-            "NST_ATK" : 100,
-            "NST_DEF" : 38,
+            "NST_HP" : 2430,
+            "NST_TURN_SPEED" : 105,
+            "NST_SUPER_ARMOR" : 3,
+            "NST_ATK" : 180,
+            "NST_DEF" : 180,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1000,
             "NST_RATE_CRITICAL_DAMAGE" : 1500,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 0,
+            "NST_RATE_EFFECT_HIT" : 12000,
+            "NST_RATE_EFFECT_EVADE" : 2000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -4980,16 +5266,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_04",
           "m_StatData" : 
           {
-            "NST_HP" : 2580,
-            "NST_TURN_SPEED" : 80,
-            "NST_SUPER_ARMOR" : 2,
+            "NST_HP" : 4050,
+            "NST_TURN_SPEED" : 125,
+            "NST_SUPER_ARMOR" : 4,
             "NST_ATK" : 180,
-            "NST_DEF" : 155,
+            "NST_DEF" : 270,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1000,
             "NST_RATE_CRITICAL_DAMAGE" : 1500,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 0,
+            "NST_RATE_EFFECT_HIT" : 14000,
+            "NST_RATE_EFFECT_EVADE" : 4000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5002,16 +5288,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_05",
           "m_StatData" : 
           {
-            "NST_HP" : 7580,
-            "NST_TURN_SPEED" : 85,
-            "NST_SUPER_ARMOR" : 2,
+            "NST_HP" : 4860,
+            "NST_TURN_SPEED" : 135,
+            "NST_SUPER_ARMOR" : 4,
             "NST_ATK" : 180,
-            "NST_DEF" : 155,
+            "NST_DEF" : 315,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1000,
             "NST_RATE_CRITICAL_DAMAGE" : 1500,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 0,
+            "NST_RATE_EFFECT_HIT" : 15000,
+            "NST_RATE_EFFECT_EVADE" : 5000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5024,16 +5310,38 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_06",
           "m_StatData" : 
           {
-            "NST_HP" : 7580,
-            "NST_TURN_SPEED" : 85,
-            "NST_SUPER_ARMOR" : 2,
+            "NST_HP" : 5670,
+            "NST_TURN_SPEED" : 145,
+            "NST_SUPER_ARMOR" : 4,
             "NST_ATK" : 180,
-            "NST_DEF" : 155,
+            "NST_DEF" : 2140,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1000,
             "NST_RATE_CRITICAL_DAMAGE" : 1500,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 0,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_STRIKER_MAINSTORY_STANDARD_08",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_08",
+          "m_StatData" : 
+          {
+            "NST_HP" : 6480,
+            "NST_TURN_SPEED" : 150,
+            "NST_SUPER_ARMOR" : 4,
+            "NST_ATK" : 180,
+            "NST_DEF" : 2140,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1000,
+            "NST_RATE_CRITICAL_DAMAGE" : 1500,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5046,16 +5354,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_SAINTESS_ELF_ELITE_MAINSTORY_03",
           "m_StatData" : 
           {
-            "NST_HP" : 2000,
-            "NST_TURN_SPEED" : 130,
-            "NST_SUPER_ARMOR" : 6,
-            "NST_ATK" : 180,
-            "NST_DEF" : 100,
+            "NST_HP" : 8010,
+            "NST_TURN_SPEED" : 115,
+            "NST_SUPER_ARMOR" : 7,
+            "NST_ATK" : 270,
+            "NST_DEF" : 270,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 1000,
+            "NST_RATE_EFFECT_HIT" : 13000,
+            "NST_RATE_EFFECT_EVADE" : 3000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5090,16 +5398,38 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_ELITE_06",
           "m_StatData" : 
           {
-            "NST_HP" : 15000,
-            "NST_TURN_SPEED" : 130,
-            "NST_SUPER_ARMOR" : 8,
-            "NST_ATK" : 350,
-            "NST_DEF" : 200,
+            "NST_HP" : 14220,
+            "NST_TURN_SPEED" : 155,
+            "NST_SUPER_ARMOR" : 11,
+            "NST_ATK" : 270,
+            "NST_DEF" : 3120,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 1000,
+            "NST_RATE_EFFECT_HIT" : 17000,
+            "NST_RATE_EFFECT_EVADE" : 7000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_STRIKER_MAINSTORY_ELITE_08",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_ELITE_08",
+          "m_StatData" : 
+          {
+            "NST_HP" : 15120,
+            "NST_TURN_SPEED" : 160,
+            "NST_SUPER_ARMOR" : 12,
+            "NST_ATK" : 270,
+            "NST_DEF" : 3120,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 17000,
+            "NST_RATE_EFFECT_EVADE" : 7000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5178,16 +5508,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_VOIDREAPER_SCYTHE_BLACK_BOSS_MAINSTORY_01",
           "m_StatData" : 
           {
-            "NST_HP" : 1150,
+            "NST_HP" : 5400,
             "NST_TURN_SPEED" : 90,
-            "NST_SUPER_ARMOR" : 6,
-            "NST_ATK" : 80,
-            "NST_DEF" : 150,
+            "NST_SUPER_ARMOR" : 7,
+            "NST_ATK" : 200,
+            "NST_DEF" : 158,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 10000,
+            "NST_RATE_EFFECT_HIT" : 12000,
+            "NST_RATE_EFFECT_EVADE" : 2000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5200,16 +5530,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_01",
           "m_StatData" : 
           {
-            "NST_HP" : 2000,
-            "NST_TURN_SPEED" : 80,
-            "NST_SUPER_ARMOR" : 6,
-            "NST_ATK" : 120,
-            "NST_DEF" : 180,
+            "NST_HP" : 5400,
+            "NST_TURN_SPEED" : 90,
+            "NST_SUPER_ARMOR" : 7,
+            "NST_ATK" : 200,
+            "NST_DEF" : 158,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 10000,
+            "NST_RATE_EFFECT_HIT" : 12000,
+            "NST_RATE_EFFECT_EVADE" : 2000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5222,16 +5552,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_S_VOYAGER_ORACLE_MAINSTORY_02",
           "m_StatData" : 
           {
-            "NST_HP" : 3500,
-            "NST_TURN_SPEED" : 100,
-            "NST_SUPER_ARMOR" : 8,
-            "NST_ATK" : 120,
-            "NST_DEF" : 250,
+            "NST_HP" : 5400,
+            "NST_TURN_SPEED" : 90,
+            "NST_SUPER_ARMOR" : 7,
+            "NST_ATK" : 200,
+            "NST_DEF" : 158,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 1000,
+            "NST_RATE_EFFECT_HIT" : 12000,
+            "NST_RATE_EFFECT_EVADE" : 2000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5244,16 +5574,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_CRUNNADUN_AXE_BLACK_BOSS_MAINSTORY_02",
           "m_StatData" : 
           {
-            "NST_HP" : 3500,
-            "NST_TURN_SPEED" : 100,
+            "NST_HP" : 19620,
+            "NST_TURN_SPEED" : 115,
             "NST_SUPER_ARMOR" : 8,
-            "NST_ATK" : 120,
-            "NST_DEF" : 250,
+            "NST_ATK" : 385,
+            "NST_DEF" : 261,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 10000,
+            "NST_RATE_EFFECT_HIT" : 14000,
+            "NST_RATE_EFFECT_EVADE" : 4000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5266,16 +5596,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_HAPPY68_PEACE_BLACK_BOSS_MAINSTORY_02",
           "m_StatData" : 
           {
-            "NST_HP" : 4000,
-            "NST_TURN_SPEED" : 140,
+            "NST_HP" : 19620,
+            "NST_TURN_SPEED" : 115,
             "NST_SUPER_ARMOR" : 8,
-            "NST_ATK" : 80,
-            "NST_DEF" : 250,
+            "NST_ATK" : 385,
+            "NST_DEF" : 261,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 10000,
+            "NST_RATE_EFFECT_HIT" : 14000,
+            "NST_RATE_EFFECT_EVADE" : 4000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5288,16 +5618,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_HAPPY68_MAD_BLACK_BOSS_MAINSTORY_02",
           "m_StatData" : 
           {
-            "NST_HP" : 5500,
-            "NST_TURN_SPEED" : 140,
+            "NST_HP" : 19620,
+            "NST_TURN_SPEED" : 115,
             "NST_SUPER_ARMOR" : 8,
-            "NST_ATK" : 60,
-            "NST_DEF" : 250,
+            "NST_ATK" : 385,
+            "NST_DEF" : 261,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 10000,
+            "NST_RATE_EFFECT_HIT" : 14000,
+            "NST_RATE_EFFECT_EVADE" : 4000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5310,16 +5640,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STELLAR_THIEF_BOSS_MAINSTORY_03",
           "m_StatData" : 
           {
-            "NST_HP" : 4000,
-            "NST_TURN_SPEED" : 150,
-            "NST_SUPER_ARMOR" : 8,
-            "NST_ATK" : 120,
-            "NST_DEF" : 250,
+            "NST_HP" : 33120,
+            "NST_TURN_SPEED" : 125,
+            "NST_SUPER_ARMOR" : 9,
+            "NST_ATK" : 385,
+            "NST_DEF" : 356,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 1000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5332,16 +5662,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_SAINTESS_DEMON_BOSS_MAINSTORY_03",
           "m_StatData" : 
           {
-            "NST_HP" : 4000,
-            "NST_TURN_SPEED" : 120,
-            "NST_SUPER_ARMOR" : 8,
-            "NST_ATK" : 120,
-            "NST_DEF" : 250,
+            "NST_HP" : 33120,
+            "NST_TURN_SPEED" : 125,
+            "NST_SUPER_ARMOR" : 9,
+            "NST_ATK" : 385,
+            "NST_DEF" : 356,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 1000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5354,16 +5684,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_VOYAGER_STRANIS_BOSS_MAINSTORY_03",
           "m_StatData" : 
           {
-            "NST_HP" : 4000,
-            "NST_TURN_SPEED" : 130,
-            "NST_SUPER_ARMOR" : 8,
-            "NST_ATK" : 120,
-            "NST_DEF" : 250,
+            "NST_HP" : 33120,
+            "NST_TURN_SPEED" : 125,
+            "NST_SUPER_ARMOR" : 9,
+            "NST_ATK" : 385,
+            "NST_DEF" : 356,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 1000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5398,16 +5728,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_CONSTRUCT_WRENCH_BOSS_MAINSTORY_04",
           "m_StatData" : 
           {
-            "NST_HP" : 19450,
-            "NST_TURN_SPEED" : 130,
-            "NST_SUPER_ARMOR" : 8,
-            "NST_ATK" : 640,
-            "NST_DEF" : 300,
+            "NST_HP" : 38520,
+            "NST_TURN_SPEED" : 165,
+            "NST_SUPER_ARMOR" : 11,
+            "NST_ATK" : 385,
+            "NST_DEF" : 464,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 1000,
+            "NST_RATE_EFFECT_HIT" : 20000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5420,16 +5750,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_PERSES_SWORD_GREEN_BOSS_MAINSTORY_04",
           "m_StatData" : 
           {
-            "NST_HP" : 24000,
-            "NST_TURN_SPEED" : 175,
-            "NST_SUPER_ARMOR" : 12,
-            "NST_ATK" : 840,
-            "NST_DEF" : 300,
+            "NST_HP" : 38520,
+            "NST_TURN_SPEED" : 165,
+            "NST_SUPER_ARMOR" : 11,
+            "NST_ATK" : 385,
+            "NST_DEF" : 464,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 1000,
+            "NST_RATE_EFFECT_HIT" : 20000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5442,16 +5772,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MAID_LANTERN_BOSS_MAINSTORY_04",
           "m_StatData" : 
           {
-            "NST_HP" : 9800,
-            "NST_TURN_SPEED" : 140,
-            "NST_SUPER_ARMOR" : 8,
-            "NST_ATK" : 500,
-            "NST_DEF" : 300,
+            "NST_HP" : 38520,
+            "NST_TURN_SPEED" : 165,
+            "NST_SUPER_ARMOR" : 11,
+            "NST_ATK" : 385,
+            "NST_DEF" : 464,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 0,
+            "NST_RATE_EFFECT_HIT" : 20000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5464,16 +5794,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOGULUS_CROWN_BLACK_BOSS_MAINSTORY_04",
           "m_StatData" : 
           {
-            "NST_HP" : 27500,
-            "NST_TURN_SPEED" : 115,
-            "NST_SUPER_ARMOR" : 12,
-            "NST_ATK" : 600,
-            "NST_DEF" : 300,
+            "NST_HP" : 38520,
+            "NST_TURN_SPEED" : 165,
+            "NST_SUPER_ARMOR" : 11,
+            "NST_ATK" : 385,
+            "NST_DEF" : 464,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 0,
+            "NST_RATE_EFFECT_HIT" : 20000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5486,16 +5816,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MONUMENT_TOTEM_BLACK_BOSS_MAINSTORY_05",
           "m_StatData" : 
           {
-            "NST_HP" : 11800,
+            "NST_HP" : 42120,
             "NST_TURN_SPEED" : 175,
-            "NST_SUPER_ARMOR" : 8,
-            "NST_ATK" : 840,
-            "NST_DEF" : 300,
+            "NST_SUPER_ARMOR" : 12,
+            "NST_ATK" : 385,
+            "NST_DEF" : 518,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 1000,
+            "NST_RATE_EFFECT_HIT" : 21000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5508,16 +5838,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_TYRIA_BOSS_MAINSTORY_05",
           "m_StatData" : 
           {
-            "NST_HP" : 31500,
+            "NST_HP" : 42120,
             "NST_TURN_SPEED" : 175,
             "NST_SUPER_ARMOR" : 12,
-            "NST_ATK" : 200,
-            "NST_DEF" : 300,
+            "NST_ATK" : 385,
+            "NST_DEF" : 518,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 0,
+            "NST_RATE_EFFECT_HIT" : 21000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5530,16 +5860,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_05",
           "m_StatData" : 
           {
-            "NST_HP" : 25000,
-            "NST_TURN_SPEED" : 115,
+            "NST_HP" : 42120,
+            "NST_TURN_SPEED" : 175,
             "NST_SUPER_ARMOR" : 12,
-            "NST_ATK" : 600,
-            "NST_DEF" : 300,
+            "NST_ATK" : 385,
+            "NST_DEF" : 518,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 10000,
-            "NST_RATE_EFFECT_EVADE" : 0,
+            "NST_RATE_EFFECT_HIT" : 21000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5552,16 +5882,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_OLBERS_JOUST_BOSS_MAINSTORY_06",
           "m_StatData" : 
           {
-            "NST_HP" : 30000,
-            "NST_TURN_SPEED" : 140,
-            "NST_SUPER_ARMOR" : 12,
-            "NST_ATK" : 600,
-            "NST_DEF" : 300,
+            "NST_HP" : 47520,
+            "NST_TURN_SPEED" : 185,
+            "NST_SUPER_ARMOR" : 13,
+            "NST_ATK" : 385,
+            "NST_DEF" : 4500,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 1500,
             "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 20000,
-            "NST_RATE_EFFECT_EVADE" : 0,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5618,16 +5948,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_DEMORAIGIS_CORE_BLACK_BOSS_MAINSTORY_07",
           "m_StatData" : 
           {
-            "NST_HP" : 30000,
-            "NST_TURN_SPEED" : 140,
-            "NST_SUPER_ARMOR" : 12,
-            "NST_ATK" : 600,
-            "NST_DEF" : 300,
+            "NST_HP" : 65000,
+            "NST_TURN_SPEED" : 195,
+            "NST_SUPER_ARMOR" : 14,
+            "NST_ATK" : 550,
+            "NST_DEF" : 4650,
             "NST_RATE_HIT" : 10000,
-            "NST_RATE_CRITICAL" : 1500,
-            "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 20000,
-            "NST_RATE_EFFECT_EVADE" : 0,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5640,16 +5970,16 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_DEMORAIGIS_CORE_LIGHT_BOSS_MAINSTORY_07",
           "m_StatData" : 
           {
-            "NST_HP" : 30000,
-            "NST_TURN_SPEED" : 140,
-            "NST_SUPER_ARMOR" : 12,
-            "NST_ATK" : 600,
-            "NST_DEF" : 300,
+            "NST_HP" : 65000,
+            "NST_TURN_SPEED" : 195,
+            "NST_SUPER_ARMOR" : 14,
+            "NST_ATK" : 550,
+            "NST_DEF" : 4650,
             "NST_RATE_HIT" : 10000,
-            "NST_RATE_CRITICAL" : 1500,
-            "NST_RATE_CRITICAL_DAMAGE" : 3000,
-            "NST_RATE_EFFECT_HIT" : 20000,
-            "NST_RATE_EFFECT_EVADE" : 0,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
             "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
             "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
             "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
@@ -5660,6 +5990,28 @@
         {
           "m_StatStrID" : "NKM_UNIT_MON_DEMORAIGIS_CORE_DARK_BOSS_MAINSTORY_07",
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_DEMORAIGIS_CORE_DARK_BOSS_MAINSTORY_07",
+          "m_StatData" : 
+          {
+            "NST_HP" : 65000,
+            "NST_TURN_SPEED" : 195,
+            "NST_SUPER_ARMOR" : 14,
+            "NST_ATK" : 550,
+            "NST_DEF" : 4650,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_DARK_UNKNOWN_BOSS_MAINSTORY_07_02",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_DARK_UNKNOWN_BOSS_MAINSTORY_07_02",
           "m_StatData" : 
           {
             "NST_HP" : 30000,
@@ -5680,8 +6032,140 @@
           }
         },
         {
-          "m_StatStrID" : "NKM_UNIT_MON_DARK_UNKNOWN_BOSS_MAINSTORY_07_02",
-          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_DARK_UNKNOWN_BOSS_MAINSTORY_07_02",
+          "m_StatStrID" : "NKM_UNIT_MON_PUNISHER_HANDS_BLACK_BOSS_MAINSTORY_08",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_PUNISHER_HANDS_BLACK_BOSS_MAINSTORY_08",
+          "m_StatData" : 
+          {
+            "NST_HP" : 65000,
+            "NST_TURN_SPEED" : 195,
+            "NST_SUPER_ARMOR" : 14,
+            "NST_ATK" : 550,
+            "NST_DEF" : 4650,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_08",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_08",
+          "m_StatData" : 
+          {
+            "NST_HP" : 65000,
+            "NST_TURN_SPEED" : 195,
+            "NST_SUPER_ARMOR" : 14,
+            "NST_ATK" : 550,
+            "NST_DEF" : 4650,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_MAINSTORY_08",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_MAINSTORY_08",
+          "m_StatData" : 
+          {
+            "NST_HP" : 65000,
+            "NST_TURN_SPEED" : 195,
+            "NST_SUPER_ARMOR" : 14,
+            "NST_ATK" : 550,
+            "NST_DEF" : 4650,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_STRIKER_MAINSTORY_STANDARD_04_1",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_04_1",
+          "m_StatData" : 
+          {
+            "NST_HP" : 3240,
+            "NST_TURN_SPEED" : 115,
+            "NST_SUPER_ARMOR" : 3,
+            "NST_ATK" : 180,
+            "NST_DEF" : 225,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1000,
+            "NST_RATE_CRITICAL_DAMAGE" : 1500,
+            "NST_RATE_EFFECT_HIT" : 13000,
+            "NST_RATE_EFFECT_EVADE" : 3000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_STRIKER_MAINSTORY_STANDARD_05_1",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_05_1",
+          "m_StatData" : 
+          {
+            "NST_HP" : 4050,
+            "NST_TURN_SPEED" : 125,
+            "NST_SUPER_ARMOR" : 4,
+            "NST_ATK" : 180,
+            "NST_DEF" : 270,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1000,
+            "NST_RATE_CRITICAL_DAMAGE" : 1500,
+            "NST_RATE_EFFECT_HIT" : 14000,
+            "NST_RATE_EFFECT_EVADE" : 4000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_05_EVENT",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_05_EVENT",
+          "m_StatData" : 
+          {
+            "NST_HP" : 25000,
+            "NST_TURN_SPEED" : 115,
+            "NST_SUPER_ARMOR" : 12,
+            "NST_ATK" : 600,
+            "NST_DEF" : 300,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 10000,
+            "NST_RATE_EFFECT_EVADE" : 0,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_MAINSTORY_08_EVENT",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_MAINSTORY_08_EVENT",
           "m_StatData" : 
           {
             "NST_HP" : 30000,
@@ -6740,7 +7224,7 @@
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_EVENT_CUBE_BOSS_03_02",
           "m_StatData" : 
           {
-            "NST_HP" : 4000000,
+            "NST_HP" : 2000000,
             "NST_TURN_SPEED" : 230,
             "NST_SUPER_ARMOR" : 14,
             "NST_ATK" : 22285,
@@ -7902,6 +8386,50 @@
           }
         },
         {
+          "m_StatStrID" : "NKM_UNIT_MON_ARCHON_SPEAR_EQUIP3_21",
+          "m_StatAddPerLevelStrID" : "SAPL_NKM_UNIT_MON_ARCHON_SPEAR_EQUIP3_21",
+          "m_StatData" : 
+          {
+            "NST_HP" : 9500,
+            "NST_TURN_SPEED" : 190,
+            "NST_SUPER_ARMOR" : 6,
+            "NST_ATK" : 180,
+            "NST_DEF" : 500,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 2000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_ARCHON_SPEAR_EQUIP3_22",
+          "m_StatAddPerLevelStrID" : "SAPL_NKM_UNIT_MON_ARCHON_SPEAR_EQUIP3_22",
+          "m_StatData" : 
+          {
+            "NST_HP" : 9500,
+            "NST_TURN_SPEED" : 190,
+            "NST_SUPER_ARMOR" : 6,
+            "NST_ATK" : 180,
+            "NST_DEF" : 500,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 2000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
           "m_StatStrID" : "NKM_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_01",
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_01",
           "m_StatData" : 
@@ -8322,6 +8850,50 @@
         {
           "m_StatStrID" : "NKM_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_20",
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_20",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 230,
+            "NST_SUPER_ARMOR" : 16,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_21",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_21",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 230,
+            "NST_SUPER_ARMOR" : 16,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_22",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_22",
           "m_StatData" : 
           {
             "NST_HP" : 64800,
@@ -8782,6 +9354,50 @@
           }
         },
         {
+          "m_StatStrID" : "NKM_UNIT_MON_MOTIVATOR_HANDS_BOSS_EQUIP1_21",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_BOSS_EQUIP1_21",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 230,
+            "NST_SUPER_ARMOR" : 16,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_MOTIVATOR_HANDS_BOSS_EQUIP1_22",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_BOSS_EQUIP1_22",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 230,
+            "NST_SUPER_ARMOR" : 16,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
           "m_StatStrID" : "NKM_UNIT_MON_PERSES_SWORD_BOSS_EQUIP3_01",
           "m_StatAddPerLevelStrID" : "SAPL_NKM_UNIT_MON_PERSES_SWORD_BOSS_EQUIP3_01",
           "m_StatData" : 
@@ -9202,6 +9818,50 @@
         {
           "m_StatStrID" : "NKM_UNIT_MON_PERSES_SWORD_BOSS_EQUIP3_20",
           "m_StatAddPerLevelStrID" : "SAPL_NKM_UNIT_MON_PERSES_SWORD_BOSS_EQUIP3_20",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 300,
+            "NST_SUPER_ARMOR" : 16,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_PERSES_SWORD_BOSS_EQUIP3_21",
+          "m_StatAddPerLevelStrID" : "SAPL_NKM_UNIT_MON_PERSES_SWORD_BOSS_EQUIP3_21",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 300,
+            "NST_SUPER_ARMOR" : 16,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_PERSES_SWORD_BOSS_EQUIP3_22",
+          "m_StatAddPerLevelStrID" : "SAPL_NKM_UNIT_MON_PERSES_SWORD_BOSS_EQUIP3_22",
           "m_StatData" : 
           {
             "NST_HP" : 64800,
@@ -10968,7 +11628,7 @@
             "NST_TURN_SPEED" : 220,
             "NST_SUPER_ARMOR" : 18,
             "NST_ATK" : 385,
-            "NST_DEF" : 3000,
+            "NST_DEF" : 2860,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 2000,
             "NST_RATE_CRITICAL_DAMAGE" : 3500,
@@ -11101,6 +11761,138 @@
             "NST_SUPER_ARMOR" : 4,
             "NST_ATK" : 5255,
             "NST_DEF" : 1500,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 17000,
+            "NST_RATE_EFFECT_EVADE" : 7000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_TOMB_CROSS_BLACK_COSMO_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_TOMB_CROSS_BLACK_COSMO_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 10000,
+            "NST_TURN_SPEED" : 0,
+            "NST_SUPER_ARMOR" : 4,
+            "NST_ATK" : 0,
+            "NST_DEF" : 1000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_TOMB_CROSS_BLACK_COSMO_02",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_TOMB_CROSS_BLACK_COSMO_02",
+          "m_StatData" : 
+          {
+            "NST_HP" : 10000,
+            "NST_TURN_SPEED" : 0,
+            "NST_SUPER_ARMOR" : 4,
+            "NST_ATK" : 0,
+            "NST_DEF" : 1000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 17000,
+            "NST_RATE_EFFECT_EVADE" : 7000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_TOMB_CROSS_BLACK_COSMO_03",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_TOMB_CROSS_BLACK_COSMO_03",
+          "m_StatData" : 
+          {
+            "NST_HP" : 10000,
+            "NST_TURN_SPEED" : 0,
+            "NST_SUPER_ARMOR" : 4,
+            "NST_ATK" : 0,
+            "NST_DEF" : 1000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 17000,
+            "NST_RATE_EFFECT_EVADE" : 7000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_WEAPON_BLADE_BLACK_COSMO_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_WEAPON_BLADE_BLACK_COSMO_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 10000,
+            "NST_TURN_SPEED" : 0,
+            "NST_SUPER_ARMOR" : 4,
+            "NST_ATK" : 0,
+            "NST_DEF" : 1000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_WEAPON_BLADE_BLACK_COSMO_02",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_WEAPON_BLADE_BLACK_COSMO_02",
+          "m_StatData" : 
+          {
+            "NST_HP" : 10000,
+            "NST_TURN_SPEED" : 0,
+            "NST_SUPER_ARMOR" : 4,
+            "NST_ATK" : 0,
+            "NST_DEF" : 1000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 17000,
+            "NST_RATE_EFFECT_EVADE" : 7000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_WEAPON_BLADE_BLACK_COSMO_03",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_WEAPON_BLADE_BLACK_COSMO_03",
+          "m_StatData" : 
+          {
+            "NST_HP" : 10000,
+            "NST_TURN_SPEED" : 0,
+            "NST_SUPER_ARMOR" : 4,
+            "NST_ATK" : 0,
+            "NST_DEF" : 1000,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 2000,
             "NST_RATE_CRITICAL_DAMAGE" : 3500,
@@ -11774,6 +12566,336 @@
           }
         },
         {
+          "m_StatStrID" : "NKM_UNIT_MON_DOOMSDAY_BEAST_BLACK_BOSS_COSMO_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_DOOMSDAY_BEAST_BLACK_BOSS_COSMO_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 56000,
+            "NST_TURN_SPEED" : 140,
+            "NST_SUPER_ARMOR" : 15,
+            "NST_ATK" : 2060,
+            "NST_DEF" : 700,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 12000,
+            "NST_RATE_EFFECT_EVADE" : 2000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_DOOMSDAY_BEAST_BLACK_BOSS_COSMO_02",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_DOOMSDAY_BEAST_BLACK_BOSS_COSMO_02",
+          "m_StatData" : 
+          {
+            "NST_HP" : 84000,
+            "NST_TURN_SPEED" : 160,
+            "NST_SUPER_ARMOR" : 15,
+            "NST_ATK" : 2940,
+            "NST_DEF" : 1400,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 14000,
+            "NST_RATE_EFFECT_EVADE" : 4000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_DOOMSDAY_BEAST_BLACK_BOSS_COSMO_03",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_DOOMSDAY_BEAST_BLACK_BOSS_COSMO_03",
+          "m_StatData" : 
+          {
+            "NST_HP" : 1000000,
+            "NST_TURN_SPEED" : 180,
+            "NST_SUPER_ARMOR" : 15,
+            "NST_ATK" : 5255,
+            "NST_DEF" : 3000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_CORRUPTED_TREE_PURPLE_BOSS_COSMO_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_CORRUPTED_TREE_PURPLE_BOSS_COSMO_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 56000,
+            "NST_TURN_SPEED" : 140,
+            "NST_SUPER_ARMOR" : 15,
+            "NST_ATK" : 2060,
+            "NST_DEF" : 700,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 12000,
+            "NST_RATE_EFFECT_EVADE" : 2000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_CORRUPTED_TREE_PURPLE_BOSS_COSMO_02",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_CORRUPTED_TREE_PURPLE_BOSS_COSMO_02",
+          "m_StatData" : 
+          {
+            "NST_HP" : 84000,
+            "NST_TURN_SPEED" : 160,
+            "NST_SUPER_ARMOR" : 15,
+            "NST_ATK" : 2940,
+            "NST_DEF" : 1400,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 14000,
+            "NST_RATE_EFFECT_EVADE" : 4000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_CORRUPTED_TREE_PURPLE_BOSS_COSMO_03",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_CORRUPTED_TREE_PURPLE_BOSS_COSMO_03",
+          "m_StatData" : 
+          {
+            "NST_HP" : 1000000,
+            "NST_TURN_SPEED" : 180,
+            "NST_SUPER_ARMOR" : 15,
+            "NST_ATK" : 5255,
+            "NST_DEF" : 3000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_MAID_LANTERN_DARK_BOSS_COSMO_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MAID_LANTERN_DARK_BOSS_COSMO_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 56000,
+            "NST_TURN_SPEED" : 140,
+            "NST_SUPER_ARMOR" : 15,
+            "NST_ATK" : 2060,
+            "NST_DEF" : 700,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 12000,
+            "NST_RATE_EFFECT_EVADE" : 2000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_MAID_LANTERN_DARK_BOSS_COSMO_02",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MAID_LANTERN_DARK_BOSS_COSMO_02",
+          "m_StatData" : 
+          {
+            "NST_HP" : 84000,
+            "NST_TURN_SPEED" : 160,
+            "NST_SUPER_ARMOR" : 15,
+            "NST_ATK" : 2940,
+            "NST_DEF" : 1400,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 14000,
+            "NST_RATE_EFFECT_EVADE" : 4000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_MAID_LANTERN_DARK_BOSS_COSMO_03",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MAID_LANTERN_DARK_BOSS_COSMO_03",
+          "m_StatData" : 
+          {
+            "NST_HP" : 1000000,
+            "NST_TURN_SPEED" : 180,
+            "NST_SUPER_ARMOR" : 15,
+            "NST_ATK" : 5255,
+            "NST_DEF" : 3000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_NIGHT_DESPAIR_WHITE_BOSS_COSMO_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_WHITE_BOSS_COSMO_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 56000,
+            "NST_TURN_SPEED" : 140,
+            "NST_SUPER_ARMOR" : 7,
+            "NST_ATK" : 2060,
+            "NST_DEF" : 700,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 12000,
+            "NST_RATE_EFFECT_EVADE" : 2000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_NIGHT_DESPAIR_WHITE_BOSS_COSMO_02",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_WHITE_BOSS_COSMO_02",
+          "m_StatData" : 
+          {
+            "NST_HP" : 84000,
+            "NST_TURN_SPEED" : 160,
+            "NST_SUPER_ARMOR" : 7,
+            "NST_ATK" : 2940,
+            "NST_DEF" : 1400,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 14000,
+            "NST_RATE_EFFECT_EVADE" : 4000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_NIGHT_DESPAIR_WHITE_BOSS_COSMO_03",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_WHITE_BOSS_COSMO_03",
+          "m_StatData" : 
+          {
+            "NST_HP" : 1000000,
+            "NST_TURN_SPEED" : 180,
+            "NST_SUPER_ARMOR" : 7,
+            "NST_ATK" : 5255,
+            "NST_DEF" : 3000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_COSMO_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_COSMO_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 56000,
+            "NST_TURN_SPEED" : 140,
+            "NST_SUPER_ARMOR" : 20,
+            "NST_ATK" : 2060,
+            "NST_DEF" : 700,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 12000,
+            "NST_RATE_EFFECT_EVADE" : 2000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_COSMO_02",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_COSMO_02",
+          "m_StatData" : 
+          {
+            "NST_HP" : 84000,
+            "NST_TURN_SPEED" : 160,
+            "NST_SUPER_ARMOR" : 20,
+            "NST_ATK" : 2940,
+            "NST_DEF" : 1400,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 14000,
+            "NST_RATE_EFFECT_EVADE" : 4000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_COSMO_03",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_COSMO_03",
+          "m_StatData" : 
+          {
+            "NST_HP" : 1000000,
+            "NST_TURN_SPEED" : 180,
+            "NST_SUPER_ARMOR" : 20,
+            "NST_ATK" : 5255,
+            "NST_DEF" : 3000,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
           "m_StatStrID" : "NKM_UNIT_MON_STRIKER_GUILDRAID_STANDARD_01",
           "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_GUILDRAID_STANDARD_01",
           "m_StatData" : 
@@ -12267,6 +13389,754 @@
             "NST_SUPER_ARMOR" : 14,
             "NST_ATK" : 550,
             "NST_DEF" : 4650,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 143,
+            "NST_SUPER_ARMOR" : 10,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 18000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_02",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_02",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 170,
+            "NST_SUPER_ARMOR" : 12,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 21000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_03",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_03",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 190,
+            "NST_SUPER_ARMOR" : 13,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_04",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_04",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 210,
+            "NST_SUPER_ARMOR" : 14,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_05",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_05",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 230,
+            "NST_SUPER_ARMOR" : 16,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_06",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_06",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 230,
+            "NST_SUPER_ARMOR" : 16,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 143,
+            "NST_SUPER_ARMOR" : 10,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 18000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_02",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_02",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 171,
+            "NST_SUPER_ARMOR" : 12,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 21000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_03",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_03",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 180,
+            "NST_SUPER_ARMOR" : 13,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_04",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_04",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 190,
+            "NST_SUPER_ARMOR" : 14,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_05",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_05",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 210,
+            "NST_SUPER_ARMOR" : 16,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_06",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_06",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 210,
+            "NST_SUPER_ARMOR" : 16,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 158,
+            "NST_SUPER_ARMOR" : 10,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 18000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_02",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_02",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 189,
+            "NST_SUPER_ARMOR" : 12,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 21000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_03",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_03",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 200,
+            "NST_SUPER_ARMOR" : 13,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_04",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_04",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 210,
+            "NST_SUPER_ARMOR" : 14,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_05",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_05",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 300,
+            "NST_SUPER_ARMOR" : 16,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_06",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_06",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 300,
+            "NST_SUPER_ARMOR" : 16,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 2000,
+            "NST_RATE_CRITICAL_DAMAGE" : 3500,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 9500,
+            "NST_TURN_SPEED" : 120,
+            "NST_SUPER_ARMOR" : 3,
+            "NST_ATK" : 180,
+            "NST_DEF" : 500,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1000,
+            "NST_RATE_CRITICAL_DAMAGE" : 1500,
+            "NST_RATE_EFFECT_HIT" : 13000,
+            "NST_RATE_EFFECT_EVADE" : 3000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_02",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_02",
+          "m_StatData" : 
+          {
+            "NST_HP" : 9500,
+            "NST_TURN_SPEED" : 147,
+            "NST_SUPER_ARMOR" : 4,
+            "NST_ATK" : 180,
+            "NST_DEF" : 500,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1000,
+            "NST_RATE_CRITICAL_DAMAGE" : 1500,
+            "NST_RATE_EFFECT_HIT" : 15000,
+            "NST_RATE_EFFECT_EVADE" : 5000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_03",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_03",
+          "m_StatData" : 
+          {
+            "NST_HP" : 9500,
+            "NST_TURN_SPEED" : 158,
+            "NST_SUPER_ARMOR" : 4,
+            "NST_ATK" : 180,
+            "NST_DEF" : 500,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1000,
+            "NST_RATE_CRITICAL_DAMAGE" : 1500,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_04",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_04",
+          "m_StatData" : 
+          {
+            "NST_HP" : 9500,
+            "NST_TURN_SPEED" : 168,
+            "NST_SUPER_ARMOR" : 4,
+            "NST_ATK" : 180,
+            "NST_DEF" : 500,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1000,
+            "NST_RATE_CRITICAL_DAMAGE" : 1500,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_05",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_05",
+          "m_StatData" : 
+          {
+            "NST_HP" : 9500,
+            "NST_TURN_SPEED" : 190,
+            "NST_SUPER_ARMOR" : 6,
+            "NST_ATK" : 180,
+            "NST_DEF" : 500,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 2000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_06",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_06",
+          "m_StatData" : 
+          {
+            "NST_HP" : 9500,
+            "NST_TURN_SPEED" : 190,
+            "NST_SUPER_ARMOR" : 6,
+            "NST_ATK" : 180,
+            "NST_DEF" : 500,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 2000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 23750,
+            "NST_TURN_SPEED" : 120,
+            "NST_SUPER_ARMOR" : 3,
+            "NST_ATK" : 180,
+            "NST_DEF" : 500,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1000,
+            "NST_RATE_CRITICAL_DAMAGE" : 1500,
+            "NST_RATE_EFFECT_HIT" : 13000,
+            "NST_RATE_EFFECT_EVADE" : 3000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_02",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_02",
+          "m_StatData" : 
+          {
+            "NST_HP" : 23750,
+            "NST_TURN_SPEED" : 147,
+            "NST_SUPER_ARMOR" : 4,
+            "NST_ATK" : 180,
+            "NST_DEF" : 500,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1000,
+            "NST_RATE_CRITICAL_DAMAGE" : 1500,
+            "NST_RATE_EFFECT_HIT" : 15000,
+            "NST_RATE_EFFECT_EVADE" : 5000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_03",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_03",
+          "m_StatData" : 
+          {
+            "NST_HP" : 23750,
+            "NST_TURN_SPEED" : 158,
+            "NST_SUPER_ARMOR" : 4,
+            "NST_ATK" : 180,
+            "NST_DEF" : 500,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1000,
+            "NST_RATE_CRITICAL_DAMAGE" : 1500,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_04",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_04",
+          "m_StatData" : 
+          {
+            "NST_HP" : 23750,
+            "NST_TURN_SPEED" : 168,
+            "NST_SUPER_ARMOR" : 4,
+            "NST_ATK" : 180,
+            "NST_DEF" : 500,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1000,
+            "NST_RATE_CRITICAL_DAMAGE" : 1500,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_05",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_05",
+          "m_StatData" : 
+          {
+            "NST_HP" : 23750,
+            "NST_TURN_SPEED" : 190,
+            "NST_SUPER_ARMOR" : 6,
+            "NST_ATK" : 180,
+            "NST_DEF" : 500,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 2000,
+            "NST_RATE_EFFECT_HIT" : 16000,
+            "NST_RATE_EFFECT_EVADE" : 6000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_01",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_01",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 143,
+            "NST_SUPER_ARMOR" : 10,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 18000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_02",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_02",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 170,
+            "NST_SUPER_ARMOR" : 12,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 21000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_03",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_03",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 190,
+            "NST_SUPER_ARMOR" : 13,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_04",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_04",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 210,
+            "NST_SUPER_ARMOR" : 14,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
+            "NST_RATE_HIT" : 10000,
+            "NST_RATE_CRITICAL" : 1500,
+            "NST_RATE_CRITICAL_DAMAGE" : 3000,
+            "NST_RATE_EFFECT_HIT" : 22000,
+            "NST_RATE_EFFECT_EVADE" : 8000,
+            "NST_RATE_DEFINITE_EFFECT_HIT" : 0,
+            "NST_RATE_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_ADJUST_DEFINITE_EFFECT_EVADE" : 0,
+            "NST_RATE_CROSS_ATTACK" : 0,
+            "NST_RATE_REVENGE_ATTACK" : 0
+          }
+        },
+        {
+          "m_StatStrID" : "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_05",
+          "m_StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_05",
+          "m_StatData" : 
+          {
+            "NST_HP" : 64800,
+            "NST_TURN_SPEED" : 230,
+            "NST_SUPER_ARMOR" : 16,
+            "NST_ATK" : 385,
+            "NST_DEF" : 1600,
             "NST_RATE_HIT" : 10000,
             "NST_RATE_CRITICAL" : 2000,
             "NST_RATE_CRITICAL_DAMAGE" : 3500,

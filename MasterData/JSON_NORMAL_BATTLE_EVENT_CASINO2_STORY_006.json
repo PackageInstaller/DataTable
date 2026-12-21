@@ -1,0 +1,42 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_3_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_CASINO_PISTOL_BLACK_EVENT_STROY_00",//픽서
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_HP": 10000
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_BODYGUARD_HANDS_BLACK_BOSS_EVENT_STORY_01", //매니저 패시브 3개
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -4000,
+              "NST_NV_RATE_HP": 3000,
+              "NST_TURN_SPEED" : 60
+            }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_CASINO_PISTOL_BLACK_EVENT_STROY_00",//픽서
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_HP": 10000
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

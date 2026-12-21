@@ -23,14 +23,13 @@
       "UnitTalk_JPN": "団長、成功した。",
       "UnitTalk_CHN": "成功了，团长。",
       "UnitTalk_TWN": "成功了，團長。",
-      "UnitTalk_FRA": "C'est un succès, Capitaine.",
+      "UnitTalk_FRA": "C'est un succès, Chef.",
       "UnitTalk_DEU": "Es ist ein Erfolg, Kommandant.",
       "UnitTalk_ESP": "Éxito, Comandante.",
       "UnitTalk_PRT": "É um sucesso, Capitão.",
       "UnitTalk_THA": "สำเร็จแล้วค่ะ กัปตัน",
       "UnitTalk_IND": "Operasi berhasil, Kapten.",
       "UnitTalk_VIE": "Thành công rồi, Đội trưởng.",
-      "UnitTalk_HIN": "सफलता मिली है, कप्तान।",
       "TalkTime": 0.03
     },
     {
@@ -52,7 +51,6 @@
       "UnitTalk_THA": "ผ่านการทดสอบสุดท้ายแล้วค่ะ บรรลุเงื่อนไขการสำเร็จ <color=#F7BE45>การเดินทาง</color>แล้วค่ะ",
       "UnitTalk_IND": "Ujian akhir selesai. Syarat penyelesaian <color=#F7BE45>Perjalanan</color> tercapai.",
       "UnitTalk_VIE": "Hoàn thành bài kiểm tra cuối cùng. Điều kiện hoàn thành <color=#F7BE45>Hành trình</color>, đạt được.",
-      "UnitTalk_HIN": "अंतिम परीक्षा उत्तीर्ण। <color=#F7BE45>यात्रा</color> की पूर्णता की शर्त, पूरी।",
       "TalkTime": 0.03
     },
     {
@@ -75,8 +73,8 @@
       "UnitTalk_THA": "เมื่อเทียบกับการ <color=#F7BE45>ทดลอง</color>ของเราแล้ว นี่เป็นการทดสอบที่ค่อนข้างง่ายค่ะ",
       "UnitTalk_IND": "Dibandingkan dengan <color=#F7BE45>eksperimen</color> kita, ujian ini relatif mudah.",
       "UnitTalk_VIE": "So với các <color=#F7BE45>thí nghiệm</color> của chúng ta, đây là một bài kiểm tra tương đối đơn giản.",
-      "UnitTalk_HIN": "हमारे <color=#F7BE45>प्रयोगों</color> की तुलना में यह एक अपेक्षाकृत सरल परीक्षा थी।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "AGREE"
     },
     {
       "Uid": 5,
@@ -98,7 +96,6 @@
       "UnitTalk_THA": "แต่การจะเป็นมนุษย์ที่แท้จริง… แค่การรวบรวมข้อเท็จจริงยังไม่เพียงพอค่ะ",
       "UnitTalk_IND": "Tapi untuk menjadi manusia sejati… hanya dengan daftar fakta saja tidak cukup.",
       "UnitTalk_VIE": "Nhưng để trở thành một con người thật sự… chỉ liệt kê sự thật thôi là chưa đủ.",
-      "UnitTalk_HIN": "लेकिन सच्चा इंसान बनने के लिए… केवल तथ्यों की सूची पर्याप्त नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -118,7 +115,6 @@
       "UnitTalk_THA": "สิ่งที่ฉันได้เรียนรู้จากการ <color=#F7BE45>ทดลอง</color>ร่วมกับกัปตันค่ะ",
       "UnitTalk_IND": "Yang kusadari saat melakukan <color=#F7BE45>eksperimen</color> bersama Kapten.",
       "UnitTalk_VIE": "Điều tôi nhận ra khi thực hiện <color=#F7BE45>thí nghiệm</color> cùng Đội trưởng.",
-      "UnitTalk_HIN": "जो मैंने कप्तान के साथ <color=#F7BE45>प्रयोग</color> करते हुए सीखा।",
       "TalkTime": 0.03
     },
     {
@@ -138,7 +134,6 @@
       "UnitTalk_THA": "คือการแสดงออกถึงความสำคัญต่อคนที่สำคัญค่ะ",
       "UnitTalk_IND": "Bahwa kepada orang yang berharga, kita harus mengungkapkan betapa berharganya mereka.",
       "UnitTalk_VIE": "Đó là phải thể hiện sự trân trọng với người mình quý mến.",
-      "UnitTalk_HIN": "कि महत्वपूर्ण व्यक्ति को, उसका महत्व जताना चाहिए।",
       "TalkTime": 0.03
     },
     {
@@ -158,7 +153,6 @@
       "UnitTalk_THA": "นั่นคือวิธีที่จะเห็นคุณค่าในตัวเองค่ะ",
       "UnitTalk_IND": "Itulah cara menghargai diri sendiri.",
       "UnitTalk_VIE": "Đó là cách để trân trọng chính bản thân mình.",
-      "UnitTalk_HIN": "कि यह खुद को महत्व देने का तरीका है।",
       "TalkTime": 0.03
     },
     {
@@ -179,7 +173,6 @@
       "UnitTalk_THA": "นั่นคือการได้เป็นมนุษย์ค่ะ",
       "UnitTalk_IND": "Itulah proses menjadi manusia.",
       "UnitTalk_VIE": "Đó là cách để trở thành con người.",
-      "UnitTalk_HIN": "कि यह इंसान बनने की प्रक्रिया है।",
       "TalkTime": 0.03
     },
     {
@@ -199,7 +192,6 @@
       "UnitTalk_THA": "ดังนั้น ฉันจึงขอแสดงความขอบคุณต่อกัปตันค่ะ",
       "UnitTalk_IND": "Jadi, aku menyatakan terima kasih kepada Kapten.",
       "UnitTalk_VIE": "Vì vậy, tôi bày tỏ lòng biết ơn đến Đội trưởng.",
-      "UnitTalk_HIN": "इसलिए, कप्तान को धन्यवाद व्यक्त करती हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -219,7 +211,6 @@
       "UnitTalk_THA": "ด้วยความพยายามที่กัปตันได้ทำมา และความรู้สึกที่เปลี่ยนไปของฉันในตอนนี้ค่ะ",
       "UnitTalk_IND": "Dengan segenap usaha Kapten, dan hatiku yang telah berubah sekarang.",
       "UnitTalk_VIE": "Với tất cả nỗ lực của Đội trưởng và trái tim đã thay đổi của tôi bây giờ.",
-      "UnitTalk_HIN": "कप्तान के प्रयासों और मेरे बदले हुए मन के साथ।",
       "TalkTime": 0.03
     },
     {
@@ -239,7 +230,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -261,7 +251,6 @@
       "UnitTalk_THA": "ขอบคุณที่ช่วยเหลือมาตลอดนะคะ",
       "UnitTalk_IND": "Terima kasih telah membantuku sampai sekarang.",
       "UnitTalk_VIE": "Cảm ơn vì đã giúp đỡ tôi cho đến bây giờ.",
-      "UnitTalk_HIN": "आपकी अब तक की सहायता के लिए धन्यवाद।",
       "TalkTime": 0.03
     },
     {
@@ -284,8 +273,8 @@
       "UnitTalk_THA": "ฉันยังไม่ใช่มนุษย์ค่ะ ดังนั้นฉันจึงไม่แน่ใจว่าจะมีคำพูดที่เหมาะสมกว่านี้หรือไม่…",
       "UnitTalk_IND": "Aku belum menjadi manusia, jadi aku tidak yakin apakah ini ungkapan yang tepat, tapi…",
       "UnitTalk_VIE": "Tôi vẫn chưa phải là con người, nên tôi không biết liệu có cách diễn đạt nào phù hợp hơn không…",
-      "UnitTalk_HIN": "मैं अभी इंसान नहीं हूँ, इसलिए मुझे नहीं पता कि कोई और उचित अभिव्यक्ति है या नहीं…",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 8,
@@ -301,12 +290,11 @@
       "UnitTalk_TWN": "但只要和團長在一起的話…",
       "UnitTalk_FRA": "Mais si je suis avec toi, Capitaine…",
       "UnitTalk_DEU": "Aber wenn ich mit Dir zusammen bin …",
-      "UnitTalk_ESP": "Pero si estoy contigo, el Jefe…",
+      "UnitTalk_ESP": "Pero si estoy con el Capitán…",
       "UnitTalk_PRT": "Mas se eu estiver com você, Capitão…",
       "UnitTalk_THA": "แต่ถ้าได้อยู่กับกัปตัน…",
-      "UnitTalk_IND": "Tapi jika aku bersama kapten…",
+      "UnitTalk_IND": "Tapi jika aku berada bersama kapten…",
       "UnitTalk_VIE": "Nhưng nếu có Đội trưởng ở bên…",
-      "UnitTalk_HIN": "लेकिन अगर मैं कप्तान के साथ हूँ…",
       "TalkTime": 0.03
     },
     {
@@ -329,7 +317,6 @@
       "UnitTalk_THA": "ฉันคิดว่าสักวันหนึ่งฉันจะสามารถเป็นมนุษย์ได้ค่ะ",
       "UnitTalk_IND": "Aku yakin suatu hari nanti aku bisa menjadi manusia.",
       "UnitTalk_VIE": "Tôi nghĩ một ngày nào đó mình có thể trở thành con người.",
-      "UnitTalk_HIN": "मुझे लगता है कि मैं कभी न कभी इंसान बन पाऊँगी।",
       "TalkTime": 0.03
     },
     {
@@ -354,7 +341,6 @@
       "UnitTalk_THA": "สัญญาว่าจะพบกันใหม่ในวันนั้นนะคะ สไมล์",
       "UnitTalk_IND": "Sampai hari itu tiba, Smile.",
       "UnitTalk_VIE": "Mong ngày đó, Smile.",
-      "UnitTalk_HIN": "उस दिन की उम्मीद में, स्माइल।",
       "TalkTime": 0.03
     },
     {
@@ -375,7 +361,6 @@
       "UnitTalk_THA": "ฉันมองใบหน้าที่สดใสของเธออยู่ครู่หนึ่ง",
       "UnitTalk_IND": "Aku menatap wajah cerianya sejenak.",
       "UnitTalk_VIE": "Tôi lặng lẽ nhìn khuôn mặt rạng rỡ của cô ấy.",
-      "UnitTalk_HIN": "मैंने कुछ देर उसके उज्ज्वल चेहरे को देखा।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -397,7 +382,6 @@
       "UnitTalk_THA": "ผู้ที่ผ่านพ้นความยากลำบากและบาดแผลมากมาย จนในที่สุดก็มาถึงจุดสิ้นสุดของ <color=#F7BE45>การเดินทาง</color>",
       "UnitTalk_IND": "Dia yang telah melewati banyak cobaan dan luka, akhirnya mencapai akhir dari <color=#F7BE45>Perjalanan</color>.",
       "UnitTalk_VIE": "Người đã vượt qua vô vàn thử thách và tổn thương, cuối cùng cũng đến được cuối <color=#F7BE45>Hành trình</color>.",
-      "UnitTalk_HIN": "वह जिसने अनगिनत कठिनाइयों और घावों को पार करके अंततः <color=#F7BE45>यात्रा</color> के अंत तक पहुँच गया।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -419,7 +403,6 @@
       "UnitTalk_THA": "ข้างหน้าของเธอจะต้องมีอุปสรรคและความยากลำบากอีกมากมายรออยู่แน่",
       "UnitTalk_IND": "Di hadapannya, akan ada lebih banyak kesulitan dan rintangan yang menunggu.",
       "UnitTalk_VIE": "Trước mặt cô ấy sẽ còn nhiều khó khăn và thử thách hơn nữa.",
-      "UnitTalk_HIN": "उसके आगे और भी कई कठिनाइयाँ और मुश्किलें होंगी।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -441,7 +424,6 @@
       "UnitTalk_THA": "แต่ฉันเชื่อนะ",
       "UnitTalk_IND": "Tapi aku percaya.",
       "UnitTalk_VIE": "Nhưng tôi tin.",
-      "UnitTalk_HIN": "लेकिन मुझे विश्वास है।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -463,7 +445,6 @@
       "UnitTalk_THA": "ว่าเธอจะต้องก้าวข้ามฉันไปได้แน่…",
       "UnitTalk_IND": "Dia pasti akan melampauiku…",
       "UnitTalk_VIE": "Cô ấy chắc chắn sẽ vượt qua tôi…",
-      "UnitTalk_HIN": "वह निश्चित रूप से मुझसे आगे निकल जाएगी…",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -485,7 +466,6 @@
       "UnitTalk_THA": "และกลายเป็น<color=#F7BE45>ผู้กอบกู้</color>ที่ยอดเยี่ยมที่สุด",
       "UnitTalk_IND": "Dan menjadi <color=#F7BE45>Penyelamat</color> terhebat.",
       "UnitTalk_VIE": "Để trở thành <color=#F7BE45>Cứu Thế Chủ</color> vĩ đại nhất.",
-      "UnitTalk_HIN": "और सबसे महान <color=#F7BE45>उद्धारकर्ता</color> बनेगी।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -528,7 +508,6 @@
       "UnitTalk_THA": "ท่าทางอันเจิดจรัสของเธอ… ทำให้ฉันหลับตาลงชั่วขณะ",
       "UnitTalk_IND": "Melihat sosoknya yang memukau… aku memejamkan mata sejenak.",
       "UnitTalk_VIE": "Trước vẻ rạng rỡ đó… tôi khẽ nhắm mắt lại.",
-      "UnitTalk_HIN": "उसकी चमक इतनी तेज़ थी… मैंने अपनी आँखें बंद कर लीं।",
       "TalkTime": 0.03
     },
     {
@@ -588,11 +567,10 @@
       "UnitTalk_FRA": "…Félicitations, Sauveur.",
       "UnitTalk_DEU": "…Herzlichen Glückwunsch, Retterin.",
       "UnitTalk_ESP": "…Felicidades, Señor Salvador.",
-      "UnitTalk_PRT": "…Parabéns, Salvador.",
+      "UnitTalk_PRT": "…Parabéns, Star Savior.",
       "UnitTalk_THA": "…ขอแสดงความยินดีด้วยค่ะ ท่านผู้กอบกู้",
       "UnitTalk_IND": "…Selamat, Penyelamat.",
       "UnitTalk_VIE": "…Chúc mừng, Cứu Thế Chủ.",
-      "UnitTalk_HIN": "…बधाई हो, <color=#F7BE45>उद्धारकर्ता</color>।",
       "TalkTime": 0.03
     },
     {
@@ -614,7 +592,6 @@
       "UnitTalk_THA": "ด้วยเหตุนี้ ท่านผู้กอบกู้ก็ได้ผ่านการทดสอบสุดท้ายของ<color=#F7BE45>การเดินทาง</color>แล้วค่ะ",
       "UnitTalk_IND": "Dengan ini, Anda telah melewati ujian akhir <color=#F7BE45>Perjalanan</color>.",
       "UnitTalk_VIE": "Với điều này, Cứu Thế Chủ đã vượt qua bài kiểm tra cuối cùng của <color=#F7BE45>Hành Trình</color>.",
-      "UnitTalk_HIN": "इसके साथ, मुक्तिदाता जी ने <color=#F7BE45>यात्रा</color> की अंतिम परीक्षा पास कर ली है।",
       "TalkTime": 0.03
     },
     {
@@ -637,8 +614,8 @@
       "UnitTalk_THA": "ถ้าอย่างนั้น เรากลับกันเลยไหมคะ?",
       "UnitTalk_IND": "Kalau begitu, mari kita kembali sekarang?",
       "UnitTalk_VIE": "Vậy bây giờ chúng ta quay về nhé?",
-      "UnitTalk_HIN": "तो क्या अब हम वापस चलें?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "HAPPY"
     },
     {
       "Uid": 26,
@@ -659,7 +636,6 @@
       "UnitTalk_THA": "เพราะมีงานเลี้ยงใหญ่เพื่อฉลอง<color=#F7BE45>[การเดินทางเสร็จสิ้น]</color>ของท่านผู้กอบกู้เตรียมเอาไว้แล้วค่ะ",
       "UnitTalk_IND": "Ada pesta besar yang disiapkan untuk merayakan <color=#F7BE45>[penyelesaian Perjalanan]</color> Anda.",
       "UnitTalk_VIE": "Có một bữa tiệc lớn đang chờ để chúc mừng <color=#F7BE45>[Hoàn thành Hành Trình]</color> của Cứu Thế Chủ đấy.",
-      "UnitTalk_HIN": "आपके <color=#F7BE45>[यात्रा पूरी करने]</color> के सम्मान में एक बड़ी पार्टी तैयार है।",
       "TalkTime": 0.03
     },
     {
@@ -685,7 +661,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -709,8 +684,8 @@
       "UnitTalk_THA": "ท่านผู้กอบกู้…?",
       "UnitTalk_IND": "Penyelamat…?",
       "UnitTalk_VIE": "Cứu Thế Chủ…?",
-      "UnitTalk_HIN": "<color=#F7BE45>उद्धारकर्ता</color>…?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "DOUBT"
     },
     {
       "Uid": 29,
@@ -734,7 +709,6 @@
       "UnitTalk_THA": "รับคำขอแล้ว… แต่มีข้อสงสัยอยู่",
       "UnitTalk_IND": "Permintaan diterima… Tapi ada hal-hal yang perlu dijawab.",
       "UnitTalk_VIE": "Yêu cầu đã được tiếp nhận… nhưng có vấn đề cần làm rõ.",
-      "UnitTalk_HIN": "अनुरोध प्राप्त… लेकिन कुछ ऐसे मामले हैं जिनके उत्तर चाहिए।",
       "TalkTime": 0.03
     },
     {
@@ -758,7 +732,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -781,7 +754,6 @@
       "UnitTalk_THA": "ข้อมูลสำคัญ… ที่มีค่ามากหายไป",
       "UnitTalk_IND": "Informasi yang sangat penting… dan berharga hilang.",
       "UnitTalk_VIE": "Một thông tin rất quan trọng… quý giá đã bị thiếu.",
-      "UnitTalk_HIN": "एक महत्वपूर्ण… अमूल्य जानकारी गायब है।",
       "TalkTime": 0.03
     },
     {
@@ -801,7 +773,6 @@
       "UnitTalk_THA": "ยืนยันการสูญหายของไทม์ไลน์อย่างชัดเจน",
       "UnitTalk_IND": "Distorsi linimasa yang jelas terkonfirmasi.",
       "UnitTalk_VIE": "Xác nhận mất dòng thời gian rõ ràng.",
-      "UnitTalk_HIN": "एक स्पष्ट समयरेखा विरूपण की पुष्टि हुई।",
       "TalkTime": 0.03
     },
     {
@@ -821,7 +792,6 @@
       "UnitTalk_THA": "นอกจากเจ้าหน้าที่ประสานงานและตัวฉันแล้ว… มีใครบางคนอยู่ด้วย",
       "UnitTalk_IND": "Ada orang lain… selain Anda dan saya.",
       "UnitTalk_VIE": "Ngoài người liên lạc và bản thân tôi… còn có ai đó ở đây.",
-      "UnitTalk_HIN": "आपके और मेरे अलावा… कोई और भी था।",
       "TalkTime": 0.03
     },
     {
@@ -844,7 +814,6 @@
       "UnitTalk_THA": "…แปลกจังเลยนะคะ",
       "UnitTalk_IND": "…Aneh.",
       "UnitTalk_VIE": "…Lạ thật.",
-      "UnitTalk_HIN": "…अजीब है।",
       "TalkTime": 0.03
     },
     {
@@ -866,7 +835,6 @@
       "UnitTalk_THA": "ที่นี่ไม่มีใครนอกจากพวกเรามาตั้งแต่แรกแล้วนี่คะ",
       "UnitTalk_IND": "Padahal sejak awal tidak ada siapa pun di sini selain kita.",
       "UnitTalk_VIE": "Ở đây ngay từ đầu chỉ có chúng ta thôi mà.",
-      "UnitTalk_HIN": "शुरू से ही हमारे अलावा यहां कोई और नहीं था।",
       "TalkTime": 0.03
     },
     {
@@ -891,8 +859,8 @@
       "UnitTalk_THA": "…ปฏิเสธ",
       "UnitTalk_IND": "…Negatif.",
       "UnitTalk_VIE": "…Phủ nhận.",
-      "UnitTalk_HIN": "…नकारात्मक।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_2"
     },
     {
       "Uid": 36,
@@ -913,7 +881,6 @@
       "UnitTalk_THA": "เมื่อคืนนี้ ฉันเห็นคนในรูปนั้นจนกระทั่งพระอาทิตย์ขึ้นเลยนะ",
       "UnitTalk_IND": "Jelas tadi malam, sampai matahari terbit, ada orang di dalam foto yang kulihat.",
       "UnitTalk_VIE": "Rõ ràng là tối qua, có một người trong bức ảnh mà tôi đã xem cho đến khi mặt trời mọc.",
-      "UnitTalk_HIN": "मुझे याद है। पिछली रात, जब तक सूरज नहीं निकला, मैंने तस्वीर में उस व्यक्ति को देखा था।",
       "TalkTime": 0.03
     },
     {
@@ -934,7 +901,6 @@
       "UnitTalk_THA": "คนที่ทำให้ฉันเป็นมนุษย์ที่แท้จริง",
       "UnitTalk_IND": "Orang yang akan menjadikanku manusia sejati.",
       "UnitTalk_VIE": "Người sẽ biến tôi thành một con người thật sự.",
-      "UnitTalk_HIN": "वह व्यक्ति जो मुझे एक सच्चा इंसान बनाएगा।",
       "TalkTime": 0.03
     },
     {
@@ -954,7 +920,6 @@
       "UnitTalk_THA": "คนที่สัญญาว่าจะอยู่เคียงข้างฉัน…!",
       "UnitTalk_IND": "Orang yang berjanji akan bersamaku…!",
       "UnitTalk_VIE": "Người đã hứa sẽ ở bên tôi…!",
-      "UnitTalk_HIN": "वह व्यक्ति जिसने मेरे साथ रहने का वादा किया था…!",
       "TalkTime": 0.03
     },
     {
@@ -974,11 +939,10 @@
       "UnitTalk_FRA": "Sauveur, je ne suis pas sûre de comprendre de quoi tu parles.",
       "UnitTalk_DEU": "Retter, ich bin mir nicht sicher, wovon Ihr sprecht.",
       "UnitTalk_ESP": "Salvador, no entiendo qué está diciendo.",
-      "UnitTalk_PRT": "Salvador, não entendi o que você está dizendo.",
+      "UnitTalk_PRT": "Star Savior, não entendi o que você está dizendo.",
       "UnitTalk_THA": "ผู้กอบกู้คะ ฉันไม่เข้าใจว่าคุณกำลังพูดถึงอะไร",
       "UnitTalk_IND": "Penyelamat, aku tidak yakin apa yang sedang Anda bicarakan.",
       "UnitTalk_VIE": "Cứu Thế Chủ, tôi không hiểu ngài đang nói gì cả.",
-      "UnitTalk_HIN": "<color=#F7BE45>उद्धारकर्ता</color>, मुझे समझ नहीं आ रहा कि आप क्या कह रहे हैं।",
       "TalkTime": 0.03
     },
     {
@@ -1001,7 +965,6 @@
       "UnitTalk_THA": "ขอโทษนะ เจ้าหน้าที่ติดต่อ ไว้เจอกันใหม่",
       "UnitTalk_IND": "Maaf, Petugas Penghubung. Sampai jumpa nanti.",
       "UnitTalk_VIE": "Xin lỗi, Liên lạc viên. Gặp lại sau nhé.",
-      "UnitTalk_HIN": "माफ़ करना, संपर्क अधिकारी। बाद में मिलते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -1016,14 +979,13 @@
       "UnitTalk_JPN": "次を約束する言葉で、相手の心配を解消。配慮、完璧。",
       "UnitTalk_CHN": "用约定再会的话语消除对方的担忧。关怀，完美无缺。",
       "UnitTalk_TWN": "用約定再會的話語消除對方的擔憂。關懷，完美無缺。",
-      "UnitTalk_FRA": "Une déclaration qui met fin aux inquiétudes. Présence d'esprit, parfaite.",
+      "UnitTalk_FRA": "Une déclaration qui met fin aux inquiétudes. Prévenance, parfaite.",
       "UnitTalk_DEU": "Eine abschließende Aussage, die die Sorge des Gegenübers beendet. Rücksicht, perfekt.",
       "UnitTalk_ESP": "Termina la preocupación del otro. Consideración, perfección.",
       "UnitTalk_PRT": "Uma declaração para o futuro que acaba com a preocupação do outro. Consideração, perfeição.",
       "UnitTalk_THA": "คำพูดที่ให้ความหวังเพื่อยุติความกังวลของอีกฝ่าย การเอาใจใส่ สมบูรณ์แบบ",
       "UnitTalk_IND": "Pernyataan untuk mengakhiri kekhawatiran lawan. Kepedulian, sempurna.",
       "UnitTalk_VIE": "Lời hứa cho lần sau để chấm dứt lo lắng của đối phương. Chu đáo, hoàn hảo.",
-      "UnitTalk_HIN": "अगले के लिए एक वादा करके दूसरे की चिंता समाप्त करना। विचारशील, उत्तम।",
       "TalkTime": 0.03
     },
     {
@@ -1080,7 +1042,6 @@
       "UnitTalk_THA": "ตั้งเป้าหมายเสร็จสิ้น เริ่มการค้นหา",
       "UnitTalk_IND": "Target ditetapkan. Pencarian, dimulai.",
       "UnitTalk_VIE": "Thiết lập mục tiêu hoàn tất. Bắt đầu tìm kiếm.",
-      "UnitTalk_HIN": "लक्ष्य निर्धारित। खोज शुरू।",
       "TalkTime": 0.03
     },
     {
@@ -1103,7 +1064,6 @@
       "UnitTalk_THA": "…ฉันจะไม่ทิ้งคุณไว้คนเดียว",
       "UnitTalk_IND": "…Aku tidak akan meninggalkanmu sendirian.",
       "UnitTalk_VIE": "…Sẽ không để cô đơn.",
-      "UnitTalk_HIN": "…मैं तुम्हें अकेला नहीं छोडूंगा।",
       "TalkTime": 0.03
     },
     {
@@ -1125,7 +1085,6 @@
       "UnitTalk_THA": "รอก่อนนะคะ กัปตัน ฉันจะไปหาเดี๋ยวนี้แหละ",
       "UnitTalk_IND": "Tunggu, Komandan. Aku akan segera menemukanmu.",
       "UnitTalk_VIE": "Đợi tôi nhé, Đội trưởng. Tôi sẽ tìm thấy anh ngay thôi.",
-      "UnitTalk_HIN": "इंतज़ार करो, कप्तान। मैं जल्द ही तुम्हें ढूँढ लूँगी।",
       "TalkTime": 0.03
     },
     {
@@ -1142,14 +1101,13 @@
       "UnitTalk_JPN": "私にとって大切な人は…",
       "UnitTalk_CHN": "对我而言，我珍惜的人…",
       "UnitTalk_TWN": "對我而言，我珍惜的人…",
-      "UnitTalk_FRA": "Parce que la personne qui m'est chère…",
+      "UnitTalk_FRA": "La personne qui m'est chère…",
       "UnitTalk_DEU": "Denn die Person, die mir wichtig ist...",
-      "UnitTalk_ESP": "Porque la persona que me importa...",
-      "UnitTalk_PRT": "Porque a pessoa que é importante para mim...",
+      "UnitTalk_ESP": "Alguien especial para mí...",
+      "UnitTalk_PRT": "A pessoa preciosa para mim é...",
       "UnitTalk_THA": "เพราะคนที่สำคัญสำหรับฉันคือ…",
       "UnitTalk_IND": "Karena orang yang berharga bagiku...",
       "UnitTalk_VIE": "Người quan trọng với tôi...",
-      "UnitTalk_HIN": "क्योंकि मेरे लिए जो व्यक्ति सबसे महत्वपूर्ण है...",
       "TalkTime": 0.03
     },
     {
@@ -1165,13 +1123,12 @@
       "UnitTalk_CHN": "正是团长你啊。",
       "UnitTalk_TWN": "正是團長你啊。",
       "UnitTalk_FRA": "C'est toi, Capitaine.",
-      "UnitTalk_DEU": "Du bist es.",
+      "UnitTalk_DEU": "Weil es eben der Kommandant ist.",
       "UnitTalk_ESP": "Eres el jefe.",
-      "UnitTalk_PRT": "É você, Capitão.",
+      "UnitTalk_PRT": "Porque é o Capitão.",
       "UnitTalk_THA": "ก็คือกัปตันไงคะ",
       "UnitTalk_IND": "Itu adalah komandan.",
       "UnitTalk_VIE": "Chính là Đội trưởng.",
-      "UnitTalk_HIN": "वह आप ही हैं, कप्तान।",
       "TalkTime": 0.03
     },
     {
@@ -1226,7 +1183,6 @@
       "UnitTalk_THA": "ในขณะนั้น แสงดาวดวงใหม่ก็ส่องประกายขึ้นอีกครั้ง",
       "UnitTalk_IND": "Pada saat ini, cahaya bintang baru lainnya menyala.",
       "UnitTalk_VIE": "Khoảnh khắc này, một ánh sao mới lại được thắp lên.",
-      "UnitTalk_HIN": "इस क्षण एक और नई तारे की रोशनी प्रज्वलित हुई।",
       "TalkTime": 0.03
     },
     {
@@ -1247,7 +1203,6 @@
       "UnitTalk_THA": "เปลวไฟอันเจิดจรัสจะถูกบันทึกไว้ในหอจดหมายเหตุ และส่องสว่างความมืดมิดของจักรวาล",
       "UnitTalk_IND": "Api yang cemerlang itu akan tercatat dalam Arsip dan menerangi kegelapan alam semesta.",
       "UnitTalk_VIE": "Ngọn lửa rực rỡ ấy sẽ được ghi vào Kho Lưu Trữ, soi sáng bóng tối của vũ trụ.",
-      "UnitTalk_HIN": "उसकी शानदार लौ को आर्काइव में अंकित किया गया - ब्रह्मांड के अनंत अंधकार को भेदने वाली एक किरण।",
       "TalkTime": 0.03
     },
     {
@@ -1269,7 +1224,6 @@
       "UnitTalk_THA": "สิ้นสุดการสังเกตการณ์",
       "UnitTalk_IND": "Pengamatan selesai.",
       "UnitTalk_VIE": "Quan sát hoàn tất.",
-      "UnitTalk_HIN": "अवलोकन पूर्ण।",
       "TalkTime": 0.03
     }
   ]

@@ -1,0 +1,41 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_04",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_CANDLE_GROUND.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SURPRISE",
+      "UnitTalk_FRA": "L'entraînement avec Guille a été déplacé au jour, et j'ai rencontré un chat.",
+      "UnitTalk_DEU": "Das Training mit Gille ist tagsüber und ich traf eine Katze.",
+      "UnitTalk_ESP": "El entrenamiento con Gille cambió a mediodía, y me encontré con un gato.",
+      "UnitTalk_PRT": "O treino com o Gille mudou para o dia e encontrei um gato.",
+      "UnitTalk_THA": "การฝึกกับกิลเล่เปลี่ยนเป็นกลางวัน และบังเอิญเจอแมว",
+      "UnitTalk_IND": "Latihan dengan Gille diubah jadi siang hari, dan aku bertemu kucing.",
+      "UnitTalk_VIE": "Thời gian huấn luyện với Gille đã đổi sang ban ngày, tôi đã gặp một con mèo."
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "길레와의 훈련 시간이 낮으로 바뀌었고, 우연히 고양이를 만났다.",
+      "UnitTalk_ENG": "Gille and I switched over to daytime training, and ended up greeting a cat.",
+      "UnitTalk_JPN": "ギーレとのトレーニングが昼に変わり、偶然、猫と出会った。",
+      "UnitTalk_CHN": "和吉莱的训练时间改到了白天，还偶然遇见了一只猫。",
+      "UnitTalk_TWN": "和吉萊的訓練時間改到了白天，還偶然遇見了一隻貓。",
+      "UnitTalk_FRA": "L'entraînement avec Gille est passé en journée, et j'ai croisé un chat par hasard.",
+      "UnitTalk_DEU": "Die Trainingszeit mit Gille wurde auf den Tag verlegt, und ich traf zufällig eine Katze.",
+      "UnitTalk_ESP": "El entrenamiento con Gille pasó al día y me topé con un gato.",
+      "UnitTalk_PRT": "O treino com a Gille mudou para o dia e encontrei um gato por acaso.",
+      "UnitTalk_THA": "เวลาฝึกกับกิลเลเปลี่ยนเป็นตอนกลางวัน และบังเอิญเจอแมว",
+      "UnitTalk_IND": "Waktu latihan dengan Gille diubah ke siang hari, dan kebetulan bertemu kucing.",
+      "UnitTalk_VIE": "Giờ huấn luyện với Gille đổi sang ban ngày, tôi tình cờ gặp một con mèo.",
+      "TalkTime": 0.03
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_REST_BAD",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 4,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "CURRENT_TOWN_REST",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SPECIAL",
+      "EmotionEffect": "DESPAIR"
+    },
+    {
+      "Uid": 3,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "<color=#F7BE45>프로페서M</color>은 쉬지 못했다.",
+      "UnitTalk_ENG": "<color=#F7BE45>Professor M</color> couldn't take any rest.",
+      "UnitTalk_JPN": "<color=#F7BE45>プロフェッサーM</color>は、十分に休めなかった。",
+      "UnitTalk_CHN": "<color=#F7BE45>M教授</color>没能好好休息。",
+      "UnitTalk_TWN": "<color=#F7BE45>M教授</color>沒能好好休息。",
+      "UnitTalk_FRA": "<color=#F7BE45>Professeur M</color> n'a pas pu se reposer.",
+      "UnitTalk_DEU": "<color=#F7BE45>Professor M</color> konnte nicht ruhen.",
+      "UnitTalk_ESP": "<color=#F7BE45>Profesor M</color> no pudo descansar.",
+      "UnitTalk_PRT": "<color=#F7BE45>Prof. M</color> não conseguiu descansar.",
+      "UnitTalk_THA": "<color=#F7BE45>โปรเฟสเซอร์เอ็ม</color> ไม่ได้พักผ่อน",
+      "UnitTalk_IND": "<color=#F7BE45>Profesor M</color> tidak bisa beristirahat.",
+      "UnitTalk_VIE": "<color=#F7BE45>Giáo sư M</color> đã không thể nghỉ ngơi.",
+      "TalkTime": 0.03
+    }
+  ]
+}

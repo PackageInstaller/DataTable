@@ -40,6 +40,14 @@
           "HpFactor" : 2300
         },
         {
+          "HtStrId" : "HT_NKM_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL",
+          "HpFactor" : 350
+        },
+        {
+          "HtStrId" : "HT_NKM_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER",
+          "HpFactor" : 1250
+        },
+        {
           "HtStrId" : "HT_NKM_UNIT_S_OFFICER_POLICE_SPECIAL",
           "HpFactor" : 1800
         },
@@ -90,6 +98,10 @@
         {
           "HtStrId" : "HT_CONTINUOUS_HEAL_ATK",
           "AtkFactor" : 8000
+        },
+        {
+          "HtStrId" : "HT_TEA_TIME",
+          "TargetMaxHpFactor" : 500
         },
         {
           "HtStrId" : "HT_ORBITAL_ARRAY_OMEGA",

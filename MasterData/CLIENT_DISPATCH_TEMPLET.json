@@ -398,6 +398,72 @@
               "BonusRewardItemCount" : 5000
             }
           ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DispatchId" : 115,
+          "DispatchName" : "SI_DISPATCH_115",
+          "ReqDispatchLevel" : 13,
+          "DispatchTime" : 1200,
+          "DispatchDesc" : "SI_DISPATCH_DESC_115",
+          "RecommendUnitRoleType" : ["NURT_RANGER", "NURT_DEFENDER"],
+          "RewardItem" : 
+          [
+            {
+              "RewardItemId" : 201,
+              "RewardItemCount" : 4000
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 1
+            }
+          ],
+          "BonusRewardItem" : 
+          [
+            {
+              "BonusRewardItemId" : 201,
+              "BonusRewardItemCount" : 1000
+            },
+
+            {
+              "BonusRewardItemId" : 101,
+              "BonusRewardItemCount" : 5000
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DispatchId" : 116,
+          "DispatchName" : "SI_DISPATCH_116",
+          "ReqDispatchLevel" : 14,
+          "DispatchTime" : 1200,
+          "DispatchDesc" : "SI_DISPATCH_DESC_116",
+          "RecommendUnitRoleType" : ["NURT_STRIKER", "NURT_CASTER"],
+          "RewardItem" : 
+          [
+            {
+              "RewardItemId" : 120,
+              "RewardItemCount" : 10
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 1
+            }
+          ],
+          "BonusRewardItem" : 
+          [
+            {
+              "BonusRewardItemId" : 120,
+              "BonusRewardItemCount" : 10
+            },
+
+            {
+              "BonusRewardItemId" : 101,
+              "BonusRewardItemCount" : 5000
+            }
+          ]
         }
     ]
 }

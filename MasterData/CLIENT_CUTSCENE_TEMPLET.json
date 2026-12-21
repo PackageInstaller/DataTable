@@ -194,6 +194,16 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY"
         },
         {
+          "CutsceneId" : 999990090,
+          "CutsceneFile" : "TUTORIAL_FIERCE_REQUEST",
+          "CutsceneType" : "NCT_MAIN",
+          "CutsceneFilter" : "튜토리얼",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_999990090",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY"
+        },
+        {
           "CutsceneId" : 31,
           "CutsceneFile" : "ONLY_TITLE_STRING_01",
           "CutsceneType" : "NCT_MAIN",
@@ -1222,6 +1232,136 @@
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_107101",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_107102"
+        },
+        {
+          "CutsceneId" : 108011,
+          "CutsceneFile" : "MAIN_EP8_01S",
+          "CutsceneType" : "NCT_MAIN",
+          "CutsceneFilter" : "EP.8 여정의 끝에서",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_108011",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_108011"
+        },
+        {
+          "CutsceneId" : 108021,
+          "CutsceneFile" : "MAIN_EP8_02S",
+          "CutsceneType" : "NCT_MAIN",
+          "CutsceneFilter" : "EP.8 여정의 끝에서",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_108021",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_108021"
+        },
+        {
+          "CutsceneId" : 108022,
+          "CutsceneFile" : "MAIN_EP8_02E",
+          "CutsceneType" : "NCT_MAIN",
+          "CutsceneFilter" : "EP.8 여정의 끝에서",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_108021",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_108022"
+        },
+        {
+          "CutsceneId" : 108031,
+          "CutsceneFile" : "MAIN_EP8_03S",
+          "CutsceneType" : "NCT_MAIN",
+          "CutsceneFilter" : "EP.8 여정의 끝에서",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_108031",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_108031"
+        },
+        {
+          "CutsceneId" : 108041,
+          "CutsceneFile" : "MAIN_EP8_04S",
+          "CutsceneType" : "NCT_MAIN",
+          "CutsceneFilter" : "EP.8 여정의 끝에서",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_108041",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_108041"
+        },
+        {
+          "CutsceneId" : 108042,
+          "CutsceneFile" : "MAIN_EP8_04E",
+          "CutsceneType" : "NCT_MAIN",
+          "CutsceneFilter" : "EP.8 여정의 끝에서",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_108041",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_108042"
+        },
+        {
+          "CutsceneId" : 108051,
+          "CutsceneFile" : "MAIN_EP8_05S",
+          "CutsceneType" : "NCT_MAIN",
+          "CutsceneFilter" : "EP.8 여정의 끝에서",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_108051",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_108051"
+        },
+        {
+          "CutsceneId" : 108061,
+          "CutsceneFile" : "MAIN_EP8_06S",
+          "CutsceneType" : "NCT_MAIN",
+          "CutsceneFilter" : "EP.8 여정의 끝에서",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_09",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_108061"
+        },
+        {
+          "CutsceneId" : 108062,
+          "CutsceneFile" : "MAIN_EP8_06E",
+          "CutsceneType" : "NCT_MAIN",
+          "CutsceneFilter" : "EP.8 여정의 끝에서",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_09",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_108062"
+        },
+        {
+          "CutsceneId" : 108071,
+          "CutsceneFile" : "MAIN_EP8_07S",
+          "CutsceneType" : "NCT_MAIN",
+          "CutsceneFilter" : "EP.8 여정의 끝에서",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_108071",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_108071"
+        },
+        {
+          "CutsceneId" : 108081,
+          "CutsceneFile" : "MAIN_EP8_08S",
+          "CutsceneType" : "NCT_MAIN",
+          "CutsceneFilter" : "EP.8 여정의 끝에서",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_108081",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_108081"
+        },
+        {
+          "CutsceneId" : 108091,
+          "CutsceneFile" : "MAIN_EP8_09S",
+          "CutsceneType" : "NCT_MAIN",
+          "CutsceneFilter" : "EP.8 여정의 끝에서",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_108091",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_108091"
+        },
+        {
+          "CutsceneId" : 108101,
+          "CutsceneFile" : "MAIN_EP8_10S",
+          "CutsceneType" : "NCT_MAIN",
+          "CutsceneFilter" : "EP.8 여정의 끝에서",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_10",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_108101"
         },
         {
           "CutsceneId" : 200011,
@@ -2954,6 +3094,636 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_213121"
         },
         {
+          "CutsceneId" : 214011,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_01_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214011",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214011"
+        },
+        {
+          "CutsceneId" : 214021,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_02_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214021",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214021"
+        },
+        {
+          "CutsceneId" : 214031,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_03_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214031",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214031"
+        },
+        {
+          "CutsceneId" : 214041,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_04_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214041",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214041"
+        },
+        {
+          "CutsceneId" : 214051,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_05_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214051",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214051"
+        },
+        {
+          "CutsceneId" : 214061,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_06_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214061",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214061"
+        },
+        {
+          "CutsceneId" : 214062,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_06_VICTORY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214061",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214062"
+        },
+        {
+          "CutsceneId" : 214071,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_07_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214071",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214071"
+        },
+        {
+          "CutsceneId" : 214081,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_08_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214081",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214081"
+        },
+        {
+          "CutsceneId" : 214091,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_09_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214091",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214091"
+        },
+        {
+          "CutsceneId" : 214092,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_09_VICTORY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214091",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214092"
+        },
+        {
+          "CutsceneId" : 214101,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_10_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214101",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214101"
+        },
+        {
+          "CutsceneId" : 214111,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_11_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214111",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214111"
+        },
+        {
+          "CutsceneId" : 214112,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_11_VICTORY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214111",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214112"
+        },
+        {
+          "CutsceneId" : 214121,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_12_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214121",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214121"
+        },
+        {
+          "CutsceneId" : 214131,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_13_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214131",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214131"
+        },
+        {
+          "CutsceneId" : 214141,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_14_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214141",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214141"
+        },
+        {
+          "CutsceneId" : 214142,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_14_VICTORY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214141",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214142"
+        },
+        {
+          "CutsceneId" : 214151,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_15_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214151",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214151"
+        },
+        {
+          "CutsceneId" : 214161,
+          "CutsceneFile" : "SS_EVENT_DETECTIVE_16_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "회색빛 연구",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_214161",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_214161"
+        },
+        {
+          "CutsceneId" : 215011,
+          "CutsceneFile" : "SS_EVENT_WESTERN_01_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215011",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215011"
+        },
+        {
+          "CutsceneId" : 215021,
+          "CutsceneFile" : "SS_EVENT_WESTERN_02_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215021",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215021"
+        },
+        {
+          "CutsceneId" : 215031,
+          "CutsceneFile" : "SS_EVENT_WESTERN_03_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215031",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215031"
+        },
+        {
+          "CutsceneId" : 215041,
+          "CutsceneFile" : "SS_EVENT_WESTERN_04_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215041",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215041"
+        },
+        {
+          "CutsceneId" : 215051,
+          "CutsceneFile" : "SS_EVENT_WESTERN_05_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215051",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215051"
+        },
+        {
+          "CutsceneId" : 215061,
+          "CutsceneFile" : "SS_EVENT_WESTERN_06_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215061",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215061"
+        },
+        {
+          "CutsceneId" : 215062,
+          "CutsceneFile" : "SS_EVENT_WESTERN_06_VICTORY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215061",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215062"
+        },
+        {
+          "CutsceneId" : 215071,
+          "CutsceneFile" : "SS_EVENT_WESTERN_07_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215071",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215071"
+        },
+        {
+          "CutsceneId" : 215072,
+          "CutsceneFile" : "SS_EVENT_WESTERN_07_VICTORY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215071",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215072"
+        },
+        {
+          "CutsceneId" : 215081,
+          "CutsceneFile" : "SS_EVENT_WESTERN_08_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215081",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215081"
+        },
+        {
+          "CutsceneId" : 215091,
+          "CutsceneFile" : "SS_EVENT_WESTERN_09_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215091",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215091"
+        },
+        {
+          "CutsceneId" : 215101,
+          "CutsceneFile" : "SS_EVENT_WESTERN_10_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215101",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215101"
+        },
+        {
+          "CutsceneId" : 215111,
+          "CutsceneFile" : "SS_EVENT_WESTERN_11_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215111",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215111"
+        },
+        {
+          "CutsceneId" : 215112,
+          "CutsceneFile" : "SS_EVENT_WESTERN_11_VICTORY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215111",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215112"
+        },
+        {
+          "CutsceneId" : 215121,
+          "CutsceneFile" : "SS_EVENT_WESTERN_12_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "전사의 마음은! 봉사의 마음!",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_215121",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_215121"
+        },
+        {
+          "CutsceneId" : 216011,
+          "CutsceneFile" : "SS_EVENT_EXILE_01_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "추방자의 귀환 궤적",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_216011",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_216011"
+        },
+        {
+          "CutsceneId" : 216021,
+          "CutsceneFile" : "SS_EVENT_EXILE_02_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "추방자의 귀환 궤적",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_216021",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_216021"
+        },
+        {
+          "CutsceneId" : 216031,
+          "CutsceneFile" : "SS_EVENT_EXILE_03_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "추방자의 귀환 궤적",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_216031",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_216031"
+        },
+        {
+          "CutsceneId" : 216041,
+          "CutsceneFile" : "SS_EVENT_EXILE_04_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "추방자의 귀환 궤적",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_216041",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_216041"
+        },
+        {
+          "CutsceneId" : 216042,
+          "CutsceneFile" : "SS_EVENT_EXILE_04_VICTORY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "추방자의 귀환 궤적",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_216041",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_216042"
+        },
+        {
+          "CutsceneId" : 217011,
+          "CutsceneFile" : "SS_EVENT_ROYAL_01_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217011",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217011"
+        },
+        {
+          "CutsceneId" : 217021,
+          "CutsceneFile" : "SS_EVENT_ROYAL_02_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217021",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217021"
+        },
+        {
+          "CutsceneId" : 217031,
+          "CutsceneFile" : "SS_EVENT_ROYAL_03_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217031",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217031"
+        },
+        {
+          "CutsceneId" : 217041,
+          "CutsceneFile" : "SS_EVENT_ROYAL_04_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217041",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217041"
+        },
+        {
+          "CutsceneId" : 217051,
+          "CutsceneFile" : "SS_EVENT_ROYAL_05_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217051",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217051"
+        },
+        {
+          "CutsceneId" : 217061,
+          "CutsceneFile" : "SS_EVENT_ROYAL_06_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217061",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217061"
+        },
+        {
+          "CutsceneId" : 217071,
+          "CutsceneFile" : "SS_EVENT_ROYAL_07_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217071",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217071"
+        },
+        {
+          "CutsceneId" : 217081,
+          "CutsceneFile" : "SS_EVENT_ROYAL_08_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217081",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217081"
+        },
+        {
+          "CutsceneId" : 217091,
+          "CutsceneFile" : "SS_EVENT_ROYAL_09_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217091",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217091"
+        },
+        {
+          "CutsceneId" : 217101,
+          "CutsceneFile" : "SS_EVENT_ROYAL_10_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217101",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217101"
+        },
+        {
+          "CutsceneId" : 217111,
+          "CutsceneFile" : "SS_EVENT_ROYAL_11_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217111",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217111"
+        },
+        {
+          "CutsceneId" : 217121,
+          "CutsceneFile" : "SS_EVENT_ROYAL_12_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217121",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217121"
+        },
+        {
+          "CutsceneId" : 217131,
+          "CutsceneFile" : "SS_EVENT_ROYAL_13_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217131",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217131"
+        },
+        {
+          "CutsceneId" : 217141,
+          "CutsceneFile" : "SS_EVENT_ROYAL_14_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217141",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217141"
+        },
+        {
+          "CutsceneId" : 217142,
+          "CutsceneFile" : "SS_EVENT_ROYAL_14_VICTORY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217141",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217142"
+        },
+        {
+          "CutsceneId" : 217151,
+          "CutsceneFile" : "SS_EVENT_ROYAL_15_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217151",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217151"
+        },
+        {
+          "CutsceneId" : 217161,
+          "CutsceneFile" : "SS_EVENT_ROYAL_16_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217161",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217161"
+        },
+        {
+          "CutsceneId" : 217162,
+          "CutsceneFile" : "SS_EVENT_ROYAL_16_VICTORY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217161",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217162"
+        },
+        {
+          "CutsceneId" : 217171,
+          "CutsceneFile" : "SS_EVENT_ROYAL_17_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217171",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217171"
+        },
+        {
+          "CutsceneId" : 217181,
+          "CutsceneFile" : "SS_EVENT_ROYAL_18_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217181",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217181"
+        },
+        {
+          "CutsceneId" : 217191,
+          "CutsceneFile" : "SS_EVENT_ROYAL_19_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217191",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217191"
+        },
+        {
+          "CutsceneId" : 217192,
+          "CutsceneFile" : "SS_EVENT_ROYAL_19_VICTORY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217191",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217192"
+        },
+        {
+          "CutsceneId" : 217201,
+          "CutsceneFile" : "SS_EVENT_ROYAL_20_STANDBY",
+          "CutsceneType" : "NCT_EVENT",
+          "CutsceneFilter" : "명년을 기다리는 회고록",
+          "SideTitleIcon" : "CURRENT_SCENARIO",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_217201",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_217201"
+        },
+        {
           "CutsceneId" : 510000,
           "CutsceneFile" : "REQUEST_DEFEAT_0000",
           "CutsceneType" : "NCT_REQUEST",
@@ -3108,6 +3878,17 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
         },
         {
+          "CutsceneId" : 511020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_REQUEST_DEFEAT",
+          "CutsceneType" : "NCT_REQUEST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REQUEST_FAILED",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
+        },
+        {
           "CutsceneId" : 511021,
           "CutsceneFile" : "JOURNEY_NKM_UNIT_S_MAGICIAN_DRUID_REQUEST_DEFEAT",
           "CutsceneType" : "NCT_REQUEST",
@@ -3229,6 +4010,17 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
         },
         {
+          "CutsceneId" : 511040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_REQUEST_DEFEAT",
+          "CutsceneType" : "NCT_REQUEST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REQUEST_FAILED",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
+        },
+        {
           "CutsceneId" : 511041,
           "CutsceneFile" : "JOURNEY_NKM_UNIT_S_WILD_HOG_REQUEST_DEFEAT",
           "CutsceneType" : "NCT_REQUEST",
@@ -3290,6 +4082,17 @@
           "CutsceneTransitionType" : "CTT_UNIT",
           "CutsceneFilter" : "키라",
           "SideTitleIcon" : "UF_NKM_UNIT_S_MUTANT_MASK.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REQUEST_FAILED",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
+        },
+        {
+          "CutsceneId" : 511061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_REQUEST_DEFEAT",
+          "CutsceneType" : "NCT_REQUEST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_REQUEST_FAILED",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
@@ -3449,6 +4252,17 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
         },
         {
+          "CutsceneId" : 511039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_REQUEST_DEFEAT",
+          "CutsceneType" : "NCT_REQUEST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REQUEST_FAILED",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
+        },
+        {
           "CutsceneId" : 520000,
           "CutsceneFile" : "REQUEST_VICTORY_0000",
           "CutsceneType" : "NCT_REQUEST",
@@ -3603,6 +4417,17 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
         },
         {
+          "CutsceneId" : 521020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_REQUEST_VICTORY",
+          "CutsceneType" : "NCT_REQUEST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REQUEST_SUCCESS",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
+        },
+        {
           "CutsceneId" : 521021,
           "CutsceneFile" : "JOURNEY_NKM_UNIT_S_MAGICIAN_DRUID_REQUEST_VICTORY",
           "CutsceneType" : "NCT_REQUEST",
@@ -3724,6 +4549,17 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
         },
         {
+          "CutsceneId" : 521040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_REQUEST_VICTORY",
+          "CutsceneType" : "NCT_REQUEST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REQUEST_SUCCESS",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
+        },
+        {
           "CutsceneId" : 521041,
           "CutsceneFile" : "JOURNEY_NKM_UNIT_S_WILD_HOG_REQUEST_VICTORY",
           "CutsceneType" : "NCT_REQUEST",
@@ -3785,6 +4621,17 @@
           "CutsceneTransitionType" : "CTT_UNIT",
           "CutsceneFilter" : "키라",
           "SideTitleIcon" : "UF_NKM_UNIT_S_MUTANT_MASK.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REQUEST_SUCCESS",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
+        },
+        {
+          "CutsceneId" : 521061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_REQUEST_VICTORY",
+          "CutsceneType" : "NCT_REQUEST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_REQUEST_SUCCESS",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
@@ -3939,6 +4786,17 @@
           "CutsceneTransitionType" : "CTT_UNIT",
           "CutsceneFilter" : "아모라",
           "SideTitleIcon" : "UF_NKM_UNIT_S_STRANISEARL_ROSEBLADE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REQUEST_SUCCESS",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
+        },
+        {
+          "CutsceneId" : 521039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_REQUEST_VICTORY",
+          "CutsceneType" : "NCT_REQUEST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_REQUEST_SUCCESS",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REQUEST"
@@ -4109,6 +4967,17 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_TRAINING"
         },
         {
+          "CutsceneId" : 811020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_TRAINING_BAD",
+          "CutsceneType" : "NCT_TRAINING",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_TRAINING_FAILED",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_TRAINING"
+        },
+        {
           "CutsceneId" : 811021,
           "CutsceneFile" : "JOURNEY_NKM_UNIT_S_MAGICIAN_DRUID_TRAINING_BAD",
           "CutsceneType" : "NCT_TRAINING",
@@ -4230,6 +5099,17 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_TRAINING"
         },
         {
+          "CutsceneId" : 811040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_TRAINING_BAD",
+          "CutsceneType" : "NCT_TRAINING",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_TRAINING_FAILED",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_TRAINING"
+        },
+        {
           "CutsceneId" : 811041,
           "CutsceneFile" : "JOURNEY_NKM_UNIT_S_WILD_HOG_TRAINING_BAD",
           "CutsceneType" : "NCT_TRAINING",
@@ -4291,6 +5171,17 @@
           "CutsceneTransitionType" : "CTT_UNIT",
           "CutsceneFilter" : "키라",
           "SideTitleIcon" : "UF_NKM_UNIT_S_MUTANT_MASK.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_TRAINING_FAILED",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_TRAINING"
+        },
+        {
+          "CutsceneId" : 811061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_TRAINING_BAD",
+          "CutsceneType" : "NCT_TRAINING",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_TRAINING_FAILED",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_TRAINING"
@@ -4445,6 +5336,17 @@
           "CutsceneTransitionType" : "CTT_UNIT",
           "CutsceneFilter" : "아모라",
           "SideTitleIcon" : "UF_NKM_UNIT_S_STRANISEARL_ROSEBLADE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_TRAINING_FAILED",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_TRAINING"
+        },
+        {
+          "CutsceneId" : 811039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_TRAINING_BAD",
+          "CutsceneType" : "NCT_TRAINING",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_TRAINING_FAILED",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_TRAINING"
@@ -4945,6 +5847,39 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
         },
         {
+          "CutsceneId" : 911020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_REST_BAD",
+          "CutsceneType" : "NCT_REST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REST_FAILED",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
+        },
+        {
+          "CutsceneId" : 921020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_REST_NORMAL",
+          "CutsceneType" : "NCT_REST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REST_SUCCESS",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
+        },
+        {
+          "CutsceneId" : 931020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_REST_GOOD",
+          "CutsceneType" : "NCT_REST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REST_G_SUCCESS",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
+        },
+        {
           "CutsceneId" : 911021,
           "CutsceneFile" : "JOURNEY_NKM_UNIT_S_MAGICIAN_DRUID_REST_BAD",
           "CutsceneType" : "NCT_REST",
@@ -5308,6 +6243,39 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
         },
         {
+          "CutsceneId" : 911040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_REST_BAD",
+          "CutsceneType" : "NCT_REST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REST_FAILED",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
+        },
+        {
+          "CutsceneId" : 921040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_REST_NORMAL",
+          "CutsceneType" : "NCT_REST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REST_SUCCESS",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
+        },
+        {
+          "CutsceneId" : 931040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_REST_GOOD",
+          "CutsceneType" : "NCT_REST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REST_G_SUCCESS",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
+        },
+        {
           "CutsceneId" : 911041,
           "CutsceneFile" : "JOURNEY_NKM_UNIT_S_WILD_HOG_REST_BAD",
           "CutsceneType" : "NCT_REST",
@@ -5501,6 +6469,39 @@
           "CutsceneTransitionType" : "CTT_UNIT",
           "CutsceneFilter" : "키라",
           "SideTitleIcon" : "UF_NKM_UNIT_S_MUTANT_MASK.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REST_G_SUCCESS",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
+        },
+        {
+          "CutsceneId" : 911061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_REST_BAD",
+          "CutsceneType" : "NCT_REST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REST_FAILED",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
+        },
+        {
+          "CutsceneId" : 921061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_REST_NORMAL",
+          "CutsceneType" : "NCT_REST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REST_SUCCESS",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
+        },
+        {
+          "CutsceneId" : 931061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_REST_GOOD",
+          "CutsceneType" : "NCT_REST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_REST_G_SUCCESS",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
@@ -5963,6 +6964,39 @@
           "CutsceneTransitionType" : "CTT_UNIT",
           "CutsceneFilter" : "아모라",
           "SideTitleIcon" : "UF_NKM_UNIT_S_STRANISEARL_ROSEBLADE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REST_G_SUCCESS",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
+        },
+        {
+          "CutsceneId" : 911039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_REST_BAD",
+          "CutsceneType" : "NCT_REST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REST_FAILED",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
+        },
+        {
+          "CutsceneId" : 921039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_REST_NORMAL",
+          "CutsceneType" : "NCT_REST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_REST_SUCCESS",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
+        },
+        {
+          "CutsceneId" : 931039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_REST_GOOD",
+          "CutsceneType" : "NCT_REST",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_REST_G_SUCCESS",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_REST"
@@ -7420,6 +8454,116 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
         },
         {
+          "CutsceneId" : 1011020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_01",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_01",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1021020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_02",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1021020",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1031020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_03",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1031020",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1041020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_04",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1041020",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1051020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_05",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1051020",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1061020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_06",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1061020",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1071020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_07",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1071020",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1081020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_08",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1081020",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1091020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_09",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_09",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1101020,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_10",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_10",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
           "CutsceneId" : 1011021,
           "CutsceneFile" : "JOURNEY_NKM_UNIT_S_MAGICIAN_DRUID_01",
           "CutsceneType" : "NCT_UNIT",
@@ -8641,6 +9785,226 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
         },
         {
+          "CutsceneId" : 1011039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_01",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_01",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1021039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_02",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1021039",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1031039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_03",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1031039",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1041039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_04",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1041039",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1051039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_05",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1051039",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1061039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_06",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1061039",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1071039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_07",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1071039",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1081039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_08",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1081039",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1091039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_09",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_09",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1101039,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_10",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_10",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1011040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_01",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_01",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1021040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_02",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1021040",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1031040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_03",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1031040",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1041040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_04",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1041040",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1051040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_05",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1051040",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1061040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_06",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1061040",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1071040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_07",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1071040",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1081040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_08",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1081040",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1091040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_09",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_09",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1101040,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_10",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_10",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
           "CutsceneId" : 1011041,
           "CutsceneFile" : "JOURNEY_NKM_UNIT_S_WILD_HOG_01",
           "CutsceneType" : "NCT_UNIT",
@@ -9296,6 +10660,116 @@
           "CutsceneTransitionType" : "CTT_UNIT",
           "CutsceneFilter" : "키라",
           "SideTitleIcon" : "UF_NKM_UNIT_S_MUTANT_MASK.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_10",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1011061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_01",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_01",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1021061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_02",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1021061",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1031061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_03",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1031061",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1041061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_04",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1041061",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1051061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_05",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1051061",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1061061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_06",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1061061",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1071061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_07",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1071061",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1081061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_08",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1081061",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1091061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_09",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_UNIT_09",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1101061,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_10",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_UNIT_10",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
@@ -10266,6 +11740,50 @@
           "SideTitleIcon" : "UF_NKM_UNIT_S_BUNNY_PRAY.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_1011057",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1011059,
+          "CutsceneFile" : "JOURNEY_NKM_UNIT_S_HALLOWEEN_BEAMSWORD_01",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "메이드 세레스",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_HALLOWEEN_BEAMSWORD.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1011059",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1011060,
+          "CutsceneFile" : "JOURNEY_NKM_UNT_S_HALLOWEEN_ROD_01",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "메이드 리디아",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_HALLOWEEN_ROD.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1011060",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1011064,
+          "CutsceneFile" : "JOURNEY_NKM_UNT_S_DRESS_DRAGON_01",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "드레스 레이시",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DRESS_DRAGON.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1011064",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
+        },
+        {
+          "CutsceneId" : 1011065,
+          "CutsceneFile" : "JOURNEY_NKM_UNT_S_DRESS_LANTERN_01",
+          "CutsceneType" : "NCT_UNIT",
+          "CutsceneTransitionType" : "CTT_UNIT",
+          "CutsceneFilter" : "드레스 카넬리아",
+          "SideTitleIcon" : "UF_NKM_UNIT_S_DRESS_LANTERN.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_1011065",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_UNIT"
         },
         {
@@ -11457,6 +12975,17 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
         },
         {
+          "CutsceneId" : 5101403,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_NIGHTMARE_REAPER_03",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "세이라",
+          "SideTitleIcon" : "ARCANA_NIGHTMARE_REAPER_SR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5101403",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
           "CutsceneId" : 5101501,
           "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_STELLAR_THIEF_01",
           "CutsceneType" : "NCT_ARCANA",
@@ -11539,7 +13068,7 @@
           "CutsceneType" : "NCT_ARCANA",
           "CutsceneTransitionType" : "CTT_ARCANA",
           "CutsceneFilter" : "크리스텔",
-          "SideTitleIcon" : "ARCANA_INCOGNITA_LANDGRAVE_SSR_02.png",
+          "SideTitleIcon" : "ARCANA_INCOGNITA_LANDGRAVE_SSR_01.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_5101702",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
@@ -11550,7 +13079,7 @@
           "CutsceneType" : "NCT_ARCANA",
           "CutsceneTransitionType" : "CTT_ARCANA",
           "CutsceneFilter" : "크리스텔",
-          "SideTitleIcon" : "ARCANA_INCOGNITA_LANDGRAVE_SSR_03.png",
+          "SideTitleIcon" : "ARCANA_INCOGNITA_LANDGRAVE_SSR_01.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_5101703",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
@@ -11597,6 +13126,39 @@
           "SideTitleIcon" : "ARCANA_EASTERN_OWL_SR_01.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_5101902",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
+          "CutsceneId" : 5102001,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_APOSTLE_GILLE_01",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "ARCANA_APOSTLE_GILLE_SSR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5102001",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
+          "CutsceneId" : 5102002,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_APOSTLE_GILLE_02",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "ARCANA_APOSTLE_GILLE_SSR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5102002",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
+          "CutsceneId" : 5102003,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_APOSTLE_GILLE_03",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "길레",
+          "SideTitleIcon" : "ARCANA_APOSTLE_GILLE_SSR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5102003",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
         },
         {
@@ -12166,7 +13728,7 @@
           "CutsceneType" : "NCT_ARCANA",
           "CutsceneTransitionType" : "CTT_ARCANA",
           "CutsceneFilter" : "웨딩 에핀델",
-          "SideTitleIcon" : "ARCANA_GRACE_DUALSWORD_SSR_01.png",
+          "SideTitleIcon" : "ARCANA_WEDDING_DUALSWORD_SSR_01.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_5105601",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
@@ -12469,6 +14031,72 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
         },
         {
+          "CutsceneId" : 5104001,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_DETECTIVE_SHERIFF_01",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "ARCANA_MAGICIAN_SNIPER_SR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5104001",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
+          "CutsceneId" : 5104002,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_DETECTIVE_SHERIFF_02",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "ARCANA_MAGICIAN_SNIPER_SR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5104002",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
+          "CutsceneId" : 5104003,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_DETECTIVE_SHERIFF_03",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "그웬",
+          "SideTitleIcon" : "ARCANA_MAGICIAN_SNIPER_SR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5104003",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
+          "CutsceneId" : 5103901,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_DETECTIVE_PROFESSOR_01",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "ARCANA_MAGICIAN_SNIPER_SR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5103901",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
+          "CutsceneId" : 5103902,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_DETECTIVE_PROFESSOR_02",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "ARCANA_MAGICIAN_SNIPER_SR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5103902",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
+          "CutsceneId" : 5103903,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_DETECTIVE_PROFESSOR_03",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "프로페서M",
+          "SideTitleIcon" : "ARCANA_MAGICIAN_SNIPER_SR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5103903",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
           "CutsceneId" : 5104301,
           "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_BUNNY_SCISSORS_01",
           "CutsceneType" : "NCT_ARCANA",
@@ -12524,12 +14152,89 @@
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
         },
         {
+          "CutsceneId" : 5105901,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_HALLOWEEN_BEAMSWORD_01",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "메이드 세레스",
+          "SideTitleIcon" : "ARCANA_HALLOWEEN_BEAMSWORD_SSR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5105901",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
+          "CutsceneId" : 5106001,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_HALLOWEEN_ROD_01",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "메이드 리디아",
+          "SideTitleIcon" : "ARCANA_HALLOWEEN_ROD_SSR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5106001",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
+          "CutsceneId" : 5106101,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_DARK_UNKNOWN_01",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "ARCANA_DARK_UNKNOWN_SSR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5106101",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
+          "CutsceneId" : 5106102,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_DARK_UNKNOWN_02",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "ARCANA_DARK_UNKNOWN_SSR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5106102",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
+          "CutsceneId" : 5106103,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_DARK_UNKNOWN_03",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "편애의 마녀",
+          "SideTitleIcon" : "ARCANA_DARK_UNKNOWN_SSR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5106103",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
+          "CutsceneId" : 5106401,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_DRESS_DRAGON_01",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "드레스 레이시",
+          "SideTitleIcon" : "ARCANA_DRESS_DRAGON_SSR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5106401",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
+          "CutsceneId" : 5106501,
+          "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_DRESS_LANTERN_01",
+          "CutsceneType" : "NCT_ARCANA",
+          "CutsceneTransitionType" : "CTT_ARCANA",
+          "CutsceneFilter" : "드레스 카넬리아",
+          "SideTitleIcon" : "ARCANA_DRESS_LANTERN_SSR_01.png",
+          "TitleFadeOut" : true,
+          "Title" : "SI_CUTSCENE_TITLE_5106501",
+          "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
+        },
+        {
           "CutsceneId" : 5150104,
           "CutsceneFile" : "JOURNEY_ARCANA_NKM_UNIT_S_WEST_LANCER_02_01",
           "CutsceneType" : "NCT_ARCANA",
           "CutsceneTransitionType" : "CTT_ARCANA",
           "CutsceneFilter" : "2026 만우절",
-          "SideTitleIcon" : "ARCANA_WEST_LANCER_SSR_02.png",
+          "SideTitleIcon" : "ARCANA_APRIL_FOOL_SSR_01.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_5150104",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
@@ -12540,7 +14245,7 @@
           "CutsceneType" : "NCT_ARCANA",
           "CutsceneTransitionType" : "CTT_ARCANA",
           "CutsceneFilter" : "2026 만우절",
-          "SideTitleIcon" : "ARCANA_WEST_LANCER_SSR_02.png",
+          "SideTitleIcon" : "ARCANA_APRIL_FOOL_SSR_01.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_5150105",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"
@@ -12551,7 +14256,7 @@
           "CutsceneType" : "NCT_ARCANA",
           "CutsceneTransitionType" : "CTT_ARCANA",
           "CutsceneFilter" : "2026 만우절",
-          "SideTitleIcon" : "ARCANA_WEST_LANCER_SSR_02.png",
+          "SideTitleIcon" : "ARCANA_APRIL_FOOL_SSR_01.png",
           "TitleFadeOut" : true,
           "Title" : "SI_CUTSCENE_TITLE_5150106",
           "SubTitle" : "SI_CUTSCENE_SUB_TITLE_JOURNEY_ARCANA"

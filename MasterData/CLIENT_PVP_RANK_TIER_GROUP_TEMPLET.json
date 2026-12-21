@@ -10,6 +10,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 6,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 101,
@@ -46,6 +47,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 102,
@@ -89,6 +91,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 4,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 103,
@@ -132,6 +135,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 104,
@@ -175,6 +179,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 2,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 105,
@@ -218,6 +223,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 106,
@@ -261,6 +267,7 @@
           "TierType" : "TT_SILVER",
           "TierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 206,
@@ -304,6 +311,7 @@
           "TierType" : "TT_SILVER",
           "TierNumber" : 4,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 207,
@@ -347,6 +355,7 @@
           "TierType" : "TT_SILVER",
           "TierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 208,
@@ -390,6 +399,7 @@
           "TierType" : "TT_SILVER",
           "TierNumber" : 2,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 209,
@@ -433,6 +443,7 @@
           "TierType" : "TT_SILVER",
           "TierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 210,
@@ -479,6 +490,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 15,
           "WinBonusData" : 
           [
@@ -523,6 +535,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 15,
           "WinBonusData" : 
           [
@@ -567,6 +580,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 12,
           "WinBonusData" : 
           [
@@ -611,6 +625,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 12,
           "WinBonusData" : 
           [
@@ -655,6 +670,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 9,
           "WinBonusData" : 
           [
@@ -699,6 +715,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 9,
           "WinBonusData" : 
           [
@@ -743,6 +760,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 6,
           "WinBonusData" : 
           [
@@ -787,6 +805,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 6,
           "WinBonusData" : 
           [
@@ -831,6 +850,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -875,6 +895,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -920,6 +941,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -965,6 +987,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -1010,6 +1033,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -1055,6 +1079,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -1100,6 +1125,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -1145,6 +1171,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -1191,6 +1218,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -1237,6 +1265,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -1283,6 +1312,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -1329,6 +1359,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -1375,6 +1406,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -1421,6 +1453,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -1467,6 +1500,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -1513,6 +1547,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -1559,6 +1594,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -1605,6 +1641,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "WinBonusData" : 
           [
@@ -1645,6 +1682,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 6,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 101,
@@ -1686,6 +1724,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 102,
@@ -1734,6 +1773,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 4,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 103,
@@ -1782,6 +1822,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 104,
@@ -1830,6 +1871,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 2,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 105,
@@ -1878,6 +1920,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 106,
@@ -1928,6 +1971,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 206,
@@ -1978,6 +2022,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 207,
@@ -2028,6 +2073,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 208,
@@ -2078,6 +2124,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 209,
@@ -2128,6 +2175,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 210,
@@ -2179,6 +2227,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 15,
           "PvpNpcGroupId" : 301,
           "NpcMatchingProbability" : 5000,
@@ -2235,6 +2284,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 15,
           "PvpNpcGroupId" : 301,
           "NpcMatchingProbability" : 5000,
@@ -2291,6 +2341,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 12,
           "PvpNpcGroupId" : 301,
           "NpcMatchingProbability" : 5000,
@@ -2347,6 +2398,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 12,
           "PvpNpcGroupId" : 301,
           "NpcMatchingProbability" : 5000,
@@ -2403,6 +2455,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 9,
           "PvpNpcGroupId" : 301,
           "NpcMatchingProbability" : 5000,
@@ -2459,6 +2512,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 9,
           "WinBonusData" : 
           [
@@ -2518,6 +2572,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 6,
           "WinBonusData" : 
           [
@@ -2577,6 +2632,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 6,
           "WinBonusData" : 
           [
@@ -2636,6 +2692,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -2695,6 +2752,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -2755,6 +2813,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -2815,6 +2874,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -2875,6 +2935,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -2935,6 +2996,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -2995,6 +3057,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -3055,6 +3118,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -3116,6 +3180,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -3177,6 +3242,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -3238,6 +3304,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -3299,6 +3366,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -3360,6 +3428,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -3421,6 +3490,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -3482,6 +3552,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -3543,6 +3614,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -3604,6 +3676,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -3665,6 +3738,7 @@
           "SeasonResetTierType" : "TT_DIAMOND",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "WinBonusData" : 
           [
@@ -3722,6 +3796,7 @@
           "SeasonResetTierType" : "TT_BRONZE",
           "SeasonResetTierNumber" : 6,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 101,
@@ -3765,6 +3840,7 @@
           "SeasonResetTierType" : "TT_BRONZE",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 102,
@@ -3815,6 +3891,7 @@
           "SeasonResetTierType" : "TT_BRONZE",
           "SeasonResetTierNumber" : 4,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 103,
@@ -3865,6 +3942,7 @@
           "SeasonResetTierType" : "TT_BRONZE",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 104,
@@ -3915,6 +3993,7 @@
           "SeasonResetTierType" : "TT_BRONZE",
           "SeasonResetTierNumber" : 2,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 105,
@@ -3965,6 +4044,7 @@
           "SeasonResetTierType" : "TT_BRONZE",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 106,
@@ -4015,6 +4095,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 208,
@@ -4065,6 +4146,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 209,
@@ -4115,6 +4197,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 210,
@@ -4166,6 +4249,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 12,
           "PvpNpcGroupId" : 301,
           "NpcMatchingProbability" : 5000,
@@ -4199,7 +4283,7 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             }
           ],
@@ -4222,6 +4306,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 12,
           "PvpNpcGroupId" : 301,
           "NpcMatchingProbability" : 5000,
@@ -4255,7 +4340,7 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             }
           ],
@@ -4278,6 +4363,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 9,
           "PvpNpcGroupId" : 301,
           "NpcMatchingProbability" : 5000,
@@ -4311,7 +4397,7 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             }
           ],
@@ -4335,6 +4421,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 6,
           "WinBonusData" : 
           [
@@ -4366,12 +4453,12 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             },
 
             {
-              "SeasonRewardId" : 119,
+              "SeasonRewardId" : 8101402,
               "SeasonRewardValue" : 1
             }
           ],
@@ -4395,6 +4482,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -4426,12 +4514,12 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             },
 
             {
-              "SeasonRewardId" : 119,
+              "SeasonRewardId" : 8101402,
               "SeasonRewardValue" : 1
             }
           ],
@@ -4455,6 +4543,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -4486,12 +4575,12 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             },
 
             {
-              "SeasonRewardId" : 119,
+              "SeasonRewardId" : 8101402,
               "SeasonRewardValue" : 1
             }
           ],
@@ -4515,6 +4604,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -4546,12 +4636,12 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             },
 
             {
-              "SeasonRewardId" : 119,
+              "SeasonRewardId" : 8101402,
               "SeasonRewardValue" : 1
             }
           ],
@@ -4575,6 +4665,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -4606,12 +4697,12 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             },
 
             {
-              "SeasonRewardId" : 119,
+              "SeasonRewardId" : 8101402,
               "SeasonRewardValue" : 1
             }
           ],
@@ -4635,6 +4726,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -4666,12 +4758,12 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             },
 
             {
-              "SeasonRewardId" : 119,
+              "SeasonRewardId" : 8101402,
               "SeasonRewardValue" : 1
             }
           ],
@@ -4695,6 +4787,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -4727,12 +4820,12 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             },
 
             {
-              "SeasonRewardId" : 119,
+              "SeasonRewardId" : 8101402,
               "SeasonRewardValue" : 1
             }
           ],
@@ -4756,6 +4849,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -4788,12 +4882,12 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             },
 
             {
-              "SeasonRewardId" : 119,
+              "SeasonRewardId" : 8101402,
               "SeasonRewardValue" : 1
             }
           ],
@@ -4817,6 +4911,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -4849,12 +4944,12 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             },
 
             {
-              "SeasonRewardId" : 119,
+              "SeasonRewardId" : 8101402,
               "SeasonRewardValue" : 1
             }
           ],
@@ -4878,6 +4973,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -4910,12 +5006,12 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             },
 
             {
-              "SeasonRewardId" : 119,
+              "SeasonRewardId" : 8101402,
               "SeasonRewardValue" : 1
             }
           ],
@@ -4939,6 +5035,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -4971,12 +5068,12 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             },
 
             {
-              "SeasonRewardId" : 119,
+              "SeasonRewardId" : 8101402,
               "SeasonRewardValue" : 1
             }
           ],
@@ -5000,6 +5097,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -5032,12 +5130,12 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             },
 
             {
-              "SeasonRewardId" : 119,
+              "SeasonRewardId" : 8101402,
               "SeasonRewardValue" : 1
             }
           ],
@@ -5061,6 +5159,7 @@
           "SeasonResetTierType" : "TT_DIAMOND",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "WinBonusData" : 
           [
@@ -5092,12 +5191,12 @@
             },
 
             {
-              "SeasonRewardId" : 118,
+              "SeasonRewardId" : 8101401,
               "SeasonRewardValue" : 1
             },
 
             {
-              "SeasonRewardId" : 119,
+              "SeasonRewardId" : 8101402,
               "SeasonRewardValue" : 1
             }
           ],
@@ -5118,6 +5217,7 @@
           "SeasonResetTierType" : "TT_BRONZE",
           "SeasonResetTierNumber" : 6,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 101,
@@ -5156,6 +5256,7 @@
           "SeasonResetTierType" : "TT_BRONZE",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 102,
@@ -5201,6 +5302,7 @@
           "SeasonResetTierType" : "TT_BRONZE",
           "SeasonResetTierNumber" : 4,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 103,
@@ -5246,6 +5348,7 @@
           "SeasonResetTierType" : "TT_BRONZE",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 104,
@@ -5291,6 +5394,7 @@
           "SeasonResetTierType" : "TT_BRONZE",
           "SeasonResetTierNumber" : 2,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 105,
@@ -5336,6 +5440,7 @@
           "SeasonResetTierType" : "TT_BRONZE",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 106,
@@ -5381,6 +5486,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 208,
@@ -5426,6 +5532,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 209,
@@ -5471,6 +5578,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 210,
@@ -5517,6 +5625,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 12,
           "PvpNpcGroupId" : 301,
           "NpcMatchingProbability" : 5000,
@@ -5563,6 +5672,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 12,
           "PvpNpcGroupId" : 301,
           "NpcMatchingProbability" : 5000,
@@ -5609,6 +5719,7 @@
           "SeasonResetTierType" : "TT_SILVER",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 9,
           "PvpNpcGroupId" : 301,
           "NpcMatchingProbability" : 5000,
@@ -5656,6 +5767,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 6,
           "WinBonusData" : 
           [
@@ -5701,6 +5813,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -5746,6 +5859,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -5791,6 +5905,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -5836,6 +5951,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -5881,6 +5997,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -5926,6 +6043,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -5972,6 +6090,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -6018,6 +6137,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -6064,6 +6184,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -6110,6 +6231,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -6156,6 +6278,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -6202,6 +6325,7 @@
           "SeasonResetTierType" : "TT_DIAMOND",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "WinBonusData" : 
           [
@@ -6242,6 +6366,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 6,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 101,
@@ -6278,6 +6403,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 102,
@@ -6321,6 +6447,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 4,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 103,
@@ -6364,6 +6491,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 104,
@@ -6407,6 +6535,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 2,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 105,
@@ -6450,6 +6579,7 @@
           "TierType" : "TT_BRONZE",
           "TierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 22,
           "AttackLoseScorePlus" : 38,
           "PvpNpcGroupId" : 106,
@@ -6493,6 +6623,7 @@
           "TierType" : "TT_SILVER",
           "TierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 206,
@@ -6536,6 +6667,7 @@
           "TierType" : "TT_SILVER",
           "TierNumber" : 4,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 207,
@@ -6579,6 +6711,7 @@
           "TierType" : "TT_SILVER",
           "TierNumber" : 3,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 208,
@@ -6622,6 +6755,7 @@
           "TierType" : "TT_SILVER",
           "TierNumber" : 2,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 209,
@@ -6665,6 +6799,7 @@
           "TierType" : "TT_SILVER",
           "TierNumber" : 1,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackWinScorePlus" : 2,
           "AttackLoseScorePlus" : 23,
           "PvpNpcGroupId" : 210,
@@ -6711,6 +6846,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 15,
           "WinBonusData" : 
           [
@@ -6755,6 +6891,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 15,
           "WinBonusData" : 
           [
@@ -6799,6 +6936,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 12,
           "WinBonusData" : 
           [
@@ -6843,6 +6981,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 12,
           "WinBonusData" : 
           [
@@ -6887,6 +7026,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : false,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 9,
           "WinBonusData" : 
           [
@@ -6931,6 +7071,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 9,
           "WinBonusData" : 
           [
@@ -6975,6 +7116,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 6,
           "WinBonusData" : 
           [
@@ -7019,6 +7161,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 6,
           "WinBonusData" : 
           [
@@ -7063,6 +7206,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -7107,6 +7251,7 @@
           "SeasonResetTierType" : "TT_GOLD",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -7152,6 +7297,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -7197,6 +7343,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -7242,6 +7389,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -7287,6 +7435,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -7332,6 +7481,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 5,
           "RotationBan" : true,
+          "RotationUp" : false,
           "AttackLoseScorePlus" : 3,
           "WinBonusData" : 
           [
@@ -7377,6 +7527,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -7423,6 +7574,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -7469,6 +7621,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -7515,6 +7668,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -7561,6 +7715,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 3,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 2,
           "WinBonusData" : 
@@ -7607,6 +7762,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -7653,6 +7809,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -7699,6 +7856,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -7745,6 +7903,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -7791,6 +7950,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "AttackLoseScorePlus" : 1,
           "WinBonusData" : 
@@ -7837,6 +7997,7 @@
           "SeasonResetTierType" : "TT_PLATINUM",
           "SeasonResetTierNumber" : 1,
           "RotationBan" : true,
+          "RotationUp" : false,
           "BlindUserInfo" : true,
           "WinBonusData" : 
           [

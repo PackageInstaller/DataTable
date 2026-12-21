@@ -26,9 +26,7 @@
       "UnitTalk_THA": "หืม… อย่างนี้นี่เอง…",
       "UnitTalk_IND": "Hmm… Begitu…",
       "UnitTalk_VIE": "Hừm… Quả nhiên…",
-      "UnitTalk_HIN": "हूँ… सच में…",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_REST_NORMAL_DRUID_1.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 3,
@@ -48,8 +46,7 @@
           "JumpAnchorStringId_PRT": "Você parece de bom humor hoje.",
           "JumpAnchorStringId_THA": "วันนี้อารมณ์ดีจังเลยนะ",
           "JumpAnchorStringId_IND": "Kamu terlihat dalam suasana hati yang baik hari ini.",
-          "JumpAnchorStringId_VIE": "Hôm nay ta thấy tâm trạng mình tốt.",
-          "JumpAnchorStringId_HIN": "आज मेरा मूड अच्छा लग रहा है।"
+          "JumpAnchorStringId_VIE": "Hôm nay ta thấy tâm trạng mình tốt."
         }
       ]
     },
@@ -71,7 +68,6 @@
       "UnitTalk_THA": "ใช่สิ ระหว่างที่เดินเล่นอยู่ก็ได้ยินเรื่องน่าสนใจมาน่ะ",
       "UnitTalk_IND": "Ya. Aku mendengar cerita menarik saat berkeliling.",
       "UnitTalk_VIE": "Đúng vậy. Trong lúc đi dạo, ta đã nghe được một câu chuyện thú vị.",
-      "UnitTalk_HIN": "हाँ। घूमते हुए मुझे एक दिलचस्प कहानी सुनने को मिली।",
       "TalkTime": 0.03
     },
     {
@@ -91,7 +87,6 @@
       "UnitTalk_THA": "เป็นเรื่องที่ฉันไม่เคยได้ยินมาก่อนตั้งแต่มาที่นี่ เลยเผลอรู้สึกสนุกขึ้นมาเลย",
       "UnitTalk_IND": "Karena ini adalah topik yang belum pernah kudengar sejak datang ke sini, aku jadi bersemangat tanpa sadar.",
       "UnitTalk_VIE": "Vì đây là chủ đề ta chưa từng gặp kể từ khi đến đây, nên ta đã vô thức trở nên hứng thú.",
-      "UnitTalk_HIN": "यह एक ऐसा विषय था जिससे मैं यहाँ आने के बाद कभी नहीं मिली थी, इसलिए मैं अनजाने में उत्साहित हो गई।",
       "TalkTime": 0.03
     },
     {
@@ -112,8 +107,7 @@
           "JumpAnchorStringId_PRT": "Que assunto era?",
           "JumpAnchorStringId_THA": "เรื่องอะไรเหรอคะ?",
           "JumpAnchorStringId_IND": "Topik apa itu?",
-          "JumpAnchorStringId_VIE": "Chủ đề gì vậy?",
-          "JumpAnchorStringId_HIN": "क्या विषय था?"
+          "JumpAnchorStringId_VIE": "Chủ đề gì vậy?"
         }
       ]
     },
@@ -135,7 +129,6 @@
       "UnitTalk_THA": "ก็เป็นเรื่องที่หาฟังได้ทั่วไปนั่นแหละ",
       "UnitTalk_IND": "Yah, ceritanya sendiri adalah sesuatu yang bisa terjadi di mana saja.",
       "UnitTalk_VIE": "Chà, câu chuyện đó thì ở đâu cũng có thể xảy ra thôi.",
-      "UnitTalk_HIN": "खैर, कहानी तो कहीं भी मिल सकने वाली है।",
       "TalkTime": 0.03
     },
     {
@@ -148,14 +141,13 @@
       "UnitTalk_JPN": "男が何股もかけたせいで、女が何と言っておったかのう…？",
       "UnitTalk_CHN": "男人因为脚踏多条船，女人就说什么来着…",
       "UnitTalk_TWN": "男人因為腳踏多條船，女人就說什麼來著…",
-      "UnitTalk_FRA": "L'homme a porté un pétale de moule, et la femme a dit quoi déjà…",
-      "UnitTalk_DEU": "Weil der Mann eine Krake trug, sagte die Frau, was noch mal…",
-      "UnitTalk_ESP": "El hombre llevaba un pulpo en la boca, así que la mujer dijo algo como…",
+      "UnitTalk_FRA": "L'homme courait plusieurs lièvres, qu'a dit la femme déjà…",
+      "UnitTalk_DEU": "Weil der Mann einen Schneckenfuß hatte, was hat die Frau nochmal gesagt…",
+      "UnitTalk_ESP": "Como el hombre jugaba a dos bandas, ¿qué fue lo que dijo la mujer…?",
       "UnitTalk_PRT": "Por causa do homem que usava o tentáculo, a mulher disse o quê…?",
       "UnitTalk_THA": "เพราะผู้ชายเจ้าชู้ ผู้หญิงเลยพูดว่าอะไรนะ…",
       "UnitTalk_IND": "Karena pria itu mengenakan kaki cumi-cumi, wanita itu berkata apa ya…",
       "UnitTalk_VIE": "Vì người đàn ông mang giày bạch tuộc, người phụ nữ đã nói gì nhỉ…",
-      "UnitTalk_HIN": "आदमी ने कई लड़कियों के साथ संबंध बनाए, इसलिए औरत ने क्या कहा था…",
       "TalkTime": 0.03
     },
     {
@@ -175,7 +167,6 @@
       "UnitTalk_THA": "อ้อ ใช่แล้ว",
       "UnitTalk_IND": "Ah, ya.",
       "UnitTalk_VIE": "À, đúng rồi.",
-      "UnitTalk_HIN": "ओह, हाँ।",
       "TalkTime": 0.03
     },
     {
@@ -199,8 +190,7 @@
       "UnitTalk_PRT": "<color=#F7BE45>Como você pôde tocar até na sobrinha da minha prima?!</color>",
       "UnitTalk_THA": "<color=#F7BE45>แกกล้าดียังไงถึงไปยุ่งกับหลานของลูกพี่ลูกน้องฉัน!</color>",
       "UnitTalk_IND": "<color=#F7BE45>Beraninya kau menyentuh keponakan sepupuku?!</color>",
-      "UnitTalk_VIE": "<color=#F7BE45>Sao anh dám động đến cháu của em họ tôi?</color>",
-      "UnitTalk_HIN": "<color=#F7BE45>तुम मेरी चचेरी बहन की भतीजी पर हाथ कैसे डाल सकते हो?</color>",
+      "UnitTalk_VIE": "<color=#F7BE45>Sao người lại dám động đến cháu trai của cháu họ ta?</color>",
       "TalkTime": 0.03
     },
     {
@@ -223,7 +213,6 @@
       "UnitTalk_THA": "—ประมาณนี้แหละที่เถียงกันอยู่",
       "UnitTalk_IND": "-begitulah pertengkaran itu terjadi.",
       "UnitTalk_VIE": "- và cuộc cãi vã đã diễn ra.",
-      "UnitTalk_HIN": "- ऐसा झगड़ा हुआ था।",
       "TalkTime": 0.03
     },
     {
@@ -244,8 +233,7 @@
           "JumpAnchorStringId_PRT": "…Hã?",
           "JumpAnchorStringId_THA": "…หืม?",
           "JumpAnchorStringId_IND": "…Hah?",
-          "JumpAnchorStringId_VIE": "…Hả?",
-          "JumpAnchorStringId_HIN": "…हूँ?"
+          "JumpAnchorStringId_VIE": "…Hả?"
         }
       ]
     },
@@ -267,7 +255,6 @@
       "UnitTalk_THA": "ใช่แล้ว พอคิดดูแล้วก็พูดแบบนั้นด้วยนี่นา",
       "UnitTalk_IND": "Ya. Kalau dipikir-pikir, dia juga mengatakan itu.",
       "UnitTalk_VIE": "Đúng vậy. Nhắc mới nhớ, cô ta cũng nói vậy.",
-      "UnitTalk_HIN": "हाँ। अब याद आया, उसने ऐसा भी कहा था।",
       "TalkTime": 0.03
     },
     {
@@ -288,7 +275,6 @@
       "UnitTalk_THA": "<color=#F7BE45>ร้อยครั้งพันครั้งฉันก็ยอมปล่อยผ่านไป!</color>",
       "UnitTalk_IND": "<color=#F7BE45>Aku akan mengalah seratus kali, tapi itu bisa dimaafkan!</color>",
       "UnitTalk_VIE": "<color=#F7BE45>Dù có nhượng bộ trăm lần, tôi cũng bỏ qua chuyện đó!</color>",
-      "UnitTalk_HIN": "<color=#F7BE45>सौ बार माफ करूँ, पर यह तो सहन नहीं!</color>",
       "TalkTime": 0.03
     },
     {
@@ -308,7 +294,6 @@
       "UnitTalk_THA": "<color=#F7BE45>แต่ถึงจะยังไงก็เถอะ การไปยุ่งกับคุณย่าเนี่ย…!</color>",
       "UnitTalk_IND": "<color=#F7BE45>Tapi, bagaimanapun juga, menyentuh nenek…!</color>",
       "UnitTalk_VIE": "<color=#F7BE45>Nhưng dù sao đi nữa, việc anh động đến cả bà tôi thì…!</color>",
-      "UnitTalk_HIN": "<color=#F7BE45>लेकिन, चाहे कुछ भी हो, दादी माँ पर हाथ उठाना…!</color>",
       "TalkTime": 0.03
     },
     {
@@ -329,8 +314,7 @@
           "JumpAnchorStringId_PRT": "P-pare com isso—!!",
           "JumpAnchorStringId_THA": "พอแล้วววววว—!!",
           "JumpAnchorStringId_IND": "Hentikaaaan-!!",
-          "JumpAnchorStringId_VIE": "Dừng lại đi-!!",
-          "JumpAnchorStringId_HIN": "<color=#F7BE45>बस्ससससस!!</color>"
+          "JumpAnchorStringId_VIE": "Dừng lạiiii-!!"
         }
       ]
     },
@@ -352,7 +336,6 @@
       "UnitTalk_THA": "อุ๊ย ยังไม่ทันเริ่มเลยนะ",
       "UnitTalk_IND": "Oh, padahal belum mulai lho.",
       "UnitTalk_VIE": "Ôi. Ta còn chưa bắt đầu mà.",
-      "UnitTalk_HIN": "अरे। अभी तो शुरू भी नहीं हुआ।",
       "TalkTime": 0.03
     },
     {
@@ -373,8 +356,7 @@
           "JumpAnchorStringId_PRT": "Primeiro, vamos comer!",
           "JumpAnchorStringId_THA": "ไปกินข้าวกันก่อนเถอะค่ะ!",
           "JumpAnchorStringId_IND": "Ayo makan dulu!",
-          "JumpAnchorStringId_VIE": "Trước tiên, hãy ăn đã!",
-          "JumpAnchorStringId_HIN": "पहले खाना खाते हैं!"
+          "JumpAnchorStringId_VIE": "Trước tiên, hãy ăn đã!"
         }
       ]
     },
@@ -396,8 +378,7 @@
           "JumpAnchorStringId_PRT": "A história pode esperar um pouco…!!",
           "JumpAnchorStringId_THA": "เรื่องเล่าค่อยฟังทีหลังก็ยังได้…!!",
           "JumpAnchorStringId_IND": "Ceritanya bisa kudengar nanti…!!",
-          "JumpAnchorStringId_VIE": "Chuyện đó để sau cũng được mà…!!",
-          "JumpAnchorStringId_HIN": "कहानी बाद में भी सुन सकते हैं, काफी है…!!"
+          "JumpAnchorStringId_VIE": "Chuyện đó để sau cũng được mà…!!"
         }
       ]
     },
@@ -418,7 +399,6 @@
       "UnitTalk_THA": "ฉันรีบเดินออกไป เพราะรู้สึกว่าถ้าเรื่องยังดำเนินต่อไปแบบนี้คงไม่ดีแน่ค่ะ",
       "UnitTalk_IND": "Aku buru-buru melangkah pergi, karena firasatku mengatakan bahwa jika cerita ini berlanjut, itu akan berbahaya.",
       "UnitTalk_VIE": "Tôi vội vã bước đi khi trực giác mách bảo rằng sẽ nguy hiểm nếu câu chuyện tiếp tục…",
-      "UnitTalk_HIN": "यह कहानी जारी रही तो खतरा होगा, यह जानकर मैं जल्दी से वहां से निकल गई।",
       "TalkTime": 0.03
     },
     {
@@ -437,7 +417,6 @@
       "UnitTalk_THA": "เพื่อกำจัดความคิดฟุ้งซ่าน… วันนี้คงต้องตั้งใจฝึกให้เต็มที่สินะคะ…",
       "UnitTalk_IND": "Untuk menghilangkan pikiran-pikiran yang mengganggu ini… sepertinya aku harus fokus pada latihan hari ini…",
       "UnitTalk_VIE": "Để xua tan những suy nghĩ vẩn vơ… Hôm nay, tôi phải tập trung hết sức vào việc luyện tập…",
-      "UnitTalk_HIN": "व्यर्थ के विचारों को दूर करने के लिए… आज मुझे ज़्यादा से ज़्यादा प्रशिक्षण पर ध्यान देना होगा…",
       "TalkTime": 0.03
     },
     {

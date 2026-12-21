@@ -1,0 +1,35 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_REST_GOOD",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "CURRENT_TOWN_REST",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SMILE",
+      "EmotionEffect": "FUN"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "평소보다 <color=#F7BE45>[CHARACTER_NAME]</color>의 활기가 더 넘쳐 보인다. 오늘 훈련은 더 과감하게 진행해도 괜찮을 것 같다!",
+      "UnitTalk_ENG": "<color=#F7BE45>[CHARACTER_NAME]</color> seems more hyped up than ever. I think I can push her training a little harder today.",
+      "UnitTalk_JPN": "いつもより<color=#F7BE45>[CHARACTER_NAME]</color>が元気いっぱいに見える。\n今日のトレーニングは、もっと思い切って進めても良さそうだ！",
+      "UnitTalk_CHN": "<color=#F7BE45>[CHARACTER_NAME]</color>看起来比平时更有活力，今天或许可以尝试更大胆的训练方案。",
+      "UnitTalk_TWN": "<color=#F7BE45>[CHARACTER_NAME]</color>看起來比平時更有活力，今天或許可以嘗試更大膽的訓練方案。",
+      "UnitTalk_FRA": "<color=#F7BE45>[CHARACTER_NAME]</color> semble déborder encore plus d'énergie que d'habitude. On va pouvoir y aller plus franchement pour l'entraînement d'aujourd'hui !",
+      "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color> wirkt noch voller Energie als sonst. Es sieht so aus, als könnten wir das heutige Training etwas mutiger angehen!",
+      "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> parece tener más energía de lo habitual. ¡Creo que hoy podemos ser más audaces con el entrenamiento!",
+      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> parece estar com mais energia do que o normal. Acho que podemos ser mais ousados no treino de hoje!",
+      "UnitTalk_THA": "ดูเหมือน <color=#F7BE45>[CHARACTER_NAME]</color> จะมีชีวิตชีวามากกว่าปกติ วันนี้ฝึกซ้อมให้เข้มข้นขึ้นกว่าเดิมได้เลย!",
+      "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> terlihat lebih berenergi dari biasanya. Sepertinya latihan hari ini bisa dilakukan lebih berani!",
+      "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> trông tràn đầy sức sống hơn thường ngày. Buổi huấn luyện hôm nay có lẽ tiến hành mạnh dạn hơn chút cũng được đấy!",
+      "TalkTime": 0.03
+    }
+  ]
+}

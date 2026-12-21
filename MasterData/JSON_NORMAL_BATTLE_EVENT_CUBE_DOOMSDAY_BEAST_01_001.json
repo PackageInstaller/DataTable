@@ -1,0 +1,133 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      { // 웨이브 1
+        "MapPosType": "NMPT_BATTLE_SLOT_4_B",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_SPARROW_BLACK_EVENT_CUBE_01",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS"
+          },
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_WOODPECKER_BLACK_EVENT_CUBE_01",
+            "ChangeAdjustType": "NUAT_ORDER",
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_WOODPECKER_BLACK_EVENT_CUBE_01",
+            "ChangeAdjustType": "NUAT_ORDER",
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_SPARROW_BLACK_EVENT_CUBE_01",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS"
+          }
+        ]
+      },
+      { // 웨이브 2
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitLevel": 200,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_WOODPECKER_BLACK_EVENT_CUBE_01",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS"
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitLevel": 200,
+            "UnitStrId": "NKM_UNIT_MON_ARCHIVE_INFORMER_YELLOW_ELITE_EVENT_CUBE_01",
+            "IsElite": true,
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER"
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitLevel": 200,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_WOODPECKER_BLACK_EVENT_CUBE_01",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS"
+          }
+        ]
+      },
+      { // 웨이브 3
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitLevel": 250,
+            "UnitStrId": "NKM_UNIT_MON_ARCHIVE_INFORMER_RED_ELITE_EVENT_CUBE_01", 
+            "IsElite": true,
+            "SpecialSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitLevel": 250,
+            "UnitStrId": "NKM_UNIT_MON_ARCHIVE_INFORMER_BLUE_ELITE_EVENT_CUBE_01", 
+            "IsElite": true,
+            "SpecialSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitLevel": 250,
+            "UnitStrId": "NKM_UNIT_MON_ARCHIVE_INFORMER_GREEN_ELITE_EVENT_CUBE_01", 
+            "IsElite": true,
+            "SpecialSkillAvailable": true
+          }
+        ]
+      },
+      { // 웨이브 4
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitLevel": 300,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_WOODPECKER_BLACK_EVENT_CUBE_01",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER"
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitLevel": 300,
+            "UnitStrId": "NKM_UNIT_MON_ARCHIVE_INFORMER_BLACK_ELITE_EVENT_CUBE_01",
+            "IsElite": true,
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS"
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitLevel": 300,
+            "UnitStrId": "NKM_UNIT_MON_DRONE_WOODPECKER_BLACK_EVENT_CUBE_01",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER"
+          }
+        ]
+      },
+      { // 웨이브 5
+        "MapPosType": "NMPT_BATTLE_SLOT_4_RAID_BOSS_A",
+        "MapCameraType": "NMCT_RAID_BATTLE_01",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitLevel": 350,
+            "UnitStrId": "NKM_UNIT_MON_DOOMSDAY_BEAST_BLACK_BOSS_EVENT_CUBE_01_02",
+            "IsBoss": true,
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER",
+            "UnitColorOverlayType": "BLUE",
+            "BossHudMultiplyCount": 30
+          }
+        ]
+      }
+    ]
+  }
+}

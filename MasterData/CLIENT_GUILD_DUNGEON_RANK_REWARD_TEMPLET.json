@@ -1235,6 +1235,417 @@
               "RewardItemCount" : 300
             }
           ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011003,
+          "PercentCheck" : false,
+          "RankAbsolute" : 1,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            },
+
+            {
+              "RewardItemId" : 70060037,
+              "RewardItemCount" : 1
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011003,
+          "PercentCheck" : false,
+          "RankAbsolute" : 2,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            },
+
+            {
+              "RewardItemId" : 70060038,
+              "RewardItemCount" : 1
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011003,
+          "PercentCheck" : false,
+          "RankAbsolute" : 3,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            },
+
+            {
+              "RewardItemId" : 70060039,
+              "RewardItemCount" : 1
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011003,
+          "PercentCheck" : false,
+          "RankAbsolute" : 10,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            },
+
+            {
+              "RewardItemId" : 70060040,
+              "RewardItemCount" : 1
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011003,
+          "PercentCheck" : true,
+          "RankPercent" : 500,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011003,
+          "PercentCheck" : true,
+          "RankPercent" : 1000,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 500
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011003,
+          "PercentCheck" : true,
+          "RankPercent" : 3000,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 400
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011003,
+          "PercentCheck" : true,
+          "RankPercent" : 5000,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 350
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011003,
+          "PercentCheck" : true,
+          "RankPercent" : 10000,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 300
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011103,
+          "PercentCheck" : false,
+          "RankAbsolute" : 1,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            },
+
+            {
+              "RewardItemId" : 70060041,
+              "RewardItemCount" : 1
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011103,
+          "PercentCheck" : false,
+          "RankAbsolute" : 5,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            },
+
+            {
+              "RewardItemId" : 70060042,
+              "RewardItemCount" : 1
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011103,
+          "PercentCheck" : false,
+          "RankAbsolute" : 10,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            },
+
+            {
+              "RewardItemId" : 70060043,
+              "RewardItemCount" : 1
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011103,
+          "PercentCheck" : false,
+          "RankAbsolute" : 30,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            },
+
+            {
+              "RewardItemId" : 70060044,
+              "RewardItemCount" : 1
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011103,
+          "PercentCheck" : false,
+          "RankAbsolute" : 100,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011103,
+          "PercentCheck" : true,
+          "RankPercent" : 1000,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 500
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011103,
+          "PercentCheck" : true,
+          "RankPercent" : 3000,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 400
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011103,
+          "PercentCheck" : true,
+          "RankPercent" : 5000,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 350
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011103,
+          "PercentCheck" : true,
+          "RankPercent" : 10000,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 300
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011203,
+          "PercentCheck" : false,
+          "RankAbsolute" : 1,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            },
+
+            {
+              "RewardItemId" : 70060045,
+              "RewardItemCount" : 1
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011203,
+          "PercentCheck" : false,
+          "RankAbsolute" : 5,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            },
+
+            {
+              "RewardItemId" : 70060046,
+              "RewardItemCount" : 1
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011203,
+          "PercentCheck" : false,
+          "RankAbsolute" : 10,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            },
+
+            {
+              "RewardItemId" : 70060047,
+              "RewardItemCount" : 1
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011203,
+          "PercentCheck" : false,
+          "RankAbsolute" : 30,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            },
+
+            {
+              "RewardItemId" : 70060048,
+              "RewardItemCount" : 1
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011203,
+          "PercentCheck" : false,
+          "RankAbsolute" : 100,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 600
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011203,
+          "PercentCheck" : true,
+          "RankPercent" : 1000,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 500
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011203,
+          "PercentCheck" : true,
+          "RankPercent" : 3000,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 400
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011203,
+          "PercentCheck" : true,
+          "RankPercent" : 5000,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 350
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRewardGroupId" : 3011203,
+          "PercentCheck" : true,
+          "RankPercent" : 10000,
+          "GuildDungeonRankReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 300
+            }
+          ]
         }
     ]
 }

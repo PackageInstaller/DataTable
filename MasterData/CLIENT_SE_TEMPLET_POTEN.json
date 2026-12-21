@@ -174,15 +174,15 @@
           "m_SEStrID" : "POTEN_PASSIVE_1101101",
           "SEGroupID" : 1101101,
           "SEOrderList" : 1,
-          "SubShowSELog" : true,
-          "SkillConditionId" : 35003,
+          "SubShowSELog" : false,
+          "SkillConditionId" : 35527,
           "SeCoolTurn" : 0,
           "m_BuffTargetType" : "NSETT_SELF",
           "m_BuffStrID" : "BI_POTEN_PASSIVE_110111",
           "m_BuffLifeTurn" : 1,
           "m_Condition" : 
           {
-            "m_ActiveType" : "NSEAT_DAMAGE_END",
+            "m_ActiveType" : "NSEAT_DAMAGE_START",
             "m_fActiveRate" : 10000
           }
         },
@@ -192,7 +192,7 @@
           "m_SEStrID" : "POTEN_PASSIVE_1101102",
           "SEGroupID" : 1101102,
           "SEOrderList" : 1,
-          "SubShowSELog" : false,
+          "SubShowSELog" : true,
           "SkillConditionId" : 35003,
           "SeCoolTurn" : 0,
           "m_BuffTargetType" : "NSETT_SELF",
@@ -210,16 +210,71 @@
           "m_SEStrID" : "POTEN_PASSIVE_1101103",
           "SEGroupID" : 1101103,
           "SEOrderList" : 1,
-          "SubShowSELog" : true,
-          "SkillConditionId" : 55126,
+          "SubShowSELog" : false,
+          "SkillConditionId" : 55534,
           "SeCoolTurn" : 0,
           "m_BuffTargetType" : "NSETT_SELF",
           "m_BuffStrID" : "BI_POTEN_PASSIVE_110111",
           "m_BuffLifeTurn" : 1,
           "m_Condition" : 
           {
-            "m_ActiveType" : "NSEAT_DAMAGE_END",
+            "m_ActiveType" : "NSEAT_DAMAGE_START",
             "m_fActiveRate" : 2500
+          }
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "m_SEID" : 1101104,
+          "m_SEStrID" : "POTEN_PASSIVE_1101104",
+          "SEGroupID" : 1101104,
+          "SEOrderList" : 1,
+          "SubShowSELog" : true,
+          "SkillConditionId" : 35035,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_POTEN_PASSIVE_110112",
+          "m_BuffLifeTurn" : 0,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_DAMAGE_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "m_SEID" : 1101401,
+          "m_SEStrID" : "POTEN_PASSIVE_1101401",
+          "SEGroupID" : 1101401,
+          "SEOrderList" : 1,
+          "SubShowSELog" : true,
+          "SkillConditionId" : 4004,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_POTEN_PASSIVE_110141",
+          "m_BuffLifeTurn" : 3,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "m_SEID" : 1101402,
+          "m_SEStrID" : "POTEN_PASSIVE_1101402",
+          "SEGroupID" : 1101402,
+          "SEOrderList" : 1,
+          "SubShowSELog" : false,
+          "SkillConditionId" : 4004,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_NOVA_FORCE_UP",
+          "m_BuffLifeTurn" : 0,
+          "NovaForceValue" : 2,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
           }
         },
         {
@@ -646,6 +701,62 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "m_SEID" : 1106001,
+          "m_SEStrID" : "POTEN_PASSIVE_1106001",
+          "SEGroupID" : 1106001,
+          "SEOrderList" : 1,
+          "SubShowSELog" : true,
+          "CheckCriticalCount" : true,
+          "CheckCriticalCountMax" : 5,
+          "SkillConditionId" : 2020,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_POTEN_PASSIVE_110601",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "m_SEID" : 1106401,
+          "m_SEStrID" : "POTEN_PASSIVE_1106401",
+          "SEGroupID" : 1106401,
+          "SEOrderList" : 1,
+          "SubShowSELog" : true,
+          "SkillConditionId" : 8003,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_POTEN_PASSIVE_110641",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "m_SEID" : 1106501,
+          "m_SEStrID" : "POTEN_PASSIVE_1106501",
+          "SEGroupID" : 1106501,
+          "SEOrderList" : 1,
+          "SubShowSELog" : true,
+          "SkillConditionId" : 8403,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_POTEN_PASSIVE_110651",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "m_SEID" : 1300201,
           "m_SEStrID" : "POTEN_PASSIVE_1300201",
           "SEGroupID" : 1300201,
@@ -755,6 +866,24 @@
           "m_Condition" : 
           {
             "m_ActiveType" : "NSEAT_DAMAGE_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "m_SEID" : 2500401,
+          "m_SEStrID" : "POTEN_PASSIVE_2500401",
+          "SEGroupID" : 2500401,
+          "SEOrderList" : 1,
+          "SubShowSELog" : true,
+          "SkillConditionId" : 2167,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_POTEN_PASSIVE_25004",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
             "m_fActiveRate" : 10000
           }
         },
@@ -959,6 +1088,42 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "m_SEID" : 3100401,
+          "m_SEStrID" : "POTEN_PASSIVE_3100401",
+          "SEGroupID" : 3100401,
+          "SEOrderList" : 1,
+          "SubShowSELog" : true,
+          "SkillConditionId" : 1152,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_POTEN_PASSIVE_31004",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_START",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "m_SEID" : 3100402,
+          "m_SEStrID" : "POTEN_PASSIVE_3100402",
+          "SEGroupID" : 3100402,
+          "SEOrderList" : 1,
+          "SubShowSELog" : false,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_DELETE_SPECIFIC_BUFF",
+          "m_BuffLifeTurn" : 0,
+          "DeleteSpecificBuffStrId" : "BI_POTEN_PASSIVE_31004",
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_TURN_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "m_SEID" : 3200101,
           "m_SEStrID" : "POTEN_PASSIVE_3200101",
           "SEGroupID" : 3200101,
@@ -1008,6 +1173,25 @@
           {
             "m_ActiveType" : "NSEAT_SKILL_END",
             "m_fActiveRate" : 2000
+          }
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "m_SEID" : 3200301,
+          "m_SEStrID" : "POTEN_PASSIVE_3200301",
+          "SEGroupID" : 3200301,
+          "SEOrderList" : 1,
+          "SubShowSELog" : true,
+          "SkillConditionId" : 2162,
+          "SeCoolTurn" : 1,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_SPEED_GAUGE_UP",
+          "m_BuffLifeTurn" : 0,
+          "SpeedGaugeRate" : 2000,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
           }
         },
         {
@@ -1310,6 +1494,24 @@
           "SeCoolTurn" : 0,
           "m_BuffTargetType" : "NSETT_SELF",
           "m_BuffStrID" : "BI_POTEN_PASSIVE_35003",
+          "m_BuffLifeTurn" : 1,
+          "m_Condition" : 
+          {
+            "m_ActiveType" : "NSEAT_SKILL_END",
+            "m_fActiveRate" : 10000
+          }
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "m_SEID" : 3500401,
+          "m_SEStrID" : "POTEN_PASSIVE_3500401",
+          "SEGroupID" : 3500401,
+          "SEOrderList" : 1,
+          "SubShowSELog" : true,
+          "SkillConditionId" : 4001,
+          "SeCoolTurn" : 0,
+          "m_BuffTargetType" : "NSETT_SELF",
+          "m_BuffStrID" : "BI_POTEN_PASSIVE_35004",
           "m_BuffLifeTurn" : 1,
           "m_Condition" : 
           {

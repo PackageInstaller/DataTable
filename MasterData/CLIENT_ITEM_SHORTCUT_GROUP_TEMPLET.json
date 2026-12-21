@@ -1778,6 +1778,14 @@
           "ShortCutType" : "SC_SHOP",
           "ShortCutValue" : 3,
           "ShortCutStringId" : "SI_SHOP_NORMAL"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ItemShortCutGroupId" : 10002,
+          "OrderList" : "0",
+          "ShortCutType" : "SC_SHOP",
+          "ShortCutValue" : 9,
+          "ShortCutStringId" : "SI_SHOP_NORMAL"
         }
     ]
 }

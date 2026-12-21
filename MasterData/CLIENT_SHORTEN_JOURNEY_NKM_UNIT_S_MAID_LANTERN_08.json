@@ -9,7 +9,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "ILLUST_BG_CANDLE_GROUND.png",
-      "UnitStrId": "NKM_UNIT_NPC_MAID_LANTERN"
+      "UnitStrId": "CURRENT_CHARACTER"
     },
     {
       "Uid": 2,
@@ -20,14 +20,14 @@
       "UnitTalk_JPN": "カネリアとの最後のトレーニングを終えた。",
       "UnitTalk_CHN": "结束了与卡奈莉亚的最后训练",
       "UnitTalk_TWN": "結束了與卡奈莉亞的最後訓練",
-      "TalkTime": 0.03,
       "UnitTalk_FRA": "J'ai terminé le dernier entraînement avec Canélia.",
       "UnitTalk_DEU": "Ich habe das letzte Training mit Canelia abgeschlossen.",
       "UnitTalk_ESP": "He completado el último entrenamiento con Canelia.",
       "UnitTalk_PRT": "Completei o último treinamento com Canélia.",
       "UnitTalk_THA": "จบการฝึกครั้งสุดท้ายกับคาเนเลีย",
       "UnitTalk_IND": "Pelatihan terakhir dengan Kanelia selesai.",
-      "UnitTalk_VIE": "Đã hoàn thành buổi huấn luyện cuối cùng với Canelia."
+      "UnitTalk_VIE": "Đã hoàn thành buổi huấn luyện cuối cùng với Canelia.",
+      "TalkTime": 0.03
     }
   ]
 }

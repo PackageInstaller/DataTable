@@ -26,7 +26,7 @@
       "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> fracasó en la misión.",
       "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> falhou em sua busca.",
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ล้มเหลวในการรับจ้าง",
-      "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> gagal dalam misi dan berkata.",
+      "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> gagal dalam misi dan tidak bisa menyelesaikannya.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> đã thất bại trong nhiệm vụ.",
       "TalkTime": 0.03
     },
@@ -43,11 +43,11 @@
           "JumpAnchorStringId_CHN": "下次我会挑个好一点的委托。",
           "JumpAnchorStringId_TWN": "下次我會挑個好一點的委託。",
           "JumpAnchorStringId_FRA": "Ensuite, je choisirai une bonne mission.",
-          "JumpAnchorStringId_DEU": "Im nächsten Schritt wird eine gute Aufgabe ausgewählt.",
-          "JumpAnchorStringId_ESP": "La siguiente misión será elegida.",
+          "JumpAnchorStringId_DEU": "Nächstes Mal wähle ich einen guten Auftrag.",
+          "JumpAnchorStringId_ESP": "La próxima vez elegiré un buen encargo.",
           "JumpAnchorStringId_PRT": "Vou escolher uma boa missão na próxima vez.",
           "JumpAnchorStringId_THA": "ต่อไปนี้ฉันจะเลือกงานที่ดีๆ นะ",
-          "JumpAnchorStringId_IND": "Berikutnya akan memilih tugas yang baik.",
+          "JumpAnchorStringId_IND": "Kalau kali depan aku pilih tugas yang bagus.",
           "JumpAnchorStringId_VIE": "Tiếp theo, hãy chọn một nhiệm vụ tốt hơn.",
           "JumpAnchorId": "REWARD_ANCHOR_1"
         },
@@ -58,13 +58,13 @@
           "JumpAnchorStringId_JPN": "活力ポーションを渡す。",
           "JumpAnchorStringId_CHN": "递给她活力药水。",
           "JumpAnchorStringId_TWN": "遞給她活力藥水。",
-          "JumpAnchorStringId_FRA": "Je transmets la potion.",
-          "JumpAnchorStringId_DEU": "Ein Heiltrank wird übergeben.",
-          "JumpAnchorStringId_ESP": "Te doy una poción de vitalidad.",
-          "JumpAnchorStringId_PRT": "Entrega um elixir de vitalidade.",
-          "JumpAnchorStringId_THA": "ให้ยาชีวิต",
-          "JumpAnchorStringId_IND": "Berikan ramuan vitalitas.",
-          "JumpAnchorStringId_VIE": "Tôi đang trao một pha hồi sức.",
+          "JumpAnchorStringId_FRA": "Donner la potion de vigueur.",
+          "JumpAnchorStringId_DEU": "Übergibt Vitalitätstrank.",
+          "JumpAnchorStringId_ESP": "Entrega la poción de vitalidad.",
+          "JumpAnchorStringId_PRT": "Entrega a poção de vitalidade.",
+          "JumpAnchorStringId_THA": "ยื่นโพชันพลัง",
+          "JumpAnchorStringId_IND": "Menyerahkan Ramuan Vitalitas.",
+          "JumpAnchorStringId_VIE": "Đưa thuốc sinh lực.",
           "JumpAnchorId": "REWARD_ANCHOR_2"
         }
       ]
@@ -90,7 +90,7 @@
       "UnitTalk_FRA": "<color=#F7BE45>[CHARACTER_NAME]</color> est devenu un moine.",
       "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color> ist ein Heiliger.",
       "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> se volvió sigiloso.",
-      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> decidiu mudar sua postura.",
+      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> resolveu mudar sua postura.",
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ตัดสินใจเปลี่ยนแปลงตนเอง",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> telah menjadi pertapa.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> đã giả dạng.",
@@ -145,7 +145,7 @@
       "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> recuperó su energía gracias a la poción de vitalidad.",
       "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> recuperou a energia com a poção de vitalidade.",
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ได้รับพลังชีวิตจากยาฟื้นฟู",
-      "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> telah memulihkan energi berkat elixir kekuatan.",
+      "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> telah memulihkan energi berkat potion vitalitas.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> đã hồi phục sức lực nhờ viên thuốc hồi sức.",
       "TalkTime": 0.03
     }

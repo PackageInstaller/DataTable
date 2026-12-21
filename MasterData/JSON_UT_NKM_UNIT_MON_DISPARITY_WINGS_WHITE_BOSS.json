@@ -1,0 +1,537 @@
+﻿{
+    "$schema": "../../../../../../../DataSchema/UnitScript.jsonc",
+    "_Version": 5,
+    "Data": {
+      "PresetJsonFileName": "JSON_UT_NKM_UNIT_BASE_MONSTER.txt",
+      "UseRespawnFocus": true,
+      "HideUnitShadow": true,
+      "UnitHudHeight": 5.5,
+      "UiStates": [],
+      "BuffEffectPosition": {
+        "HEAD": 8,
+        "BODY": 1.5
+      },
+      "UnitRadius": 5.5,
+      "UnitBuffEffectScale": 6,
+      "UnitBuffIndicatorOffsetY": 1.0,
+      "BattleStates": [
+        {
+          "StateName": "USN_ASTAND_FOCUS_INFO_READY",          
+          "SoundEvents": [
+            {
+              "EventFrame": 0,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_FOCUS_INFO_READY.wav"
+              ]
+            }
+          ]
+        },
+        {
+          "StateName": "USN_START",          
+          "SoundEvents": [
+            {
+              "EventFrame": 0,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START.wav"
+              ]
+            }
+          ]
+        },
+        {
+          "StateName": "USN_START_FOCUS",
+          "SoundEvents": [
+            {
+              "EventFrame": 0,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS.wav"
+              ]
+            },
+            {
+              "EventFrame": 60,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_02.wav"
+              ]
+            },
+            {
+              "EventFrame": 110,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_03.wav"
+              ]
+            },
+            {
+              "EventFrame": 150,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_04.wav"
+              ]
+            },
+            {
+              "EventFrame": 160,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_05.wav"
+              ]
+            },
+            {
+              "EventFrame": 173,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_06.wav"
+              ]
+            },
+            {
+              "EventFrame": 197,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_07.wav"
+              ]
+            },
+            {
+              "EventFrame": 225,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_08.wav"
+              ]
+            },
+            {
+              "EventFrame": 260,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_09.wav"
+              ]
+            },
+            {
+              "EventFrame": 290,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_10.wav"
+              ]
+            },
+            {
+              "EventFrame": 330,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_11.wav"
+              ]
+            },
+            {
+              "EventFrame": 366,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_12.wav"
+              ]
+            },
+            {
+              "EventFrame": 387,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_13.wav"
+              ]
+            },
+            {
+              "EventFrame": 403,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_14.wav"
+              ]
+            },
+            {
+              "EventFrame": 426,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_15.wav"
+              ]
+            },
+            {
+              "EventFrame": 494,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_START_FOCUS_16.wav"
+              ]
+            }
+          ]
+        },
+        {
+          "StateName": "USN_ATTACK",
+          "UseInternalCamera": true,
+          "StartUnitShow": {
+            "ShowOffMyTeam": true,          
+            "ShowOffEnemy": true,
+            "ShowOnTarget": true,
+            "FormationEnemy": "SFT_DISPARITY_WINGS_ATTACK_01"
+          },
+          "AttackEvents": [
+            {
+              "AnimTime": true,
+              "EventFrame": 45,
+              "ReActType": "NRT_DAMAGE_A",
+              "EffectData": {
+                "EffectName": ""
+              }
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 65,
+              "ReActType": "NRT_DAMAGE_A",
+              "EffectData": {
+                "EffectName": ""
+              }
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 85,
+              "ReActType": "NRT_DAMAGE_B",
+              "EffectData": {
+                "EffectName": ""
+              }
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 115,
+              "ReActType": "NRT_DAMAGE_A",
+              "EffectData": {
+                "EffectName": ""
+              }
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 125,
+              "ReActType": "NRT_DAMAGE_A",
+              "EffectData": {
+                "EffectName": ""
+              }
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 135,
+              "ReActType": "NRT_DAMAGE_A",
+              "EffectData": {
+                "EffectName": ""
+              }
+            }
+          ],
+          "SoundEvents": [
+            {
+              "EventFrame": 0,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_ATTACK.wav"
+              ]
+            },
+            {
+              "EventFrame": 23,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_ATTACK_02.wav"
+              ]
+            },
+            {
+              "EventFrame": 45,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_ATTACK_03.wav"
+              ]
+            },
+            {
+              "EventFrame": 64,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_ATTACK_04.wav"
+              ]
+            },
+            {
+              "EventFrame": 77,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_ATTACK_05.wav"
+              ]
+            },
+            {
+              "EventFrame": 97,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_ATTACK_06.wav"
+              ]
+            },
+            {
+              "EventFrame": 111,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_ATTACK_07.wav"
+              ]
+            }
+          ]
+        },
+        {
+          "StateName": "USN_SPECIAL",
+          "UseInternalCamera": true,
+          "StartUnitShow": {
+            "ShowOffMyTeam": true,
+            "ShowOffEnemy": true,
+            "ShowOnTarget": true,
+            "ShowOnTargetVfx": true,
+            "FormationEnemy": "SFT_DISPARITY_WINGS_SPECIAL_01"
+          },  
+          "ShowEvents": [
+            {
+              "AnimTime": true,
+              "EventFrame": 120,
+              "ShowUnitHudOnTarget": true,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_SPECIAL_02"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 140,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_SPECIAL_03"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 157,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_SPECIAL_04"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 159,
+              "ShowOffTarget": true,
+            }
+          ],
+          "AttackEvents": [
+            {
+              "AnimTime": true,
+              "EventFrame": 120,
+              "ReActType": "NRT_DAMAGE_A",
+              "EffectData": {
+                "EffectName": ""
+              }
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 140,
+              "ReActType": "NRT_DAMAGE_A",
+              "EffectData": {
+                "EffectName": ""
+              }
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 157,
+              "ReActType": "NRT_DAMAGE_A",
+              "EffectData": {
+                "EffectName": ""
+              }
+            }
+          ],
+          "SoundEvents": [
+            {
+              "EventFrame": 0,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_SPECIAL_ATTACK.wav"
+              ]
+            },
+            {
+              "EventFrame": 36,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_SPECIAL_ATTACK_02.wav"
+              ]
+            },
+            {
+              "EventFrame": 82,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_SPECIAL_ATTACK_03.wav"
+              ]
+            },
+            {
+              "EventFrame": 116,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_SPECIAL_ATTACK_04.wav"
+              ]
+            },
+            {
+              "EventFrame": 154,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_SPECIAL_ATTACK_05.wav"
+              ]
+            }
+          ]
+        },
+        {
+          "StateName": "USN_HYPER",
+          "PlaySkillCutIn": false,
+          "BattleMapSceneName": "",
+          "StartUnitShow": {            
+          "ShowUnitHudOffEnemy" :true
+          },  
+          "ShowEvents": [
+            {
+              "AnimTime": true,
+              "EventFrame": 75,
+              "ShowOffEnemy" :true
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 270,
+              "ShowUnitHudOnEnemy": true,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_01"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 272,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_02"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 274,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_03"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 276,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_04"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 278,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_05"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 280,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_06"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 282,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_07"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 284,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_08"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 286,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_09"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 288,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_10"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 290,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_11"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 292,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_12"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 294,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_13"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 296,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_14"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 298,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_15"
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 300,
+              "FormationEnemy": "SFT_DISPARITY_WINGS_HYPER_16"
+            },
+          ],
+          "AttackEvents": [
+            {
+              "AnimTime": true,
+              "EventFrame": 215,
+              "ReActType": "NRT_DAMAGE_A",
+              "EffectData": {
+                "EffectName": ""
+              }
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 270,
+              "ReActType": "NRT_DAMAGE_A",
+              "EffectData": {
+                "EffectName": ""
+              }
+            }
+          ],
+          "SoundEvents": [
+            {
+              "EventFrame": 0,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_HYPER_ATTACK.wav"
+              ]
+            },
+            {
+              "EventFrame": 24,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_HYPER_ATTACK_02.wav"
+              ]
+            },
+            {
+              "EventFrame": 85,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_HYPER_ATTACK_03.wav"
+              ]
+            },
+            {
+              "EventFrame": 147,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_HYPER_ATTACK_04.wav"
+              ]
+            },
+            {
+              "EventFrame": 194,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_HYPER_ATTACK_05.wav"
+              ]
+            },
+            {
+              "EventFrame": 199,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_HYPER_ATTACK_06.wav"
+              ]
+            },
+            {
+              "EventFrame": 207,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_HYPER_ATTACK_07.wav"
+              ]
+            },
+            {
+              "EventFrame": 229,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_HYPER_ATTACK_08.wav"
+              ]
+            },
+            {
+              "EventFrame": 258,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_HYPER_ATTACK_09.wav"
+              ]
+            }
+          ]
+        },
+        {
+          "StateName": "USN_DYING",
+          "AnimLoop": false,
+          "SeeTarget": false,
+          "DyingDissolveStartTime": 0,
+          "DyingStateTimeChangeStateTime": 8,
+          "DyingStateTimeChangeState": "USN_DIE",
+          "SoundEvents": [
+            {
+              "EventFrame": 0,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_DYING.wav"
+              ]
+            },     
+            {
+              "EventFrame": 51,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_DYING_02.wav"
+              ]
+            },
+            {
+              "EventFrame": 76,
+              "listSoundName": [
+                "UNIT_MON_DISPARITY_WINGS_DYING_03.wav"
+              ]
+            }  
+          ]
+        }
+      ]
+    }
+  }

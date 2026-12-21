@@ -26,12 +26,11 @@
       "UnitTalk_TWN": "為了尋找訓練用的資料造訪圖書館時，我遇見了亞瑟菈。",
       "UnitTalk_FRA": "En visitant la bibliothèque pour trouver des documents pour l'entraînement, j'ai vu Asherah.",
       "UnitTalk_DEU": "Als ich die Bibliothek besuchte, um Materialien für das Training zu sammeln, sah ich Asherah dort.",
-      "UnitTalk_ESP": "Vi a Ashera en la biblioteca que visitamos para buscar materiales para el entrenamiento.",
-      "UnitTalk_PRT": "Enquanto visitava a biblioteca para pegar materiais para o treino, vi Asherah lá.",
+      "UnitTalk_ESP": "Vi a Asera en la biblioteca buscando material para entrenar.",
+      "UnitTalk_PRT": "Vi Asherah na biblioteca onde fui buscar materiais para o treino.",
       "UnitTalk_THA": "ฉันเห็นอาเชราที่ห้องสมุดที่ฉันมาหาข้อมูลสำหรับฝึกซ้อม",
       "UnitTalk_IND": "Saat mencari materi untuk latihan, aku melihat Asherah di perpustakaan.",
       "UnitTalk_VIE": "Tôi thấy Ashera ở thư viện, nơi tôi đến để tìm tài liệu cho buổi huấn luyện.",
-      "UnitTalk_HIN": "प्रशिक्षण के लिए सामग्री लेने पुस्तकालय गया था, तभी मैंने अशेरा को वहाँ देखा।",
       "TalkTime": 0.03
     },
     {
@@ -62,7 +61,6 @@
       "UnitTalk_THA": "เธอกำลังตั้งใจอ่านอะไรบางอย่างอยู่ โดยมีหนังสือหนาเตอะวางซ้อนกันเต็มไปหมด",
       "UnitTalk_IND": "Dikelilingi tumpukan buku tebal, dia tampak asyik membaca sesuatu.",
       "UnitTalk_VIE": "Cô ấy đang chăm chú đọc một cuốn sách dày cộp, xung quanh là những chồng sách cao ngất.",
-      "UnitTalk_HIN": "वह मोटी-मोटी किताबें ढेर करके कुछ ध्यान से पढ़ रही थी।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -86,8 +84,7 @@
           "JumpAnchorStringId_PRT": "O que você está lendo?",
           "JumpAnchorStringId_THA": "อ่านหนังสืออะไรอยู่เหรอ?",
           "JumpAnchorStringId_IND": "Apa yang sedang kamu baca?",
-          "JumpAnchorStringId_VIE": "Cậu đang đọc sách gì vậy?",
-          "JumpAnchorStringId_HIN": "कौन सी किताब पढ़ रही हो?"
+          "JumpAnchorStringId_VIE": "Cậu đang đọc sách gì vậy?"
         }
       ]
     },
@@ -114,7 +111,6 @@
       "UnitTalk_THA": "อ๊า! กัปตัน?!",
       "UnitTalk_IND": "Oh! Kapten?!",
       "UnitTalk_VIE": "Á! Đội trưởng?!",
-      "UnitTalk_HIN": "अरे! कप्तान?!",
       "TalkTime": 0.03
     },
     {
@@ -136,7 +132,6 @@
       "UnitTalk_THA": "ท-ทำไมถึงมาอยู่ที่นี่คะ? ",
       "UnitTalk_IND": "K-kenapa kamu ada di sini?",
       "UnitTalk_VIE": "S-sao cậu lại ở đây? ",
-      "UnitTalk_HIN": "त-तुम यहाँ क्या कर रहे हो?",
       "TalkTime": 0.03
     },
     {
@@ -159,8 +154,8 @@
       "UnitTalk_THA": "หรือว่าถึงเวลาฝึกซ้อมแล้วเหรอคะ? ",
       "UnitTalk_IND": "Apa sudah waktunya latihan?",
       "UnitTalk_VIE": "Chẳng lẽ đã đến giờ huấn luyện rồi sao? ",
-      "UnitTalk_HIN": "कहीं प्रशिक्षण का समय तो नहीं हो गया?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "DOUBT"
     },
     {
       "Uid": 9,
@@ -181,7 +176,6 @@
       "UnitTalk_THA": "ฉันคิดว่ายังเหลือเวลาอีกนิดหน่อยแท้ ๆ…",
       "UnitTalk_IND": "Padahal kupikir masih ada sedikit waktu…",
       "UnitTalk_VIE": "Tôi cứ nghĩ vẫn còn một chút thời gian nữa chứ…",
-      "UnitTalk_HIN": "मुझे लगा अभी थोड़ा समय बाकी है…",
       "TalkTime": 0.03
     },
     {
@@ -204,8 +198,7 @@
           "JumpAnchorStringId_PRT": "Hora de descansar.",
           "JumpAnchorStringId_THA": "ไม่หรอก ยังเป็นเวลาพักอยู่ครับ",
           "JumpAnchorStringId_IND": "Istirahat sebentar.",
-          "JumpAnchorStringId_VIE": "Không, vẫn còn giờ nghỉ mà.",
-          "JumpAnchorStringId_HIN": "नहीं, अभी भी ब्रेक का समय है।"
+          "JumpAnchorStringId_VIE": "Không, vẫn còn giờ nghỉ mà."
         }
       ]
     },
@@ -229,8 +222,7 @@
           "JumpAnchorStringId_PRT": "Eu só vim procurar alguns materiais.",
           "JumpAnchorStringId_THA": "ฉันมาหาข้อมูลเท่านั้นเองครับ",
           "JumpAnchorStringId_IND": "Aku hanya di sini untuk mencari beberapa materi.",
-          "JumpAnchorStringId_VIE": "Tôi chỉ đến đây để tìm tài liệu thôi.",
-          "JumpAnchorStringId_HIN": "मैं बस कुछ सामग्री ढूँढने आया हूँ।"
+          "JumpAnchorStringId_VIE": "Tôi chỉ đến đây để tìm tài liệu thôi."
         }
       ]
     },
@@ -256,8 +248,8 @@
       "UnitTalk_THA": "เฮ้อ ตกใจหมดเลยค่ะ!",
       "UnitTalk_IND": "Fiuh, kamu mengagetkanku!",
       "UnitTalk_VIE": "Phù, cậu làm tôi giật mình đấy!",
-      "UnitTalk_HIN": "उफ़्फ़, तुमने मुझे डरा दिया!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "HAPPY"
     },
     {
       "Uid": 13,
@@ -278,7 +270,6 @@
       "UnitTalk_THA": "ฉันนึกว่าตัวเองจำเวลาผิดซะอีก",
       "UnitTalk_IND": "Aku hampir mengira aku salah waktu lagi.",
       "UnitTalk_VIE": "Tôi cứ tưởng mình lại nhầm giờ nữa chứ.",
-      "UnitTalk_HIN": "मुझे लगा मैंने फिर से समय गलत समझ लिया।",
       "TalkTime": 0.03
     },
     {
@@ -301,7 +292,6 @@
       "UnitTalk_THA": "โชคดีจังค่ะ ฉันจะพลาดการฝึกซ้อมที่กัปตันเป็นคนสอนไม่ได้เด็ดขาด",
       "UnitTalk_IND": "Syukurlah. Aku tidak mau melewatkan latihan yang dipimpin Kapten.",
       "UnitTalk_VIE": "May quá. Tôi không thể bỏ lỡ buổi huấn luyện do Đội trưởng hướng dẫn được.",
-      "UnitTalk_HIN": "शुक्र है। मैं कप्तान के प्रशिक्षण को छोड़ नहीं सकती।",
       "TalkTime": 0.03
     },
     {
@@ -324,8 +314,7 @@
           "JumpAnchorStringId_PRT": "O que você estava lendo com tanto entusiasmo?",
           "JumpAnchorStringId_THA": "เธออ่านอะไรอย่างกระตือรือร้นขนาดนั้นครับ?",
           "JumpAnchorStringId_IND": "Apa yang kamu baca dengan begitu semangat?",
-          "JumpAnchorStringId_VIE": "Cậu đang đọc gì mà chăm chú vậy?",
-          "JumpAnchorStringId_HIN": "तुम इतनी उत्सुकता से क्या पढ़ रही थी?"
+          "JumpAnchorStringId_VIE": "Cậu đang đọc gì mà chăm chú vậy?"
         }
       ]
     },
@@ -341,14 +330,13 @@
       "UnitTalk_JPN": "うん？これのこと？えぇっと…これは…",
       "UnitTalk_CHN": "嗯？这个？啊…这个是…",
       "UnitTalk_TWN": "嗯？這個？啊…這個是…",
-      "UnitTalk_FRA": "Hein ? Ça ? Ah… c'est… euh…",
+      "UnitTalk_FRA": "Hein ? Ça ? Ahh… C'est que…",
       "UnitTalk_DEU": "Äh? Das hier? Ach so… das ist also…",
       "UnitTalk_ESP": "¿Eh? ¿Esto? Ah, esto es… bueno…",
       "UnitTalk_PRT": "Ah, isso? Isso é… bem…",
       "UnitTalk_THA": "อืม? นี่เหรอคะ? อ๋อ… นี่ก็คือ…",
       "UnitTalk_IND": "Oh, ini? Ini… yah…",
       "UnitTalk_VIE": "Hả? Cái này á? À à… cái này thì…",
-      "UnitTalk_HIN": "उह? यह? आहा… यह तो मतलब…",
       "TalkTime": 0.03
     },
     {
@@ -371,7 +359,6 @@
       "UnitTalk_THA": "ถ้าให้พูดก็คือ… อืม-",
       "UnitTalk_IND": "Kalau harus dibilang, um…",
       "UnitTalk_VIE": "Nếu phải nói thì… ừm-",
-      "UnitTalk_HIN": "अगर मुझे कहना पड़े… उम-",
       "TalkTime": 0.03
     },
     {
@@ -393,7 +380,6 @@
       "UnitTalk_THA": "มันเป็นหนังสือเกี่ยวกับ <color=#F7BE45>ผู้กอบกู้ดวงดาว</color> ค่ะ…",
       "UnitTalk_IND": "Ini buku tentang <color=#F7BE45>[Penyelamat Bintang]</color>…",
       "UnitTalk_VIE": "Đây là sách về <color=#F7BE45>[Cứu tinh của vì sao]</color>…",
-      "UnitTalk_HIN": "यह <color=#F7BE45>[तारा रक्षक]</color> के बारे में एक किताब है…",
       "TalkTime": 0.03
     },
     {
@@ -416,8 +402,7 @@
           "JumpAnchorStringId_PRT": "O livro de contos de fadas que você lia quando criança?",
           "JumpAnchorStringId_THA": "หนังสือนิทานที่เธออ่านตอนเด็ก ๆ น่ะเหรอ?",
           "JumpAnchorStringId_IND": "Buku dongeng yang kamu baca waktu kecil?",
-          "JumpAnchorStringId_VIE": "Là cuốn truyện cổ tích cậu đọc hồi nhỏ sao?",
-          "JumpAnchorStringId_HIN": "वह कहानी की किताब जो तुम बचपन में पढ़ती थी?"
+          "JumpAnchorStringId_VIE": "Là cuốn truyện cổ tích cậu đọc hồi nhỏ sao?"
         }
       ]
     },
@@ -440,7 +425,6 @@
       "UnitTalk_THA": "อ๊ะ ไม่ใช่ค่ะ!",
       "UnitTalk_IND": "T-tidak, bukan!",
       "UnitTalk_VIE": "À, không phải đâu!",
-      "UnitTalk_HIN": "न-नहीं, ऐसा नहीं है!",
       "TalkTime": 0.03
     },
     {
@@ -463,7 +447,6 @@
       "UnitTalk_THA": "ถึงจะบอกว่าไม่ว่ายังไงก็ไม่ไปหาหนังสือนิทานมาอ่านแล้วก็ตามเถอะค่ะ",
       "UnitTalk_IND": "Bagaimanapun, aku tidak akan mencari buku cerita untuk dibaca lagi.",
       "UnitTalk_VIE": "Dù là tôi thì cũng không còn đi tìm truyện cổ tích để đọc nữa đâu.",
-      "UnitTalk_HIN": "मैं भी अब परियों की कहानियाँ पढ़ने के लिए नहीं घूमती।",
       "TalkTime": 0.03
     },
     {
@@ -485,7 +468,6 @@
       "UnitTalk_THA": "…ก็ไม่ใช่ว่าไม่เคยหยิบมาอ่านตอนที่อารมณ์ไม่ดีหรอกนะคะ",
       "UnitTalk_IND": "…Yah, bukan berarti aku keberatan membaca satu atau dua saat aku merasa tidak enak badan.",
       "UnitTalk_VIE": "…À, không phải là tôi không bao giờ đọc một hai cuốn khi cảm thấy không khỏe đâu nhé.",
-      "UnitTalk_HIN": "…खैर, जब मेरा मूड खराब होता है तो एक-दो पढ़ने में मुझे कोई आपत्ति नहीं होती।",
       "TalkTime": 0.03
     },
     {
@@ -508,7 +490,6 @@
       "UnitTalk_THA": "ยังไงก็ตาม นี่คือหนังสือที่ชื่อว่า <color=#F7BE45>ความลับของผู้กอบกู้ดวงดาว</color> ค่ะ",
       "UnitTalk_IND": "Bagaimanapun, buku ini berjudul <color=#F7BE45>Rahasia Penyelamat Bintang</color>.",
       "UnitTalk_VIE": "Dù sao thì, đây là cuốn sách có tên <color=#F7BE45>Bí Mật của Cứu tinh của vì sao</color>.",
-      "UnitTalk_HIN": "खैर, इस किताब का नाम है <color=#F7BE45>तारा रक्षक का रहस्य</color>।",
       "TalkTime": 0.03
     },
     {
@@ -530,7 +511,6 @@
       "UnitTalk_THA": "นั่นคือ <color=#F7BE45>101 อุปนิสัยของผู้กอบกู้ดวงดาว</color> ค่ะ",
       "UnitTalk_IND": "Dan itu adalah <color=#F7BE45>101 Kebiasaan Penyelamat Bintang</color>.",
       "UnitTalk_VIE": "Còn kia là <color=#F7BE45>101 Thói Quen của Cứu tinh của vì sao</color>.",
-      "UnitTalk_HIN": "और वह है <color=#F7BE45>तारा रक्षक की 101 आदतें</color>।",
       "TalkTime": 0.03
     },
     {
@@ -553,7 +533,6 @@
       "UnitTalk_THA": "และนั่นคือหนังสือที่ชื่อว่า <color=#F7BE45>ชีวิตส่วนตัวอันเร้นลับของผู้กอบกู้ดวงดาว</color> ค่ะ…",
       "UnitTalk_IND": "Dan itu adalah buku berjudul <color=#F7BE45>Kehidupan Rahasia Penyelamat Bintang</color>…",
       "UnitTalk_VIE": "Và kia là cuốn <color=#F7BE45>Đời Sống Riêng Tư của Cứu tinh của vì sao</color>…",
-      "UnitTalk_HIN": "और वह है <color=#F7BE45>तारा रक्षक का गुप्त जीवन</color>…",
       "TalkTime": 0.03
     },
     {
@@ -576,8 +555,7 @@
           "JumpAnchorStringId_PRT": "…",
           "JumpAnchorStringId_THA": "…",
           "JumpAnchorStringId_IND": "…",
-          "JumpAnchorStringId_VIE": "…",
-          "JumpAnchorStringId_HIN": "…"
+          "JumpAnchorStringId_VIE": "…"
         }
       ]
     },
@@ -601,8 +579,8 @@
       "UnitTalk_THA": "เอ่อ… ฮ่าฮ่า… ดูแปลกไปหน่อยใช่ไหมคะ?",
       "UnitTalk_IND": "Itu… haha… mungkin terlihat sedikit aneh?",
       "UnitTalk_VIE": "À… haha… có vẻ hơi kỳ lạ nhỉ?",
-      "UnitTalk_HIN": "शायद यह थोड़ा अजीब लगा होगा, हाहा…",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "HAPPY"
     },
     {
       "Uid": 28,
@@ -623,7 +601,6 @@
       "UnitTalk_THA": "เรื่องราวของผู้กอบกู้ดวงดาวเป็นตำนานที่โด่งดังมาก เลยมีหนังสือที่เกี่ยวข้องเยอะแยะเลยค่ะ",
       "UnitTalk_IND": "Kisah Penyelamat Bintang adalah legenda yang sangat terkenal, jadi ada banyak sekali buku yang berkaitan dengannya.",
       "UnitTalk_VIE": "Cứu tinh của sao là một truyền thuyết rất nổi tiếng nên có rất nhiều sách liên quan.",
-      "UnitTalk_HIN": "तारा रक्षक की कहानी इतनी प्रसिद्ध है कि उस पर ढेर सारी किताबें हैं।",
       "TalkTime": 0.03
     },
     {
@@ -646,7 +623,6 @@
       "UnitTalk_THA": "แน่นอนว่าในยุคนั้นมีบันทึกหลงเหลืออยู่ไม่มากนัก เลยไม่มีข้อมูลที่น่าเชื่อถือเท่าไหร่ค่ะ",
       "UnitTalk_IND": "Tentu saja, tidak banyak catatan yang tersisa dari era itu, jadi tidak banyak sumber yang kredibel.",
       "UnitTalk_VIE": "Tất nhiên, thời đại đó không còn nhiều ghi chép nên không có nhiều tài liệu đáng tin cậy.",
-      "UnitTalk_HIN": "बेशक, उस युग से बहुत कम रिकॉर्ड बचे हैं, इसलिए विश्वसनीय स्रोत ज़्यादा नहीं हैं।",
       "TalkTime": 0.03
     },
     {
@@ -668,7 +644,6 @@
       "UnitTalk_THA": "ดังนั้น ถ้าจะหาข้อมูลที่ถูกต้อง ก็ต้องค้นหาทั้งหมดเลยค่ะ",
       "UnitTalk_IND": "Itu sebabnya kamu harus menggali semuanya untuk menemukan materi yang tepat.",
       "UnitTalk_VIE": "Vì vậy, để tìm được tài liệu chính xác, phải lục tung tất cả lên.",
-      "UnitTalk_HIN": "इसलिए, कोई भी सही सामग्री खोजने के लिए आपको उन सभी को खंगालना होगा।",
       "TalkTime": 0.03
     },
     {
@@ -691,8 +666,7 @@
           "JumpAnchorStringId_PRT": "Que tipo de material você está procurando?",
           "JumpAnchorStringId_THA": "กำลังหาข้อมูลอะไรอยู่เหรอครับ?",
           "JumpAnchorStringId_IND": "Materi apa yang kamu cari?",
-          "JumpAnchorStringId_VIE": "Cô đang tìm tài liệu gì vậy?",
-          "JumpAnchorStringId_HIN": "आप क्या ढूंढ रहे हैं?"
+          "JumpAnchorStringId_VIE": "Cô đang tìm tài liệu gì vậy?"
         }
       ]
     },
@@ -716,7 +690,6 @@
       "UnitTalk_THA": "อืม… ช่วยดูนี่หน่อยได้ไหมคะ?",
       "UnitTalk_IND": "Hmm… maukah kamu melihat ini?",
       "UnitTalk_VIE": "Ừm… anh xem cái này được không?",
-      "UnitTalk_HIN": "उम… इसे ज़रा देखोगे?",
       "TalkTime": 0.03
     },
     {
@@ -738,7 +711,6 @@
       "UnitTalk_THA": "นี่คือรวมบทความที่ชื่อว่า <color=#F7BE45>การขึ้นสู่สวรรค์และคำโกหก</color> ที่เขียนโดยนักประวัติศาสตร์ที่ชื่อว่า <color=#F7BE45>เอสเทล</color> ค่ะ",
       "UnitTalk_IND": "Ini adalah kumpulan esai berjudul <color=#F7BE45>Kenaikan dan Kebohongan</color> yang ditulis oleh seorang sejarawan bernama <color=#F7BE45>Estelle</color>.",
       "UnitTalk_VIE": "Đây là tập luận văn có tên <color=#F7BE45>Thăng Thiên và Lời Nói Dối</color> do nhà sử học tên <color=#F7BE45>Estelle</color> viết.",
-      "UnitTalk_HIN": "यह <color=#F7BE45>एस्टेल</color> नाम के एक इतिहासकार का लिखा <color=#F7BE45>स्वर्गारोहण और झूठ</color> नाम का निबंध संग्रह है।",
       "TalkTime": 0.03
     },
     {
@@ -760,7 +732,6 @@
       "UnitTalk_THA": "ที่น่าสนใจคือ เนื้อหาจะเน้นไปที่การติดตามร่องรอยของผู้กอบกู้ดวงดาวหลังจากที่เขาหายตัวไปค่ะ",
       "UnitTalk_IND": "Menariknya, ini tentang melacak jejak Penyelamat Bintang setelah dia menghilang.",
       "UnitTalk_VIE": "Điểm đặc biệt là nó tập trung truy tìm hành tung của Cứu tinh của vì sao sau khi biến mất.",
-      "UnitTalk_HIN": "दिलचस्प बात यह है कि यह तारा रक्षक के गायब होने के बाद के निशानों का पता लगाने के बारे में है।",
       "TalkTime": 0.03
     },
     {
@@ -782,7 +753,6 @@
       "UnitTalk_THA": "กัปตันพอจะรู้ไหมคะว่าเกิดอะไรขึ้นกับผู้กอบกู้ดวงดาวหลังจากที่ <color=#F7BE45>ยุคมืด</color> สิ้นสุดลง?",
       "UnitTalk_IND": "Apakah kamu tahu apa yang terjadi pada Penyelamat Bintang setelah <color=#F7BE45>Zaman Kegelapan</color> berakhir?",
       "UnitTalk_VIE": "Đội trưởng có biết Cứu tinh của vì sao đã đi đâu sau khi <color=#F7BE45>Thời Đại Bóng Tối</color> kết thúc không?",
-      "UnitTalk_HIN": "क्या आप जानते हैं कि <color=#F7BE45>अंधकार युग</color> समाप्त होने के बाद तारा रक्षक का क्या हुआ?",
       "TalkTime": 0.03
     },
     {
@@ -805,8 +775,7 @@
           "JumpAnchorStringId_PRT": "…Ele é um herói famoso, então…",
           "JumpAnchorStringId_THA": "…เพราะเป็นวีรบุรุษผู้โด่งดัง…",
           "JumpAnchorStringId_IND": "…Dia adalah pahlawan terkenal, jadi…",
-          "JumpAnchorStringId_VIE": "Anh ấy là một anh hùng nổi tiếng, nên…",
-          "JumpAnchorStringId_HIN": "…वह एक प्रसिद्ध नायक है, इसलिए…"
+          "JumpAnchorStringId_VIE": "Anh ấy là một anh hùng nổi tiếng, nên…"
         }
       ]
     },
@@ -830,8 +799,7 @@
           "JumpAnchorStringId_PRT": "Talvez ele tenha vivido feliz para sempre?",
           "JumpAnchorStringId_THA": "บางทีเขาอาจจะใช้ชีวิตอย่างมีความสุขก็ได้ใช่ไหมคะ?",
           "JumpAnchorStringId_IND": "Apakah dia tidak hidup bahagia?",
-          "JumpAnchorStringId_VIE": "Có lẽ anh ấy đã sống một đời hạnh phúc?",
-          "JumpAnchorStringId_HIN": "शायद वह खुशी-खुशी रहने लगा?"
+          "JumpAnchorStringId_VIE": "Có lẽ anh ấy đã sống một đời hạnh phúc?"
         }
       ]
     },
@@ -855,8 +823,8 @@
       "UnitTalk_THA": "อย่างที่คิดไว้เลยค่ะ หัวหน้าไม่รู้สินะคะ…",
       "UnitTalk_IND": "Seperti yang kuduga, kamu tidak tahu…",
       "UnitTalk_VIE": "Quả nhiên là anh không biết…",
-      "UnitTalk_HIN": "जैसा कि अपेक्षित था, आपको इसकी जानकारी नहीं है…",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SERIOUS"
     },
     {
       "Uid": 39,
@@ -877,7 +845,6 @@
       "UnitTalk_THA": "ผู้กอบกู้ดวงดาว… ว่ากันว่าได้ <color=#F7BE45>พ้นพ้น</color> เมื่อสิ้นสุดยุคมืดค่ะ",
       "UnitTalk_IND": "Penyelamat Bintang… dikatakan telah <color=#F7BE45>naik</color> pada akhir Zaman Kegelapan.",
       "UnitTalk_VIE": "Người Cứu tinh của vì sao… được cho là đã <color=#F7BE45>thăng thiên</color> vào cuối Thời Đại Bóng Tối.",
-      "UnitTalk_HIN": "तारा रक्षक… के बारे में कहा जाता है कि वह अंधकार युग के अंत में <color=#F7BE45>आरोहण</color> कर गए थे।",
       "TalkTime": 0.03
     },
     {
@@ -900,8 +867,7 @@
           "JumpAnchorStringId_PRT": "…Ascendeu?",
           "JumpAnchorStringId_THA": "…การขึ้นสู่?",
           "JumpAnchorStringId_IND": "…Naik?",
-          "JumpAnchorStringId_VIE": "…Thăng thiên?",
-          "JumpAnchorStringId_HIN": "…आरोहण?"
+          "JumpAnchorStringId_VIE": "…Thăng thiên?"
         }
       ]
     },
@@ -924,7 +890,6 @@
       "UnitTalk_THA": "ใช่ค่ะ เป็นคนเดียวในบรรดาสหายของผู้กอบกู้ดวงดาวที่ถูกกล่าวถึง",
       "UnitTalk_IND": "Ya. Satu-satunya rekan Penyelamat Bintang yang diketahui.",
       "UnitTalk_VIE": "Đúng vậy. Người đồng hành duy nhất được biết đến của Người Cứu tinh của vì sao.",
-      "UnitTalk_HIN": "हाँ। तारा-उद्धारक के एकमात्र ज्ञात साथी।",
       "TalkTime": 0.03
     },
     {
@@ -946,7 +911,6 @@
       "UnitTalk_THA": "ท่านแม่มดผู้ยิ่งใหญ่ อลิเซีย ผู้ก่อตั้งหน่วยสังเกตการณ์เนบิวลาเป็นคนบอกค่ะ",
       "UnitTalk_IND": "Itu dikatakan oleh Grand Witch Alicia, pendiri Nebula Observation Agency ini.",
       "UnitTalk_VIE": "Đại Phù Thủy Alicia, người sáng lập Cơ Quan Quan Sát Tinh Vân, đã nói như vậy.",
-      "UnitTalk_HIN": "नेबुला ऑब्ज़र्वेशन एजेंसी की संस्थापक, ग्रैंड विच एलिसिया ने कहा था।",
       "TalkTime": 0.03
     },
     {
@@ -968,7 +932,6 @@
       "UnitTalk_THA": "ผู้กอบกู้ดวงดาวได้ยุติยุคมืดและขึ้นสู่สวรรค์แล้ว…",
       "UnitTalk_IND": "Sang Penyelamat Bintang mengakhiri Zaman Kegelapan dan naik ke surga…",
       "UnitTalk_VIE": "Rằng Người Cứu tinh của vì sao đã kết thúc Thời Đại Bóng Tối và thăng thiên…",
-      "UnitTalk_HIN": "कि तारा-उद्धारक ने अंधकार के युग को समाप्त किया और स्वर्गारोहण किया।",
       "TalkTime": 0.03
     },
     {
@@ -991,8 +954,7 @@
           "JumpAnchorStringId_PRT": "Isso não é só uma forma indireta de dizer que ele morreu?",
           "JumpAnchorStringId_THA": "นั่นก็แค่พูดอ้อม ๆ ว่าตายไปแล้วไม่ใช่เหรอคะ?",
           "JumpAnchorStringId_IND": "Bukankah itu hanya cara bertele-tele untuk mengatakan dia meninggal?",
-          "JumpAnchorStringId_VIE": "Đó chẳng phải chỉ là một cách nói vòng vo rằng anh ấy đã chết sao?",
-          "JumpAnchorStringId_HIN": "क्या यह सिर्फ यह कहने का एक घुमावदार तरीका नहीं है कि वह मर गया?"
+          "JumpAnchorStringId_VIE": "Đó chẳng phải chỉ là một cách nói vòng vo rằng anh ấy đã chết sao?"
         }
       ]
     },
@@ -1019,7 +981,6 @@
       "UnitTalk_THA": "ไม่จริงค่ะ! ไม่ใช่แบบนั้น!",
       "UnitTalk_IND": "Tidak, itu TIDAK benar!",
       "UnitTalk_VIE": "Không, không phải vậy đâu!",
-      "UnitTalk_HIN": "नहीं, यह सच नहीं है!",
       "TalkTime": 0.03,
       "AmbientSound": "0.3"
     },
@@ -1043,8 +1004,7 @@
           "JumpAnchorStringId_PRT": "…Que susto!",
           "JumpAnchorStringId_THA": "…ตกใจหมดเลย",
           "JumpAnchorStringId_IND": "…Kaget aku.",
-          "JumpAnchorStringId_VIE": "…Tôi bị giật mình.",
-          "JumpAnchorStringId_HIN": "…चौंक गया।"
+          "JumpAnchorStringId_VIE": "…Tôi bị giật mình."
         }
       ]
     },
@@ -1070,7 +1030,6 @@
       "UnitTalk_THA": "ขะ…ขอโทษค่ะ… ฉันอารมณ์ขึ้นไปหน่อย",
       "UnitTalk_IND": "M-maaf… Aku sedikit emosional.",
       "UnitTalk_VIE": "X-xin lỗi… Tớ hơi xúc động một chút.",
-      "UnitTalk_HIN": "क्ष-क्षमा करें… मैं थोड़ी भावुक हो गई थी।",
       "TalkTime": 0.03
     },
     {
@@ -1093,7 +1052,6 @@
       "UnitTalk_THA": "ถ้าดูจากบันทึก ท่านอลิเซียจะพูดชัดเจนเสมอว่าคนที่ตายไปแล้วก็คือตายไปแล้วค่ะ",
       "UnitTalk_IND": "Jika kau melihat catatan, Alicia sangat jelas ketika menyatakan bahwa seseorang telah meninggal.",
       "UnitTalk_VIE": "Nếu cậu xem hồ sơ, Alicia rất rõ ràng khi nói rằng ai đó đã chết.",
-      "UnitTalk_HIN": "रिकॉर्ड्स को देखें तो एलिसिया बहुत स्पष्ट होती हैं जब वह कहती हैं कि कोई मर गया है।",
       "TalkTime": 0.03
     },
     {
@@ -1110,12 +1068,11 @@
       "UnitTalk_TWN": "用<color=#F7BE45>升天</color>這種曖昧說法的，只有星之救援者一個人而已。 ",
       "UnitTalk_FRA": "Utiliser un terme aussi vague que <color=#F7BE45>l'Ascension</color> est la seule fois que le Sauveur des Étoiles l'a fait.",
       "UnitTalk_DEU": "Das einzige Mal, dass sie einen so vagen Begriff wie <color=#F7BE45>aufgestiegen</color> verwendete, war für den Sternenretter. ",
-      "UnitTalk_ESP": "La única vez que usó un término tan vago como <color=#F7BE45>ascendió</color> fue para el Star Savior.",
+      "UnitTalk_ESP": "Solo el Salvador Estelar usó una expresión tan ambigua como <color=#F7BE45>Ascensión</color>.",
       "UnitTalk_PRT": "A única vez que ele usou um termo tão vago como <color=#F7BE45>ascendeu</color> foi para o Salvador Estelar.",
       "UnitTalk_THA": "มีแค่ผู้กอบกู้ดวงดาวคนเดียวเท่านั้นที่ใช้คำกำกวมอย่าง <color=#F7BE45>การขึ้นสู่</color> ค่ะ",
       "UnitTalk_IND": "Hanya satu <color=#F7BE45>Penyelamat Bintang</color> yang menggunakan istilah samar seperti 'naik' saja.",
       "UnitTalk_VIE": "Lần duy nhất cô ấy dùng một thuật ngữ mơ hồ như <color=#F7BE45>thăng thiên</color> là dành cho Người Cứu tinh của vì sao. ",
-      "UnitTalk_HIN": "उन्होंने <color=#F7BE45>आरोहण</color> जैसा अस्पष्ट शब्द केवल तारा रक्षक के लिए इस्तेमाल किया था।",
       "TalkTime": 0.03
     },
     {
@@ -1131,14 +1088,13 @@
       "UnitTalk_JPN": "だからほとんどの人は、星の救援者は死んだっていうけど…",
       "UnitTalk_CHN": "所以大多数人都说他死了，也都是这么认为…",
       "UnitTalk_TWN": "所以大多數人都說他死了，也都是這麼認為…",
-      "UnitTalk_FRA": "Alors, on dit que la plupart sont morts, mais…",
-      "UnitTalk_DEU": "Auch sagen die meisten, dass sie gestorben sind…",
+      "UnitTalk_FRA": "C'est pour ça que la plupart disent qu'ils sont morts, et c'est ce que tout le monde pense, mais…",
+      "UnitTalk_DEU": "Deshalb sagen und glauben alle, dass die meisten gestorben sind, aber…",
       "UnitTalk_ESP": "Así que la mayoría murió, pero así se piensa…",
-      "UnitTalk_PRT": "Então, a maioria diz que a maioria morreu…",
+      "UnitTalk_PRT": "Portanto, a maioria morreu, dizem eles, e pensam assim, mas…",
       "UnitTalk_THA": "ดังนั้นคนส่วนใหญ่จึงคิดว่าท่านตายไปแล้ว… แต่…",
       "UnitTalk_IND": "Jadi kebanyakan orang mengatakan bahwa kebanyakan orang mati, dan begitulah mereka berpikir…",
-      "UnitTalk_VIE": "Vì vậy, hầu hết mọi người đều nói rằng người cứu tinh của sao đã chết… nhưng…",
-      "UnitTalk_HIN": "इसलिए ज़्यादातर लोग कहते हैं कि तारा रक्षक मर चुके हैं…",
+      "UnitTalk_VIE": "Thế nên mọi người mới nói và nghĩ rằng hầu hết đều đã chết, nhưng…",
       "TalkTime": 0.03
     },
     {
@@ -1160,7 +1116,6 @@
       "UnitTalk_THA": "ก็ยังมีบางคนที่คิดว่าท่านยังมีชีวิตอยู่ค่ะ",
       "UnitTalk_IND": "Tapi beberapa orang masih berpikir dia hidup.",
       "UnitTalk_VIE": "Vẫn có những người nghĩ rằng anh ấy vẫn còn sống.",
-      "UnitTalk_HIN": "लेकिन कुछ लोग अभी भी सोचते हैं कि वह जीवित हैं।",
       "TalkTime": 0.03
     },
     {
@@ -1182,7 +1137,6 @@
       "UnitTalk_THA": "ดังนั้นฉันจึงอยากรู้ว่าเกิดอะไรขึ้นกับผู้กอบกู้ดวงดาวกันแน่ค่ะ",
       "UnitTalk_IND": "Jadi aku ingin tahu bagaimana tepatnya Star Savior itu menjadi seperti ini.",
       "UnitTalk_VIE": "Và tớ muốn biết chính xác điều gì đã xảy ra với Người Cứu tinh của vì sao.",
-      "UnitTalk_HIN": "और मैं जानना चाहती हूँ कि तारा रक्षक के साथ वास्तव में क्या हुआ था।",
       "TalkTime": 0.03
     },
     {
@@ -1199,14 +1153,13 @@
           "JumpAnchorStringId_JPN": "それを知ってどうするんだ？",
           "JumpAnchorStringId_CHN": "知道这个有什么用？",
           "JumpAnchorStringId_TWN": "知道這個有什麼用？",
-          "JumpAnchorStringId_FRA": "Qu'est-ce que tu veux en savoir ?",
+          "JumpAnchorStringId_FRA": "Qu'est-ce que tu vas en faire ?",
           "JumpAnchorStringId_DEU": "Was willst du damit?",
           "JumpAnchorStringId_ESP": "¿Para qué quieres saberlo?",
           "JumpAnchorStringId_PRT": "E pra que saber?",
           "JumpAnchorStringId_THA": "รู้ไปทำไมคะ?",
           "JumpAnchorStringId_IND": "Untuk apa kau ingin tahu itu?",
-          "JumpAnchorStringId_VIE": "Biết để làm gì?",
-          "JumpAnchorStringId_HIN": "तुम क्यों जानना चाहती हो?"
+          "JumpAnchorStringId_VIE": "Biết để làm gì?"
         }
       ]
     },
@@ -1225,12 +1178,11 @@
       "UnitTalk_TWN": "…上次我說過，我的夢想是成為像星之救援者那樣偉大的救援者吧？",
       "UnitTalk_FRA": "…Tu te souviens que j'ai dit que je voulais devenir une grande sauveuse comme le Sauveur des Étoiles ?",
       "UnitTalk_DEU": "…Weißt du noch, wie ich sagte, ich wollte ein großer Retter wie der Sternenretter werden?",
-      "UnitTalk_ESP": "…¿Recuerdas que dije que quería convertirme en una gran Salvadora como el Salvador Estelar?",
+      "UnitTalk_ESP": "¿Recuerdas que dije que quería ser un gran Salvador como el Salvador Estelar?",
       "UnitTalk_PRT": "…Lembra que eu disse que queria me tornar uma grande Salvadora como o Salvador Estelar?",
       "UnitTalk_THA": "…จำได้ไหมคะว่าครั้งที่แล้วฉันเคยบอกว่าอยากเป็นผู้กอบกู้ที่ยิ่งใหญ่เหมือนผู้กอบกู้ดวงดาว?",
       "UnitTalk_IND": "…Ingat bagaimana aku bilang aku ingin menjadi Penyelamat hebat seperti Penyelamat Bintang?",
       "UnitTalk_VIE": "…Cậu có nhớ lần trước tớ nói rằng tớ muốn trở thành một Cứu tinh vĩ đại như Cứu tinh của vì sao không?",
-      "UnitTalk_HIN": "…क्या मैंने कहा था कि मैं स्टार सेवक जैसा महान सेवक बनना चाहता हूँ?",
       "TalkTime": 0.03
     },
     {
@@ -1252,8 +1204,8 @@
       "UnitTalk_THA": "นั่นก็ไม่ใช่เรื่องโกหกหรอกค่ะ… แต่ความปรารถนาที่แท้จริงของฉันคืออย่างอื่น",
       "UnitTalk_IND": "Aku tidak berbohong… tapi impianku yang sebenarnya ada di tempat lain.",
       "UnitTalk_VIE": "Đó cũng không phải là lời nói dối… nhưng ước mơ thực sự của tớ nằm ở một nơi khác.",
-      "UnitTalk_HIN": "मैं झूठ नहीं बोल रही थी… लेकिन मेरा असली सपना कहीं और है।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 56,
@@ -1270,12 +1222,11 @@
       "UnitTalk_TWN": "我也相信…星之救援者一定還活在某個地方。",
       "UnitTalk_FRA": "Moi aussi… je crois que le Sauveur des Étoiles est toujours en vie quelque part.",
       "UnitTalk_DEU": "Ich … glaube auch, dass der Sternenretter noch da draußen ist.",
-      "UnitTalk_ESP": "Yo… también creo que el Salvador Estelar sigue por ahí.",
+      "UnitTalk_ESP": "Yo también creo que el Star Savior está vivo en alguna parte.",
       "UnitTalk_PRT": "Eu… também acredito que o Salvador Estelar ainda está por aí.",
       "UnitTalk_THA": "ฉันเองก็… คิดว่าผู้กอบกู้ดวงดาวยังมีชีวิตอยู่ที่ไหนสักแห่งค่ะ",
       "UnitTalk_IND": "Aku… juga percaya bahwa Penyelamat Bintang masih ada di luar sana.",
       "UnitTalk_VIE": "Tớ… cũng tin rằng Cứu tinh của vì sao vẫn còn ở đâu đó ngoài kia.",
-      "UnitTalk_HIN": "मैं भी…विश्वास करता हूँ कि स्टार सेवक कहीं जीवित है।",
       "TalkTime": 0.03
     },
     {
@@ -1297,7 +1248,6 @@
       "UnitTalk_THA": "และสักวันหนึ่ง เมื่อฉันได้เป็นผู้กอบกู้ที่ฉันภาคภูมิใจ ฉันอยากจะตามหาเขาและพบเขาค่ะ",
       "UnitTalk_IND": "Dan suatu hari, ketika aku sudah menjadi Penyelamat yang bisa kubanggakan, aku ingin menemukannya dan bertemu dengannya.",
       "UnitTalk_VIE": "Và một ngày nào đó, khi tớ trở thành một Cứu tinh mà tớ có thể tự hào, tớ muốn tìm và gặp anh ấy.",
-      "UnitTalk_HIN": "और किसी दिन, जब मैं एक ऐसी उद्धारकर्ता बन जाऊँगी जिस पर मुझे गर्व हो, तो मैं उसे ढूँढना और उससे मिलना चाहती हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -1320,7 +1270,6 @@
       "UnitTalk_THA": "ฉันอยากจะพบเขาและบอกเขาว่าเขาคือฮีโร่ของฉัน และฉันรักเรื่องราวของเขามากจริง ๆ ค่ะ",
       "UnitTalk_IND": "Aku ingin bertemu dengannya dan memberitahunya bahwa dia adalah pahlawanku. Bahwa aku sangat menyukai ceritanya.",
       "UnitTalk_VIE": "Tớ muốn gặp anh ấy và nói rằng anh ấy là anh hùng của tớ. Rằng tớ thực sự yêu thích những câu chuyện của anh ấy.",
-      "UnitTalk_HIN": "मैं उससे मिलकर उसे बताना चाहती हूँ कि वह मेरा हीरो है। कि मुझे उसकी कहानियाँ सच में बहुत पसंद थीं।",
       "TalkTime": 0.03
     },
     {
@@ -1342,7 +1291,6 @@
       "UnitTalk_THA": "นั่นคือความฝันที่แท้จริงของฉันค่ะ",
       "UnitTalk_IND": "Itu adalah impianku yang sesungguhnya.",
       "UnitTalk_VIE": "Đó là ước mơ thực sự của tớ.",
-      "UnitTalk_HIN": "यही मेरा सच्चा सपना है।",
       "TalkTime": 0.03
     },
     {
@@ -1365,7 +1313,6 @@
       "UnitTalk_THA": "ดวงตาของเธอเปล่งประกายที่สุดตั้งแต่ที่ผมได้พบเธอ",
       "UnitTalk_IND": "Matanya bersinar paling terang sejak aku bertemu dengannya.",
       "UnitTalk_VIE": "Đôi mắt cô ấy sáng nhất kể từ khi tôi gặp cô ấy.",
-      "UnitTalk_HIN": "जब से मैं उससे मिली थी, उसकी आँखें सबसे ज़्यादा चमक रही थीं।",
       "TalkTime": 0.03
     },
     {
@@ -1386,7 +1333,6 @@
       "UnitTalk_THA": "แม้ว่าเขาจะไม่ได้ตายในช่วง <color=#F7BE45>ยุคมืด</color> แต่โอกาสที่วีรบุรุษในอดีตจะยังมีชีวิตอยู่ก็มีน้อยนิด…",
       "UnitTalk_IND": "Meskipun dia tidak mati selama <color=#F7BE45>Zaman Kegelapan</color>, kemungkinan dia masih hidup sangat kecil…",
       "UnitTalk_VIE": "Ngay cả khi anh ấy không chết trong <color=#F7BE45>Thời Đại Hắc Ám</color>, khả năng anh ấy vẫn còn sống là rất mong manh…",
-      "UnitTalk_HIN": "भले ही वह <color=#F7BE45>अंधकार युग</color> में नहीं मरा, लेकिन उसके अभी भी जीवित होने की संभावना कम है…",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1408,7 +1354,6 @@
       "UnitTalk_THA": "แต่ผมก็ไม่จำเป็นต้องมาดับฝันของเธอหรอก",
       "UnitTalk_IND": "Tapi aku tidak perlu merusak mimpinya.",
       "UnitTalk_VIE": "Nhưng tôi không cần phải dập tắt ước mơ của cô ấy.",
-      "UnitTalk_HIN": "लेकिन मुझे उसके सपने पर पानी फेरने की कोई ज़रूरत नहीं है।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1430,7 +1375,6 @@
       "UnitTalk_THA": "ผมเองก็หวังว่าเธอจะทำความฝันให้สำเร็จได้",
       "UnitTalk_IND": "Aku juga berharap dia bisa meraih mimpinya.",
       "UnitTalk_VIE": "Tôi cũng hy vọng cô ấy có thể đạt được ước mơ của mình.",
-      "UnitTalk_HIN": "मैं भी उम्मीद करता हूँ कि वह अपना सपना पूरा कर सके।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1452,7 +1396,6 @@
       "UnitTalk_THA": "และหวังว่าผมจะสามารถช่วยเธอให้ทำเช่นนั้นได้",
       "UnitTalk_IND": "Dan aku berharap aku bisa membantunya melakukannya.",
       "UnitTalk_VIE": "Và tôi hy vọng mình có thể giúp cô ấy làm được điều đó.",
-      "UnitTalk_HIN": "और मैं उम्मीद करता हूँ कि मैं इसमें उसकी मदद कर सकूँ।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1476,8 +1419,7 @@
           "JumpAnchorStringId_PRT": "Certo, então, primeiro precisaremos completar a <color=#F7BE45>Jornada</color> para isso.",
           "JumpAnchorStringId_THA": "เอาล่ะ ถ้าอย่างนั้น ก่อนอื่นเราต้องสำเร็จ <color=#F7BE45>การเดินทาง</color> ให้ได้ก่อนนะ",
           "JumpAnchorStringId_IND": "Baiklah, kalau begitu, kita harus menyelesaikan <color=#F7BE45>Perjalanan</color> itu dulu.",
-          "JumpAnchorStringId_VIE": "Được rồi, vậy thì trước tiên chúng ta cần hoàn thành <color=#F7BE45>Hành Trình</color> cho việc đó.",
-          "JumpAnchorStringId_HIN": "ठीक है, तो उसके लिए हमें पहले <color=#F7BE45>यात्रा</color> पूरी करनी होगी।"
+          "JumpAnchorStringId_VIE": "Được rồi, vậy thì trước tiên chúng ta cần hoàn thành <color=#F7BE45>Hành Trình</color> cho việc đó."
         }
       ]
     },
@@ -1501,8 +1443,7 @@
           "JumpAnchorStringId_PRT": "É hora do treinamento.",
           "JumpAnchorStringId_THA": "ได้เวลาฝึกแล้ว",
           "JumpAnchorStringId_IND": "Sudah waktunya untuk latihan.",
-          "JumpAnchorStringId_VIE": "Đến giờ tập luyện rồi.",
-          "JumpAnchorStringId_HIN": "यह प्रशिक्षण का समय है।"
+          "JumpAnchorStringId_VIE": "Đến giờ tập luyện rồi."
         }
       ]
     },
@@ -1528,9 +1469,9 @@
       "UnitTalk_THA": "อื้อ! ไปกันเลยค่ะ กัปตัน!",
       "UnitTalk_IND": "Oke! Ayo, Kapten!",
       "UnitTalk_VIE": "Được! Đi thôi, Đội trưởng!",
-      "UnitTalk_HIN": "ठीक है! चलो चलें, कप्तान!",
       "TalkTime": 0.03,
-      "DictionaryFinalCut": true
+      "DictionaryFinalCut": true,
+      "EmotionSound": "AGREE"
     },
     {
       "Uid": 68,

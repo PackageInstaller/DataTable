@@ -1,0 +1,37 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_CONSIDER_WORM_BLACK_OPERATION_06",// 숙고자 
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_BELLWETHER_HORN_BLACK_BOSS_OP_22",// 공허개척자
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_MOON", //서브 속성 타입※※※※※※※※※※※※
+            "AddStatData": {
+              "NST_NV_RATE_DEF": -8800,// 라이브 보스 스탯이 변경되는 이슈로 해당 값으로 조정됨
+              "NST_SUPER_ARMOR": -1// 라이브 보스 스탯이 변경되는 이슈로 해당 값으로 조정됨
+            }
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_CONSIDER_WORM_BLACK_OPERATION_06",// 숙고자 
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON" //메인 속성 타입
+          }
+        ]
+      }
+    ]
+  }
+}

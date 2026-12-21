@@ -1,0 +1,1331 @@
+﻿{
+  "$schema": "../../../../../../../DataSchema/UnitScript.jsonc",
+  "_Version": 5,
+  "Data": {
+    "PresetJsonFileName": "JSON_UT_NKM_UNIT_BASE_SAVIOR.txt",
+    "UiStates": [
+      {
+        "StateName": "USN_UI_SELECTOR_INFO1_START",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "StopSoundControl": "EXCEPT_END_STATE",
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_WALK.wav"],
+          },
+        ],
+      },
+    ],
+    "BattleStates": [
+      {
+        "StateName": "USN_ASTAND_FOCUS_INFO_READY",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_DRESS_LANTERN_FOCUS_INFO_READY.wav",
+            ],
+          },
+          {
+            "EventFrame": 13,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_DRESS_LANTERN_FOCUS_INFO_READY_02.wav",
+            ],
+          },
+          {
+            "EventFrame": 39,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_DRESS_LANTERN_FOCUS_INFO_READY_03.wav",
+            ],
+          }
+        ],
+      },
+      {
+        "StateName": "USN_START",
+        "SoundEvents": [
+          {
+            "EventFrame": 4,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_START.wav"],
+          },
+          {
+            "EventFrame": 21,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_START_02.wav"],
+          },
+          {
+            "EventFrame": 44,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_START_03.wav"],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_ASTAND_ATTACK_READY",
+        "SoundEvents": [
+          {
+            "EventFrame": 3,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_ATTACK_READY.wav"],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_TURN_START_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_TURN_START_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_TURN_START_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_TURN_START_2.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList": [{}],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_ATTACK",
+        // "UseInternalCamera": true,
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 85,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY",
+            },
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 87,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY",
+            },
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 90,
+            "ReActType": "NRT_DAMAGE_B",
+            "StopTimeAtk": 0.1,
+            "StopTimeDef": 0.1,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY",
+            },
+          },
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 1,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_ATTACK.wav"],
+          },
+          {
+            "EventFrame": 40,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_ATTACK_02.wav"],
+          },
+          {
+            "EventFrame": 62,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_ATTACK_03.wav"],
+          },
+          {
+            "EventFrame": 83,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_ATTACK_04.wav"],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "UseAttackType": "NormalAttack",
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL1_START_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL1_START_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "UseAttackType": "NormalAttack",
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL1_START_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL1_START_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "UseAttackType": "NormalAttack",
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL1_START_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL1_START_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "UseAttackType": "NormalAttack",
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL1_START_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL1_START_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "UseAttackType": "CrossAttack",
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_CROSS_ATTACK_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_CROSS_ATTACK_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "UseAttackType": "CrossAttack",
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_CROSS_ATTACK_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_CROSS_ATTACK_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "UseAttackType": "CrossAttack",
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_CROSS_ATTACK_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_CROSS_ATTACK_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "UseAttackType": "CrossAttack",
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_CROSS_ATTACK_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_CROSS_ATTACK_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "UseAttackType": "RevengeAttack",
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_REVENGE_ATTACK_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_REVENGE_ATTACK_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "UseAttackType": "RevengeAttack",
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_REVENGE_ATTACK_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_REVENGE_ATTACK_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "UseAttackType": "RevengeAttack",
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_REVENGE_ATTACK_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_REVENGE_ATTACK_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "Speed2x": true,
+            "UseAttackType": "RevengeAttack",
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_REVENGE_ATTACK_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_REVENGE_ATTACK_2.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_ASTAND_SPECIAL_READY",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_SPCIAL_READY.wav"],
+          },
+          {
+            "EventFrame": 34,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_DRESS_LANTERN_SPCIAL_READY_02.wav",
+            ],
+          },
+          {
+            "EventFrame": 34,
+            "IsLoop": true,
+            "StopSoundControl": "EXCEPT_END_STATE",
+            "listSoundName": [
+              "SFX_BT_UNIT_S_DRESS_LANTERN_SPCIAL_READY_LOOP.wav",
+            ],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL2_READY_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL2_READY_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL2_READY_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL2_READY_2.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList": [{}],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_SPECIAL",
+        "InternalCameraShowUI": false,
+        "ShowFullHudTime": 79,
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,
+          "ShowOffEnemy": true,
+          "ShowOnTarget": true,
+          "FormationEnemy": "SFT_CENTER_TARGET_ONLY",
+        },
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 94,
+            "ReActType": "NRT_DAMAGE_B",
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY",
+            },
+          },
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_DRESS_LANTERN_SPCIAL_ATTACK.wav"
+            ],
+          },
+          {
+            "EventFrame": 31,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_DRESS_LANTERN_SPCIAL_ATTACK_02.wav",
+            ],
+          },
+          {
+            "EventFrame": 72,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_DRESS_LANTERN_SPCIAL_ATTACK_03.wav",
+            ],
+          },
+          {
+            "EventFrame": 93,
+            "listSoundName": [
+              "SFX_BT_UNIT_S_DRESS_LANTERN_SPCIAL_ATTACK_04.wav",
+            ],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL2_START_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL2_START_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL2_START_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL2_START_2.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL2_START_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL2_START_1.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL2_START_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL2_START_2.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_ASTAND_HYPER_READY",
+        "UseInternalCamera": true,
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_HYPER_READY.wav"],
+          },
+          {
+            "EventFrame": 25,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_HYPER_READY_02.wav"],
+          },
+          {
+            "EventFrame": 30,
+            "IsLoop": true,
+            "StopSoundControl": "EXCEPT_END_STATE",
+            "listSoundName": [
+              "SFX_BT_UNIT_S_DRESS_LANTERN_HYPER_READY_LOOP.wav",
+            ],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL3_READY_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL3_READY_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL3_READY_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL3_READY_2.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList": [{}],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_HYPER",
+        "UseInternalCamera": true,
+        "ShowFullHudTime": 182,
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,
+          "ShowOffEnemy": true,
+          "ShowOnTarget": true,
+          "FormationEnemy": "SFT_CENTER_TARGET_ONLY",
+        },
+        "ShowEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 1,
+            "ShowOffTarget": true,
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 125,
+            "ShowOnTarget": true,
+            "ShowUnitHudOffTarget": true,
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 153,
+            "ShowOffTarget": true,
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 195,
+            "ShowOffSelf": true,
+            "ShowOnTarget": true,
+            "ShowUnitHudOnTarget": true,
+          },
+        ],
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 197,
+            "ReActType": "NRT_DAMAGE_B",
+            "StopTimeAtk": 0.1,
+            "StopTimeDef": 0.1,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY",
+            },
+          },
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_HYPER_ATTACK.wav"],
+          },
+          {
+            "EventFrame": 40,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_HYPER_ATTACK_02.wav"],
+          },
+          {
+            "EventFrame": 73,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_HYPER_ATTACK_03.wav"],
+          },
+          {
+            "EventFrame": 95,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_HYPER_ATTACK_04.wav"],
+          },
+          {
+            "EventFrame": 124,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_HYPER_ATTACK_05.wav"],
+          },
+          {
+            "EventFrame": 152,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_HYPER_ATTACK_06.wav"],
+          },
+          {
+            "EventFrame": 194,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_HYPER_ATTACK_07.wav"],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL3_START_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL3_START_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL3_START_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL3_START_2.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL3_START_1_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL3_START_1_1.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL3_START_2_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_SKILL3_START_2_1.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_NOVA_BURST",
+        "VfxNovaBurstFrame": 60,
+        "SoundEvents": [
+          {
+            "EventFrame": 6,
+            "listSoundName": ["SFX_BATTLE_COMMON_NOVA_BURST_ACTIVE.wav"],
+          },
+          {
+            "EventFrame": 31,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_NOVA_BURST.wav"],
+          },
+          {
+            "EventFrame": 52,
+            "listSoundName": ["SFX_BATTLE_COMMON_NOVA_BURST_IMPACT.wav"],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 1,
+                "VoiceName": "UNIT_1065_BT_NOVA_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_NOVA_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_NOVA_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_NOVA_2.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_NOVA_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_NOVA_1.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_NOVA_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_NOVA_2.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_DYING",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_DYING.wav"],
+          },
+          {
+            "EventFrame": 20,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_DYING_02.wav"],
+          },
+          {
+            "EventFrame": 35,
+            "listSoundName": ["SFX_BATTLE_COMMON_DIE.wav"],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_DIE_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_DIE_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_DIE_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_DIE_2.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_DIE_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_DIE_1.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_DIE_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_DIE_2.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_WIN",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_WIN.wav"],
+          },
+          {
+            "EventFrame": 57,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_WIN_02.wav"],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_VICTORY_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_VICTORY_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_VICTORY_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_VICTORY_2.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_LOSE",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_LOSE.wav"],
+          },
+          {
+            "EventFrame": 8,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_LOSE_02.wav"],
+          },
+          {
+            "EventFrame": 48,
+            "listSoundName": ["SFX_BT_UNIT_S_DRESS_LANTERN_LOSE_03.wav"],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_DEFEAT_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_DEFEAT_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_DEFEAT_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1065_BT_DEFEAT_2.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_DAMAGE_A",
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_3.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_3.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_4.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_4.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_5.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_5.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_DAMAGE_B",
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_1.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_2.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_3.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_3.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_4.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_4.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_5.wav",
+              },
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_5.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_ARMOR_BREAK",
+        "BreakEvent": {
+          "BreakAnim": true,
+          "EventFrame": 15,
+        },
+        "SoundEvents": [
+          {
+            "EventFrame": 15,
+            "listSoundName": ["SFX_BATTLE_COMMON_ARMOR_BREAK_TEAR_01.wav"],
+          },
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_3.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_3.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_4.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_4.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_5.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_5.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_1.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_2.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_3.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_3.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_4.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_4.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_5.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_1005_BT_DAMAGE_5.wav",
+              },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+}

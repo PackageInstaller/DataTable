@@ -1,0 +1,97 @@
+﻿{
+    "$schema" :"../../../../../DataSchema/Exported.jsonc",
+    "$comment": "name: ASYNC_TOURNAMENT/ASYNC_TOURNAMENT_ENEMY_POWER_GROUP_TEMPLET",
+    "_Version": 0,
+    "Data": [
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "EnemyPowerGroupId" : 900,
+          "RepeatCount" : 1,
+          "EnhanceStep" : 1,
+          "EnhanceATK" : 1000,
+          "EnhanceHP" : 1000,
+          "EnhanceDEF" : 100
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "EnemyPowerGroupId" : 900,
+          "RepeatCount" : 2,
+          "EnhanceStep" : 2,
+          "EnhanceATK" : 2000,
+          "EnhanceHP" : 2000,
+          "EnhanceDEF" : 2000
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "EnemyPowerGroupId" : 900,
+          "RepeatCount" : 3,
+          "EnhanceStep" : 2,
+          "EnhanceATK" : 2000,
+          "EnhanceHP" : 2000,
+          "EnhanceDEF" : 2000
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "EnemyPowerGroupId" : 900,
+          "RepeatCount" : 4,
+          "EnhanceStep" : 3,
+          "EnhanceATK" : 3000,
+          "EnhanceHP" : 3000,
+          "EnhanceDEF" : 3000
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "EnemyPowerGroupId" : 900,
+          "RepeatCount" : 5,
+          "EnhanceStep" : 4,
+          "EnhanceATK" : 4000,
+          "EnhanceHP" : 4000,
+          "EnhanceDEF" : 4000
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "EnemyPowerGroupId" : 900,
+          "RepeatCount" : 6,
+          "EnhanceStep" : 4,
+          "EnhanceATK" : 4000,
+          "EnhanceHP" : 4000,
+          "EnhanceDEF" : 4000
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "EnemyPowerGroupId" : 900,
+          "RepeatCount" : 7,
+          "EnhanceStep" : 5,
+          "EnhanceATK" : 5000,
+          "EnhanceHP" : 5000,
+          "EnhanceDEF" : 5000
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "EnemyPowerGroupId" : 900,
+          "RepeatCount" : 8,
+          "EnhanceStep" : 5,
+          "EnhanceATK" : 5000,
+          "EnhanceHP" : 5000,
+          "EnhanceDEF" : 5000
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "EnemyPowerGroupId" : 900,
+          "RepeatCount" : 9,
+          "EnhanceStep" : 6,
+          "EnhanceATK" : 6000,
+          "EnhanceHP" : 6000,
+          "EnhanceDEF" : 6000
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "EnemyPowerGroupId" : 900,
+          "RepeatCount" : 10,
+          "EnhanceStep" : 6,
+          "EnhanceATK" : 6000,
+          "EnhanceHP" : 6000,
+          "EnhanceDEF" : 6000
+        }
+    ]
+}

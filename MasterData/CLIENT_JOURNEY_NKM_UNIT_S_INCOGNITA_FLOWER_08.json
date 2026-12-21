@@ -24,14 +24,13 @@
       "UnitTalk_JPN": "突然駅に呼び出すなんて、何の用だ？",
       "UnitTalk_CHN": "你突然把我叫出来，有什么事？",
       "UnitTalk_TWN": "你突然把我叫出來，有什麼事？",
-      "UnitTalk_FRA": "M'appeler à la gare comme ça, qu'est-ce qui se passe ?",
+      "UnitTalk_FRA": "Me faire venir subitement à la gare… Qu'est-ce qu'il y a ?",
       "UnitTalk_DEU": "Mich plötzlich zum Bahnhof zu rufen, was ist los?",
       "UnitTalk_ESP": "¿Por qué me llamas a la estación de repente? ¿Qué pasa?",
       "UnitTalk_PRT": "Me chamando para a Estação de Trem do nada, qual o motivo?",
       "UnitTalk_THA": "เรียกฉันมาที่สถานีรถไฟกะทันหันแบบนี้ มีเรื่องอะไรเหรอ?",
       "UnitTalk_IND": "Tiba-tiba memanggilku ke stasiun, ada apa?",
       "UnitTalk_VIE": "Tự dưng gọi tôi ra ga, có chuyện gì vậy?",
-      "UnitTalk_HIN": "अचानक स्टेशन पर बुला लिया, यह किस विषय में है?",
       "TalkTime": 0.03
     },
     {
@@ -52,8 +51,7 @@
           "JumpAnchorStringId_PRT": "A razão pela qual te chamei aqui hoje é…",
           "JumpAnchorStringId_THA": "เหตุผลที่ฉันเรียกคุณมาที่นี่วันนี้ก็คือ…",
           "JumpAnchorStringId_IND": "Alasan aku memanggilmu ke sini hari ini adalah…",
-          "JumpAnchorStringId_VIE": "Lý do tôi gọi cô đến đây hôm nay là…",
-          "JumpAnchorStringId_HIN": "आज मैंने तुम्हें यहाँ बुलाने का कारण है…"
+          "JumpAnchorStringId_VIE": "Lý do tôi gọi cô đến đây hôm nay là…"
         }
       ]
     },
@@ -81,8 +79,7 @@
           "JumpAnchorStringId_PRT": "Tcharam-!",
           "JumpAnchorStringId_THA": "ฮ่าๆ!",
           "JumpAnchorStringId_IND": "Ta-da!",
-          "JumpAnchorStringId_VIE": "Chà-chan!",
-          "JumpAnchorStringId_HIN": "टा-डा!"
+          "JumpAnchorStringId_VIE": "Chà-chan!"
         }
       ]
     },
@@ -104,7 +101,6 @@
       "UnitTalk_THA": "<color=#F7BE45>ตั๋วรถไฟสุ่มเที่ยว</color>…?",
       "UnitTalk_IND": "<color=#F7BE45>Tiket Kereta Api Acak</color>…?",
       "UnitTalk_VIE": "<color=#F7BE45>Vé tàu ngẫu nhiên</color>…?",
-      "UnitTalk_HIN": "<color=#F7BE45>यादृच्छिक ट्रेन यात्रा टिकट</color>…?",
       "TalkTime": 0.03
     },
     {
@@ -124,7 +120,6 @@
       "UnitTalk_THA": "มันคืออะไรกันเนี่ย…?",
       "UnitTalk_IND": "Apa maksudnya ini…?",
       "UnitTalk_VIE": "Cái này là gì…?",
-      "UnitTalk_HIN": "इसका मतलब क्या है…?",
       "TalkTime": 0.03
     },
     {
@@ -141,11 +136,10 @@
       "UnitTalk_FRA": "…Hein ? Ça veut dire un billet de voyage aléatoire, littéralement ?",
       "UnitTalk_DEU": "… Hää? Es ist buchstäblich ein Zufalls-Zugticket?",
       "UnitTalk_ESP": "…¿Eh? ¿Literalmente un boleto de viaje aleatorio?",
-      "UnitTalk_PRT": "…Hã? Quer dizer, literalmente, uma passagem de trem com destino aleatório?",
+      "UnitTalk_PRT": "…Hã? Quer dizer, literalmente, um bilhete de viagem com destino aleatório?",
       "UnitTalk_THA": "…หือ? หมายถึงตั๋วเดินทางแบบสุ่มตรงตัวเลยเหรอ?",
       "UnitTalk_IND": "…Hah? Maksudnya tiket perjalanan acak?",
       "UnitTalk_VIE": "…Hả? Đúng như tên gọi, là vé tàu ngẫu nhiên sao?",
-      "UnitTalk_HIN": "…हाअ? इसका शाब्दिक अर्थ है कहीं की भी यादृच्छिक यात्रा?",
       "TalkTime": 0.03
     },
     {
@@ -167,7 +161,6 @@
       "UnitTalk_THA": "นั่นหมายความว่า… เราต้องขึ้นรถไฟโดยไม่รู้ว่าจะไปที่ไหน…?",
       "UnitTalk_IND": "Jadi maksudmu… kita naik kereta tanpa tahu tujuannya…?",
       "UnitTalk_VIE": "Ý cô là… chúng ta sẽ lên một chuyến tàu mà không biết điểm đến…?",
-      "UnitTalk_HIN": "तो तुम कह रहे हो, हम बिना मंज़िल जाने ट्रेन में बैठेंगे…?",
       "TalkTime": 0.03
     },
     {
@@ -187,7 +180,6 @@
       "UnitTalk_THA": "แล้วมันเป็นสินค้าท่องเที่ยวที่ให้เดินทางไปเรื่อยเปื่อยอย่างนั้นเหรอ?",
       "UnitTalk_IND": "Dan melakukan perjalanan tanpa tujuan? Benarkah ada yang seperti itu?",
       "UnitTalk_VIE": "Và cứ thế đi du lịch sao?",
-      "UnitTalk_HIN": "और बिना किसी मकसद के यात्रा पर जाएंगे? क्या यह सच में एक चीज़ है?",
       "TalkTime": 0.03
     },
     {
@@ -208,8 +200,7 @@
           "JumpAnchorStringId_PRT": "Exatamente!",
           "JumpAnchorStringId_THA": "ใช่เลย!",
           "JumpAnchorStringId_IND": "Tepat sekali!",
-          "JumpAnchorStringId_VIE": "Đúng vậy!",
-          "JumpAnchorStringId_HIN": "बिल्कुल!"
+          "JumpAnchorStringId_VIE": "Đúng vậy!"
         }
       ]
     },
@@ -233,7 +224,6 @@
       "UnitTalk_THA": "…ไม่รู้ว่าคนงี่เง่าคนไหนเป็นคนคิดสินค้าบ้าๆ แบบนี้ขึ้นมานะ",
       "UnitTalk_IND": "…Si bodoh mana yang merencanakan produk konyol seperti ini?",
       "UnitTalk_VIE": "…Không biết tên ngốc nào đã nghĩ ra cái sản phẩm ngu xuẩn này nữa.",
-      "UnitTalk_HIN": "…किस बेवकूफ ने यह सब सोचा?",
       "TalkTime": 0.03
     },
     {
@@ -253,7 +243,6 @@
       "UnitTalk_THA": "ขอให้สนุกนะ ฉันมีงานต้องทำเยอะแยะเลย—",
       "UnitTalk_IND": "Selamat bersenang-senang. Aku ada pekerjaan yang harus ku—",
       "UnitTalk_VIE": "Đi vui vẻ nhé. Tôi có nhiều việc phải làm nên—",
-      "UnitTalk_HIN": "मज़े करो। मुझे काम करना है—",
       "TalkTime": 0.03
     },
     {
@@ -274,8 +263,7 @@
           "JumpAnchorStringId_PRT": "O que você está dizendo? Tenho dois bilhetes.",
           "JumpAnchorStringId_THA": "พูดอะไรน่ะ? ฉันมีตั๋วสองใบนะ",
           "JumpAnchorStringId_IND": "Apa yang kau bicarakan? Aku punya dua tiket.",
-          "JumpAnchorStringId_VIE": "Cô nói gì vậy? Tôi có hai vé mà.",
-          "JumpAnchorStringId_HIN": "तुम क्या कह रहे हो? मेरे पास दो टिकट हैं।"
+          "JumpAnchorStringId_VIE": "Cô nói gì vậy? Tôi có hai vé mà."
         },
         {
           "Uid": 2,
@@ -290,8 +278,7 @@
           "JumpAnchorStringId_PRT": "Vamos juntos.",
           "JumpAnchorStringId_THA": "ต้องไปด้วยกัน",
           "JumpAnchorStringId_IND": "Ayo pergi.",
-          "JumpAnchorStringId_VIE": "Phải đi thôi.",
-          "JumpAnchorStringId_HIN": "तुम मेरे साथ आ रहे हो।"
+          "JumpAnchorStringId_VIE": "Phải đi thôi."
         }
       ]
     },
@@ -306,14 +293,13 @@
       "UnitTalk_JPN": "な、なにを勝手な…",
       "UnitTalk_CHN": "谁、谁准你擅自决定？",
       "UnitTalk_TWN": "誰、誰准你擅自決定？",
-      "UnitTalk_FRA": "Qui a dit ça ?",
+      "UnitTalk_FRA": "Q-Qui t'a permis ?",
       "UnitTalk_DEU": "W-wer sagt das?",
-      "UnitTalk_ESP": "¿Q-quién dice?",
-      "UnitTalk_PRT": "Quem está falando?",
+      "UnitTalk_ESP": "¿Quién se atreve?",
+      "UnitTalk_PRT": "Q-Quem te deu permissão?",
       "UnitTalk_THA": "ใค... ใครบอก?",
       "UnitTalk_IND": "Siapa yang bilang?",
       "UnitTalk_VIE": "Ai, ai cho phép?",
-      "UnitTalk_HIN": "क-कौन कहता है?",
       "TalkTime": 0.03
     },
     {
@@ -334,8 +320,7 @@
           "JumpAnchorStringId_PRT": "Você não foi quem me disse para fazer do meu jeito?",
           "JumpAnchorStringId_THA": "คุณไม่ใช่เหรอที่บอกให้ฉันทำตามใจตัวเอง?",
           "JumpAnchorStringId_IND": "Bukankah kau yang menyuruhku melakukan sesukaku?",
-          "JumpAnchorStringId_VIE": "Không phải cô đã bảo tôi cứ làm theo ý mình sao?",
-          "JumpAnchorStringId_HIN": "क्या तुम ही नहीं थे जिसने मुझसे कहा था कि मैं अपनी मर्ज़ी से करूं?"
+          "JumpAnchorStringId_VIE": "Không phải cô đã bảo tôi cứ làm theo ý mình sao?"
         }
       ]
     },
@@ -359,9 +344,8 @@
       "UnitTalk_ESP": "¡Eso fue…!",
       "UnitTalk_PRT": "I-isso foi…!",
       "UnitTalk_THA": "นั่… นั่นมัน…!",
-      "UnitTalk_IND": "Itu hanya…",
+      "UnitTalk_IND": "Aduh, aku sampai mana…!",
       "UnitTalk_VIE": "Đó, đó chỉ là…!",
-      "UnitTalk_HIN": "व-वह तो…!",
       "TalkTime": 0.03
     },
     {
@@ -409,7 +393,6 @@
       "UnitTalk_THA": "ต้องทำยังไง… ถึงจะรู้สึกสบายใจขึ้น?",
       "UnitTalk_IND": "Bagaimana caranya… membuat dirimu merasa lebih baik?",
       "UnitTalk_VIE": "Làm thế nào… để có thể cảm thấy thoải mái hơn?",
-      "UnitTalk_HIN": "तुम… खुद को बेहतर महसूस कैसे कराते हो?",
       "TalkTime": 0.03
     },
     {
@@ -431,7 +414,6 @@
       "UnitTalk_THA": "ตอนนั้นฉันก็พยายามทำอะไรสนุกๆ ไงล่ะคะ!",
       "UnitTalk_IND": "Aku mencoba melakukan sesuatu yang menyenangkan!",
       "UnitTalk_VIE": "Khi đó, tôi cố gắng làm những điều vui vẻ!",
-      "UnitTalk_HIN": "मैं कुछ मज़ेदार करने की कोशिश करता हूँ!",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -454,7 +436,6 @@
       "UnitTalk_THA": "งั้นเรามาทำเรื่องสนุก ๆ ด้วยกันเถอะ!",
       "UnitTalk_IND": "Jadi, mari kita lakukan hal-hal yang menyenangkan bersama!",
       "UnitTalk_VIE": "Vậy thì, chúng ta hãy cùng nhau làm những điều thú vị nhé!",
-      "UnitTalk_HIN": "तो चलो, साथ में मज़ेदार काम करते हैं!",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -499,7 +480,6 @@
       "UnitTalk_THA": "ฮะ… ช่างเถอะ",
       "UnitTalk_IND": "Hah… Sudahlah.",
       "UnitTalk_VIE": "Haa… Thôi đi.",
-      "UnitTalk_HIN": "हाँ… भूल जाओ।",
       "TalkTime": 0.03
     },
     {
@@ -519,7 +499,6 @@
       "UnitTalk_THA": "ที่เธอทำตามใจตัวเองน่ะ ไม่ใช่เรื่องใหม่หรอกนะ",
       "UnitTalk_IND": "Bukan hal baru kalau kau keras kepala.",
       "UnitTalk_VIE": "Việc ngươi tùy tiện không phải là chuyện mới mẻ gì.",
-      "UnitTalk_HIN": "तुम्हारा मनमाना व्यवहार नया नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -566,7 +545,6 @@
       "UnitTalk_THA": "ไข่ต้ม…?",
       "UnitTalk_IND": "Telur rebus…?",
       "UnitTalk_VIE": "Trứng luộc…?",
-      "UnitTalk_HIN": "एक उबला हुआ अंडा…?",
       "TalkTime": 0.03
     },
     {
@@ -586,7 +564,6 @@
       "UnitTalk_THA": "พอแล้ว ไม่ได้หิวอะไรซะหน่อย—อุก?!",
       "UnitTalk_IND": "Sudahlah. Aku tidak lapar—Uh?!",
       "UnitTalk_VIE": "Thôi. Ta cũng không đói lắm—Ưm?!",
-      "UnitTalk_HIN": "मुझे भूख नहीं लगी है— उम्मफ़़?!",
       "TalkTime": 0.03
     },
     {
@@ -608,7 +585,6 @@
       "UnitTalk_THA": "อ-อย่าเอามายัดปากฉันตามใจชอบสิ…!",
       "UnitTalk_IND": "J-jangan masukkan ke mulutku sembarangan…!",
       "UnitTalk_VIE": "Đ-đừng tự tiện nhét vào miệng ta…!",
-      "UnitTalk_HIN": "म-मेरे मुँह में ऐसे ही मत ठूँसो…!",
       "TalkTime": 0.03
     },
     {
@@ -628,7 +604,6 @@
       "UnitTalk_THA": "ก็… ไม่ได้ไม่อร่อยหรอกนะ… แต่…",
       "UnitTalk_IND": "Bukan tidak enak… tapi…",
       "UnitTalk_VIE": "Không phải là… không ngon… nhưng…",
-      "UnitTalk_HIN": "यह बुरा नहीं है… लेकिन…",
       "TalkTime": 0.03
     },
     {
@@ -669,7 +644,6 @@
       "UnitTalk_THA": "หือ? ให้มองออกไปนอกหน้าต่างเหรอ…?",
       "UnitTalk_IND": "Hah? Lihatlah keluar jendela…?",
       "UnitTalk_VIE": "Hả? Ngươi bảo ta nhìn ra ngoài cửa sổ à…?",
-      "UnitTalk_HIN": "हं? खिड़की से बाहर देखो…?",
       "TalkTime": 0.03
     },
     {
@@ -685,11 +659,10 @@
       "UnitTalk_FRA": "Pourquoi tant d'agitation—",
       "UnitTalk_DEU": "Was ist denn los, dass du so einen Aufstand machst –",
       "UnitTalk_ESP": "¿Por qué tanto alboroto…?",
-      "UnitTalk_PRT": "O que há de errado?",
+      "UnitTalk_PRT": "O que há para tanto alarde?",
       "UnitTalk_THA": "มีอะไรนักหนาถึงได้โวยวายขนาดนั้น—",
       "UnitTalk_IND": "Apa yang membuatmu heboh sekali—",
       "UnitTalk_VIE": "Có gì mà phải làm ầm ĩ lên thế—",
-      "UnitTalk_HIN": "क्या बात है, इतना हंगामा क्यों—",
       "TalkTime": 0.03
     },
     {
@@ -712,7 +685,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -727,11 +699,10 @@
       "UnitTalk_FRA": "Haydee, qui avait d'abord ricané, regarda tranquillement le paysage défiler par la fenêtre. ",
       "UnitTalk_DEU": "Haydee schnaubte zuerst, aber dann beobachtete sie still die vorbeiziehende Landschaft.",
       "UnitTalk_ESP": "Haydee resopló al principio, pero luego observó en silencio el paisaje que pasaba.",
-      "UnitTalk_PRT": "Haydee bufou no início, mas depois observou em silêncio a paisagem que passava.",
+      "UnitTalk_PRT": "Ede riu com ironia, observando em silêncio a paisagem que passava pela janela.",
       "UnitTalk_THA": "เอเดที่หัวเราะเยาะและมองออกไปนอกหน้าต่างอย่างเงียบ ๆ ก็เก็บภาพทิวทัศน์ที่ผ่านไปมาไว้ในดวงตาของเธอ",
       "UnitTalk_IND": "Haydee mendengus, lalu diam-diam melihat pemandangan yang lewat di luar jendela. ",
       "UnitTalk_VIE": "Haydee ban đầu khịt mũi, nhưng sau đó lặng lẽ nhìn ra ngoài cửa sổ, ngắm nhìn khung cảnh lướt qua.",
-      "UnitTalk_HIN": "हेडी ने पहले तो उपहास किया, लेकिन फिर चुपचाप गुज़रते हुए नज़ारे को देखा।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -751,7 +722,6 @@
       "UnitTalk_THA": "นอกหน้าต่างมีทุ่งหญ้ากว้างใหญ่ และดอกไม้ที่ไหวตามลมอยู่บนเนินเขาเตี้ย ๆ ก็ส่องประกายระยิบระยับภายใต้แสงอาทิตย์",
       "UnitTalk_IND": "Di luar jendela, terhampar padang rumput, dan di balik bukit rendah, bunga-bunga bergoyang ditiup angin, berkilauan di bawah sinar matahari.",
       "UnitTalk_VIE": "Ngoài cửa sổ, những cánh đồng trải dài, và những bông hoa trên những ngọn đồi thấp lay động trong gió dưới ánh nắng mặt trời.",
-      "UnitTalk_HIN": "खिड़की के बाहर खेत फैले हुए थे, और नीची पहाड़ियों पर फूल धूप में हवा के साथ झूल रहे थे।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -773,7 +743,6 @@
       "UnitTalk_THA": "เปล่า… ก็เป็นทิวทัศน์ที่พอจะมองได้อยู่หรอกนะ",
       "UnitTalk_IND": "Yah… pemandangannya lumayanlah.",
       "UnitTalk_VIE": "Không… ừm, cũng là một khung cảnh đáng để ngắm nhìn đấy.",
-      "UnitTalk_HIN": "ख़ैर… नज़ारा उतना बुरा नहीं है जितना मैंने सोचा था।",
       "TalkTime": 0.03
     },
     {
@@ -793,7 +762,6 @@
       "UnitTalk_THA": "…แต่ก็เป็นทิวทัศน์ที่ไม่ได้มีอะไรพิเศษนี่นา",
       "UnitTalk_IND": "…Tapi tidak ada yang istimewa dari pemandangan ini.",
       "UnitTalk_VIE": "…Nhưng cũng chẳng có gì đặc biệt cả.",
-      "UnitTalk_HIN": "…लेकिन इसमें कुछ ख़ास नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -811,11 +779,10 @@
           "JumpAnchorStringId_FRA": "Ça n'a pas besoin de l'être.",
           "JumpAnchorStringId_DEU": "Es muss auch nichts Besonderes sein.",
           "JumpAnchorStringId_ESP": "No tiene por qué serlo.",
-          "JumpAnchorStringId_PRT": "Não precisa ser.",
+          "JumpAnchorStringId_PRT": "Não faz mal.",
           "JumpAnchorStringId_THA": "ไม่จำเป็นต้องมี",
           "JumpAnchorStringId_IND": "Tidak harus begitu.",
-          "JumpAnchorStringId_VIE": "Không cần phải thế.",
-          "JumpAnchorStringId_HIN": "ज़रूरी नहीं कि हो।"
+          "JumpAnchorStringId_VIE": "Không cần phải thế."
         },
         {
           "Uid": 2,
@@ -824,14 +791,13 @@
           "JumpAnchorStringId_JPN": "本当に美しいものは、いつも身近にあるものだから。",
           "JumpAnchorStringId_CHN": "真正美丽的东西往往就在身边。",
           "JumpAnchorStringId_TWN": "真正美麗的東西往往就在身邊。",
-          "JumpAnchorStringId_FRA": "La vraie beauté est souvent à portée de main.",
-          "JumpAnchorStringId_DEU": "Wahre Schönheit ist oft ganz nah.",
-          "JumpAnchorStringId_ESP": "La verdadera belleza a menudo está cerca.",
-          "JumpAnchorStringId_PRT": "A verdadeira beleza muitas vezes está por perto.",
-          "JumpAnchorStringId_THA": "ความงามที่แท้จริงมักจะอยู่ใกล้ตัวเสมอ",
-          "JumpAnchorStringId_IND": "Keindahan sejati seringkali ada di dekat kita.",
-          "JumpAnchorStringId_VIE": "Vốn dĩ, những điều thực sự đẹp đẽ thường ở ngay xung quanh ta.",
-          "JumpAnchorStringId_HIN": "असली ख़ूबसूरती अक्सर पास ही होती है।"
+          "JumpAnchorStringId_FRA": "La vraie beauté est autour de nous.",
+          "JumpAnchorStringId_DEU": "Das wirklich Schöne liegt so nah.",
+          "JumpAnchorStringId_ESP": "Lo más bello está cerca.",
+          "JumpAnchorStringId_PRT": "O que é belo está por perto.",
+          "JumpAnchorStringId_THA": "สิ่งที่งดงามจริงๆ มักอยู่ใกล้ตัว",
+          "JumpAnchorStringId_IND": "Hal yang benar-benar indah ada di sekitar kita.",
+          "JumpAnchorStringId_VIE": "Thứ thực sự đẹp vốn dĩ luôn ở quanh ta."
         }
       ]
     },
@@ -849,9 +815,8 @@
       "UnitTalk_ESP": "…Para Haydee, que medía todas las cosas con la vara de la <color=#F7BE45>venganza</color>…",
       "UnitTalk_PRT": "…Para Haydee, que mede todas as coisas pela <color=#F7BE45>vingança</color>…",
       "UnitTalk_THA": "…สำหรับเอเดที่ตัดสินทุกสิ่งด้วยไม้บรรทัดแห่ง<color=#F7BE45>การแก้แค้น</color> สิ่งที่เธอต้องการคือ—",
-      "UnitTalk_IND": "…Bagi ede, yang mengukur segala sesuatu dengan standar <color=#F7BE45>balas dendam</color>—",
+      "UnitTalk_IND": "…Bagi Haydee, yang mengukur segalanya dengan tolok ukur <color=#F7BE45>Pembalasan</color>, yang dibutuhkannya adalah-",
       "UnitTalk_VIE": "…Đối với Haydee, người luôn đánh giá mọi thứ bằng thước đo <color=#F7BE45>báo thù</color>—",
-      "UnitTalk_HIN": "…हेडी के लिए, जो हर चीज़ को <color=#F7BE45>बदले</color> की कसौटी पर तौलती थी—",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -871,7 +836,6 @@
       "UnitTalk_THA": "ฉันคิดว่าสิ่งที่เธอต้องการคือความผ่อนคลายที่จะวางไม้บรรทัดนั้นลงชั่วคราว และยอมรับฉากหนึ่งของวันเวลาที่ผ่านไปตามที่เป็นจริง",
       "UnitTalk_IND": "Yang dia butuhkan adalah meletakkan standar itu sejenak, dan menerima pemandangan yang lewat apa adanya.",
       "UnitTalk_VIE": "Điều cô ấy cần là tạm thời đặt thước đo đó xuống, và đón nhận một khoảnh khắc của ngày trôi qua một cách tự nhiên.",
-      "UnitTalk_HIN": "उस कसौटी को कुछ देर के लिए अलग रख देना चाहिए, और गुज़रते हुए दृश्य को वैसे ही स्वीकार कर लेना चाहिए जैसा वह है।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -895,7 +859,6 @@
       "UnitTalk_THA": "…ก็ไม่เลวนี่คะ",
       "UnitTalk_IND": "…Tidak buruk.",
       "UnitTalk_VIE": "…Không tệ.",
-      "UnitTalk_HIN": "…बुरा नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -915,7 +878,6 @@
       "UnitTalk_THA": "ยอมรับก็ได้ค่ะ",
       "UnitTalk_IND": "Aku akui itu.",
       "UnitTalk_VIE": "Ta công nhận.",
-      "UnitTalk_HIN": "मैं तुम्हें इतना तो मानती हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -979,7 +941,6 @@
       "UnitTalk_THA": "รถไฟจอดที่สถานีชนบทอันเงียบสงบ",
       "UnitTalk_IND": "Kereta berhenti di stasiun pedesaan yang tenang.",
       "UnitTalk_VIE": "Chuyến tàu dừng lại ở một nhà ga nông thôn yên tĩnh. ",
-      "UnitTalk_HIN": "ट्रेन एक शांत ग्रामीण स्टेशन पर रुकी थी।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -999,7 +960,6 @@
       "UnitTalk_THA": "เฮย์ดีเดินลงจากชานชาลาอย่างเงียบ ๆ ราวกับถูกสะกด",
       "UnitTalk_IND": "Ede terdiam sejenak, lalu perlahan turun ke peron.",
       "UnitTalk_VIE": "Haydee như bị mê hoặc, lững thững bước xuống sân ga.",
-      "UnitTalk_HIN": "हेडी किसी चीज़ से मंत्रमुग्ध होकर चुपचाप प्लेटफ़ॉर्म पर उतर गई।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1013,14 +973,13 @@
       "UnitTalk_JPN": "ゆっくりと周囲を見回していた彼女の足が、引き寄せられるように一方向に進んだ。",
       "UnitTalk_CHN": "她仔细环顾四周后，脚步像被牵引般走向一个方向。",
       "UnitTalk_TWN": "她仔細環顧四周後，腳步像被牽引般走向一個方向。",
-      "UnitTalk_FRA": "Puis, comme attirée par quelque chose, elle se dirigea dans une direction.",
+      "UnitTalk_FRA": "Observant les alentours, ses pas s'orientèrent comme attirés.",
       "UnitTalk_DEU": "Dann, wie von etwas angelockt, begann sie, in eine bestimmte Richtung zu gehen.",
       "UnitTalk_ESP": "Luego, como atraída por algo, empezó a caminar hacia ello.",
       "UnitTalk_PRT": "Então, como se atraída por algo, ela começou a andar em uma direção.",
       "UnitTalk_THA": "แล้วเธอก็เริ่มเดินไปในทิศทางหนึ่ง ราวกับถูกดึงดูดด้วยบางสิ่ง",
       "UnitTalk_IND": "Lalu seolah terpikat sesuatu, dia mulai berjalan ke satu arah.",
       "UnitTalk_VIE": "Rồi như bị thứ gì đó lôi kéo, cô bắt đầu đi về một hướng.",
-      "UnitTalk_HIN": "धीरे-धीरे आसपास घूमती उसकी चाल, किसी चीज़ से आकर्षित होकर एक दिशा में मुड़ गई।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1040,7 +999,6 @@
       "UnitTalk_THA": "ดวงตาของเฮย์ดีสั่นไหวเล็กน้อย และลมหายใจของเธอก็เริ่มหอบถี่",
       "UnitTalk_IND": "Matanya bergetar dan napasnya menjadi kasar.",
       "UnitTalk_VIE": "Đôi mắt cô run rẩy, hơi thở trở nên dồn dập.",
-      "UnitTalk_HIN": "हेडी की आँखें थोड़ी काँप उठीं और उसकी साँसें तेज़ हो गईं।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1061,7 +1019,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -1081,7 +1038,6 @@
       "UnitTalk_THA": "เธอ",
       "UnitTalk_IND": "Kamu.",
       "UnitTalk_VIE": "Này.",
-      "UnitTalk_HIN": "तुम।",
       "TalkTime": 0.03
     },
     {
@@ -1102,8 +1058,7 @@
           "JumpAnchorStringId_PRT": "…O que foi?",
           "JumpAnchorStringId_THA": "…เป็นอะไรไปคะ?",
           "JumpAnchorStringId_IND": "…Ada apa?",
-          "JumpAnchorStringId_VIE": "…Có chuyện gì vậy?",
-          "JumpAnchorStringId_HIN": "…क्या हुआ?"
+          "JumpAnchorStringId_VIE": "…Có chuyện gì vậy?"
         }
       ]
     },
@@ -1118,14 +1073,13 @@
       "UnitTalk_JPN": "ここがどこか分かっていて、私を連れてきたのか？",
       "UnitTalk_CHN": "你该不会知道这里是哪里，才带我来的吧？",
       "UnitTalk_TWN": "你該不會知道這裡是哪裡，才帶我來的吧？",
-      "UnitTalk_FRA": "Savais-tu où nous allions?",
+      "UnitTalk_FRA": "Savais-tu où nous sommes et pourquoi tu m'as amené ici ?",
       "UnitTalk_DEU": "Wusstest du, wo das ist, und hast mich hierhergebracht?",
       "UnitTalk_ESP": "¿Sabías dónde estábamos y me trajiste aquí?",
       "UnitTalk_PRT": "Você sabia onde estávamos indo?",
       "UnitTalk_THA": "เธอรู้หรือเปล่าว่าที่นี่คือที่ไหน แล้วพาฉันมาที่นี่ทำไม?",
       "UnitTalk_IND": "Apa kau tahu di mana kita dan mengantarku ke sana?",
       "UnitTalk_VIE": "Ngươi có biết đây là đâu không mà đưa ta đến?",
-      "UnitTalk_HIN": "क्या तुम्हें पता था कि यह जगह कहाँ है और तुम मुझे यहाँ लाए हो?",
       "TalkTime": 0.03
     },
     {
@@ -1145,7 +1099,6 @@
       "UnitTalk_THA": "…ไม่",
       "UnitTalk_IND": "…Tidak.",
       "UnitTalk_VIE": "…Không.",
-      "UnitTalk_HIN": "…नहीं।",
       "TalkTime": 0.03
     },
     {
@@ -1168,7 +1121,6 @@
       "UnitTalk_THA": "ไม่น่าจะเป็นไปได้",
       "UnitTalk_IND": "Tentu saja, tidak.",
       "UnitTalk_VIE": "Không thể nào.",
-      "UnitTalk_HIN": "बिल्कुल नहीं।",
       "TalkTime": 0.03
     },
     {
@@ -1188,7 +1140,6 @@
       "UnitTalk_THA": "เพราะฉันไม่เคยบอกรายละเอียดเกี่ยวกับที่นี่มาก่อน",
       "UnitTalk_IND": "Karena aku tidak pernah memberitahumu secara detail tentang tempat ini sebelumnya.",
       "UnitTalk_VIE": "Vì ta chưa bao giờ kể chi tiết cho ngươi về nơi này.",
-      "UnitTalk_HIN": "क्योंकि मैंने तुम्हें इस जगह के बारे में पहले कभी विस्तार से नहीं बताया था।",
       "TalkTime": 0.03
     },
     {
@@ -1208,7 +1159,6 @@
       "UnitTalk_THA": "งั้น… ก็เป็นแค่เรื่องบังเอิญสินะ",
       "UnitTalk_IND": "Jadi… ini hanya kebetulan.",
       "UnitTalk_VIE": "Vậy… đây chỉ là sự trùng hợp thôi sao.",
-      "UnitTalk_HIN": "तो… यह बस एक संयोग है।",
       "TalkTime": 0.03
     },
     {
@@ -1229,8 +1179,7 @@
           "JumpAnchorStringId_PRT": "Onde estamos…?",
           "JumpAnchorStringId_THA": "ที่นี่… ที่ไหน?",
           "JumpAnchorStringId_IND": "Kita di mana…?",
-          "JumpAnchorStringId_VIE": "Đây là đâu…?",
-          "JumpAnchorStringId_HIN": "यह कहाँ है…?"
+          "JumpAnchorStringId_VIE": "Đây là đâu…?"
         },
         {
           "Uid": 2,
@@ -1245,8 +1194,7 @@
           "JumpAnchorStringId_PRT": "Você conhece este lugar?",
           "JumpAnchorStringId_THA": "นายรู้จักที่นี่เหรอ?",
           "JumpAnchorStringId_IND": "Apa ini tempat yang kau tahu?",
-          "JumpAnchorStringId_VIE": "Nơi cô biết sao?",
-          "JumpAnchorStringId_HIN": "क्या तुम इस जगह को जानते हो?"
+          "JumpAnchorStringId_VIE": "Nơi cô biết sao?"
         }
       ]
     },
@@ -1269,12 +1217,11 @@
       "UnitTalk_TWN": "火車站後方，緩坡如草原般延伸的風景中。",
       "UnitTalk_FRA": "Derrière la gare, de douces collines s'étendaient comme un champ.",
       "UnitTalk_DEU": "Hinter dem Bahnhof erstreckten sich sanfte Hügel wie ein Feld.",
-      "UnitTalk_ESP": "Detrás de la estación, suaves colinas se extendían como un campo.",
+      "UnitTalk_ESP": "Detrás de la estación, en un paisaje de colinas suaves que se extienden como campos.",
       "UnitTalk_PRT": "Atrás da estação, colinas suaves se espalhavam como um campo.",
       "UnitTalk_THA": "ด้านหลังสถานีรถไฟ เนินเขาเตี้ย ๆ ทอดยาวราวกับทุ่งหญ้า",
       "UnitTalk_IND": "Di belakang stasiun, bukit-bukit landai terhampar seperti padang rumput.",
       "UnitTalk_VIE": "Phía sau xe lửa, một con đường trải đầy cỏ dại mọc lên.",
-      "UnitTalk_HIN": "रेलवे स्टेशन के पीछे, एक मैदान की तरह फैली हुई कोमल पहाड़ियों के बीच।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1294,7 +1241,6 @@
       "UnitTalk_THA": "ใต้พงหญ้าที่พลิ้วไหวตามลม มีกองหินหลายก้อนวางอยู่ไม่เป็นระเบียบ",
       "UnitTalk_IND": "Di bawah rumput yang tertiup angin, beberapa tumpukan batu tergeletak begitu saja.",
       "UnitTalk_VIE": "Bên dưới đám cỏ lay động trong gió, vài đống đá nằm lộn xộn.",
-      "UnitTalk_HIN": "हवा में लहराती घास के नीचे, पत्थरों के कुछ ढेर लापरवाही से पड़े थे।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1314,7 +1260,6 @@
       "UnitTalk_THA": "มองเผิน ๆ ก็เป็นแค่กำแพงหินที่พังทลายและถูกทอดทิ้งเท่านั้นเอง",
       "UnitTalk_IND": "Sekilas, mereka hanya melihat tembok yang rusak dan terbengkalai.",
       "UnitTalk_VIE": "Nhìn thoáng qua chỉ thấy một bức tường đá đổ nát, bị bỏ hoang.",
-      "UnitTalk_HIN": "एक नज़र में वे बस टूटी हुई, उपेक्षित पत्थर की दीवारें थीं।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1336,7 +1281,6 @@
       "UnitTalk_THA": "ฉันเคยบอกคุณไปแล้วครั้งหนึ่งใช่ไหม?",
       "UnitTalk_IND": "Sudah pernah kubilang, kan?",
       "UnitTalk_VIE": "Ta đã từng nói rồi, đúng không?",
-      "UnitTalk_HIN": "मैंने तुम्हें एक बार बताया था, है ना?",
       "TalkTime": 0.03
     },
     {
@@ -1356,7 +1300,6 @@
       "UnitTalk_THA": "ว่าฉัน<color=#F7BE45>ตื่นขึ้นมาในซากปรักหักพังของสถานที่โบราณ</color>แห่งหนึ่ง",
       "UnitTalk_IND": "Aku terbangun di <color=#F7BE45>reruntuhan situs kuno</color>.",
       "UnitTalk_VIE": "Ta <color=#F7BE45>tỉnh dậy trong một di tích cổ</color>.",
-      "UnitTalk_HIN": "कि मैं <color=#F7BE45>किसी प्राचीन स्थल के खंडहरों में जागी</color>।",
       "TalkTime": 0.03
     },
     {
@@ -1377,8 +1320,7 @@
           "JumpAnchorStringId_PRT": "Espere, isso é…?",
           "JumpAnchorStringId_THA": "เดี๋ยวนะ นี่มัน…?",
           "JumpAnchorStringId_IND": "Mungkinkah ini…?",
-          "JumpAnchorStringId_VIE": "Chẳng lẽ đó là...?",
-          "JumpAnchorStringId_HIN": "रुको, कहीं यह…?"
+          "JumpAnchorStringId_VIE": "Chẳng lẽ đó là...?"
         }
       ]
     },
@@ -1406,7 +1348,6 @@
       "UnitTalk_THA": "ใช่ อยู่ใต้เท้าของเรานี่เอง",
       "UnitTalk_IND": "Ya. Tepat di bawah kaki kita.",
       "UnitTalk_VIE": "Đúng vậy. Ngay dưới chân chúng ta đây.",
-      "UnitTalk_HIN": "हाँ। ठीक हमारे पैरों के नीचे।",
       "TalkTime": 0.03
     },
     {
@@ -1426,7 +1367,6 @@
       "UnitTalk_THA": "มีคนไม่กี่คนเท่านั้นที่รู้ แต่มีถ้ำขนาดใหญ่อยู่ข้างใต้นี้",
       "UnitTalk_IND": "Sangat sedikit orang yang tahu, tapi ada gua besar di bawah sini.",
       "UnitTalk_VIE": "Rất ít người biết điều này, nhưng bên dưới đây có một hang động khổng lồ.",
-      "UnitTalk_HIN": "बहुत कम लोग यह जानते हैं, लेकिन यहाँ एक विशाल गुफा है।",
       "TalkTime": 0.03
     },
     {
@@ -1446,7 +1386,6 @@
       "UnitTalk_THA": "ซากปรักหักพังของอาณาจักรที่สาบสูญไปนานแล้วตั้งอยู่ข้างใต้",
       "UnitTalk_IND": "Reruntuhan kerajaan yang telah lama hilang tergeletak di bawahnya.",
       "UnitTalk_VIE": "Nơi đó có tàn tích của một vương quốc cổ xưa.",
-      "UnitTalk_HIN": "एक लंबे समय से खोए हुए राज्य के खंडहर नीचे पड़े हैं।",
       "TalkTime": 0.03
     },
     {
@@ -1467,7 +1406,6 @@
       "UnitTalk_THA": "ไม่ใช่ว่าฉันรู้เรื่องนี้เพราะฉันมี<color=#F7BE45>ความทรงจำ</color>เกี่ยวกับมันหรอกนะ...",
       "UnitTalk_IND": "Bukan berarti aku tahu itu karena aku punya <color=#F7BE45>ingatan</color> tentangnya...",
       "UnitTalk_VIE": "Chà, không phải là ta <color=#F7BE45>nhớ</color> nên mới biết chuyện này đâu.",
-      "UnitTalk_HIN": "ऐसा नहीं है कि मुझे यह पता है क्योंकि मेरे पास इसकी <color=#F7BE45>यादें</color> हैं...",
       "TalkTime": 0.03
     },
     {
@@ -1515,7 +1453,6 @@
       "UnitTalk_THA": "อึก…",
       "UnitTalk_IND": "Ngh…",
       "UnitTalk_VIE": "Ưm…",
-      "UnitTalk_HIN": "उह…",
       "TalkTime": 0.03
     },
     {
@@ -1538,7 +1475,6 @@
       "UnitTalk_THA": "…คุณไม่เป็นอะไรใช่ไหมคะ?",
       "UnitTalk_IND": "…Kau baik-baik saja?",
       "UnitTalk_VIE": "…Cô ổn chứ?",
-      "UnitTalk_HIN": "…क्या तुम्हें होश आया?",
       "TalkTime": 0.03
     },
     {
@@ -1558,7 +1494,6 @@
       "UnitTalk_THA": "ที่นี่… ที่ไหน? คุณ… เป็นใคร…?",
       "UnitTalk_IND": "Di mana… aku? Siapa… kau…?",
       "UnitTalk_VIE": "Đây… là đâu? Cô là ai…?",
-      "UnitTalk_HIN": "मैं… कहाँ हूँ? तुम… कौन हो…?",
       "TalkTime": 0.03
     },
     {
@@ -1578,7 +1513,6 @@
       "UnitTalk_THA": "อืม… เป็นคำถามที่ตอบยากนะ",
       "UnitTalk_IND": "Mm… Itu pertanyaan yang sulit dijawab.",
       "UnitTalk_VIE": "Ưm… Đó là một câu hỏi khó trả lời.",
-      "UnitTalk_HIN": "हम्म… यह जवाब देने के लिए एक कठिन प्रश्न है।",
       "TalkTime": 0.03
     },
     {
@@ -1598,7 +1532,6 @@
       "UnitTalk_THA": "ฉันบอกได้แค่ว่ามันเป็นซากปรักหักพังของ<color=#F7BE45>อาณาจักรโบราณที่ถูกลืมเลือนแม้กระทั่งชื่อ</color>เท่านั้นแหละ",
       "UnitTalk_IND": "Aku hanya bisa mengatakan ini adalah reruntuhan <color=#F7BE45>kerajaan yang terlupakan</color>.",
       "UnitTalk_VIE": "Ta chỉ có thể nói rằng đây là tàn tích của một <color=#F7BE45>vương quốc cổ đại đã bị lãng quên</color>.",
-      "UnitTalk_HIN": "मैं बस इतना ही कह सकता हूँ कि यह एक <color=#F7BE45>प्राचीन राज्य के खंडहर हैं जिसका नाम तक भुला दिया गया है</color>।",
       "TalkTime": 0.03
     },
     {
@@ -1618,7 +1551,6 @@
       "UnitTalk_THA": "ก่อนที่คุณจะถามอะไรไปมากกว่านี้ ให้ฉันถามคุณก่อนดีกว่า",
       "UnitTalk_IND": "Sebelum kau bertanya lebih banyak, biarkan aku bertanya padamu dulu.",
       "UnitTalk_VIE": "Hơn nữa, ta muốn hỏi cô trước.",
-      "UnitTalk_HIN": "इससे पहले कि तुम और पूछो, मुझे पहले तुमसे एक सवाल पूछने दो।",
       "TalkTime": 0.03
     },
     {
@@ -1638,7 +1570,6 @@
       "UnitTalk_THA": "คุณเป็นใครกันแน่ ถึงได้มานอนอยู่ตรงนี้?",
       "UnitTalk_IND": "Siapa kau, sampai tergeletak di sini?",
       "UnitTalk_VIE": "Cô là ai, mà lại nằm ở đây?",
-      "UnitTalk_HIN": "आप कौन हैं, यहाँ गिरे हुए हैं?",
       "TalkTime": 0.03
     },
     {
@@ -1658,7 +1589,6 @@
       "UnitTalk_THA": "ซากปรักหักพังแห่งนี้ไม่เคยเห็นแสงมานานหลายศตวรรษแล้วนะ",
       "UnitTalk_IND": "Reruntuhan ini setidaknya belum melihat cahaya selama berabad-abad.",
       "UnitTalk_VIE": "Tàn tích này ít nhất cũng đã không thấy ánh sáng trong nhiều thế kỷ rồi.",
-      "UnitTalk_HIN": "इन खंडहरों ने कम से कम सदियों से प्रकाश नहीं देखा है।",
       "TalkTime": 0.03
     },
     {
@@ -1678,10 +1608,9 @@
       "UnitTalk_DEU": "Ich bin… Haydee…",
       "UnitTalk_ESP": "Yo soy… Haydee…",
       "UnitTalk_PRT": "Eu sou… Haydee…",
-      "UnitTalk_THA": "ฉัน… เฮดี…",
+      "UnitTalk_THA": "ฉัน… เอเด…",
       "UnitTalk_IND": "Saya… Haydee…",
       "UnitTalk_VIE": "Tôi là… Haydee…",
-      "UnitTalk_HIN": "मैं… हेडी हूँ…",
       "TalkTime": 0.03
     },
     {
@@ -1701,7 +1630,6 @@
       "UnitTalk_THA": "และฉัน…",
       "UnitTalk_IND": "Dan aku…",
       "UnitTalk_VIE": "Và ta là…",
-      "UnitTalk_HIN": "और मैं…",
       "TalkTime": 0.03
     },
     {
@@ -1721,7 +1649,6 @@
       "UnitTalk_THA": "ฉัน…",
       "UnitTalk_IND": "Aku…",
       "UnitTalk_VIE": "Ta…",
-      "UnitTalk_HIN": "मैं…",
       "TalkTime": 0.03
     },
     {
@@ -1771,7 +1698,6 @@
       "UnitTalk_THA": "…คงเป็นประเทศเล็ก ๆ สินะ",
       "UnitTalk_IND": "…Pasti itu negara yang sangat kecil.",
       "UnitTalk_VIE": "…Chắc hẳn đó là một đất nước nhỏ bé.",
-      "UnitTalk_HIN": "…वह एक बहुत छोटा देश रहा होगा।",
       "TalkTime": 0.03
     },
     {
@@ -1791,7 +1717,6 @@
       "UnitTalk_THA": "ถึงได้หายสาบสูญไปโดยไม่เหลือแม้แต่ชื่อในประวัติศาสตร์",
       "UnitTalk_IND": "Karena negara itu lenyap tanpa jejak, bahkan tanpa catatan di buku sejarah.",
       "UnitTalk_VIE": "Nó biến mất không dấu vết, ngay cả trong sách sử cũng không có một dòng nào.",
-      "UnitTalk_HIN": "यह इतिहास की किताबों में एक छोटा सा नोट भी छोड़े बिना गायब हो गया।",
       "TalkTime": 0.03
     },
     {
@@ -1811,7 +1736,6 @@
       "UnitTalk_THA": "ไม่มีใครจำได้ แม้แต่ฉันผู้รอดชีวิตเพียงคนเดียว จุดจบที่ว่างเปล่าจริง ๆ",
       "UnitTalk_IND": "Tidak ada yang ingat. Bahkan aku, satu-satunya yang selamat. Akhir yang hampa.",
       "UnitTalk_VIE": "Không ai nhớ. Ngay cả tôi, người sống sót duy nhất, cũng không thể nhớ. Đó chỉ là một kết cục vô nghĩa.",
-      "UnitTalk_HIN": "किसी को याद नहीं। यहाँ तक कि इसके एकमात्र जीवित व्यक्ति, मुझे भी नहीं। कितना खोखला अंत है।",
       "TalkTime": 0.03
     },
     {
@@ -1831,7 +1755,6 @@
       "UnitTalk_THA": "สิ่งที่ฉันจำได้มีเพียงความทรงจำที่กระจัดกระจายจากวันสุดท้าย",
       "UnitTalk_IND": "Yang kuingat hanyalah fragmen dari hari terakhir.",
       "UnitTalk_VIE": "Tất cả những gì tôi nhớ là những mảnh vụn từ ngày cuối cùng.",
-      "UnitTalk_HIN": "मुझे जो कुछ याद है, वह अंतिम दिन के टुकड़े हैं।",
       "TalkTime": 0.03
     },
     {
@@ -1854,7 +1777,6 @@
       "UnitTalk_THA": "การทำลายล้างและการสังหาร ชีวิตที่ดับดิ้น",
       "UnitTalk_IND": "Kehancuran dan pembantaian. Nyawa-nyawa yang padam.",
       "UnitTalk_VIE": "Hủy diệt và tàn sát. Những sinh mạng lụi tàn.",
-      "UnitTalk_HIN": "विनाश और नरसंहार। जीवन बुझते हुए।",
       "TalkTime": 0.03
     },
     {
@@ -1874,7 +1796,6 @@
       "UnitTalk_THA": "เสียงกรีดร้องด้วยความเจ็บปวดและเสียงคร่ำครวญที่สิ้นหวัง…",
       "UnitTalk_IND": "Jeritan menyakitkan dan rintihan tanpa harapan…",
       "UnitTalk_VIE": "Những tiếng thét đau đớn và những tiếng rên rỉ vô vọng…",
-      "UnitTalk_HIN": "दर्दनाक चीखें और निराशा भरी आहें…",
       "TalkTime": 0.03
     },
     {
@@ -1894,7 +1815,6 @@
       "UnitTalk_THA": "หลังจากคริสเทลปลุกฉันขึ้นมา ก็ไม่มีอะไรเหลืออีกแล้ว",
       "UnitTalk_IND": "Setelah Cristelle membangunkanku, tidak ada yang tersisa.",
       "UnitTalk_VIE": "Sau khi Cristelle đánh thức tôi, không còn gì sót lại.",
-      "UnitTalk_HIN": "क्रिस्टेल के मुझे जगाने के बाद, कुछ भी नहीं बचा था।",
       "TalkTime": 0.03
     },
     {
@@ -1915,7 +1835,6 @@
       "UnitTalk_THA": "มีเพียงความรู้สึกไร้พลังและความโกรธในช่วงเวลาสุดท้าย นั่นแหละทั้งหมด",
       "UnitTalk_IND": "Hanya ketidakberdayaan dan kemarahan di saat-saat terakhir itu. Itu saja.",
       "UnitTalk_VIE": "Chỉ còn sự bất lực và cơn giận của khoảnh khắc cuối cùng. Chỉ vậy thôi.",
-      "UnitTalk_HIN": "केवल उस अंतिम क्षण की शक्तिहीनता और क्रोध। बस इतना ही।",
       "TalkTime": 0.03
     },
     {
@@ -1937,7 +1856,6 @@
       "UnitTalk_THA": "เพราะฉะนั้น ฉันต้องแก้แค้นให้สำเร็จ",
       "UnitTalk_IND": "Jadi, aku harus menyelesaikan balas dendamku.",
       "UnitTalk_VIE": "Vì vậy, tôi phải hoàn thành mối thù của mình.",
-      "UnitTalk_HIN": "इसलिए मुझे अपना बदला पूरा करना होगा।",
       "TalkTime": 0.03
     },
     {
@@ -1957,7 +1875,6 @@
       "UnitTalk_THA": "เพราะ… นั่นคงเป็นเหตุผลที่ฉันยังมีชีวิตอยู่ข้ามกาลเวลาอันยาวนาน",
       "UnitTalk_IND": "Karena… itu pasti alasan mengapa aku hidup melintasi rentang waktu yang tak terbayangkan.",
       "UnitTalk_VIE": "Bởi vì… đó phải là lý do tại sao tôi còn sống qua một khoảng thời gian không thể hiểu nổi.",
-      "UnitTalk_HIN": "क्योंकि… यही कारण होगा कि मैं एक अथाह अवधि में जीवित हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -1978,8 +1895,7 @@
           "JumpAnchorStringId_PRT": "Haydee…",
           "JumpAnchorStringId_THA": "เฮย์ดี…",
           "JumpAnchorStringId_IND": "Haydee…",
-          "JumpAnchorStringId_VIE": "Haydee…",
-          "JumpAnchorStringId_HIN": "हेडी…"
+          "JumpAnchorStringId_VIE": "Haydee…"
         }
       ]
     },
@@ -2001,7 +1917,6 @@
       "UnitTalk_THA": "ฉันรู้ ในสายตาของนาย ฉันคงดูเหมือนคนโง่",
       "UnitTalk_IND": "Aku tahu. Aku terlihat seperti orang bodoh bagimu.",
       "UnitTalk_VIE": "Tôi biết. Trong mắt cậu, tôi trông như một kẻ ngốc.",
-      "UnitTalk_HIN": "मुझे पता है। मैं तुम्हें मूर्ख लगती हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -2021,7 +1936,6 @@
       "UnitTalk_THA": "ฉันก็รู้ว่านี่ไม่ใช่เรื่องปกติ",
       "UnitTalk_IND": "Aku tahu ini tidak normal.",
       "UnitTalk_VIE": "Tôi biết điều này không bình thường.",
-      "UnitTalk_HIN": "मुझे पता है कि यह सामान्य नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -2042,7 +1956,6 @@
       "UnitTalk_THA": "แต่ว่า…",
       "UnitTalk_IND": "Tapi…",
       "UnitTalk_VIE": "Nhưng…",
-      "UnitTalk_HIN": "लेकिन…",
       "TalkTime": 0.03
     },
     {
@@ -2063,7 +1976,6 @@
       "UnitTalk_THA": "ฉันไม่มีอะไรเหลืออยู่จริง ๆ เลย",
       "UnitTalk_IND": "Sungguh, aku tidak punya apa-apa lagi.",
       "UnitTalk_VIE": "Thật sự, tôi không còn gì cả.",
-      "UnitTalk_HIN": "सच में, मेरे पास कुछ भी नहीं बचा है।",
       "TalkTime": 0.03
     },
     {
@@ -2089,7 +2001,6 @@
       "UnitTalk_THA": "ลมแรงพัดมาวูบหนึ่ง",
       "UnitTalk_IND": "Angin kencang bertiup.",
       "UnitTalk_VIE": "Một cơn gió mạnh thổi qua.",
-      "UnitTalk_HIN": "एक तेज़ हवा का झोंका आया।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2109,7 +2020,6 @@
       "UnitTalk_THA": "กลีบดอกไม้กลีบหนึ่งปลิวมาติดที่แก้มของเฮย์ดีที่กำลังจ้องมองความว่างเปล่าด้วยแววตาที่ว่างเปล่า",
       "UnitTalk_IND": "Kelopak bunga melayang tertiup angin dan menempel di pipi Haydee yang menatap kosong ke angkasa.",
       "UnitTalk_VIE": "Một cánh hoa trôi theo gió và dính vào má Haydee, người đang nhìn chằm chằm vào khoảng không với ánh mắt trống rỗng.",
-      "UnitTalk_HIN": "तेज हवा में एक पंखुड़ी उड़कर, खाली आँखों से शून्य को घूर रही हेडी के गाल से चिपक गई।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2131,7 +2041,6 @@
       "UnitTalk_THA": "…นี่มันอะไรกัน?",
       "UnitTalk_IND": "…Apa ini?",
       "UnitTalk_VIE": "…Cái gì đây?",
-      "UnitTalk_HIN": "…यह क्या है?",
       "TalkTime": 0.03
     },
     {
@@ -2145,12 +2054,11 @@
       "UnitTalk_TWN": "是熟悉的紅色花瓣。 ",
       "UnitTalk_FRA": "C'était un pétale rouge familier.",
       "UnitTalk_DEU": "Es war ein vertrautes rotes Blütenblatt.",
-      "UnitTalk_ESP": "Es un pétalo rojo que no es familiar.",
+      "UnitTalk_ESP": "Pétalos rojos familiares.",
       "UnitTalk_PRT": "É uma pétala vermelha familiar.",
       "UnitTalk_THA": "มันคือกลีบดอกไม้สีแดงที่คุ้นเคย",
       "UnitTalk_IND": "Itu adalah kelopak bunga merah yang familiar.",
       "UnitTalk_VIE": "Đó là một cánh hoa đỏ quen thuộc.",
-      "UnitTalk_HIN": "यह एक जानी-पहचानी लाल पंखुड़ी थी।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2171,7 +2079,6 @@
       "UnitTalk_THA": "ที่นี่ก็มีดอกอนีโมนีบานด้วยเหรอเนี่ย",
       "UnitTalk_IND": "Jadi, anemone juga mekar di sini.",
       "UnitTalk_VIE": "Ở đây cũng có hoa anemone nở.",
-      "UnitTalk_HIN": "तो यहाँ भी एनिमोन्स खिलते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -2192,7 +2099,6 @@
       "UnitTalk_THA": "…เธอรู้ความหมายของดอกอนีโมนีไหม?",
       "UnitTalk_IND": "…Apa kau tahu arti anemone?",
       "UnitTalk_VIE": "…Bạn có biết ý nghĩa của hoa anemone không?",
-      "UnitTalk_HIN": "…क्या तुम एनिमोन्स का अर्थ जानते हो?",
       "TalkTime": 0.03
     },
     {
@@ -2214,7 +2120,6 @@
       "UnitTalk_THA": "<color=#F7BE45>ความรักที่ว่างเปล่า</color> และ <color=#F7BE45>ความโดดเดี่ยว</color>",
       "UnitTalk_IND": "<color=#F7BE45>Cinta yang fana</color>, dan <color=#F7BE45>kesendirian</color>.",
       "UnitTalk_VIE": "<color=#F7BE45>Tình yêu hư vô</color>, và <color=#F7BE45>cô độc</color>.",
-      "UnitTalk_HIN": "<color=#F7BE45>क्षणभंगुर प्रेम</color> और <color=#F7BE45>अकेलापन</color>।",
       "TalkTime": 0.03
     },
     {
@@ -2235,7 +2140,6 @@
       "UnitTalk_THA": "ฮ่า! เหมาะกับฉันดีไม่ใช่เหรอ?",
       "UnitTalk_IND": "Hah! Sangat cocok denganku, bukan?",
       "UnitTalk_VIE": "Hừ! Thật hợp với ta, đúng không?",
-      "UnitTalk_HIN": "हा! मुझ पर बिल्कुल ठीक बैठता है, है ना?",
       "TalkTime": 0.03
     },
     {
@@ -2254,7 +2158,6 @@
       "UnitTalk_THA": "ฉันหันไปทางที่ลมพัดมา พุ่มไม้ที่สูงเท่าคนกำลังไหวไปตามลม",
       "UnitTalk_IND": "Aku berbalik ke arah angin. Semak belukar yang tumbuh tinggi seperti manusia bergoyang tertiup angin.",
       "UnitTalk_VIE": "Ta quay mặt về phía gió. Những bụi cây rậm rạp cao bằng người, đung đưa trong gió.",
-      "UnitTalk_HIN": "मैंने हवा की दिशा में मुड़कर देखा। आदमी जितनी ऊँची झाड़ियाँ हवा में झूल रही थीं।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2274,7 +2177,6 @@
       "UnitTalk_THA": "และมีแสงสีซีดจางกะพริบอยู่ข้างใน",
       "UnitTalk_IND": "Dan warna pucat berkelebat di dalamnya.",
       "UnitTalk_VIE": "Và một màu sắc nhạt nhòa lóe lên bên trong.",
-      "UnitTalk_HIN": "और उसके भीतर एक हल्का रंग चमक उठा।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2307,7 +2209,6 @@
       "UnitTalk_THA": "…?! อ-อะไรนะ? จะไปไหนน่ะ?",
       "UnitTalk_IND": "…?! A-apa? Kau mau ke mana?",
       "UnitTalk_VIE": "…?! G-gì vậy? Ngươi đi đâu vậy?",
-      "UnitTalk_HIN": "…?! क-क्या? तुम कहाँ जा रहे हो?",
       "TalkTime": 0.03
     },
     {
@@ -2327,7 +2228,6 @@
       "UnitTalk_THA": "ทำไมถึงจับมือฉันล่ะ? ไอ้โรคจิต… คิดจะทำเรื่องลามกอะไรอีกน่ะ—",
       "UnitTalk_IND": "Kenapa kau menggenggam tanganku tiba-tiba? Dasar mesum… Apa lagi tindakan tidak senonoh yang kau rencanakan—",
       "UnitTalk_VIE": "Sao tự nhiên lại nắm tay ta? Tên biến thái này… Ngươi lại định làm trò đồi bại gì nữa—",
-      "UnitTalk_HIN": "तुम अचानक मेरा हाथ क्यों पकड़ रहे हो? तुम कमीने… फिर से क्या अश्लीलता करने की सोच रहे हो—",
       "TalkTime": 0.03
     },
     {
@@ -2341,13 +2241,12 @@
       "UnitTalk_CHN": "我一把抱起受惊的艾黛，让她跨坐在我的肩膀上。",
       "UnitTalk_TWN": "我一把抱起受驚的艾黛，讓她跨坐在我的肩膀上。 ",
       "UnitTalk_FRA": "J'ai soulevé Haydee, qui paniquait, et l'ai portée sur mes épaules.",
-      "UnitTalk_DEU": "Ich hob die panische Haydee auf und setzte sie auf meine Schultern.",
+      "UnitTalk_DEU": "Ich hob die entsetzte Haydee hoch und setzte sie mit den Beinen auf meine Schultern.",
       "UnitTalk_ESP": "Cargué a Haydee, que estaba en pánico, y la puse en mis hombros.",
-      "UnitTalk_PRT": "Segurou Haydee, que estava assustada, nos braços e sentou-se em seus ombros.",
-      "UnitTalk_THA": "ฉันอุ้มเอเดที่ตกใจขึ้นมา แล้วให้เธอขี่คอ",
+      "UnitTalk_PRT": "Pegou Éde, que estava assustada, e sentou-a nos ombros.",
+      "UnitTalk_THA": "อุ้มเอเดที่ตกใจไว้เต็มแขน แล้ววางขาพาดบ่า",
       "UnitTalk_IND": "Aku mengangkat Haydee yang panik dan menggendongnya di pundakku.",
       "UnitTalk_VIE": "Ta bế Haydee đang hoảng loạn lên và cõng cô bé trên vai.",
-      "UnitTalk_HIN": "मैंने घबराए हुए हेडी को उठाया और उसे कंधे पर बिठा लिया।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2372,7 +2271,6 @@
       "UnitTalk_THA": "อึ่ก…?! น-นาย ไอ้โรคจิตไร้ยางอาย…!",
       "UnitTalk_IND": "Ngh…?! K-kau mesum, bodoh, tak tahu malu…!",
       "UnitTalk_VIE": "Ư…! C-cái tên biến thái vô liêm sỉ này…!",
-      "UnitTalk_HIN": "उह…?! त-तुम बेशर्म विकृत…!",
       "TalkTime": 0.03
     },
     {
@@ -2393,7 +2291,6 @@
       "UnitTalk_THA": "น-นายอยากตายเหรอ?",
       "UnitTalk_IND": "A-apa kau ingin mati?",
       "UnitTalk_VIE": "N-ngươi muốn chết à?",
-      "UnitTalk_HIN": "क-क्या तुम मरना चाहते हो?",
       "TalkTime": 0.03
     },
     {
@@ -2413,9 +2310,8 @@
       "UnitTalk_ESP": "Los muslos de Haydee se apretaron fuertemente contra mi cuello.",
       "UnitTalk_PRT": "As coxas dela apertaram meu pescoço.",
       "UnitTalk_THA": "ต้นขาของเฮย์ดีรัดคอฉันแน่น",
-      "UnitTalk_IND": "Paha Eden mengencang di leherku.",
+      "UnitTalk_IND": "Paha Eden mengencangkan leherku dengan kuat.",
       "UnitTalk_VIE": "Đùi Haydee siết chặt lấy cổ ta.",
-      "UnitTalk_HIN": "उसकी जांघें मेरी गर्दन पर कस गईं।",
       "TalkTime": 0.03
     },
     {
@@ -2436,8 +2332,7 @@
           "JumpAnchorStringId_PRT": "Argh…! N-não é isso…!",
           "JumpAnchorStringId_THA": "แค่ก…! ม-มันไม่ใช่แบบนั้น…!",
           "JumpAnchorStringId_IND": "Gah…! B-bukan itu…!",
-          "JumpAnchorStringId_VIE": "Khụ…! K-không phải vậy…!",
-          "JumpAnchorStringId_HIN": "आह…! य-यह वह नहीं है…!"
+          "JumpAnchorStringId_VIE": "Khụ…! K-không phải vậy…!"
         }
       ]
     },
@@ -2461,9 +2356,8 @@
       "UnitTalk_ESP": "¡Muere! ¡Pervertido! ¡Descarado, que solo piensa en cosas sucias en cuanto tiene oportunidad!",
       "UnitTalk_PRT": "Morra! Pervertido! Que sujo e depravado, só pensa em coisas imorais!",
       "UnitTalk_THA": "ตายซะ! ไอ้โรคจิต! ไอ้หน้าด้านที่คิดแต่เรื่องลามกตลอดเวลา!",
-      "UnitTalk_IND": "Mati kau! Mesum! Kau cabul dan tak tahu malu!",
+      "UnitTalk_IND": "Mati kau! Dasar mesum! Dasar muka tembok yang cuma memikirkan hal mesum setiap ada kesempatan!",
       "UnitTalk_VIE": "Chết đi! Biến thái! Tên mặt dày chỉ biết nghĩ chuyện đồi bại khi có cơ hội!",
-      "UnitTalk_HIN": "मर जा! विकृत! तुम बेशर्म लंपट!",
       "TalkTime": 0.03
     },
     {
@@ -2483,7 +2377,6 @@
       "UnitTalk_THA": "ไอ้คนไร้ยางอายที่มีแต่เรื่องลามกอยู่ในหัว!",
       "UnitTalk_IND": "Kotoran yang hanya memiliki pikiran mesum!",
       "UnitTalk_VIE": "Đồ vô liêm sỉ chỉ toàn những suy nghĩ dơ bẩn trong đầu!",
-      "UnitTalk_HIN": "गंदे विचारों से भरा हुआ नीच!",
       "TalkTime": 0.03
     },
     {
@@ -2508,7 +2401,6 @@
       "UnitTalk_THA": "นายพาฉันมาที่เปลี่ยว ๆ แบบนี้ก็เพื่อจะทำเรื่องแบบนี้ใช่ไหม?!",
       "UnitTalk_IND": "Kau membawaku ke tempat terpencil ini untuk melakukan ini padaku, kan?!",
       "UnitTalk_VIE": "Ngươi đưa ta đến nơi hẻo lánh này là để làm chuyện này đúng không?!",
-      "UnitTalk_HIN": "तुम मुझे यह सब करने के लिए एक सुनसान जगह पर लाए थे, है ना?!",
       "TalkTime": 0.03
     },
     {
@@ -2546,7 +2438,6 @@
       "UnitTalk_THA": "เหมือนเส้นเลือดใหญ่โดนบีบจนสติเลือนราง… กลิ่นหอมอ่อน ๆ ลอยมาแตะจมูก",
       "UnitTalk_IND": "Sepertinya karotisku terjepit, kesadaranku memudar… Lalu, aroma lembut menggelitik hidungku.",
       "UnitTalk_VIE": "Động mạch cảnh bị siết chặt, đầu óc tôi quay cuồng, rồi một mùi hương dịu nhẹ thoảng qua mũi.",
-      "UnitTalk_HIN": "जैसे ही मेरी कैरोटिड दब गई, मेरी नज़र धुंधली हो गई, फिर एक नरम सुगंध मेरी नाक में गुदगुदी करने लगी।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2566,7 +2457,6 @@
       "UnitTalk_THA": "อืม… กลิ่นหอมที่คุ้นเคย… นี่มันน้ำหอมที่เฮย์ดีใช้บ่อย ๆ นี่นา…",
       "UnitTalk_IND": "Mm. Aroma yang familiar. Ini adalah parfum yang sering Haydee pakai—",
       "UnitTalk_VIE": "Ưm. Một mùi hương quen thuộc… Mùi nước hoa Haydee thường dùng…",
-      "UnitTalk_HIN": "हम्म। एक जानी-पहचानी खुशबू—वह परफ्यूम जो हेडी अक्सर लगाती थी...",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2598,7 +2488,6 @@
       "UnitTalk_THA": "…เดี๋ยวก่อน นั่นไม่ใช่เรื่องสำคัญนะ…!",
       "UnitTalk_IND": "…Tunggu, itu tidak penting!",
       "UnitTalk_VIE": "…Khoan đã, chuyện đó không quan trọng!",
-      "UnitTalk_HIN": "…रुको, यह ज़रूरी नहीं है!",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2620,8 +2509,7 @@
           "JumpAnchorStringId_PRT": "Eu me rendo…! Eu me rendo…!",
           "JumpAnchorStringId_THA": "ยอมแพ้…! ยังไงก็ยอมแพ้…!",
           "JumpAnchorStringId_IND": "Aku menyerah…! Bagaimanapun, aku menyerah tanpa syarat…!",
-          "JumpAnchorStringId_VIE": "Tôi đầu hàng…! Tôi đầu hàng…!",
-          "JumpAnchorStringId_HIN": "मैं आत्मसमर्पण करता हूँ…! मैं आत्मसमर्पण करता हूँ…!"
+          "JumpAnchorStringId_VIE": "Tôi đầu hàng…! Tôi đầu hàng…!"
         }
       ]
     },
@@ -2639,11 +2527,10 @@
       "UnitTalk_FRA": "Tap! Tap! Lâche-moi!",
       "UnitTalk_DEU": "Tap! Tap! Lass mich los!",
       "UnitTalk_ESP": "¡Toc! ¡Toc! ¡Suelta ya!",
-      "UnitTalk_PRT": "Bate! Bate! Me solte!",
+      "UnitTalk_PRT": "Bati! Larga-me!",
       "UnitTalk_THA": "แตะ! แตะ! ปล่อยฉันนะ!",
       "UnitTalk_IND": "Ketuk! Ketuk! Lepaskan aku!",
-      "UnitTalk_VIE": "Chạm! Tôi xin thua! Buông tôi ra!",
-      "UnitTalk_HIN": "टैप! टैप! मुझे जाने दो!",
+      "UnitTalk_VIE": "Chạm! Đã chạm rồi! Thả ta ra!",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2666,7 +2553,6 @@
       "UnitTalk_THA": "ฉันจะตายแล้ว! ฉันจะตายแล้ว! หายใจไม่ออก…!",
       "UnitTalk_IND": "Aku sekarat! Aku sekarat! Aku tidak bisa bernapas…!",
       "UnitTalk_VIE": "Tôi chết mất! Tôi chết mất! Tôi không thở được…!",
-      "UnitTalk_HIN": "मैं मर रहा हूँ! मैं मर रहा हूँ! मैं साँस नहीं ले पा रहा हूँ…!",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2709,7 +2595,6 @@
       "UnitTalk_THA": "…หือ?",
       "UnitTalk_IND": "…Hah?",
       "UnitTalk_VIE": "…Hả?",
-      "UnitTalk_HIN": "…हूँ?",
       "TalkTime": 0.03
     },
     {
@@ -2729,7 +2614,6 @@
       "UnitTalk_THA": "ทุกอย่างมีเหตุผลของมัน ให้รอหน่อย…?",
       "UnitTalk_IND": "Semua ini ada alasannya, jadi tunggu sebentar…?",
       "UnitTalk_VIE": "Tất cả đều có lý do, nên hãy đợi một chút…?",
-      "UnitTalk_HIN": "यह सब किसी कारण से है, तो इंतज़ार करो…?",
       "TalkTime": 0.03
     },
     {
@@ -2746,11 +2630,10 @@
       "UnitTalk_FRA": "…Hmph. Alors, tu aurais dû me le dire plus tôt. J'ai failli te tuer.",
       "UnitTalk_DEU": "...Hmpf. Dann hättest du es gleich sagen sollen. Ich hätte dich beinahe getötet.",
       "UnitTalk_ESP": "…Hmph. Entonces debiste decirlo antes. Casi te mato.",
-      "UnitTalk_PRT": "…Hum. Então deveria ter dito isso antes. Quase te matei.",
+      "UnitTalk_PRT": "…Entendo. Então deveria ter dito antes. Quase te matei.",
       "UnitTalk_THA": "…หึ ถ้าอย่างนั้นก็พูดมาตั้งแต่แรกสิ ฉันเกือบจะฆ่านายแล้วนะ",
       "UnitTalk_IND": "…Cih. Kalau begitu, katakan dari awal. Aku hampir membunuhmu.",
       "UnitTalk_VIE": "…Hừm. Vậy thì nói sớm đi. Tôi suýt nữa đã giết cô rồi.",
-      "UnitTalk_HIN": "…हम्फ। तो पहले कहो। मैंने तुम्हें लगभग मार ही डाला था।",
       "TalkTime": 0.03
     },
     {
@@ -2765,12 +2648,11 @@
       "UnitTalk_TWN": "…要是結果沒什麼大不了的話你就等著瞧。",
       "UnitTalk_FRA": "Si ça ne mène à rien, tu vas le regretter.",
       "UnitTalk_DEU": "Wenn es nichts ist, wirst du es bereuen.",
-      "UnitTalk_ESP": "Si resulta no ser nada, te pagaré las consecuencias.",
-      "UnitTalk_PRT": "Se não for nada demais, você vai pagar.",
+      "UnitTalk_ESP": "Si resulta no ser nada, aceptaré las consecuencias.",
+      "UnitTalk_PRT": "…Se não for nada demais, você vai pagar.",
       "UnitTalk_THA": "…ถ้าไม่มีอะไรสำคัญ นายได้ชดใช้แน่",
       "UnitTalk_IND": "…Kalau tidak ada apa-apa, kau harus siap menerimanya.",
       "UnitTalk_VIE": "…Nếu không có gì đặc biệt, cô sẽ phải trả giá.",
-      "UnitTalk_HIN": "अगर यह कुछ भी नहीं निकला, तो तुम्हें इसकी कीमत चुकानी पड़ेगी।",
       "TalkTime": 0.03
     },
     {
@@ -2801,14 +2683,13 @@
       "UnitTalk_JPN": "おとなしくなったエデを肩車したまま、生い茂った藪をかき分け進む。",
       "UnitTalk_CHN": "我让安静下来的艾黛骑在肩上，拨开坚韧的灌木前进。 ",
       "UnitTalk_TWN": "我讓安靜下來的艾黛騎在肩上，撥開堅韌的灌木前進。 ",
-      "UnitTalk_FRA": "Une fois Haydee calmée, je l'ai portée à califourchon à travers les broussailles épaisses.",
+      "UnitTalk_FRA": "Une fois Éde calmée, je l'ai portée à califourchon à travers les broussailles épaisses.",
       "UnitTalk_DEU": "Mit der beruhigten Haydee auf den Schultern bahne ich mir den Weg durch das dichte Gestrüpp.",
       "UnitTalk_ESP": "Con Haydee calmada, la llevé a caballito a través de la densa maleza.",
       "UnitTalk_PRT": "Carrego Haydee acalmada nos ombros pela mata densa.",
       "UnitTalk_THA": "เมื่อเฮย์ดีสงบลง ฉันก็แบกเธอขึ้นบ่าแล้วเดินฝ่าพุ่มไม้หนาทึบไป",
       "UnitTalk_IND": "Setelah Haydee tenang, aku menggendongnya melewati semak belukar, dengan Haydee di pundakku.",
       "UnitTalk_VIE": "Dù Haydee đã tỉnh táo, tôi vẫn cõng cô ấy qua đám bụi dày đặc, ngồi trên vai.",
-      "UnitTalk_HIN": "हेडी के शांत होने पर, मैंने उसे कंधे पर बिठाकर घनी झाड़ियों से होते हुए ले गया।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2827,14 +2708,13 @@
       "UnitTalk_JPN": "ほんの数歩も歩かないうちに、息をのむような景色が私たちを迎え入れた。",
       "UnitTalk_CHN": "没走几步，一片令人屏息的美景迎接了我们。 ",
       "UnitTalk_TWN": "沒走幾步，一片令人屏息的美景迎接了我們。 ",
-      "UnitTalk_FRA": "Après seulement quelques pas, une scène à couper le souffle s'ouvrit.",
+      "UnitTalk_FRA": "À peine quelques pas plus loin, un paysage saisissant nous accueillit.",
       "UnitTalk_DEU": "Nach nur wenigen Schritten öffnete sich ein atemberaubender Anblick.",
       "UnitTalk_ESP": "Después de unos pocos pasos, una escena impresionante se abrió.",
       "UnitTalk_PRT": "Depois de apenas alguns passos, uma cena de tirar o fôlego se abriu.",
       "UnitTalk_THA": "เดินไปได้ไม่กี่ก้าว ทิวทัศน์ที่น่าทึ่งก็ปรากฏขึ้นตรงหน้าเรา",
       "UnitTalk_IND": "Hanya beberapa langkah lagi, pemandangan yang membuat napas terhenti menyambut kita.",
       "UnitTalk_VIE": "Chỉ sau vài bước, một cảnh tượng ngoạn mục hiện ra.",
-      "UnitTalk_HIN": "कुछ ही कदम चलने के बाद, एक लुभावनी दृश्य सामने आया।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2856,7 +2736,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -2876,7 +2755,6 @@
       "UnitTalk_THA": "…นาย อยากจะให้ฉันดูสิ่งนี้…?",
       "UnitTalk_IND": "…Kau. Kau ingin menunjukkan ini padaku…?",
       "UnitTalk_VIE": "…Cô muốn cho tôi xem cái này…?",
-      "UnitTalk_HIN": "…तुम मुझे यह दिखाना चाहते थे…?",
       "TalkTime": 0.03
     },
     {
@@ -2914,7 +2792,6 @@
       "UnitTalk_THA": "ทุ่งดอกไม้เล็ก ๆ ที่เต็มไปด้วยดอกอนีโมนีสีแดง",
       "UnitTalk_IND": "Sebuah taman bunga kecil yang dipenuhi anemone merah.",
       "UnitTalk_VIE": "Một cánh đồng nhỏ tràn ngập hoa anemone đỏ.",
-      "UnitTalk_HIN": "लाल एनेमोन्स से भरा एक छोटा सा खेत।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2938,7 +2815,6 @@
       "UnitTalk_THA": "บางอย่าง… รู้สึกคุ้นเคย",
       "UnitTalk_IND": "Sesuatu… terasa familiar.",
       "UnitTalk_VIE": "Có gì đó… quen thuộc.",
-      "UnitTalk_HIN": "कुछ… जाना-पहचाना सा लग रहा है।",
       "TalkTime": 0.03
     },
     {
@@ -2960,7 +2836,6 @@
       "UnitTalk_THA": "นานมาแล้ว… นานมาแล้วจริง ๆ…",
       "UnitTalk_IND": "Dulu sekali… dulu sekali…",
       "UnitTalk_VIE": "Rất… rất lâu về trước…",
-      "UnitTalk_HIN": "बहुत… बहुत पहले…",
       "TalkTime": 0.03
     },
     {
@@ -2985,7 +2860,6 @@
       "UnitTalk_THA": "แน่ใจนะ… ตอนนั้น… ฉันมีความสุข…",
       "UnitTalk_IND": "Aku yakin… saat itu… aku bahagia…",
       "UnitTalk_VIE": "Chắc chắn… hồi đó… tôi đã rất vui…",
-      "UnitTalk_HIN": "मुझे यकीन है… तब… मैं खुश थी…",
       "TalkTime": 0.03
     },
     {
@@ -3007,7 +2881,6 @@
       "UnitTalk_THA": "เจ็บ… เจ็บหน้าอกเหลือเกิน…",
       "UnitTalk_IND": "Sakit… Dadaku sakit…",
       "UnitTalk_VIE": "Đau quá… Ngực đau quá…",
-      "UnitTalk_HIN": "मेरा सीना… दुख रहा है…",
       "TalkTime": 0.03
     },
     {
@@ -3029,7 +2902,6 @@
       "UnitTalk_THA": "แต่… ฉันก็ไม่ได้ไม่ชอบนะ",
       "UnitTalk_IND": "Tapi… aku tidak membencinya.",
       "UnitTalk_VIE": "Nhưng… tôi không ghét.",
-      "UnitTalk_HIN": "फिर भी… मुझे यह बुरा नहीं लगता।",
       "TalkTime": 0.03
     },
     {
@@ -3051,7 +2923,6 @@
       "UnitTalk_THA": "ฉันเองก็… มีความทรงจำแบบนี้ด้วยสินะ…",
       "UnitTalk_IND": "Jadi aku… punya kenangan seperti ini…",
       "UnitTalk_VIE": "Tôi cũng… có những ký ức như thế này…",
-      "UnitTalk_HIN": "तो मेरे पास भी… ऐसी यादें हैं…",
       "TalkTime": 0.03
     },
     {
@@ -3072,8 +2943,7 @@
           "JumpAnchorStringId_PRT": "Tenho certeza de que há felicidade ao seu redor também, Haydee.",
           "JumpAnchorStringId_THA": "รอบตัวเธอเองก็คงมีแต่ความสุขเหมือนกันนั่นแหละ เฮย์ดี",
           "JumpAnchorStringId_IND": "Aku yakin ada kebahagiaan di sekitarmu juga, Haydee.",
-          "JumpAnchorStringId_VIE": "Chắc chắn xung quanh Haydee cũng có những khung cảnh hạnh phúc.",
-          "JumpAnchorStringId_HIN": "मुझे यकीन है कि हेडी, तुम्हारे आस-पास भी खुशियाँ होंगी।"
+          "JumpAnchorStringId_VIE": "Chắc chắn xung quanh Haydee cũng có những khung cảnh hạnh phúc."
         },
         {
           "Uid": 2,
@@ -3088,8 +2958,7 @@
           "JumpAnchorStringId_PRT": "Você só não sabe até ver.",
           "JumpAnchorStringId_THA": "แค่ยังไม่รู้จนกว่าจะได้เห็นเท่านั้นเอง",
           "JumpAnchorStringId_IND": "Kau tidak akan tahu sampai kau melihatnya.",
-          "JumpAnchorStringId_VIE": "Chỉ là chưa thấy thì không biết thôi.",
-          "JumpAnchorStringId_HIN": "देखने से पहले पता नहीं चलता।"
+          "JumpAnchorStringId_VIE": "Chỉ là chưa thấy thì không biết thôi."
         }
       ]
     },
@@ -3109,7 +2978,6 @@
       "UnitTalk_THA": "เฮย์ดีทรุดตัวลงนั่งบนทุ่งดอกไม้และจมดิ่งสู่ห้วงความคิดอยู่นาน",
       "UnitTalk_IND": "Haydee tenggelam dalam bunga-bunga dan duduk di sana, melamun untuk waktu yang lama.",
       "UnitTalk_VIE": "Haydee ngồi xuống giữa những bông hoa, chìm vào suy tư một lúc lâu.",
-      "UnitTalk_HIN": "हेडी फूलों में डूब गई और काफी देर तक वहीं बैठी सोचती रही।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -3180,8 +3048,7 @@
           "JumpAnchorStringId_PRT": "Então, como foi a viagem de hoje?",
           "JumpAnchorStringId_THA": "เป็นไงบ้าง ทริปวันนี้?",
           "JumpAnchorStringId_IND": "Jadi, bagaimana perjalanan hari ini?",
-          "JumpAnchorStringId_VIE": "Thế nào, chuyến đi hôm nay?",
-          "JumpAnchorStringId_HIN": "तो, आज की यात्रा कैसी रही?"
+          "JumpAnchorStringId_VIE": "Thế nào, chuyến đi hôm nay?"
         }
       ]
     },
@@ -3202,7 +3069,6 @@
       "UnitTalk_THA": "…เธอ",
       "UnitTalk_IND": "…Hei.",
       "UnitTalk_VIE": "…Này.",
-      "UnitTalk_HIN": "…सुनो।",
       "TalkTime": 0.03
     },
     {
@@ -3222,7 +3088,6 @@
       "UnitTalk_THA": "ทำไมถึงได้ยิ้มร่าเริงนัก หลังจากลากฉันไปไหนต่อไหนตามใจชอบ?",
       "UnitTalk_IND": "Kenapa kau sombong setelah menyeretku berkeliling dan berpura-pura tahu semuanya?",
       "UnitTalk_VIE": "Sao lại tự mãn thế sau khi kéo tôi đi khắp nơi tùy ý?",
-      "UnitTalk_HIN": "तुम मुझे अपनी मर्जी से इधर-उधर घसीटने के बाद इतनी इतरा क्यों रही हो?",
       "TalkTime": 0.03
     },
     {
@@ -3243,8 +3108,7 @@
           "JumpAnchorStringId_PRT": "Mas você se divertiu, não foi? Ou não gostou?",
           "JumpAnchorStringId_THA": "แต่เธอก็สนุกใช่ไหม? หรือว่าไม่ชอบ?",
           "JumpAnchorStringId_IND": "Tapi kau bersenang-senang, kan? Atau kau tidak menyukainya?",
-          "JumpAnchorStringId_VIE": "Nhưng cô đã vui mà, đúng không? Hay là không thích?",
-          "JumpAnchorStringId_HIN": "लेकिन तुम्हें मज़ा आया, है ना? या तुम्हें यह बुरा लगा?"
+          "JumpAnchorStringId_VIE": "Nhưng cô đã vui mà, đúng không? Hay là không thích?"
         }
       ]
     },
@@ -3266,7 +3130,6 @@
       "UnitTalk_THA": "…ก็ไม่ได้ไม่ชอบหรอก",
       "UnitTalk_IND": "…Aku tidak membencinya.",
       "UnitTalk_VIE": "…Tôi không ghét.",
-      "UnitTalk_HIN": "…मुझे यह बुरा नहीं लगा।",
       "TalkTime": 0.03
     },
     {
@@ -3288,7 +3151,6 @@
       "UnitTalk_THA": "นี่",
       "UnitTalk_IND": "Hei.",
       "UnitTalk_VIE": "Này.",
-      "UnitTalk_HIN": "सुनो।",
       "TalkTime": 0.03
     },
     {
@@ -3309,7 +3171,6 @@
       "UnitTalk_THA": "เธอรู้ความหมายอื่นของดอกอะนีโมนีไหม?",
       "UnitTalk_IND": "Apa kau tahu arti lain dari anemon?",
       "UnitTalk_VIE": "Cô có biết ý nghĩa khác của hoa hải quỳ là gì không?",
-      "UnitTalk_HIN": "क्या तुम्हें एनेमोन्स का दूसरा अर्थ पता है?",
       "TalkTime": 0.03
     },
     {
@@ -3330,8 +3191,7 @@
           "JumpAnchorStringId_PRT": "O quê?",
           "JumpAnchorStringId_THA": "อะไรเหรอ?",
           "JumpAnchorStringId_IND": "Apa?",
-          "JumpAnchorStringId_VIE": "Là gì?",
-          "JumpAnchorStringId_HIN": "क्या है?"
+          "JumpAnchorStringId_VIE": "Là gì?"
         }
       ]
     },
@@ -3352,7 +3212,6 @@
       "UnitTalk_THA": "คือ <color=#F7BE45>ความคาดหวัง</color> และ <color=#F7BE45>การรอคอย</color>",
       "UnitTalk_IND": "Itu <color=#F7BE45>antisipasi</color> dan <color=#F7BE45>penantian</color>.",
       "UnitTalk_VIE": "Là <color=#F7BE45>mong đợi</color> và <color=#F7BE45>chờ đợi</color>.",
-      "UnitTalk_HIN": "यह <color=#F7BE45>प्रत्याशा</color> और <color=#F7BE45>प्रतीक्षा</color> है।",
       "TalkTime": 0.03
     },
     {
@@ -3375,7 +3234,6 @@
       "UnitTalk_THA": "บางทีฉันก็… อาจจะกำลังรอคอยอะไรบางอย่างอยู่เหมือนกัน",
       "UnitTalk_IND": "Mungkin aku… juga menunggu sesuatu.",
       "UnitTalk_VIE": "Có lẽ tôi cũng… đang chờ đợi điều gì đó.",
-      "UnitTalk_HIN": "शायद मैं भी… किसी चीज़ का इंतज़ार कर रही हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -3395,7 +3253,6 @@
       "UnitTalk_THA": "…เป็นคำพูดที่โง่เง่าสิ้นดี",
       "UnitTalk_IND": "…Bodoh sekali.",
       "UnitTalk_VIE": "…Thật ngốc nghếch.",
-      "UnitTalk_HIN": "…यह मूर्खतापूर्ण बात है।",
       "TalkTime": 0.03
     },
     {
@@ -3415,7 +3272,6 @@
       "UnitTalk_THA": "ความโง่ของเธอคงจะติดฉันมาแล้วแน่ๆ",
       "UnitTalk_IND": "Kebodohanmu pasti menular.",
       "UnitTalk_VIE": "Chắc sự ngu ngốc của cô đã lây sang tôi rồi.",
-      "UnitTalk_HIN": "तुम्हारी बेवकूफी मुझ पर असर कर रही होगी।",
       "TalkTime": 0.03
     },
     {
@@ -3444,14 +3300,13 @@
           "JumpAnchorStringId_JPN": "足、痛くない？",
           "JumpAnchorStringId_CHN": "你的脚会痛吗？",
           "JumpAnchorStringId_TWN": "你的腳會痛嗎？",
-          "JumpAnchorStringId_FRA": "Tes jambes, ça ne fait pas mal ?",
-          "JumpAnchorStringId_DEU": "Tun dir die Beine weh?",
-          "JumpAnchorStringId_ESP": "Piernas, ¿te duelen?",
-          "JumpAnchorStringId_PRT": "Suas pernas não doem?",
-          "JumpAnchorStringId_THA": "ขาเจ็บหรือเปล่า?",
-          "JumpAnchorStringId_IND": "Kaki, apakah kau tidak sakit?",
-          "JumpAnchorStringId_VIE": "Chân cô có đau không?",
-          "JumpAnchorStringId_HIN": "क्या तुम्हारे पैर दुख रहे हैं?"
+          "JumpAnchorStringId_FRA": "Pas mal à la jambe ?",
+          "JumpAnchorStringId_DEU": "Tut dein Bein weh?",
+          "JumpAnchorStringId_ESP": "¿Te duele la pierna?",
+          "JumpAnchorStringId_PRT": "A perna dói?",
+          "JumpAnchorStringId_THA": "เจ็บขาไหม?",
+          "JumpAnchorStringId_IND": "Kaki, sakit?",
+          "JumpAnchorStringId_VIE": "Chân không đau chứ?"
         },
         {
           "Uid": 2,
@@ -3462,12 +3317,11 @@
           "JumpAnchorStringId_TWN": "回去的路上要再騎在我的肩膀上嗎？",
           "JumpAnchorStringId_FRA": "Tu veux que je te porte sur mes épaules au retour ?",
           "JumpAnchorStringId_DEU": "Soll ich dich auf dem Rückweg wieder Huckepack nehmen?",
-          "JumpAnchorStringId_ESP": "¿Quieres que te lleve de nuevo en hombros?",
+          "JumpAnchorStringId_ESP": "¿Te llevo a caballito otra vez al volver?",
           "JumpAnchorStringId_PRT": "Quer ir de cavalinho de novo na volta?",
           "JumpAnchorStringId_THA": "ขากลับจะให้ขี่หลังอีกไหม?",
           "JumpAnchorStringId_IND": "Mau digendong lagi saat pulang?",
-          "JumpAnchorStringId_VIE": "Lúc về có muốn tôi cõng nữa không?",
-          "JumpAnchorStringId_HIN": "वापस जाते समय फिर से कंधे पर सवारी चाहिए?"
+          "JumpAnchorStringId_VIE": "Lúc về có muốn tôi cõng nữa không?"
         }
       ]
     },
@@ -3489,7 +3343,6 @@
       "UnitTalk_THA": "…เธอ ดวงตาดูไม่เหมาะสมเลยนะ",
       "UnitTalk_IND": "…Ada yang tidak senonoh di matamu.",
       "UnitTalk_VIE": "…Cô. Ánh mắt cô trông không đứng đắn chút nào.",
-      "UnitTalk_HIN": "…तुम्हारी आँखों में कुछ अभद्र दिख रहा है।",
       "TalkTime": 0.03
     },
     {
@@ -3509,7 +3362,6 @@
       "UnitTalk_THA": "ไอ้โรคจิต นี่เธอชอบวางแผนสกปรกอะไรอยู่เสมอเลยใช่ไหม?",
       "UnitTalk_IND": "Mesum. Memang, setiap ada celah, kau selalu mencoba melakukan sesuatu yang tidak baik, 'kan?",
       "UnitTalk_VIE": "Đồ biến thái. Lúc nào cũng toan tính mấy chuyện bậy bạ à?",
-      "UnitTalk_HIN": "विकृत। तुम हमेशा कुछ गंदा करने की साज़िश रचते रहते हो, है ना?",
       "TalkTime": 0.03
     },
     {
@@ -3530,7 +3382,6 @@
       "UnitTalk_THA": "ไปให้พ้นเลย",
       "UnitTalk_IND": "Pergi sana.",
       "UnitTalk_VIE": "Đi chỗ khác đi.",
-      "UnitTalk_HIN": "चले जाओ।",
       "TalkTime": 0.03
     },
     {
@@ -3552,7 +3403,6 @@
       "UnitTalk_THA": "เดินห่างออกไปหนึ่งก้าวเลยนะ!",
       "UnitTalk_IND": "Jaga jarak satu langkah!",
       "UnitTalk_VIE": "Giữ khoảng cách một bước!",
-      "UnitTalk_HIN": "एक कदम की दूरी बनाए रखो!",
       "TalkTime": 0.03
     },
     {
@@ -3567,13 +3417,12 @@
       "UnitTalk_CHN": "再靠近我就用脚踹了…！",
       "UnitTalk_TWN": "再靠近我就用腳踹了…！",
       "UnitTalk_FRA": "Si tu t'approches encore, je te donnerai un coup de pied… !",
-      "UnitTalk_DEU": "Noch näher und ich trete dich…!",
+      "UnitTalk_DEU": "Noch näher und ich trete dich einfach weg!",
       "UnitTalk_ESP": "¡Si te acercas más, te patearé…!",
       "UnitTalk_PRT": "Mais perto e eu vou te chutar…!",
       "UnitTalk_THA": "ถ้าเข้ามาใกล้กว่านี้อีกนิดเดียว ฉันจะเตะเธอให้กระเด็นเลย…!",
       "UnitTalk_IND": "Mendekat lagi dan aku akan menendangmu…!",
       "UnitTalk_VIE": "Nếu lại gần nữa, tôi sẽ đá cậu đấy…!",
-      "UnitTalk_HIN": "और करीब आए तो मैं तुम्हें लात मार दूँगी…!",
       "TalkTime": 0.03
     },
     {
@@ -3591,8 +3440,7 @@
       "UnitTalk_PRT": "Haydee continuou chutando, mas fiquei ao lado dela.",
       "UnitTalk_THA": "แม้เฮย์ดีจะเตะฉันไม่หยุด แต่ฉันก็ยังคงเดินชิดข้างเธอไม่ห่าง",
       "UnitTalk_IND": "Haydee terus menendang, tapi aku tetap berjalan diam-diam di sampingnya.",
-      "UnitTalk_VIE": "Haydee liên tục đá tôi, nhưng tôi vẫn đứng sát bên cạnh cô ấy.",
-      "UnitTalk_HIN": "हेडी लात मारती रही, लेकिन मैं उसके बगल में चिपका रहा।",
+      "UnitTalk_VIE": "Ede đá lung tung nhưng lén lút đi cạnh tôi.",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -3607,17 +3455,22 @@
       "UnitTalk_JPN": "険悪な言葉とは裏腹に、エデは突き放したりはしなかった。",
       "UnitTalk_CHN": "与凶狠的话语不同，艾黛并没有推开我。",
       "UnitTalk_TWN": "與兇狠的話語不同，艾黛並沒有推開我。",
-      "UnitTalk_FRA": "Malgré ses paroles dures, Haydee ne m'a pas repoussé.",
+      "UnitTalk_FRA": "Contrairement à ce que ses paroles laissaient entendre, Éde n'a pas été ébranlée.",
       "UnitTalk_DEU": "Trotz ihrer harschen Worte stieß sie mich nicht weg.",
       "UnitTalk_ESP": "A pesar de sus duras palabras, Haydee no me apartó.",
       "UnitTalk_PRT": "Apesar de suas palavras duras, ela não me empurrou.",
       "UnitTalk_THA": "แม้คำพูดจะรุนแรง แต่เฮย์ดีก็ไม่ได้ผลักฉันออกไป",
       "UnitTalk_IND": "Meskipun kata-katanya kasar, dia tidak mendorongku menjauh.",
       "UnitTalk_VIE": "Mặc dù lời nói của cô ấy rất gay gắt, nhưng cô ấy không hề đẩy tôi ra.",
-      "UnitTalk_HIN": "अपने कठोर शब्दों के बावजूद, उसने मुझे धक्का नहीं दिया।",
       "TalkTime": 0.03,
       "DictionaryFinalCut": true,
       "AutoHighlight": "DARK"
+    },
+    {
+      "Uid": 347,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARUNIT"
     },
     {
       "Uid": 120,
@@ -3626,9 +3479,8 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "CutsceneClear": "CLEARTEXT",
-      "UnitStrId": "NKM_UNIT_NPC_INCOGNITA_FLOWER",
+      "UnitStrId": "CURRENT_CHARACTER",
       "CameraOffset": "DEFAULT",
-      "CameraOffsetTime": "FA",
       "UnitMotion": "USN_UI_REST_START",
       "AutoHighlight": "LIGHT"
     }

@@ -10,7 +10,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_TRAINING",
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "EmotionEffect": "THINK2"
     },
@@ -32,7 +32,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color>ไม่ต้องการปล่อยให้เรื่องค้างคา จึงขอฝึกต่อค่ะ",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> tidak ingin meninggalkan sesuatu setengah-setengah dan meminta untuk melanjutkan pelatihan.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> không muốn bỏ dở giữa chừng và yêu cầu tiếp tục huấn luyện.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> चीज़ों को अधूरा नहीं छोड़ना चाहती और ट्रेनिंग जारी रखने का अनुरोध कर रही है।",
       "TalkTime": 0.03
     },
     {
@@ -56,7 +55,6 @@
           "JumpAnchorStringId_THA": "ไว้คราวหน้าจะชดเชยให้ก็แล้วกัน!",
           "JumpAnchorStringId_IND": "Aku akan menebusnya lain kali!",
           "JumpAnchorStringId_VIE": "Lần sau bù lại là được mà!",
-          "JumpAnchorStringId_HIN": "मैं अगली बार इसकी भरपाई कर दूँगी!",
           "JumpAnchorId": "REWARD_ANCHOR_1"
         },
         {
@@ -73,7 +71,6 @@
           "JumpAnchorStringId_THA": "งั้นเรามาพยายามกันอีกหน่อยดีไหม?",
           "JumpAnchorStringId_IND": "Kalau begitu, bagaimana kalau kita berusaha sedikit lebih keras?",
           "JumpAnchorStringId_VIE": "Vậy chúng ta cố gắng thêm chút nữa nhé?",
-          "JumpAnchorStringId_HIN": "तो क्या हम थोड़ी और कोशिश करें?",
           "JumpAnchorId": "REWARD_ANCHOR_2"
         },
         {
@@ -90,7 +87,6 @@
           "JumpAnchorStringId_THA": "มอบยาเพิ่มพลังงานให้",
           "JumpAnchorStringId_IND": "Memberikan ramuan vitalitas.",
           "JumpAnchorStringId_VIE": "Đưa cho một Bình Hoạt Lực.",
-          "JumpAnchorStringId_HIN": "एक जीवन शक्ति औषधि देती है।",
           "JumpAnchorId": "REWARD_ANCHOR_3"
         }
       ]
@@ -102,7 +98,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_SUCCESS",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE",
       "EmotionEffect": "FUN"
     },
@@ -124,7 +120,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color>ยิ้มอย่างสดชื่นค่ะ",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> tersenyum, terlihat segar.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> mỉm cười, trông sảng khoái.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> ताज़गी भरी मुस्कान के साथ मुस्कुराई।",
       "TalkTime": 0.03
     },
     {
@@ -134,7 +129,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_FAIL",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "EmotionEffect": "STRESS"
     },
@@ -156,7 +151,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color>หัวเราะอย่างเขิน ๆ และบอกว่าวันนี้ไม่ใช่วันของเธอค่ะ",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> merasa malu karena mengatakan hari ini bukan hari mereka.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> cười ngượng nghịu, nói rằng hôm nay không phải ngày của cô ấy.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> अजीब तरह से हँसी, यह कहते हुए कि आज उसका दिन नहीं था।",
       "TalkTime": 0.03
     },
     {
@@ -166,7 +160,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2_SUCCESS",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE",
       "EmotionEffect": "FUN"
     },
@@ -184,11 +178,10 @@
       "UnitTalk_FRA": "<color=#F7BE45>[CHARACTER_NAME]</color> hocha la tête, comprenant.",
       "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color> nickte verständnisvoll.",
       "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> asintió en señal de comprensión.",
-      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> assentiu em compreensão.",
+      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> assentiu com compreensão.",
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color>พยักหน้าอย่างเข้าใจค่ะ",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> mengangguk mengerti.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> gật đầu tỏ vẻ hiểu.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> समझदारी से सिर हिलाया।",
       "TalkTime": 0.03
     },
     {
@@ -198,7 +191,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2_FAIL",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "EmotionEffect": "STRESS"
     },
@@ -220,7 +213,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color>ขมวดคิ้ว สีหน้าของเธอเจือด้วยความผิดหวังค่ะ",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> mengerutkan kening, ekspresinya diwarnai kekecewaan.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> cau mày, vẻ mặt lộ rõ sự thất vọng.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> ने निराशा से भरी अभिव्यक्ति के साथ भौंहें सिकोड़ीं।",
       "TalkTime": 0.03
     },
     {
@@ -230,7 +222,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_3",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SPECIAL",
       "EmotionEffect": "FUN"
     },
@@ -252,7 +244,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color>ยิ้มพร้อมกล่าวขอบคุณค่ะ",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> tersenyum, mengucapkan terima kasih.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> mỉm cười, nói lời cảm ơn.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> ने धन्यवाद कहते हुए मुस्कुराया।",
       "TalkTime": 0.03
     }
   ]

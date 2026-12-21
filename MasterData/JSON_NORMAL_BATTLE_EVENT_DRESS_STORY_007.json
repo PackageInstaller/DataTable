@@ -1,0 +1,86 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_1_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_WIZARD_MARBLE_BLACK_EVENT_STROY_00",
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -3000,
+              "NST_NV_RATE_HP": -3000,
+              "NST_TURN_SPEED" : -20
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_WANDERER_PRICKLE_BLACK_EVENT_STROY_00",
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -3000,
+              "NST_NV_RATE_HP": -3000,
+              "NST_TURN_SPEED" : -20
+            }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_WIZARD_MARBLE_BLACK_EVENT_STROY_00",
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -3000,
+              "NST_NV_RATE_HP": -3000,
+              "NST_TURN_SPEED" : -20
+            }
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_1_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_PROPHET_JELLY_BLACK_EVENT_STROY_00",
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -3000,
+              "NST_NV_RATE_HP": -3000,
+              "NST_TURN_SPEED" : -20
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_SPOTTER_ELITERING_BLACK_ELITE_EVENT_STROY_00",
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -1000,
+              "NST_NV_RATE_HP": 3000,
+              "NST_TURN_SPEED" : -20
+            }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_PROPHET_JELLY_BLACK_EVENT_STROY_00",
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -3000,
+              "NST_NV_RATE_HP": -3000,
+              "NST_TURN_SPEED" : -20
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

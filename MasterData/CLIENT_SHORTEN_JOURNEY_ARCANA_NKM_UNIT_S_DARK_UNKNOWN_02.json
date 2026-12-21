@@ -1,0 +1,194 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_DARK_UNKNOWN_02",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 4,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_CAFE_02.png",
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "NKM_UNIT_NPC_DARK_UNKNOWN"
+    },
+    {
+      "Uid": 5,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DARK_UNKNOWN"
+    },
+    {
+      "Uid": 6,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "편애의 마녀와 식사를 하게 되었다.",
+      "UnitTalk_ENG": "I ended up grabbing a meal with the Witch of Favoritism.",
+      "UnitTalk_JPN": "偏愛の魔女と食事をすることになった。",
+      "UnitTalk_CHN": "与偏爱魔女一起吃了饭。",
+      "UnitTalk_TWN": "與偏愛魔女一起吃了飯。",
+      "UnitTalk_FRA": "J'ai partagé un repas avec la Sorcière du Favoritisme.",
+      "UnitTalk_DEU": "Ich habe mit der Hexe der Bevorzugung gegessen.",
+      "UnitTalk_ESP": "Terminé comiendo con la Bruja del Favoritismo.",
+      "UnitTalk_PRT": "Fiz uma refeição com a Bruxa do Favoritismo.",
+      "UnitTalk_THA": "ได้ร่วมรับประทานอาหารกับแม่มดแห่งความลำเอียง",
+      "UnitTalk_IND": "Aku makan bersama Witch of Favoritism.",
+      "UnitTalk_VIE": "Tôi đã dùng bữa cùng Phù Thủy Sủng Ái.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 7,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "JumpAnchorData": [
+        {
+          "Uid": 1,
+          "JumpAnchorStringId_KOR": "다음에는 다른 메뉴를 먹어보자",
+          "JumpAnchorStringId_ENG": "Then we should try something else here next time.",
+          "JumpAnchorStringId_JPN": "今度は別のメニューも食べてみよう。",
+          "JumpAnchorStringId_CHN": "下次再来试试其他餐点吧。",
+          "JumpAnchorStringId_TWN": "下次再來試試其他餐點吧。",
+          "JumpAnchorStringId_FRA": "La prochaine fois, essayons un autre menu.",
+          "JumpAnchorStringId_DEU": "„Lass uns nächstes Mal etwas anderes probieren.“",
+          "JumpAnchorStringId_ESP": "Probemos un menú diferente la próxima vez.",
+          "JumpAnchorStringId_PRT": "Da próxima vez, vamos experimentar outro menu.",
+          "JumpAnchorStringId_THA": "คราวหน้าลองกินเมนูอื่นกันเถอะ",
+          "JumpAnchorStringId_IND": "Lain kali ayo coba menu yang lain.",
+          "JumpAnchorStringId_VIE": "Lần sau hãy thử món khác nhé.",
+          "JumpAnchorId": "REWARD_ANCHOR_1"
+        },
+        {
+          "Uid": 2,
+          "JumpAnchorStringId_KOR": "다 먹고 디저트 먹으러 갈래?",
+          "JumpAnchorStringId_ENG": "Wanna get dessert after?",
+          "JumpAnchorStringId_JPN": "食べ終わったら、デザートでもどうだ？",
+          "JumpAnchorStringId_CHN": "吃完之后，我们要不要去吃甜点？",
+          "JumpAnchorStringId_TWN": "吃完之後，我們要不要去吃甜點？",
+          "JumpAnchorStringId_FRA": "Tu veux aller prendre un dessert après avoir fini ?",
+          "JumpAnchorStringId_DEU": "„Wollen wir nach dem Essen noch ein Dessert holen?“",
+          "JumpAnchorStringId_ESP": "¿Quieres ir a comer postre al terminar?",
+          "JumpAnchorStringId_PRT": "Quer ir comer sobremesa depois de terminar?",
+          "JumpAnchorStringId_THA": "กินเสร็จแล้วไปกินของหวานกันไหม?",
+          "JumpAnchorStringId_IND": "Mau makan pencuci mulut setelah selesai makan?",
+          "JumpAnchorStringId_VIE": "Ăn xong đi ăn món tráng miệng không?",
+          "JumpAnchorId": "REWARD_ANCHOR_2"
+        }
+      ]
+    },
+    {
+      "Uid": 8,
+      "JumpAnchorInfo": "JUMPANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DARK_UNKNOWN",
+      "UnitMotion": "SAD"
+    },
+    {
+      "Uid": 9,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "편애의 마녀는 어느 쪽 제안도 받아들이지 않았고, 결국 나는 혼자 돌아와야 했다.",
+      "UnitTalk_ENG": "The Witch of Favoritism rejected both my suggestions, leaving me to go back alone.",
+      "UnitTalk_JPN": "偏愛の魔女はどちらの提案も受け入れず、結局、私は一人で戻るしかなかった。",
+      "UnitTalk_CHN": "偏爱魔女没有接受任何一个提议，最后我只好独自回去了。",
+      "UnitTalk_TWN": "偏愛魔女沒有接受任何一個提議，最後我只好獨自回去了。",
+      "UnitTalk_FRA": "La Sorcière du Favoritisme n'a accepté aucune offre, et j'ai dû rentrer seul.",
+      "UnitTalk_DEU": "Die Hexe der Bevorzugung nahm keinen Vorschlag an, also kehrte ich allein zurück.",
+      "UnitTalk_ESP": "La Bruja del Favoritismo no aceptó ninguna propuesta y volví a solas.",
+      "UnitTalk_PRT": "A Bruxa do Favoritismo rejeitou ambas as propostas e voltei sozinho.",
+      "UnitTalk_THA": "แม่มดแห่งความลำเอียงไม่ยอมรับข้อเสนอไหนเลย สุดท้ายฉันจึงต้องกลับมาคนเดียว",
+      "UnitTalk_IND": "Witch of Favoritism tidak menerima tawaran mana pun, dan aku harus pulang sendirian.",
+      "UnitTalk_VIE": "Phù Thủy Sủng Ái không chấp nhận lời đề nghị nào, cuối cùng tôi đành quay về một mình.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 10,
+      "JumpAnchorInfo": "JUMPANCHOR_2",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DARK_UNKNOWN",
+      "UnitMotion": "SAD"
+    },
+    {
+      "Uid": 11,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "편애의 마녀는 어느 쪽 제안도 받아들이지 않았고, 결국 나는 혼자 돌아와야 했다.",
+      "UnitTalk_ENG": "The Witch of Favoritism rejected both my suggestions, leaving me to go back alone.",
+      "UnitTalk_JPN": "偏愛の魔女はどちらの提案も受け入れず、結局、私は一人で戻るしかなかった。",
+      "UnitTalk_CHN": "偏爱魔女没有接受任何一个提议，最后我只好独自回去了。",
+      "UnitTalk_TWN": "偏愛魔女沒有接受任何一個提議，最後我只好獨自回去了。",
+      "UnitTalk_FRA": "La Sorcière du Favoritisme n'a accepté aucune offre, et j'ai dû rentrer seul.",
+      "UnitTalk_DEU": "Die Hexe der Bevorzugung nahm keinen Vorschlag an, also kehrte ich allein zurück.",
+      "UnitTalk_ESP": "La Bruja del Favoritismo no aceptó ninguna propuesta y volví a solas.",
+      "UnitTalk_PRT": "A Bruxa do Favoritismo rejeitou ambas as propostas e voltei sozinho.",
+      "UnitTalk_THA": "แม่มดแห่งความลำเอียงไม่ยอมรับข้อเสนอไหนเลย สุดท้ายฉันจึงต้องกลับมาคนเดียว",
+      "UnitTalk_IND": "Witch of Favoritism tidak menerima tawaran mana pun, dan aku harus pulang sendirian.",
+      "UnitTalk_VIE": "Phù Thủy Sủng Ái không chấp nhận lời đề nghị nào, cuối cùng tôi đành quay về một mình.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 12,
+      "JumpAnchorInfo": "JUMPANCHOR_FINISH",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DARK_UNKNOWN"
+    },
+    {
+      "Uid": 13,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "편애의 마녀는 단장과의 식사를 계기로 그와 함께할 <color=#F7BE45>다음</color>을 기다리는 자신을 깨닫는다.",
+      "UnitTalk_ENG": "After a lunch date with the Captain, the Witch of Favoritism finds herself pining for a <color=#F7BE45>next time</color> with him.",
+      "UnitTalk_JPN": "偏愛の魔女は、団長との食事をきっかけに\n彼と共に過ごす<color=#F7BE45>「今度」</color>を待つ自分に気づく。",
+      "UnitTalk_CHN": "与团长共进晚餐后，偏爱魔女终于意识到，自己其实一直在等待能与他共度的<color=#F7BE45>下次</color>。",
+      "UnitTalk_TWN": "與團長共進晚餐後，偏愛魔女終於意識到，自己其實一直在等待能與他共度的<color=#F7BE45>下次</color>。",
+      "UnitTalk_FRA": "Après ce repas avec le Capitaine, la Sorcière du Favoritisme réalise qu'elle attend le <color=#F7BE45>Suivant</color> à ses côtés.",
+      "UnitTalk_DEU": "Nach dem Essen mit dem Captain bemerkt die Hexe der Bevorzugung, dass sie auf ein <color=#F7BE45>Weiter</color> mit ihm wartet.",
+      "UnitTalk_ESP": "Tras comer con el Capitán, la Bruja del Favoritismo se descubre esperando la <color=#F7BE45>Siguiente</color> ocasión con él.",
+      "UnitTalk_PRT": "A Bruxa do Favoritismo percebe que aguarda o <color=#F7BE45>Próximo</color> momento com o Capitão.",
+      "UnitTalk_THA": "แม่มดแห่งความลำเอียงตระหนักว่า มื้ออาหารกับกัปตันทำให้เธอเริ่มเฝ้ารอคอยครั้ง<color=#F7BE45>ต่อไป</color>ที่จะได้อยู่กับเขา",
+      "UnitTalk_IND": "Lewat makan bersama Kapten, Witch of Favoritism menyadari dirinya menantikan momen <color=#F7BE45>Berikutnya</color> dengannya.",
+      "UnitTalk_VIE": "Qua bữa ăn cùng Đội trưởng, Phù Thủy Sủng Ái nhận ra mình đang chờ đợi <color=#F7BE45>Tiếp theo</color> ở bên anh.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 14,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DARK_UNKNOWN",
+      "UnitMotion": "SERIOUS"
+    },
+    {
+      "Uid": 15,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "하지만 단장을 고향으로 돌려보내기 위해 그 바람을 억누른다.",
+      "UnitTalk_ENG": "However, for the sake of realizing her wish to send the Captain back home, she suppresses her desires.",
+      "UnitTalk_JPN": "だが、団長を故郷へ帰すため、その望みを押し殺す。",
+      "UnitTalk_CHN": "然而，为了让团长回到故乡，她还是压抑了这份期盼。",
+      "UnitTalk_TWN": "然而，為了讓團長回到故鄉，她還是壓抑了這份期盼。",
+      "UnitTalk_FRA": "Mais elle refoule ce désir afin de renvoyer le Capitaine chez lui.",
+      "UnitTalk_DEU": "Doch um den Captain nach Hause zurückzuschicken, unterdrückt sie diesen Wunsch.",
+      "UnitTalk_ESP": "Sin embargo, reprime ese deseo para devolver al Capitán a su hogar.",
+      "UnitTalk_PRT": "Mas reprime esse desejo para enviar o Capitão de volta para casa.",
+      "UnitTalk_THA": "ทว่าเพื่อที่จะส่งกัปตันกลับไปยังบ้านเกิด เธอจึงต้องกดข่มความปรารถนานั้นไว้",
+      "UnitTalk_IND": "Namun, demi mengembalikan Kapten ke kampung halamannya, dia menahan keinginan itu.",
+      "UnitTalk_VIE": "Nhưng để đưa Đội trưởng trở về quê nhà, cô ấy đã kìm nén mong ước đó.",
+      "TalkTime": 0.03,
+      "DictionaryFinalCut": true
+    },
+    {
+      "Uid": 16,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARALL"
+    },
+    {
+      "Uid": 17,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "CURRENT_CHARACTER",
+      "AutoHighlight": "LIGHT"
+    }
+  ]
+}

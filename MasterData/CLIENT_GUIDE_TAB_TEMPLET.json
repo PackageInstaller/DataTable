@@ -171,8 +171,22 @@
         {
           "ContentsTag" : "MAIN_OPEN",
           "GuideTabId" : 2,
-          "GuideSubTabId" : 207,
+          "GuideSubTabId" : 208,
+          "SubTabSort" : 6,
+          "SubTabName" : "SI_GUIDE_SUB_TAB_NAME_208"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GuideTabId" : 2,
+          "GuideSubTabId" : 209,
           "SubTabSort" : 7,
+          "SubTabName" : "SI_GUIDE_SUB_TAB_NAME_209"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GuideTabId" : 2,
+          "GuideSubTabId" : 207,
+          "SubTabSort" : 8,
           "SubTabName" : "SI_GUIDE_SUB_TAB_NAME_207"
         },
         {
@@ -598,6 +612,24 @@
           "GuideSubTabId" : 1110,
           "SubTabSort" : 9,
           "SubTabName" : "SI_GUIDE_SUB_TAB_NAME_1110"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GuideTabId" : 12,
+          "IsGuideVisible" : false,
+          "GuideTabSort" : 12,
+          "GuideTabName" : "SI_GUIDE_TAB_NAME_12",
+          "GuideSubTabId" : 1201,
+          "SubTabSort" : 0,
+          "SubTabName" : "SI_GUIDE_SUB_TAB_NAME_1201"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "GuideTabId" : 12,
+          "IsGuideVisible" : false,
+          "GuideSubTabId" : 1202,
+          "SubTabSort" : 1,
+          "SubTabName" : "SI_GUIDE_SUB_TAB_NAME_1201"
         }
     ]
 }

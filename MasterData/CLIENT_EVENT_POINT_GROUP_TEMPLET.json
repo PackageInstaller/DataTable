@@ -4331,6 +4331,487 @@
           ]
         },
         {
+          "EventPointGroupId" : 1004,
+          "EventProgressDesc" : "SI_EVENT_RAID_PROGRESS_DESC",
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 10,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 40,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 70,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 100,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 130,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 160,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 190,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 220,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 250,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 280,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 310,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 340,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 370,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 400,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 430,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 460,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 490,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 520,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 550,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 4
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 580,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 610,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 640,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 670,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1004,
+          "ReqEventPointId" : 2040202,
+          "ReqEventPointValue" : 700,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
           "EventPointGroupId" : 5,
           "EventProgressDesc" : "SI_EVENT_RAID_PROGRESS_DESC",
           "ReqEventPointId" : 2050202,
@@ -6253,6 +6734,487 @@
           ]
         },
         {
+          "EventPointGroupId" : 1006,
+          "EventProgressDesc" : "SI_EVENT_RAID_PROGRESS_DESC",
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 10,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 40,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 70,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 100,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 130,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 160,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 190,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 220,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 250,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 280,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 310,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 340,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 370,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 400,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 430,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 460,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 490,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 520,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 550,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 4
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 580,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 610,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 640,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 670,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1006,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 700,
+          "StepDesc" : "SI_EVENT_DRESS_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
           "EventPointGroupId" : 7,
           "EventProgressDesc" : "SI_EVENT_RAID_PROGRESS_DESC",
           "ReqEventPointId" : 2070202,
@@ -9372,6 +10334,486 @@
               "RewardType" : "RT_NORMAL_ITEM",
               "RewardItem" : 501,
               "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 10,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 40,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 70,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 100,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 130,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 160,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 190,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 220,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 250,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 280,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 310,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 340,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 370,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 400,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 430,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 460,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 490,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 520,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 550,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 4
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 580,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 610,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 640,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 670,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1009,
+          "ReqEventPointId" : 2090202,
+          "ReqEventPointValue" : 700,
+          "StepDesc" : "SI_EVENT_EASTERN_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 6
             }
           ]
         },
@@ -10114,6 +11556,486 @@
               "RewardType" : "RT_NORMAL_ITEM",
               "RewardItem" : 501,
               "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 10,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 40,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 70,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 100,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 130,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 160,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 4
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 190,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 220,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 250,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 280,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 310,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 340,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 370,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 400,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 430,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 460,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 490,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 520,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 6
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 550,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 4
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 580,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 610,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 640,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 670,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 1011,
+          "ReqEventPointId" : 2060202,
+          "ReqEventPointValue" : 700,
+          "StepDesc" : "SI_EVENT_ORBITAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 6
             }
           ]
         },
@@ -14704,6 +16626,1207 @@
           ]
         },
         {
+          "EventPointGroupId" : 19,
+          "EventProgressDesc" : "SI_EVENT_RAID_PROGRESS_DESC",
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 10,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 60,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 110,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 160,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 210,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 260,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 310,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 360,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 410,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 460,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 510,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 560,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 5
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 610,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 660,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 710,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 760,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 3
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 810,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 860,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 910,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 960,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 3
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1010,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1060,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1110,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1160,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1210,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1260,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1310,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1360,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 5
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1410,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1460,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1510,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1560,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 3
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1610,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1660,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1710,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1760,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1810,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1860,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1910,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 1960,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 10
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2010,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2060,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2110,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2160,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 4
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2210,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2260,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2310,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2360,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2410,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2460,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2510,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2560,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 10
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2610,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2660,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2710,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2760,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 6
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2810,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2860,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2910,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 19,
+          "ReqEventPointId" : 2190202,
+          "ReqEventPointValue" : 2960,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
           "EventPointGroupId" : 21,
           "EventProgressDesc" : "SI_EVENT_RAID_PROGRESS_DESC",
           "ReqEventPointId" : 2210202,
@@ -15421,6 +18544,3651 @@
               "RewardType" : "RT_NORMAL_ITEM",
               "RewardItem" : 501,
               "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "EventProgressDesc" : "SI_EVENT_RAID_PROGRESS_DESC",
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 10,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 60,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 110,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 160,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 210,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 260,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 310,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 360,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 410,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 460,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 510,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 560,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 5
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 610,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 660,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 710,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 760,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 3
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 810,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 860,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 910,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 960,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 3
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1010,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1060,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1110,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1160,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1210,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1260,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1310,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1360,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 5
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1410,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1460,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1510,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1560,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 3
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1610,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1660,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1710,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1760,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1810,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1860,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1910,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 1960,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 10
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2010,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2060,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2110,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2160,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 4
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2210,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2260,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2310,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2360,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2410,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2460,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2510,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2560,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 10
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2610,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2660,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2710,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2760,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 6
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2810,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2860,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2910,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 22,
+          "ReqEventPointId" : 2220202,
+          "ReqEventPointValue" : 2960,
+          "StepDesc" : "SI_EVENT_DETECTIVE_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 20,
+          "EventProgressDesc" : "SI_EVENT_RAID_PROGRESS_DESC",
+          "ReqEventPointId" : 2200202,
+          "ReqEventPointValue" : 99999999,
+          "StepDesc" : "SI_EVENT_MINI02_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 101,
+              "RewardValue" : 10000
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 101,
+              "RewardValue" : 10000
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 23,
+          "EventProgressDesc" : "SI_EVENT_RAID_PROGRESS_DESC",
+          "ReqEventPointId" : 2230202,
+          "ReqEventPointValue" : 9999999,
+          "StepDesc" : "SI_EVENT_MINI02_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 101,
+              "RewardValue" : 10000
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 101,
+              "RewardValue" : 10000
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "EventProgressDesc" : "SI_EVENT_RAID_PROGRESS_DESC",
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 10,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 60,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 110,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 160,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 210,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 260,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 310,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 360,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 410,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 460,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 510,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 560,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 5
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 610,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 660,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 710,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 760,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 3
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 810,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 860,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 910,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 960,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 3
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1010,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1060,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1110,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1160,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1210,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1260,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1310,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1360,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 5
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1410,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1460,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1510,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1560,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 3
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1610,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1660,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1710,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1760,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1810,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1860,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1910,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 1960,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 10
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2010,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2060,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2110,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2160,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 4
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2210,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2260,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2310,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2360,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2410,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2460,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2510,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2560,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 10
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2610,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2660,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2710,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2760,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 6
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2810,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2860,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2910,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 24,
+          "ReqEventPointId" : 2240202,
+          "ReqEventPointValue" : 2960,
+          "StepDesc" : "SI_EVENT_EPISODE_8_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "EventProgressDesc" : "SI_EVENT_RAID_PROGRESS_DESC",
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 10,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 60,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 110,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 160,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 210,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 260,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 310,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 360,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 410,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 460,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 510,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 560,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 5
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 610,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 660,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 710,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 760,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 3
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 810,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 860,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 910,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 960,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 3
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1010,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1060,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1110,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1160,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1210,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1260,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1310,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1360,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 5
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1410,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1460,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1510,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1560,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 3
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1610,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1660,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1710,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1760,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1810,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1860,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1910,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 1960,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 10
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2010,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2060,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 10
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2110,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2160,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 4
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2210,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2260,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2310,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2360,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2410,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 502,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2460,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 503,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2510,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 504,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2560,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 209,
+              "RewardValue" : 10
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 505,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2610,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 506,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2660,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 507,
+              "RewardValue" : 15
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2710,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 508,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2760,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 210,
+              "RewardValue" : 6
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 509,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2810,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000001,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 510,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2860,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000007,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 511,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2910,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 30000013,
+              "RewardValue" : 1
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 512,
+              "RewardValue" : 20
+            }
+          ]
+        },
+        {
+          "EventPointGroupId" : 25,
+          "ReqEventPointId" : 2250202,
+          "ReqEventPointValue" : 2960,
+          "StepDesc" : "SI_EVENT_ROYAL_STEP_DESC",
+          "EventPointRewardData" : 
+          [
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 400,
+              "RewardValue" : 2
+            },
+
+            {
+              "RewardType" : "RT_NORMAL_ITEM",
+              "RewardItem" : 501,
+              "RewardValue" : 15
             }
           ]
         },

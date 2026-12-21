@@ -485,6 +485,126 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11041,
+          "OrderList" : 41,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "NORMAL",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_FLORA_03.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_FLORA_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_FLORA_CAVE",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_41"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11042,
+          "OrderList" : 42,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "NORMAL",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_NOA_CENTRAL_00.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_NOA_MARKET_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_NOA_CENTRAL_TOWN",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_42"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11043,
+          "OrderList" : 43,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "NORMAL",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_RAVENWALL_01.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_RAID_RAVENWALL_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_RAVENWALL_OUTPOST",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_43"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11044,
+          "OrderList" : 44,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "NORMAL",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_KALAID_03.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_KALAID_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_KALAID_FROST_ROCK_MOUNTAIN",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_44"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11045,
+          "OrderList" : 45,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "NORMAL",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_RAID_RUIN_04.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_RAID_RUIN_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_CHICXULUB_ENTRANCE_DEEPEST",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_45"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11046,
+          "OrderList" : 46,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "NORMAL",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_RAVENWALL_02.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_RAID_RAVENWALL_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_RAVENWALL_STREET",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_46"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11047,
+          "OrderList" : 47,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "NORMAL",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_MONASTIR_02.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_MONASTIR_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_MONASTIR_WALKING_TRAIL",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_47"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11048,
+          "OrderList" : 48,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "NORMAL",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_STARDUST_FORTRESS_04.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_STARDUST_FORTRESS_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_STARDUST_FORTRESS_UNDERGROUND",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_48"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11049,
+          "OrderList" : 49,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "NORMAL",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_FLORA_04.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_FLORA_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_FLORA_SHIPWRECK",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_49"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 11050,
+          "OrderList" : 50,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "NORMAL",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_RAVENWALL_03.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_RAID_RAVENWALL_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_RAVENWALL_MOUNTAIN",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_50"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "BattleTabID" : 12001,
           "OrderList" : 1,
           "BattleContentsId" : 1,
@@ -845,6 +965,126 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12031,
+          "OrderList" : 31,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "HARD",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_RAVENWALL_H_00.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_RAID_RAVENWALL_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_RAVENWALL",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_31"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12032,
+          "OrderList" : 32,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "HARD",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_FLORA_H_02.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_FLORA_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_SECLUDED_ISLAND",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_32"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12033,
+          "OrderList" : 33,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "HARD",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_KALAID_H_02.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_KALAID_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_SNOW_COVERED_MOUNTAIN",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_33"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12034,
+          "OrderList" : 34,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "HARD",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_BRIDGE_H_00.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_NOA_DOWNTOWN_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_NOA_AMUSEMENT_QUARTERS",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_34"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12035,
+          "OrderList" : 35,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "HARD",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_EARLDOM_H_01.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_EARLDOM_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_STRANIS_MANSION",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_35"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12036,
+          "OrderList" : 36,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "HARD",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_AGANON_H_02.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_AGANON_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_AGANON_STREET",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_36"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12037,
+          "OrderList" : 37,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "HARD",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_MONASTIR_H_01.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_MONASTIR_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_MONASTIR_SQUARE",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_37"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12038,
+          "OrderList" : 38,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "HARD",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_GRASSLAND_H_05.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_MEADOW_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_QUEIT_LAKE",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_38"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12039,
+          "OrderList" : 39,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "HARD",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_RAID_RUIN_H_03.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_RAID_RUIN_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_ANCIENT_UNDERGROUND_RUINS",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_39"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 12040,
+          "OrderList" : 40,
+          "BattleContentsId" : 1,
+          "BattleTabType" : "HARD",
+          "BattleTabThumbnail" : "UI_MS_OPERATION_THUMB_STARDUST_FORTRESS_H_03.png",
+          "BattleTabBackground" : "UI_OPERATION_BG_STARDUST_FORTRESS_00.prefab",
+          "BattleTabBgm" : "MUSIC_OPERATION_LOBBY.mp3",
+          "BattleTabName" : "SI_ABANDONED_FORTRESS",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_OPERATION_SECTOR_40"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "BattleTabID" : 1000001,
           "OrderList" : 0,
           "BattleContentsId" : 100,
@@ -854,6 +1094,7 @@
           "BattleTabBackground" : "MS_BG_S_EP_00.prefab",
           "BattleTabListPrefab" : "L_MS_BG_S_EP_00.prefab",
           "BattleTabBgm" : "MUSIC_ASTRO_SANCTUM.mp3",
+          "BattleContentsName" : "SI_END_OF_THE_STARLIGHT",
           "BattleTabName" : "SI_END_OF_THE_STARLIGHT",
           "BattleTabDesc" : "SI_BATTLE_TAB_DESC_MAIN_STORY_NORMAL_0"
         },
@@ -868,6 +1109,7 @@
           "BattleTabBackground" : "MS_BG_S_EP_01.prefab",
           "BattleTabListPrefab" : "L_MS_BG_S_EP_01.prefab",
           "BattleTabBgm" : "MUSIC_LAVISTAR.mp3",
+          "BattleContentsName" : "SI_LAVISTAR",
           "BattleTabName" : "SI_LAVISTAR",
           "BattleTabDesc" : "SI_BATTLE_TAB_DESC_MAIN_STORY_NORMAL_1",
           "BattleUnlockData" : 
@@ -889,6 +1131,7 @@
           "BattleTabBackground" : "MS_BG_S_EP_02.prefab",
           "BattleTabListPrefab" : "L_MS_BG_S_EP_02.prefab",
           "BattleTabBgm" : "MUSIC_ASTRO_SANCTUM.mp3",
+          "BattleContentsName" : "SI_HAPPY_SMILE",
           "BattleTabName" : "SI_HAPPY_SMILE",
           "BattleTabDesc" : "SI_BATTLE_TAB_DESC_MAIN_STORY_NORMAL_2",
           "BattleUnlockData" : 
@@ -915,6 +1158,7 @@
           "BattleTabBackground" : "MS_BG_S_EP_03.prefab",
           "BattleTabListPrefab" : "L_MS_BG_S_EP_03.prefab",
           "BattleTabBgm" : "MUSIC_ASTRO_SANCTUM.mp3",
+          "BattleContentsName" : "SI_EVENT_REPLAY_RECOMMEND_MAIN_STORY_3",
           "BattleTabName" : "SI_MONOLITH_CHURCH",
           "BattleTabDesc" : "SI_BATTLE_TAB_DESC_MAIN_STORY_NORMAL_3",
           "BattleUnlockData" : 
@@ -941,6 +1185,7 @@
           "BattleTabBackground" : "MS_BG_S_EP_04.prefab",
           "BattleTabListPrefab" : "L_MS_BG_S_EP_04.prefab",
           "BattleTabBgm" : "MUSIC_ASTRO_SANCTUM.mp3",
+          "BattleContentsName" : "SI_EVENT_REPLAY_RECOMMEND_MAIN_STORY_4",
           "BattleTabName" : "SI_NAME_OF_TOMBSTONE",
           "BattleTabDesc" : "SI_BATTLE_TAB_DESC_MAIN_STORY_NORMAL_4",
           "BattleUnlockData" : 
@@ -967,6 +1212,7 @@
           "BattleTabBackground" : "MS_BG_S_EP_05.prefab",
           "BattleTabListPrefab" : "L_MS_BG_S_EP_05.prefab",
           "BattleTabBgm" : "MUSIC_ASTRO_SANCTUM.mp3",
+          "BattleContentsName" : "SI_EVENT_REPLAY_RECOMMEND_MAIN_STORY_5",
           "BattleTabName" : "SI_EVENT_EPISODE_5_TITLE",
           "BattleTabDesc" : "SI_BATTLE_TAB_DESC_MAIN_STORY_NORMAL_5",
           "BattleUnlockData" : 
@@ -993,6 +1239,7 @@
           "BattleTabBackground" : "MS_BG_S_EP_06.prefab",
           "BattleTabListPrefab" : "L_MS_BG_S_EP_06.prefab",
           "BattleTabBgm" : "MUSIC_ASTRO_SANCTUM.mp3",
+          "BattleContentsName" : "SI_EVENT_REPLAY_RECOMMEND_MAIN_STORY_6",
           "BattleTabName" : "SI_EVENT_EPISODE_6_TITLE",
           "BattleTabDesc" : "SI_BATTLE_TAB_DESC_MAIN_STORY_NORMAL_6",
           "BattleUnlockData" : 
@@ -1005,6 +1252,60 @@
             {
               "BattleUnlockType" : "BATTLE_CLEAR",
               "BattleUnlockReqId" : 11020060
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 1007001,
+          "OrderList" : 7,
+          "BattleContentsId" : 100,
+          "BattleTabType" : "NORMAL",
+          "BattleTabTitleImg" : "PF_TITLE_MS_EP_07.prefab",
+          "BattleTabThumbnail" : "T_MS_BG_S_EP_07.png",
+          "BattleTabBackground" : "MS_BG_S_EP_07.prefab",
+          "BattleTabListPrefab" : "L_MS_BG_S_EP_07.prefab",
+          "BattleTabBgm" : "MUSIC_ASTRO_SANCTUM.mp3",
+          "BattleContentsName" : "SI_EVENT_REPLAY_RECOMMEND_MAIN_STORY_7",
+          "BattleTabName" : "SI_EVENT_EPISODE_7_TITLE",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_MAIN_STORY_NORMAL_7",
+          "BattleUnlockData" : 
+          [
+            {
+              "BattleUnlockType" : "BATTLE_CLEAR",
+              "BattleUnlockReqId" : 1001006013
+            },
+
+            {
+              "BattleUnlockType" : "BATTLE_CLEAR",
+              "BattleUnlockReqId" : 11024060
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 1008001,
+          "OrderList" : 8,
+          "BattleContentsId" : 100,
+          "BattleTabType" : "NORMAL",
+          "BattleTabTitleImg" : "PF_TITLE_MS_EP_08.prefab",
+          "BattleTabThumbnail" : "T_MS_BG_S_EP_08.png",
+          "BattleTabBackground" : "MS_BG_S_EP_08.prefab",
+          "BattleTabListPrefab" : "L_MS_BG_S_EP_08.prefab",
+          "BattleTabBgm" : "MUSIC_ASTRO_SANCTUM.mp3",
+          "BattleContentsName" : "SI_EVENT_REPLAY_RECOMMEND_MAIN_STORY_8",
+          "BattleTabName" : "SI_EVENT_EPISODE_8_TITLE",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_MAIN_STORY_NORMAL_8",
+          "BattleUnlockData" : 
+          [
+            {
+              "BattleUnlockType" : "BATTLE_CLEAR",
+              "BattleUnlockReqId" : 1001007010
+            },
+
+            {
+              "BattleUnlockType" : "BATTLE_CLEAR",
+              "BattleUnlockReqId" : 11028036
             }
           ]
         },
@@ -1702,6 +2003,270 @@
           "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_3"
         },
         {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10543,
+          "OrderList" : 43,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_DEMORAIGIS_CORE_DARK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_DEMORAIGIS_CORE_DARK_01.png",
+          "BattleTabName" : "SI_DEMORAIGIS_BETA",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_1"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10544,
+          "OrderList" : 44,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_OLBERS_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_OLBERS_BLACK_01.png",
+          "BattleTabName" : "SI_OLBERS",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10545,
+          "OrderList" : 45,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_HATCHLING_GUARD_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_HATCHLING_GUARD_BLACK_01.png",
+          "BattleTabName" : "SI_HATCHLING",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_3"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10546,
+          "OrderList" : 46,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_MAID_LANTERN_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_MAID_LANTERN_BLACK_01.png",
+          "BattleTabName" : "SI_CARNELIA",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_1"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10547,
+          "OrderList" : 47,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_DEMORAIGIS_CORE_LIGHT_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_DEMORAIGIS_CORE_LIGHT_01.png",
+          "BattleTabName" : "SI_DEMORAIGIS_ALPHA",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10548,
+          "OrderList" : 48,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_DISPARITY_OF_REPRESENTATION_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_DISPARITY_OF_REPRESENTATION_BLACK_01.png",
+          "BattleTabName" : "SI_DISPARITY_OF_REPRESENTATION",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_3"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10549,
+          "OrderList" : 49,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_DISPARITY_OF_REPRESENTATION_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_DISPARITY_OF_REPRESENTATION_BLACK_01.png",
+          "BattleTabName" : "SI_DISPARITY_OF_REPRESENTATION",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_1"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10550,
+          "OrderList" : 50,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_APOSTLE_GILLE_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_APOSTLE_GILLE_BLACK_01.png",
+          "BattleTabName" : "SI_GILLE",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10551,
+          "OrderList" : 51,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_APOSTLE_TYRIA_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_APOSTLE_TYRIA_BLACK_01.png",
+          "BattleTabName" : "SI_TYRIA",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_3"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10552,
+          "OrderList" : 52,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_OLBERS_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_OLBERS_BLACK_01.png",
+          "BattleTabName" : "SI_OLBERS",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_1"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10553,
+          "OrderList" : 53,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_HATCHLING_GUARD_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_HATCHLING_GUARD_BLACK_01.png",
+          "BattleTabName" : "SI_HATCHLING",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10554,
+          "OrderList" : 54,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_MOGULUS_CROWN_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_MOGULUS_CROWN_BLACK_01.png",
+          "BattleTabName" : "SI_MOGULUS",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_3"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10555,
+          "OrderList" : 55,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_CORRUPTED_TREE_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_CORRUPTED_TREE_BLACK_01.png",
+          "BattleTabName" : "SI_CORRUPTED_TREE_01",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_1"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10556,
+          "OrderList" : 56,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_APOSTLE_TYRIA_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_APOSTLE_TYRIA_BLACK_01.png",
+          "BattleTabName" : "SI_TYRIA",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10557,
+          "OrderList" : 57,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_MAID_LANTERN_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_MAID_LANTERN_BLACK_01.png",
+          "BattleTabName" : "SI_CARNELIA",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_3"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10558,
+          "OrderList" : 58,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_MOGULUS_CROWN_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_MOGULUS_CROWN_BLACK_01.png",
+          "BattleTabName" : "SI_MOGULUS",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_1"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10559,
+          "OrderList" : 59,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_DOOMSDAY_BEAST_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_DOOMSDAY_BEAST_BLACK_01.png",
+          "BattleTabName" : "SI_DOOMSDAY_BEAST",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10560,
+          "OrderList" : 60,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_DISPARITY_OF_REPRESENTATION_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_DISPARITY_OF_REPRESENTATION_BLACK_01.png",
+          "BattleTabName" : "SI_DISPARITY_OF_REPRESENTATION",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_3"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10561,
+          "OrderList" : 61,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_DEMORAIGIS_CORE_LIGHT_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_DEMORAIGIS_CORE_LIGHT_01.png",
+          "BattleTabName" : "SI_DEMORAIGIS_ALPHA",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_1"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10562,
+          "OrderList" : 62,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_NIGHT_DESPAIR_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_NIGHT_DESPAIR_BLACK_01.png",
+          "BattleTabName" : "SI_NIGHT_DESPAIR",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10563,
+          "OrderList" : 63,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_MAID_LANTERN_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_MAID_LANTERN_BLACK_01.png",
+          "BattleTabName" : "SI_CARNELIA",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_3"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10564,
+          "OrderList" : 64,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_DEMORAIGIS_CORE_LIGHT_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_DEMORAIGIS_CORE_LIGHT_01.png",
+          "BattleTabName" : "SI_DEMORAIGIS_ALPHA",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_1"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10565,
+          "OrderList" : 65,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_OLBERS_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_OLBERS_BLACK_01.png",
+          "BattleTabName" : "SI_OLBERS",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 10566,
+          "OrderList" : 66,
+          "BattleContentsId" : 105,
+          "BattleTabType" : "NORMAL",
+          "BattleTabIcon" : "UI_COSMO_BOSS_PF_APOSTLE_TYRIA_BLACK_01.prefab",
+          "BattleTabThumbnail" : "UI_COSMO_BOSS_APOSTLE_TYRIA_BLACK_01.png",
+          "BattleTabName" : "SI_TYRIA",
+          "BattleTabDesc" : "SI_BATTLE_TAB_DESC_COSMO_GATE_3"
+        },
+        {
           "ContentsTag" : "SS_EVENT_CASINO",
           "IntervalID" : "DATE_STORY_EVENT_CASINO_02",
           "BattleTabID" : 20101,
@@ -1711,8 +2276,16 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "IsRecommendStory" : true,
+          "BattleContentsName" : "SI_EVENT_CASINO_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
-          "BattleTabDesc" : "SI_STORY_EVENT_CASINO_BATTLE_TAB_DESC_1"
+          "BattleTabDesc" : "SI_STORY_EVENT_CASINO_BATTLE_TAB_DESC_1",
+          "RecommendStoryTabId" : 
+          [
+            {
+              "RecommendStoryTab" : 1003001
+            }
+          ]
         },
         {
           "ContentsTag" : "SS_EVENT_CASINO",
@@ -1750,8 +2323,16 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "IsRecommendStory" : true,
+          "BattleContentsName" : "SI_EVENT_ODYSSEY_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
-          "BattleTabDesc" : "SI_STORY_EVENT_ODYSSEY_BATTLE_TAB_DESC_1"
+          "BattleTabDesc" : "SI_STORY_EVENT_ODYSSEY_BATTLE_TAB_DESC_1",
+          "RecommendStoryTabId" : 
+          [
+            {
+              "RecommendStoryTab" : 1003001
+            }
+          ]
         },
         {
           "ContentsTag" : "SS_EVENT_ODYSSEY",
@@ -1789,6 +2370,7 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleContentsName" : "SI_EVENT_DRESS_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
           "BattleTabDesc" : "SI_STORY_EVENT_DRESS_BATTLE_TAB_DESC_1"
         },
@@ -1819,9 +2401,8 @@
           "BattleTabDesc" : "SI_STORY_EVENT_DRESS_BATTLE_TAB_DESC_3"
         },
         {
-          "ServiceRegion" : "Korea, Japan",
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_EVENT_BATTLE_TEST_WINTER",
+          "ContentsTag" : "SS_EVENT_WINTER",
+          "IntervalID" : "DATE_STORY_EVENT_WINTER_02",
           "BattleTabID" : 20401,
           "OrderList" : 1,
           "BattleContentsId" : 204,
@@ -1829,18 +2410,17 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleContentsName" : "SI_EVENT_WINTER_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
           "BattleTabDesc" : "SI_STORY_EVENT_WINTER_BATTLE_TAB_DESC_1"
         },
         {
-          "ServiceRegion" : "Korea, Japan",
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_EVENT_BATTLE_TEST_WINTER",
+          "ContentsTag" : "SS_EVENT_WINTER",
+          "IntervalID" : "DATE_STORY_EVENT_WINTER_02",
           "BattleTabID" : 20402,
           "OrderList" : 2,
           "BattleContentsId" : 204,
           "BattleTabType" : "EVENT_RAID",
-          "IsOverlap" : true,
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
@@ -1848,9 +2428,8 @@
           "BattleTabDesc" : "SI_STORY_EVENT_WINTER_BATTLE_TAB_DESC_2"
         },
         {
-          "ServiceRegion" : "Korea, Japan",
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_EVENT_BATTLE_TEST_WINTER",
+          "ContentsTag" : "SS_EVENT_WINTER",
+          "IntervalID" : "DATE_STORY_EVENT_WINTER_02",
           "BattleTabID" : 20403,
           "OrderList" : 3,
           "BattleContentsId" : 204,
@@ -1862,7 +2441,6 @@
           "BattleTabDesc" : "SI_STORY_EVENT_WINTER_BATTLE_TAB_DESC_3"
         },
         {
-          "ServiceRegion" : "Korea, Japan",
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_EPISODE_4_01",
           "BattleTabID" : 20501,
@@ -1872,11 +2450,11 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleContentsName" : "SI_EVENT_EPISODE_4_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
           "BattleTabDesc" : "SI_STORY_EVENT_EPISODE_4_BATTLE_TAB_DESC_1"
         },
         {
-          "ServiceRegion" : "Korea, Japan",
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_EPISODE_4_01",
           "BattleTabID" : 20502,
@@ -1891,7 +2469,6 @@
           "BattleTabDesc" : "SI_STORY_EVENT_EPISODE_4_BATTLE_TAB_DESC_2"
         },
         {
-          "ServiceRegion" : "Korea, Japan",
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_EPISODE_4_01",
           "BattleTabID" : 20503,
@@ -1905,8 +2482,8 @@
           "BattleTabDesc" : "SI_STORY_EVENT_EPISODE_4_BATTLE_TAB_DESC_3"
         },
         {
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_EVENT_BATTLE_TEST_CASINO2",
+          "ContentsTag" : "SS_EVENT_CASINO2",
+          "IntervalID" : "DATE_STORY_EVENT_CASINO2_02",
           "BattleTabID" : 20601,
           "OrderList" : 1,
           "BattleContentsId" : 206,
@@ -1914,17 +2491,17 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleContentsName" : "SI_EVENT_CASINO2_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
           "BattleTabDesc" : "SI_STORY_EVENT_CASINO2_BATTLE_TAB_DESC_1"
         },
         {
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_EVENT_BATTLE_TEST_CASINO2",
+          "ContentsTag" : "SS_EVENT_CASINO2",
+          "IntervalID" : "DATE_STORY_EVENT_CASINO2_02",
           "BattleTabID" : 20602,
           "OrderList" : 2,
           "BattleContentsId" : 206,
           "BattleTabType" : "EVENT_RAID",
-          "IsOverlap" : true,
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
@@ -1932,8 +2509,8 @@
           "BattleTabDesc" : "SI_STORY_EVENT_CASINO2_BATTLE_TAB_DESC_2"
         },
         {
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_EVENT_BATTLE_TEST_CASINO2",
+          "ContentsTag" : "SS_EVENT_CASINO2",
+          "IntervalID" : "DATE_STORY_EVENT_CASINO2_02",
           "BattleTabID" : 20603,
           "OrderList" : 3,
           "BattleContentsId" : 206,
@@ -1954,6 +2531,7 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleContentsName" : "SI_EVENT_EPISODE_5_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
           "BattleTabDesc" : "SI_STORY_EVENT_EPISODE_5_BATTLE_TAB_DESC_1"
         },
@@ -1993,6 +2571,7 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleContentsName" : "SI_EVENT_COUNTERSIDE_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
           "BattleTabDesc" : "SI_STORY_EVENT_COUNTERSIDE_BATTLE_TAB_DESC_1"
         },
@@ -2024,8 +2603,8 @@
           "BattleTabDesc" : "SI_STORY_EVENT_COUNTERSIDE_BATTLE_TAB_DESC_3"
         },
         {
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_STORY_EVENT_EASTERN_01",
+          "ContentsTag" : "SS_EVENT_EASTERN",
+          "IntervalID" : "DATE_STORY_EVENT_EASTERN_02_01",
           "BattleTabID" : 20901,
           "OrderList" : 1,
           "BattleContentsId" : 209,
@@ -2033,17 +2612,17 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleContentsName" : "SI_EVENT_EASTERN_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
           "BattleTabDesc" : "SI_STORY_EVENT_EASTERN_BATTLE_TAB_DESC_1"
         },
         {
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_STORY_EVENT_EASTERN_01",
+          "ContentsTag" : "SS_EVENT_EASTERN",
+          "IntervalID" : "DATE_STORY_EVENT_EASTERN_02_01",
           "BattleTabID" : 20902,
           "OrderList" : 2,
           "BattleContentsId" : 209,
           "BattleTabType" : "EVENT_RAID",
-          "IsOverlap" : true,
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
@@ -2051,8 +2630,8 @@
           "BattleTabDesc" : "SI_STORY_EVENT_EASTERN_BATTLE_TAB_DESC_2"
         },
         {
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_STORY_EVENT_EASTERN_01",
+          "ContentsTag" : "SS_EVENT_EASTERN",
+          "IntervalID" : "DATE_STORY_EVENT_EASTERN_02_01",
           "BattleTabID" : 20903,
           "OrderList" : 3,
           "BattleContentsId" : 209,
@@ -2064,7 +2643,6 @@
           "BattleTabDesc" : "SI_STORY_EVENT_EASTERN_BATTLE_TAB_DESC_3"
         },
         {
-          "ServiceRegion" : "Korea, Japan",
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_MOCK_01",
           "BattleTabID" : 21001,
@@ -2074,11 +2652,11 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleContentsName" : "SI_EVENT_MOCK_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
           "BattleTabDesc" : "SI_STORY_EVENT_MOCK_BATTLE_TAB_DESC_1"
         },
         {
-          "ServiceRegion" : "Korea, Japan",
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_MOCK_01",
           "BattleTabID" : 21002,
@@ -2092,7 +2670,6 @@
           "BattleTabDesc" : "SI_STORY_EVENT_MOCK_BATTLE_TAB_DESC_2"
         },
         {
-          "ServiceRegion" : "Korea, Japan",
           "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_MOCK_01",
           "BattleTabID" : 21003,
@@ -2106,9 +2683,8 @@
           "BattleTabDesc" : "SI_STORY_EVENT_MOCK_BATTLE_TAB_DESC_3"
         },
         {
-          "ServiceRegion" : "Korea, Japan",
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_STORY_EVENT_ORBITAL_01",
+          "ContentsTag" : "SS_EVENT_ORBITAL",
+          "IntervalID" : "DATE_STORY_EVENT_ORBITAL_02",
           "BattleTabID" : 21101,
           "OrderList" : 1,
           "BattleContentsId" : 211,
@@ -2116,13 +2692,24 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "IsRecommendStory" : true,
+          "BattleContentsName" : "SI_EVENT_ORBITAL_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
-          "BattleTabDesc" : "SI_STORY_EVENT_ORBITAL_BATTLE_TAB_DESC_1"
+          "BattleTabDesc" : "SI_STORY_EVENT_ORBITAL_BATTLE_TAB_DESC_1",
+          "RecommendStoryTabId" : 
+          [
+            {
+              "RecommendStoryTab" : 1004001
+            },
+
+            {
+              "RecommendStoryTab" : 20501
+            }
+          ]
         },
         {
-          "ServiceRegion" : "Korea, Japan",
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_STORY_EVENT_ORBITAL_01",
+          "ContentsTag" : "SS_EVENT_ORBITAL",
+          "IntervalID" : "DATE_STORY_EVENT_ORBITAL_02",
           "BattleTabID" : 21102,
           "OrderList" : 2,
           "BattleContentsId" : 211,
@@ -2134,9 +2721,8 @@
           "BattleTabDesc" : "SI_STORY_EVENT_ORBITAL_BATTLE_TAB_DESC_2"
         },
         {
-          "ServiceRegion" : "Korea, Japan",
-          "ContentsTag" : "MAIN_OPEN",
-          "IntervalID" : "DATE_STORY_EVENT_ORBITAL_01",
+          "ContentsTag" : "SS_EVENT_ORBITAL",
+          "IntervalID" : "DATE_STORY_EVENT_ORBITAL_02",
           "BattleTabID" : 21103,
           "OrderList" : 3,
           "BattleContentsId" : 211,
@@ -2196,6 +2782,7 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleContentsName" : "SI_EVENT_WEDDING_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
           "BattleTabDesc" : "SI_STORY_EVENT_WEDDING_BATTLE_TAB_DESC_1"
         },
@@ -2235,8 +2822,20 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "IsRecommendStory" : true,
+          "BattleContentsName" : "SI_EVENT_LANTERN_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
-          "BattleTabDesc" : "SI_STORY_EVENT_LANTERN_BATTLE_TAB_DESC_1"
+          "BattleTabDesc" : "SI_STORY_EVENT_LANTERN_BATTLE_TAB_DESC_1",
+          "RecommendStoryTabId" : 
+          [
+            {
+              "RecommendStoryTab" : 1004001
+            },
+
+            {
+              "RecommendStoryTab" : 20501
+            }
+          ]
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -2274,6 +2873,7 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleContentsName" : "SI_EVENT_EPISODE_6_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
           "BattleTabDesc" : "SI_STORY_EVENT_EPISODE_6_BATTLE_TAB_DESC_1"
         },
@@ -2313,8 +2913,20 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "IsRecommendStory" : true,
+          "BattleContentsName" : "SI_EVENT_SUMMER_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
-          "BattleTabDesc" : "SI_STORY_EVENT_SUMMER_BATTLE_TAB_DESC_1"
+          "BattleTabDesc" : "SI_STORY_EVENT_SUMMER_BATTLE_TAB_DESC_1",
+          "RecommendStoryTabId" : 
+          [
+            {
+              "RecommendStoryTab" : 1005001
+            },
+
+            {
+              "RecommendStoryTab" : 20701
+            }
+          ]
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -2352,6 +2964,7 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleContentsName" : "SI_EVENT_MORREL_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
           "BattleTabDesc" : "SI_STORY_EVENT_MORREL_BATTLE_TAB_DESC_1"
         },
@@ -2383,6 +2996,98 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_DETECTIVE_01",
+          "BattleTabID" : 21901,
+          "OrderList" : 1,
+          "BattleContentsId" : 219,
+          "BattleTabType" : "EVENT_STORY",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleContentsName" : "SI_EVENT_DETECTIVE_TITLE",
+          "BattleTabName" : "SI_EVENT_STORY",
+          "BattleTabDesc" : "SI_STORY_EVENT_DETECTIVE_BATTLE_TAB_DESC_1"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_DETECTIVE_01",
+          "BattleTabID" : 21902,
+          "OrderList" : 2,
+          "BattleContentsId" : 219,
+          "BattleTabType" : "EVENT_RAID",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_EVENT_TRAINING",
+          "BattleTabDesc" : "SI_STORY_EVENT_DETECTIVE_BATTLE_TAB_DESC_2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_DETECTIVE_01",
+          "BattleTabID" : 21903,
+          "OrderList" : 3,
+          "BattleContentsId" : 219,
+          "BattleTabType" : "EVENT_CUBE",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_OVERLOAD_CUBE",
+          "BattleTabDesc" : "SI_STORY_EVENT_DETECTIVE_BATTLE_TAB_DESC_3"
+        },
+        {
+          "ContentsTag" : "SS_EVENT_CLASH",
+          "IntervalID" : "DATE_STORY_EVENT_CLASH_03",
+          "BattleTabID" : 22001,
+          "OrderList" : 4,
+          "BattleContentsId" : 220,
+          "BattleTabType" : "EVENT_STORY",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_EVENT_TRAINING",
+          "BattleTabDesc" : "SI_STORY_EVENT_RAID_BATTLE_TAB_DESC_2"
+        },
+        {
+          "ContentsTag" : "SS_EVENT_CLASH",
+          "IntervalID" : "DATE_STORY_EVENT_CLASH_03",
+          "BattleTabID" : 22002,
+          "OrderList" : 1,
+          "BattleContentsId" : 220,
+          "BattleTabType" : "EVENT_RAID",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_EVENT_TRAINING",
+          "BattleTabDesc" : "SI_STORY_EVENT_RAID_BATTLE_TAB_DESC_2"
+        },
+        {
+          "ContentsTag" : "SS_EVENT_CLASH",
+          "IntervalID" : "DATE_STORY_EVENT_CLASH_03",
+          "BattleTabID" : 22003,
+          "OrderList" : 2,
+          "BattleContentsId" : 220,
+          "BattleTabType" : "EVENT_RAID",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_EVENT_TRAINING",
+          "BattleTabDesc" : "SI_STORY_EVENT_RAID_BATTLE_TAB_DESC_2"
+        },
+        {
+          "ContentsTag" : "SS_EVENT_CLASH",
+          "IntervalID" : "DATE_STORY_EVENT_CLASH_03",
+          "BattleTabID" : 22004,
+          "OrderList" : 3,
+          "BattleContentsId" : 220,
+          "BattleTabType" : "EVENT_RAID",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_EVENT_TRAINING",
+          "BattleTabDesc" : "SI_STORY_EVENT_RAID_BATTLE_TAB_DESC_2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "IntervalID" : "DATE_STORY_EVENT_EPISODE_7_01",
           "BattleTabID" : 22101,
           "OrderList" : 1,
@@ -2391,6 +3096,7 @@
           "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
           "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleContentsName" : "SI_EVENT_EPISODE_7_TITLE",
           "BattleTabName" : "SI_EVENT_STORY",
           "BattleTabDesc" : "SI_STORY_EVENT_EPISODE_7_BATTLE_TAB_DESC_1"
         },
@@ -2419,6 +3125,223 @@
           "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
           "BattleTabName" : "SI_EVENT_CHALLENGE",
           "BattleTabDesc" : "SI_STORY_EVENT_EPISODE_7_BATTLE_TAB_DESC_3"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_WESTERN_01",
+          "BattleTabID" : 22201,
+          "OrderList" : 1,
+          "BattleContentsId" : 222,
+          "BattleTabType" : "EVENT_STORY",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "IsRecommendStory" : true,
+          "BattleContentsName" : "SI_EVENT_WESTERN_TITLE",
+          "BattleTabName" : "SI_EVENT_STORY",
+          "BattleTabDesc" : "SI_STORY_EVENT_WESTERN_BATTLE_TAB_DESC_1",
+          "RecommendStoryTabId" : 
+          [
+            {
+              "RecommendStoryTab" : 1006001
+            },
+
+            {
+              "RecommendStoryTab" : 21501
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_WESTERN_01",
+          "BattleTabID" : 22202,
+          "OrderList" : 2,
+          "BattleContentsId" : 222,
+          "BattleTabType" : "EVENT_RAID",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_EVENT_TRAINING",
+          "BattleTabDesc" : "SI_STORY_EVENT_WESTERN_BATTLE_TAB_DESC_2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_WESTERN_01",
+          "BattleTabID" : 22203,
+          "OrderList" : 3,
+          "BattleContentsId" : 222,
+          "BattleTabType" : "EVENT_CUBE",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_OVERLOAD_CUBE",
+          "BattleTabDesc" : "SI_STORY_EVENT_WESTERN_BATTLE_TAB_DESC_3"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_EXILE_01",
+          "BattleTabID" : 22301,
+          "OrderList" : 1,
+          "BattleContentsId" : 223,
+          "BattleTabType" : "EVENT_STORY",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_EVENT_STORY",
+          "BattleTabDesc" : "SI_STORY_EVENT_EXILE_BATTLE_TAB_DESC_1"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_EXILE_01",
+          "BattleTabID" : 22302,
+          "OrderList" : 2,
+          "BattleContentsId" : 223,
+          "BattleTabType" : "EVENT_RAID",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_EVENT_RAID",
+          "BattleTabDesc" : "SI_STORY_EVENT_EXILE_BATTLE_TAB_DESC_2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_EXILE_01",
+          "BattleTabID" : 22303,
+          "OrderList" : 3,
+          "BattleContentsId" : 223,
+          "BattleTabType" : "EVENT_CHALLENGE",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_EVENT_CHALLENGE",
+          "BattleTabDesc" : "SI_STORY_EVENT_EXILE_BATTLE_TAB_DESC_3"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_EPISODE_8_01",
+          "BattleTabID" : 22401,
+          "OrderList" : 1,
+          "BattleContentsId" : 224,
+          "BattleTabType" : "EVENT_STORY",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "IsRecommendStory" : true,
+          "BattleContentsName" : "SI_EVENT_EPISODE_8_TITLE",
+          "BattleTabName" : "SI_EVENT_STORY",
+          "BattleTabDesc" : "SI_STORY_EVENT_EPISODE_8_BATTLE_TAB_DESC_1",
+          "RecommendStoryTabId" : 
+          [
+            {
+              "RecommendStoryTab" : 1007001
+            },
+
+            {
+              "RecommendStoryTab" : 22101
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_EPISODE_8_01",
+          "BattleTabID" : 22402,
+          "OrderList" : 2,
+          "BattleContentsId" : 224,
+          "BattleTabType" : "EVENT_RAID",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_EVENT_RAID",
+          "BattleTabDesc" : "SI_STORY_EVENT_EPISODE_8_BATTLE_TAB_DESC_2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_EPISODE_8_01",
+          "BattleTabID" : 22403,
+          "OrderList" : 3,
+          "BattleContentsId" : 224,
+          "BattleTabType" : "EVENT_CUBE",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_OVERLOAD_CUBE",
+          "BattleTabDesc" : "SI_STORY_EVENT_EPISODE_8_BATTLE_TAB_DESC_3"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_ROYAL_01",
+          "BattleTabID" : 22501,
+          "OrderList" : 1,
+          "BattleContentsId" : 225,
+          "BattleTabType" : "EVENT_STORY",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleContentsName" : "SI_EVENT_ROYAL_TITLE",
+          "BattleTabName" : "SI_EVENT_STORY",
+          "BattleTabDesc" : "SI_STORY_EVENT_ROYAL_BATTLE_TAB_DESC_1"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_ROYAL_01",
+          "BattleTabID" : 22502,
+          "OrderList" : 2,
+          "BattleContentsId" : 225,
+          "BattleTabType" : "EVENT_RAID",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_EVENT_RAID",
+          "BattleTabDesc" : "SI_STORY_EVENT_ROYAL_BATTLE_TAB_DESC_2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "IntervalID" : "DATE_STORY_EVENT_ROYAL_01",
+          "BattleTabID" : 22503,
+          "OrderList" : 3,
+          "BattleContentsId" : 225,
+          "BattleTabType" : "EVENT_CUBE",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_OVERLOAD_CUBE",
+          "BattleTabDesc" : "SI_STORY_EVENT_ROYAL_BATTLE_TAB_DESC_3"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 40101,
+          "OrderList" : 1,
+          "BattleContentsId" : 401,
+          "BattleTabType" : "EVENT_STORY",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_EVENT_STORY",
+          "BattleTabDesc" : "SI_STORY_EVENT_CASINO_BATTLE_TAB_DESC_1"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 40201,
+          "OrderList" : 1,
+          "BattleContentsId" : 402,
+          "BattleTabType" : "EVENT_STORY",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_EVENT_STORY",
+          "BattleTabDesc" : "SI_STORY_EVENT_ODYSSEY_BATTLE_TAB_DESC_1"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 40301,
+          "OrderList" : 1,
+          "BattleContentsId" : 403,
+          "BattleTabType" : "EVENT_STORY",
+          "BattleTabIcon" : "UI_DAILY_BATTLE_CATEGORY_ICON_01.png",
+          "BattleTabThumbnail" : "UI_DAILY_BATTLE_CATEGORY_THUMB_01.png",
+          "BattleTabBackground" : "UI_MAINSTREAM_BG_NORMAL_00.png",
+          "BattleTabName" : "SI_EVENT_STORY",
+          "BattleTabDesc" : "SI_STORY_EVENT_DRESS_BATTLE_TAB_DESC_1"
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -2500,6 +3423,33 @@
           "BattleTabType" : "NORMAL",
           "BattleTabName" : "SI_GUILD_DUNGEON",
           "BattleTabDesc" : "SI_GUILD_DUNGEON_P2"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 30110,
+          "OrderList" : 10,
+          "BattleContentsId" : 301,
+          "BattleTabType" : "NORMAL",
+          "BattleTabName" : "SI_GUILD_DUNGEON",
+          "BattleTabDesc" : "SI_GUILD_DUNGEON_P3"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 30111,
+          "OrderList" : 11,
+          "BattleContentsId" : 301,
+          "BattleTabType" : "NORMAL",
+          "BattleTabName" : "SI_GUILD_DUNGEON",
+          "BattleTabDesc" : "SI_GUILD_DUNGEON_P4"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 30112,
+          "OrderList" : 12,
+          "BattleContentsId" : 301,
+          "BattleTabType" : "NORMAL",
+          "BattleTabName" : "SI_GUILD_DUNGEON",
+          "BattleTabDesc" : "SI_GUILD_DUNGEON_P5"
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -2620,6 +3570,18 @@
           "BattleTabListPrefab" : "UI_EC_BOSS_RUSH_STAGE_PF_MAGICIAN_HYPNOSIS.prefab",
           "BattleTabName" : "SI_MAGICIAN_HYPNOSIS",
           "BattleTabDesc" : "SI_BOSS_RUSH_BATTLE_TAB_DESC_10"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleTabID" : 99111,
+          "OrderList" : 11,
+          "BattleContentsId" : 991,
+          "BattleTabType" : "BOSSRUSH_ARCANA",
+          "BattleTabThumbnail" : "BOSS_RUSH_VOIDER_CLAW_SLOT.png",
+          "MissionThumbnail" : "BOSS_RUSH_VOIDER_CLAW_FRONT.png",
+          "BattleTabListPrefab" : "UI_EC_BOSS_RUSH_STAGE_PF_VOIDER_CLAW.prefab",
+          "BattleTabName" : "SI_CLOAKING_CLAW_RED",
+          "BattleTabDesc" : "SI_BOSS_RUSH_BATTLE_TAB_DESC_11"
         },
         {
           "ContentsTag" : "MAIN_OPEN",

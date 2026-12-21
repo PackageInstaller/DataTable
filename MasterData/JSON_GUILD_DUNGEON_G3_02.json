@@ -1,0 +1,52 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_02",
+            "ChangeAdjustType": "NUAT_MOON",
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_MARTIALIST_STAFF_BLACK_GUILDRAID_02",
+            "ChangeAdjustType": "NUAT_MOON",
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_MARTIALIST_SICKLE_BLACK_GUILDRAID_02",
+            "ChangeAdjustType": "NUAT_MOON",
+            "AllSkillAvailable": true
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_B",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_WHITEDRAGON_WINDFAN_GREEN_BOSS_GUILDRAID_02", // 티엔
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_MOON"
+          },
+           {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_WHITEDRAGON_METEORWHIP_GREEN_BOSS_GUILDRAID_02", // 시엔
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsElite": true,
+            "ChangeAdjustType": "NUAT_MOON"
+          }
+        ]
+      }
+    ]
+  }
+}

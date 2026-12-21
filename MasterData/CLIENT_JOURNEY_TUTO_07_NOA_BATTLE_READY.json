@@ -10,8 +10,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "ILLUST_BG_CANDLE_GROUND.png",
-      "StartBgmFileName": "MUSIC_CUTSCENE_02.mp3",
-      "TalkTime": 0.03
+      "StartBgmFileName": "MUSIC_CUTSCENE_02.mp3"
     },
     {
       "Uid": 2,
@@ -34,7 +33,6 @@
       "UnitTalk_THA": "อ่า ท่านหัวหน้ามาถึงแล้วค่ะ",
       "UnitTalk_IND": "Ah. Anda sudah datang, Komandan.",
       "UnitTalk_VIE": "A. Ngài đã đến rồi, Đoàn trưởng.",
-      "UnitTalk_HIN": "आह! आपका आगमन हुआ, कमांडर।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_001.wav"
     },
@@ -57,7 +55,6 @@
       "UnitTalk_THA": "มาถึงตรงเวลาพอดีค่ะ",
       "UnitTalk_IND": "Anda tiba tepat waktu.",
       "UnitTalk_VIE": "Ngài đã đến đúng giờ.",
-      "UnitTalk_HIN": "आप बिल्कुल सही समय पर पहुँचे हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_002.wav"
     },
@@ -84,7 +81,6 @@
       "UnitTalk_THA": "พวกนั้นเหรอ? พวกหน้าใหม่ที่เป็นคู่แข่งในการประเมินเบื้องต้นครั้งนี้?",
       "UnitTalk_IND": "Apa mereka? Para pemula yang akan menjadi lawan di evaluasi dasar kali ini?",
       "UnitTalk_VIE": "Mấy kẻ đó à? Tân binh sẽ tham gia đánh giá cơ bản lần này?",
-      "UnitTalk_HIN": "क्या वे नौसिखिए हैं? इस शुरुआती मूल्यांकन मैच के लिए नए प्रतिद्वंद्वी?",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_001.wav"
     },
@@ -107,7 +103,6 @@
       "UnitTalk_THA": "ใช่ค่ะ พวกเขาคือสมาชิกหน่วยกู้ภัยวอยเอจเจอร์ที่เข้าร่วมการทดสอบ <color=#F7BE45>[การเดินทาง]</color> ครั้งนี้ค่ะ",
       "UnitTalk_IND": "Ya, mereka adalah anggota Penyelamat Voyager yang berpartisipasi dalam ujian <color=#F7BE45>[Perjalanan]</color> kali ini.",
       "UnitTalk_VIE": "Vâng, họ là các thành viên của Đội Cứu hộ Voyager đang tham gia kỳ thi <color=#F7BE45>[Hành Trình]</color> lần này.",
-      "UnitTalk_HIN": "हाँ, वे वॉयजर रेस्क्यू टीम के सदस्य हैं जो इस <color=#F7BE45>[यात्रा]</color> परीक्षा में भाग ले रहे हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_003.wav"
     },
@@ -123,14 +118,13 @@
       "UnitTalk_JPN": "そして、団長。",
       "UnitTalk_CHN": "以及团长。",
       "UnitTalk_TWN": "以及團長。",
-      "UnitTalk_FRA": "Et le chef.",
+      "UnitTalk_FRA": "Et Capitaine.",
       "UnitTalk_DEU": "Und Kommandant.",
-      "UnitTalk_ESP": "Y Capitán.",
+      "UnitTalk_ESP": "Y Comandante.",
       "UnitTalk_PRT": "Senhor Comandante.",
       "UnitTalk_THA": "และท่านหัวหน้าค่ะ",
       "UnitTalk_IND": "Dan Komandan.",
       "UnitTalk_VIE": "Và thưa Đoàn trưởng.",
-      "UnitTalk_HIN": "और कमांडर।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_004.wav"
     },
@@ -155,7 +149,6 @@
       "UnitTalk_THA": "คนนี้คือคุณ <color=#F7BE45>[เบลล์ รีส]</color> เมดและผู้ดูแลสุสานของแคนเดิลสแควร์ของเราค่ะ",
       "UnitTalk_IND": "Ini adalah Nona <color=#F7BE45>[Bell Rhys]</color>, pelayan sekaligus penjaga makam Candle Square kami.",
       "UnitTalk_VIE": "Đây là <color=#F7BE45>[Bell Rhys]</color>, quản gia kiêm người giữ mộ của Candle Square chúng tôi.",
-      "UnitTalk_HIN": "यह हमारी कैंडल स्क्वायर की मेड और ग्रेवकीपर, <color=#F7BE45>[बेल रीस]</color> हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_005.wav"
     },
@@ -178,7 +171,6 @@
       "UnitTalk_THA": "คุณเบลล์เป็นหนึ่งในผู้ใช้เวทมนตร์คำสาปที่แข็งแกร่งที่สุดในบรรดาสมาชิกของแคนเดิลสแควร์ค่ะ",
       "UnitTalk_IND": "Nona Bell adalah salah satu penyihir kutukan terkuat di antara anggota Candle Square.",
       "UnitTalk_VIE": "Cô Bell là một trong những pháp sư nguyền rủa mạnh nhất của Candle Square.",
-      "UnitTalk_HIN": "बेल कैंडल स्क्वायर के सबसे शक्तिशाली अभिशाप-विशेषज्ञों में से एक हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_006.wav"
     },
@@ -203,7 +195,6 @@
       "UnitTalk_THA": "ผู้ท้าทาย <color=#F7BE45>[การเดินทาง]</color>… ไม่ได้เจอกันนานเลย",
       "UnitTalk_IND": "<color=#F7BE45>[Perjalanan]</color> sang penantang… Sudah lama sekali.",
       "UnitTalk_VIE": "<color=#F7BE45>[Hành Trình]</color> của người thử thách ư… Lâu rồi không gặp.",
-      "UnitTalk_HIN": "<color=#F7BE45>[यात्रा]</color> के एक चुनौतीकर्ता… बहुत समय हो गया।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_002.wav"
     },
@@ -222,11 +213,10 @@
       "UnitTalk_FRA": "Récemment, il n'y a pas eu beaucoup de gens assez courageux pour défier le <color=#F7BE45>[Périple]</color>.",
       "UnitTalk_DEU": "In letzter Zeit gab es nicht viele, die mutig genug waren, die <color=#F7BE45>[Reise]</color> anzutreten.",
       "UnitTalk_ESP": "Últimamente no ha habido muchos con el coraje de desafiar <color=#F7BE45>[La Travesía]</color>.",
-      "UnitTalk_PRT": "Ultimamente, não há muitos corajosos aparecendo para desafiar a <color=#F7BE45>Jornada</color>.",
+      "UnitTalk_PRT": "Recentemente, poucos tiveram a coragem de encarar a <color=#F7BE45>[Jornada]</color>...",
       "UnitTalk_THA": "ช่วงนี้ไม่ค่อยมีพวกกล้าหาญพอที่จะท้าทาย <color=#F7BE45>[การเดินทาง]</color> เลยนะคะ",
       "UnitTalk_IND": "Akhir-akhir ini, tidak banyak orang yang cukup berani untuk menantang <color=#F7BE45>[Perjalanan]</color>.",
       "UnitTalk_VIE": "Gần đây đâu có mấy kẻ đủ dũng khí để thách thức <color=#F7BE45>[Hành Trình]</color> đâu chứ.",
-      "UnitTalk_HIN": "हाल ही में, <color=#F7BE45>[यात्रा]</color> को चुनौती देने के लिए पर्याप्त बहादुर लोग नहीं थे।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_003.wav"
     },
@@ -246,11 +236,10 @@
       "UnitTalk_FRA": "Alors, pourquoi ne pas simplement abandonner le <color=#F7BE45>[Périple]</color> ?",
       "UnitTalk_DEU": "Deshalb frage ich: Habt ihr nicht vor, die <color=#F7BE45>[Reise]</color> einfach aufzugeben?",
       "UnitTalk_ESP": "Así que, ¿no piensas simplemente rendirte con <color=#F7BE45>[La Travesía]</color>?",
-      "UnitTalk_PRT": "Então, por que não desiste da <color=#F7BE45>[Jornada]</color>?",
+      "UnitTalk_PRT": "Então, não pensa em simplesmente desistir da <color=#F7BE45>[Jornada]</color>?",
       "UnitTalk_THA": "แล้วทำไมไม่ลองคิดที่จะยอมแพ้ <color=#F7BE45>[การเดินทาง]</color> ไปเลยล่ะคะ?",
       "UnitTalk_IND": "Jadi, apa kau tidak berniat untuk menyerah saja pada <color=#F7BE45>[Perjalanan]</color>?",
       "UnitTalk_VIE": "Vậy nên tôi mới hỏi, cô không định từ bỏ <color=#F7BE45>[Hành Trình]</color> sao?",
-      "UnitTalk_HIN": "तो, क्या आप <color=#F7BE45>[यात्रा]</color> को छोड़ने पर विचार नहीं कर रहे हैं?",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_004.wav"
     },
@@ -275,8 +264,7 @@
           "JumpAnchorStringId_PRT": "…O que isso significa?",
           "JumpAnchorStringId_THA": "…หมายความว่าไง?",
           "JumpAnchorStringId_IND": "…Apa maksudmu?",
-          "JumpAnchorStringId_VIE": "…Ý cô là sao?",
-          "JumpAnchorStringId_HIN": "…उसका क्या मतलब है?"
+          "JumpAnchorStringId_VIE": "…Ý cô là sao?"
         }
       ]
     },
@@ -300,7 +288,6 @@
       "UnitTalk_THA": "การทดสอบที่ผู้กอบกู้มากมายท้าทายมานานหลายปี แต่ก็ล้มเหลวกันหมดค่ะ",
       "UnitTalk_IND": "Ujian yang telah ditantang oleh banyak Penyelamat selama bertahun-tahun, namun semuanya gagal.",
       "UnitTalk_VIE": "Qua nhiều năm tháng, vô số người đã thử thách nhưng đều thất bại trong cuộc kiểm tra.",
-      "UnitTalk_HIN": "एक परीक्षा जिसे अनगिनत उद्धारकर्ताओं ने सदियों से चुनौती दी है, लेकिन सभी असफल रहे हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_005.wav"
     },
@@ -323,7 +310,6 @@
       "UnitTalk_THA": "นั่นแหละคือ <color=#F7BE45>[การเดินทาง]</color>",
       "UnitTalk_IND": "Itulah <color=#F7BE45>[Perjalanan]</color>.",
       "UnitTalk_VIE": "Đó chính là <color=#F7BE45>[Hành Trình]</color>.",
-      "UnitTalk_HIN": "वह है <color=#F7BE45>[यात्रा]</color>।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_006.wav"
     },
@@ -346,7 +332,6 @@
       "UnitTalk_THA": "แน่นอนว่าการเดินทางเต็มไปด้วยบททดสอบอันตราย",
       "UnitTalk_IND": "Tentu saja perjalanan penuh ujian berbahaya.",
       "UnitTalk_VIE": "Tất nhiên, hành trình đầy rẫy những thử thách nguy hiểm.",
-      "UnitTalk_HIN": "स्वाभाविक रूप से, <color=#F7BE45>[यात्रा]</color> खतरनाक परीक्षणों से भरी है।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_007.wav"
     },
@@ -370,7 +355,6 @@
       "UnitTalk_THA": "บางทีอาจถึงขั้นเสียชีวิตได้เลยค่ะ",
       "UnitTalk_IND": "Bahkan mungkin bisa kehilangan nyawa.",
       "UnitTalk_VIE": "Thậm chí có thể mất mạng.",
-      "UnitTalk_HIN": "आप अपनी जान भी गँवा सकते हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_008.wav"
     },
@@ -387,14 +371,13 @@
       "UnitTalk_JPN": "なのに<color=#F7BE45>「救援の旅」</color>に挑む連中ときたら…",
       "UnitTalk_CHN": " 但挑战<color=#F7BE45>「旅程」</color>的家伙大部分…",
       "UnitTalk_TWN": " 但挑戰<color=#F7BE45>「旅程」</color>的傢伙大部分…",
-      "UnitTalk_FRA": "Mais la plupart de ceux qui défient le <color=#F7BE45>[Périple]</color>…",
+      "UnitTalk_FRA": "Mais la plupart de ceux qui défient la <color=#F7BE45>[Quête]</color>…",
       "UnitTalk_DEU": "Aber die meisten, die die <color=#F7BE45>[Reise]</color> antreten…",
       "UnitTalk_ESP": "Pero la mayoría de los que desafían <color=#F7BE45>[La Travesía]</color>…",
       "UnitTalk_PRT": "Mas a maioria dos que desafiam a <color=#F7BE45>[Jornada]</color>…",
       "UnitTalk_THA": "แต่ส่วนใหญ่ของพวกที่ท้าทาย <color=#F7BE45>[การเดินทาง]</color> ก็คือ…",
       "UnitTalk_IND": "Namun, sebagian besar orang yang menantang <color=#F7BE45>[Perjalanan]</color>…",
       "UnitTalk_VIE": "Nhưng hầu hết những kẻ thách thức <color=#F7BE45>[Hành Trình]</color>…",
-      "UnitTalk_HIN": "लेकिन <color=#F7BE45>[यात्रा]</color> को चुनौती देने वाले अधिकांश लोग…",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_009.wav"
     },
@@ -417,7 +400,6 @@
       "UnitTalk_THA": "พวกคนโง่ที่หลงใหลในตำนานผู้กอบกู้ดวงดาวเท่านั้นแหละค่ะ",
       "UnitTalk_IND": "Hanyalah orang-orang bodoh yang mabuk oleh legenda Penyelamat Bintang.",
       "UnitTalk_VIE": "Chỉ là những kẻ ngây thơ say mê huyền thoại của Người Giải Cứu Sao.",
-      "UnitTalk_HIN": "केवल वे मूर्ख हैं जो तारा रक्षक की किंवदंती से मदहोश हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_010.wav"
     },
@@ -440,7 +422,6 @@
       "UnitTalk_THA": "พวกงี่เง่าที่ไม่เคยคิดถึงความยากลำบากของกระบวนการเลย เอาแต่ตะโกนว่า 'ทำได้' เท่านั้นเองค่ะ",
       "UnitTalk_IND": "Orang-orang bodoh yang tidak pernah memikirkan kesulitan prosesnya dan hanya berteriak bahwa mereka bisa melakukannya.",
       "UnitTalk_VIE": "Những kẻ ngu ngốc chỉ biết hô hào rằng mình có thể làm được mà không hề nghĩ đến sự gian nan của quá trình đó.",
-      "UnitTalk_HIN": "वे बेवकूफ जो प्रक्रिया की कठिनाई के बारे में बिल्कुल भी नहीं सोचते हैं और केवल 'मैं कर सकता हूँ' चिल्लाते हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_011.wav"
     },
@@ -464,7 +445,6 @@
       "UnitTalk_THA": "คนพวกนั้นจะต้องพบกับจุดจบที่ไม่ดีแน่นอนค่ะ",
       "UnitTalk_IND": "Orang-orang seperti itu pasti akan berakhir dengan buruk.",
       "UnitTalk_VIE": "Những kẻ như vậy chắc chắn sẽ gặp phải kết cục không mấy tốt đẹp.",
-      "UnitTalk_HIN": "ऐसे लोगों का अंत हमेशा बुरा होता है।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_012.wav"
     },
@@ -487,7 +467,6 @@
       "UnitTalk_THA": "ฉันถึงได้พูดแบบนี้ไงล่ะคะ",
       "UnitTalk_IND": "Itulah mengapa aku mengatakannya.",
       "UnitTalk_VIE": "Vì vậy tôi mới nói.",
-      "UnitTalk_HIN": "इसलिए मैं कह रही हूँ।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_013.wav"
     },
@@ -510,7 +489,6 @@
       "UnitTalk_THA": "คุณและสมาชิกในหน่วยของคุณก็ยังไม่สายเกินไปหรอกนะคะ",
       "UnitTalk_IND": "Kau dan anggota timmu belum terlambat.",
       "UnitTalk_VIE": "Cô và các thành viên của cô vẫn chưa quá muộn đâu.",
-      "UnitTalk_HIN": "तुम्हारे और तुम्हारे दल के लिए अभी भी देर नहीं हुई है।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_014.wav"
     },
@@ -533,7 +511,6 @@
       "UnitTalk_THA": "ฉันไม่อยากเพิ่มป้ายหลุมศพของคนน่าสงสารพวกนั้นในสุสานที่ตระกูลของฉันดูแลหรอกค่ะ",
       "UnitTalk_IND": "Aku tidak ingin menambahkan nisan orang-orang malang itu ke pemakaman yang dikelola keluargaku.",
       "UnitTalk_VIE": "Tôi không muốn thêm bia mộ của những kẻ đáng thương đó vào nghĩa trang mà gia tộc chúng tôi quản lý đâu.",
-      "UnitTalk_HIN": "मैं नहीं चाहती कि हमारे परिवार द्वारा प्रबंधित कब्रिस्तान में ऐसे अभागे लोगों की कब्रें बढ़ें।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_015.wav"
     },
@@ -558,8 +535,7 @@
           "JumpAnchorStringId_PRT": "Agradeço a preocupação, mas estou bem.",
           "JumpAnchorStringId_THA": "ไม่ต้องกังวลหรอกค่ะ",
           "JumpAnchorStringId_IND": "Terima kasih atas kekhawatirannya, tapi tidak apa-apa.",
-          "JumpAnchorStringId_VIE": "Đừng quá lo lắng.",
-          "JumpAnchorStringId_HIN": "चिंता के लिए धन्यवाद, लेकिन मैं ठीक हूँ।"
+          "JumpAnchorStringId_VIE": "Đừng quá lo lắng."
         }
       ]
     },
@@ -584,7 +560,6 @@
       "UnitTalk_THA": "หึ ปฏิกิริยาไม่ต่างจากคนอื่น ๆ เลยนะคะ",
       "UnitTalk_IND": "Hmph, reaksi yang sama saja seperti yang lain.",
       "UnitTalk_VIE": "Hừm, phản ứng cũng chẳng khác gì những kẻ khác.",
-      "UnitTalk_HIN": "हम्म, दूसरों से कोई अलग प्रतिक्रिया नहीं है।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_016.wav"
     },
@@ -607,7 +582,6 @@
       "UnitTalk_THA": "ดี งั้นก็ไม่จำเป็นต้องห้ามอีกต่อไปแล้วค่ะ",
       "UnitTalk_IND": "Baiklah. Kalau begitu, tidak perlu menghentikanmu lagi.",
       "UnitTalk_VIE": "Được rồi. Vậy thì không cần phải ngăn cản nữa nhỉ.",
-      "UnitTalk_HIN": "ठीक है। तो अब और बात करने की ज़रूरत नहीं है।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_017.wav"
     },
@@ -630,7 +604,6 @@
       "UnitTalk_THA": "อะไรกัน ไม่ต้องกังวลมากหรอกนะคะ",
       "UnitTalk_IND": "Yah, jangan terlalu khawatir.",
       "UnitTalk_VIE": "À, đừng lo lắng quá.",
-      "UnitTalk_HIN": "अरे, ज़्यादा चिंता मत करो।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_018.wav"
     },
@@ -653,7 +626,6 @@
       "UnitTalk_THA": "ในสุสานของตระกูลเรายังมีพื้นที่ที่แดดส่องถึงเหลืออยู่อีกเยอะเลยล่ะค่ะ",
       "UnitTalk_IND": "Masih ada sebidang tanah yang cukup cerah di pemakaman keluarga.",
       "UnitTalk_VIE": "Trong nghĩa trang gia tộc vẫn còn khá nhiều đất trống có nắng đấy.",
-      "UnitTalk_HIN": "हमारे परिवार के कब्रिस्तान में अभी भी धूप वाली जगहें बची हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_019.wav"
     },
@@ -676,7 +648,6 @@
       "UnitTalk_THA": "ถึงแม้จะมีเรื่องน่าเศร้าเกิดขึ้น ฉันก็จะจัดการให้เรียบร้อยเอง",
       "UnitTalk_IND": "Jika terjadi sesuatu yang disayangkan, aku akan mengurusnya dengan baik.",
       "UnitTalk_VIE": "Dù có chuyện đáng tiếc xảy ra, tôi sẽ lo liệu mọi việc ổn thỏa.",
-      "UnitTalk_HIN": "अगर कुछ दुर्भाग्यपूर्ण होता भी है, तो मैं सब संभाल लूँगी।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_020.wav"
     },
@@ -703,7 +674,6 @@
       "UnitTalk_THA": "…น่ารำคาญจริง ๆ ค่ะ",
       "UnitTalk_IND": "…Menyebalkan.",
       "UnitTalk_VIE": "…Thật xui xẻo.",
-      "UnitTalk_HIN": "…कितना अप्रिय।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_007.wav"
     },
@@ -727,7 +697,6 @@
       "UnitTalk_THA": "อืม? เมื่อกี้คุณพูดว่าอะไรนะ, แคลร์?",
       "UnitTalk_IND": "Hmm? Apa yang baru saja kau katakan, Claire?",
       "UnitTalk_VIE": "Ưm? Vừa rồi cô nói gì thế, Claire?",
-      "UnitTalk_HIN": "हम्म? अभी क्या कहा, क्लेयर?",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_021.wav"
     },
@@ -751,7 +720,6 @@
       "UnitTalk_THA": "ฉันหมายความว่าคุณควรจะเรียนรู้วิธีการพูดคุยกับคนอื่นใหม่ค่ะ",
       "UnitTalk_IND": "Maksudku, sebaiknya kau belajar lagi cara berbicara dengan orang.",
       "UnitTalk_VIE": "Tôi nói rằng cô nên học lại cách giao tiếp với mọi người thì hơn.",
-      "UnitTalk_HIN": "मेरा मतलब था कि आपको लोगों से बात करने का तरीका फिर से सीखना चाहिए।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_008.wav"
     },
@@ -764,17 +732,16 @@
       "UnitStrId": "NKM_UNIT_NPC_MAID_SPEAR",
       "UnitTalk_KOR": "벨 님의 그 삐뚤어진 말투 때문에 저희 캔들 스퀘어의 평판이 얼마나 실추되는지 아시나요?",
       "UnitTalk_ENG": "Do you have any idea how much your crooked manner of speech hurts Candle Square's reputation?",
-      "UnitTalk_JPN": "ベル様のそのひねくれた物言いのせいで、キャンドル・スクエアの名誉が\\nどれほど損なわれているのかお分かりですか？",
+      "UnitTalk_JPN": "ベル様のそのひねくれた物言いのせいで、キャンドル・スクエアの名誉が\nどれほど損なわれているのかお分かりですか？",
       "UnitTalk_CHN": "你知道因为贝尔小姐那种扭曲的说话方式，害我们烛光广场风评多差吗？",
       "UnitTalk_TWN": "你知道因為貝爾小姐那種扭曲的說話方式，害我們燭光廣場風評多差嗎？",
       "UnitTalk_FRA": "Savez-vous à quel point la réputation de Candle Square est ternie par votre façon de parler, Bell ?",
       "UnitTalk_DEU": "Wissen Sie, wie sehr der Ruf von Candle Square unter Ihrer verdrehten Ausdrucksweise leidet, Lady Bell?",
       "UnitTalk_ESP": "¿Sabe cuánto daña la reputación de nuestro Candle Square su forma de hablar tan retorcida, señorita Bell?",
-      "UnitTalk_PRT": "A reputação da Candle Square é prejudicada pelo seu jeito torto de falar?",
+      "UnitTalk_PRT": "Sabe o quanto a reputação do nosso Candle Square é manchada devido ao modo distorcido de falar da Senhorita Belle?",
       "UnitTalk_THA": "คุณรู้ไหมว่าคำพูดบิดเบี้ยวของคุณเบลล์ทำให้ชื่อเสียงของแคนเดิลสแควร์ของเราเสื่อมเสียไปมากแค่ไหนคะ?",
       "UnitTalk_IND": "Tahukah kau seberapa buruk reputasi Candle Square kami karena cara bicara Nona Bell yang menyimpang itu?",
       "UnitTalk_VIE": "Bà có biết giọng điệu kỳ quái của bà đã hủy hoại danh tiếng của Candle Square chúng tôi đến mức nào không?",
-      "UnitTalk_HIN": "क्या आप जानती हैं कि बेल जी के इस टेढ़े-मेढ़े लहजे के कारण हमारी कैंडल स्क्वायर की प्रतिष्ठा कितनी गिरती है?",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_009.wav"
     },
@@ -798,7 +765,6 @@
       "UnitTalk_THA": "หึ ฉันจะไปรู้ได้ยังไงกันล่ะคะ",
       "UnitTalk_IND": "Hmph, apa peduliku.",
       "UnitTalk_VIE": "Hừm, tôi không quan tâm.",
-      "UnitTalk_HIN": "हम्म, मुझे क्या पता।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_022.wav"
     },
@@ -821,7 +787,6 @@
       "UnitTalk_THA": "ฉันแค่ให้กำลังใจเด็กน้อยที่กำลังจะเริ่มต้น <color=#F7BE45>[การเดินทาง]</color> ด้วยความจริงใจเท่านั้นเองค่ะ",
       "UnitTalk_IND": "Aku hanya memberi semangat kepada seorang anak yang tulus memulai <color=#F7BE45>[Perjalanan]</color>.",
       "UnitTalk_VIE": "Tôi chỉ thật lòng động viên những kẻ non nớt bắt đầu <color=#F7BE45>[Hành Trình]</color> mà thôi.",
-      "UnitTalk_HIN": "मैं तो बस ईमानदारी से <color=#F7BE45>[यात्रा]</color> शुरू करने वाले नौसिखिए को प्रोत्साहित कर रही थी।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_023.wav"
     },
@@ -835,7 +800,7 @@
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "그게 진심이라는 것이 당신의 제일 큰 문제입니다.",
       "UnitTalk_ENG": "The fact that you mean it sincerely is your biggest problem.",
-      "UnitTalk_JPN": "それが本心だということが、ベル様の一番の問題です。\\n言い方というものがあるでしょう。",
+      "UnitTalk_JPN": "それが本心だということが、ベル様の一番の問題です。\n言い方というものがあるでしょう。",
       "UnitTalk_CHN": "你那种真心诚意正是最大的问题。",
       "UnitTalk_TWN": "你那種真心誠意正是最大的問題。",
       "UnitTalk_FRA": "Que ce soit sincère est votre plus grand problème.",
@@ -845,7 +810,6 @@
       "UnitTalk_THA": "การที่คุณคิดว่านั่นคือความจริงใจคือปัญหาที่ใหญ่ที่สุดของคุณค่ะ",
       "UnitTalk_IND": "Itu adalah masalah terbesarmu, bahwa itu benar-benar tulus.",
       "UnitTalk_VIE": "Việc đó là thật lòng mới là vấn đề lớn nhất của cô đấy.",
-      "UnitTalk_HIN": "यही आपकी सबसे बड़ी समस्या है कि आप इसे ईमानदारी से कहती हैं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_010.wav"
     },
@@ -869,7 +833,6 @@
       "UnitTalk_THA": "ฮ่า… ปวดหัวจริง ๆ ค่ะ",
       "UnitTalk_IND": "Haa… Sakit kepala.",
       "UnitTalk_VIE": "Haizz… Đau đầu quá.",
-      "UnitTalk_HIN": "हा… सिरदर्द हो रहा है।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_011.wav"
     },
@@ -892,7 +855,6 @@
       "UnitTalk_THA": "…ขออภัยค่ะ หัวหน้าหน่วย",
       "UnitTalk_IND": "…Maaf, Komandan.",
       "UnitTalk_VIE": "…Xin lỗi, đại nhân.",
-      "UnitTalk_HIN": "…क्षमा करें, कमांडर।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_012.wav"
     },
@@ -915,7 +877,6 @@
       "UnitTalk_THA": "ก่อนที่จะสายไปกว่านี้ ดิฉันขอเริ่มการประเมินเบื้องต้น ณ บัดนี้ค่ะ",
       "UnitTalk_IND": "Sebelum terlambat, saya akan memulai Ujian Evaluasi Dasar sekarang.",
       "UnitTalk_VIE": "Trước khi quá muộn, tôi sẽ bắt đầu trận đánh giá cơ bản ngay bây giờ.",
-      "UnitTalk_HIN": "इससे पहले कि बहुत देर हो जाए, मैं अब बुनियादी मूल्यांकन मैच शुरू करूँगी।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_013.wav"
     },
@@ -938,7 +899,6 @@
       "UnitTalk_THA": "ในการ<color=#F7BE45>[เดินทาง]</color> ท่านอาจเผชิญกับภัยคุกคามต่าง ๆ เช่น เวทมนตร์หรือคำสาป นอกเหนือจากการต่อสู้ระยะประชิดค่ะ",
       "UnitTalk_IND": "Dalam <color=#F7BE45>[Perjalanan]</color>, Anda dapat terpapar berbagai ancaman seperti sihir atau kutukan, selain pertarungan jarak dekat.",
       "UnitTalk_VIE": "Trong <color=#F7BE45>[Hành trình]</color>, ngoài chiến đấu cận chiến, bạn có thể phải đối mặt với nhiều mối đe dọa khác nhau như ma thuật hoặc lời nguyền.",
-      "UnitTalk_HIN": "<color=#F7BE45>[यात्रा]</color> में, आपको करीबी मुकाबले के अलावा जादू या शाप जैसे विभिन्न खतरों का सामना करना पड़ सकता है।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_014.wav"
     },
@@ -961,7 +921,6 @@
       "UnitTalk_THA": "ดิฉันหวังว่าท่านจะเรียนรู้วิธีรับมือกับภัยคุกคามเหล่านั้นผ่านการประเมินการต่อสู้ครั้งนี้ค่ะ",
       "UnitTalk_IND": "Melalui evaluasi pertarungan ini, saya harap Anda akan memahami cara menghadapi ancaman tersebut.",
       "UnitTalk_VIE": "Thông qua đánh giá chiến đấu này, tôi hy vọng bạn sẽ nắm vững cách đối phó với những mối đe dọa đó.",
-      "UnitTalk_HIN": "मुझे उम्मीद है कि आप इस युद्ध मूल्यांकन के माध्यम से ऐसे खतरों का सामना करना सीखेंगे।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_SPEAR_015.wav"
     },
@@ -984,7 +943,6 @@
       "UnitTalk_THA": "ฉันจะจัดการกับเธอแบบไม่ให้ตายก็แล้วกันนะคะ",
       "UnitTalk_IND": "Aku akan meladenimu sampai tidak mati.",
       "UnitTalk_VIE": "Tôi sẽ đối phó với cô đủ để cô không chết.",
-      "UnitTalk_HIN": "मैं तुम्हें इतना नुकसान पहुँचाऊँगी कि तुम मरोगे नहीं।",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_024.wav"
     },
@@ -1008,7 +966,6 @@
       "UnitTalk_THA": "ฮุฮุฮุ… จะสาปเธอด้วยคำสาปแบบไหนดีนะคะ…?",
       "UnitTalk_IND": "Hehehe… Kutukan apa yang akan kuberikan…?",
       "UnitTalk_VIE": "Hahahah… Tôi nên giáng lời nguyền nào đây…?",
-      "UnitTalk_HIN": "हँसते हुए… मैं तुम पर कौन सा शाप दूँ…?",
       "TalkTime": 0.03,
       "TalkVoice": "JOURNEY_TUTO_07_NOA_UNIT_S_MAID_BELL_025.wav"
     }

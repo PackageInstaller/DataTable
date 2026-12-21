@@ -919,20 +919,28 @@
           "ContentsTag" : "MAIN_OPEN",
           "ProgressId" : 10012,
           "ProcessKey" : 7,
+          "ProgressType" : "WAIT_ENTRY_TUTORIAL_STEP",
+          "ProgressStringValue" : "ObserveUnit",
+          "ProgressStringValue2" : "Journey"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 10012,
+          "ProcessKey" : 8,
           "ProgressType" : "MARK_COMPLETE",
           "ProgressValue" : 10014
         },
         {
           "ContentsTag" : "MAIN_OPEN",
           "ProgressId" : 10012,
-          "ProcessKey" : 8,
+          "ProcessKey" : 9,
           "ProgressType" : "SET_SCREEN_BG_ALPHA",
           "ProgressValue" : 1
         },
         {
           "ContentsTag" : "MAIN_OPEN",
           "ProgressId" : 10012,
-          "ProcessKey" : 9,
+          "ProcessKey" : 10,
           "ProgressType" : "WAIT_OPEN_UI",
           "ProgressStringValue" : "WIDGET_UI_OBSERVE_RESULT"
         },
@@ -8392,6 +8400,147 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 1,
+          "ProgressType" : "MARK_COMPLETE",
+          "ProgressValue" : 30161
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 2,
+          "ProgressType" : "SET_SCREEN_BG_ALPHA",
+          "ProgressValue" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 3,
+          "ProgressType" : "WAIT_SECONDS",
+          "ProgressValue" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 4,
+          "ProgressType" : "MESSAGE_BOX_RIGHT",
+          "ProgressStringValue" : "UF_NKM_UNIT_S_NOA_LISA.png",
+          "StringId" : "SI_TUTORIAL_MESSAGE_30161_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 5,
+          "ProgressType" : "MESSAGE_BOX_RIGHT",
+          "ProgressStringValue" : "UF_NKM_UNIT_S_NOA_LISA.png",
+          "StringId" : "SI_TUTORIAL_MESSAGE_30161_02"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 6,
+          "ProgressType" : "SET_SCREEN_BG_ALPHA",
+          "ProgressValue" : 88
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 7,
+          "ProgressType" : "HIGHLIGHT_UI",
+          "ProgressStringValue" : "BTN_SKIP"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 8,
+          "ProgressType" : "SET_SCREEN_BG_ALPHA",
+          "ProgressValue" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 9,
+          "ProgressType" : "MESSAGE_BOX_RIGHT",
+          "ProgressStringValue" : "UF_NKM_UNIT_S_NOA_LISA.png",
+          "StringId" : "SI_TUTORIAL_MESSAGE_30161_03"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 10,
+          "ProgressType" : "MESSAGE_BOX_RIGHT",
+          "ProgressStringValue" : "UF_NKM_UNIT_S_NOA_LISA.png",
+          "StringId" : "SI_TUTORIAL_MESSAGE_30161_04"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 11,
+          "ProgressType" : "MESSAGE_BOX_RIGHT",
+          "ProgressStringValue" : "UF_NKM_UNIT_S_NOA_LISA.png",
+          "StringId" : "SI_TUTORIAL_MESSAGE_30161_05"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 12,
+          "ProgressType" : "SET_SCREEN_BG_ALPHA",
+          "ProgressValue" : 88
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 13,
+          "ProgressType" : "HIGHLIGHT_UI",
+          "ProgressStringValue" : "UI_CMN_RECOMMEND_POWER_BATTLE_SKIP_PANEL"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 14,
+          "ProgressType" : "HIGHLIGHT_UI",
+          "ProgressStringValue" : "UI_CMN_USER_POWER_BATTLE_SKIP_PANEL"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 15,
+          "ProgressType" : "SET_SCREEN_BG_ALPHA",
+          "ProgressValue" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 16,
+          "ProgressType" : "MESSAGE_BOX_RIGHT",
+          "ProgressStringValue" : "UF_NKM_UNIT_S_NOA_LISA.png",
+          "StringId" : "SI_TUTORIAL_MESSAGE_30161_06"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 17,
+          "ProgressType" : "MESSAGE_BOX_RIGHT",
+          "ProgressStringValue" : "UF_NKM_UNIT_S_NOA_LISA.png",
+          "StringId" : "SI_TUTORIAL_MESSAGE_30161_07"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 18,
+          "ProgressType" : "MESSAGE_BOX_RIGHT",
+          "ProgressStringValue" : "UF_NKM_UNIT_S_NOA_LISA.png",
+          "StringId" : "SI_TUTORIAL_MESSAGE_10112_06"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 30161,
+          "ProcessKey" : 19,
+          "ProgressType" : "SET_SCREEN_BG_ALPHA",
+          "ProgressValue" : 1
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "ProgressId" : 40011,
           "ProcessKey" : 1,
           "ProgressType" : "MARK_COMPLETE",
@@ -8644,6 +8793,20 @@
           "ProgressType" : "MESSAGE_BOX_RIGHT",
           "ProgressStringValue" : "UF_NKM_UNIT_S_NOA_LISA.png",
           "StringId" : "SI_JOURNEY_BATTLE_MESSAGE_510209_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 50011,
+          "ProcessKey" : 1,
+          "ProgressType" : "MARK_COMPLETE",
+          "ProgressValue" : 50011
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ProgressId" : 50011,
+          "ProcessKey" : 2,
+          "ProgressType" : "PLAY_CUTSCENE",
+          "ProgressStringValue" : "TUTORIAL_FIERCE_REQUEST"
         }
     ]
 }

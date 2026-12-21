@@ -1,0 +1,30 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A", 
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_WEAPON_BLADE_BLACK_BOSS_RUSH_01",
+            "AllSkillAvailable": true,
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_VOIDER_FALLEN_RED_BOSS_RUSH_01",
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_WEAPON_BLADE_BLACK_BOSS_RUSH_01",
+            "AllSkillAvailable": true, 
+          }
+        ]
+      }
+    ]
+  }
+}

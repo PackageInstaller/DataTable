@@ -1,0 +1,423 @@
+﻿{
+    "$schema" :"../../../../../DataSchema/Exported.jsonc",
+    "$comment": "name: OBSERVE_REWARD_TEMPLET",
+    "_Version": 0,
+    "Data": [
+        {
+          "ObserveRewardGroupId" : 700501,
+          "ObserveRewardIndex" : 0,
+          "ReqObserveCount" : 20,
+          "RewardItemId" : 32100613,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR@@20"
+        },
+        {
+          "ObserveRewardGroupId" : 700501,
+          "ObserveRewardIndex" : 1,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 305,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR@@40"
+        },
+        {
+          "ObserveRewardGroupId" : 700501,
+          "ObserveRewardIndex" : 2,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 32100610,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR@@40"
+        },
+        {
+          "ObserveRewardGroupId" : 700501,
+          "ObserveRewardIndex" : 3,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR@@40"
+        },
+        {
+          "ObserveRewardGroupId" : 700501,
+          "ObserveRewardIndex" : 4,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 32100610,
+          "RewardItemCount" : 20,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR@@40"
+        },
+        {
+          "ObserveRewardGroupId" : 700501,
+          "ObserveRewardIndex" : 5,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 305,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR@@40"
+        },
+        {
+          "ObserveRewardGroupId" : 700501,
+          "ObserveRewardIndex" : 6,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 32100613,
+          "RewardItemCount" : 20,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR@@40"
+        },
+        {
+          "ObserveRewardGroupId" : 700501,
+          "ObserveRewardIndex" : 7,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR@@40"
+        },
+        {
+          "ObserveRewardGroupId" : 700501,
+          "ObserveRewardIndex" : 8,
+          "ReqObserveCount" : 70,
+          "RewardItemId" : 2600001,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR@@70"
+        },
+        {
+          "ObserveRewardGroupId" : 700501,
+          "ObserveRewardIndex" : 9,
+          "ReqObserveCount" : 70,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR@@70"
+        },
+        {
+          "ObserveRewardGroupId" : 700501,
+          "ObserveRewardIndex" : 10,
+          "ReqObserveCount" : 80,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR@@80"
+        },
+        {
+          "ObserveRewardGroupId" : 700501,
+          "ObserveRewardIndex" : 11,
+          "ReqObserveCount" : 80,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR@@80"
+        },
+        {
+          "ObserveRewardGroupId" : 700501,
+          "ObserveRewardIndex" : 12,
+          "ReqObserveCount" : 100,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR@@100"
+        },
+        {
+          "ObserveRewardGroupId" : 700601,
+          "ObserveRewardIndex" : 0,
+          "ReqObserveCount" : 20,
+          "RewardItemId" : 32100613,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA@@20"
+        },
+        {
+          "ObserveRewardGroupId" : 700601,
+          "ObserveRewardIndex" : 1,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 305,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA@@40"
+        },
+        {
+          "ObserveRewardGroupId" : 700601,
+          "ObserveRewardIndex" : 2,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 32100610,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA@@40"
+        },
+        {
+          "ObserveRewardGroupId" : 700601,
+          "ObserveRewardIndex" : 3,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA@@40"
+        },
+        {
+          "ObserveRewardGroupId" : 700601,
+          "ObserveRewardIndex" : 4,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 32100610,
+          "RewardItemCount" : 20,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA@@40"
+        },
+        {
+          "ObserveRewardGroupId" : 700601,
+          "ObserveRewardIndex" : 5,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 305,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA@@40"
+        },
+        {
+          "ObserveRewardGroupId" : 700601,
+          "ObserveRewardIndex" : 6,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 32100613,
+          "RewardItemCount" : 20,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA@@40"
+        },
+        {
+          "ObserveRewardGroupId" : 700601,
+          "ObserveRewardIndex" : 7,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA@@40"
+        },
+        {
+          "ObserveRewardGroupId" : 700601,
+          "ObserveRewardIndex" : 8,
+          "ReqObserveCount" : 70,
+          "RewardItemId" : 2600001,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA@@70"
+        },
+        {
+          "ObserveRewardGroupId" : 700601,
+          "ObserveRewardIndex" : 9,
+          "ReqObserveCount" : 70,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA@@70"
+        },
+        {
+          "ObserveRewardGroupId" : 700601,
+          "ObserveRewardIndex" : 10,
+          "ReqObserveCount" : 80,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA@@80"
+        },
+        {
+          "ObserveRewardGroupId" : 700601,
+          "ObserveRewardIndex" : 11,
+          "ReqObserveCount" : 80,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA@@80"
+        },
+        {
+          "ObserveRewardGroupId" : 700601,
+          "ObserveRewardIndex" : 12,
+          "ReqObserveCount" : 100,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA@@100"
+        },
+        {
+          "ObserveRewardGroupId" : 700701,
+          "ObserveRewardIndex" : 0,
+          "ReqObserveCount" : 20,
+          "RewardItemId" : 32100613,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR"
+        },
+        {
+          "ObserveRewardGroupId" : 700701,
+          "ObserveRewardIndex" : 1,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 305,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR"
+        },
+        {
+          "ObserveRewardGroupId" : 700701,
+          "ObserveRewardIndex" : 2,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 32100610,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR"
+        },
+        {
+          "ObserveRewardGroupId" : 700701,
+          "ObserveRewardIndex" : 3,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR"
+        },
+        {
+          "ObserveRewardGroupId" : 700701,
+          "ObserveRewardIndex" : 4,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 32100610,
+          "RewardItemCount" : 20,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR"
+        },
+        {
+          "ObserveRewardGroupId" : 700701,
+          "ObserveRewardIndex" : 5,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 305,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR"
+        },
+        {
+          "ObserveRewardGroupId" : 700701,
+          "ObserveRewardIndex" : 6,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 32100613,
+          "RewardItemCount" : 20,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR"
+        },
+        {
+          "ObserveRewardGroupId" : 700701,
+          "ObserveRewardIndex" : 7,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR"
+        },
+        {
+          "ObserveRewardGroupId" : 700701,
+          "ObserveRewardIndex" : 8,
+          "ReqObserveCount" : 70,
+          "RewardItemId" : 2600001,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR"
+        },
+        {
+          "ObserveRewardGroupId" : 700701,
+          "ObserveRewardIndex" : 9,
+          "ReqObserveCount" : 70,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR"
+        },
+        {
+          "ObserveRewardGroupId" : 700701,
+          "ObserveRewardIndex" : 10,
+          "ReqObserveCount" : 80,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR"
+        },
+        {
+          "ObserveRewardGroupId" : 700701,
+          "ObserveRewardIndex" : 11,
+          "ReqObserveCount" : 80,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR"
+        },
+        {
+          "ObserveRewardGroupId" : 700701,
+          "ObserveRewardIndex" : 12,
+          "ReqObserveCount" : 100,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_SAVIOR"
+        },
+        {
+          "ObserveRewardGroupId" : 700801,
+          "ObserveRewardIndex" : 0,
+          "ReqObserveCount" : 20,
+          "RewardItemId" : 32100613,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA"
+        },
+        {
+          "ObserveRewardGroupId" : 700801,
+          "ObserveRewardIndex" : 1,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 305,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA"
+        },
+        {
+          "ObserveRewardGroupId" : 700801,
+          "ObserveRewardIndex" : 2,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 32100610,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA"
+        },
+        {
+          "ObserveRewardGroupId" : 700801,
+          "ObserveRewardIndex" : 3,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA"
+        },
+        {
+          "ObserveRewardGroupId" : 700801,
+          "ObserveRewardIndex" : 4,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 32100610,
+          "RewardItemCount" : 20,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA"
+        },
+        {
+          "ObserveRewardGroupId" : 700801,
+          "ObserveRewardIndex" : 5,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 305,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA"
+        },
+        {
+          "ObserveRewardGroupId" : 700801,
+          "ObserveRewardIndex" : 6,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 32100613,
+          "RewardItemCount" : 20,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA"
+        },
+        {
+          "ObserveRewardGroupId" : 700801,
+          "ObserveRewardIndex" : 7,
+          "ReqObserveCount" : 40,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA"
+        },
+        {
+          "ObserveRewardGroupId" : 700801,
+          "ObserveRewardIndex" : 8,
+          "ReqObserveCount" : 70,
+          "RewardItemId" : 2600001,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA"
+        },
+        {
+          "ObserveRewardGroupId" : 700801,
+          "ObserveRewardIndex" : 9,
+          "ReqObserveCount" : 70,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA"
+        },
+        {
+          "ObserveRewardGroupId" : 700801,
+          "ObserveRewardIndex" : 10,
+          "ReqObserveCount" : 80,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA"
+        },
+        {
+          "ObserveRewardGroupId" : 700801,
+          "ObserveRewardIndex" : 11,
+          "ReqObserveCount" : 80,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA"
+        },
+        {
+          "ObserveRewardGroupId" : 700801,
+          "ObserveRewardIndex" : 12,
+          "ReqObserveCount" : 100,
+          "RewardItemId" : 302,
+          "RewardItemCount" : 10,
+          "ObserveRewardDesc" : "SI_OBSERVE_MISSION_CUSTOM_ARCANA"
+        }
+    ]
+}

@@ -1,0 +1,34 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN2_MAINSTORY_04",
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_MAID_LANTERN_BOSS_MAINSTORY_04",
+            "IsBoss": true,
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -2500,
+              "NST_NV_RATE_HP": -2500
+            }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_ARCHON_SPEAR_GREEN2_MAINSTORY_04",
+            "AllSkillAvailable": true
+          }, 
+        ]
+      }
+    ]
+  }
+}

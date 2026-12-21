@@ -31,9 +31,7 @@
       "UnitTalk_THA": "อฮ่าฮ่า! รู้สึก… ตื่นเต้นจังเลยค่ะ",
       "UnitTalk_IND": "Ahahaha! Entah kenapa… aku merasa gugup.",
       "UnitTalk_VIE": "À há há! Tự nhiên… tôi thấy hồi hộp quá.",
-      "UnitTalk_HIN": "अहाहा! कुछ… घबराहट हो रही है।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_1.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 3,
@@ -54,9 +52,7 @@
       "UnitTalk_THA": "ไม่เคยเป็นแบบนี้มาก่อนเลยค่ะ สงสัยเพราะเป็นครั้งสุดท้ายหรือเปล่านะคะ?",
       "UnitTalk_IND": "Aku belum pernah merasa seperti ini sebelumnya. Apa karena ini yang terakhir, ya?",
       "UnitTalk_VIE": "Chưa bao giờ tôi cảm thấy thế này. Có lẽ vì đây là lần cuối cùng chăng?",
-      "UnitTalk_HIN": "ऐसा पहले कभी नहीं हुआ। क्या यह इसलिए है क्योंकि यह आखिरी है?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_2.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 4,
@@ -72,14 +68,13 @@
           "JumpAnchorStringId_JPN": "ダーナならきっと通過できるよ。",
           "JumpAnchorStringId_CHN": "达娜一定能通过的。",
           "JumpAnchorStringId_TWN": "達娜一定能通過的。",
-          "JumpAnchorStringId_FRA": "Tu vas réussir, Dana. J'en suis sûre.",
+          "JumpAnchorStringId_FRA": "Dana réussira, c'est sûr !",
           "JumpAnchorStringId_DEU": "Du schaffst das, Dana. Ich weiß, dass du es schaffst.",
-          "JumpAnchorStringId_ESP": "Dana, lo pasarás con seguridad.",
+          "JumpAnchorStringId_ESP": "Danara seguro pasará.",
           "JumpAnchorStringId_PRT": "Você vai passar, Dana. Eu sei que vai.",
           "JumpAnchorStringId_THA": "คุณดาน่าต้องผ่านไปได้แน่นอนค่ะ!",
-          "JumpAnchorStringId_IND": "Dana pasti akan melewati.",
-          "JumpAnchorStringId_VIE": "Dana, nhất định sẽ vượt qua được.",
-          "JumpAnchorStringId_HIN": "दाना, तुम पास हो जाओगी। मुझे पता है।"
+          "JumpAnchorStringId_IND": "Dana pasti akan lolos.",
+          "JumpAnchorStringId_VIE": "Dana, nhất định sẽ vượt qua được."
         }
       ]
     },
@@ -103,9 +98,7 @@
       "UnitTalk_THA": "…อฮ่าฮ่า! ขอบคุณค่ะ",
       "UnitTalk_IND": "…Ahahaha! Terima kasih.",
       "UnitTalk_VIE": "…Aha ha! Cảm ơn bạn.",
-      "UnitTalk_HIN": "…अहाहा! धन्यवाद।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_3.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 6,
@@ -129,9 +122,7 @@
       "UnitTalk_THA": "แต่ว่าที่ตื่นเต้นไม่ใช่เพราะ <color=#F7BE45>การทดสอบครั้งสุดท้าย</color> หรอกนะคะ",
       "UnitTalk_IND": "Tapi bukan karena <color=#F7BE45>ujian akhir</color> aku merasa gugup.",
       "UnitTalk_VIE": "Nhưng không phải vì <color=#F7BE45>Bài Kiểm Tra Cuối Cùng</color> mà tôi lo lắng đâu.",
-      "UnitTalk_HIN": "लेकिन मुझे <color=#F7BE45>अंतिम परीक्षा</color> की वजह से घबराहट नहीं हो रही है।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_4.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 7,
@@ -152,9 +143,7 @@
       "UnitTalk_THA": "คุณยายที่เลี้ยงดูหนูมา และชาวบ้านทุกคน",
       "UnitTalk_IND": "Nenek yang membesarkanku, dan warga desa.",
       "UnitTalk_VIE": "Bà đã nuôi nấng tôi, và những người dân làng.",
-      "UnitTalk_HIN": "मेरी दादी जिन्होंने मुझे पाला, और गाँव के लोग।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_5.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 8,
@@ -170,14 +159,12 @@
       "UnitTalk_TWN": "以及在卡諾普斯警備隊共事的夥伴。",
       "UnitTalk_FRA": "Mes camarades de la Garde de Canopus.",
       "UnitTalk_DEU": "Meine Kameraden, mit denen ich bei den Canopus-Wachen gedient habe.",
-      "UnitTalk_ESP": "Mis compañeros de la Guardia de Canopus.",
+      "UnitTalk_ESP": "Mis antiguos compañeros de la Guardia de Canopus.",
       "UnitTalk_PRT": "Meus colegas da Força de Segurança Canopus.",
       "UnitTalk_THA": "เพื่อนร่วมงานที่หน่วยพิทักษ์คานูปัส",
       "UnitTalk_IND": "Rekan-rekan yang bekerja bersamaku di Canopus Guard.",
       "UnitTalk_VIE": "Những đồng đội đã cùng tôi làm việc trong Đội Vệ Binh Canopus.",
-      "UnitTalk_HIN": "कैनोपस गार्ड में मेरे साथ काम करने वाले मेरे साथी।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_6.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 9,
@@ -199,9 +186,7 @@
       "UnitTalk_THA": "และสุดท้ายคือคนที่คอยนำทางหนูมาตั้งแต่แรกที่มาถึง NOA จนถึงตอนนี้",
       "UnitTalk_IND": "Terakhir, orang yang telah membimbingku sejak hari pertama aku datang ke NOA sampai sekarang.",
       "UnitTalk_VIE": "Và cuối cùng, là người đã dẫn dắt tôi từ ngày đầu tiên tôi đến NOA cho đến tận bây giờ.",
-      "UnitTalk_HIN": "और वह व्यक्ति जिसने NOA में मेरे आने के पहले दिन से लेकर अब तक मेरा मार्गदर्शन किया है।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_7.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 10,
@@ -222,9 +207,7 @@
       "UnitTalk_THA": "ท่านหัวหน้าค่ะ",
       "UnitTalk_IND": "Kapten.",
       "UnitTalk_VIE": "Đoàn trưởng.",
-      "UnitTalk_HIN": "कप्तान।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_8.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 11,
@@ -240,14 +223,12 @@
       "UnitTalk_TWN": "今天完成<color=#F7BE45>旅程</color>之後，我能稍微回報一下團長給我的<color=#F7BE45>洛洛卡</color>嗎？",
       "UnitTalk_FRA": "Si je termine mon <color=#F7BE45>voyage</color> aujourd'hui, pourrai-je rembourser un peu de <color=#F7BE45>roroca</color> que j'ai reçu du commandant ?",
       "UnitTalk_DEU": "Wenn ich die <color=#F7BE45>Reise</color> heute abschließe, kann ich Ihnen dann ein wenig von dem <color=#F7BE45>Loroka</color> zurückgeben, das ich von Ihnen erhalten habe?",
-      "UnitTalk_ESP": "Si completamos el <color=#F7BE45>viaje</color> de hoy, ¿podremos devolver, aunque sea un poco, el <color=#F7BE45>Loroca</color> que recibimos del capitán?",
-      "UnitTalk_PRT": "Se eu concluir a <color=#F7BE45>jornada</color> de hoje, será que poderei devolver pelo menos um pouco do <color=#F7BE45>Loroca</color> que recebi do Líder?",
+      "UnitTalk_ESP": "Si completo la <color=#F7BE45>Travesía</color> de hoy, ¿podré devolverle aunque sea un poco del <color=#F7BE45>roroka</color> que me dio, Capitán?",
+      "UnitTalk_PRT": "Hoje, se eu completar a <color=#F7BE45>Jornada</color>, poderei devolver um pouco da <color=#F7BE45>Loroca</color> que recebi do Capitão?",
       "UnitTalk_THA": "หากวันนี้ทำภารกิจ <color=#F7BE45>การเดินทาง</color> สำเร็จ ฉันจะสามารถคืน <color=#F7BE45>โรโรคา</color> ที่ได้รับจากท่านผู้นำไปได้บ้างไหมนะ?",
       "UnitTalk_IND": "Jika aku menyelesaikan <color=#F7BE45>Perjalanan</color> hari ini, apakah aku bisa mengembalikan sedikit <color=#F7BE45>roroca</color> yang telah diberikan oleh Tuan kepadaku?",
       "UnitTalk_VIE": "Nếu hoàn thành <color=#F7BE45>hành trình</color> hôm nay, liệu tôi có thể hoàn trả lại một chút <color=#F7BE45>Loroca</color> đã nhận từ Đoàn trưởng không?",
-      "UnitTalk_HIN": "अगर मैं आज <color=#F7BE45>यात्रा</color> पूरी कर लेती हूँ, तो क्या मैं आपसे मिले <color=#F7BE45>लोरोका</color> का कुछ हिस्सा वापस कर पाऊँगी?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_9.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 12,
@@ -263,14 +244,13 @@
           "JumpAnchorStringId_JPN": "私もダーナに、<color=#F7BE45>ロロカ</color>をお返ししないと。",
           "JumpAnchorStringId_CHN": "我也该回报达娜的<color=#F7BE45>洛洛卡</color>呢。",
           "JumpAnchorStringId_TWN": "我也該回報達娜的<color=#F7BE45>洛洛卡</color>呢。",
-          "JumpAnchorStringId_FRA": "Je dois aussi te rendre un peu de <color=#F7BE45>roroca</color>.",
+          "JumpAnchorStringId_FRA": "Je dois aussi rendre le <color=#F7BE45>Loroca</color> à Dana.",
           "JumpAnchorStringId_DEU": "Ich muss dir auch etwas <color=#F7BE45>Loroka</color> zurückgeben, Dana.",
-          "JumpAnchorStringId_ESP": "Yo también debo devolverle <color=#F7BE45>roroca</color> a Dana.",
-          "JumpAnchorStringId_PRT": "Eu também preciso dar um pouco de <color=#F7BE45>roroca</color> a ela.",
+          "JumpAnchorStringId_ESP": "También debo devolverle <color=#F7BE45>roroca</color> a Dana.",
+          "JumpAnchorStringId_PRT": "Também preciso de devolver a <color=#F7BE45>Loroca</color> à Dana.",
           "JumpAnchorStringId_THA": "ก็ต้องตอบแทน <color=#F7BE45>โรโรคา</color> ให้กับคุณดาน่าเหมือนกันค่ะ",
           "JumpAnchorStringId_IND": "Aku juga harus memberikan <color=#F7BE45>roroca</color> kepada Dana.",
-          "JumpAnchorStringId_VIE": "Tôi cũng cần trả lại <color=#F7BE45>Roroca</color> cho Dana.",
-          "JumpAnchorStringId_HIN": "मुझे भी तुम्हें कुछ <color=#F7BE45>लोरोका</color> वापस करना होगा।"
+          "JumpAnchorStringId_VIE": "Tôi cũng cần trả lại <color=#F7BE45>Roroca</color> cho Dana."
         }
       ]
     },
@@ -301,11 +281,10 @@
       "UnitTalk_FRA": "Quand j'ai mentionné <color=#F7BE45>kaparaka</color>, <color=#F7BE45>pampam</color> et <color=#F7BE45>kunamata</color>, Dana a éclaté de rire.",
       "UnitTalk_DEU": "Als ich von <color=#F7BE45>Kaparaka</color>, <color=#F7BE45>Pampam</color> und <color=#F7BE45>Kunamata</color> erzählte, lachte Dana auf.",
       "UnitTalk_ESP": "Cuando mencioné <color=#F7BE45>Kaparaka</color>, <color=#F7BE45>Pampam</color> y <color=#F7BE45>Kunamata</color>, Dana soltó una carcajada.",
-      "UnitTalk_PRT": "Quando mencionei <color=#F7BE45>kaparaka</color>, <color=#F7BE45>pampam</color> e <color=#F7BE45>kunamata</color>, Dana soltou uma risada.",
+      "UnitTalk_PRT": "Ao falar de <color=#F7BE45>Kapalaka</color>, <color=#F7BE45>Pam Pam</color> e <color=#F7BE45>Kunamatata</color>, a Dana desatou a rir.",
       "UnitTalk_THA": "เมื่อพูดถึง <color=#F7BE45>คาปาราคา</color>, <color=#F7BE45>พัมพัม</color>, <color=#F7BE45>คูนามะตะ</color> ดาน่าก็หัวเราะออกมา",
       "UnitTalk_IND": "Ketika aku menyebutkan <color=#F7BE45>kaparaka</color>, <color=#F7BE45>pampam</color>, dan <color=#F7BE45>kunamata</color>, Dana tertawa terbahak-bahak.",
       "UnitTalk_VIE": "Khi nhắc đến <color=#F7BE45>Kaparaka</color>, <color=#F7BE45>Pampam</color> và <color=#F7BE45>Kunamata</color>, Dana bật cười.",
-      "UnitTalk_HIN": "<color=#F7BE45>कपरका</color>, <color=#F7BE45>पामपाम</color>, और <color=#F7BE45>कुनामाटा</color> का जिक्र करते ही, दाना हँस पड़ी।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -328,9 +307,7 @@
       "UnitTalk_THA": "อฮ่าฮ่า! มีเรื่องแบบนั้นด้วยเหรอคะ",
       "UnitTalk_IND": "Ahahaha! Hal itu juga pernah terjadi, ya.",
       "UnitTalk_VIE": "À há há! Đúng là có chuyện đó thật.",
-      "UnitTalk_HIN": "अहाहा! ऐसी बातें भी हुई थीं।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_10.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 16,
@@ -352,9 +329,7 @@
       "UnitTalk_THA": "…ตอนนี้หนูเข้าใจแล้วค่ะ",
       "UnitTalk_IND": "…Aku baru tahu sekarang.",
       "UnitTalk_VIE": "…Bây giờ tôi mới hiểu ra.",
-      "UnitTalk_HIN": "…अब मुझे समझ आया।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_11.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 17,
@@ -375,9 +350,7 @@
       "UnitTalk_THA": "หนูเข้าใจความหมายที่แท้จริงของ <color=#F7BE45>โรโรคา</color> ที่ชาวบ้านพูดถึงแล้วค่ะ",
       "UnitTalk_IND": "Aku akhirnya memahami arti sebenarnya dari <color=#F7BE45>roroca</color> yang diceritakan oleh warga desa.",
       "UnitTalk_VIE": "Tôi đã nhận ra ý nghĩa thực sự của <color=#F7BE45>Roroca</color> mà những người dân làng đã kể.",
-      "UnitTalk_HIN": "मुझे आखिरकार <color=#F7BE45>लोरोका</color> का असली अर्थ समझ में आ गया है जिसके बारे में गाँव के लोग बात कर रहे थे।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_12.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 18,
@@ -396,14 +369,12 @@
       "UnitTalk_TWN": "團長和我。",
       "UnitTalk_FRA": "Le Capitaine et moi.",
       "UnitTalk_DEU": "Der Kommandant und ich.",
-      "UnitTalk_ESP": "La tuya y la mía.",
+      "UnitTalk_ESP": "Capitán y yo.",
       "UnitTalk_PRT": "O Comandante e eu.",
       "UnitTalk_THA": "ท่านหัวหน้ากับหนู",
       "UnitTalk_IND": "Kapten dan aku.",
       "UnitTalk_VIE": "Đội trưởng và tôi.",
-      "UnitTalk_HIN": "आप और मैं।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_13.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 19,
@@ -417,16 +388,14 @@
       "UnitTalk_JPN": "すべての人は、<color=#F7BE45>ロロカ</color>で繋がっているんです。",
       "UnitTalk_CHN": "以及所有人与人之间都以<color=#F7BE45>洛洛卡</color>相连。",
       "UnitTalk_TWN": "以及所有人與人之間都以<color=#F7BE45>洛洛卡</color>相連。",
-      "UnitTalk_FRA": "Et le <color=#F7BE45>roroca</color> de tous les individus est connecté à tous les autres.",
+      "UnitTalk_FRA": "Et le <color=#F7BE45>loroca</color> qui relie tous les individus à tous les autres.",
       "UnitTalk_DEU": "Und alle Menschen waren durch <color=#F7BE45>Loroka</color> miteinander verbunden.",
       "UnitTalk_ESP": "Y todas las personas estaban conectadas por el <color=#F7BE45>roroca</color>.",
       "UnitTalk_PRT": "E todas as pessoas estão conectadas pela <color=#F7BE45>roroca</color>.",
       "UnitTalk_THA": "และทุกคนก็เชื่อมโยงกันด้วย <color=#F7BE45>โรโรคา</color> ค่ะ",
       "UnitTalk_IND": "Dan semua orang terhubung oleh <color=#F7BE45>roroca</color>.",
       "UnitTalk_VIE": "Và tất cả mọi người đều được kết nối bằng <color=#F7BE45>Roroca</color>.",
-      "UnitTalk_HIN": "और हर कोई <color=#F7BE45>लोरोका</color> से जुड़ा हुआ था।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_14.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 20,
@@ -447,9 +416,7 @@
       "UnitTalk_THA": "การที่เราแบ่งปันและรับ <color=#F7BE45>โรโรคา</color> ให้กันและกัน จะสร้างโลกที่มีความสุขขึ้นมาได้ค่ะ",
       "UnitTalk_IND": "Dunia yang bahagia tercipta ketika kita saling berbagi dan menerima <color=#F7BE45>roroca</color>.",
       "UnitTalk_VIE": "Khi chúng ta chia sẻ và nhận <color=#F7BE45>Roroca</color> cho nhau, một thế giới hạnh phúc sẽ được tạo ra.",
-      "UnitTalk_HIN": "एक-दूसरे के साथ <color=#F7BE45>लोरोका</color> साझा करके और प्राप्त करके एक खुशहाल दुनिया बनती है।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_15.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 21,
@@ -472,9 +439,7 @@
       "UnitTalk_THA": "ฮ่าฮ่าฮ่า! หัวหน้าคะ พร้อมที่จะยิ้มกว้าง ๆ แล้วหรือยังคะ?",
       "UnitTalk_IND": "Ahahaha! Kapten, apakah Anda siap untuk tersenyum lebar dan cerah?",
       "UnitTalk_VIE": "Ahaha! Đội trưởng, anh đã sẵn sàng cười thật tươi chưa?",
-      "UnitTalk_HIN": "अहाहा! कैप्टन, क्या आप खुलकर मुस्कुराने के लिए तैयार हैं?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_16.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 22,
@@ -495,9 +460,7 @@
       "UnitTalk_THA": "วันนี้ฉันจะมอบ <color=#F7BE45>โรโรคา</color> ให้กับหัวหน้าเองค่ะ!",
       "UnitTalk_IND": "Hari ini, saya akan memberikan <color=#F7BE45>loroca</color> kepada Anda, Kapten!",
       "UnitTalk_VIE": "Hôm nay, em sẽ trao <color=#F7BE45>Roroca</color> cho anh!",
-      "UnitTalk_HIN": "क्योंकि आज, मैं आपको <color=#F7BE45>लोरोका</color> दूंगी!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_JOURNEY_09_DRUID_17.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 23,
@@ -516,12 +479,11 @@
       "UnitTalk_TWN": "…準備好了嗎，團長？",
       "UnitTalk_FRA": "…Es-tu prêt, Capitaine ?",
       "UnitTalk_DEU": "…Sind Sie bereit, Kommandant?",
-      "UnitTalk_ESP": "¿…Está listo, Capitán?",
+      "UnitTalk_ESP": "…¿Está listo, Capitán?",
       "UnitTalk_PRT": "…Você está pronto, Comandante?",
       "UnitTalk_THA": "…พร้อมแล้วหรือยังคะ หัวหน้า?",
       "UnitTalk_IND": "...Apakah Anda siap, Kapten?",
-      "UnitTalk_VIE": "…Anh đã sẵn sàng chưa, Đội trưởng?",
-      "UnitTalk_HIN": "…क्या आप तैयार हैं, कैप्टन?",
+      "UnitTalk_VIE": "…Anh đã sẵn sàng chưa, trưởng phòng?",
       "TalkTime": 0.03
     },
     {
@@ -544,8 +506,7 @@
           "JumpAnchorStringId_PRT": "Chegou a hora?",
           "JumpAnchorStringId_THA": "ถึงเวลาแล้วหรือยังคะ?",
           "JumpAnchorStringId_IND": "Sudah waktunya?",
-          "JumpAnchorStringId_VIE": "Đã đến lúc rồi sao?",
-          "JumpAnchorStringId_HIN": "क्या समय हो गया है?"
+          "JumpAnchorStringId_VIE": "Đã đến lúc rồi sao?"
         }
       ]
     },
@@ -568,7 +529,6 @@
       "UnitTalk_THA": "ค่ะ นับจากนี้ไป การทดสอบสืบทอดผู้กอบกู้ดวงดาว <color=#F7BE45>[การเดินทาง]</color> ค่ะ",
       "UnitTalk_IND": "Ya. Ujian Suksesi Penyelamat Bintang, <color=#F7BE45>[Perjalanan]</color>.",
       "UnitTalk_VIE": "Vâng, từ bây giờ, Thử thách Kế thừa Cứu tinh của vì sao <color=#F7BE45>[Hành trình]</color>.",
-      "UnitTalk_HIN": "हाँ, अब से तारा रक्षक उत्तराधिकार परीक्षण <color=#F7BE45>[यात्रा]</color>।",
       "TalkTime": 0.03
     },
     {
@@ -590,7 +550,6 @@
       "UnitTalk_THA": "การทดสอบสุดท้ายจะเริ่มขึ้นแล้วค่ะ",
       "UnitTalk_IND": "Ujian terakhirnya akan segera dimulai.",
       "UnitTalk_VIE": "Thử thách cuối cùng sẽ bắt đầu.",
-      "UnitTalk_HIN": "इसका अंतिम परीक्षण अब शुरू होगा।",
       "TalkTime": 0.03
     },
     {
@@ -614,7 +573,6 @@
       "UnitTalk_THA": "คู่ต่อสู้คือ <color=#F7BE45>[กิลเล ผู้ดำเนินการแห่งอัลเดบารัน]</color>",
       "UnitTalk_IND": "Lawan Anda adalah <color=#F7BE45>[Eksekutor Aldebaran, Gille]</color>",
       "UnitTalk_VIE": "Đối thủ của anh sẽ là <color=#F7BE45>[Người thi hành của Aldebaran, Gille]</color>.",
-      "UnitTalk_HIN": "आपका प्रतिद्वंद्वी <color=#F7BE45>[एल्डेबरान का निष्पादक, गिल]</color> होगा।",
       "TalkTime": 0.03
     },
     {
@@ -637,7 +595,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[บ่อของดิแรก]</color> เริ่มการฉายภาพ",
       "UnitTalk_IND": "<color=#F7BE45>[Sumur Dirac]</color> telah memulai proyeksi.",
       "UnitTalk_VIE": "<color=#F7BE45>[Giếng Dirac]</color> bắt đầu chiếu hình.",
-      "UnitTalk_HIN": "<color=#F7BE45>[डिराक का कुआँ]</color> ने प्रक्षेपण शुरू कर दिया है।",
       "TalkTime": 0.03
     }
   ]

@@ -1,0 +1,57 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_TANKER_STONE_BLACK_OPERATION_08",// 포식자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_WATCHER_SHARP_BLACK_OPERATION_08",// 주시자
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "ChangeAdjustType": "NUAT_CHAOS" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_TANKER_STONE_BLACK_OPERATION_08",// 포식자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS" //메인 속성 타입
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_TANKER_STONE_BLACK_OPERATION_08",// 포식자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_PROPHET_ELITEJELLY_BLACK_ELITE_MU_OPERATION_PASSIVE2_08",// 망각의 예언자(광폭한 집착)
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_CHAOS" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_TANKER_STONE_BLACK_OPERATION_08",// 포식자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_CHAOS" //메인 속성 타입
+          }
+        ]
+      }
+    ]
+  }
+}

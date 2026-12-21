@@ -1,0 +1,59 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_DETECTIVE_SHERIFF_02",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_COMMON_WAREHOUSE.png",
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_SHERIFF",
+      "UnitMotion": "SURPRISE",
+      "UnitPos": "POS7",
+      "EmotionEffect": "SWEAT1"
+    },
+    {
+      "Uid": 5,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_SAINTESS_ELF",
+      "UnitMotion": "SMILE",
+      "UnitPos": "POS8",
+      "EmotionEffect": "FUN"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "엘리사를 취조하던 그웬은 어쩐지 그녀에게 말려드는 것 같다는 기분을 느낀다...",
+      "UnitTalk_ENG": "Gwen started interrogating Elisa, but soon lost control of the situation...",
+      "UnitTalk_JPN": "エリサを取り調べていたグウェンは\nなぜか彼女のペースに巻き込まれているような気分を覚える…",
+      "UnitTalk_CHN": "审问艾莉莎的克温，不知为何总觉得自己被对方牵着鼻子走…",
+      "UnitTalk_TWN": "審問艾莉莎的克溫，不知為何總覺得自己被對方牽著鼻子走…",
+      "UnitTalk_FRA": "Gwen, interrogeant Elisa, a l'impression d'être entraînée dans son jeu...",
+      "UnitTalk_DEU": "Gwen fühlt sich von Elisa seltsam mitgerissen...",
+      "UnitTalk_ESP": "Gwen, interrogando a Elisa, siente que está siendo arrastrada por ella...",
+      "UnitTalk_PRT": "Gwen, interrogando Elisa, sente que está sendo arrastada para a conversa dela...",
+      "UnitTalk_THA": "กเวนที่กำลังสอบสวนเอลิซารู้สึกเหมือนกำลังถูกเธอชักจูง...",
+      "UnitTalk_IND": "Gwen merasa terseret oleh Elisa saat menginterogasinya...",
+      "UnitTalk_VIE": "Gwen, đang thẩm vấn Elisa, cảm thấy như mình bị cuốn vào chuyện của cô ấy...",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 3,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARALL"
+    },
+    {
+      "Uid": 4,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "AutoHighlight": "LIGHT"
+    }
+  ]
+}

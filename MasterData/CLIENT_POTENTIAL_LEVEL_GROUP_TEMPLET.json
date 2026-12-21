@@ -17,7 +17,16 @@
           "PotenLevelGroupId" : 11011,
           "PotenLevelValue" : 1,
           "PotenLevelDesc" : "SI_POTEN_DESC_PASSIVE_11011_01",
-          "PotenLevelSe" : ["POTEN_PASSIVE_1101101", "POTEN_PASSIVE_1101102", "POTEN_PASSIVE_1101103"],
+          "PotenLevelSe" : ["POTEN_PASSIVE_1101101", "POTEN_PASSIVE_1101102", "POTEN_PASSIVE_1101103", "POTEN_PASSIVE_1101104"],
+          "PotenBattlePowerCheck" : true,
+          "PotenLevelUpReqPP" : 200
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PotenLevelGroupId" : 11014,
+          "PotenLevelValue" : 1,
+          "PotenLevelDesc" : "SI_POTEN_DESC_PASSIVE_11014_01",
+          "PotenLevelSe" : ["POTEN_PASSIVE_1101401", "POTEN_PASSIVE_1101402"],
           "PotenBattlePowerCheck" : true,
           "PotenLevelUpReqPP" : 200
         },
@@ -102,6 +111,54 @@
             {
               "PotenLevelStatType" : "NST_SUPER_ARMOR",
               "PotenLevelStatValue" : 1
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PotenLevelGroupId" : 11060,
+          "PotenLevelValue" : 1,
+          "PotenLevelDesc" : "SI_POTEN_DESC_PASSIVE_11060_01",
+          "PotenLevelSe" : ["POTEN_PASSIVE_1106001"],
+          "PotenBattlePowerCheck" : true,
+          "PotenLevelUpReqPP" : 200,
+          "PotenLevelStat" : 
+          [
+            {
+              "PotenLevelStatType" : "NST_RATE_CRITICAL",
+              "PotenLevelStatRate" : 2000
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PotenLevelGroupId" : 11064,
+          "PotenLevelValue" : 1,
+          "PotenLevelDesc" : "SI_POTEN_DESC_PASSIVE_11064_01",
+          "PotenLevelSe" : ["POTEN_PASSIVE_1106401"],
+          "PotenBattlePowerCheck" : true,
+          "PotenLevelUpReqPP" : 200,
+          "PotenLevelStat" : 
+          [
+            {
+              "PotenLevelStatType" : "NST_NV_RATE_ATK",
+              "PotenLevelStatRate" : 1500
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PotenLevelGroupId" : 11065,
+          "PotenLevelValue" : 1,
+          "PotenLevelDesc" : "SI_POTEN_DESC_PASSIVE_11065_01",
+          "PotenLevelSe" : ["POTEN_PASSIVE_1106501"],
+          "PotenBattlePowerCheck" : true,
+          "PotenLevelUpReqPP" : 200,
+          "PotenLevelStat" : 
+          [
+            {
+              "PotenLevelStatType" : "NST_RATE_CRITICAL",
+              "PotenLevelStatRate" : 1000
             }
           ]
         },
@@ -1678,7 +1735,7 @@
           "ContentsTag" : "MAIN_OPEN",
           "PotenLevelGroupId" : 23038,
           "PotenLevelValue" : 1,
-          "PotenLevelDesc" : "SI_POTEN_DESC_RATE_ATK_AND_RATE_CRITICAL_DAMAGE@@6@@8",
+          "PotenLevelDesc" : "SI_POTEN_DESC_RATE_ATK_AND_RATE_CRITICAL_DAMAGE@@6@@6",
           "PotenBattlePowerCheck" : false,
           "PotenLevelUpReqPP" : 200,
           "PotenLevelStat" : 
@@ -1718,7 +1775,7 @@
           "ContentsTag" : "MAIN_OPEN",
           "PotenLevelGroupId" : 23040,
           "PotenLevelValue" : 1,
-          "PotenLevelDesc" : "SI_POTEN_DESC_RATE_HP_AND_RATE_CRITICAL_DAMAGE@@6@@8",
+          "PotenLevelDesc" : "SI_POTEN_DESC_RATE_HP_AND_RATE_CRITICAL_DAMAGE@@6@@6",
           "PotenBattlePowerCheck" : false,
           "PotenLevelUpReqPP" : 200,
           "PotenLevelStat" : 
@@ -1758,7 +1815,7 @@
           "ContentsTag" : "MAIN_OPEN",
           "PotenLevelGroupId" : 23042,
           "PotenLevelValue" : 1,
-          "PotenLevelDesc" : "SI_POTEN_DESC_RATE_DEF_AND_RATE_CRITICAL_DAMAGE@@6@@8",
+          "PotenLevelDesc" : "SI_POTEN_DESC_RATE_DEF_AND_RATE_CRITICAL_DAMAGE@@6@@6",
           "PotenBattlePowerCheck" : false,
           "PotenLevelUpReqPP" : 200,
           "PotenLevelStat" : 
@@ -1963,6 +2020,15 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "PotenLevelGroupId" : 25004,
+          "PotenLevelValue" : 1,
+          "PotenLevelDesc" : "SI_POTEN_DESC_PASSIVE_25004_01",
+          "PotenLevelSe" : ["POTEN_PASSIVE_2500401"],
+          "PotenBattlePowerCheck" : true,
+          "PotenLevelUpReqPP" : 200
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "PotenLevelGroupId" : 30001,
           "PotenLevelValue" : 1,
           "PotenLevelDesc" : "SI_POTEN_DESC_PASSIVE_30001_01",
@@ -2057,6 +2123,15 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "PotenLevelGroupId" : 31004,
+          "PotenLevelValue" : 1,
+          "PotenLevelDesc" : "SI_POTEN_DESC_PASSIVE_31004_01",
+          "PotenLevelSe" : ["POTEN_PASSIVE_3100401", "POTEN_PASSIVE_3100402"],
+          "PotenBattlePowerCheck" : true,
+          "PotenLevelUpReqPP" : 200
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "PotenLevelGroupId" : 32001,
           "PotenLevelValue" : 1,
           "PotenLevelDesc" : "SI_POTEN_DESC_PASSIVE_32001_01",
@@ -2070,6 +2145,15 @@
           "PotenLevelValue" : 1,
           "PotenLevelDesc" : "SI_POTEN_DESC_PASSIVE_32002_01",
           "PotenLevelSe" : ["POTEN_PASSIVE_3200201"],
+          "PotenBattlePowerCheck" : true,
+          "PotenLevelUpReqPP" : 200
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PotenLevelGroupId" : 32003,
+          "PotenLevelValue" : 1,
+          "PotenLevelDesc" : "SI_POTEN_DESC_PASSIVE_32003_01",
+          "PotenLevelSe" : ["POTEN_PASSIVE_3200301"],
           "PotenBattlePowerCheck" : true,
           "PotenLevelUpReqPP" : 200
         },
@@ -2196,6 +2280,15 @@
           "PotenLevelValue" : 1,
           "PotenLevelDesc" : "SI_POTEN_DESC_PASSIVE_35003_01",
           "PotenLevelSe" : ["POTEN_PASSIVE_3500301"],
+          "PotenBattlePowerCheck" : true,
+          "PotenLevelUpReqPP" : 200
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PotenLevelGroupId" : 35004,
+          "PotenLevelValue" : 1,
+          "PotenLevelDesc" : "SI_POTEN_DESC_PASSIVE_35004_01",
+          "PotenLevelSe" : ["POTEN_PASSIVE_3500401"],
           "PotenBattlePowerCheck" : true,
           "PotenLevelUpReqPP" : 200
         },

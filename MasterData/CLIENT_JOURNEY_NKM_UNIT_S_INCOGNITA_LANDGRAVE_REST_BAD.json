@@ -46,12 +46,12 @@
           "JumpAnchorStringId_CHN": "克莉丝特，妳没事吧？",
           "JumpAnchorStringId_TWN": "克莉絲特，妳沒事吧？",
           "JumpAnchorStringId_FRA": "Cristal, ça va ?",
-          "JumpAnchorStringId_DEU": "Kristall, Captain?",
+          "JumpAnchorStringId_DEU": "Cristelle, alles gut?",
           "JumpAnchorStringId_ESP": "Cristal, ¿no?",
           "JumpAnchorStringId_PRT": "Cristal, você está bem?",
           "JumpAnchorStringId_THA": "คริสตัล, กัปตัน?",
           "JumpAnchorStringId_IND": "Kristal, baik?",
-          "JumpAnchorStringId_VIE": "Crystall, thuyền trưởng?"
+          "JumpAnchorStringId_VIE": "Christel, cậu ổn không?"
         }
       ]
     },
@@ -70,8 +70,8 @@
       "UnitTalk_ESP": "Capitán… parece que el sueño se ha vuelto un poco incómodo.",
       "UnitTalk_PRT": "Estou bem… O sono parece um pouco difícil.",
       "UnitTalk_THA": "กัปตัน… ดูเหมือนว่าจะนอนไม่หลับนะ.",
-      "UnitTalk_IND": "Kapten… Tidurmu terasa agak nyaman.",
-      "UnitTalk_VIE": "Thuyền trưởng à… Đêm qua ngủ không ngon lắm.",
+      "UnitTalk_IND": "Aku baik-baik saja… Mimpiku agak buruk.",
+      "UnitTalk_VIE": "Không sao đâu… đêm qua tôi ngủ không yên giấc.",
       "TalkTime": 0.03
     },
     {
@@ -111,13 +111,13 @@
       "UnitTalk_JPN": "心配そうに見つめる私に、クリステルは無理に笑ってみせた。",
       "UnitTalk_CHN": "见我满脸担忧地看着她，克莉丝特强行挤出了笑容。",
       "UnitTalk_TWN": "見我滿臉擔憂地看著她，克莉絲特強行擠出了笑容。",
-      "UnitTalk_FRA": "Cristal a tenté de sourire en me voyant.",
+      "UnitTalk_FRA": "Cristal essaie de sourire, inquiète.",
       "UnitTalk_DEU": "Ich blickte besorgt auf dich, und Kristall versuchte, lächeln zu zeigen.",
-      "UnitTalk_ESP": "Si me preguntas si estoy preocupada, Cristal sonrió con esfuerzo y me miró.",
+      "UnitTalk_ESP": "Al ver mi preocupación, Cristal sonrió.",
       "UnitTalk_PRT": "Se você me perguntar o que me preocupa, Cristal sorriu tentando parecer feliz.",
       "UnitTalk_THA": "ถ้าจะให้ฉันกังวล คริสตัลก็คงจะร้องไห้ไปแล้วล่ะ",
-      "UnitTalk_IND": "Jika kau ingin aku melihatnya, Kapten akan tertawa melihatku.",
-      "UnitTalk_VIE": "Nếu Crystall lo lắng, thì tôi đã thấy cô ấy khóc rồi.",
+      "UnitTalk_IND": "Kristel berusaha tersenyum melihatku khawatir.",
+      "UnitTalk_VIE": "Khi tôi nhìn với vẻ lo lắng, Crystall cố gắng mỉm cười.",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -131,13 +131,13 @@
       "UnitTalk_JPN": "だが心配はいらない、団長！\nこのクリステル・ド・モントゥアは、悪夢などには負けん！",
       "UnitTalk_CHN": "不过别担心，团长！我克莉丝特·德·蒙图瓦是不会输给恶梦的！",
       "UnitTalk_TWN": "不過別擔心，團長！我克莉絲特·德·蒙圖瓦是不會輸給惡夢的！",
-      "UnitTalk_FRA": "Mais ne t'inquiète pas, Capitaine ! Ce Cristal de Monsto ne résiste pas au mal !",
+      "UnitTalk_FRA": "Mais ne t'inquiète pas, Capitaine ! Ce cristal de Monsto ne cède pas aux cauchemars !",
       "UnitTalk_DEU": "Aber mach dir keine Sorgen, Captain! Dieser Kristall-Monolith ist nicht böse!",
       "UnitTalk_ESP": "Pero no te preocupes, ¡Capitán! Este cristal no se resiste a los sueños malos.",
       "UnitTalk_PRT": "Mas não se preocupe, Capitão! Este Cristal de Monstro não resiste a um demônio!",
       "UnitTalk_THA": "แต่ไม่ต้องกังวล กัปตัน! คริสตัลมอนสเตอร์ตัวนี้ไม่ยอมแพ้หรอก!",
       "UnitTalk_IND": "Tapi jangan khawatir, Kapten! Kristal ini tidak akan terpengaruh oleh mimpi buruk!",
-      "UnitTalk_VIE": "Nhưng đừng lo, Thuyền trưởng! Crystall Moon không chống lại ác mộng đâu!",
+      "UnitTalk_VIE": "Nhưng đừng lo, Chỉ huy! Christel de Montua này sẽ không gục ngã trước ác mộng!",
       "TalkTime": 0.03
     },
     {
@@ -172,11 +172,11 @@
       "UnitTalk_TWN": "我沒事，走吧。團長。",
       "UnitTalk_FRA": "Je vais bien, viens avec moi, Capitaine.",
       "UnitTalk_DEU": "Ich bin okay. Komm mit.",
-      "UnitTalk_ESP": "Tranquilo, vete. Capitán.",
+      "UnitTalk_ESP": "Está bien, ve. Capitán.",
       "UnitTalk_PRT": "Estou bem, vá em frente, capitão.",
       "UnitTalk_THA": "ฉันไปล่ะ กัปตัน.",
       "UnitTalk_IND": "Aku tidak apa-apa, Kapten. Aku akan pergi sekarang.",
-      "UnitTalk_VIE": "Tôi ổn, anh đi đi. Trưởng phòng.",
+      "UnitTalk_VIE": "Tôi ổn. Hãy đi với chúng tôi, Chỉ huy.",
       "TalkTime": 0.03
     },
     {
@@ -188,13 +188,13 @@
       "UnitTalk_JPN": "まったく大丈夫そうには見えなかったが\nそれでも、彼女を引き止めることはできなかった。",
       "UnitTalk_CHN": "虽然她看起来一点都不像没事的样子，但我无法阻止她。",
       "UnitTalk_TWN": "雖然她看起來一點都不像沒事的樣子，但我無法阻止她。",
-      "UnitTalk_FRA": "Bien que je ne sois pas Capitaine, je ne pouvais pas la laisser me déranger.",
-      "UnitTalk_DEU": "Ich bin zwar kein Captain, aber ich kann dich nicht aufhalten.",
+      "UnitTalk_FRA": "Mais elle n'avait pas l'air bien, et je ne pouvais pas l'arrêter.",
+      "UnitTalk_DEU": "Es sah nicht gut aus, doch ich konnte sie nicht stoppen.",
       "UnitTalk_ESP": "Aunque no parecía estar bien, no pude evitar que me arrastrara.",
-      "UnitTalk_PRT": "Embora eu não pudesse fazer nada, não pude deixar de me curvar a ela.",
+      "UnitTalk_PRT": "Nada parecia bem, mas não pude detê-la.",
       "UnitTalk_THA": "แม้จะไม่เห็นกัปตันเลย แต่ก็ไม่มีทางที่จะปล่อยให้เธอไปได้",
       "UnitTalk_IND": "Aku tidak apa-apa, tapi aku tidak bisa menghentikannya.",
-      "UnitTalk_VIE": "Dù chỉ một chút cũng không thấy, nhưng tôi không thể buông tha cô ấy.",
+      "UnitTalk_VIE": "Dù chẳng ổn chút nào, tôi không cản được nàng.",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },

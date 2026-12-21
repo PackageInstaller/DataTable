@@ -25,9 +25,7 @@
       "UnitTalk_THA": "เอ๊ะ~?",
       "UnitTalk_IND": "Oh~?",
       "UnitTalk_VIE": "Ơ kìa~?",
-      "UnitTalk_HIN": "अरे~?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_TRAINING_BAD_DRUID_1.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 2,
@@ -49,7 +47,6 @@
       "UnitTalk_THA": "ฮ่าฮ่าฮ่า… น่าอายจังเลยค่ะ",
       "UnitTalk_IND": "Ahahaha… Aku malu.",
       "UnitTalk_VIE": "À há há… Thật là ngại quá đi mà.",
-      "UnitTalk_HIN": "अहाहा… यह थोड़ा शर्मनाक है।",
       "TalkTime": 0.03
     },
     {
@@ -71,7 +68,6 @@
       "UnitTalk_THA": "อยากจะแสดงให้เห็นว่าทำสำเร็จอย่างสวยงามแท้ ๆ เลยค่ะ…",
       "UnitTalk_IND": "Aku ingin menunjukkan kalau aku bisa berhasil dengan keren…",
       "UnitTalk_VIE": "Tôi muốn cho ngài thấy một màn trình diễn thành công thật ấn tượng cơ…",
-      "UnitTalk_HIN": "मैं आपको दिखाना चाहती थी कि मैं इसे शानदार तरीके से कर सकती हूँ…",
       "TalkTime": 0.03
     },
     {
@@ -94,7 +90,6 @@
       "UnitTalk_THA": "ถะ… ถึงอย่างนั้นก็ไม่เป็นไรค่ะ! แค่ทายาอายุรเวทของดรูอิดก็หายเร็วแล้วค่ะ",
       "UnitTalk_IND": "T-tapi tidak apa-apa! Kalau diolesi ramuan Druid, akan cepat sembuh kok.",
       "UnitTalk_VIE": "Nh-nhưng mà không sao đâu ạ! Chỉ cần bôi thuốc bí truyền của Druid là sẽ khỏi ngay thôi mà.",
-      "UnitTalk_HIN": "ले, लेकिन ठीक है! ड्रुइड का मरहम लगाने से मैं तुरंत ठीक हो जाऊँगी।",
       "TalkTime": 0.03
     },
     {
@@ -116,7 +111,6 @@
       "UnitTalk_THA": "งั้นเรามาลองอีกครั้งไหมคะ หัวหน้า?",
       "UnitTalk_IND": "Kalau begitu, kita coba lagi, Komandan?",
       "UnitTalk_VIE": "Vậy chúng ta thử lại lần nữa nhé, Thưa Đội trưởng?",
-      "UnitTalk_HIN": "तो क्या हम इसे फिर से कोशिश करें, कैप्टन?",
       "TalkTime": 0.03
     },
     {
@@ -140,7 +134,6 @@
           "JumpAnchorStringId_THA": "อย่าฝืนเลย พอแค่นี้ก่อนดีกว่า",
           "JumpAnchorStringId_IND": "Jangan memaksakan diri. Cukup sampai di sini.",
           "JumpAnchorStringId_VIE": "Đừng cố quá. Dừng lại thôi.",
-          "JumpAnchorStringId_HIN": "खुद पर ज़्यादा ज़ोर मत डालो। बस करो।",
           "JumpAnchorId": "REWARD_ANCHOR_1"
         },
         {
@@ -157,7 +150,6 @@
           "JumpAnchorStringId_THA": "แน่ใจนะว่าไม่เป็นไร?",
           "JumpAnchorStringId_IND": "Apa kamu yakin?",
           "JumpAnchorStringId_VIE": "Cô chắc chứ?",
-          "JumpAnchorStringId_HIN": "क्या आप निश्चित हैं?",
           "JumpAnchorId": "REWARD_ANCHOR_2"
         },
         {
@@ -174,7 +166,6 @@
           "JumpAnchorStringId_THA": "ยื่นยาเพิ่มพลังให้",
           "JumpAnchorStringId_IND": "Memberikan Ramuan Vitalitas.",
           "JumpAnchorStringId_VIE": "Đưa ra một Bình Thuốc Sức Sống.",
-          "JumpAnchorStringId_HIN": "एक जीवन शक्ति औषधि दें।",
           "JumpAnchorId": "REWARD_ANCHOR_3"
         }
       ]
@@ -200,9 +191,7 @@
       "UnitTalk_THA": "อืม… เสียดายจังเลยค่ะ แต่ก็ช่วยไม่ได้นะคะ",
       "UnitTalk_IND": "Hmm… Sayang sekali, tapi mau bagaimana lagi.",
       "UnitTalk_VIE": "Ưm… Tiếc thật, nhưng mà không còn cách nào khác rồi.",
-      "UnitTalk_HIN": "हम्म… मैं थोड़ी निराश हूँ, लेकिन मैं समझती हूँ।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_TRAINING_BAD_DRUID_8.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 8,
@@ -218,16 +207,14 @@
       "UnitTalk_JPN": "それでは、薬茶を飲みながら反省会でもしませんか？",
       "UnitTalk_CHN": "那我们至少喝着药茶开个检讨会好吗？",
       "UnitTalk_TWN": "那我們至少喝著藥茶開個檢討會好嗎？",
-      "UnitTalk_FRA": "Alors, si on buvait une tisane tout en réfléchissant ?",
+      "UnitTalk_FRA": "Alors, prenons une tisane et réfléchissons ?",
       "UnitTalk_DEU": "Sollen wir dann bei einem Kräutertee eine Nachbesprechung halten?",
       "UnitTalk_ESP": "Entonces, ¿qué tal si tomamos un té de hierbas y hacemos una sesión de reflexión?",
       "UnitTalk_PRT": "Então, que tal tomarmos um chá de ervas e refletirmos sobre o que aconteceu?",
       "UnitTalk_THA": "งั้นเรามาดื่มชาสมุนไพรแล้วมาทบทวนกันดีไหมคะ?",
       "UnitTalk_IND": "Kalau begitu, bagaimana kalau kita minum teh herbal sambil mengevaluasi diri?",
       "UnitTalk_VIE": "Vậy chúng ta vừa uống trà thảo mộc vừa tổ chức buổi tự kiểm điểm nhé?",
-      "UnitTalk_HIN": "तो क्या हम कुछ हर्बल चाय पीते हुए इस पर चर्चा करें?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_TRAINING_BAD_DRUID_9.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 9,
@@ -249,7 +236,6 @@
       "UnitTalk_THA": "จิบชาสมุนไพรและพูดคุยกับดานาเกี่ยวกับวิธีการฝึกที่ถูกต้อง",
       "UnitTalk_IND": "Sambil menikmati teh herbal, aku dan Dana membicarakan metode pelatihan yang benar.",
       "UnitTalk_VIE": "Thưởng thức trà thảo mộc và cùng Dana thảo luận về phương pháp huấn luyện đúng đắn.",
-      "UnitTalk_HIN": "एक कप चाय पर, मैंने डाना के साथ बेहतर प्रशिक्षण विधियों पर चर्चा की।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -282,9 +268,7 @@
       "UnitTalk_THA": "อ่า… ค่ะ…",
       "UnitTalk_IND": "Ah… iya…",
       "UnitTalk_VIE": "À… Vâng…",
-      "UnitTalk_HIN": "आह… ठीक है…",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_TRAINING_BAD_DRUID_8.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 11,
@@ -301,13 +285,11 @@
       "UnitTalk_FRA": "Si c'est ton souhait, Chef… alors je l'accepte…",
       "UnitTalk_DEU": "Wenn es der Wunsch des Kommandanten ist… dann kann ich nichts machen…",
       "UnitTalk_ESP": "Si es lo que usted quiere, Capitán… no hay nada que hacer…",
-      "UnitTalk_PRT": "Se é a vontade do Comandante… não tem o que fazer…",
+      "UnitTalk_PRT": "Se é a vontade do Capitão… não há nada a fazer…",
       "UnitTalk_THA": "ถ้าเป็นความตั้งใจของหัวหน้า… ก็ช่วยไม่ได้นะคะ…",
       "UnitTalk_IND": "Kalau itu keinginan Komandan… mau bagaimana lagi…",
       "UnitTalk_VIE": "Nếu là ý của Đội trưởng… thì tôi không còn cách nào khác rồi…",
-      "UnitTalk_HIN": "अगर कैप्टन की यही इच्छा है… तो मैं इसे स्वीकार करूँगी…",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_TRAINING_BAD_DRUID_9.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 12,
@@ -329,7 +311,6 @@
       "UnitTalk_THA": "ดานาที่ล้มเหลวในการฝึกดูไม่มีเรี่ยวแรง",
       "UnitTalk_IND": "Dana yang gagal dalam pelatihan terlihat lesu.",
       "UnitTalk_VIE": "Dana trông có vẻ mất tinh thần sau buổi huấn luyện thất bại.",
-      "UnitTalk_HIN": "प्रशिक्षण सत्र विफल होने के बाद डाना निराश लग रही थी।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -362,7 +343,6 @@
       "UnitTalk_THA": "ฮ่าฮ่าฮ่า! แน่นอนอยู่แล้วค่ะ!",
       "UnitTalk_IND": "Ahahaha! Tentu saja!",
       "UnitTalk_VIE": "À há há! Đương nhiên rồi ạ!",
-      "UnitTalk_HIN": "अहाहा! बेशक!",
       "TalkTime": 0.03
     },
     {
@@ -385,7 +365,6 @@
       "UnitTalk_THA": "เพื่อพิสูจน์ว่าการชี้นำของหัวหน้ามีประสิทธิภาพ… เพื่อตอบแทนความคาดหวังของหัวหน้า!",
       "UnitTalk_IND": "Untuk membuktikan bahwa bimbingan Komandan itu efektif… untuk membalas harapan Komandan!",
       "UnitTalk_VIE": "Để chứng minh sự chỉ dẫn của Đội trưởng hiệu quả… để đáp lại kỳ vọng của Đội trưởng!",
-      "UnitTalk_HIN": "यह साबित करने के लिए कि आपकी कोचिंग वाकई काम करती है… और आपकी उम्मीदों पर खरा उतरने के लिए!",
       "TalkTime": 0.03
     },
     {
@@ -409,7 +388,6 @@
       "UnitTalk_THA": "ดานาแห่งหน่วยพิทักษ์คานูปัส! จะขอท้าทายอีกครั้งค่ะ!",
       "UnitTalk_IND": "Dana dari Penjaga Canopus! Aku akan mencoba lagi!",
       "UnitTalk_VIE": "Dana của Đội Canopus! Tôi sẽ thử thách một lần nữa!",
-      "UnitTalk_HIN": "कैनोपस गार्ड की डाना! मैं इसे फिर से कोशिश करूँगी!",
       "TalkTime": 0.03
     },
     {
@@ -431,7 +409,6 @@
       "UnitTalk_THA": "ในการฝึกครั้งต่อไป ดานาแสดงผลงานได้อย่างน่าประทับใจ",
       "UnitTalk_IND": "Dalam pelatihan berikutnya, Dana menunjukkan penampilan yang luar biasa.",
       "UnitTalk_VIE": "Trong buổi huấn luyện tiếp theo, Dana đã thể hiện một màn trình diễn tuyệt vời.",
-      "UnitTalk_HIN": "प्रशिक्षण के अगले दौर में डाना ने प्रभावशाली प्रदर्शन दिखाया।",
       "TalkTime": 0.03
     },
     {
@@ -468,7 +445,6 @@
       "UnitTalk_THA": "ฮ่าฮ่าฮ่า! ก็แน่นอนอยู่แล้ว… โอ๊ย!",
       "UnitTalk_IND": "Ahaha! Tentu saja aku—Aduh!",
       "UnitTalk_VIE": "Aha! Tất nhiên rồi… Ôi!",
-      "UnitTalk_HIN": "अहाहा! बिल्कुल… आउच!",
       "TalkTime": 0.03
     },
     {
@@ -506,7 +482,6 @@
       "UnitTalk_THA": "จู่ๆ ลูกโอ๊กก็ตกลงมา…?",
       "UnitTalk_IND": "Tiba-tiba ada buah ek jatuh…?",
       "UnitTalk_VIE": "Tự nhiên có quả sồi rơi xuống…?",
-      "UnitTalk_HIN": "अचानक एक बलूत का फल गिर गया…?",
       "TalkTime": 0.03
     },
     {
@@ -533,7 +508,6 @@
       "UnitTalk_THA": "อ๊ะ?! ลมก็เริ่มพัดแรงขึ้นด้วย…!",
       "UnitTalk_IND": "Astaga?! Anginnya mulai kencang juga…!",
       "UnitTalk_VIE": "Á?! Gió cũng bắt đầu thổi mạnh hơn rồi…!",
-      "UnitTalk_HIN": "आह?! हवा भी तेज़ चलने लगी है…!",
       "TalkTime": 0.03
     },
     {
@@ -555,7 +529,6 @@
       "UnitTalk_THA": "เรายอมรับว่าเป็นคำแนะนำจากธรรมชาติ และกลับมาพร้อมกับดาน่า",
       "UnitTalk_IND": "Kami menerima nasihat alam dan kembali bersama Dana.",
       "UnitTalk_VIE": "Tôi xem đó như một lời khuyên từ thiên nhiên và cùng Dana trở về.",
-      "UnitTalk_HIN": "हमने इसे प्रकृति की सलाह मानकर स्वीकार किया और दाना के साथ वापस आ गए।",
       "TalkTime": 0.03
     },
     {
@@ -588,12 +561,11 @@
       "UnitTalk_TWN": "哇～！我會好好享用的，團長！謝謝！",
       "UnitTalk_FRA": "Waouh ! Je le boirai avec plaisir, Chef ! Merci !",
       "UnitTalk_DEU": "Wow~! Ich trinke es gerne, Kommandant! Vielen Dank!",
-      "UnitTalk_ESP": "¡Guau! ¡La beberé bien, Capitán! ¡Gracias!",
+      "UnitTalk_ESP": "¡Guau~! ¡Gracias, Director!",
       "UnitTalk_PRT": "Uau! Obrigada pela bebida, Comandante!",
       "UnitTalk_THA": "ว้าว~! จะดื่มเลยนะคะ หัวหน้า! ขอบคุณค่ะ!",
       "UnitTalk_IND": "Wah~! Aku akan meminumnya, Komandan! Terima kasih!",
       "UnitTalk_VIE": "Woa~! Tôi sẽ uống ngon lành ạ, Đội trưởng! Cảm ơn anh!",
-      "UnitTalk_HIN": "वाह~! मैं इसे पी लूँगी, कैप्टन! धन्यवाद!",
       "TalkTime": 0.03
     },
     {
@@ -617,7 +589,6 @@
       "UnitTalk_THA": "ฮ่าฮ่าฮ่า! <color=#F7BE45>โรโรคา</color>!",
       "UnitTalk_IND": "Ahaha! <color=#F7BE45>Loroka</color>!",
       "UnitTalk_VIE": "Ahaha! <color=#F7BE45>Loroka</color>!",
-      "UnitTalk_HIN": "अहाहा! <color=#F7BE45>रोरोका</color>!",
       "TalkTime": 0.03
     },
     {
@@ -640,7 +611,6 @@
       "UnitTalk_THA": "ฉันดื่มยาเพิ่มพลังพร้อมกับดาน่าที่ยิ้มสดใส และเริ่มฝึกซ้อมอีกครั้ง",
       "UnitTalk_IND": "Bersama Dana yang tersenyum cerah, kami meminum Ramuan Vitalitas dan melanjutkan latihan.",
       "UnitTalk_VIE": "Cùng Dana đang cười rạng rỡ, chúng tôi uống Thuốc Hồi Phục và bắt đầu lại buổi huấn luyện.",
-      "UnitTalk_HIN": "दाना के साथ, जो खुशी से मुस्कुरा रही थी, हमने वाइटैलिटी पोशन पिया और फिर से प्रशिक्षण शुरू किया।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },

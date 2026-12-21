@@ -27,7 +27,10 @@
       "UnitPos": "POS6",
       "EmotionEffect": "THINK2",
       "UnitTalk_KOR": "…",
+      "UnitTalk_ENG": "...",
       "UnitTalk_JPN": "…",
+      "UnitTalk_CHN": "…",
+      "UnitTalk_TWN": "…",
       "UnitTalk_FRA": "…",
       "UnitTalk_DEU": "…",
       "UnitTalk_ESP": "…",
@@ -35,7 +38,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -47,7 +49,10 @@
         "SI_MAGICIAN"
       ],
       "UnitTalk_KOR": "…내… <color=#F7BE45>황금 초콜릿</color>이…",
+      "UnitTalk_ENG": "...My... <color=#F7BE45>golden chocolate</color>...",
       "UnitTalk_JPN": "…アタシの…<color=#F7BE45>ゴールデンチョコレート</color>が…",
+      "UnitTalk_CHN": "…我的…<color=#F7BE45>黄金巧克力</color>…",
+      "UnitTalk_TWN": "…我的…<color=#F7BE45>黃金巧克力</color>…",
       "UnitTalk_FRA": "…Mon… <color=#F7BE45>chocolat doré</color>…",
       "UnitTalk_DEU": "…Meine… <color=#F7BE45>Goldene Schokolade</color>…",
       "UnitTalk_ESP": "…mi… <color=#F7BE45>chocolate dorado</color>…",
@@ -55,7 +60,6 @@
       "UnitTalk_THA": "…ช็อกโกแลต<color=#F7BE45>ทองคำ</color>ของฉัน…",
       "UnitTalk_IND": "…Milikku… <color=#F7BE45>Cokelat Emas</color>ku…",
       "UnitTalk_VIE": "…<color=#F7BE45>Sô-cô-la vàng</color> của tôi…",
-      "UnitTalk_HIN": "…मेरी… <color=#F7BE45>सुनहरी चॉकलेट</color>…",
       "TalkTime": 0.03
     },
     {
@@ -66,15 +70,17 @@
         {
           "Uid": 1,
           "JumpAnchorStringId_KOR": "…",
+          "JumpAnchorStringId_ENG": "...",
           "JumpAnchorStringId_JPN": "…",
+          "JumpAnchorStringId_CHN": "…",
+          "JumpAnchorStringId_TWN": "…",
           "JumpAnchorStringId_FRA": "…",
           "JumpAnchorStringId_DEU": "…",
           "JumpAnchorStringId_ESP": "…",
           "JumpAnchorStringId_PRT": "…",
           "JumpAnchorStringId_THA": "…",
           "JumpAnchorStringId_IND": "…",
-          "JumpAnchorStringId_VIE": "…",
-          "JumpAnchorStringId_HIN": "…"
+          "JumpAnchorStringId_VIE": "…"
         }
       ]
     },
@@ -87,15 +93,17 @@
       "UnitMotion": "SPECIAL",
       "UnitPos": "POS8",
       "UnitTalk_KOR": "다, 단장님! 설마 그 커다란 걸 한입에 전부 드시다니…!",
+      "UnitTalk_ENG": "C-Captain! I can't believe you ate that whole huge thing in one bite...!",
       "UnitTalk_JPN": "だ、団長殿！まさかあんな大きなものを、一口で食べられるなんて…！",
+      "UnitTalk_CHN": "团、团长！你居然把那么大一块巧克力一口气全吃了…！",
+      "UnitTalk_TWN": "團、團長！你居然把那麼大一塊巧克力一口氣全吃了…！",
       "UnitTalk_FRA": "C-chef ! Vous ne mangerez pas un truc aussi gros en une seule bouchée… !",
       "UnitTalk_DEU": "C-Captain! Du hast das riesige Ding doch nicht etwa auf einmal gegessen…!",
       "UnitTalk_ESP": "¡C-Capitán! ¡No me diga que se comió ese enorme trozo de un solo bocado…!",
-      "UnitTalk_PRT": "C-Comandante! Não me diga que comeu tudo de uma vez…!",
+      "UnitTalk_PRT": "C-Capitã! Não acredito que comeu tudo aquilo de uma vez…!",
       "UnitTalk_THA": "ดะ, ท่านหัวหน้า! ไม่จริงน่า ท่านกินชิ้นใหญ่ขนาดนั้นหมดในคำเดียวเลยเหรอคะ...!",
       "UnitTalk_IND": "K-Komandan! Tidak mungkin Anda memakan yang sebesar itu dalam satu gigitan…!",
       "UnitTalk_VIE": "Đ-Đội trưởng! Không lẽ ngài ăn hết cả cái to đùng đó chỉ trong một miếng sao…!",
-      "UnitTalk_HIN": "क, कप्तान! क्या आपने सच में वह पूरा बड़ा टुकड़ा एक ही बार में खा लिया…!",
       "TalkTime": 0.03
     },
     {
@@ -108,7 +116,10 @@
       "UnitMotion": "SAD",
       "UnitPos": "POS9",
       "UnitTalk_KOR": "괜찮으신가요? 혹시 눌러왔던 욕망이 폭발할 것 같다든가…!",
+      "UnitTalk_ENG": "Are you all right? You don't feel like your pent-up desires are about to burst out, do you...?!",
       "UnitTalk_JPN": "大丈夫ですか？抑えていた欲望が爆発しそう、だとか…！",
+      "UnitTalk_CHN": "你没事吧？会不会有种压抑的欲望快要爆发的感觉…！",
+      "UnitTalk_TWN": "你沒事吧？會不會有種壓抑的欲望快要爆發的感覺…！",
       "UnitTalk_FRA": "Ça va ? Vous n'allez pas exploser de désir refoulé… !",
       "UnitTalk_DEU": "Geht es dir gut? Oder drohen deine unterdrückten Begierden zu explodieren…!",
       "UnitTalk_ESP": "¿Está bien? ¿Quizás sus deseos reprimidos están a punto de explotar…?",
@@ -116,7 +127,6 @@
       "UnitTalk_THA": "ไม่เป็นไรนะคะ? หรือว่าความปรารถนาที่เก็บกดไว้กำลังจะระเบิดออกมา…!",
       "UnitTalk_IND": "Apa Anda baik-baik saja? Jangan-jangan keinginan yang selama ini tertahan akan meledak…!",
       "UnitTalk_VIE": "Ngài có ổn không? Có khi nào dục vọng bị kìm nén bấy lâu bỗng bùng nổ…!",
-      "UnitTalk_HIN": "क्या आप ठीक हैं? कहीं ऐसा तो नहीं कि आपकी दबी हुई इच्छाएँ फूटने वाली हों…!",
       "TalkTime": 0.03
     },
     {
@@ -127,28 +137,32 @@
         {
           "Uid": 1,
           "JumpAnchorStringId_KOR": "이… 이건…!",
+          "JumpAnchorStringId_ENG": "Th-This... is...!",
           "JumpAnchorStringId_JPN": "こ、これは…！",
+          "JumpAnchorStringId_CHN": "这…这个…！",
+          "JumpAnchorStringId_TWN": "這…這個…！",
           "JumpAnchorStringId_FRA": "C-c'est… !",
           "JumpAnchorStringId_DEU": "D-Das ist…!",
           "JumpAnchorStringId_ESP": "¡E-Esto…!",
           "JumpAnchorStringId_PRT": "I-Isso…!",
           "JumpAnchorStringId_THA": "นี่… นี่มัน…!",
           "JumpAnchorStringId_IND": "I-Ini…!",
-          "JumpAnchorStringId_VIE": "Cái… cái này…!",
-          "JumpAnchorStringId_HIN": "य, यह… यह तो…!"
+          "JumpAnchorStringId_VIE": "Cái… cái này…!"
         },
         {
           "Uid": 2,
           "JumpAnchorStringId_KOR": "크오오오…!!",
+          "JumpAnchorStringId_ENG": "Oooooh...!!",
           "JumpAnchorStringId_JPN": "ウォォォォ…！！",
+          "JumpAnchorStringId_CHN": "吼喔喔喔…！！",
+          "JumpAnchorStringId_TWN": "吼喔喔喔…！！",
           "JumpAnchorStringId_FRA": "Ooooh… !!",
           "JumpAnchorStringId_DEU": "Wooooooh…!!",
           "JumpAnchorStringId_ESP": "¡¡Wooooow…!!",
           "JumpAnchorStringId_PRT": "Uoooooh…!!",
           "JumpAnchorStringId_THA": "อ๊าาาาา…!!",
           "JumpAnchorStringId_IND": "Uoooooh…!!",
-          "JumpAnchorStringId_VIE": "Oooooo…!!",
-          "JumpAnchorStringId_HIN": "कूह्ह्ह्ह्ह…!!"
+          "JumpAnchorStringId_VIE": "Oooooo…!!"
         }
       ]
     },
@@ -181,7 +195,10 @@
         "SI_PRAY"
       ],
       "UnitTalk_KOR": "단장님…?!",
+      "UnitTalk_ENG": "Captain...?!",
       "UnitTalk_JPN": "団長殿…！？ /  団長…！？",
+      "UnitTalk_CHN": "团长…？！",
+      "UnitTalk_TWN": "團長…？！",
       "UnitTalk_FRA": "Commandant…?!",
       "UnitTalk_DEU": "Anführer…?!",
       "UnitTalk_ESP": "¡¿Capitán?!",
@@ -189,7 +206,6 @@
       "UnitTalk_THA": "ท่านหัวหน้า…?!",
       "UnitTalk_IND": "Komandan…?!",
       "UnitTalk_VIE": "Đội trưởng…?!",
-      "UnitTalk_HIN": "क, कप्तान…?!",
       "TalkTime": 0.03,
       "AutoHighlight": "LIGHT"
     },
@@ -201,15 +217,17 @@
         {
           "Uid": 1,
           "JumpAnchorStringId_KOR": "엄청 맛있어!!",
+          "JumpAnchorStringId_ENG": "It's so good!!",
           "JumpAnchorStringId_JPN": "美味すぎる！！",
+          "JumpAnchorStringId_CHN": "超级好吃的！！",
+          "JumpAnchorStringId_TWN": "超級好吃的！！",
           "JumpAnchorStringId_FRA": "C'est délicieux !!",
           "JumpAnchorStringId_DEU": "Es schmeckt unglaublich gut!!",
           "JumpAnchorStringId_ESP": "¡¡Está delicioso!!",
           "JumpAnchorStringId_PRT": "É delicioso demais!!",
           "JumpAnchorStringId_THA": "อร่อยสุดๆ เลย!!",
           "JumpAnchorStringId_IND": "Enak sekali!!",
-          "JumpAnchorStringId_VIE": "Ngon tuyệt cú mèo!!",
-          "JumpAnchorStringId_HIN": "बहुत स्वादिष्ट है!!"
+          "JumpAnchorStringId_VIE": "Ngon tuyệt cú mèo!!"
         }
       ]
     },
@@ -243,7 +261,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_KNIGHT",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "까, 깜짝이야…! 놀랬잖아요!",
+      "UnitTalk_ENG": "Y-You scared me...! Don't do that!",
       "UnitTalk_JPN": "ビ、ビックリした…！驚かせないでくださいよぉ！",
+      "UnitTalk_CHN": "吓、吓我一跳…！你吓到我们了啦！",
+      "UnitTalk_TWN": "嚇、嚇我一跳…！你嚇到我們了啦！",
       "UnitTalk_FRA": "Aïe, vous m'avez fait peur… ! Vous m'avez surprise !",
       "UnitTalk_DEU": "W-Was für ein Schock…! Du hast mich erschreckt!",
       "UnitTalk_ESP": "¡Q-Qué susto…! ¡Me asustó!",
@@ -251,7 +272,6 @@
       "UnitTalk_THA": "กะ, กะ... ตกใจหมดเลยค่ะ! ทำให้ตกใจหมดเลยนะคะ!",
       "UnitTalk_IND": "K-Kaget…! Anda membuatku terkejut!",
       "UnitTalk_VIE": "Á, giật cả mình…! Ngài làm tôi hết hồn đó!",
-      "UnitTalk_HIN": "क, मैं चौंक गई…! आपने मुझे डरा दिया!",
       "TalkTime": 0.03
     },
     {
@@ -260,7 +280,10 @@
       "WaitTime": 0.0,
       "StartFxSoundName": "SFX_CUTSCENE_COMMON_CREEPY_SOUND.wav",
       "UnitTalk_KOR": "혀에 닿는 순간 선물 상자의 리본처럼 사르륵 풀리는 감촉.",
+      "UnitTalk_ENG": "The moment it touched my tongue, it melted away like the ribbon on a gift box coming undone.",
       "UnitTalk_JPN": "舌に触れた瞬間、プレゼントボックスのリボンが\n解けるかのようにサラリと広がる食感。",
+      "UnitTalk_CHN": "碰触到舌头的瞬间，就像解开礼物盒的缎带一样轻柔化开的口感。",
+      "UnitTalk_TWN": "碰觸到舌頭的瞬間，就像解開禮物盒的緞帶一樣輕柔化開的口感。",
       "UnitTalk_FRA": "Au contact de la langue, une sensation fondante comme le ruban d'une boîte cadeau.",
       "UnitTalk_DEU": "Der Moment, in dem es die Zunge berührte, schmolz es dahin wie ein Geschenkband.",
       "UnitTalk_ESP": "La sensación de desatar el lazo de un regalo al tocar la lengua.",
@@ -268,7 +291,6 @@
       "UnitTalk_THA": "รสสัมผัสที่ละลายละมุนลิ้นเหมือนริบบิ้นของกล่องของขวัญที่คลายออกทันทีที่แตะลิ้น",
       "UnitTalk_IND": "Saat menyentuh lidah, teksturnya meleleh seperti pita kotak hadiah.",
       "UnitTalk_VIE": "Cảm giác tan chảy như dải ruy băng trên hộp quà ngay khi chạm vào lưỡi.",
-      "UnitTalk_HIN": "जैसे ही यह जीभ पर लगा, उपहार <glossary:बक्सा>बक्से</glossary> के रिबन की तरह धीरे से खुलने का एहसास हुआ।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -284,15 +306,17 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "미뢰 구석구석까지 스며드는 강렬하지만 부담 없는 단맛까지…!",
+      "UnitTalk_ENG": "And then that sweetness, intense yet never overwhelming, seeped into every last taste bud...!",
       "UnitTalk_JPN": "口の中を、隅々まで満たしていく力強い甘さ…！",
+      "UnitTalk_CHN": "强烈却又毫无负担的甜味，渗透到味蕾的每一个角落…！",
+      "UnitTalk_TWN": "強烈卻又毫無負擔的甜味，滲透到味蕾的每一個角落…！",
       "UnitTalk_FRA": "Jusqu'à une douceur intense mais légère qui imprègne chaque recoin des papilles… !",
       "UnitTalk_DEU": "Der intensive, aber nicht überwältigende süße Geschmack durchdrang jeden Winkel der Geschmacksknospen…!",
       "UnitTalk_ESP": "Y un dulzor intenso pero ligero que impregna cada rincón de las papilas gustativas…",
-      "UnitTalk_PRT": "Até o doce intenso, mas não pesado, que se espalhava por cada canto da língua…",
+      "UnitTalk_PRT": "Doce intensa e suave em cada canto da língua…",
       "UnitTalk_THA": "ความหวานเข้มข้นแต่ไม่หนักจนซึมซาบไปทุกซอกทุกมุมของต่อมรับรส...!",
       "UnitTalk_IND": "Hingga rasa manis yang kuat namun tidak memberatkan meresap ke setiap sudut indra perasa…!",
       "UnitTalk_VIE": "Và vị ngọt đậm đà nhưng không hề gắt, thấm đẫm từng ngóc ngách vị giác…!",
-      "UnitTalk_HIN": "एक तीव्र लेकिन हल्का मीठा स्वाद जो स्वाद कलिकाओं के हर कोने में समा गया…!",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -304,28 +328,32 @@
         {
           "Uid": 1,
           "JumpAnchorStringId_KOR": "이런 초콜릿을 맛본 이상…",
+          "JumpAnchorStringId_ENG": "Having tasted chocolate like this...",
           "JumpAnchorStringId_JPN": "このチョコレートを味わった今…",
+          "JumpAnchorStringId_CHN": "能品尝到这种巧克力…",
+          "JumpAnchorStringId_TWN": "能品嚐到這種巧克力…",
           "JumpAnchorStringId_FRA": "Après avoir goûté ce chocolat…",
           "JumpAnchorStringId_DEU": "Nachdem ich diese Schokolade probiert habe…",
           "JumpAnchorStringId_ESP": "Después de probar este chocolate…",
           "JumpAnchorStringId_PRT": "Depois de provar este chocolate…",
           "JumpAnchorStringId_THA": "หลังจากได้ลิ้มรสช็อกโกแลตนี้…",
           "JumpAnchorStringId_IND": "Setelah mencicipi cokelat ini…",
-          "JumpAnchorStringId_VIE": "Sau khi nếm thử sô cô la này…",
-          "JumpAnchorStringId_HIN": "इस तरह का चॉकलेट चखने के बाद…"
+          "JumpAnchorStringId_VIE": "Sau khi nếm thử sô cô la này…"
         },
         {
           "Uid": 2,
           "JumpAnchorStringId_KOR": "여한은 없다…",
+          "JumpAnchorStringId_ENG": "I have no regrets...",
           "JumpAnchorStringId_JPN": "生涯に一片の悔いなし…",
+          "JumpAnchorStringId_CHN": "我死而无憾了…",
+          "JumpAnchorStringId_TWN": "我死而無憾了…",
           "JumpAnchorStringId_FRA": "Je n'ai aucun regret…",
           "JumpAnchorStringId_DEU": "Ich habe keine Reue…",
           "JumpAnchorStringId_ESP": "No me queda nada por desear…",
           "JumpAnchorStringId_PRT": "Não há arrependimentos…",
           "JumpAnchorStringId_THA": "ไม่มีอะไรที่ต้องเสียใจเลย…",
           "JumpAnchorStringId_IND": "Tidak ada penyesalan…",
-          "JumpAnchorStringId_VIE": "Không còn gì hối tiếc…",
-          "JumpAnchorStringId_HIN": "कोई अफ़सोस नहीं…"
+          "JumpAnchorStringId_VIE": "Không còn gì hối tiếc…"
         }
       ]
     },
@@ -336,7 +364,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "정말 아무렇지 않으신가요?",
+      "UnitTalk_ENG": "Are you really feeling fine?",
       "UnitTalk_JPN": "本当に何ともないのですか？",
+      "UnitTalk_CHN": "你真的没事吗？",
+      "UnitTalk_TWN": "你真的沒事嗎？",
       "UnitTalk_FRA": "Vous n'avez vraiment rien ressenti ?",
       "UnitTalk_DEU": "Geht es dir wirklich gut?",
       "UnitTalk_ESP": "¿De verdad no siente nada?",
@@ -344,7 +375,6 @@
       "UnitTalk_THA": "ท่านไม่เป็นอะไรจริงๆ เหรอคะ?",
       "UnitTalk_IND": "Apa Anda benar-benar baik-baik saja?",
       "UnitTalk_VIE": "Ngài thật sự không sao chứ?",
-      "UnitTalk_HIN": "क्या सच में कुछ भी नहीं है?",
       "TalkTime": 0.03
     },
     {
@@ -360,15 +390,17 @@
       "WaitTime": 0.0,
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitTalk_KOR": "단장님이 원하는 것을 간절하게 바라보신다든가…",
+      "UnitTalk_ENG": "You're not desperately longing for something you want, are you...?",
       "UnitTalk_JPN": "何か、切実に願ってしまうだとか…",
-      "UnitTalk_FRA": "Ou peut-être que vous désirez ardemment quelque chose…",
-      "UnitTalk_DEU": "Oder wünschst du dir das wirklich, Captain…",
-      "UnitTalk_ESP": "O quizás desea algo con mucha intensidad, Capitán…",
+      "UnitTalk_CHN": "比如说想要迫切地凝视着你想要的东西之类的…",
+      "UnitTalk_TWN": "比如說想要迫切地凝視著你想要的東西之類的…",
+      "UnitTalk_FRA": "Ou en regardant avec ferveur ce que vous désirez, Capitaine…",
+      "UnitTalk_DEU": "Als ob der Kommandant sich etwas sehnlichst wünscht…",
+      "UnitTalk_ESP": "Como si el Comandante deseara algo…",
       "UnitTalk_PRT": "Ou talvez você esteja desejando ardentemente o que o Comandante quer…",
       "UnitTalk_THA": "หรือว่าท่านหัวหน้ากำลังปรารถนาสิ่งที่ต้องการอย่างแรงกล้า…",
-      "UnitTalk_IND": "Atau Komandan sangat menginginkan sesuatu…",
-      "UnitTalk_VIE": "Ngài đang tha thiết mong đợi điều ngài muốn…",
-      "UnitTalk_HIN": "जैसे कप्तान किसी चीज़ की बेसब्री से इच्छा कर रहे हों…",
+      "UnitTalk_IND": "Sang Kapten menatap penuh harap pada apa yang diinginkannya…",
+      "UnitTalk_VIE": "Chẳng hạn như Đội trưởng nhìn thật tha thiết vào thứ mình muốn…",
       "TalkTime": 0.03
     },
     {
@@ -395,7 +427,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "초콜릿을 베어 문 순간, 머릿속에 스치듯 지나간 소원은 하나 있었지만…",
+      "UnitTalk_ENG": "The instant I bit into the chocolate, a single wish had flashed through my mind, but...",
       "UnitTalk_JPN": "チョコレートを噛みしめた瞬間、脳裏をかすめるように\n過ぎ去った願いが一つあったが…",
+      "UnitTalk_CHN": "咬下巧克力的瞬间，虽然确实有个愿望曾在脑中一闪而过…",
+      "UnitTalk_TWN": "咬下巧克力的瞬間，雖然確實有個願望曾在腦中一閃而過…",
       "UnitTalk_FRA": "Au moment où j'ai croqué le chocolat, un souhait m'a traversé l'esprit…",
       "UnitTalk_DEU": "Als ich in die Schokolade biss, huschte ein Wunsch durch meinen Kopf…",
       "UnitTalk_ESP": "En el momento en que mordí el chocolate, un deseo fugaz pasó por mi mente…",
@@ -403,7 +438,6 @@
       "UnitTalk_THA": "ในวินาทีที่กัดช็อกโกแลต ความปรารถนาหนึ่งได้แวบเข้ามาในหัว...",
       "UnitTalk_IND": "Saat menggigit cokelat, ada satu keinginan yang terlintas di benakku…",
       "UnitTalk_VIE": "Khoảnh khắc cắn miếng sô cô la, một điều ước thoáng qua trong đầu tôi, nhưng…",
-      "UnitTalk_HIN": "जिस पल मैंने चॉकलेट काटी, मेरे दिमाग में एक इच्छा कौंध गई, लेकिन…",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -412,7 +446,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "흐릿하게 뭉개진 느낌의 그 소원은, 구체적으로 어떤 내용이었는지 잘 기억나지 않았다.",
+      "UnitTalk_ENG": "It was hazy and blurred, and I couldn't quite remember what exactly it had been.",
       "UnitTalk_JPN": "霧のようにぼやけたその願いを、具体的にはうまく思い出せなかった。",
+      "UnitTalk_CHN": "但那个愿望模糊不清，具体内容是什么我已经记不太清楚了。",
+      "UnitTalk_TWN": "但那個願望模糊不清，具體內容是什麼我已經記不太清楚了。",
       "UnitTalk_FRA": "Mais ce souhait, flou et indistinct, je ne me souvenais plus de son contenu exact.",
       "UnitTalk_DEU": "Dieser Wunsch, der verschwommen und undeutlich war, konnte ich mich nicht genau erinnern, was er enthielt.",
       "UnitTalk_ESP": "Pero ese deseo, que se sentía borroso y confuso, no recordaba qué contenido específico tenía.",
@@ -420,7 +457,6 @@
       "UnitTalk_THA": "ความปรารถนาที่เลือนลางและคลุมเครือนั้น ฉันจำไม่ได้ว่ามีเนื้อหาเป็นอย่างไร",
       "UnitTalk_IND": "Namun, keinginan yang terasa kabur itu, aku tidak ingat persis apa isinya.",
       "UnitTalk_VIE": "Điều ước mơ hồ đó, tôi không thể nhớ rõ nội dung cụ thể là gì.",
-      "UnitTalk_HIN": "वह इच्छा, जो धुंधली और अस्पष्ट महसूस हुई, मुझे ठीक से याद नहीं थी कि वह क्या थी।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -429,7 +465,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "다만… 터무니없을 정도로 큰 바람이었던 것만은 분명하다.",
+      "UnitTalk_ENG": "All I knew was... it had been an absurdly enormous wish.",
       "UnitTalk_JPN": "ただ…途方もなく大きな願いだったことだけは確かだ。",
+      "UnitTalk_CHN": "不过…那肯定是一个大得离谱的愿望。",
+      "UnitTalk_TWN": "不過…那肯定是一個大得離譜的願望。",
       "UnitTalk_FRA": "Mais… c'était clairement un souhait démesuré.",
       "UnitTalk_DEU": "Aber… es war eindeutig ein unglaublich großer Wunsch.",
       "UnitTalk_ESP": "Pero… es evidente que era un deseo absurdamente grande.",
@@ -437,7 +476,6 @@
       "UnitTalk_THA": "แต่... มันเป็นความปรารถนาอันยิ่งใหญ่ที่ไม่มีทางเป็นไปได้เลยค่ะ",
       "UnitTalk_IND": "Tapi… itu jelas merupakan harapan yang mustahil.",
       "UnitTalk_VIE": "Nhưng… rõ ràng đó là một ước muốn lớn lao không tưởng.",
-      "UnitTalk_HIN": "लेकिन… यह निश्चित रूप से एक बहुत बड़ी इच्छा थी।",
       "TalkTime": 0.03
     },
     {
@@ -460,28 +498,32 @@
         {
           "Uid": 1,
           "JumpAnchorStringId_KOR": "그냥 전설일 뿐이었던 거 아닐까?",
+          "JumpAnchorStringId_ENG": "Maybe it was just a legend after all?",
           "JumpAnchorStringId_JPN": "ただの伝説だったんじゃないか？",
+          "JumpAnchorStringId_CHN": "或许真的只是个传说吧？",
+          "JumpAnchorStringId_TWN": "或許真的只是個傳說吧？",
           "JumpAnchorStringId_FRA": "N'était-ce qu'une simple légende ?",
           "JumpAnchorStringId_DEU": "War es nicht nur eine Legende?",
           "JumpAnchorStringId_ESP": "¿No era solo una leyenda?",
           "JumpAnchorStringId_PRT": "Não era apenas uma lenda?",
           "JumpAnchorStringId_THA": "หรือว่ามันเป็นแค่ตำนานกันแน่คะ?",
           "JumpAnchorStringId_IND": "Apa itu hanya sebuah legenda?",
-          "JumpAnchorStringId_VIE": "Chẳng lẽ đó chỉ là một truyền thuyết thôi sao?",
-          "JumpAnchorStringId_HIN": "क्या यह सिर्फ एक किंवदंती नहीं थी?"
+          "JumpAnchorStringId_VIE": "Chẳng lẽ đó chỉ là một truyền thuyết thôi sao?"
         },
         {
           "Uid": 2,
           "JumpAnchorStringId_KOR": "초콜릿으로 이루어지는 소원은 왠지 소박할 것 같고.",
+          "JumpAnchorStringId_ENG": "Besides, any wish a chocolate grants would probably be pretty modest.",
           "JumpAnchorStringId_JPN": "チョコレートで叶う願いなんて、案外ささやかなものかもしれないし。",
+          "JumpAnchorStringId_CHN": "靠巧克力实现的愿望，感觉会很朴素。",
+          "JumpAnchorStringId_TWN": "靠巧克力實現的願望，感覺會很樸素。",
           "JumpAnchorStringId_FRA": "Un souhait réalisé par du chocolat, ça me semble un peu… suspect.",
           "JumpAnchorStringId_DEU": "Ein Wunsch, der durch Schokolade erfüllt wird, scheint etwas zu einfach.",
           "JumpAnchorStringId_ESP": "Un deseo que se cumple con chocolate parece muy trivial.",
           "JumpAnchorStringId_PRT": "Um desejo realizado por chocolate parece um pouco… modesto.",
           "JumpAnchorStringId_THA": "คำอธิษฐานที่สำเร็จด้วยช็อกโกแลต อาจจะเป็นเรื่องที่น่ารักก็ได้นะ",
           "JumpAnchorStringId_IND": "Keinginan yang terwujud dengan cokelat, sepertinya terlalu sederhana.",
-          "JumpAnchorStringId_VIE": "Một điều ước được thực hiện bằng sô cô la thì có vẻ không đáng tin lắm.",
-          "JumpAnchorStringId_HIN": "चॉकलेट से पूरी होने वाली इच्छा इतनी मामूली क्यों लगती है?"
+          "JumpAnchorStringId_VIE": "Một điều ước được thực hiện bằng sô cô la thì có vẻ không đáng tin lắm."
         }
       ]
     },
@@ -492,7 +534,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_KNIGHT",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "단장님이 괜찮으시다면 다행이지만요!",
+      "UnitTalk_ENG": "Well, as long as you're okay, Captain!",
       "UnitTalk_JPN": "団長殿が無事なら、何よりですが！",
+      "UnitTalk_CHN": "如果团长没事那就太好了！",
+      "UnitTalk_TWN": "如果團長沒事那就太好了！",
       "UnitTalk_FRA": "Si le Capitaine va bien, c'est le plus important !",
       "UnitTalk_DEU": "Wenn es dem Kommandanten gut geht, bin ich froh!",
       "UnitTalk_ESP": "¡Si el Capitán está bien, eso es lo más importante!",
@@ -500,7 +545,6 @@
       "UnitTalk_THA": "ถ้าหัวหน้าไม่เป็นอะไรก็ดีแล้วค่ะ!",
       "UnitTalk_IND": "Jika Komandan baik-baik saja, itu yang terpenting!",
       "UnitTalk_VIE": "Nếu Đội trưởng không sao thì tốt quá rồi ạ!",
-      "UnitTalk_HIN": "अगर कप्तान ठीक हैं, तो यह सबसे महत्वपूर्ण बात है!",
       "TalkTime": 0.03
     },
     {
@@ -517,7 +561,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "그래도 그런 전설의 디저트를 함부로 먹다니, 너무 무모한 행동입니다!",
-      "UnitTalk_JPN": "それでも、伝説のチョコレートを不用意に口にするなんて\\nあまりにも無謀ですっ！",
+      "UnitTalk_ENG": "Even so, eating a legendary dessert like that without a second thought was far too reckless!",
+      "UnitTalk_JPN": "それでも、伝説のチョコレートを不用意に口にするなんて\nあまりにも無謀ですっ！",
+      "UnitTalk_CHN": "但随便吃下那种传说中的甜点，这行为也太鲁莽了！",
+      "UnitTalk_TWN": "但隨便吃下那種傳說中的甜點，這行為也太魯莽了！",
       "UnitTalk_FRA": "Mais manger sans permission un dessert légendaire, c'est très imprudent !",
       "UnitTalk_DEU": "Trotzdem ist es ein sehr rücksichtsloses Verhalten, ein legendäres Dessert einfach so zu essen!",
       "UnitTalk_ESP": "¡Aun así, comer un postre legendario sin cuidado es muy imprudente!",
@@ -525,7 +572,6 @@
       "UnitTalk_THA": "ถึงอย่างนั้น การกินของหวานในตำนานแบบนั้นโดยไม่ตั้งใจ มันช่างเป็นพฤติกรรมที่ไร้ความคิดเกินไปค่ะ!",
       "UnitTalk_IND": "Meski begitu, memakan hidangan penutup legendaris itu sembarangan, itu tindakan yang sangat ceroboh!",
       "UnitTalk_VIE": "Dù vậy, tùy tiện ăn món tráng miệng trong truyền thuyết đó là hành động quá vô ý ạ!",
-      "UnitTalk_HIN": "फिर भी, उस पौराणिक मिठाई को लापरवाही से खाना बहुत लापरवाह है!",
       "TalkTime": 0.03
     },
     {
@@ -548,7 +594,10 @@
       "UnitMotion": "SURPRISE",
       "UnitPos": "POS7",
       "UnitTalk_KOR": "아, 아무 효과도 없다고…?",
+      "UnitTalk_ENG": "N-No effect at all...?",
       "UnitTalk_JPN": "な、何の効果もないって…？",
+      "UnitTalk_CHN": "一、一点效果都没有…？",
+      "UnitTalk_TWN": "一、一點效果都沒有…？",
       "UnitTalk_FRA": "A-aucun effet… ?",
       "UnitTalk_DEU": "K-keine Wirkung…?",
       "UnitTalk_ESP": "¿Q-que no tiene ningún efecto…?",
@@ -556,7 +605,6 @@
       "UnitTalk_THA": "อ๊ะ ไม่มีผลอะไรเลย…?",
       "UnitTalk_IND": "Ti, tidak ada efeknya…?",
       "UnitTalk_VIE": "Không, không có tác dụng gì sao…?",
-      "UnitTalk_HIN": "आह, कोई असर नहीं…?",
       "TalkTime": 0.03
     },
     {
@@ -570,7 +618,10 @@
       "UnitMotion": "ANGRY",
       "EmotionEffect": "STRESS",
       "UnitTalk_KOR": "그럴 리가… 그럴 리가 없어…!",
+      "UnitTalk_ENG": "That can't be... That's impossible...!",
       "UnitTalk_JPN": "そんなはず…そんなはずない…！",
+      "UnitTalk_CHN": "不可能…这不可能…！",
+      "UnitTalk_TWN": "不可能…這不可能…！",
       "UnitTalk_FRA": "C'est impossible… C'est impossible… !",
       "UnitTalk_DEU": "Das kann nicht sein… Das kann nicht sein…!",
       "UnitTalk_ESP": "¡No puede ser… no puede ser…!",
@@ -578,7 +629,6 @@
       "UnitTalk_THA": "ไม่จริง... ไม่จริงหรอก...!",
       "UnitTalk_IND": "Tidak mungkin… Tidak mungkin…!",
       "UnitTalk_VIE": "Không thể nào… Không thể nào…!",
-      "UnitTalk_HIN": "ऐसा नहीं हो सकता… ऐसा नहीं हो सकता…!",
       "TalkTime": 0.03
     },
     {
@@ -588,7 +638,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitMotion": "USN_UI_REST_START",
       "UnitTalk_KOR": "어쩌면 단장님이 스스로 <color=#F7BE45>욕망을 다스리신</color> 걸지도 모릅니다.",
+      "UnitTalk_ENG": "Perhaps the Captain simply <color=#F7BE45>kept his desires in check</color>.",
       "UnitTalk_JPN": "あるいは、団長自身が<color=#F7BE45>欲望を制された</color>のかもしれません。",
+      "UnitTalk_CHN": "或许是团长自己<color=#F7BE45>驾驭了欲望</color>也说不定。",
+      "UnitTalk_TWN": "或許是團長自己<color=#F7BE45>駕馭了欲望</color>也說不定。",
       "UnitTalk_FRA": "Peut-être que le Capitaine a <color=#F7BE45>maîtrisé ses désirs</color> de lui-même.",
       "UnitTalk_DEU": "Vielleicht hat der Kommandant seine <color=#F7BE45>Begierden selbst gezügelt</color>.",
       "UnitTalk_ESP": "Quizás el Capitán <color=#F7BE45>controló sus deseos</color> por sí mismo.",
@@ -596,7 +649,6 @@
       "UnitTalk_THA": "บางทีหัวหน้าอาจจะ<color=#F7BE45>ควบคุมความปรารถนา</color>ของตัวเองได้แล้วก็ได้ค่ะ",
       "UnitTalk_IND": "Mungkin Komandan sendiri yang <color=#F7BE45>mengendalikan keinginannya</color>.",
       "UnitTalk_VIE": "Có lẽ Đội trưởng đã tự mình <color=#F7BE45>kiềm chế dục vọng</color> của mình rồi.",
-      "UnitTalk_HIN": "शायद कप्तान ने खुद अपनी <color=#F7BE45>इच्छाओं को नियंत्रित</color> किया होगा।",
       "TalkTime": 0.03
     },
     {
@@ -606,15 +658,17 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_KNIGHT",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "맞아요! 단장님은 당신의 <color=#F7BE45>딱-!</color> 에도 아무렇지 않으셨으니까요!",
+      "UnitTalk_ENG": "That's right! The Captain wasn't affected by your <color=#F7BE45>*Snap*</color> either!",
       "UnitTalk_JPN": "そうですね！団長殿は<color=#F7BE45>指パッチン</color>にも全く動じなかったのですから！",
-      "UnitTalk_FRA": "C'est vrai ! Le Capitaine n'a pas semblé se soucier de votre <color=#F7BE45>claquement de doigts</color> !",
-      "UnitTalk_DEU": "Genau! Der Kommandant hat auf Ihr <color=#F7BE45>knipsen</color> nicht reagiert!",
+      "UnitTalk_CHN": "没错！因为团长对你的<color=#F7BE45>啪——！</color>也无动于衷嘛！",
+      "UnitTalk_TWN": "沒錯！因為團長對你的<color=#F7BE45>啪——！</color>也無動於衷嘛！",
+      "UnitTalk_FRA": "C'est ça ! Le Capitaine n'a même pas bronché face à votre <color=#F7BE45>claquement de doigts</color> !",
+      "UnitTalk_DEU": "Ja! Der Kapitän hat sich nicht einmal an dein <color=#F7BE45>Klick!</color> gestört!",
       "UnitTalk_ESP": "¡Así es! ¡El Capitán no se inmutó ante su <color=#F7BE45>chasquido</color>!",
-      "UnitTalk_PRT": "Isso mesmo! O Comandante não se incomodou nem com o seu <color=#F7BE45>estalo</color>!",
-      "UnitTalk_THA": "ใช่แล้วค่ะ! หัวหน้าไม่เป็นอะไรเลยแม้แต่ตอนที่ท่าน<color=#F7BE45>สั่นนิ้ว</color>!",
-      "UnitTalk_IND": "Benar! Komandan tidak terpengaruh oleh <color=#F7BE45>aksi Anda</color>!",
-      "UnitTalk_VIE": "Đúng vậy! Đội trưởng không hề hấn gì với tiếng <color=#F7BE45>tách-!</color> của cô mà!",
-      "UnitTalk_HIN": "सही कहा! कप्तान को आपकी <color=#F7BE45>चुटकी-!</color> से भी कोई फर्क नहीं पड़ा!",
+      "UnitTalk_PRT": "É verdade! Afinal, o Capitão nem se abalou com o seu <color=#F7BE45>estalo-!</color>!",
+      "UnitTalk_THA": "ใช่แล้ว! ท่านผู้บัญชาการไม่สะทกสะท้านต่อ <color=#F7BE45>ความผิดพลาด</color> ของคุณเลย!",
+      "UnitTalk_IND": "Benar! Kapten tidak keberatan dengan <color=#F7BE45>ketegasanmu</color>!",
+      "UnitTalk_VIE": "Đúng vậy! Ngay cả <color=#F7BE45>lúc khó khăn nhất</color> ngài cũng không hề nao núng!",
       "TalkTime": 0.03
     },
     {
@@ -627,7 +681,10 @@
       ],
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "<color=#F7BE45>욕망을 다스린다</color>… 고…?",
+      "UnitTalk_ENG": "<color=#F7BE45>Kept his desires in check</color>... you say...?",
       "UnitTalk_JPN": "<color=#F7BE45>欲望を制する</color>って…？",
+      "UnitTalk_CHN": "<color=#F7BE45>驾驭欲望</color>…？",
+      "UnitTalk_TWN": "<color=#F7BE45>駕馭欲望</color>…？",
       "UnitTalk_FRA": "<color=#F7BE45>Maîtriser ses désirs</color>… ?",
       "UnitTalk_DEU": "<color=#F7BE45>Begierden zügeln</color>…?",
       "UnitTalk_ESP": "¿<color=#F7BE45>Controlar los deseos</color>…?",
@@ -635,7 +692,6 @@
       "UnitTalk_THA": "<color=#F7BE45>ควบคุมความปรารถนา</color>… เหรอ…?",
       "UnitTalk_IND": "<color=#F7BE45>Mengendalikan keinginan</color>… begitu…?",
       "UnitTalk_VIE": "<color=#F7BE45>Kiềm chế dục vọng</color>… sao…?",
-      "UnitTalk_HIN": "<color=#F7BE45>इच्छाओं को नियंत्रित</color> करना…?",
       "TalkTime": 0.03
     },
     {
@@ -663,7 +719,10 @@
       ],
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "내가 그 <color=#F7BE45>황금 초콜릿</color>을 갖기 위해 얼마나 고생했는데…",
+      "UnitTalk_ENG": "Do you know how much I went through to get that <color=#F7BE45>golden chocolate</color>...",
       "UnitTalk_JPN": "アタシが<color=#F7BE45>ゴールデンチョコレート</color>を手に入れるために\nどれだけ苦労したと思ってんの…",
+      "UnitTalk_CHN": "我为了得到那块<color=#F7BE45>黄金巧克力</color>吃了多少苦头…",
+      "UnitTalk_TWN": "我為了得到那塊<color=#F7BE45>黃金巧克力</color>吃了多少苦頭…",
       "UnitTalk_FRA": "Combien j'ai souffert pour obtenir ce <color=#F7BE45>chocolat doré</color>…",
       "UnitTalk_DEU": "Ich habe so viel gelitten, um diese <color=#F7BE45>Goldene Schokolade</color> zu bekommen…",
       "UnitTalk_ESP": "Cuánto me esforcé para conseguir ese <color=#F7BE45>chocolate dorado</color>…",
@@ -671,7 +730,6 @@
       "UnitTalk_THA": "ฉันต้องลำบากแค่ไหนกว่าจะได้<color=#F7BE45>ช็อกโกแลตทองคำ</color>นั่นมา...",
       "UnitTalk_IND": "Betapa sulitnya aku berusaha mendapatkan <color=#F7BE45>Cokelat Emas</color> itu…",
       "UnitTalk_VIE": "Để có được <color=#F7BE45>sô cô la vàng</color> đó, ta đã phải khổ sở biết bao…",
-      "UnitTalk_HIN": "मैंने उस <color=#F7BE45>सुनहरी चॉकलेट</color> को पाने के लिए कितनी मेहनत की थी…",
       "TalkTime": 0.03
     },
     {
@@ -683,7 +741,10 @@
         "SI_MAGICIAN"
       ],
       "UnitTalk_KOR": "완성시키려고 얼마나… 노력했는데…!",
+      "UnitTalk_ENG": "How hard I... worked to complete it...!",
       "UnitTalk_JPN": "完成させるために、あんなに…努力したのに…！",
+      "UnitTalk_CHN": "为了完成它，又付出了多少努力…！",
+      "UnitTalk_TWN": "為了完成它，又付出了多少努力…！",
       "UnitTalk_FRA": "Combien j'ai… travaillé pour le perfectionner… !",
       "UnitTalk_DEU": "Ich habe so viel… versucht, sie fertigzustellen…!",
       "UnitTalk_ESP": "¡Cuánto… me esforcé para completarlo…!",
@@ -691,7 +752,6 @@
       "UnitTalk_THA": "ฉันพยายาม... มากแค่ไหนกว่าจะทำมันสำเร็จ...!",
       "UnitTalk_IND": "Betapa kerasnya aku… berusaha menyelesaikannya…!",
       "UnitTalk_VIE": "Để hoàn thành nó, ta đã… cố gắng biết bao…!",
-      "UnitTalk_HIN": "इसे पूरा करने के लिए मैंने कितनी… कोशिश की थी…!",
       "TalkTime": 0.03
     },
     {
@@ -704,7 +764,10 @@
       ],
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "그걸 먹어서 없애 놓고는 아무런 효과도 없다고…?",
+      "UnitTalk_ENG": "And you ate it, and now you tell me it had no effect...?",
       "UnitTalk_JPN": "それを食べた挙句、何の効果もないなんて…",
+      "UnitTalk_CHN": "你把它吃掉了，现在却说一点效果也没有…？",
+      "UnitTalk_TWN": "你把它吃掉了，現在卻說一點效果也沒有…？",
       "UnitTalk_FRA": "Et après l'avoir mangé, aucun effet… ?",
       "UnitTalk_DEU": "Und nachdem er sie gegessen hat, sagt er, sie hätte keine Wirkung…?",
       "UnitTalk_ESP": "¿Y después de comérselo, dice que no tuvo ningún efecto…?",
@@ -712,7 +775,6 @@
       "UnitTalk_THA": "กินมันเข้าไปจนหมดแล้วบอกว่าไม่มีผลอะไรเลย…?",
       "UnitTalk_IND": "Setelah memakannya sampai habis, tidak ada efeknya…?",
       "UnitTalk_VIE": "Ăn nó xong rồi lại nói không có tác dụng gì sao…?",
-      "UnitTalk_HIN": "उसे खाकर खत्म कर दिया और फिर कहते हैं कि कोई असर नहीं…?",
       "TalkTime": 0.03
     },
     {
@@ -724,7 +786,10 @@
         "SI_MAGICIAN"
       ],
       "UnitTalk_KOR": "그래 놓고 한다는 소리가 겨우…",
+      "UnitTalk_ENG": "And after all that, all you have to say is...",
       "UnitTalk_JPN": "その上で抜かす言葉が、たかが…",
+      "UnitTalk_CHN": "都做出这种事了，你说的话竟然…",
+      "UnitTalk_TWN": "都做出這種事了，你說的話竟然…",
       "UnitTalk_FRA": "Et tout ce qu'il a à dire, c'est juste…",
       "UnitTalk_DEU": "Und dann sagt er nur…",
       "UnitTalk_ESP": "Y lo único que dice es… apenas…",
@@ -732,7 +797,6 @@
       "UnitTalk_THA": "แล้วสิ่งที่พูดออกมาก็แค่...",
       "UnitTalk_IND": "Dan yang dia katakan hanyalah…",
       "UnitTalk_VIE": "Nói xong rồi lại chỉ là…",
-      "UnitTalk_HIN": "और फिर जो बात कहते हैं, वह बस…",
       "TalkTime": 0.03
     },
     {
@@ -751,7 +815,10 @@
       "UnitMotion": "ANGRY",
       "EmotionEffect": "UPSET",
       "UnitTalk_KOR": "겨우 그딴 정신론이야아?!",
+      "UnitTalk_ENG": "Some mind-over-matter nonseeense?!",
       "UnitTalk_JPN": "たかが、そんな精神論なのォォ！？",
+      "UnitTalk_CHN": "就只是这种精神论吗？！",
+      "UnitTalk_TWN": "就只是這種精神論嗎？！",
       "UnitTalk_FRA": "Juste cette psychologie à deux balles, c'est ça ?!",
       "UnitTalk_DEU": "Nur so eine verdammte Mentalität?!",
       "UnitTalk_ESP": "¡¿Apenas esa teoría mental?!",
@@ -759,7 +826,6 @@
       "UnitTalk_THA": "แค่เรื่องจิตวิญญาณแบบนั้นเหรอ?!",
       "UnitTalk_IND": "Hanyalah teori mental seperti itu?!",
       "UnitTalk_VIE": "Chỉ là cái lý thuyết tinh thần vớ vẩn đó thôi sao?!",
-      "UnitTalk_HIN": "बस ऐसी मानसिक बात है?!",
       "TalkTime": 0.03
     },
     {
@@ -771,7 +837,10 @@
       "UnitMotion": "SURPRISE",
       "EmotionEffect": "EMARK",
       "UnitTalk_KOR": "이, 이 기분 나쁜 기운은… 설마?",
+      "UnitTalk_ENG": "Th-This sinister aura... Could it be?",
       "UnitTalk_JPN": "こ、この嫌な気配は…まさか？",
+      "UnitTalk_CHN": "这、这股令人不快的气息是…难道？",
+      "UnitTalk_TWN": "這、這股令人不快的氣息是…難道？",
       "UnitTalk_FRA": "C-cette aura désagréable… Serait-ce… ?",
       "UnitTalk_DEU": "D-diese unangenehme Aura… Könnte es sein?",
       "UnitTalk_ESP": "E-esta energía desagradable… ¿Será…?",
@@ -779,7 +848,6 @@
       "UnitTalk_THA": "ค, คลื่นพลังงานที่น่ารังเกียจนี้... หรือว่า?",
       "UnitTalk_IND": "Pe, perasaan tidak enak ini… jangan-jangan?",
       "UnitTalk_VIE": "Cái, cái khí tức khó chịu này… Chẳng lẽ?",
-      "UnitTalk_HIN": "यह, यह अप्रिय ऊर्जा… क्या ऐसा हो सकता है?",
       "TalkTime": 0.03
     },
     {
@@ -789,15 +857,17 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_KNIGHT",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "공녀님! 단장님과 함께 제 뒤로 물러서세요!",
+      "UnitTalk_ENG": "My lady! Get behind me with the Captain!",
       "UnitTalk_JPN": "公女様！団長殿と共に私の後ろへ！",
+      "UnitTalk_CHN": "公女！请和团长一起退到我身后！",
+      "UnitTalk_TWN": "公女！請和團長一起退到我身後！",
       "UnitTalk_FRA": "Princesse ! Mettez-vous derrière moi avec le Capitaine !",
       "UnitTalk_DEU": "Prinzessin! Treten Sie mit dem Kommandanten hinter mich zurück!",
-      "UnitTalk_ESP": "¡Princesa! ¡Capitán, retírense detrás de mí!",
+      "UnitTalk_ESP": "¡Princesa! ¡Por favor, retroceda detrás de mí con el Capitán!",
       "UnitTalk_PRT": "Princesa! Por favor, venha para trás de mim com o Comandante!",
       "UnitTalk_THA": "ท่านหญิง! ถอยไปอยู่ข้างหลังฉันกับหัวหน้าหน่วยค่ะ!",
       "UnitTalk_IND": "Putri! Mundur ke belakangku bersama Komandan!",
       "UnitTalk_VIE": "Công chúa! Cùng với Đội trưởng, hãy lùi về phía sau tôi!",
-      "UnitTalk_HIN": "राजकुमारी! कप्तान के साथ मेरे पीछे हट जाओ!",
       "TalkTime": 0.03
     },
     {
@@ -811,7 +881,10 @@
       "CameraOffset": "POS7_2X",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "용서 못 해… 용서 못 해…",
+      "UnitTalk_ENG": "I won't forgive you... I won't forgive you...",
       "UnitTalk_JPN": "許さない…許せない…",
+      "UnitTalk_CHN": "不可原谅…不可原谅…",
+      "UnitTalk_TWN": "不可原諒…不可原諒…",
       "UnitTalk_FRA": "Je ne peux pas pardonner… Je ne peux pas pardonner…",
       "UnitTalk_DEU": "Ich kann es nicht verzeihen… Ich kann es nicht verzeihen…",
       "UnitTalk_ESP": "No lo perdonaré… No lo perdonaré…",
@@ -819,7 +892,6 @@
       "UnitTalk_THA": "ให้อภัยไม่ได้… ให้อภัยไม่ได้…",
       "UnitTalk_IND": "Aku tidak bisa memaafkan… Aku tidak bisa memaafkan…",
       "UnitTalk_VIE": "Không thể tha thứ… Không thể tha thứ…",
-      "UnitTalk_HIN": "माफ नहीं कर सकता… माफ नहीं कर सकता…",
       "TalkTime": 0.03
     },
     {
@@ -832,7 +904,10 @@
       ],
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "절대 용서 못 해…!",
+      "UnitTalk_ENG": "I'll never forgive you...!",
       "UnitTalk_JPN": "絶対に許せない…！",
+      "UnitTalk_CHN": "绝对不可原谅…！",
+      "UnitTalk_TWN": "絕對不可原諒…！",
       "UnitTalk_FRA": "Je ne peux absolument pas pardonner… !",
       "UnitTalk_DEU": "Das kann ich auf keinen Fall verzeihen…!",
       "UnitTalk_ESP": "¡Jamás te lo perdonaré…!",
@@ -840,7 +915,6 @@
       "UnitTalk_THA": "ไม่มีทางให้อภัยเด็ดขาด…!",
       "UnitTalk_IND": "Tidak akan kumaafkan…!",
       "UnitTalk_VIE": "Tuyệt đối không tha thứ…!",
-      "UnitTalk_HIN": "मैं तुम्हें कभी माफ़ नहीं करूँगा…!",
       "TalkTime": 0.03
     },
     {
@@ -859,7 +933,10 @@
       "BgCrashTime": 0.5,
       "StartFxSoundName": "SFX_CUTSCENE_COMMON_FINGER_SNAP.wav",
       "UnitTalk_KOR": "<color=#F7BE45>딱―!</color>",
+      "UnitTalk_ENG": "<color=#F7BE45>*Snap*</color>",
       "UnitTalk_JPN": "<color=#F7BE45>パチンッ！</color>",
+      "UnitTalk_CHN": "<color=#F7BE45>啪——！</color>",
+      "UnitTalk_TWN": "<color=#F7BE45>啪——！</color>",
       "UnitTalk_FRA": "<color=#F7BE45>Clac !</color>",
       "UnitTalk_DEU": "<color=#F7BE45>Patsch!</color>",
       "UnitTalk_ESP": "<color=#F7BE45>¡Plaf!</color>",
@@ -867,7 +944,6 @@
       "UnitTalk_THA": "<color=#F7BE45>ฉัวะ!</color>",
       "UnitTalk_IND": "<color=#F7BE45>Puk!</color>",
       "UnitTalk_VIE": "<color=#F7BE45>Chát—!</color>",
-      "UnitTalk_HIN": "<color=#F7BE45>पचिन!</color>",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -886,7 +962,10 @@
       "StartFxSoundName": "SFX_CUTSCENE_COMMON_EARTHQUAKE_06.wav",
       "CameraOffset": "DEFAULT",
       "UnitTalk_KOR": "마술사가 손가락을 튕기자 땅이 요동치고, 그녀의 몸이 기괴한 형상으로 부풀어 올랐다.",
+      "UnitTalk_ENG": "As the magician snapped her fingers, the ground shook, and her body swelled into a grotesque shape.",
       "UnitTalk_JPN": "マジシャンが指を鳴らすと地面が揺れ、彼女の体は奇怪な形へと膨れ上がった。",
+      "UnitTalk_CHN": "魔术师一弹指，地面便开始震动，她的身体也膨胀成了诡异的形状。",
+      "UnitTalk_TWN": "魔術師一彈指，地面便開始震動，她的身體也膨脹成了詭異的形狀。",
       "UnitTalk_FRA": "Quand le magicien claqua des doigts, le sol trembla et son corps se gonfla en une forme étrange.",
       "UnitTalk_DEU": "Als die Magierin mit den Fingern schnippte, bebte der Boden und ihr Körper schwoll zu einer grotesken Form an.",
       "UnitTalk_ESP": "Cuando el mago chasqueó los dedos, la tierra tembló y su cuerpo se hinchó hasta adoptar una forma extraña.",
@@ -894,7 +973,6 @@
       "UnitTalk_THA": "เมื่อนักเวทดีดนิ้ว พื้นดินก็สั่นสะเทือน ร่างของเธอก็บวมขึ้นเป็นรูปร่างประหลาด",
       "UnitTalk_IND": "Saat penyihir menjentikkan jarinya, tanah bergetar, dan tubuhnya membengkak menjadi bentuk yang aneh.",
       "UnitTalk_VIE": "Khi pháp sư búng ngón tay, mặt đất rung chuyển, cơ thể cô ta phình to thành một hình dạng kỳ dị.",
-      "UnitTalk_HIN": "जैसे ही जादूगर ने अपनी उंगलियां चटकाईं, ज़मीन हिलने लगी और उसका शरीर एक अजीब आकार में फूल गया।",
       "TalkTime": 0.03
     },
     {
@@ -905,15 +983,17 @@
         {
           "Uid": 1,
           "JumpAnchorStringId_KOR": "다들, 조심해!",
+          "JumpAnchorStringId_ENG": "Everyone, look out!",
           "JumpAnchorStringId_JPN": "二人とも、気をつけろ！",
+          "JumpAnchorStringId_CHN": "大家小心！",
+          "JumpAnchorStringId_TWN": "大家小心！",
           "JumpAnchorStringId_FRA": "Faites attention, vous deux !",
           "JumpAnchorStringId_DEU": "Seid vorsichtig, ihr zwei!",
           "JumpAnchorStringId_ESP": "¡Tengan cuidado, todos!",
           "JumpAnchorStringId_PRT": "Todos, cuidado!",
           "JumpAnchorStringId_THA": "ทุกคน ระวังตัวด้วย!",
           "JumpAnchorStringId_IND": "Kalian berdua, hati-hati!",
-          "JumpAnchorStringId_VIE": "Mọi người, cẩn thận!",
-          "JumpAnchorStringId_HIN": "तुम दोनों, सावधान रहो!"
+          "JumpAnchorStringId_VIE": "Mọi người, cẩn thận!"
         }
       ]
     },
@@ -929,15 +1009,17 @@
       "CameraOffsetTime": "FA",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "톡톡히 치러야 할 거다…!",
+      "UnitTalk_ENG": "You'll pay dearly...!",
       "UnitTalk_JPN": "しっかり払ってもらうわよ…！",
+      "UnitTalk_CHN": "你必须付出惨痛的代价…！",
+      "UnitTalk_TWN": "你必須付出慘痛的代價…！",
       "UnitTalk_FRA": "Je vais devoir vous donner une bonne correction… !",
       "UnitTalk_DEU": "Das muss ich gründlich vergelten…!",
-      "UnitTalk_ESP": "¡Tendré que pagarla con honor…!",
+      "UnitTalk_ESP": "¡Tendré que pagarla a pulso…!",
       "UnitTalk_PRT": "Vou ter que acertar com tudo…!",
       "UnitTalk_THA": "ต้องจัดการให้เด็ดขาด...!",
       "UnitTalk_IND": "Aku harus membalasnya dengan keras…!",
       "UnitTalk_VIE": "Phải xử lý gọn gàng…!",
-      "UnitTalk_HIN": "मुझे इसका ठीक से भुगतान करना होगा…!",
       "TalkTime": 0.03
     },
     {
@@ -950,7 +1032,10 @@
       ],
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "내 <color=#F7BE45>황금 초콜릿</color>을 먹어 치운 대가를―!!",
+      "UnitTalk_ENG": "For devouring my <color=#F7BE45>golden chocolate</color>!!",
       "UnitTalk_JPN": "アタシの<color=#F7BE45>ゴールデンチョコレート</color>を食べた代償をね！！",
+      "UnitTalk_CHN": "把我的<color=#F7BE45>黄金巧克力</color>吃掉的代价——！！",
+      "UnitTalk_TWN": "把我的<color=#F7BE45>黃金巧克力</color>吃掉的代價——！！",
       "UnitTalk_FRA": "Vous allez payer pour avoir mangé mon <color=#F7BE45>chocolat doré</color>… !!",
       "UnitTalk_DEU": "Für den Verzehr meiner <color=#F7BE45>goldenen Schokolade</color>—!!",
       "UnitTalk_ESP": "¡¡Pagarás por comerte mi <color=#F7BE45>chocolate dorado</color>…!!",
@@ -958,7 +1043,6 @@
       "UnitTalk_THA": "ค่าเสียหายที่กิน<color=#F7BE45>ช็อกโกแลตทองคำ</color>ของฉันไป...!!",
       "UnitTalk_IND": "Bayaran karena memakan <color=#F7BE45>Cokelat Emas</color>-ku—!!",
       "UnitTalk_VIE": "Trả giá cho việc ăn <color=#F7BE45>sô cô la vàng</color> của ta—!!",
-      "UnitTalk_HIN": "मेरे <color=#F7BE45>गोल्डन चॉकलेट</color> खाने की कीमत—!!",
       "TalkTime": 0.03
     }
   ]

@@ -1,0 +1,71 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_APOSTLE_GILLE_01",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "ContentsTag": "DEV_OPEN",
+      "CutsceneStrId": "JOURNEY_ARCANA_NKM_UNIT_S_APOSTLE_GILLE_01",
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": -1.0,
+      "BgFileName": "ILLUST_BG_BACK_STREET.png",
+      "UnitStrId": "NKM_UNIT_NPC_APOSTLE_TYRIA",
+      "UnitMotion": "SPECIAL",
+      "UnitPos": "POS3"
+    },
+    {
+      "Uid": 4,
+      "WaitClick": false,
+      "WaitTime": -1.0,
+      "UnitStrId": "NKM_UNIT_NPC_APOSTLE_GILLE",
+      "UnitMotion": "SMILE",
+      "UnitPos": "POS4",
+      "EmotionEffect": "FUN"
+    },
+    {
+      "Uid": 3,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
+      "UnitMotion": "USN_UI_REST_START",
+      "UnitPos": "POS2"
+    },
+    {
+      "Uid": 2,
+      "ContentsTag": "DEV_OPEN",
+      "CutsceneStrId": "JOURNEY_ARCANA_NKM_UNIT_S_APOSTLE_GILLE_01",
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "우연히 길레의 깃털을 주운 에핀델이, <color=#F7BE45>전설의 새</color>에 대한 상상을 펼친다.",
+      "UnitTalk_ENG": "After finding one of Gille's feathers, Epindel begins to wonder what sort of <color=#F7BE45>legendary bird</color> could have shed it.",
+      "UnitTalk_JPN": "偶然ギーレの羽根を拾ったエピンデルが、<color=#F7BE45>「伝説の鳥」</color>に想像を膨らませる。",
+      "UnitTalk_CHN": "艾芬黛尔偶然捡到吉莱的羽毛，开始对<color=#F7BE45>传说之鸟</color>展开各种想像。",
+      "UnitTalk_TWN": "艾芬黛爾偶然撿到吉萊的羽毛，開始對<color=#F7BE45>傳說之鳥</color>展開各種想像。",
+      "UnitTalk_FRA": "Epindel, qui a trouvé par hasard une plume de Guille, laisse libre cours à son imagination au sujet de <color=#F7BE45>l'oiseau légendaire</color>.",
+      "UnitTalk_DEU": "Epinde hat zufällig Gilets Feder erfasst und sich vorzustellen versucht, was ein <color=#F7BE45>mythisches Tier</color> sein könnte.",
+      "UnitTalk_ESP": "Epindel, tras encontrar por casualidad una pluma de Gille, deja volar su imaginación sobre el <color=#F7BE45>ave legendaria</color>.",
+      "UnitTalk_PRT": "Epindel, que encontrou por acaso uma pena de Gille, dá asas à imaginação sobre o <color=#F7BE45>pássaro lendário</color>.",
+      "UnitTalk_THA": "เอพินเดลที่บังเอิญเก็บขนนกของกิลเลได้ ปลดปล่อยจินตนาการเกี่ยวกับ<color=#F7BE45>นกในตำนาน</color>",
+      "UnitTalk_IND": "Epindel, yang kebetulan memungut bulu Gille, mulai berimajinasi tentang <color=#F7BE45>burung legendaris</color>.",
+      "UnitTalk_VIE": "Epindel, người vô tình nhặt được lông vũ của Gille, bắt đầu tưởng tượng về <color=#F7BE45>loài chim truyền thuyết</color>.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 6,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARALL"
+    },
+    {
+      "Uid": 5,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitPos": "POS3",
+      "AutoHighlight": "LIGHT"
+    }
+  ]
+}

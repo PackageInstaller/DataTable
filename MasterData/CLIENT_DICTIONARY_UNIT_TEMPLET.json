@@ -199,8 +199,21 @@
           "View" : true
         },
         {
-          "DictionaryUnitId" : 1021,
+          "DictionaryUnitId" : 1020,
           "OrderList" : 16,
+          "Birthday" : "SI_UNKNOWN_TOWN",
+          "Height" : "SI_CM_NUMBER@@160",
+          "HomeTown" : "SI_UNKNOWN_TOWN",
+          "TeamUp" : "SI_APOSTLE",
+          "VoiceActor_KOR" : "SI_CV_KR_GILLE",
+          "VoiceActor_JPN" : "SI_CV_JP_GILLE",
+          "UnitInfoDesc" : "SI_UNIT_INFO_1020",
+          "StoryGroupId" : 1020,
+          "View" : true
+        },
+        {
+          "DictionaryUnitId" : 1021,
+          "OrderList" : 17,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@5@@15",
           "Height" : "SI_CM_NUMBER@@160",
           "HomeTown" : "SI_CANOPUS",
@@ -213,7 +226,7 @@
         },
         {
           "DictionaryUnitId" : 1023,
-          "OrderList" : 17,
+          "OrderList" : 18,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@3@@2",
           "Height" : "SI_CM_NUMBER@@152",
           "HomeTown" : "SI_CANOPUS",
@@ -226,7 +239,7 @@
         },
         {
           "DictionaryUnitId" : 1024,
-          "OrderList" : 18,
+          "OrderList" : 19,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@9@@14",
           "Height" : "SI_CM_NUMBER@@169",
           "HomeTown" : "SI_NOA",
@@ -239,7 +252,7 @@
         },
         {
           "DictionaryUnitId" : 1025,
-          "OrderList" : 19,
+          "OrderList" : 20,
           "Birthday" : "SI_UNKNOWN_TOWN",
           "Height" : "SI_CM_NUMBER@@163",
           "HomeTown" : "SI_UNKNOWN_TOWN",
@@ -252,7 +265,7 @@
         },
         {
           "DictionaryUnitId" : 1026,
-          "OrderList" : 20,
+          "OrderList" : 21,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@11@@20",
           "Height" : "SI_CM_NUMBER@@165",
           "HomeTown" : "SI_NOA",
@@ -265,7 +278,7 @@
         },
         {
           "DictionaryUnitId" : 1027,
-          "OrderList" : 21,
+          "OrderList" : 22,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@12@@21",
           "Height" : "SI_CM_NUMBER@@167",
           "HomeTown" : "SI_EASTERN_CONTINENT",
@@ -278,7 +291,7 @@
         },
         {
           "DictionaryUnitId" : 1029,
-          "OrderList" : 22,
+          "OrderList" : 23,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@10@@18",
           "Height" : "SI_CM_NUMBER@@168",
           "HomeTown" : "SI_EASTERN_CONTINENT",
@@ -291,7 +304,7 @@
         },
         {
           "DictionaryUnitId" : 1030,
-          "OrderList" : 23,
+          "OrderList" : 24,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@8@@18",
           "Height" : "SI_CM_NUMBER@@165",
           "HomeTown" : "SI_NOA",
@@ -304,7 +317,7 @@
         },
         {
           "DictionaryUnitId" : 1031,
-          "OrderList" : 24,
+          "OrderList" : 25,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@2@@4",
           "Height" : "SI_CM_NUMBER@@131",
           "HomeTown" : "SI_STARPIERCER",
@@ -317,7 +330,7 @@
         },
         {
           "DictionaryUnitId" : 1032,
-          "OrderList" : 25,
+          "OrderList" : 26,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@10@@20",
           "Height" : "SI_CM_NUMBER@@166",
           "HomeTown" : "SI_MONASTIR_DUCHY",
@@ -330,7 +343,7 @@
         },
         {
           "DictionaryUnitId" : 1033,
-          "OrderList" : 26,
+          "OrderList" : 27,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@1@@1",
           "Height" : "SI_CM_NUMBER@@158",
           "HomeTown" : "SI_WESTERNDISASTER",
@@ -343,7 +356,7 @@
         },
         {
           "DictionaryUnitId" : 1034,
-          "OrderList" : 27,
+          "OrderList" : 28,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@6@@18",
           "Height" : "SI_CM_NUMBER@@156",
           "HomeTown" : "SI_WESTERNDISASTER",
@@ -355,8 +368,34 @@
           "View" : true
         },
         {
-          "DictionaryUnitId" : 1041,
+          "DictionaryUnitId" : 1039,
+          "OrderList" : 29,
+          "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@5@@5",
+          "Height" : "SI_CM_NUMBER@@170",
+          "HomeTown" : "SI_UNKNOWN_TOWN",
+          "TeamUp" : "SI_LAMPADIS",
+          "VoiceActor_KOR" : "SI_CV_KR_PROFESSOR",
+          "VoiceActor_JPN" : "SI_CV_JP_PROFESSOR",
+          "UnitInfoDesc" : "SI_UNIT_INFO_1039",
+          "StoryGroupId" : 1039,
+          "View" : true
+        },
+        {
+          "DictionaryUnitId" : 1040,
           "OrderList" : 30,
+          "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@5@@25",
+          "Height" : "SI_CM_NUMBER@@158",
+          "HomeTown" : "SI_NOA",
+          "TeamUp" : "SI_LAMPADIS",
+          "VoiceActor_KOR" : "SI_CV_KR_GWEN",
+          "VoiceActor_JPN" : "SI_CV_JP_GWEN",
+          "UnitInfoDesc" : "SI_UNIT_INFO_1040",
+          "StoryGroupId" : 1040,
+          "View" : true
+        },
+        {
+          "DictionaryUnitId" : 1041,
+          "OrderList" : 31,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@7@@13",
           "Height" : "SI_CM_NUMBER@@150",
           "HomeTown" : "SI_WESTERNDISASTER",
@@ -369,7 +408,7 @@
         },
         {
           "DictionaryUnitId" : 1042,
-          "OrderList" : 31,
+          "OrderList" : 32,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@10@@21",
           "Height" : "SI_CM_NUMBER@@155",
           "HomeTown" : "SI_KALAID",
@@ -382,7 +421,7 @@
         },
         {
           "DictionaryUnitId" : 1043,
-          "OrderList" : 32,
+          "OrderList" : 33,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@5@@5",
           "Height" : "SI_CM_NUMBER@@155",
           "HomeTown" : "SI_DRAGONVALLEY",
@@ -395,7 +434,7 @@
         },
         {
           "DictionaryUnitId" : 1044,
-          "OrderList" : 33,
+          "OrderList" : 34,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@1@@30",
           "Height" : "SI_CM_NUMBER@@162",
           "HomeTown" : "SI_NOA",
@@ -408,7 +447,7 @@
         },
         {
           "DictionaryUnitId" : 1045,
-          "OrderList" : 34,
+          "OrderList" : 35,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@3@@18",
           "Height" : "SI_CM_NUMBER@@167",
           "HomeTown" : "SI_UNKNOWN_TOWN",
@@ -421,7 +460,7 @@
         },
         {
           "DictionaryUnitId" : 1046,
-          "OrderList" : 35,
+          "OrderList" : 36,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@11@@10",
           "Height" : "SI_CM_NUMBER@@148",
           "HomeTown" : "SI_NOA",
@@ -434,7 +473,7 @@
         },
         {
           "DictionaryUnitId" : 1049,
-          "OrderList" : 36,
+          "OrderList" : 37,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@1@@4",
           "Height" : "SI_CM_NUMBER@@170",
           "HomeTown" : "SI_EASTERN_CONTINENT",
@@ -447,7 +486,7 @@
         },
         {
           "DictionaryUnitId" : 1051,
-          "OrderList" : 37,
+          "OrderList" : 38,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@12@@1",
           "Height" : "SI_CM_NUMBER@@173",
           "HomeTown" : "SI_UNKNOWN_TOWN",
@@ -460,7 +499,7 @@
         },
         {
           "DictionaryUnitId" : 1052,
-          "OrderList" : 38,
+          "OrderList" : 39,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@11@@5",
           "Height" : "SI_CM_NUMBER@@151",
           "HomeTown" : "SI_NOA",
@@ -473,7 +512,7 @@
         },
         {
           "DictionaryUnitId" : 1053,
-          "OrderList" : 39,
+          "OrderList" : 40,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@4@@4",
           "Height" : "SI_CM_NUMBER@@155",
           "HomeTown" : "SI_NOA",
@@ -486,7 +525,7 @@
         },
         {
           "DictionaryUnitId" : 1054,
-          "OrderList" : 40,
+          "OrderList" : 41,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@4@@22",
           "Height" : "SI_CM_NUMBER@@166",
           "HomeTown" : "SI_NOA",
@@ -499,7 +538,7 @@
         },
         {
           "DictionaryUnitId" : 1055,
-          "OrderList" : 41,
+          "OrderList" : 42,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@8@@11",
           "Height" : "SI_CM_NUMBER@@168",
           "HomeTown" : "SI_MONASTIR_DUCHY",
@@ -512,7 +551,7 @@
         },
         {
           "DictionaryUnitId" : 1056,
-          "OrderList" : 42,
+          "OrderList" : 43,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@8@@18",
           "Height" : "SI_CM_NUMBER@@165",
           "HomeTown" : "SI_NOA",
@@ -525,7 +564,7 @@
         },
         {
           "DictionaryUnitId" : 1057,
-          "OrderList" : 43,
+          "OrderList" : 44,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@7@@7",
           "Height" : "SI_CM_NUMBER@@156",
           "HomeTown" : "SI_MONASTIR_DUCHY",
@@ -538,7 +577,7 @@
         },
         {
           "DictionaryUnitId" : 1058,
-          "OrderList" : 44,
+          "OrderList" : 45,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@3@@16",
           "Height" : "SI_CM_NUMBER@@171",
           "HomeTown" : "SI_STRANIS_EARL_TERRITORY",
@@ -550,8 +589,73 @@
           "View" : true
         },
         {
+          "DictionaryUnitId" : 1059,
+          "OrderList" : 46,
+          "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@1@@1",
+          "Height" : "SI_CM_NUMBER@@158",
+          "HomeTown" : "SI_WESTERNDISASTER",
+          "TeamUp" : "SI_WEST_LIBERATOR",
+          "VoiceActor_KOR" : "SI_CV_KR_CERES",
+          "VoiceActor_JPN" : "SI_CV_JP_CERES",
+          "UnitInfoDesc" : "SI_UNIT_INFO_1059",
+          "StoryGroupId" : 1059,
+          "View" : true
+        },
+        {
+          "DictionaryUnitId" : 1060,
+          "OrderList" : 47,
+          "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@6@@18",
+          "Height" : "SI_CM_NUMBER@@156",
+          "HomeTown" : "SI_WESTERNDISASTER",
+          "TeamUp" : "SI_WEST_LIBERATOR",
+          "VoiceActor_KOR" : "SI_CV_KR_LYDIA",
+          "VoiceActor_JPN" : "SI_CV_JP_LYDIA",
+          "UnitInfoDesc" : "SI_UNIT_INFO_1060",
+          "StoryGroupId" : 1060,
+          "View" : true
+        },
+        {
+          "DictionaryUnitId" : 1061,
+          "OrderList" : 48,
+          "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@4@@22",
+          "Height" : "SI_CM_NUMBER@@166",
+          "HomeTown" : "SI_UNKNOWN_TOWN",
+          "TeamUp" : "SI_UNKNOWN_TOWN",
+          "VoiceActor_KOR" : "SI_CV_KR_ASHERAH",
+          "VoiceActor_JPN" : "SI_CV_JP_ASHERAH",
+          "UnitInfoDesc" : "SI_UNIT_INFO_1061",
+          "StoryGroupId" : 1061,
+          "View" : true
+        },
+        {
+          "DictionaryUnitId" : 1064,
+          "OrderList" : 51,
+          "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@1@@4",
+          "Height" : "SI_CM_NUMBER@@170",
+          "HomeTown" : "SI_EASTERN_CONTINENT",
+          "TeamUp" : "SI_INDEPENDENT",
+          "VoiceActor_KOR" : "SI_CV_KR_LACY",
+          "VoiceActor_JPN" : "SI_CV_JP_LACY",
+          "UnitInfoDesc" : "SI_UNIT_INFO_1064",
+          "StoryGroupId" : 1064,
+          "View" : true
+        },
+        {
+          "DictionaryUnitId" : 1065,
+          "OrderList" : 52,
+          "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@12@@31",
+          "Height" : "SI_CM_NUMBER@@166",
+          "HomeTown" : "SI_NOA",
+          "TeamUp" : "SI_INDEPENDENT",
+          "VoiceActor_KOR" : "SI_CV_KR_CARNELIA",
+          "VoiceActor_JPN" : "SI_CV_JP_CARNELIA",
+          "UnitInfoDesc" : "SI_UNIT_INFO_1065",
+          "StoryGroupId" : 1065,
+          "View" : true
+        },
+        {
           "DictionaryUnitId" : 1501,
-          "OrderList" : 50,
+          "OrderList" : 70,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@3@@29",
           "Height" : "SI_CM_NUMBER@@162",
           "HomeTown" : "SI_WESTERNDISASTER",
@@ -564,7 +668,7 @@
         },
         {
           "DictionaryUnitId" : 1502,
-          "OrderList" : 51,
+          "OrderList" : 71,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@9@@7",
           "Height" : "SI_CM_NUMBER@@157",
           "HomeTown" : "SI_NOA",
@@ -577,7 +681,7 @@
         },
         {
           "DictionaryUnitId" : 1506,
-          "OrderList" : 52,
+          "OrderList" : 72,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@9@@19",
           "Height" : "SI_CM_NUMBER@@148",
           "HomeTown" : "SI_KALAID",
@@ -590,7 +694,7 @@
         },
         {
           "DictionaryUnitId" : 1507,
-          "OrderList" : 53,
+          "OrderList" : 73,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@2@@26",
           "Height" : "SI_CM_NUMBER@@157",
           "HomeTown" : "SI_NOA",
@@ -603,7 +707,7 @@
         },
         {
           "DictionaryUnitId" : 1508,
-          "OrderList" : 54,
+          "OrderList" : 74,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@3@@3",
           "Height" : "SI_CM_NUMBER@@158",
           "HomeTown" : "SI_NOA",
@@ -616,7 +720,7 @@
         },
         {
           "DictionaryUnitId" : 1509,
-          "OrderList" : 55,
+          "OrderList" : 75,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@1@@30",
           "Height" : "SI_CM_NUMBER@@162",
           "HomeTown" : "SI_NOA",
@@ -629,7 +733,7 @@
         },
         {
           "DictionaryUnitId" : 1510,
-          "OrderList" : 56,
+          "OrderList" : 76,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@5@@5",
           "Height" : "SI_CM_NUMBER@@155",
           "HomeTown" : "SI_DRAGONVALLEY",
@@ -642,7 +746,7 @@
         },
         {
           "DictionaryUnitId" : 1511,
-          "OrderList" : 57,
+          "OrderList" : 77,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@11@@9",
           "Height" : "SI_CM_NUMBER@@166",
           "HomeTown" : "SI_CANOPUS",
@@ -655,7 +759,7 @@
         },
         {
           "DictionaryUnitId" : 3001,
-          "OrderList" : 58,
+          "OrderList" : 78,
           "Birthday" : "SI_UNKNOWN_TOWN",
           "Height" : "SI_CM_NUMBER@@150",
           "HomeTown" : "SI_COUNTERSIDE",
@@ -668,7 +772,7 @@
         },
         {
           "DictionaryUnitId" : 3002,
-          "OrderList" : 59,
+          "OrderList" : 79,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@12@@25",
           "Height" : "SI_CM_NUMBER@@168",
           "HomeTown" : "SI_COUNTERSIDE",
@@ -681,7 +785,7 @@
         },
         {
           "DictionaryUnitId" : 3003,
-          "OrderList" : 60,
+          "OrderList" : 80,
           "Birthday" : "SI_MONTHLY_DAILY_NUMBER@@3@@2",
           "Height" : "SI_CM_NUMBER@@150",
           "HomeTown" : "SI_COUNTERSIDE",

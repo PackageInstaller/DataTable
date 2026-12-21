@@ -1,0 +1,35 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_REQUEST_VICTORY",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "CURRENT_TOWN_CANDLE",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SMILE",
+      "EmotionEffect": "FUN"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "자신 같은 천재 조사관에게는 아무것도 아니라며, <color=#F7BE45>[CHARACTER_NAME]</color>(이)가 의기양양한 얼굴로 웃었다.",
+      "UnitTalk_ENG": "<color=#F7BE45>[CHARACTER_NAME]</color> confidently laughed and boasted that the quest was nothing for a genius investigator like her.",
+      "UnitTalk_JPN": "自分のような天才調査員には造作もないことだと、<color=#F7BE45>[CHARACTER_NAME]</color>が得意げな顔で笑った。",
+      "UnitTalk_CHN": "说着这对像自己这样的天才调查官来说根本不算什么，<color=#F7BE45>[CHARACTER_NAME]</color>露出洋洋得意的笑容。",
+      "UnitTalk_TWN": "說著這對像自己這樣的天才調查官來說根本不算什麼，<color=#F7BE45>[CHARACTER_NAME]</color>露出洋洋得意的笑容。",
+      "UnitTalk_FRA": "Affichant un air triomphant, <color=#F7BE45>[CHARACTER_NAME]</color> a ri en déclarant que ce n'était rien pour un enquêteur de génie.",
+      "UnitTalk_DEU": "Mit einem triumphierenden Lächeln meinte <color=#F7BE45>[CHARACTER_NAME]</color>, dass so etwas für ein Ermittlergenie ein Leichtes sei.",
+      "UnitTalk_ESP": "Diciendo que esto no era nada para alguien tan genial en la investigación, <color=#F7BE45>[CHARACTER_NAME]</color> sonrió con aire triunfal.",
+      "UnitTalk_PRT": "Dizendo que isso não é nada para alguém genial como este(a) investigador(a), <color=#F7BE45>[CHARACTER_NAME]</color> deu um sorriso triunfante.",
+      "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ยิ้มอย่างภาคภูมิใจพลางบอกว่า เรื่องแค่นี้สบายมากสำหรับผู้สืบสวนอัจฉริยะอย่างตน",
+      "UnitTalk_IND": "Mengatakan ini bukan apa-apa bagi penyelidik jenius seperti dirinya, <color=#F7BE45>[CHARACTER_NAME]</color> tersenyum dengan bangga.",
+      "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> mỉm cười đắc ý, nói rằng chuyện này chẳng là gì đối với một điều tra viên thiên tài như mình.",
+      "TalkTime": 0.03
+    }
+  ]
+}

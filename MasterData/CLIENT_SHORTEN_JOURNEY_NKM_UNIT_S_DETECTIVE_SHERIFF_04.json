@@ -1,0 +1,35 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_04",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_OFFICE_01.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SAD",
+      "EmotionEffect": "EMARK"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "그웬은 뒤늦게 본인이 알고 있던 모습과 현재 자신의 모습에, 분명한 차이가 있다는 걸 인식하게 된 것 같다...",
+      "UnitTalk_ENG": "Gwen seems to have realized the disparity between how she remembered herself and who she is now...",
+      "UnitTalk_JPN": "グウェンはようやく、自分が思い描いていた自分と今の自分との間に\nはっきりとした違いがあることに気づいたようだ…",
+      "UnitTalk_CHN": "克温似乎终于意识到，自己过去认知中的模样与现在的自己有着明显差异…",
+      "UnitTalk_TWN": "克溫似乎終於意識到，自己過去認知中的模樣與現在的自己有著明顯差異…",
+      "UnitTalk_FRA": "Il semble que Gwen ait réalisé tardivement la différence entre son image et la réalité...",
+      "UnitTalk_DEU": "Gwen scheint spät zu erkennen, dass sie sich stark verändert hat...",
+      "UnitTalk_ESP": "Parece que Gwen se dio cuenta de que hay una clara diferencia entre cómo se conocía a sí misma y cómo es ahora...",
+      "UnitTalk_PRT": "Parece que Gwen percebeu tardiamente a diferença entre sua imagem e a atual...",
+      "UnitTalk_THA": "ดูเหมือนว่ากเวนจะเพิ่งตระหนักได้ในที่สุดว่ารูปลักษณ์ที่เธอเคยรู้จักกับตัวตนปัจจุบันของเธอแตกต่างกันอย่างชัดเจน...",
+      "UnitTalk_IND": "Sepertinya Gwen baru menyadari ada perbedaan jelas antara dirinya yang dulu dan dirinya sekarang...",
+      "UnitTalk_VIE": "Dường như Gwen chợt nhận ra sự khác biệt rõ rệt giữa hình ảnh bản thân cô biết và hiện tại...",
+      "TalkTime": 0.03
+    }
+  ]
+}

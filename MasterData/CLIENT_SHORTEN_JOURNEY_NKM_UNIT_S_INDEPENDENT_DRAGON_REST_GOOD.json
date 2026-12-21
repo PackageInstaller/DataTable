@@ -11,7 +11,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_REST",
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SPECIAL",
       "EmotionEffect": "FUN"
     },
@@ -27,11 +27,10 @@
       "UnitTalk_FRA": "<color=#F7BE45>[CHARACTER_NAME]</color> a dit qu'elle avait fait un beau rêve la nuit dernière.",
       "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color> soll letzte Nacht einen schönen Traum gehabt haben.",
       "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> dijo que tuvo un sueño agradable anoche.",
-      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> disse que teve um sonho agradável ontem à noite.",
+      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> diz que teve um bom sonho esta noite.",
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> บอกว่าเมื่อคืนฝันดี",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> katanya bermimpi indah tadi malam.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> nói rằng đã có một giấc mơ đẹp đêm qua.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> ने कहा कि उसने पिछली रात एक अच्छा सपना देखा था।",
       "TalkTime": 0.03
     }
   ]

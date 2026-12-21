@@ -1,0 +1,555 @@
+﻿{
+  "$schema": "../../../../../../../DataSchema/UnitScript.jsonc",
+  "_Version": 5,
+  "Data": {
+    "PresetJsonFileName": "JSON_UT_NKM_UNIT_BASE_VOIDER.txt",
+    "UnitHudHeight": 5,
+    "UnitRadius": 3.75,
+    "HyperMoveModelRootZ": -1.6,
+    "UseRespawnFocus": true,
+    "UiStates": [],
+    "BuffEffectPosition": {
+      "HEAD": 4,
+      "BODY": 3
+    },
+    "UnitBuffEffectScale": 3.0,
+
+    "BattleStates": [
+      {
+        "StateName": "USN_ASTAND_FOCUS_INFO_READY",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_FOCUS_INFO_READY.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_START_FOCUS",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_START_FOCUS.wav"
+            ]
+          },
+          {
+            "EventFrame": 7,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_START_FOCUS_VOICE.wav"
+            ]
+          },
+          {
+            "EventFrame": 29,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_START_FOCUS_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 38,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_START_FOCUS_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 83,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_START_FOCUS_04.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_START",
+         "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_START.wav"
+            ]
+          },
+          {
+            "EventFrame": 48,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_START_02.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_ATTACK",
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,          
+          "ShowOffEnemy": true,
+          "ShowOnTarget": true,
+          "FormationEnemy": "SFT_CENTER_TARGET_ENEMY"
+        },
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 42,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.3,
+            "StopTimeAtk": 0.1,
+            "StopTimeDef": 0.1,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 59,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.3,
+            "StopTimeAtk": 0.1,
+            "StopTimeDef": 0.1,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          }
+        ],
+         "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 11,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_ATTACK_VOICE.wav"
+            ]
+          },
+          {
+            "EventFrame": 19,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 39,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 54,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_ATTACK_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 73,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_ATTACK_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 96,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_ATTACK_06.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_SPECIAL",
+        "UseInternalCamera": true,
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,
+          "FormationMyTeam": "SFT_CENTER_TARGET_ENEMY"
+        },
+        "NonAttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 85,
+            "ReActType": "NRT_NO_ACTION",
+            "EffectData": {
+              "EffectName": "VFX_HIT_UNIT_MON_AUTOMATON_MINIGUN_BLACK.prefab",
+              "EffectHeight": "BVH_BODY"
+            },
+            "HitEffectOffsetPos": {
+            },
+            "HitEffectOffsetRotate": {
+            }
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_SPECIAL_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_SPECIAL_ATTACK_VOICE.wav"
+            ]
+          },
+          {
+            "EventFrame": 31,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_SPECIAL_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 43,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_SPECIAL_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 77,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_SPECIAL_ATTACK_04.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_SPECIAL2",
+        "UseInternalCamera": true,
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,
+          "ShowOffEnemy": true,
+          "ShowOnTarget": true,
+          "FormationEnemy": "SFT_CENTER_TARGET_ONLY"
+        },
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 56,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 57,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 58,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_SPECIAL_ATTACK2_VOICE.wav"
+            ]
+          },
+          {
+            "EventFrame": 2,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_SPECIAL_ATTACK2.wav"
+            ]
+          },
+          {
+            "EventFrame": 42,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_SPECIAL_ATTACK2_02.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_HYPER",
+        "UseInternalCamera": true,
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,
+          "ShowOffEnemy": true,
+          "ShowOnEnemy": false,
+          "ShowOnTarget": true,
+          "FormationMyTeam": "",
+          "FormationEnemy": "SFT_CENTER_TARGET_ONLY"
+        },
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 162,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 166,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 170,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 172,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 174,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 177,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.5,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_HYPER_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 29,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_HYPER_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 32,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_HYPER_ATTACK_VOICE.wav"
+            ]
+          },
+          {
+            "EventFrame": 82,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_HYPER_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 100,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_HYPER_ATTACK_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 128,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_HYPER_ATTACK_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 163,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_HYPER_ATTACK_06.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_HYPER2",
+        "PlaySkillCutIn": false,
+        "BattleMapSceneName": "",
+        "UseInternalCamera": true,
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,
+          "ShowOnEnemy": true,
+          "ShowOnTarget": true,
+          "FormationEnemy": "SFT_NORMAL_LINE"
+        },
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 162,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 166,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 170,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 172,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 174,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 177,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.5,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_HYPER_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 29,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_HYPER_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 32,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_HYPER_ATTACK_VOICE.wav"
+            ]
+          },
+          {
+            "EventFrame": 82,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_HYPER_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 100,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_HYPER_ATTACK_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 128,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_HYPER_ATTACK_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 163,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_HYPER_ATTACK_06.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_DYING",
+         "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_DYING.wav"
+            ]
+          },
+          {
+            "EventFrame": 32,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_DYING_VOICE.wav"
+            ]
+          },
+          {
+            "EventFrame": 49,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_AUTOMATON_MINIGUN_DYING_02.wav"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,285 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_DETECTIVE_PROFESSOR_03",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_RESTAURANT_MAIN.png",
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_PROFESSOR",
+      "CameraOffset": "TRIPLE_2",
+      "UnitMotion": "USN_UI_REST",
+      "UnitPos": "POS2"
+    },
+    {
+      "Uid": 10,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_SAINTESS_DEMON",
+      "UnitMotion": "SPECIAL",
+      "UnitPos": "POS4"
+    },
+    {
+      "Uid": 11,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_VOYAGER_ORACLE",
+      "UnitMotion": "SPECIAL",
+      "UnitPos": "POS3"
+    },
+    {
+      "Uid": 9,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "교수는 루나와 뮤리엘 중 누구를 인터뷰할지 고민 중이다.",
+      "UnitTalk_ENG": "The Professor is deciding whether to interview Luna or Muriel.",
+      "UnitTalk_JPN": "教授は、ルナとミュリエルのどちらを取材するか悩んでいた。",
+      "UnitTalk_CHN": "教授正在烦恼要采访露娜还是缪莉尔。",
+      "UnitTalk_TWN": "教授正在煩惱要採訪露娜還是繆莉爾。",
+      "UnitTalk_FRA": "La professeure se demande qui interviewer entre Luna et Muriel.",
+      "UnitTalk_DEU": "Der Professor überlegt, wen von Luna und Muriel er interviewen soll.",
+      "UnitTalk_ESP": "El profesor duda entre Luna y Muriel.",
+      "UnitTalk_PRT": "O professor está hesitando entre entrevistar Luna ou Muriel.",
+      "UnitTalk_THA": "ผู้รับผิดชอบในการให้คำปรึกษาแก่ลูน่าและมูเรียลคือใครกันนะ?",
+      "UnitTalk_IND": "Guru sedang mempertimbangkan siapa yang akan diwawancarai antara Luna dan Muriel.",
+      "UnitTalk_VIE": "Giáo sư đang phân vân giữa Luna và Muriel.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "JumpAnchorData": [
+        {
+          "Uid": 1,
+          "JumpAnchorStringId_KOR": "분홍색 연구: 미래를 아는 예언자",
+          "JumpAnchorStringId_ENG": "Pink Research: The Oracle Who Knows the Future",
+          "JumpAnchorStringId_JPN": "桃色の研究：未来を知る予言者",
+          "JumpAnchorStringId_CHN": "粉红研究：知晓未来的预言者",
+          "JumpAnchorStringId_TWN": "粉紅研究：知曉未來的預言者",
+          "JumpAnchorStringId_FRA": "Étude rose : Prophète connaissant l'avenir",
+          "JumpAnchorStringId_DEU": "Rosa Forschung: Prophet der Zukunft",
+          "JumpAnchorStringId_ESP": "Estudio Rosa: Profeta que conoce el futuro",
+          "JumpAnchorStringId_PRT": "Estudo Rosa: Profeta do Futuro",
+          "JumpAnchorStringId_THA": "งานวิจัยสีชมพู: ผู้หยั่งรู้",
+          "JumpAnchorStringId_IND": "Studi Merah Jambu: Peramal Masa Depan",
+          "JumpAnchorStringId_VIE": "Nghiên cứu Hồng: Nhà tiên tri biết tương lai",
+          "JumpAnchorId": "REWARD_ANCHOR_1"
+        },
+        {
+          "Uid": 2,
+          "JumpAnchorStringId_KOR": "분홍색 연구: 모노리스 교단의 성녀",
+          "JumpAnchorStringId_ENG": "Pink Research: The Saintess of the Monolith Order",
+          "JumpAnchorStringId_JPN": "桃色の研究：モノリス教団の聖女",
+          "JumpAnchorStringId_CHN": "粉红研究：莫诺利斯教团的圣女",
+          "JumpAnchorStringId_TWN": "粉紅研究：莫諾利斯教團的聖女",
+          "JumpAnchorStringId_FRA": "Lien : Sainte de l'Ordre Monolithe",
+          "JumpAnchorStringId_DEU": "Rosa Forschung: Heilige des Monolithenordens",
+          "JumpAnchorStringId_ESP": "Vínculo de color púrpura: Santa de la Orden Monolítica",
+          "JumpAnchorStringId_PRT": "Estudo Rosa: Santa da Ordem Monolítica",
+          "JumpAnchorStringId_THA": "ความสัมพันธ์สีม่วง: นักบุญแห่งคณะโมโนลิธ",
+          "JumpAnchorStringId_IND": "Penelitian Merah: Saintess Ordo Monolith",
+          "JumpAnchorStringId_VIE": "Liên kết màu tím: Thánh nữ của Giáo đoàn Monolith",
+          "JumpAnchorId": "REWARD_ANCHOR_2"
+        }
+      ]
+    },
+    {
+      "Uid": 20,
+      "JumpAnchorInfo": "JUMPANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.2,
+      "BgFadeInStartCol": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "BgFadeInCol": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "BgFadeInTime": 0.2,
+      "CutsceneClear": "CLEARTEXT"
+    },
+    {
+      "Uid": 16,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARUNIT",
+      "UnitStrId": "NKM_UNIT_NPC_SAINTESS_DEMON"
+    },
+    {
+      "Uid": 26,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_PROFESSOR",
+      "UnitPos": "POS7"
+    },
+    {
+      "Uid": 25,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_VOYAGER_ORACLE",
+      "UnitPos": "POS8"
+    },
+    {
+      "Uid": 19,
+      "WaitClick": false,
+      "WaitTime": 0.2,
+      "BgFadeOutCol": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "BgFadeOutTime": 0.2
+    },
+    {
+      "Uid": 12,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_PROFESSOR",
+      "UnitMotion": "SMILE",
+      "EmotionEffect": "EMARK",
+      "AutoHighlight": "LIGHT"
+    },
+    {
+      "Uid": 13,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_VOYAGER_ORACLE",
+      "UnitMotion": "SMILE",
+      "EmotionEffect": "FUN",
+      "AutoHighlight": "LIGHT"
+    },
+    {
+      "Uid": 6,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "루나에게 교수는 깊은 인상을 받은 듯하다.",
+      "UnitTalk_ENG": "Luna seems to have left a deep impression on the Professor.",
+      "UnitTalk_JPN": "教授は、ルナに深い印象を受けたようだった。",
+      "UnitTalk_CHN": "教授似乎对露娜留下了深刻的印象。",
+      "UnitTalk_TWN": "教授似乎對露娜留下了深刻的印象。",
+      "UnitTalk_FRA": "Le professeur a une forte impression de Luna.",
+      "UnitTalk_DEU": "Der Professor hat einen tiefen Eindruck von Luna gewonnen.",
+      "UnitTalk_ESP": "La profesora de Luna parece haber causado una gran impresión.",
+      "UnitTalk_PRT": "O professor tem uma impressão profunda de Luna.",
+      "UnitTalk_THA": "การให้คำปรึกษาแก่ลูน่าทำให้ฉันได้รับความประทับใจอันลึกซึ้ง",
+      "UnitTalk_IND": "Guru merasakan kesan mendalam dari Luna.",
+      "UnitTalk_VIE": "Giáo sư cảm thấy ấn tượng sâu sắc với Luna.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 22,
+      "JumpAnchorInfo": "JUMPANCHOR_2",
+      "WaitClick": false,
+      "WaitTime": 0.2,
+      "BgFadeInStartCol": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "BgFadeInCol": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "BgFadeInTime": 0.2,
+      "CutsceneClear": "CLEARTEXT"
+    },
+    {
+      "Uid": 17,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARUNIT",
+      "UnitStrId": "NKM_UNIT_NPC_VOYAGER_ORACLE",
+      "AutoHighlight": "DARK"
+    },
+    {
+      "Uid": 24,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_PROFESSOR",
+      "UnitPos": "POS7"
+    },
+    {
+      "Uid": 23,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_SAINTESS_DEMON",
+      "UnitPos": "POS8"
+    },
+    {
+      "Uid": 21,
+      "WaitClick": false,
+      "WaitTime": 0.2,
+      "BgFadeOutCol": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "BgFadeOutTime": 0.2
+    },
+    {
+      "Uid": 15,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_PROFESSOR",
+      "UnitMotion": "SMILE",
+      "EmotionEffect": "EMARK",
+      "AutoHighlight": "LIGHT"
+    },
+    {
+      "Uid": 14,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_SAINTESS_DEMON",
+      "UnitMotion": "NORMAL",
+      "EmotionEffect": "FUN",
+      "AutoHighlight": "LIGHT"
+    },
+    {
+      "Uid": 7,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "뮤리엘에게 교수는 큰 흥미를 느낀 듯하다.",
+      "UnitTalk_ENG": "Muriel seems to have greatly piqued the Professor's interest.",
+      "UnitTalk_JPN": "教授は、ミュリエルに強い興味を抱いたようだった。",
+      "UnitTalk_CHN": "教授似乎对缪莉尔产生了极大的兴趣。",
+      "UnitTalk_TWN": "教授似乎對繆莉爾產生了極大的興趣。",
+      "UnitTalk_FRA": "Le professeur semblait très intéressé par Muriel.",
+      "UnitTalk_DEU": "Der Professor scheint großes Interesse an Muriel zu haben.",
+      "UnitTalk_ESP": "Al profesor le interesó Muriel.",
+      "UnitTalk_PRT": "O professor parece muito interessado em Muriel.",
+      "UnitTalk_THA": "การให้คำปรึกษาแก่มูเรียลทำให้ฉันรู้สึกสนใจอย่างมาก",
+      "UnitTalk_IND": "Guru merasakan ketertarikan besar pada Muriel.",
+      "UnitTalk_VIE": "Giáo sư tỏ ra rất tò mò về Muriel.",
+      "TalkTime": 0.03,
+      "AutoHighlight": "LIGHT"
+    },
+    {
+      "Uid": 5,
+      "JumpAnchorInfo": "JUMPANCHOR_FINISH",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARALL"
+    },
+    {
+      "Uid": 18,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "AutoHighlight": "LIGHT"
+    }
+  ]
+}

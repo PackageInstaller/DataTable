@@ -1,0 +1,74 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_B",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_HOODLUM_TORCH_BLACK_EVENT_03",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -100,
+              "NST_TURN_SPEED" : -15
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_HOODLUM_CROWBAR_BLACK_EVENT_03",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_TURN_SPEED" : -15
+            }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_HOODLUM_TORCH_BLACK_EVENT_03",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -100,
+              "NST_TURN_SPEED" : -15
+            }
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_ODYSSEY",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_HOODLUM_TORCH_BLACK_EVENT_03",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 3000,
+              "NST_TURN_SPEED" : -15
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_CARBONPUNK_LORD_BLACK_BOSS_CHALLENGE_03",
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AddStatData": {
+              "NST_NV_RATE_HP": -1000,
+              "NST_TURN_SPEED" : -20
+            }
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_HOODLUM_TORCH_BLACK_EVENT_03",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 3000,
+              "NST_TURN_SPEED" : -15
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

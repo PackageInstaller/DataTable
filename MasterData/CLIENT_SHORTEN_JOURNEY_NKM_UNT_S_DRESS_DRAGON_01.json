@@ -1,0 +1,37 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNT_S_DRESS_DRAGON_01",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_JOURNEY_DRESS_DRAGON_01.png"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "우울해하던 레이시는 오늘이 운수 좋은 날이라며 웃게 되었다.",
+      "UnitTalk_ENG": "Lacy had been feeling down, but now she's smiling. Today's her lucky day.",
+      "UnitTalk_JPN": "ふさぎ込んでいたレイシーも、今日は運の良い日だと笑顔を見せた。",
+      "UnitTalk_CHN": "原本闷闷不乐的莱希，笑着说今天其实是运气好的一天。",
+      "UnitTalk_TWN": "原本悶悶不樂的萊希，笑著說今天其實是運氣好的一天。",
+      "UnitTalk_FRA": "Lacy, qui était mélancolique, sourit en disant que c'était son jour de chance.",
+      "UnitTalk_DEU": "Die trübsinnige Lacy lächelte und nannte heute ihren Glückstag.",
+      "UnitTalk_ESP": "Lacy, desanimada, sonrió diciendo que hoy era su día de suerte.",
+      "UnitTalk_PRT": "Lacy, antes desanimada, sorriu, dizendo que hoje é o seu dia de sorte.",
+      "UnitTalk_THA": "เลซี่ที่เคยหดหู่ยิ้มออก พร้อมบอกว่าวันนี้เป็นวันโชคดี",
+      "UnitTalk_IND": "Lacy yang tadinya murung tersenyum, berkata hari ini hari keberuntungannya.",
+      "UnitTalk_VIE": "Lacy đang u sầu liền mỉm cười nói hôm nay là ngày may mắn.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 4,
+      "WaitClick": false,
+      "WaitTime": 0.0
+    }
+  ]
+}

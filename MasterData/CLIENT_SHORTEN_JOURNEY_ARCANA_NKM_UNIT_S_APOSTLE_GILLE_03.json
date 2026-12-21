@@ -1,0 +1,53 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_APOSTLE_GILLE_03",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "ContentsTag": "DEV_OPEN",
+      "CutsceneStrId": "JOURNEY_ARCANA_NKM_UNIT_S_APOSTLE_GILLE_03",
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_BACK_STREET_RAIN_2.png",
+      "UnitStrId": "NKM_UNIT_NPC_APOSTLE_GILLE",
+      "UnitMotion": "SMILE",
+      "EmotionEffect": "FUN"
+    },
+    {
+      "Uid": 2,
+      "ContentsTag": "DEV_OPEN",
+      "CutsceneStrId": "JOURNEY_ARCANA_NKM_UNIT_S_APOSTLE_GILLE_03",
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "길레와 함께 비 내리는 축제를 즐겼다.",
+      "UnitTalk_ENG": "Gille and I spent the day exploring the festival together under the pouring rain.",
+      "UnitTalk_JPN": "ギーレと一緒に、雨の降る祭りを楽しんだ。",
+      "UnitTalk_CHN": "与吉莱一起享受了雨中的庆典。",
+      "UnitTalk_TWN": "與吉萊一起享受了雨中的慶典。",
+      "UnitTalk_FRA": "J'ai profité du festival sous la pluie avec Gille.",
+      "UnitTalk_DEU": "Gille und ich haben den Regenfest genossen.",
+      "UnitTalk_ESP": "Disfruté el festival de la lluvia con Gille.",
+      "UnitTalk_PRT": "Desfrutei do festival chuvoso com Gille.",
+      "UnitTalk_THA": "เพลิดเพลินกับงานเทศกาลที่มีฝนตกไปกับกิลเล่",
+      "UnitTalk_IND": "Gille dan aku menikmati festival hujan bersama.",
+      "UnitTalk_VIE": "Cả hai đã tận hưởng lễ hội trong mưa cùng Gille.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 4,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARUNIT"
+    },
+    {
+      "Uid": 3,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "AutoHighlight": "LIGHT"
+    }
+  ]
+}

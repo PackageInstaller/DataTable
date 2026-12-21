@@ -205,6 +205,21 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "FacilityType" : "FACILITY_ACCRUE",
+          "FacilityLevel" : 14,
+          "LevelMax" : 12,
+          "BonusType" : "ACCRUE_BONUS_REWARD_01",
+          "BonusValue" : 1000,
+          "FacilityReqItem" : 
+          [
+            {
+              "FacilityReqItemId" : 525,
+              "FacilityReqItemValue" : 10
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "FacilityType" : "FACILITY_SYNCHRO",
           "FacilityName" : "SI_FACILITY_SYNCHRO",
           "FacilityDesc" : "SI_FACILITY_SYNCHRO_DESC",
@@ -365,6 +380,36 @@
           "LevelMax" : 5,
           "BonusType" : "ADVANCED_CRAFT_LIST_LEVEL",
           "BonusValue" : 2,
+          "FacilityReqItem" : 
+          [
+            {
+              "FacilityReqItemId" : 524,
+              "FacilityReqItemValue" : 10
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "FacilityType" : "FACILITY_CRAFT",
+          "FacilityLevel" : 8,
+          "LevelMax" : 5,
+          "BonusType" : "CRAFT_LIST_LEVEL",
+          "BonusValue" : 8,
+          "FacilityReqItem" : 
+          [
+            {
+              "FacilityReqItemId" : 524,
+              "FacilityReqItemValue" : 10
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "FacilityType" : "FACILITY_CRAFT",
+          "FacilityLevel" : 9,
+          "LevelMax" : 5,
+          "BonusType" : "CRAFT_LIST_LEVEL",
+          "BonusValue" : 9,
           "FacilityReqItem" : 
           [
             {
@@ -609,6 +654,51 @@
           "ContentsTag" : "MAIN_OPEN",
           "FacilityType" : "FACILITY_DISPATCH",
           "FacilityLevel" : 12,
+          "LevelMax" : 7,
+          "BonusType" : "DISPATCH_TASK_LIMIT_ADD",
+          "BonusValue" : 1,
+          "FacilityReqItem" : 
+          [
+            {
+              "FacilityReqItemId" : 523,
+              "FacilityReqItemValue" : 10
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "FacilityType" : "FACILITY_DISPATCH",
+          "FacilityLevel" : 13,
+          "LevelMax" : 7,
+          "BonusType" : "DISPATCH_LIST_LEVEL",
+          "BonusValue" : 13,
+          "FacilityReqItem" : 
+          [
+            {
+              "FacilityReqItemId" : 523,
+              "FacilityReqItemValue" : 10
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "FacilityType" : "FACILITY_DISPATCH",
+          "FacilityLevel" : 14,
+          "LevelMax" : 7,
+          "BonusType" : "DISPATCH_LIST_LEVEL",
+          "BonusValue" : 14,
+          "FacilityReqItem" : 
+          [
+            {
+              "FacilityReqItemId" : 523,
+              "FacilityReqItemValue" : 10
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "FacilityType" : "FACILITY_DISPATCH",
+          "FacilityLevel" : 15,
           "LevelMax" : 7,
           "BonusType" : "DISPATCH_TASK_LIMIT_ADD",
           "BonusValue" : 1,

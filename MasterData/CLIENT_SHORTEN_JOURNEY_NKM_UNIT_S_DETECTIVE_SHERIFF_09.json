@@ -1,0 +1,33 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_09",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_WELL_DIRAC.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SPECIAL"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "마지막 시험을 앞두고 그웬과 함께 결의를 다졌다.",
+      "UnitTalk_ENG": "Before the final trial, Gwen and I gathered our resolve.",
+      "UnitTalk_JPN": "最終試験を前に、グウェンと共に決意を固めた。",
+      "UnitTalk_CHN": "在最终考验之际，与克温一起坚定了决心。",
+      "UnitTalk_TWN": "在最終考驗之際，與克溫一起堅定了決心。",
+      "UnitTalk_FRA": "J'ai pris ma résolution avec Gwen pour le dernier examen.",
+      "UnitTalk_DEU": "Ich fasste mit Gwen vor der letzten Prüfung neuen Mut.",
+      "UnitTalk_ESP": "Me preparé junto a Gwen para el último examen.",
+      "UnitTalk_PRT": "Jurei e Gwen se comprometeram antes do último teste.",
+      "UnitTalk_THA": "เตรียมใจก่อนสอบครั้งสุดท้ายกับเกว็น",
+      "UnitTalk_IND": "Bertekad bersama Gwen hadapi ujian akhir.",
+      "UnitTalk_VIE": "Cùng Gwen quyết tâm trước kỳ thi cuối.",
+      "TalkTime": 0.03
+    }
+  ]
+}

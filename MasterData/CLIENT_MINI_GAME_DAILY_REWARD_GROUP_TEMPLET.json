@@ -1,0 +1,33 @@
+﻿{
+    "$schema" :"../../../../../DataSchema/Exported.jsonc",
+    "$comment": "name: MINI_GAME/MINI_GAME_DAILY_REWARD_GROUP_TEMPLET",
+    "_Version": 0,
+    "Data": [
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 1,
+          "ReqPoint" : 3000,
+          "DailyReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 20
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 1,
+          "ReqPoint" : 1000,
+          "DailyReward" : 
+          [
+            {
+              "RewardItemId" : 103,
+              "RewardItemCount" : 20
+            }
+          ]
+        }
+    ]
+}

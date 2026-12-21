@@ -1,0 +1,39 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_05",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_JOURNEY_DARK_UNKNOWN_01.png",
+      "UnitTalk_FRA": "Elle rencontra <color=#F7BE45>Ashera</color> et se retrouva face à elle-même, confuse.",
+      "UnitTalk_DEU": "<color=#F7BE45>Ashera</color> zu treffen, war, sich selbst im Chaos wiederzufinden.",
+      "UnitTalk_ESP": "Ella, al encontrarse con <color=#F7BE45>Asherah</color>, se enfrentó a sí misma en confusión.",
+      "UnitTalk_PRT": "Ela viu <color=#F7BE45>Asherah</color> e encontrou-se em confusão.",
+      "UnitTalk_THA": "เธอได้พบกับ <color=#F7BE45>อาเซรา</color> และเผชิญหน้ากับความสับสนของตัวเอง",
+      "UnitTalk_IND": "Dia bertemu <color=#F7BE45>Asherah</color> dan menghadapi dirinya yang kebingungan.",
+      "UnitTalk_VIE": "Cô ấy đã đối mặt với chính mình trong sự bối rối khi gặp <color=#F7BE45>Asherah</color>."
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "<color=#F7BE45>아세라</color>를 만난 그녀는 혼란스러운 자신을 마주했다.",
+      "UnitTalk_ENG": "An encounter with <color=#F7BE45>Asherah</color> forces her to face her confused self.",
+      "UnitTalk_JPN": "<color=#F7BE45>「アセラ」</color>に出会った彼女は、混乱する自分自身と向き合った。",
+      "UnitTalk_CHN": "遇见<color=#F7BE45>亚瑟菈</color>后，她面对了内心混乱的自己。",
+      "UnitTalk_TWN": "遇見<color=#F7BE45>亞瑟菈</color>後，她面對了內心混亂的自己。",
+      "UnitTalk_FRA": "En rencontrant <color=#F7BE45>Asherah</color>, elle a fait face à sa propre confusion.",
+      "UnitTalk_DEU": "Sie traf <color=#F7BE45>Asera</color> und sah sich selbst verwirrt gegenüber.",
+      "UnitTalk_ESP": "Al encontrarse con <color=#F7BE45>Asera</color>, se enfrentó a sí misma en confusión.",
+      "UnitTalk_PRT": "Ela encontrou <color=#F7BE45>Asera</color> e confrontou a si mesma confusa.",
+      "UnitTalk_THA": "เธอได้พบกับ <color=#F7BE45>อาเซรา</color> และเผชิญหน้ากับความสับสนของตัวเอง",
+      "UnitTalk_IND": "Saat bertemu <color=#F7BE45>Asherah</color>, dia menghadapi dirinya yang bingung.",
+      "UnitTalk_VIE": "Gặp <color=#F7BE45>Asera</color>, cô ấy đối mặt với chính mình trong mớ hỗn độn.",
+      "TalkTime": 0.03
+    }
+  ]
+}

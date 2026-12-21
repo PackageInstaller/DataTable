@@ -10,7 +10,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_TRAINING",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD"
     },
     {
@@ -31,7 +31,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color>บอกว่าที่พลาดระหว่างฝึกซ้อมก็เพราะสมาธิหลุดไปเท่านั้นเอง อยากลองอีกครั้ง ได้ไหมคะ?",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> mengklaim dia hanya membuat kesalahan selama latihan karena fokusnya terganggu, dan ingin mencoba lagi. Haruskah aku mengizinkannya?",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> nói rằng cô ấy chỉ mắc lỗi trong lúc huấn luyện vì mất tập trung, và muốn thử lại. Liệu có ổn không?",
-      "UnitTalk_HIN": "प्रशिक्षण के दौरान <color=#F7BE45>[CHARACTER_NAME]</color> ने दावा किया कि उसका ध्यान भटकने के कारण उससे गलती हुई, और वह फिर से कोशिश करना चाहती है। क्या यह ठीक रहेगा?",
       "TalkTime": 0.03
     },
     {
@@ -55,7 +54,6 @@
           "JumpAnchorStringId_THA": "พอแค่นี้ก่อนดีกว่า",
           "JumpAnchorStringId_IND": "Mari kita sudahi hari ini.",
           "JumpAnchorStringId_VIE": "Hôm nay đến đây thôi.",
-          "JumpAnchorStringId_HIN": "आज के लिए बस इतना ही।",
           "JumpAnchorId": "REWARD_ANCHOR_1"
         },
         {
@@ -72,7 +70,6 @@
           "JumpAnchorStringId_THA": "แน่ใจนะว่าจะไปต่อ?",
           "JumpAnchorStringId_IND": "Apa kamu yakin ingin melanjutkan?",
           "JumpAnchorStringId_VIE": "Cô chắc chắn muốn tiếp tục chứ?",
-          "JumpAnchorStringId_HIN": "क्या आप वाकई जारी रखना चाहते हैं?",
           "JumpAnchorId": "REWARD_ANCHOR_2"
         },
         {
@@ -89,7 +86,6 @@
           "JumpAnchorStringId_THA": "มอบโพชั่นพลังชีวิตให้",
           "JumpAnchorStringId_IND": "Memberikan Ramuan Vitalitas.",
           "JumpAnchorStringId_VIE": "Đưa một lọ Thuốc Hồi Sức.",
-          "JumpAnchorStringId_HIN": "एक जीवन शक्ति औषधि दी।",
           "JumpAnchorId": "REWARD_ANCHOR_3"
         }
       ]
@@ -101,7 +97,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_SUCCESS",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL",
       "EmotionEffect": "FUN"
     },
@@ -123,7 +119,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color>ตัดสินใจหยุดฝึกซ้อมและพักผ่อน",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> memutuskan untuk menghentikan latihan dan beristirahat.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> quyết định dừng huấn luyện và nghỉ ngơi.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> ने प्रशिक्षण बंद करने और आराम करने का फैसला किया।",
       "TalkTime": 0.03
     },
     {
@@ -133,7 +128,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_FAIL",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "EmotionEffect": "STRESS"
     },
@@ -155,7 +150,6 @@
       "UnitTalk_THA": "แม้จะตัดสินใจพักผ่อนแล้ว แต่<color=#F7BE45>[CHARACTER_NAME]</color>ก็ยังดูเหมือนจะรู้สึกว่ายังไม่เต็มที่",
       "UnitTalk_IND": "Aku memutuskan untuk istirahat, tapi sepertinya <color=#F7BE45>[CHARACTER_NAME]</color> masih merasa kecewa.",
       "UnitTalk_VIE": "Mặc dù đã quyết định nghỉ ngơi, <color=#F7BE45>[CHARACTER_NAME]</color> vẫn có vẻ không hài lòng.",
-      "UnitTalk_HIN": "हालांकि उसने आराम करने का फैसला किया, <color=#F7BE45>[CHARACTER_NAME]</color> अभी भी असंतुष्ट लग रही थी।",
       "TalkTime": 0.03
     },
     {
@@ -165,7 +159,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2_SUCCESS",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE",
       "EmotionEffect": "FUN"
     },
@@ -187,7 +181,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> กลับไปฝึกฝนและประสบความสำเร็จ",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> mencoba lagi dan mencapai hasil yang solid.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> đã thử lại và đạt được kết quả tốt.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> ने फिर से कोशिश की और ठोस परिणाम हासिल किए।",
       "TalkTime": 0.03
     },
     {
@@ -197,7 +190,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2_FAIL",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "EmotionEffect": "STRESS"
     },
@@ -219,7 +212,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color>ลองอีกครั้งแต่ก็ยังล้มเหลว",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> mencoba lagi tetapi gagal sekali lagi.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> đã thử lại nhưng lại thất bại một lần nữa.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> ने फिर से कोशिश की लेकिन एक बार फिर असफल रही।",
       "TalkTime": 0.03
     },
     {
@@ -229,7 +221,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_3",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE"
     },
     {
@@ -245,12 +237,11 @@
       "UnitTalk_TWN": "<color=#F7BE45>[CHARACTER_NAME]</color>喝了藥水後，氣色明顯好轉。",
       "UnitTalk_FRA": "<color=#F7BE45>[CHARACTER_NAME]</color> a bu la potion et son teint s'est éclairci.",
       "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color>s Teint verbesserte sich sichtlich, nachdem sie den Trank getrunken hatte.",
-      "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> bebió la poción y su tez se iluminó.",
-      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> bebeu uma poção e seu semblante melhorou.",
+      "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> bebió la poción y su complexión mejoró.",
+      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> bebeu a poção e recuperou a cor.",
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ดื่มยาแล้วหน้าตาผ่องใสขึ้น",
-      "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> meminum ramuan itu dan wajahnya menjadi cerah.",
+      "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> meminum ramuan itu dan wajahnya tampak lebih cerah.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> uống potion, sắc mặt tươi tắn hẳn lên.",
-      "UnitTalk_HIN": "औषधि पीने के बाद <color=#F7BE45>[CHARACTER_NAME]</color> का रंग स्पष्ट रूप से सुधर गया।",
       "TalkTime": 0.03
     }
   ]

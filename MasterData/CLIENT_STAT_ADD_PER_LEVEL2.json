@@ -661,6 +661,15 @@
           }
         },
         {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_VOYAGER_STRANIS_BOSS_EASY_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MAID_SCISSORS_BOSS_NORMAL_01",
           "StatAddPerLevelData" : 
           {
@@ -860,6 +869,15 @@
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_COUNTERSIDE_ROSARIA_BOSS_NORMAL_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_VOYAGER_STRANIS_BOSS_NORMAL_01",
           "StatAddPerLevelData" : 
           {
             "NST_HP" : 0,
@@ -1076,6 +1094,15 @@
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_COUNTERSIDE_ROSARIA_BOSS_HARD_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_VOYAGER_STRANIS_BOSS_HARD_01",
           "StatAddPerLevelData" : 
           {
             "NST_HP" : 0,
@@ -2083,6 +2110,96 @@
           }
         },
         {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_BELLWETHER_HORN_BLACK_BOSS_OP_41",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 210,
+            "NST_ATK" : 16,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_USURPER_CHAIR_BLACK_BOSS_OP_42",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 210,
+            "NST_ATK" : 16,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_PILGRIM_ALIEN_BLACK_BOSS_OP_43",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 210,
+            "NST_ATK" : 16,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_PUNISHER_ARMOR_BLACK_BOSS_OP_44",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 210,
+            "NST_ATK" : 16,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_TUNER_CROWN_PURPLE_BOSS_OP_45",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 210,
+            "NST_ATK" : 16,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_FALLEN_SHIELD_BLACK_BOSS_OP_46",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 210,
+            "NST_ATK" : 16,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_PUNISHER_HANDS_BLACK_BOSS_OP_47",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 210,
+            "NST_ATK" : 16,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_EXCEED_EYES_BLACK_BOSS_OP_48",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 210,
+            "NST_ATK" : 16,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_BELLWETHER_HORN_BLACK_BOSS_OP_49",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 210,
+            "NST_ATK" : 16,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_USURPER_CHAIR_BLACK_BOSS_OP_50",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 210,
+            "NST_ATK" : 16,
+            "NST_DEF" : 1
+          }
+        },
+        {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_00",
           "StatAddPerLevelData" : 
           {
@@ -2095,53 +2212,62 @@
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_01",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 17,
+            "NST_ATK" : 5,
+            "NST_DEF" : 2
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_02",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 17,
+            "NST_ATK" : 5,
+            "NST_DEF" : 2
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_03",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 17,
+            "NST_ATK" : 5,
+            "NST_DEF" : 2
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_04",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 17,
+            "NST_ATK" : 5,
+            "NST_DEF" : 2
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_05",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 17,
+            "NST_ATK" : 5,
+            "NST_DEF" : 2
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_06",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
+            "NST_HP" : 17,
+            "NST_ATK" : 5,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_08",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 17,
+            "NST_ATK" : 5,
             "NST_DEF" : 0
           }
         },
@@ -2149,9 +2275,9 @@
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_SAINTESS_ELF_ELITE_MAINSTORY_03",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 72,
+            "NST_ATK" : 8,
+            "NST_DEF" : 3
           }
         },
         {
@@ -2167,8 +2293,17 @@
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_ELITE_06",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
+            "NST_HP" : 72,
+            "NST_ATK" : 8,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_ELITE_08",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 72,
+            "NST_ATK" : 8,
             "NST_DEF" : 0
           }
         },
@@ -2203,81 +2338,81 @@
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_VOIDREAPER_SCYTHE_BLACK_BOSS_MAINSTORY_01",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_01",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_S_VOYAGER_ORACLE_MAINSTORY_02",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_CRUNNADUN_AXE_BLACK_BOSS_MAINSTORY_02",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_HAPPY68_PEACE_BLACK_BOSS_MAINSTORY_02",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_HAPPY68_MAD_BLACK_BOSS_MAINSTORY_02",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STELLAR_THIEF_BOSS_MAINSTORY_03",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_SAINTESS_DEMON_BOSS_MAINSTORY_03",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_VOYAGER_STRANIS_BOSS_MAINSTORY_03",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
@@ -2293,71 +2428,71 @@
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_CONSTRUCT_WRENCH_BOSS_MAINSTORY_04",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_PERSES_SWORD_GREEN_BOSS_MAINSTORY_04",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MAID_LANTERN_BOSS_MAINSTORY_04",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOGULUS_CROWN_BLACK_BOSS_MAINSTORY_04",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MONUMENT_TOTEM_BLACK_BOSS_MAINSTORY_05",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_TYRIA_BOSS_MAINSTORY_05",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_05",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
-            "NST_DEF" : 0
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 4
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_OLBERS_JOUST_BOSS_MAINSTORY_06",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
             "NST_DEF" : 0
           }
         },
@@ -2383,8 +2518,8 @@
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_DEMORAIGIS_CORE_BLACK_BOSS_MAINSTORY_07",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
             "NST_DEF" : 0
           }
         },
@@ -2392,13 +2527,22 @@
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_DEMORAIGIS_CORE_LIGHT_BOSS_MAINSTORY_07",
           "StatAddPerLevelData" : 
           {
-            "NST_HP" : 0,
-            "NST_ATK" : 0,
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
             "NST_DEF" : 0
           }
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_DEMORAIGIS_CORE_DARK_BOSS_MAINSTORY_07",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_DARK_UNKNOWN_BOSS_MAINSTORY_07_02",
           "StatAddPerLevelData" : 
           {
             "NST_HP" : 0,
@@ -2407,7 +2551,61 @@
           }
         },
         {
-          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_DARK_UNKNOWN_BOSS_MAINSTORY_07_02",
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_PUNISHER_HANDS_BLACK_BOSS_MAINSTORY_08",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_08",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_MAINSTORY_08",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 126,
+            "NST_ATK" : 11,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_04_1",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 17,
+            "NST_ATK" : 5,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_MAINSTORY_STANDARD_05_1",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 17,
+            "NST_ATK" : 5,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_05_EVENT",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_MAINSTORY_08_EVENT",
           "StatAddPerLevelData" : 
           {
             "NST_HP" : 0,
@@ -3316,6 +3514,24 @@
           }
         },
         {
+          "StatAddPerLevelStrID" : "SAPL_NKM_UNIT_MON_ARCHON_SPEAR_EQUIP3_21",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 12,
+            "NST_ATK" : 5,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_NKM_UNIT_MON_ARCHON_SPEAR_EQUIP3_22",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 12,
+            "NST_ATK" : 5,
+            "NST_DEF" : 1
+          }
+        },
+        {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_01",
           "StatAddPerLevelData" : 
           {
@@ -3488,6 +3704,24 @@
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_20",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_21",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_SNOW_WHITE_BOSS_EQUIP2_22",
           "StatAddPerLevelData" : 
           {
             "NST_HP" : 140,
@@ -3676,6 +3910,24 @@
           }
         },
         {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_BOSS_EQUIP1_21",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_BOSS_EQUIP1_22",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
           "StatAddPerLevelStrID" : "SAPL_NKM_UNIT_MON_PERSES_SWORD_BOSS_EQUIP3_01",
           "StatAddPerLevelData" : 
           {
@@ -3848,6 +4100,24 @@
         },
         {
           "StatAddPerLevelStrID" : "SAPL_NKM_UNIT_MON_PERSES_SWORD_BOSS_EQUIP3_20",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_NKM_UNIT_MON_PERSES_SWORD_BOSS_EQUIP3_21",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_NKM_UNIT_MON_PERSES_SWORD_BOSS_EQUIP3_22",
           "StatAddPerLevelData" : 
           {
             "NST_HP" : 140,
@@ -4571,7 +4841,7 @@
           "StatAddPerLevelData" : 
           {
             "NST_HP" : 142,
-            "NST_ATK" : 12,
+            "NST_ATK" : 11,
             "NST_DEF" : 1
           }
         },
@@ -4622,6 +4892,60 @@
         },
         {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_SHADOW_FORCE_BLACK_COSMO_03",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_TOMB_CROSS_BLACK_COSMO_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_TOMB_CROSS_BLACK_COSMO_02",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_TOMB_CROSS_BLACK_COSMO_03",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_WEAPON_BLADE_BLACK_COSMO_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_WEAPON_BLADE_BLACK_COSMO_02",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_WEAPON_BLADE_BLACK_COSMO_03",
           "StatAddPerLevelData" : 
           {
             "NST_HP" : 0,
@@ -4900,6 +5224,141 @@
           }
         },
         {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_DOOMSDAY_BEAST_BLACK_BOSS_COSMO_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_DOOMSDAY_BEAST_BLACK_BOSS_COSMO_02",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_DOOMSDAY_BEAST_BLACK_BOSS_COSMO_03",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_CORRUPTED_TREE_PURPLE_BOSS_COSMO_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_CORRUPTED_TREE_PURPLE_BOSS_COSMO_02",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_CORRUPTED_TREE_PURPLE_BOSS_COSMO_03",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MAID_LANTERN_DARK_BOSS_COSMO_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MAID_LANTERN_DARK_BOSS_COSMO_02",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MAID_LANTERN_DARK_BOSS_COSMO_03",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_WHITE_BOSS_COSMO_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_WHITE_BOSS_COSMO_02",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_WHITE_BOSS_COSMO_03",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_COSMO_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_COSMO_02",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_COSMO_03",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 0,
+            "NST_ATK" : 0,
+            "NST_DEF" : 0
+          }
+        },
+        {
           "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STRIKER_GUILDRAID_STANDARD_01",
           "StatAddPerLevelData" : 
           {
@@ -5104,6 +5563,312 @@
             "NST_HP" : 126,
             "NST_ATK" : 11,
             "NST_DEF" : 0
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_02",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_03",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_04",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_05",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_06",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_02",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_03",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_04",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_05",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_06",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_02",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_03",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_04",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_05",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_06",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 12,
+            "NST_ATK" : 5,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_02",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 12,
+            "NST_ATK" : 5,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_03",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 12,
+            "NST_ATK" : 5,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_04",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 12,
+            "NST_ATK" : 5,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_05",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 12,
+            "NST_ATK" : 5,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_06",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 12,
+            "NST_ATK" : 5,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 26,
+            "NST_ATK" : 7,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_02",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 26,
+            "NST_ATK" : 7,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_03",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 26,
+            "NST_ATK" : 7,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_04",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 26,
+            "NST_ATK" : 7,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_STALKER_SKELETON_BLACK_EXILE_EVENT_05",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 26,
+            "NST_ATK" : 7,
+            "NST_DEF" : 1
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_01",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_02",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_03",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_04",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
+          }
+        },
+        {
+          "StatAddPerLevelStrID" : "SAPL_UNIT_MON_APOSTLE_GILLE_BOSS_EXILE_EVENT_05",
+          "StatAddPerLevelData" : 
+          {
+            "NST_HP" : 140,
+            "NST_ATK" : 11,
+            "NST_DEF" : 2
           }
         }
     ]

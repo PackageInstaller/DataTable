@@ -1,0 +1,32 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_PROFESSOR_07",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_JOURNEY_DETECTIVE_PROFESSOR_03.png"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "교수와 목숨의 가치에 대해 이야기했다.",
+      "UnitTalk_ENG": "I spoke with the Professor about the value of life.",
+      "UnitTalk_JPN": "教授と命の価値について語り合った。",
+      "UnitTalk_CHN": "与教授讨论了生命的价值。",
+      "UnitTalk_TWN": "與教授討論了生命的價值。",
+      "UnitTalk_FRA": "J'ai parlé de la valeur de la vie du professeur.",
+      "UnitTalk_DEU": "Ich sprach mit dem Professor über den Wert des Lebens.",
+      "UnitTalk_ESP": "Hablé del valor de la vida y del profesor.",
+      "UnitTalk_PRT": "Conversei sobre o valor da vida com o professor.",
+      "UnitTalk_THA": "คุยเรื่องคุณค่าของชีวิตกับศาสตราจารย์",
+      "UnitTalk_IND": "Berbicara tentang nilai profesor dan nyawa.",
+      "UnitTalk_VIE": "Nói chuyện với giáo sư về giá trị mạng sống.",
+      "TalkTime": 0.03
+    }
+  ]
+}

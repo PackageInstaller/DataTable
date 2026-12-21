@@ -1,0 +1,12 @@
+﻿{
+    "$schema" :"../../../../../DataSchema/Exported.jsonc",
+    "$comment": "name: PVP_UP_EFFECT_GROUP_TEMPLET",
+    "_Version": 0,
+    "Data": [
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PvpUpEffectGroupId" : 1,
+          "BattleEffectIdList" : [21161, 21171, 21181]
+        }
+    ]
+}

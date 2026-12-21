@@ -1,0 +1,41 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_01",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_NOA_STREET.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SAD",
+      "UnitTalk_FRA": "Elle ouvrit les yeux, rencontra le Capitaine, et le repoussa sans hésiter.",
+      "UnitTalk_DEU": "Sie wachte auf, traf den Captain, und stieß ihn ohne Zögern weg.",
+      "UnitTalk_ESP": "Al despertar, ella se encontró con el Capitán y lo apartó sin dudar.",
+      "UnitTalk_PRT": "Ela abriu os olhos, encontrou o Capitão e o empurrou sem hesitar.",
+      "UnitTalk_THA": "เธอที่ลืมตาขึ้นมาได้พบกับกัปตัน และเธอก็ผลักกัปตันออกไปอย่างไม่ลังเล",
+      "UnitTalk_IND": "Ia terbangun dan bertemu dengan kapten, lalu tanpa ragu mendorong kapten itu.",
+      "UnitTalk_VIE": "Tỉnh giấc, cô ấy đã gặp Chỉ huy, và cô ấy đã đẩy anh ta ra không chút do dự."
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "눈을 뜬 그녀가 단장을 만났고, 그녀는 여지없이 단장을 밀어내었다.",
+      "UnitTalk_ENG": "Upon awaking, she meets the Captain again, only to push him away without hesitation.",
+      "UnitTalk_JPN": "目を開けた彼女は団長と出会い、にべもなく突き放した。",
+      "UnitTalk_CHN": "睁开双眼的她遇见了团长，却依然毫不留情地将团长推开。",
+      "UnitTalk_TWN": "睜開雙眼的她遇見了團長，卻依然毫不留情地將團長推開。",
+      "UnitTalk_FRA": "À son réveil, elle rencontra le Capitaine et le repoussa sans hésiter.",
+      "UnitTalk_DEU": "Als sie die Augen öffnete, traf sie Danjang, und sie stieß Danjang ohne zu zögern weg.",
+      "UnitTalk_ESP": "Al despertar, conoció al Capitán y lo rechazó sin dudar.",
+      "UnitTalk_PRT": "Ao abrir os olhos, ela encontrou o mordomo e o empurrou sem hesitar.",
+      "UnitTalk_THA": "เมื่อเธอตื่นขึ้น เธอพบกับแดนจัง และเธอได้ผลักแดนจังออกไปอย่างไม่ลังเล",
+      "UnitTalk_IND": "Begitu terbangun, dia bertemu Kapten dan mendorongnya tanpa ragu.",
+      "UnitTalk_VIE": "Mở mắt gặp Đội trưởng, cô đã dứt khoát đẩy anh ra.",
+      "TalkTime": 0.03
+    }
+  ]
+}

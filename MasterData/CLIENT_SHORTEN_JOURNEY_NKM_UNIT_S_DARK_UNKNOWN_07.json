@@ -1,0 +1,39 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_07",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_FIREWORKS_03.png",
+      "UnitTalk_FRA": "Le festival du Nouvel An, vu encore une fois. Elle a fait un vœu différent du passé.",
+      "UnitTalk_DEU": "Das Neujahrsfest, das sie wieder besuchte. Sie wünschte sich etwas anderes als früher.",
+      "UnitTalk_ESP": "El festival de Año Nuevo que volví a ver. Ella pidió un deseo diferente al del pasado.",
+      "UnitTalk_PRT": "A Festa de Ano Novo que vi novamente. Ela fez um desejo diferente do passado.",
+      "UnitTalk_THA": "เทศกาลปีใหม่ที่ได้มาชมอีกครั้ง เธออธิษฐานขอพรที่แตกต่างจากอดีต",
+      "UnitTalk_IND": "Festival tahun baru yang kembali kusaksikan. Dia memanjatkan doa yang berbeda dari masa lalu.",
+      "UnitTalk_VIE": "Lễ hội năm mới lại được chứng kiến. Cô ấy đã ước một điều ước khác xưa."
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "또다시 구경하게 된 신년 축제. 그녀는 과거와 다른 소원을 빌었다.",
+      "UnitTalk_ENG": "Another time, another New Year's festival with him. But this time, she makes a different wish.",
+      "UnitTalk_JPN": "もう一度訪れた新年祭。彼女は、過去とは違う願いをかけた。",
+      "UnitTalk_CHN": "再次观赏新年庆典的她，许下了与过去截然不同的愿望。",
+      "UnitTalk_TWN": "再次觀賞新年慶典的她，許下了與過去截然不同的願望。",
+      "UnitTalk_FRA": "Le festival du Nouvel An, vu encore une fois. Elle a fait un vœu différent du passé.",
+      "UnitTalk_DEU": "Es ist wieder das Neujahrsfest. Sie wünschte sich etwas anderes.",
+      "UnitTalk_ESP": "El festival de Año Nuevo que volví a ver. Ella pidió un deseo diferente al del pasado.",
+      "UnitTalk_PRT": "O festival de Ano Novo que vi novamente. Ela fez um desejo diferente do passado.",
+      "UnitTalk_THA": "งานฉลองปีใหม่ที่ได้มาชมอีกครั้ง เธออธิษฐานขอพรที่แตกต่างจากอดีต",
+      "UnitTalk_IND": "Festival tahun baru yang kembali kusaksikan. Ia memanjatkan doa yang berbeda dari masa lalu.",
+      "UnitTalk_VIE": "Lễ hội năm mới lại được chứng kiến. Cô ấy đã ước một điều ước khác với quá khứ.",
+      "TalkTime": 0.03
+    }
+  ]
+}

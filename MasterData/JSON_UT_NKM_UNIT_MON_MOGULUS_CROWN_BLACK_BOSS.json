@@ -1,0 +1,466 @@
+﻿{
+    "$schema": "../../../../../../../DataSchema/UnitScript.jsonc",
+    "_Version": 5,
+    "Data": {
+      "PresetJsonFileName": "JSON_UT_NKM_UNIT_BASE_MONSTER.txt",
+      //데모라이기스 스크립트를 복사하였음
+      "UseRespawnFocus": true,
+      "HideUnitShadow": true,
+      "UnitHudHeight": 5.5,
+      "UiStates": [],
+      "BuffEffectPosition": {
+        "HEAD": 8,
+        "BODY": 3.5
+      },
+      "UnitRadius": 3.35,
+      "TargetBinderOffsetZ" : -1.5,
+      "UnitBuffEffectScale": 6,
+      "UnitBuffIndicatorOffsetY": 1.0,
+      "BattleStates": [
+        {
+          "StateName": "USN_ASTAND_FOCUS_INFO_READY",          
+          "SoundEvents": [
+            {
+              "EventFrame": 0,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_FOCUS_INFO_READY.wav"
+              ]
+            }
+          ]
+        },
+        {
+          "StateName": "USN_START",          
+          "SoundEvents": [
+            {
+              "EventFrame": 0,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START.wav"
+              ]
+            }
+          ]
+        },
+        {
+          "StateName": "USN_START_FOCUS",
+          "SoundEvents": [
+            {
+              "EventFrame": 0,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS.wav"
+              ]
+            },
+            {
+              "EventFrame": 152,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS_02.wav"
+              ]
+            },
+            {
+              "EventFrame": 203,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS_03.wav"
+              ]
+            },
+            {
+              "EventFrame": 237,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS_04.wav"
+              ]
+            },
+            {
+              "EventFrame": 272,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS_05.wav"
+              ]
+            },
+            {
+              "EventFrame": 317,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS_06.wav"
+              ]
+            },
+            {
+              "EventFrame": 372,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS_07.wav"
+              ]
+            },
+            {
+              "EventFrame": 395,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS_08.wav"
+              ]
+            },
+            {
+              "EventFrame": 460,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS_09.wav"
+              ]
+            },
+            {
+              "EventFrame": 488,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS_10.wav"
+              ]
+            },
+            {
+              "EventFrame": 527,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS_11.wav"
+              ]
+            },
+            {
+              "EventFrame": 552,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS_12.wav"
+              ]
+            },
+            {
+              "EventFrame": 584,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS_13.wav"
+              ]
+            },
+            {
+              "EventFrame": 661,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS_14.wav"
+              ]
+            },
+            {
+              "EventFrame": 720,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_START_FOCUS_15.wav"
+              ]
+            }
+          ]
+        },
+        {
+          "StateName": "USN_ATTACK",
+          "UseInternalCamera": true,
+          "StartUnitShow": {
+            "ShowOffMyTeam": true,          
+            "ShowOffEnemy": true,
+            "ShowOnTarget": true,
+            "FormationEnemy": "SFT_CENTER_TARGET_ONLY"
+          },
+          "AttackEvents": [
+            {
+              "AnimTime": true,
+              "EventFrame": 89,
+              "ReActType": "NRT_DAMAGE_B",
+              // "StopTimeAtk": 0.1,
+              // "StopTimeDef": 0.1,
+              // "CameraCrashGap": 0.1,
+              // "CameraCrashTime": 0.3,
+              "SlowSpeedDef": 0.1,
+              "EffectData": {
+                "EffectName": ""
+              }
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 149,
+              "ReActType": "NRT_DAMAGE_A",
+              "StopTimeAtk": 0.1,
+              "StopTimeDef": 0.1,
+              "CameraCrashGap": 0.3,
+              "CameraCrashTime": 0.5,
+              "SlowSpeedDef": 0.4,
+              "EffectData": {
+                "EffectName": ""
+              }
+            }
+          ],
+          "SoundEvents": [
+            {
+              "EventFrame": 3,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_ATTACK.wav"
+              ]
+            },
+            {
+              "EventFrame": 61,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_ATTACK_02.wav"
+              ]
+            },
+            {
+              "EventFrame": 66,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_ATTACK_03.wav"
+              ]
+            },
+            {
+              "EventFrame": 92,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_ATTACK_04.wav"
+              ]
+            },
+            {
+              "EventFrame": 131,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_ATTACK_05.wav"
+              ]
+            },
+            {
+              "EventFrame": 143,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_ATTACK_06.wav"
+              ]
+            },
+            {
+              "EventFrame": 177,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_ATTACK_07.wav"
+              ]
+            }
+          ]
+        },
+        {
+          "StateName": "USN_SPECIAL",
+          "StartUnitShow": {
+            "ShowOffMyTeam": true,
+            "ShowOffEnemy": true,
+            "ShowOnTarget": true,
+            "FormationEnemy": "SFT_CENTER_TARGET_ONLY"
+          },
+          "AttackEvents": [
+            {
+              "AnimTime": true,
+              "EventFrame": 174,
+              "ReActType": "NRT_DAMAGE_A",
+              "StopTimeAtk": 0.1,
+              "StopTimeDef": 0.1,
+              "CameraCrashGap": 0.3,
+              "CameraCrashTime": 0.3,
+              "EffectData": {
+                "EffectName": "",
+                "EffectHeight": "BVH_BODY"
+              }
+            }
+          ],
+          "SoundEvents": [
+            {
+              "EventFrame": 1,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_SPECIAL_ATTACK.wav"
+              ]
+            },
+            {
+              "EventFrame": 17,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_SPECIAL_ATTACK_02.wav"
+              ]
+            },
+            {
+              "EventFrame": 42,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_SPECIAL_ATTACK_03.wav"
+              ]
+            },
+            {
+              "EventFrame": 66,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_SPECIAL_ATTACK_04.wav"
+              ]
+            },
+            {
+              "EventFrame": 104,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_SPECIAL_ATTACK_05.wav"
+              ]
+            },
+            {
+              "EventFrame": 116,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_SPECIAL_ATTACK_06.wav"
+              ]
+            },
+            {
+              "EventFrame": 173,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_SPECIAL_ATTACK_07.wav"
+              ]
+            },
+            {
+              "EventFrame": 196,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_SPECIAL_ATTACK_08.wav"
+              ]
+            }
+          ]
+        },
+        {
+          "StateName": "USN_HYPER",
+          "PlaySkillCutIn": false,
+          "BattleMapSceneName": "",
+          "StartUnitShow": {            
+            "ShowUnitHudOffEnemy" :true
+          },  
+          "ShowEvents": [
+            {
+              "AnimTime": false,
+              "EventFrame": 157,
+              "ShowUnitHudOnEnemy" :true
+            },
+            {
+              "AnimTime": false,
+              "EventFrame": 193,
+              "ShowOffEnemy" :true,
+              "ShowUnitHudOffEnemy": true
+            },
+            {
+              "AnimTime": false,
+              "EventFrame": 252,
+              "FormationEnemy": "SFT_MOGULUS_CROWN_HYPER_01",
+              "ShowUnitHudOnEnemy": true
+            }
+          ],
+          "AttackEvents": [
+            {
+              "AnimTime": true,
+              "EventFrame": 158,
+              "ReActType": "NRT_DAMAGE_A",
+              "StopTimeAtk": 0.1,
+              "StopTimeDef": 0.1,
+              "CameraCrashGap": 0.3,
+              "CameraCrashTime": 0.5,
+              "EffectData": {
+                "EffectName": ""
+              }
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 175,
+              "ReActType": "NRT_DAMAGE_A",
+              "StopTimeAtk": 0.1,
+              "StopTimeDef": 0.1,
+              "CameraCrashGap": 0.3,
+              "CameraCrashTime": 0.5,
+              "EffectData": {
+                "EffectName": ""
+              }
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 190,
+              "ReActType": "NRT_DAMAGE_A",
+              "StopTimeAtk": 0.1,
+              "StopTimeDef": 0.1,
+              "CameraCrashGap": 0.3,
+              "CameraCrashTime": 0.5,
+              "EffectData": {
+                "EffectName": ""
+              }
+            },
+            {
+              "AnimTime": true,
+              "EventFrame": 252,
+              "ReActType": "NRT_DAMAGE_A",
+              "CameraCrashGap": 0.5,
+              "CameraCrashTime": 0.5,
+              "EffectData": {
+                "EffectName": ""
+              }
+            }
+          ],
+          "SoundEvents": [
+            {
+              "EventFrame": 0,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_HYPER_ATTACK.wav"
+              ]
+            },
+            {
+              "EventFrame": 46,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_HYPER_ATTACK_02.wav"
+              ]
+            },
+            {
+              "EventFrame": 64,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_HYPER_ATTACK_10.wav"
+              ]
+            },
+            {
+              "EventFrame": 72,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_HYPER_ATTACK_03.wav"
+              ]
+            },
+            {
+              "EventFrame": 99,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_HYPER_ATTACK_04.wav"
+              ]
+            },
+            {
+              "EventFrame": 152,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_HYPER_ATTACK_05.wav"
+              ]
+            },
+            {
+              "EventFrame": 169,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_HYPER_ATTACK_06.wav"
+              ]
+            },
+            {
+              "EventFrame": 185,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_HYPER_ATTACK_07.wav"
+              ]
+            },
+            {
+              "EventFrame": 196,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_HYPER_ATTACK_08.wav"
+              ]
+            },
+            {
+              "EventFrame": 248,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_HYPER_ATTACK_09.wav"
+              ]
+            }
+          ]
+        },
+        {
+          "StateName": "USN_DYING",
+          "AnimLoop": false,
+          "SeeTarget": false,
+          "DyingDissolveStartTime": 0,
+          "DyingStateTimeChangeStateTime": 8,
+          "DyingStateTimeChangeState": "USN_DIE",
+          "SoundEvents": [
+            {
+              "EventFrame": 3,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_DYING.wav"
+              ]
+            },     
+            {
+              "EventFrame": 46,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_DYING_02.wav"
+              ]
+            },
+            {
+              "EventFrame": 83,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_DYING_03.wav"
+              ]
+            },
+            {
+              "EventFrame": 93,
+              "listSoundName": [
+                "SFX_BT_UNIT_MON_MOGULUS_CROWN_DYING_04.wav"
+              ]
+            }   
+          ]
+        }
+      ]
+    }
+  }

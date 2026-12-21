@@ -1,0 +1,24 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_RAID_BOSS_SUMMER",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_SHARK_CHAIN_BLUE_BOSS_EVENT_00", // 심해의 폭군
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -4000,
+              "NST_NV_RATE_HP": 1000
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

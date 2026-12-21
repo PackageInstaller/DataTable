@@ -11,7 +11,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "ILLUST_BG_BACK_STREET.png",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SPECIAL"
     },
     {
@@ -32,7 +32,6 @@
       "UnitTalk_THA": "พบลิเดียกำลังจะโจมตีอันธพาลที่หาเรื่อง จึงเข้าไปห้าม",
       "UnitTalk_IND": "Menemukan Lydia yang ingin menyerang balik para preman, lalu menghentikannya.",
       "UnitTalk_VIE": "Tôi đã ngăn Lydia lại khi cô ấy định tấn công những tên côn đồ đang gây sự với mình.",
-      "UnitTalk_HIN": "मैंने लिडिया को रोका, जो उन गुंडों पर पलटवार करने वाली थी जिन्होंने उसे उकसाया था।",
       "TalkTime": 0.03
     }
   ]

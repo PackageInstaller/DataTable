@@ -1,0 +1,36 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A", 
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_DOLL_MAGE_BLACK_BOSS_RUSH_01",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_STAR"
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_HAPPY68_PEACE_BLACK_BOSS_RUSH_01",
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_STAR",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -1500
+            }
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_DOLL_MAGE_BLACK_BOSS_RUSH_01",
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_STAR"
+          }
+        ]
+      }
+    ]
+  }
+}

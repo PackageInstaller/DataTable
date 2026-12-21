@@ -1,0 +1,41 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_03",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_HOTEL_2.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SERIOUS",
+      "UnitTalk_FRA": "J'ai offert une petite fleur à Guille.",
+      "UnitTalk_DEU": "Gile eine kleine Blume geschenkt.",
+      "UnitTalk_ESP": "Le regalé una flor a Gille.",
+      "UnitTalk_PRT": "Dei uma flor pequena para o Gille.",
+      "UnitTalk_THA": "มอบดอกไม้เล็กๆ ให้กิลเล่",
+      "UnitTalk_IND": "Memberi bunga kecil pada Gille.",
+      "UnitTalk_VIE": "Tặng Gille một bông hoa nhỏ."
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "길레에게 작은 꽃을 선물했다.",
+      "UnitTalk_ENG": "I presented Gille with a small flower.",
+      "UnitTalk_JPN": "ギーレに小さな花を贈った。",
+      "UnitTalk_CHN": "送了一朵小花给吉莱。",
+      "UnitTalk_TWN": "送了一朵小花給吉萊。",
+      "UnitTalk_FRA": "J'ai offert une petite fleur à Gille.",
+      "UnitTalk_DEU": "Gille eine kleine Blume geschenkt.",
+      "UnitTalk_ESP": "Le regalé una pequeña flor a Gille.",
+      "UnitTalk_PRT": "Ofereci uma pequena flor à Gille.",
+      "UnitTalk_THA": "ให้ดอกไม้ดอกเล็กเป็นของขวัญแก่กีเล",
+      "UnitTalk_IND": "Menghadiahkan bunga kecil kepada Gille.",
+      "UnitTalk_VIE": "Tặng Gille một bông hoa nhỏ.",
+      "TalkTime": 0.03
+    }
+  ]
+}

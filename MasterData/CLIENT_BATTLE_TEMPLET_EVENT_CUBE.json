@@ -9,13 +9,7 @@
           "BattleStrID" : "NORMAL_BATTLE_EVENT_CUBE_2160301",
           "IntervalId" : "DATE_STORY_EVENT_SUMMER_01_OVERLOAD_01",
           "OrderList" : 1,
-          "BattleTabId" : 21603,
-          "IsReroll" : true,
-          "LevelGroupId" : 1,
-          "MainBossPrefab" : "UI_EVENT_CUBE_UNIT_MON_SHARK_CHAIN_MAIN.prefab",
-          "EventBannerPrefab" : "EC_SUMMER_BANNER.prefab",
-          "TotalPointRewardGroupId" : 999,
-          "PointRewardGroupId" : 1,
+          "EventCubeGroupId" : 21603,
           "BattleTempletFileName" : "JSON_NORMAL_BATTLE_EVENT_CUBE_SUMMER_01_001.txt",
           "BattleMapStrID" : "MAP_BATTLE_ISLAND_WRECK_NIGHT_OVERLOAD",
           "BattleType" : "NBT_PVE_NORMAL",
@@ -30,31 +24,7 @@
           "SafePartyCount" : 4,
           "BattleLevel" : 150,
           "MusicName" : "MUSIC_BATTLE_CUBE_PALACE.mp3",
-          "BattlePower" : 25700,
-          "RerollSkillGroup" : 
-          [
-            {
-              "RerollSkillGroupId" : 991
-            },
-
-            {
-              "RerollSkillGroupId" : 992
-            },
-
-            {
-              "RerollSkillGroupId" : 993
-            }
-          ],
-          "SkillGroup" : 
-          [
-            {
-              "SkillGroupId" : 2160301
-            },
-
-            {
-              "SkillGroupId" : 2160302
-            }
-          ]
+          "BattlePower" : 25700
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -62,9 +32,7 @@
           "BattleStrID" : "NORMAL_BATTLE_EVENT_CUBE_2160302",
           "IntervalId" : "DATE_STORY_EVENT_SUMMER_01_OVERLOAD_02",
           "OrderList" : 2,
-          "BattleTabId" : 21603,
-          "IsReroll" : true,
-          "MainBossPrefab" : "UI_EVENT_CUBE_UNIT_MON_SHARK_CHAIN_MAIN.prefab",
+          "EventCubeGroupId" : 21603,
           "BattleTempletFileName" : "JSON_NORMAL_BATTLE_EVENT_CUBE_SUMMER_01_002.txt",
           "BattleMapStrID" : "MAP_BATTLE_ISLAND_WRECK_NIGHT_OVERLOAD",
           "BattleType" : "NBT_PVE_NORMAL",
@@ -95,9 +63,7 @@
           "BattleStrID" : "NORMAL_BATTLE_EVENT_CUBE_2160303",
           "IntervalId" : "DATE_STORY_EVENT_SUMMER_01_OVERLOAD_03",
           "OrderList" : 3,
-          "BattleTabId" : 21603,
-          "IsReroll" : true,
-          "MainBossPrefab" : "UI_EVENT_CUBE_UNIT_MON_SHARK_CHAIN_MAIN.prefab",
+          "EventCubeGroupId" : 21603,
           "BattleTempletFileName" : "JSON_NORMAL_BATTLE_EVENT_CUBE_SUMMER_01_003.txt",
           "BattleMapStrID" : "MAP_BATTLE_ISLAND_WRECK_NIGHT_OVERLOAD",
           "BattleType" : "NBT_PVE_NORMAL",
@@ -124,6 +90,240 @@
             {
               "BattleUnlockType" : "EVENT_CUBE_TOP_POINT",
               "BattleUnlockReqValue" : 8000
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 2190301,
+          "BattleStrID" : "NORMAL_BATTLE_EVENT_CUBE_2190301",
+          "IntervalId" : "DATE_EVENT_CUBE_SEASON_01",
+          "OrderList" : 1,
+          "EventCubeGroupId" : 8002,
+          "BattleTempletFileName" : "JSON_NORMAL_BATTLE_EVENT_CUBE_DOOMSDAY_BEAST_01_001.txt",
+          "BattleMapStrID" : "MAP_BATTLE_THEATER_ROOFTOP_RAIN_OVERLOAD",
+          "BattleType" : "NBT_PVE_NORMAL",
+          "BattleMode" : "BM_BOSS_KILL",
+          "CubeType" : "CUBE_LIMIT_TURN_WAVE",
+          "BattleTitleName" : "SI_OVERLOAD_CUBE",
+          "BattleName" : "SI_EVENT_DETECTIVE_OVERLOAD_CUBE@@Ⅰ",
+          "BattleDesc" : "SI_NORMAL_BATTLE_DESC_CUBE_MATERIAL",
+          "AdviceDesc" : "SI_OVERLOAD_CUBE_ADVISE",
+          "BattleIcon" : "UFS_NKM_UNIT_MON_STALKER_SKELETON_BLACK.png",
+          "Difficulty" : "NORMAL",
+          "SafePartyCount" : 4,
+          "BattleLevel" : 150,
+          "MusicName" : "MUSIC_BATTLE_CUBE_PALACE.mp3",
+          "BattlePower" : 25700
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 2190302,
+          "BattleStrID" : "NORMAL_BATTLE_EVENT_CUBE_2190302",
+          "IntervalId" : "DATE_EVENT_CUBE_SEASON_01",
+          "OrderList" : 2,
+          "EventCubeGroupId" : 8002,
+          "BattleTempletFileName" : "JSON_NORMAL_BATTLE_EVENT_CUBE_DOOMSDAY_BEAST_01_002.txt",
+          "BattleMapStrID" : "MAP_BATTLE_THEATER_ROOFTOP_RAIN_OVERLOAD",
+          "BattleType" : "NBT_PVE_NORMAL",
+          "BattleMode" : "BM_BOSS_KILL",
+          "CubeType" : "CUBE_LIMIT_TURN_WAVE",
+          "BattleTitleName" : "SI_OVERLOAD_CUBE",
+          "BattleName" : "SI_EVENT_DETECTIVE_OVERLOAD_CUBE@@Ⅱ",
+          "BattleDesc" : "SI_NORMAL_BATTLE_DESC_CUBE_MATERIAL",
+          "AdviceDesc" : "SI_OVERLOAD_CUBE_ADVISE",
+          "BattleIcon" : "UFS_NKM_UNIT_MON_STALKER_SKELETON_BLACK.png",
+          "Difficulty" : "NORMAL",
+          "SafePartyCount" : 4,
+          "BattleLevel" : 550,
+          "MusicName" : "MUSIC_BATTLE_CUBE_PALACE.mp3",
+          "BattlePower" : 87700,
+          "StellaMemoryWarning" : true,
+          "BattleUnlockData" : 
+          [
+            {
+              "BattleUnlockType" : "BATTLE_ALL_MISSION_CLEAR",
+              "BattleUnlockReqId" : 2190301
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 2190303,
+          "BattleStrID" : "NORMAL_BATTLE_EVENT_CUBE_2190303",
+          "IntervalId" : "DATE_EVENT_CUBE_SEASON_01",
+          "OrderList" : 3,
+          "EventCubeGroupId" : 8002,
+          "BattleTempletFileName" : "JSON_NORMAL_BATTLE_EVENT_CUBE_DOOMSDAY_BEAST_01_003.txt",
+          "BattleMapStrID" : "MAP_BATTLE_THEATER_ROOFTOP_RAIN_OVERLOAD",
+          "BattleType" : "NBT_PVE_NORMAL",
+          "BattleMode" : "BM_BOSS_KILL",
+          "CubeType" : "CUBE_LIMIT_TURN_WAVE",
+          "BattleTitleName" : "SI_OVERLOAD_CUBE",
+          "BattleName" : "SI_EVENT_DETECTIVE_OVERLOAD_CUBE@@Ⅲ",
+          "BattleDesc" : "SI_NORMAL_BATTLE_DESC_CUBE_MATERIAL",
+          "AdviceDesc" : "SI_OVERLOAD_CUBE_ADVISE",
+          "BattleIcon" : "UFS_NKM_UNIT_MON_STALKER_SKELETON_BLACK.png",
+          "Difficulty" : "NORMAL",
+          "SafePartyCount" : 4,
+          "BattleLevel" : 1150,
+          "MusicName" : "MUSIC_BATTLE_CUBE_PALACE.mp3",
+          "BattlePower" : 180700,
+          "StellaMemoryWarning" : true,
+          "BattleUnlockData" : 
+          [
+            {
+              "BattleUnlockType" : "BATTLE_ALL_MISSION_CLEAR",
+              "BattleUnlockReqId" : 2190302
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 2190304,
+          "BattleStrID" : "NORMAL_BATTLE_EVENT_CUBE_2190304",
+          "IntervalId" : "DATE_EVENT_CUBE_SEASON_01",
+          "OrderList" : 4,
+          "EventCubeGroupId" : 8002,
+          "BattleTempletFileName" : "JSON_NORMAL_BATTLE_EVENT_CUBE_DOOMSDAY_BEAST_01_004.txt",
+          "BattleMapStrID" : "MAP_BATTLE_THEATER_ROOFTOP_RAIN_OVERLOAD",
+          "BattleType" : "NBT_PVE_NORMAL",
+          "BattleMode" : "BM_BOSS_KILL",
+          "CubeType" : "CUBE_LIMIT_TURN_WAVE",
+          "BattleTitleName" : "SI_OVERLOAD_CUBE",
+          "BattleName" : "SI_EVENT_DETECTIVE_OVERLOAD_CUBE@@EX",
+          "BattleDesc" : "SI_NORMAL_BATTLE_DESC_CUBE_MATERIAL",
+          "AdviceDesc" : "SI_OVERLOAD_CUBE_ADVISE",
+          "BattleIcon" : "UFS_NKM_UNIT_MON_STALKER_SKELETON_BLACK.png",
+          "Difficulty" : "NORMAL",
+          "SafePartyCount" : 4,
+          "BattleLevel" : 1150,
+          "MusicName" : "MUSIC_BATTLE_CUBE_PALACE.mp3",
+          "BattlePower" : 180700,
+          "DifficultyGroupId" : 5001,
+          "StellaMemoryWarning" : true,
+          "BattleUnlockData" : 
+          [
+            {
+              "BattleUnlockType" : "BATTLE_ALL_MISSION_CLEAR",
+              "BattleUnlockReqId" : 2190303
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 2240301,
+          "BattleStrID" : "NORMAL_BATTLE_EVENT_CUBE_2240301",
+          "IntervalId" : "DATE_EVENT_CUBE_SEASON_02",
+          "OrderList" : 1,
+          "EventCubeGroupId" : 8003,
+          "BattleTempletFileName" : "JSON_NORMAL_BATTLE_EVENT_CUBE_DARK_UNKNOWN_01_001.txt",
+          "BattleMapStrID" : "MAP_BATTLE_DIRAC_WELL_CLOSE_OVERLOAD",
+          "BattleType" : "NBT_PVE_NORMAL",
+          "BattleMode" : "BM_BOSS_KILL",
+          "CubeType" : "CUBE_LIMIT_TURN_WAVE",
+          "BattleTitleName" : "SI_OVERLOAD_CUBE",
+          "BattleName" : "SI_EVENT_EPISODE_8_OVERLOAD_CUBE@@Ⅰ",
+          "BattleDesc" : "SI_NORMAL_BATTLE_DESC_CUBE_MATERIAL",
+          "AdviceDesc" : "SI_OVERLOAD_CUBE_ADVISE",
+          "BattleIcon" : "UFS_NKM_UNIT_MON_STALKER_SKELETON_BLACK.png",
+          "Difficulty" : "NORMAL",
+          "SafePartyCount" : 4,
+          "BattleLevel" : 150,
+          "MusicName" : "MUSIC_BATTLE_CUBE_PALACE.mp3",
+          "BattlePower" : 25700
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 2240302,
+          "BattleStrID" : "NORMAL_BATTLE_EVENT_CUBE_2240302",
+          "IntervalId" : "DATE_EVENT_CUBE_SEASON_02",
+          "OrderList" : 2,
+          "EventCubeGroupId" : 8003,
+          "BattleTempletFileName" : "JSON_NORMAL_BATTLE_EVENT_CUBE_DARK_UNKNOWN_01_002.txt",
+          "BattleMapStrID" : "MAP_BATTLE_DIRAC_WELL_CLOSE_OVERLOAD",
+          "BattleType" : "NBT_PVE_NORMAL",
+          "BattleMode" : "BM_BOSS_KILL",
+          "CubeType" : "CUBE_LIMIT_TURN_WAVE",
+          "BattleTitleName" : "SI_OVERLOAD_CUBE",
+          "BattleName" : "SI_EVENT_EPISODE_8_OVERLOAD_CUBE@@Ⅱ",
+          "BattleDesc" : "SI_NORMAL_BATTLE_DESC_CUBE_MATERIAL",
+          "AdviceDesc" : "SI_OVERLOAD_CUBE_ADVISE",
+          "BattleIcon" : "UFS_NKM_UNIT_MON_STALKER_SKELETON_BLACK.png",
+          "Difficulty" : "NORMAL",
+          "SafePartyCount" : 4,
+          "BattleLevel" : 550,
+          "MusicName" : "MUSIC_BATTLE_CUBE_PALACE.mp3",
+          "BattlePower" : 87700,
+          "StellaMemoryWarning" : true,
+          "BattleUnlockData" : 
+          [
+            {
+              "BattleUnlockType" : "BATTLE_ALL_MISSION_CLEAR",
+              "BattleUnlockReqId" : 2240301
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 2240303,
+          "BattleStrID" : "NORMAL_BATTLE_EVENT_CUBE_2240303",
+          "IntervalId" : "DATE_EVENT_CUBE_SEASON_02",
+          "OrderList" : 3,
+          "EventCubeGroupId" : 8003,
+          "BattleTempletFileName" : "JSON_NORMAL_BATTLE_EVENT_CUBE_DARK_UNKNOWN_01_003.txt",
+          "BattleMapStrID" : "MAP_BATTLE_DIRAC_WELL_CLOSE_OVERLOAD",
+          "BattleType" : "NBT_PVE_NORMAL",
+          "BattleMode" : "BM_BOSS_KILL",
+          "CubeType" : "CUBE_LIMIT_TURN_WAVE",
+          "BattleTitleName" : "SI_OVERLOAD_CUBE",
+          "BattleName" : "SI_EVENT_EPISODE_8_OVERLOAD_CUBE@@Ⅲ",
+          "BattleDesc" : "SI_NORMAL_BATTLE_DESC_CUBE_MATERIAL",
+          "AdviceDesc" : "SI_OVERLOAD_CUBE_ADVISE",
+          "BattleIcon" : "UFS_NKM_UNIT_MON_STALKER_SKELETON_BLACK.png",
+          "Difficulty" : "NORMAL",
+          "SafePartyCount" : 4,
+          "BattleLevel" : 1150,
+          "MusicName" : "MUSIC_BATTLE_CUBE_PALACE.mp3",
+          "BattlePower" : 180700,
+          "StellaMemoryWarning" : true,
+          "BattleUnlockData" : 
+          [
+            {
+              "BattleUnlockType" : "BATTLE_ALL_MISSION_CLEAR",
+              "BattleUnlockReqId" : 2240302
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 2240304,
+          "BattleStrID" : "NORMAL_BATTLE_EVENT_CUBE_2240304",
+          "IntervalId" : "DATE_EVENT_CUBE_SEASON_02",
+          "OrderList" : 4,
+          "EventCubeGroupId" : 8003,
+          "BattleTempletFileName" : "JSON_NORMAL_BATTLE_EVENT_CUBE_DARK_UNKNOWN_01_004.txt",
+          "BattleMapStrID" : "MAP_BATTLE_DIRAC_WELL_CLOSE_OVERLOAD",
+          "BattleType" : "NBT_PVE_NORMAL",
+          "BattleMode" : "BM_BOSS_KILL",
+          "CubeType" : "CUBE_LIMIT_TURN_WAVE",
+          "BattleTitleName" : "SI_OVERLOAD_CUBE",
+          "BattleName" : "SI_EVENT_EPISODE_8_OVERLOAD_CUBE@@EX",
+          "BattleDesc" : "SI_NORMAL_BATTLE_DESC_CUBE_MATERIAL",
+          "AdviceDesc" : "SI_OVERLOAD_CUBE_ADVISE",
+          "BattleIcon" : "UFS_NKM_UNIT_MON_STALKER_SKELETON_BLACK.png",
+          "Difficulty" : "NORMAL",
+          "SafePartyCount" : 4,
+          "BattleLevel" : 1150,
+          "MusicName" : "MUSIC_BATTLE_CUBE_PALACE.mp3",
+          "BattlePower" : 180700,
+          "DifficultyGroupId" : 5002,
+          "StellaMemoryWarning" : true,
+          "BattleUnlockData" : 
+          [
+            {
+              "BattleUnlockType" : "BATTLE_ALL_MISSION_CLEAR",
+              "BattleUnlockReqId" : 2240303
             }
           ]
         }

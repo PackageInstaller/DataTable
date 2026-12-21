@@ -1,0 +1,35 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_05",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_OFFICE_01.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SERIOUS",
+      "EmotionEffect": "EMARK"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "그웬은 자신만의 조사법을 만들기로 했다.",
+      "UnitTalk_ENG": "Gwen vowed to come up with her very own investigation technique.",
+      "UnitTalk_JPN": "グウェンは、自分だけの調査法を編み出すことにした。",
+      "UnitTalk_CHN": "克温决定打造属于自己的搜查方法。",
+      "UnitTalk_TWN": "克溫決定打造屬於自己的搜查方法。",
+      "UnitTalk_FRA": "Gwen a décidé de créer sa propre méthode.",
+      "UnitTalk_DEU": "Gwen beschloss, ihre eigene Methode zu entwickeln.",
+      "UnitTalk_ESP": "Gwen decidió crear su propio método.",
+      "UnitTalk_PRT": "Gwen decidiu criar seu próprio método.",
+      "UnitTalk_THA": "กเวนตัดสินใจสร้างวิธีสืบสวนของตัวเอง",
+      "UnitTalk_IND": "Gwen memutuskan membuat metode investigasinya sendiri.",
+      "UnitTalk_VIE": "Gwen quyết định tạo ra phương pháp điều tra của riêng mình.",
+      "TalkTime": 0.03
+    }
+  ]
+}

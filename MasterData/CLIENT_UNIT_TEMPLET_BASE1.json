@@ -45,7 +45,13 @@
           "m_listSkill" : ["NKM_UNIT_S_VOYAGER_GUNBLADE_ATTACK", "NKM_UNIT_S_VOYAGER_GUNBLADE_SPECIAL", "NKM_UNIT_S_VOYAGER_GUNBLADE_HYPER", "NKM_UNIT_S_VOYAGER_GUNBLADE_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "VOYAGER_GUNBLADE_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_NIEL.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_NIEL.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_COSMIC"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_VOYAGER_STRANIS",
@@ -90,7 +96,13 @@
           "m_listSkill" : ["NKM_UNIT_S_VOYAGER_STRANIS_ATTACK", "NKM_UNIT_S_VOYAGER_STRANIS_SPECIAL", "NKM_UNIT_S_VOYAGER_STRANIS_HYPER", "NKM_UNIT_S_VOYAGER_STRANIS_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "VOYAGER_STRANIS_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_ASHERAH.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_ASHERAH.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_VOYAGER_SMILE",
@@ -135,7 +147,13 @@
           "m_listSkill" : ["NKM_UNIT_S_VOYAGER_SMILE_ATTACK", "NKM_UNIT_S_VOYAGER_SMILE_SPECIAL", "NKM_UNIT_S_VOYAGER_SMILE_HYPER", "NKM_UNIT_S_VOYAGER_SMILE_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "VOYAGER_SMILE_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_VOYAGER_SMILE.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_VOYAGER_SMILE.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_VOYAGER_ORACLE",
@@ -164,7 +182,7 @@
           "PieceItemId" : 1003,
           "UnitLimitMissionTabId" : 101003,
           "UnitObserveType" : "UOT_COSMIC",
-          "IsBreak" : false,
+          "IsBreak" : true,
           "m_NiloModelName" : "NKM_UNIT_S_VOYAGER_ORACLE.prefab",
           "m_NiloHeadModelName" : "NKM_UNIT_S_VOYAGER_ORACLE_HEAD.prefab",
           "TrainingBodyModelName" : "NKM_UNIT_TRAINING_FEMALE_L_L.prefab",
@@ -180,7 +198,13 @@
           "m_listSkill" : ["NKM_UNIT_S_VOYAGER_ORACLE_ATTACK", "NKM_UNIT_S_VOYAGER_ORACLE_SPECIAL", "NKM_UNIT_S_VOYAGER_ORACLE_HYPER", "NKM_UNIT_S_VOYAGER_ORACLE_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "VOYAGER_ORACLE_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_VOYAGER_ORACLE.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_VOYAGER_ORACLE.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_COSMIC"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_MAID_LANTERN",
@@ -225,7 +249,13 @@
           "m_listSkill" : ["NKM_UNIT_S_MAID_LANTERN_ATTACK", "NKM_UNIT_S_MAID_LANTERN_SPECIAL", "NKM_UNIT_S_MAID_LANTERN_HYPER", "NKM_UNIT_S_MAID_LANTERN_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "MAID_LANTERN_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_MAID_LANTERN.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_MAID_LANTERN.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_COSMIC"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_MAID_BELL",
@@ -270,7 +300,13 @@
           "m_listSkill" : ["NKM_UNIT_S_MAID_BELL_ATTACK", "NKM_UNIT_S_MAID_BELL_SPECIAL", "NKM_UNIT_S_MAID_BELL_HYPER", "NKM_UNIT_S_MAID_BELL_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "MAID_BELL_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_BELL.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_BELL.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_MAID_TWOHANDER",
@@ -316,7 +352,13 @@
           "SkillOrderList" : ["NSI_SKILL_2_SPECIAL", "NSI_SKILL_3_HYPER", "NSI_SKILL_1_ATTACK"],
           "NovaBurstStrId" : "MAID_TWOHANDER_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_MAID_TWOHANDER.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_MAID_TWOHANDER.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_KINGDOM_KNIGHT",
@@ -362,7 +404,13 @@
           "SkillOrderList" : ["NSI_SKILL_2_SPECIAL", "NSI_SKILL_3_HYPER", "NSI_SKILL_1_ATTACK"],
           "NovaBurstStrId" : "KINGDOM_KNIGHT_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_KINGDOM_KNIGHT.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_KINGDOM_KNIGHT.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_KINGDOM_SHIELDER",
@@ -407,7 +455,13 @@
           "m_listSkill" : ["NKM_UNIT_S_KINGDOM_SHIELDER_ATTACK", "NKM_UNIT_S_KINGDOM_SHIELDER_SPECIAL", "NKM_UNIT_S_KINGDOM_SHIELDER_HYPER", "NKM_UNIT_S_KINGDOM_SHIELDER_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "KINGDOM_SHIELDER_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_KINGDOM_SHIELD.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_KINGDOM_SHIELD.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_KINGDOM_PRAY",
@@ -452,7 +506,13 @@
           "m_listSkill" : ["NKM_UNIT_S_KINGDOM_PRAY_ATTACK", "NKM_UNIT_S_KINGDOM_PRAY_SPECIAL", "NKM_UNIT_S_KINGDOM_PRAY_HYPER", "NKM_UNIT_S_KINGDOM_PRAY_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "KINGDOM_PRAY_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_KINGDOM_PRAY.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_KINGDOM_PRAY.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_NIGHTMARE_REAPER",
@@ -481,7 +541,7 @@
           "PieceItemId" : 1014,
           "UnitLimitMissionTabId" : 101014,
           "UnitObserveType" : "UOT_COSMIC",
-          "IsBreak" : false,
+          "IsBreak" : true,
           "m_NiloModelName" : "NKM_UNIT_S_NIGHTMARE_REAPER.prefab",
           "m_NiloHeadModelName" : "NKM_UNIT_S_NIGHTMARE_REAPER_HEAD.prefab",
           "TrainingBodyModelName" : "NKM_UNIT_TRAINING_FEMALE_L_M.prefab",
@@ -498,7 +558,13 @@
           "SkillOrderList" : ["NSI_SKILL_2_SPECIAL", "NSI_SKILL_3_HYPER", "NSI_SKILL_1_ATTACK"],
           "NovaBurstStrId" : "NIGHTMARE_REAPER_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_SEIRA.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_SEIRA.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_COSMIC"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_STELLAR_THIEF",
@@ -543,7 +609,13 @@
           "m_listSkill" : ["NKM_UNIT_S_STELLAR_THIEF_ATTACK", "NKM_UNIT_S_STELLAR_THIEF_SPECIAL", "NKM_UNIT_S_STELLAR_THIEF_HYPER", "NKM_UNIT_S_STELLAR_THIEF_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "STELLAR_THIEF_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_STELLAR_THIEF.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_STELLAR_THIEF.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_EASTERN_SWORDMASTER",
@@ -588,7 +660,13 @@
           "m_listSkill" : ["NKM_UNIT_S_EASTERN_SWORDMASTER_ATTACK", "NKM_UNIT_S_EASTERN_SWORDMASTER_SPECIAL", "NKM_UNIT_S_EASTERN_SWORDMASTER_HYPER", "NKM_UNIT_S_EASTERN_SWORDMASTER_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "EASTERN_SWORDMASTER_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_EASTERN_SWORDMASTER.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_EASTERN_SWORDMASTER.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_INCOGNITA_LANDGRAVE",
@@ -633,7 +711,13 @@
           "m_listSkill" : ["NKM_UNIT_S_INCOGNITA_LANDGRAVE_ATTACK", "NKM_UNIT_S_INCOGNITA_LANDGRAVE_SPECIAL", "NKM_UNIT_S_INCOGNITA_LANDGRAVE_HYPER", "NKM_UNIT_S_INCOGNITA_LANDGRAVE_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "INCOGNITA_LANDGRAVE_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_INCOGNITA_LANDGRAVE.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_INCOGNITA_LANDGRAVE.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_INCOGNITA_FLOWER",
@@ -679,7 +763,13 @@
           "m_listSkill" : ["NKM_UNIT_S_INCOGNITA_FLOWER_ATTACK", "NKM_UNIT_S_INCOGNITA_FLOWER_SPECIAL", "NKM_UNIT_S_INCOGNITA_FLOWER_HYPER", "NKM_UNIT_S_INCOGNITA_FLOWER_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "INCOGNITA_FLOWER_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_INCOGNITA_FLOWER.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_INCOGNITA_FLOWER.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_EASTERN_OWL",
@@ -724,7 +814,64 @@
           "m_listSkill" : ["NKM_UNIT_S_EASTERN_OWL_ATTACK", "NKM_UNIT_S_EASTERN_OWL_SPECIAL", "NKM_UNIT_S_EASTERN_OWL_HYPER", "NKM_UNIT_S_EASTERN_OWL_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "EASTERN_OWL_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_EASTERN_OWL.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_EASTERN_OWL.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_UNIT_S_APOSTLE_GILLE",
+          "Comment" : "길레",
+          "m_UnitID" : 1020,
+          "m_UnitStrID" : "NKM_UNIT_S_APOSTLE_GILLE",
+          "CharacterCategoryNum" : 1020,
+          "m_UnitTitleString" : "SI_APOSTLE",
+          "m_UnitNameString" : "SI_GILLE",
+          "UnitCallName" : "SI_GILLE",
+          "m_UnitDescString" : "SI_UNIT_DESC_GILLE",
+          "m_StatStrID" : "NKM_UNIT_S_SSR_CASTER_COSMIC",
+          "JourneyStatRoleType" : "JSRT_CASTER",
+          "m_UnitFaceSmall" : "UFS_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "m_UnitFaceMedium" : "UFM_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "m_UnitFace" : "UF_NKM_UNIT_S_APOSTLE_GILLE.png",
+          "m_IllustName" : "NKM_UNIT_S_APOSTLE_GILLE_ILLUST.png",
+          "m_IllustNameUI" : "NKM_UNIT_S_APOSTLE_GILLE_ILLUST_UI.png",
+          "m_NKM_UNIT_TYPE" : "NUT_SAVIOR",
+          "NKM_UNIT_ADJUST_TYPE" : "NUAT_CHAOS",
+          "UnitAttackTagType" : "UAT_ELEMENT",
+          "m_NKM_UNIT_ROLE_TYPE" : "NURT_CASTER",
+          "m_NKM_UNIT_ROLE_SUB_TYPE" : "NURST_CAPRICORN",
+          "BattlePowerCalculatorCategory" : "MIX",
+          "UnitGrade" : "SSR",
+          "PieceItemId" : 1020,
+          "UnitLimitMissionTabId" : 101020,
+          "UnitObserveType" : "UOT_COSMIC",
+          "IsBreak" : true,
+          "m_NiloModelName" : "NKM_UNIT_S_APOSTLE_GILLE.prefab",
+          "m_NiloHeadModelName" : "NKM_UNIT_S_APOSTLE_GILLE_HEAD.prefab",
+          "TrainingBodyModelName" : "NKM_UNIT_TRAINING_FEMALE_M_L.prefab",
+          "SwimBodyModelName" : "NKM_UNIT_SWIM_FEMALE_M_L.prefab",
+          "BathBodyModelName" : "NKM_UNIT_BATH_FEMALE_M_L.prefab",
+          "m_BodySize" : "FEMALE_BODY_M",
+          "SdPrefabName" : "NKM_UNIT_SD_S_APOSTLE_GILLE.prefab",
+          "JourneyOffsetY" : 0,
+          "BattleOffsetY" : 0,
+          "m_fScaleX" : 1,
+          "m_fScaleY" : 1,
+          "m_fScaleZ" : 1,
+          "m_listSkill" : ["NKM_UNIT_S_APOSTLE_GILLE_ATTACK", "NKM_UNIT_S_APOSTLE_GILLE_SPECIAL", "NKM_UNIT_S_APOSTLE_GILLE_HYPER", "NKM_UNIT_S_APOSTLE_GILLE_UNIQUE_PASSIVE"],
+          "NovaBurstStrId" : "APOSTLE_GILLE_NOVA_BURST",
+          "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_APOSTLE_GILLE.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_COSMIC"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_MAGICIAN_DRUID",
@@ -769,7 +916,13 @@
           "m_listSkill" : ["NKM_UNIT_S_MAGICIAN_DRUID_ATTACK", "NKM_UNIT_S_MAGICIAN_DRUID_SPECIAL", "NKM_UNIT_S_MAGICIAN_DRUID_HYPER", "NKM_UNIT_S_MAGICIAN_DRUID_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "MAGICIAN_DRUID_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_MAGICIAN_DRUID.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_MAGICIAN_DRUID.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_SAINTESS_DEMON",
@@ -814,7 +967,13 @@
           "m_listSkill" : ["NKM_UNIT_S_SAINTESS_DEMON_ATTACK", "NKM_UNIT_S_SAINTESS_DEMON_SPECIAL", "NKM_UNIT_S_SAINTESS_DEMON_HYPER", "NKM_UNIT_S_SAINTESS_DEMON_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "SAINTESS_DEMON_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_SAINTESS_DEMON.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_SAINTESS_DEMON.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_SAINTESS_ELF",
@@ -859,7 +1018,13 @@
           "m_listSkill" : ["NKM_UNIT_S_SAINTESS_ELF_ATTACK", "NKM_UNIT_S_SAINTESS_ELF_SPECIAL", "NKM_UNIT_S_SAINTESS_ELF_HYPER", "NKM_UNIT_S_SAINTESS_ELF_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "SAINTESS_ELF_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_SAINTESS_ELF.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_SAINTESS_ELF.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_COSMIC"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_APOSTLE_TYRIA",
@@ -904,7 +1069,13 @@
           "m_listSkill" : ["NKM_UNIT_S_APOSTLE_TYRIA_ATTACK", "NKM_UNIT_S_APOSTLE_TYRIA_SPECIAL", "NKM_UNIT_S_APOSTLE_TYRIA_HYPER", "NKM_UNIT_S_APOSTLE_TYRIA_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "APOSTLE_TYRIA_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_APOSTLE_TYRIA.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_APOSTLE_TYRIA.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_RECON_KNUCKLE",
@@ -949,7 +1120,13 @@
           "m_listSkill" : ["NKM_UNIT_S_RECON_KNUCKLE_ATTACK", "NKM_UNIT_S_RECON_KNUCKLE_SPECIAL", "NKM_UNIT_S_RECON_KNUCKLE_HYPER", "NKM_UNIT_S_RECON_KNUCKLE_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "RECON_KNUCKLE_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_RECON_KNUCKLE.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_RECON_KNUCKLE.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_RECON_AMULET",
@@ -994,7 +1171,13 @@
           "m_listSkill" : ["NKM_UNIT_S_RECON_AMULET_ATTACK", "NKM_UNIT_S_RECON_AMULET_SPECIAL", "NKM_UNIT_S_RECON_AMULET_HYPER", "NKM_UNIT_S_RECON_AMULET_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "RECON_AMULET_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_RECON_AMULET.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_RECON_AMULET.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_INDEPENDENT_VAGABOND",
@@ -1039,7 +1222,13 @@
           "m_listSkill" : ["NKM_UNIT_S_INDEPENDENT_VAGABOND_ATTACK", "NKM_UNIT_S_INDEPENDENT_VAGABOND_SPECIAL", "NKM_UNIT_S_INDEPENDENT_VAGABOND_HYPER", "NKM_UNIT_S_INDEPENDENT_VAGABOND_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "INDEPENDENT_VAGABOND_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_INDEPENDENT_VAGABOND.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_INDEPENDENT_VAGABOND.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_GRACE_DUALSWORD",
@@ -1085,7 +1274,13 @@
           "SkillOrderList" : ["NSI_SKILL_2_SPECIAL", "NSI_SKILL_3_HYPER", "NSI_SKILL_1_ATTACK"],
           "NovaBurstStrId" : "GRACE_DUALSWORD_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_GRACE_DUALSWORD.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_GRACE_DUALSWORD.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_STARPIERCER_OMEGA",
@@ -1132,7 +1327,13 @@
           "m_listSkill" : ["NKM_UNIT_S_STARPIERCER_OMEGA_ATTACK", "NKM_UNIT_S_STARPIERCER_OMEGA_SPECIAL", "NKM_UNIT_S_STARPIERCER_OMEGA_HYPER", "NKM_UNIT_S_STARPIERCER_OMEGA_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "STARPIERCER_OMEGA_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_STARPIERCER_OMEGA.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_STARPIERCER_OMEGA.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_BUNNY_KNIGHT",
@@ -1178,7 +1379,13 @@
           "SkillOrderList" : ["NSI_SKILL_2_SPECIAL", "NSI_SKILL_3_HYPER", "NSI_SKILL_1_ATTACK"],
           "NovaBurstStrId" : "BUNNY_KNIGHT_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_BUNNY_KNIGHT.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_BUNNY_KNIGHT.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_ANOTHER"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_WEST_BEAMSWORD",
@@ -1224,7 +1431,13 @@
           "SkillOrderList" : ["NSI_SKILL_2_SPECIAL", "NSI_SKILL_3_HYPER", "NSI_SKILL_1_ATTACK"],
           "NovaBurstStrId" : "WEST_BEAMSWORD_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_WEST_BEAMSWORD.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_WEST_BEAMSWORD.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_WEST_ROD",
@@ -1269,7 +1482,115 @@
           "m_listSkill" : ["NKM_UNIT_S_WEST_ROD_ATTACK", "NKM_UNIT_S_WEST_ROD_SPECIAL", "NKM_UNIT_S_WEST_ROD_HYPER", "NKM_UNIT_S_WEST_ROD_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "WEST_ROD_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_WEST_ROD.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_WEST_ROD.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_COSMIC"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_UNIT_S_DETECTIVE_PROFESSOR",
+          "Comment" : "프로페서M",
+          "m_UnitID" : 1039,
+          "m_UnitStrID" : "NKM_UNIT_S_DETECTIVE_PROFESSOR",
+          "CharacterCategoryNum" : 1039,
+          "m_UnitTitleString" : "SI_LAMPADIS",
+          "m_UnitNameString" : "SI_PROFESSOR",
+          "UnitCallName" : "SI_PROFESSOR",
+          "m_UnitDescString" : "SI_UNIT_DESC_PROFESSOR",
+          "m_StatStrID" : "NKM_UNIT_S_SSR_RANGER_STANDARD",
+          "JourneyStatRoleType" : "JSRT_RANGER",
+          "m_UnitFaceSmall" : "UFS_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "m_UnitFaceMedium" : "UFM_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "m_UnitFace" : "UF_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+          "m_IllustName" : "NKM_UNIT_S_DETECTIVE_PROFESSOR_ILLUST.png",
+          "m_IllustNameUI" : "NKM_UNIT_S_DETECTIVE_PROFESSOR_ILLUST_UI.png",
+          "m_NKM_UNIT_TYPE" : "NUT_SAVIOR",
+          "NKM_UNIT_ADJUST_TYPE" : "NUAT_MOON",
+          "UnitAttackTagType" : "UAT_SPIRIT",
+          "m_NKM_UNIT_ROLE_TYPE" : "NURT_RANGER",
+          "m_NKM_UNIT_ROLE_SUB_TYPE" : "NURST_GEMINI",
+          "BattlePowerCalculatorCategory" : "MIX",
+          "UnitGrade" : "SSR",
+          "PieceItemId" : 1039,
+          "UnitLimitMissionTabId" : 101039,
+          "UnitObserveType" : "UOT_NORMAL",
+          "IsBreak" : false,
+          "m_NiloModelName" : "NKM_UNIT_S_DETECTIVE_PROFESSOR.prefab",
+          "m_NiloHeadModelName" : "NKM_UNIT_S_DETECTIVE_PROFESSOR_HEAD.prefab",
+          "TrainingBodyModelName" : "NKM_UNIT_TRAINING_FEMALE_L_L.prefab",
+          "SwimBodyModelName" : "NKM_UNIT_SWIM_FEMALE_L_L.prefab",
+          "BathBodyModelName" : "NKM_UNIT_BATH_FEMALE_L_L.prefab",
+          "m_BodySize" : "FEMALE_BODY_L",
+          "SdPrefabName" : "NKM_UNIT_SD_S_DETECTIVE_PROFESSOR.prefab",
+          "JourneyOffsetY" : 0,
+          "BattleOffsetY" : 0,
+          "m_fScaleX" : 1,
+          "m_fScaleY" : 1,
+          "m_fScaleZ" : 1,
+          "m_listSkill" : ["NKM_UNIT_S_DETECTIVE_PROFESSOR_ATTACK", "NKM_UNIT_S_DETECTIVE_PROFESSOR_SPECIAL", "NKM_UNIT_S_DETECTIVE_PROFESSOR_HYPER", "NKM_UNIT_S_DETECTIVE_PROFESSOR_UNIQUE_PASSIVE"],
+          "NovaBurstStrId" : "DETECTIVE_PROFESSOR_NOVA_BURST",
+          "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_DETECTIVE_PROFESSOR.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_UNIT_S_DETECTIVE_SHERIFF",
+          "Comment" : "그웬 레스트레이드",
+          "m_UnitID" : 1040,
+          "m_UnitStrID" : "NKM_UNIT_S_DETECTIVE_SHERIFF",
+          "CharacterCategoryNum" : 1040,
+          "m_UnitTitleString" : "SI_LAMPADIS",
+          "m_UnitNameString" : "SI_GWEN",
+          "UnitCallName" : "SI_GWEN",
+          "m_UnitDescString" : "SI_UNIT_DESC_SHERIFF",
+          "m_StatStrID" : "NKM_UNIT_S_SSR_STRIKER_STANDARD",
+          "JourneyStatRoleType" : "JSRT_STRIKER",
+          "m_UnitFaceSmall" : "UFS_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "m_UnitFaceMedium" : "UFM_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "m_UnitFace" : "UF_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+          "m_IllustName" : "NKM_UNIT_S_DETECTIVE_SHERIFF_ILLUST.png",
+          "m_IllustNameUI" : "NKM_UNIT_S_DETECTIVE_SHERIFF_ILLUST_UI.png",
+          "m_NKM_UNIT_TYPE" : "NUT_SAVIOR",
+          "NKM_UNIT_ADJUST_TYPE" : "NUAT_STAR",
+          "UnitAttackTagType" : "UAT_IMPACT",
+          "m_NKM_UNIT_ROLE_TYPE" : "NURT_STRIKER",
+          "m_NKM_UNIT_ROLE_SUB_TYPE" : "NURST_GEMINI",
+          "BattlePowerCalculatorCategory" : "MIX",
+          "UnitGrade" : "SSR",
+          "PieceItemId" : 1040,
+          "UnitLimitMissionTabId" : 101040,
+          "UnitObserveType" : "UOT_NORMAL",
+          "IsBreak" : false,
+          "m_NiloModelName" : "NKM_UNIT_S_DETECTIVE_SHERIFF.prefab",
+          "m_NiloHeadModelName" : "NKM_UNIT_S_DETECTIVE_SHERIFF_HEAD.prefab",
+          "TrainingBodyModelName" : "NKM_UNIT_TRAINING_FEMALE_M_S.prefab",
+          "SwimBodyModelName" : "NKM_UNIT_SWIM_FEMALE_M_S.prefab",
+          "BathBodyModelName" : "NKM_UNIT_BATH_FEMALE_M_S.prefab",
+          "m_BodySize" : "FEMALE_BODY_M",
+          "SdPrefabName" : "NKM_UNIT_SD_S_DETECTIVE_SHERIFF.prefab",
+          "JourneyOffsetY" : 0,
+          "BattleOffsetY" : 0,
+          "m_fScaleX" : 1,
+          "m_fScaleY" : 1,
+          "m_fScaleZ" : 1,
+          "m_listSkill" : ["NKM_UNIT_S_DETECTIVE_SHERIFF_ATTACK", "NKM_UNIT_S_DETECTIVE_SHERIFF_SPECIAL", "NKM_UNIT_S_DETECTIVE_SHERIFF_HYPER", "NKM_UNIT_S_DETECTIVE_SHERIFF_UNIQUE_PASSIVE"],
+          "NovaBurstStrId" : "DETECTIVE_SHERIFF_NOVA_BURST",
+          "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_DETECTIVE_SHERIFF.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_WILD_HOG",
@@ -1314,7 +1635,13 @@
           "m_listSkill" : ["NKM_UNIT_S_WILD_HOG_ATTACK", "NKM_UNIT_S_WILD_HOG_SPECIAL", "NKM_UNIT_S_WILD_HOG_HYPER", "NKM_UNIT_S_WILD_HOG_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "WILD_HOG_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_WILD_HOG.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_WILD_HOG.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_CONSTRUCT_BOMB",
@@ -1359,7 +1686,13 @@
           "m_listSkill" : ["NKM_UNIT_S_CONSTRUCT_BOMB_ATTACK", "NKM_UNIT_S_CONSTRUCT_BOMB_SPECIAL", "NKM_UNIT_S_CONSTRUCT_BOMB_HYPER", "NKM_UNIT_S_CONSTRUCT_BOMB_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "CONSTRUCT_BOMB_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_CONSTRUCT_BOMB.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_CONSTRUCT_BOMB.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_BUNNY_SCISSORS",
@@ -1404,7 +1737,13 @@
           "m_listSkill" : ["NKM_UNIT_S_BUNNY_SCISSORS_ATTACK", "NKM_UNIT_S_BUNNY_SCISSORS_SPECIAL", "NKM_UNIT_S_BUNNY_SCISSORS_HYPER", "NKM_UNIT_S_BUNNY_SCISSORS_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "BUNNY_SCISSORS_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_BUNNY_SCISSORS.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_BUNNY_SCISSORS.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_ANOTHER"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_BUNNY_SPEAR",
@@ -1449,7 +1788,13 @@
           "m_listSkill" : ["NKM_UNIT_S_BUNNY_SPEAR_ATTACK", "NKM_UNIT_S_BUNNY_SPEAR_SPECIAL", "NKM_UNIT_S_BUNNY_SPEAR_HYPER", "NKM_UNIT_S_BUNNY_SPEAR_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "BUNNY_SPEAR_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_BUNNY_SPEAR.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_BUNNY_SPEAR.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_ANOTHER"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_SUMMER_ORACLE",
@@ -1494,7 +1839,13 @@
           "m_listSkill" : ["NKM_UNIT_S_SUMMER_ORACLE_ATTACK", "NKM_UNIT_S_SUMMER_ORACLE_SPECIAL", "NKM_UNIT_S_SUMMER_ORACLE_HYPER", "NKM_UNIT_S_SUMMER_ORACLE_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "SUMMER_ORACLE_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_SUMMER_ORACLE.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_SUMMER_ORACLE.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_ANOTHER"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_SUMMER_SMILE",
@@ -1539,7 +1890,13 @@
           "m_listSkill" : ["NKM_UNIT_S_SUMMER_SMILE_ATTACK", "NKM_UNIT_S_SUMMER_SMILE_SPECIAL", "NKM_UNIT_S_SUMMER_SMILE_HYPER", "NKM_UNIT_S_SUMMER_SMILE_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "SUMMER_SMILE_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_SUMMER_SMILE.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_SUMMER_SMILE.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_ANOTHER"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_INDEPENDENT_DRAGON",
@@ -1584,7 +1941,13 @@
           "m_listSkill" : ["NKM_UNIT_S_INDEPENDENT_DRAGON_ATTACK", "NKM_UNIT_S_INDEPENDENT_DRAGON_SPECIAL", "NKM_UNIT_S_INDEPENDENT_DRAGON_HYPER", "NKM_UNIT_S_INDEPENDENT_DRAGON_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "INDEPENDENT_DRAGON_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_INDEPENDENT_DRAGON.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_INDEPENDENT_DRAGON.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_COSMIC"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_CONSTRUCT_GADGET",
@@ -1629,7 +1992,13 @@
           "m_listSkill" : ["NKM_UNIT_S_CONSTRUCT_GADGET_ATTACK", "NKM_UNIT_S_CONSTRUCT_GADGET_SPECIAL", "NKM_UNIT_S_CONSTRUCT_GADGET_HYPER", "NKM_UNIT_S_CONSTRUCT_GADGET_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "CONSTRUCT_GADGET_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_CONSTRUCT_GADGET.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_CONSTRUCT_GADGET.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_DETECTIVE_WATSON",
@@ -1675,7 +2044,13 @@
           "SkillOrderList" : ["NSI_SKILL_2_SPECIAL", "NSI_SKILL_3_HYPER", "NSI_SKILL_1_ATTACK"],
           "NovaBurstStrId" : "DETECTIVE_WATSON_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_DETECTIVE_WATSON.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_DETECTIVE_WATSON.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_MUTANT_MASK",
@@ -1720,7 +2095,13 @@
           "m_listSkill" : ["NKM_UNIT_S_MUTANT_MASK_ATTACK", "NKM_UNIT_S_MUTANT_MASK_SPECIAL", "NKM_UNIT_S_MUTANT_MASK_HYPER", "NKM_UNIT_S_MUTANT_MASK_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "MUTANT_MASK_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_MUTANT_MASK.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_MUTANT_MASK.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_DRESS_STRANIS",
@@ -1749,7 +2130,7 @@
           "PieceItemId" : 1054,
           "UnitLimitMissionTabId" : 101054,
           "UnitObserveType" : "UOT_COSMIC",
-          "IsBreak" : false,
+          "IsBreak" : true,
           "m_NiloModelName" : "NKM_UNIT_S_DRESS_STRANIS.prefab",
           "m_NiloHeadModelName" : "NKM_UNIT_S_DRESS_STRANIS_HEAD.prefab",
           "TrainingBodyModelName" : "NKM_UNIT_TRAINING_FEMALE_L_L.prefab",
@@ -1765,7 +2146,17 @@
           "m_listSkill" : ["NKM_UNIT_S_DRESS_STRANIS_ATTACK", "NKM_UNIT_S_DRESS_STRANIS_SPECIAL", "NKM_UNIT_S_DRESS_STRANIS_HYPER", "NKM_UNIT_S_DRESS_STRANIS_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "DRESS_STRANIS_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_DRESS_STRANIS.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_DRESS_STRANIS.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_COSMIC"
+            },
+
+            {
+              "UnitTagType" : "UOT_ANOTHER"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_WEDDING_SHIELDER",
@@ -1810,7 +2201,13 @@
           "m_listSkill" : ["NKM_UNIT_S_WEDDING_SHIELDER_ATTACK", "NKM_UNIT_S_WEDDING_SHIELDER_SPECIAL", "NKM_UNIT_S_WEDDING_SHIELDER_HYPER", "NKM_UNIT_S_WEDDING_SHIELDER_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "WEDDING_SHIELDER_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_WEDDING_SHIELD.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_WEDDING_SHIELD.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_ANOTHER"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_WEDDING_DUALSWORD",
@@ -1856,7 +2253,13 @@
           "SkillOrderList" : ["NSI_SKILL_2_SPECIAL", "NSI_SKILL_3_HYPER", "NSI_SKILL_1_ATTACK"],
           "NovaBurstStrId" : "WEDDING_DUALSWORD_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_WEDDING_DUALSWORD.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_WEDDING_DUALSWORD.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_ANOTHER"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_BUNNY_PRAY",
@@ -1902,7 +2305,13 @@
           "SkillOrderList" : ["NSI_SKILL_2_SPECIAL", "NSI_SKILL_3_HYPER", "NSI_SKILL_1_ATTACK"],
           "NovaBurstStrId" : "BUNNY_PRAY_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_BUNNY_PRAY.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_BUNNY_PRAY.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_ANOTHER"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_STRANISEARL_ROSEBLADE",
@@ -1947,7 +2356,272 @@
           "m_listSkill" : ["NKM_UNIT_S_STRANISEARL_ROSEBLADE_ATTACK", "NKM_UNIT_S_STRANISEARL_ROSEBLADE_SPECIAL", "NKM_UNIT_S_STRANISEARL_ROSEBLADE_HYPER", "NKM_UNIT_S_STRANISEARL_ROSEBLADE_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "STRANISEARL_ROSEBLADE_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_STRANISEARL_ROSEBLADE.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_STRANISEARL_ROSEBLADE.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_COSMIC"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_UNIT_S_HALLOWEEN_BEAMSWORD",
+          "Comment" : "할로윈 세레스",
+          "m_UnitID" : 1059,
+          "m_UnitStrID" : "NKM_UNIT_S_HALLOWEEN_BEAMSWORD",
+          "CharacterCategoryNum" : 1033,
+          "m_UnitTitleString" : "SI_SHARP_AND_SWEET",
+          "m_UnitNameString" : "SI_CERES",
+          "UnitCallName" : "SI_CERES",
+          "m_UnitDescString" : "SI_UNIT_DESC_BEAMSWORD",
+          "m_StatStrID" : "NKM_UNIT_S_SSR_SUPPORTER_STANDARD",
+          "JourneyStatRoleType" : "JSRT_SUPPORTER",
+          "m_UnitFaceSmall" : "UFS_NKM_UNIT_S_HALLOWEEN_BEAMSWORD.png",
+          "m_UnitFaceMedium" : "UFM_NKM_UNIT_S_HALLOWEEN_BEAMSWORD.png",
+          "m_UnitFace" : "UF_NKM_UNIT_S_HALLOWEEN_BEAMSWORD.png",
+          "m_IllustName" : "NKM_UNIT_S_HALLOWEEN_BEAMSWORD_ILLUST.png",
+          "m_IllustNameUI" : "NKM_UNIT_S_HALLOWEEN_BEAMSWORD_ILLUST_UI.png",
+          "m_NKM_UNIT_TYPE" : "NUT_SAVIOR",
+          "NKM_UNIT_ADJUST_TYPE" : "NUAT_SUN",
+          "UnitAttackTagType" : "UAT_SLASH",
+          "m_NKM_UNIT_ROLE_TYPE" : "NURT_SUPPORTER",
+          "m_NKM_UNIT_ROLE_SUB_TYPE" : "NURST_GEMINI",
+          "BattlePowerCalculatorCategory" : "MIX",
+          "UnitGrade" : "SSR",
+          "PieceItemId" : 1059,
+          "UnitLimitMissionTabId" : 101059,
+          "UnitObserveType" : "UOT_ANOTHER",
+          "IsBreak" : false,
+          "m_NiloModelName" : "NKM_UNIT_S_HALLOWEEN_BEAMSWORD.prefab",
+          "m_NiloHeadModelName" : "NKM_UNIT_S_HALLOWEEN_BEAMSWORD_HEAD.prefab",
+          "TrainingBodyModelName" : "NKM_UNIT_TRAINING_FEMALE_M_S.prefab",
+          "SwimBodyModelName" : "NKM_UNIT_SWIM_FEMALE_M_S.prefab",
+          "BathBodyModelName" : "NKM_UNIT_BATH_FEMALE_M_S.prefab",
+          "m_BodySize" : "FEMALE_BODY_M",
+          "SdPrefabName" : "NKM_UNIT_SD_S_HALLOWEEN_BEAMSWORD.prefab",
+          "JourneyOffsetY" : 0,
+          "BattleOffsetY" : 0,
+          "m_fScaleX" : 1,
+          "m_fScaleY" : 1,
+          "m_fScaleZ" : 1,
+          "m_listSkill" : ["NKM_UNIT_S_HALLOWEEN_BEAMSWORD_ATTACK", "NKM_UNIT_S_HALLOWEEN_BEAMSWORD_SPECIAL", "NKM_UNIT_S_HALLOWEEN_BEAMSWORD_HYPER", "NKM_UNIT_S_HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE"],
+          "NovaBurstStrId" : "HALLOWEEN_BEAMSWORD_NOVA_BURST",
+          "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_HALLOWEEN_BEAMSWORD.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_ANOTHER"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_UNIT_S_HALLOWEEN_ROD",
+          "Comment" : "할로윈 리디아",
+          "m_UnitID" : 1060,
+          "m_UnitStrID" : "NKM_UNIT_S_HALLOWEEN_ROD",
+          "CharacterCategoryNum" : 1034,
+          "m_UnitTitleString" : "SI_READAY_MADE_PUPPY",
+          "m_UnitNameString" : "SI_LYDIA",
+          "UnitCallName" : "SI_LYDIA",
+          "m_UnitDescString" : "SI_UNIT_DESC_ROD",
+          "m_StatStrID" : "NKM_UNIT_S_SSR_CASTER_STANDARD",
+          "JourneyStatRoleType" : "JSRT_CASTER",
+          "m_UnitFaceSmall" : "UFS_NKM_UNIT_S_HALLOWEEN_ROD.png",
+          "m_UnitFaceMedium" : "UFM_NKM_UNIT_S_HALLOWEEN_ROD.png",
+          "m_UnitFace" : "UF_NKM_UNIT_S_HALLOWEEN_ROD.png",
+          "m_IllustName" : "NKM_UNIT_S_HALLOWEEN_ROD_ILLUST.png",
+          "m_IllustNameUI" : "NKM_UNIT_S_HALLOWEEN_ROD_ILLUST_UI.png",
+          "m_NKM_UNIT_TYPE" : "NUT_SAVIOR",
+          "NKM_UNIT_ADJUST_TYPE" : "NUAT_MOON",
+          "UnitAttackTagType" : "UAT_ELEMENT",
+          "m_NKM_UNIT_ROLE_TYPE" : "NURT_CASTER",
+          "m_NKM_UNIT_ROLE_SUB_TYPE" : "NURST_GEMINI",
+          "BattlePowerCalculatorCategory" : "MIX",
+          "UnitGrade" : "SSR",
+          "PieceItemId" : 1060,
+          "UnitLimitMissionTabId" : 101060,
+          "UnitObserveType" : "UOT_ANOTHER",
+          "IsBreak" : false,
+          "m_NiloModelName" : "NKM_UNIT_S_HALLOWEEN_ROD.prefab",
+          "m_NiloHeadModelName" : "NKM_UNIT_S_HALLOWEEN_ROD_HEAD.prefab",
+          "TrainingBodyModelName" : "NKM_UNIT_TRAINING_FEMALE_M_S.prefab",
+          "SwimBodyModelName" : "NKM_UNIT_SWIM_FEMALE_M_S.prefab",
+          "BathBodyModelName" : "NKM_UNIT_BATH_FEMALE_M_S.prefab",
+          "m_BodySize" : "FEMALE_BODY_M",
+          "SdPrefabName" : "NKM_UNIT_SD_S_HALLOWEEN_ROD.prefab",
+          "JourneyOffsetY" : 0,
+          "BattleOffsetY" : 0,
+          "m_fScaleX" : 1,
+          "m_fScaleY" : 1,
+          "m_fScaleZ" : 1,
+          "m_listSkill" : ["NKM_UNIT_S_HALLOWEEN_ROD_ATTACK", "NKM_UNIT_S_HALLOWEEN_ROD_SPECIAL", "NKM_UNIT_S_HALLOWEEN_ROD_HYPER", "NKM_UNIT_S_HALLOWEEN_ROD_UNIQUE_PASSIVE"],
+          "NovaBurstStrId" : "HALLOWEEN_ROD_NOVA_BURST",
+          "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_HALLOWEEN_ROD.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_ANOTHER"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_UNIT_S_DARK_UNKNOWN",
+          "Comment" : "편애의 마녀",
+          "m_UnitID" : 1061,
+          "m_UnitStrID" : "NKM_UNIT_S_DARK_UNKNOWN",
+          "CharacterCategoryNum" : 1001,
+          "m_UnitTitleString" : "SI_FAVOR_WITCH",
+          "m_UnitNameString" : "SI_ASHERAH",
+          "UnitCallName" : "SI_ASHERAH",
+          "m_UnitDescString" : "SI_UNIT_DESC_UNKNOWN",
+          "m_StatStrID" : "NKM_UNIT_S_SSR_STRIKER_COSMIC",
+          "JourneyStatRoleType" : "JSRT_STRIKER",
+          "m_UnitFaceSmall" : "UFS_NKM_UNIT_S_DARK_UNKNOWN.png",
+          "m_UnitFaceMedium" : "UFM_NKM_UNIT_S_DARK_UNKNOWN.png",
+          "m_UnitFace" : "UF_NKM_UNIT_S_DARK_UNKNOWN.png",
+          "m_IllustName" : "NKM_UNIT_S_DARK_UNKNOWN_ILLUST.png",
+          "m_IllustNameUI" : "NKM_UNIT_S_DARK_UNKNOWN_ILLUST_UI.png",
+          "m_NKM_UNIT_TYPE" : "NUT_SAVIOR",
+          "NKM_UNIT_ADJUST_TYPE" : "NUAT_ORDER",
+          "UnitAttackTagType" : "UAT_SLASH",
+          "m_NKM_UNIT_ROLE_TYPE" : "NURT_STRIKER",
+          "m_NKM_UNIT_ROLE_SUB_TYPE" : "NURST_CANCER",
+          "BattlePowerCalculatorCategory" : "MIX",
+          "UnitGrade" : "SSR",
+          "PieceItemId" : 1061,
+          "UnitLimitMissionTabId" : 101061,
+          "UnitObserveType" : "UOT_COSMIC",
+          "IsBreak" : true,
+          "m_NiloModelName" : "NKM_UNIT_S_DARK_UNKNOWN.prefab",
+          "m_NiloHeadModelName" : "NKM_UNIT_S_DARK_UNKNOWN_HEAD.prefab",
+          "TrainingBodyModelName" : "NKM_UNIT_TRAINING_FEMALE_L_L.prefab",
+          "SwimBodyModelName" : "NKM_UNIT_SWIM_FEMALE_L_L.prefab",
+          "BathBodyModelName" : "NKM_UNIT_BATH_FEMALE_L_L.prefab",
+          "m_BodySize" : "FEMALE_BODY_L",
+          "SdPrefabName" : "NKM_UNIT_SD_S_DARK_UNKNOWN.prefab",
+          "JourneyOffsetY" : 0,
+          "BattleOffsetY" : 0,
+          "m_fScaleX" : 1,
+          "m_fScaleY" : 1,
+          "m_fScaleZ" : 1,
+          "m_listSkill" : ["NKM_UNIT_S_DARK_UNKNOWN_ATTACK", "NKM_UNIT_S_DARK_UNKNOWN_SPECIAL", "NKM_UNIT_S_DARK_UNKNOWN_HYPER", "NKM_UNIT_S_DARK_UNKNOWN_UNIQUE_PASSIVE"],
+          "NovaBurstStrId" : "DARK_UNKNOWN_NOVA_BURST",
+          "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_DARK_UNKNOWN.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_COSMIC"
+            },
+
+            {
+              "UnitTagType" : "UOT_SHIFTER"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_UNIT_S_DRESS_DRAGON",
+          "Comment" : "드레스 레이시",
+          "m_UnitID" : 1064,
+          "m_UnitStrID" : "NKM_UNIT_S_DRESS_DRAGON",
+          "CharacterCategoryNum" : 1049,
+          "m_UnitTitleString" : "SI_BUTTERFLY_DREAM",
+          "m_UnitNameString" : "SI_LACY",
+          "UnitCallName" : "SI_LACY",
+          "m_UnitDescString" : "SI_UNIT_DESC_DRESS_DRAGON",
+          "m_StatStrID" : "NKM_UNIT_S_SSR_ASSASSIN_STANDARD",
+          "JourneyStatRoleType" : "JSRT_ASSASSIN",
+          "m_UnitFaceSmall" : "UFS_NKM_UNIT_S_DRESS_DRAGON.png",
+          "m_UnitFaceMedium" : "UFM_NKM_UNIT_S_DRESS_DRAGON.png",
+          "m_UnitFace" : "UF_NKM_UNIT_S_DRESS_DRAGON.png",
+          "m_IllustName" : "NKM_UNIT_S_DRESS_DRAGON_ILLUST.png",
+          "m_IllustNameUI" : "NKM_UNIT_S_DRESS_DRAGON_ILLUST_UI.png",
+          "m_NKM_UNIT_TYPE" : "NUT_SAVIOR",
+          "NKM_UNIT_ADJUST_TYPE" : "NUAT_SUN",
+          "UnitAttackTagType" : "UAT_ELEMENT",
+          "m_NKM_UNIT_ROLE_TYPE" : "NURT_ASSASSIN",
+          "m_NKM_UNIT_ROLE_SUB_TYPE" : "NURST_GEMINI",
+          "BattlePowerCalculatorCategory" : "MIX",
+          "UnitGrade" : "SSR",
+          "PieceItemId" : 1064,
+          "UnitLimitMissionTabId" : 101064,
+          "UnitObserveType" : "UOT_ANOTHER",
+          "IsBreak" : true,
+          "m_NiloModelName" : "NKM_UNIT_S_DRESS_DRAGON.prefab",
+          "m_NiloHeadModelName" : "NKM_UNIT_S_DRESS_DRAGON_HEAD.prefab",
+          "TrainingBodyModelName" : "NKM_UNIT_TRAINING_FEMALE_L_L.prefab",
+          "SwimBodyModelName" : "NKM_UNIT_SWIM_FEMALE_L_L.prefab",
+          "BathBodyModelName" : "NKM_UNIT_BATH_FEMALE_L_L.prefab",
+          "m_BodySize" : "FEMALE_BODY_L",
+          "SdPrefabName" : "NKM_UNIT_SD_S_DRESS_DRAGON.prefab",
+          "JourneyOffsetY" : 0,
+          "BattleOffsetY" : 0,
+          "m_fScaleX" : 1,
+          "m_fScaleY" : 1,
+          "m_fScaleZ" : 1,
+          "m_listSkill" : ["NKM_UNIT_S_DRESS_DRAGON_ATTACK", "NKM_UNIT_S_DRESS_DRAGON_SPECIAL", "NKM_UNIT_S_DRESS_DRAGON_HYPER", "NKM_UNIT_S_DRESS_DRAGON_UNIQUE_PASSIVE"],
+          "NovaBurstStrId" : "DRESS_DRAGON_NOVA_BURST",
+          "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_DRESS_DRAGON.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_ANOTHER"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_UNIT_S_DRESS_LANTERN",
+          "Comment" : "드레스 카넬리아",
+          "m_UnitID" : 1065,
+          "m_UnitStrID" : "NKM_UNIT_S_DRESS_LANTERN",
+          "CharacterCategoryNum" : 1005,
+          "m_UnitTitleString" : "SI_NIGHTFALLS_EVE",
+          "m_UnitNameString" : "SI_CARNELIA",
+          "UnitCallName" : "SI_CARNELIA",
+          "m_UnitDescString" : "SI_UNIT_DESC_DRESS_LANTERN",
+          "m_StatStrID" : "NKM_UNIT_S_SSR_STRIKER_STANDARD",
+          "JourneyStatRoleType" : "JSRT_STRIKER",
+          "m_UnitFaceSmall" : "UFS_NKM_UNIT_S_DRESS_LANTERN.png",
+          "m_UnitFaceMedium" : "UFM_NKM_UNIT_S_DRESS_LANTERN.png",
+          "m_UnitFace" : "UF_NKM_UNIT_S_DRESS_LANTERN.png",
+          "m_IllustName" : "NKM_UNIT_S_DRESS_LANTERN_ILLUST.png",
+          "m_IllustNameUI" : "NKM_UNIT_S_DRESS_LANTERN_ILLUST_UI.png",
+          "m_NKM_UNIT_TYPE" : "NUT_SAVIOR",
+          "NKM_UNIT_ADJUST_TYPE" : "NUAT_MOON",
+          "UnitAttackTagType" : "UAT_SPIRIT",
+          "m_NKM_UNIT_ROLE_TYPE" : "NURT_STRIKER",
+          "m_NKM_UNIT_ROLE_SUB_TYPE" : "NURST_CANCER",
+          "BattlePowerCalculatorCategory" : "MIX",
+          "UnitGrade" : "SSR",
+          "PieceItemId" : 1065,
+          "UnitLimitMissionTabId" : 101065,
+          "UnitObserveType" : "UOT_ANOTHER",
+          "IsBreak" : true,
+          "m_NiloModelName" : "NKM_UNIT_S_DRESS_LANTERN.prefab",
+          "m_NiloHeadModelName" : "NKM_UNIT_S_DRESS_LANTERN_HEAD.prefab",
+          "TrainingBodyModelName" : "NKM_UNIT_TRAINING_FEMALE_L_L.prefab",
+          "SwimBodyModelName" : "NKM_UNIT_SWIM_FEMALE_L_L.prefab",
+          "BathBodyModelName" : "NKM_UNIT_BATH_FEMALE_L_L.prefab",
+          "m_BodySize" : "FEMALE_BODY_L",
+          "SdPrefabName" : "NKM_UNIT_SD_S_DRESS_LANTERN.prefab",
+          "JourneyOffsetY" : 0,
+          "BattleOffsetY" : 0,
+          "m_fScaleX" : 1,
+          "m_fScaleY" : 1,
+          "m_fScaleZ" : 1,
+          "m_listSkill" : ["NKM_UNIT_S_DRESS_LANTERN_ATTACK", "NKM_UNIT_S_DRESS_LANTERN_SPECIAL", "NKM_UNIT_S_DRESS_LANTERN_HYPER", "NKM_UNIT_S_DRESS_LANTERN_UNIQUE_PASSIVE"],
+          "NovaBurstStrId" : "DRESS_LANTERN_NOVA_BURST",
+          "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_DRESS_LANTERN.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_ANOTHER"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_WEST_LANCER",
@@ -1992,7 +2666,13 @@
           "m_listSkill" : ["NKM_UNIT_S_WEST_LANCER_ATTACK", "NKM_UNIT_S_WEST_LANCER_SPECIAL", "NKM_UNIT_S_WEST_LANCER_HYPER", "NKM_UNIT_S_WEST_LANCER_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "WEST_LANCER_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_WEST_LANCER.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_WEST_LANCER.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_OFFICER_POLICE",
@@ -2037,7 +2717,13 @@
           "m_listSkill" : ["NKM_UNIT_S_OFFICER_POLICE_ATTACK", "NKM_UNIT_S_OFFICER_POLICE_SPECIAL", "NKM_UNIT_S_OFFICER_POLICE_HYPER", "NKM_UNIT_S_OFFICER_POLICE_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "OFFICER_POLICE_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_OFFICER_POLICE.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_OFFICER_POLICE.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_CONSTRUCT_WRENCH",
@@ -2082,7 +2768,13 @@
           "m_listSkill" : ["NKM_UNIT_S_CONSTRUCT_WRENCH_ATTACK", "NKM_UNIT_S_CONSTRUCT_WRENCH_SPECIAL", "NKM_UNIT_S_CONSTRUCT_WRENCH_HYPER", "NKM_UNIT_S_CONSTRUCT_WRENCH_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "CONSTRUCT_WRENCH_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_CONSTRUCT_WRENCH.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_CONSTRUCT_WRENCH.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_LPU_POST",
@@ -2127,7 +2819,13 @@
           "m_listSkill" : ["NKM_UNIT_S_LPU_POST_ATTACK", "NKM_UNIT_S_LPU_POST_SPECIAL", "NKM_UNIT_S_LPU_POST_HYPER", "NKM_UNIT_S_LPU_POST_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "LPU_POST_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_LPU_POST.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_LPU_POST.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_NOA_OBSERVER",
@@ -2172,7 +2870,13 @@
           "m_listSkill" : ["NKM_UNIT_S_NOA_OBSERVER_ATTACK", "NKM_UNIT_S_NOA_OBSERVER_SPECIAL", "NKM_UNIT_S_NOA_OBSERVER_HYPER", "NKM_UNIT_S_NOA_OBSERVER_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "NOA_OBSERVER_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_NOA_OBSERVER.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_NOA_OBSERVER.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_MAID_SPEAR",
@@ -2217,7 +2921,13 @@
           "m_listSkill" : ["NKM_UNIT_S_MAID_SPEAR_ATTACK", "NKM_UNIT_S_MAID_SPEAR_SPECIAL", "NKM_UNIT_S_MAID_SPEAR_HYPER", "NKM_UNIT_S_MAID_SPEAR_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "MAID_SPEAR_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_CLAIRE.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_CLAIRE.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_MAID_SCISSORS",
@@ -2262,7 +2972,13 @@
           "m_listSkill" : ["NKM_UNIT_S_MAID_SCISSORS_ATTACK", "NKM_UNIT_S_MAID_SCISSORS_SPECIAL", "NKM_UNIT_S_MAID_SCISSORS_HYPER", "NKM_UNIT_S_MAID_SCISSORS_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "MAID_SCISSORS_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_SCARLET.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_SCARLET.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_MAGICIAN_SNIPER",
@@ -2307,7 +3023,13 @@
           "m_listSkill" : ["NKM_UNIT_S_MAGICIAN_SNIPER_ATTACK", "NKM_UNIT_S_MAGICIAN_SNIPER_SPECIAL", "NKM_UNIT_S_MAGICIAN_SNIPER_HYPER", "NKM_UNIT_S_MAGICIAN_SNIPER_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "MAGICIAN_SNIPER_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_MAGICIAN_SNIPER.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_MAGICIAN_SNIPER.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_COUNTERSIDE_HILDE",
@@ -2352,7 +3074,13 @@
           "m_listSkill" : ["NKM_UNIT_S_COUNTERSIDE_HILDE_ATTACK", "NKM_UNIT_S_COUNTERSIDE_HILDE_SPECIAL", "NKM_UNIT_S_COUNTERSIDE_HILDE_HYPER", "NKM_UNIT_S_COUNTERSIDE_HILDE_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "COUNTERSIDE_HILDE_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_COUNTERSIDE_HILDE.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_COUNTERSIDE_HILDE.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_COUNTERSIDE_MINA",
@@ -2397,7 +3125,13 @@
           "m_listSkill" : ["NKM_UNIT_S_COUNTERSIDE_MINA_ATTACK", "NKM_UNIT_S_COUNTERSIDE_MINA_SPECIAL", "NKM_UNIT_S_COUNTERSIDE_MINA_HYPER", "NKM_UNIT_S_COUNTERSIDE_MINA_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "COUNTERSIDE_MINA_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_MINA.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_MINA.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_NORMAL"
+            }
+          ]
         },
         {
           "ContentsTag" : "TAG_UNIT_S_COUNTERSIDE_ROSARIA",
@@ -2426,7 +3160,7 @@
           "PieceItemId" : 3003,
           "UnitLimitMissionTabId" : 103003,
           "UnitObserveType" : "UOT_COSMIC",
-          "IsBreak" : false,
+          "IsBreak" : true,
           "m_NiloModelName" : "NKM_UNIT_S_COUNTERSIDE_ROSARIA.prefab",
           "m_NiloHeadModelName" : "NKM_UNIT_S_COUNTERSIDE_ROSARIA_HEAD.prefab",
           "TrainingBodyModelName" : "NKM_UNIT_TRAINING_FEMALE_M_S.prefab",
@@ -2442,7 +3176,13 @@
           "m_listSkill" : ["NKM_UNIT_S_COUNTERSIDE_ROSARIA_ATTACK", "NKM_UNIT_S_COUNTERSIDE_ROSARIA_SPECIAL", "NKM_UNIT_S_COUNTERSIDE_ROSARIA_HYPER", "NKM_UNIT_S_COUNTERSIDE_ROSARIA_UNIQUE_PASSIVE"],
           "NovaBurstStrId" : "COUNTERSIDE_ROSARIA_NOVA_BURST",
           "SuperArmorBreakSe" : ["COND_UNIT_ARMOR_BREAK_A", "COND_UNIT_ARMOR_BREAK_B", "COND_UNIT_ARMOR_BREAK_C"],
-          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_COUNTERSIDE_ROSARIA.txt"
+          "m_UnitTempletFileName" : "JSON_UT_NKM_UNIT_S_COUNTERSIDE_ROSARIA.txt",
+          "UnitTagTypeGroup" : 
+          [
+            {
+              "UnitTagType" : "UOT_COSMIC"
+            }
+          ]
         }
     ]
 }

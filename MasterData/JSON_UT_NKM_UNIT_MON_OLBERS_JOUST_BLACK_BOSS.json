@@ -1,0 +1,525 @@
+﻿{
+  "$schema": "../../../../../../../DataSchema/UnitScript.jsonc",
+  "_Version": 5,
+  "Data": {
+    "PresetJsonFileName": "JSON_UT_NKM_UNIT_BASE_SAVIOR.txt",
+    "UiStates": [],
+    "UnitHudHeight": 5.5,
+    "BuffEffectPosition": {
+      "HEAD": 5, 
+      "BODY": 2.8
+    },
+    "UnitRadius" : 2.5,
+    // "TargetBinderOffsetZ" : -1.5,
+    "UnitBuffEffectScale": 2.0,
+    "UnitBuffIndicatorOffsetY": -1.2,
+    "BattleStates": [
+      {
+        "StateName": "USN_START",
+        "SoundEvents": [
+          {
+            "EventFrame": 3,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_START.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_START_FOCUS",
+        "StartOffsetZ": -2.5,
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_START_FOCUS.wav"
+            ]
+          },
+           {
+            "EventFrame": 53,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_START_FOCUS_02.wav"
+            ]
+          },
+           {
+            "EventFrame": 64,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_START_FOCUS_03.wav"
+            ]
+          },
+           {
+            "EventFrame": 121,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_START_FOCUS_04.wav"
+            ]
+          },
+           {
+            "EventFrame": 178,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_START_FOCUS_05.wav"
+            ]
+          },
+           {
+            "EventFrame": 216,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_START_FOCUS_06.wav"
+            ]
+          }
+          
+        ]
+      },
+      {
+        "StateName": "USN_ASTAND_FOCUS_INFO_READY",
+        "SoundEvents": [
+          {
+            "EventFrame": 3,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_FOCUS_INFO_READY.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_DYING",
+        "SoundEvents": [
+          {
+            "EventFrame": 3,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_DYING.wav"
+            ]
+          },
+            {
+            "EventFrame": 60,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_DYING_02.wav"
+            ]
+          },
+            {
+            "EventFrame": 76,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_DYING_03.wav"
+            ]
+          },
+            {
+            "EventFrame": 123,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_DYING_04.wav"
+            ]
+          },
+            {
+            "EventFrame": 163,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_DYING_05.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_ATTACK",
+        "UseInternalCamera": true,
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,          
+          "ShowOffEnemy": true,
+          "ShowOnTarget": true,
+          "FormationEnemy": "SFT_CENTER_TARGET_ONLY_LONG_REVERSE"
+        },
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 54,
+            "StopTimeAtk": 0.1,
+            "StopTimeDef": 0.1,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 59,
+            "StopTimeAtk": 0.1,
+            "StopTimeDef": 0.1,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 64,
+            "StopTimeAtk": 0.1,
+            "StopTimeDef": 0.1,
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.3,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 28,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 52,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 58,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_ATTACK_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 64,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_ATTACK_05.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_SPECIAL",
+        "UseInternalCamera": true,
+        "SeeTarget": false,
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,
+          "ShowOnTarget": true,
+          "FormationMyTeam": "",
+          "FormationEnemy": "SFT_CENTER_TARGET_ENEMY"
+        },
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 72,
+            "StopTimeAtk": 0.05,
+            "StopTimeDef": 0.05,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_UNIT_MON_OLBERS_JOUST_BLACK_HIT.prefab",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 75,
+            "StopTimeAtk": 0.05,
+            "StopTimeDef": 0.05,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_UNIT_MON_OLBERS_JOUST_BLACK_HIT.prefab",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 79,
+            "StopTimeAtk": 0.05,
+            "StopTimeDef": 0.05,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_UNIT_MON_OLBERS_JOUST_BLACK_HIT.prefab",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 148,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_UNIT_MON_OLBERS_JOUST_BLACK_HIT.prefab",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 152,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_UNIT_MON_OLBERS_JOUST_BLACK_HIT.prefab",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 156,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_UNIT_MON_OLBERS_JOUST_BLACK_HIT.prefab",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 160,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_UNIT_MON_OLBERS_JOUST_BLACK_HIT.prefab",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 164,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_UNIT_MON_OLBERS_JOUST_BLACK_HIT.prefab",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 168,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_UNIT_MON_OLBERS_JOUST_BLACK_HIT.prefab",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 172,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_UNIT_MON_OLBERS_JOUST_BLACK_HIT.prefab",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 176,
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.3,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "VFX_HIT_UNIT_MON_OLBERS_JOUST_BLACK_HIT.prefab",
+              "EffectHeight": "BVH_BODY"
+            }
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 4,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_SPECIAL_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 30,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_SPECIAL_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 65,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_SPECIAL_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 93,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_SPECIAL_ATTACK_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 122,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_SPECIAL_ATTACK_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 144,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_SPECIAL_ATTACK_06.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_HYPER",
+        "PlaySkillCutIn": false,
+        "SeeTarget": false,
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,
+          "ShowOnTarget": true,
+          "FormationMyTeam": "",
+          "FormationEnemy": "SFT_CENTER_TARGET_ENEMY"
+        },
+        "BattleMapSceneName": "MAP_BATTLE_EMPTY_SCENE.unity",
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 150,
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.3,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 175,
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.3,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 190,
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.3,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 195,
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.3,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 200,
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.3,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 204,
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.3,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 208,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 212,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 220,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 4,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_HYPER_ATTACK.wav"
+            ]
+          },
+           {
+            "EventFrame": 44,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_HYPER_ATTACK_02.wav"
+            ]
+          },
+           {
+            "EventFrame": 65,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_HYPER_ATTACK_03.wav"
+            ]
+          },
+           {
+            "EventFrame": 111,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_HYPER_ATTACK_04.wav"
+            ]
+          },
+           {
+            "EventFrame": 138,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_HYPER_ATTACK_05.wav"
+            ]
+          },
+           {
+            "EventFrame": 174,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_OLBERS_JOUST_HYPER_ATTACK_06.wav"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

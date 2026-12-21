@@ -1,0 +1,87 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_SPOTTER_RING_BLACK_CLOISTER_INTERSTELLAR_07", // 감시자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER",
+            "AddStatData": {
+              "NST_NV_RATE_HP": -1000,
+              "NST_NV_RATE_DEF": -1000
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_SPREADER_ELITEBONE_BLACK_ELITE_CLOISTER_INTERSTELLAR_07", // 맹목의 전파자
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_ORDER",
+            "AddStatData": {
+              "NST_NV_RATE_HP": -2000,
+              "NST_NV_RATE_DEF": -2000,
+              "NST_TURN_SPEED": 10,
+              "NST_SUPER_ARMOR": 2
+            }
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_SPOTTER_RING_BLACK_CLOISTER_INTERSTELLAR_07", // 감시자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER",
+            "AddStatData": {
+              "NST_NV_RATE_HP": -1000,
+              "NST_NV_RATE_DEF": -1000
+            }
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_SPOTTER_RING_BLACK_CLOISTER_INTERSTELLAR_07",  // 감시자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER",
+            "AddStatData": {
+              "NST_NV_RATE_HP": -1000,
+              "NST_NV_RATE_DEF": -1000
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_VOIDER_FALLEN_RED_BOSS_CLOISTER_INTERSTELLAR_07", // 공허망명자
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_ORDER",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 2000,
+              "NST_NV_RATE_HP": -1500,
+              "NST_NV_RATE_DEF": -1500,
+              "NST_TURN_SPEED": 10,
+              "NST_SUPER_ARMOR": 2
+            }
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_SPOTTER_RING_BLACK_CLOISTER_INTERSTELLAR_07",  // 감시자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_ORDER",
+            "AddStatData": {
+              "NST_NV_RATE_HP": -1000,
+              "NST_NV_RATE_DEF": -1000
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

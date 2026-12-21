@@ -25,9 +25,7 @@
       "UnitTalk_THA": "ฮ้าาาา~",
       "UnitTalk_IND": "Haaahhh~",
       "UnitTalk_VIE": "Haa~",
-      "UnitTalk_HIN": "हाआआआ~",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_REST_GOOD_DRUID_1.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 2,
@@ -49,8 +47,7 @@
           "JumpAnchorStringId_PRT": "O que foi?",
           "JumpAnchorStringId_THA": "เกิดอะไรขึ้นคะ?",
           "JumpAnchorStringId_IND": "Ada apa?",
-          "JumpAnchorStringId_VIE": "Chuyện gì vậy?",
-          "JumpAnchorStringId_HIN": "क्या बात है?"
+          "JumpAnchorStringId_VIE": "Chuyện gì vậy?"
         }
       ]
     },
@@ -74,9 +71,7 @@
       "UnitTalk_THA": "อ๊ะ! ท่านหัวหน้า ตื่นแล้วเหรอคะ",
       "UnitTalk_IND": "Ah! Komandan, Anda sudah bangun.",
       "UnitTalk_VIE": "Á! Đội trưởng, ngài dậy rồi ạ.",
-      "UnitTalk_HIN": "अरे! कैप्टन, आप उठ गए।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_REST_GOOD_DRUID_2.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 4,
@@ -97,9 +92,7 @@
       "UnitTalk_THA": "รับไปเลยค่ะ ดานะต้มชาสมุนไพรไว้ให้แล้วนะคะ",
       "UnitTalk_IND": "Ini, minum teh herbal yang sudah saya seduh.",
       "UnitTalk_VIE": "Mời ngài dùng một chén. Tôi đã nấu trà thuốc rồi ạ.",
-      "UnitTalk_HIN": "एक कप लीजिए। मैंने आपके लिए हर्बल चाय बनाई है।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_REST_GOOD_DRUID_3.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 5,
@@ -122,9 +115,7 @@
       "UnitTalk_THA": "ฮู่ว…",
       "UnitTalk_IND": "Fiuh…",
       "UnitTalk_VIE": "Phù…",
-      "UnitTalk_HIN": "हूँ…",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_REST_GOOD_DRUID_4.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 6,
@@ -145,9 +136,7 @@
       "UnitTalk_THA": "เป็นฝันที่ดีเลยค่ะ",
       "UnitTalk_IND": "Saya bermimpi indah.",
       "UnitTalk_VIE": "Tôi đã có một giấc mơ đẹp.",
-      "UnitTalk_HIN": "मुझे एक अच्छा सपना आया।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_REST_GOOD_DRUID_5.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 7,
@@ -168,9 +157,7 @@
       "UnitTalk_THA": "ในฝัน ดานะเดินเท้าเปล่าในป่าค่ะ เป็นที่ที่อบอุ่นใจเหมือนป่าที่บ้านเกิดเลยค่ะ",
       "UnitTalk_IND": "Dalam mimpi, saya berjalan tanpa alas kaki di hutan. Rasanya hangat dan damai, seperti di kampung halaman.",
       "UnitTalk_VIE": "Trong mơ, tôi đi chân trần trong rừng. Cảm giác ấm áp và bình yên, hệt như ở quê nhà vậy.",
-      "UnitTalk_HIN": "मैंने सपने में नंगे पैर जंगल में चला। यह मेरे घर के जंगल जैसा था, जहाँ मेरा मन शांत हो गया।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_REST_GOOD_DRUID_6.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 8,
@@ -191,9 +178,7 @@
       "UnitTalk_THA": "เหมือนได้กลับไปพักผ่อนที่บ้านเกิดมาหลายวันเลยค่ะ…",
       "UnitTalk_IND": "Rasanya seperti baru pulang dari liburan yang menenangkan di kampung halaman…",
       "UnitTalk_VIE": "Cứ như thể tôi vừa trở về từ một kỳ nghỉ thư thái ở quê nhà vậy…",
-      "UnitTalk_HIN": "जैसे मैं अभी-अभी अपने गृहनगर में कुछ दिनों की आरामदायक छुट्टी से वापस आया हूँ…",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_REST_GOOD_DRUID_7.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 9,
@@ -211,14 +196,12 @@
       "UnitTalk_TWN": "現在的我充滿活力，甚至能背著團長跑步！",
       "UnitTalk_FRA": "En ce moment, j'ai tellement d'énergie que je pourrais vous porter sur mon dos, Capitaine !",
       "UnitTalk_DEU": "Gerade habe ich so viel Energie, ich könnte Sie auf meinem Rücken tragen, Kommandant!",
-      "UnitTalk_ESP": "¡Ahora mismo, tengo tanta energía que podría cargarlo a cuestas, Capitán!",
-      "UnitTalk_PRT": "Agora, estou cheia de energia, Comandante! Tanto que poderia carregar você nas minhas costas!",
+      "UnitTalk_ESP": "¡Ahora mismo, tengo tanta energía que podría cargarlo a cuestas, Señor Director!",
+      "UnitTalk_PRT": "Neste momento, estou tão cheia de energia que até conseguia correr com o Capitão às costas!",
       "UnitTalk_THA": "ตอนนี้ดานะมีพลังงานล้นเหลือจนแบกท่านหัวหน้าวิ่งได้เลยนะคะ!",
       "UnitTalk_IND": "Saat ini, saya punya energi yang cukup untuk menggendong Anda, Komandan!",
       "UnitTalk_VIE": "Hiện tại, tôi tràn đầy năng lượng đến mức có thể cõng Đội trưởng trên lưng đấy ạ!",
-      "UnitTalk_HIN": "अभी मुझमें इतनी ऊर्जा है कि मैं आपको अपनी पीठ पर उठा सकती हूँ, कैप्टन!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_REST_GOOD_DRUID_8.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 10,
@@ -234,14 +217,12 @@
       "UnitTalk_TWN": "來吧！讓我背你看看吧，團長！",
       "UnitTalk_FRA": "Allez ! Venez, montez sur mon dos, Capitaine !",
       "UnitTalk_DEU": "Kommen Sie, springen Sie auf, Kommandant!",
-      "UnitTalk_ESP": "¡Vamos! ¡Sube a mi espalda, Capitán!",
+      "UnitTalk_ESP": "¡Vamos! ¡Venga y súbase a mi espalda, Capitán!",
       "UnitTalk_PRT": "Vamos! Venha e suba nas minhas costas, Comandante!",
       "UnitTalk_THA": "มาเลยค่ะ! มาให้ดานะแบกเลยค่ะ ท่านหัวหน้า!",
       "UnitTalk_IND": "Ayo! Silakan lihat, Komandan!",
       "UnitTalk_VIE": "Nào! Mời Đội trưởng đến và để tôi cõng ạ!",
-      "UnitTalk_HIN": "आइए, कैप्टन, मेरी पीठ पर चढ़ जाइए!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_REST_GOOD_DRUID_9.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 11,
@@ -263,8 +244,7 @@
           "JumpAnchorStringId_PRT": "Não, prefiro não.",
           "JumpAnchorStringId_THA": "ไม่เอาดีกว่าครับ",
           "JumpAnchorStringId_IND": "Tidak, saya tidak mau.",
-          "JumpAnchorStringId_VIE": "Không, tôi không muốn đâu.",
-          "JumpAnchorStringId_HIN": "नहीं, मैं ऐसा नहीं करूँगा।"
+          "JumpAnchorStringId_VIE": "Không, tôi không muốn đâu."
         }
       ]
     },
@@ -288,9 +268,7 @@
       "UnitTalk_THA": "อฮ่าฮ่า! ไม่ต้องอายก็ได้นะคะ!",
       "UnitTalk_IND": "Ahaha! Tidak perlu malu!",
       "UnitTalk_VIE": "Ahaha! Ngài không cần phải ngại đâu ạ!",
-      "UnitTalk_HIN": "अहाहा! शर्माने की ज़रूरत नहीं है!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_REST_GOOD_DRUID_10.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 13,
@@ -306,12 +284,11 @@
       "UnitTalk_TWN": "我安撫了活力充沛的達娜，然後往外走去。",
       "UnitTalk_FRA": "J'ai calmé Dana, pleine d'énergie, et nous sommes sortis.",
       "UnitTalk_DEU": "Ich beruhigte die übermütige Dana, und wir gingen nach draußen.",
-      "UnitTalk_ESP": "Calme a Dana, que estaba llena de energía, y salimos.",
+      "UnitTalk_ESP": "Calmé a Dana, llena de energía, y salí.",
       "UnitTalk_PRT": "Acalmei a Dana, que estava cheia de energia, e saímos.",
       "UnitTalk_THA": "ผมปลอบดานะที่พลังงานล้นเหลือให้สงบลง แล้วเราก็มุ่งหน้าออกไปข้างนอก",
       "UnitTalk_IND": "Saya menenangkan Dana yang terlalu bersemangat, lalu kami pergi ke luar.",
       "UnitTalk_VIE": "Tôi trấn an Dana đang tràn đầy năng lượng rồi cùng cô ấy đi ra ngoài.",
-      "UnitTalk_HIN": "मैंने अत्यधिक ऊर्जावान डाना को शांत किया और हम बाहर निकल गए।",
       "TalkTime": 0.03
     },
     {
@@ -332,7 +309,6 @@
       "UnitTalk_THA": "วันนี้รู้สึกเหมือนจะเป็นวันที่มีแต่โชคดีเลยนะ",
       "UnitTalk_IND": "Saya punya firasat hari ini akan menjadi hari yang penuh keberuntungan.",
       "UnitTalk_VIE": "Tôi có cảm giác hôm nay sẽ là một ngày may mắn.",
-      "UnitTalk_HIN": "मुझे लगता है कि आज का दिन भाग्यशाली होने वाला है।",
       "TalkTime": 0.03
     },
     {

@@ -3722,6 +3722,380 @@
               "BattleUnlockReqId" : 9911002
             }
           ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 9911101,
+          "BattleStrID" : "BOSS_RUSH_11_BATTLE_01",
+          "BattleTabId" : 99111,
+          "OrderList" : 1,
+          "IsSweep" : true,
+          "FixUnitLevel" : 200,
+          "FixUnitResonance" : 10,
+          "BattleTempletFileName" : "JSON_NORMAL_BATTLE_BOSS_RUSH_CLAW_001.txt",
+          "BattleMapStrID" : "MAP_BATTLE_CRACKED_PRAIRIE_HILL_DAY",
+          "BattleType" : "NBCT_PVE_NORMAL",
+          "BattleMode" : "BM_BOSS_KILL",
+          "BattleTitleName" : "SI_BOSS_RUSH",
+          "BattleName" : "SI_BOSS_RUSH_NAME_VOIDER_CLAW_1",
+          "BattleDesc" : "SI_BOSS_RUSH_DESC_VOIDER_CLAW",
+          "AdviceDesc" : "SI_NORMAL_BATTLE_BOSS_ADVICE_01",
+          "Difficulty" : "BOSS",
+          "BattleLevel" : 306,
+          "MusicName" : "MUSIC_BATTLE_BOSS_03.mp3",
+          "BattlePower" : 50000,
+          "AllClearMissionItemId" : 33200022,
+          "AllClearMissionItemCount" : 3,
+          "ReqNormalItem" : 413,
+          "ReqNormalItemCount" : 1,
+          "MissionTabGroupId" : 99111,
+          "BattleEffectData" : 
+          [
+            {
+              "BattleEffectId" : 60015,
+              "BattleEffectDesc" : "SI_DESC_COND_BATTLE_EFFECT_BOSS_RUSH_MOON_BUFF_03"
+            },
+
+            {
+              "BattleEffectId" : 60021,
+              "BattleEffectDesc" : "SI_DESC_COND_BATTLE_EFFECT_BOSS_RUSH_ASSASSIN_BUFF_02"
+            }
+          ],
+          "BattleMissionData" : 
+          [
+            {
+              "BattleMissionType" : "BMT_WIN",
+              "BattleMissionTask" : 1
+            },
+
+            {
+              "BattleMissionType" : "BMT_LIMIT_TURN",
+              "BattleMissionTask" : 45
+            },
+
+            {
+              "BattleMissionType" : "BMT_LIMIT_TURN",
+              "BattleMissionTask" : 40
+            }
+          ],
+          "FirstClearNormalRewardData" : 
+          [
+            {
+              "FirstClearNormalRewardType" : "RT_NORMAL_ITEM",
+              "FirstClearNormalRewardID" : 33200021,
+              "FirstClearNormalRewardValue" : 3
+            }
+          ],
+          "NormalRewardData" : 
+          [
+            {
+              "NormalRewardGroup" : 29910001,
+              "NormalRewardRate" : 10000
+            },
+
+            {
+              "NormalRewardGroup" : 29910006,
+              "NormalRewardRate" : 10000
+            },
+
+            {
+              "NormalRewardGroup" : 29910111,
+              "NormalRewardRate" : 10000
+            },
+
+            {
+              "NormalRewardGroup" : 29910112,
+              "NormalRewardRate" : 4000
+            }
+          ],
+          "BattleUnlockData" : 
+          [
+            {
+              "BattleUnlockType" : "BATTLE_CLEAR",
+              "BattleUnlockReqId" : 11003018
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 9911102,
+          "BattleStrID" : "BOSS_RUSH_11_BATTLE_02",
+          "BattleTabId" : 99111,
+          "OrderList" : 2,
+          "IsSweep" : true,
+          "FixUnitLevel" : 200,
+          "FixUnitResonance" : 10,
+          "BattleTempletFileName" : "JSON_NORMAL_BATTLE_BOSS_RUSH_CLAW_002.txt",
+          "BattleMapStrID" : "MAP_BATTLE_CRACKED_PRAIRIE_HILL_DAY",
+          "BattleType" : "NBCT_PVE_NORMAL",
+          "BattleMode" : "BM_BOSS_KILL",
+          "BattleTitleName" : "SI_BOSS_RUSH",
+          "BattleName" : "SI_BOSS_RUSH_NAME_VOIDER_CLAW_2",
+          "BattleDesc" : "SI_BOSS_RUSH_DESC_VOIDER_CLAW",
+          "AdviceDesc" : "SI_NORMAL_BATTLE_BOSS_ADVICE_01",
+          "Difficulty" : "BOSS",
+          "BattleLevel" : 1209,
+          "MusicName" : "MUSIC_BATTLE_BOSS_03.mp3",
+          "BattlePower" : 160000,
+          "StellaMemoryWarning" : true,
+          "AllClearMissionItemId" : 33200022,
+          "AllClearMissionItemCount" : 3,
+          "ReqNormalItem" : 413,
+          "ReqNormalItemCount" : 1,
+          "MissionTabGroupId" : 99111,
+          "BattleEffectData" : 
+          [
+            {
+              "BattleEffectId" : 60015,
+              "BattleEffectDesc" : "SI_DESC_COND_BATTLE_EFFECT_BOSS_RUSH_MOON_BUFF_03"
+            },
+
+            {
+              "BattleEffectId" : 60021,
+              "BattleEffectDesc" : "SI_DESC_COND_BATTLE_EFFECT_BOSS_RUSH_ASSASSIN_BUFF_02"
+            }
+          ],
+          "BattleMissionData" : 
+          [
+            {
+              "BattleMissionType" : "BMT_WIN",
+              "BattleMissionTask" : 1
+            },
+
+            {
+              "BattleMissionType" : "BMT_LIMIT_TURN",
+              "BattleMissionTask" : 45
+            },
+
+            {
+              "BattleMissionType" : "BMT_LIMIT_TURN",
+              "BattleMissionTask" : 40
+            }
+          ],
+          "FirstClearNormalRewardData" : 
+          [
+            {
+              "FirstClearNormalRewardType" : "RT_NORMAL_ITEM",
+              "FirstClearNormalRewardID" : 33200021,
+              "FirstClearNormalRewardValue" : 3
+            }
+          ],
+          "NormalRewardData" : 
+          [
+            {
+              "NormalRewardGroup" : 29910002,
+              "NormalRewardRate" : 10000
+            },
+
+            {
+              "NormalRewardGroup" : 29910007,
+              "NormalRewardRate" : 10000
+            },
+
+            {
+              "NormalRewardGroup" : 29910111,
+              "NormalRewardRate" : 10000
+            },
+
+            {
+              "NormalRewardGroup" : 29910112,
+              "NormalRewardRate" : 4000
+            }
+          ],
+          "BattleUnlockData" : 
+          [
+            {
+              "BattleUnlockType" : "BATTLE_CLEAR",
+              "BattleUnlockReqId" : 9911101
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 9911103,
+          "BattleStrID" : "BOSS_RUSH_11_BATTLE_03",
+          "BattleTabId" : 99111,
+          "OrderList" : 3,
+          "IsSweep" : true,
+          "FixUnitLevel" : 200,
+          "FixUnitResonance" : 10,
+          "BattleTempletFileName" : "JSON_NORMAL_BATTLE_BOSS_RUSH_CLAW_003.txt",
+          "BattleMapStrID" : "MAP_BATTLE_CRACKED_PRAIRIE_HILL_DAY",
+          "BattleType" : "NBCT_PVE_NORMAL",
+          "BattleMode" : "BM_BOSS_KILL",
+          "BattleTitleName" : "SI_BOSS_RUSH",
+          "BattleName" : "SI_BOSS_RUSH_NAME_VOIDER_CLAW_3",
+          "BattleDesc" : "SI_BOSS_RUSH_DESC_VOIDER_CLAW",
+          "AdviceDesc" : "SI_NORMAL_BATTLE_BOSS_ADVICE_01",
+          "Difficulty" : "BOSS",
+          "BattleLevel" : 1597,
+          "MusicName" : "MUSIC_BATTLE_BOSS_03.mp3",
+          "BattlePower" : 210000,
+          "StellaMemoryWarning" : true,
+          "AllClearMissionItemId" : 33200022,
+          "AllClearMissionItemCount" : 3,
+          "ReqNormalItem" : 413,
+          "ReqNormalItemCount" : 1,
+          "MissionTabGroupId" : 99111,
+          "BattleEffectData" : 
+          [
+            {
+              "BattleEffectId" : 60015,
+              "BattleEffectDesc" : "SI_DESC_COND_BATTLE_EFFECT_BOSS_RUSH_MOON_BUFF_03"
+            },
+
+            {
+              "BattleEffectId" : 60021,
+              "BattleEffectDesc" : "SI_DESC_COND_BATTLE_EFFECT_BOSS_RUSH_ASSASSIN_BUFF_02"
+            }
+          ],
+          "BattleMissionData" : 
+          [
+            {
+              "BattleMissionType" : "BMT_WIN",
+              "BattleMissionTask" : 1
+            },
+
+            {
+              "BattleMissionType" : "BMT_LIMIT_TURN",
+              "BattleMissionTask" : 45
+            },
+
+            {
+              "BattleMissionType" : "BMT_LIMIT_TURN",
+              "BattleMissionTask" : 40
+            }
+          ],
+          "FirstClearNormalRewardData" : 
+          [
+            {
+              "FirstClearNormalRewardType" : "RT_NORMAL_ITEM",
+              "FirstClearNormalRewardID" : 33200021,
+              "FirstClearNormalRewardValue" : 3
+            }
+          ],
+          "NormalRewardData" : 
+          [
+            {
+              "NormalRewardGroup" : 29910003,
+              "NormalRewardRate" : 10000
+            },
+
+            {
+              "NormalRewardGroup" : 29910008,
+              "NormalRewardRate" : 10000
+            },
+
+            {
+              "NormalRewardGroup" : 29910111,
+              "NormalRewardRate" : 10000
+            },
+
+            {
+              "NormalRewardGroup" : 29910112,
+              "NormalRewardRate" : 4000
+            }
+          ],
+          "BattleUnlockData" : 
+          [
+            {
+              "BattleUnlockType" : "BATTLE_CLEAR",
+              "BattleUnlockReqId" : 9911102
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BattleID" : 9911104,
+          "BattleStrID" : "BOSS_RUSH_11_BATTLE_04",
+          "BattleTabId" : 99111,
+          "OrderList" : 4,
+          "IsSweep" : false,
+          "FixUnitLevel" : 200,
+          "FixUnitResonance" : 10,
+          "BattleTempletFileName" : "JSON_NORMAL_BATTLE_BOSS_RUSH_CLAW_004.txt",
+          "BattleMapStrID" : "MAP_BATTLE_CRACKED_PRAIRIE_HILL_DAY",
+          "BattleType" : "NBCT_PVE_NORMAL",
+          "BattleMode" : "BM_BOSS_KILL",
+          "BattleTitleName" : "SI_BOSS_RUSH",
+          "BattleName" : "SI_BOSS_RUSH_NAME_VOIDER_CLAW_4",
+          "BattleDesc" : "SI_BOSS_RUSH_DESC_VOIDER_CLAW",
+          "AdviceDesc" : "SI_NORMAL_BATTLE_BOSS_ADVICE_01",
+          "Difficulty" : "BOSS",
+          "BattleLevel" : 1600,
+          "MusicName" : "MUSIC_BATTLE_BOSS_03.mp3",
+          "BattlePower" : 220000,
+          "StellaMemoryWarning" : true,
+          "ReqNormalItem" : 413,
+          "ReqNormalItemCount" : 1,
+          "MissionTabGroupId" : 99111,
+          "DifficultyGroupId" : 3001,
+          "BattleEffectData" : 
+          [
+            {
+              "BattleEffectId" : 60015,
+              "BattleEffectDesc" : "SI_DESC_COND_BATTLE_EFFECT_BOSS_RUSH_MOON_BUFF_03"
+            },
+
+            {
+              "BattleEffectId" : 60021,
+              "BattleEffectDesc" : "SI_DESC_COND_BATTLE_EFFECT_BOSS_RUSH_ASSASSIN_BUFF_02"
+            }
+          ],
+          "BattleMissionData" : 
+          [
+            {
+              "BattleMissionType" : "NONE",
+              "BattleMissionTask" : 0
+            },
+
+            {
+              "BattleMissionType" : "NONE",
+              "BattleMissionTask" : 0
+            },
+
+            {
+              "BattleMissionType" : "NONE",
+              "BattleMissionTask" : 0
+            }
+          ],
+          "FirstClearNormalRewardData" : 
+          [
+            {
+              "FirstClearNormalRewardType" : "RT_NORMAL_ITEM",
+              "FirstClearNormalRewardID" : 33200021,
+              "FirstClearNormalRewardValue" : 3
+            }
+          ],
+          "NormalRewardData" : 
+          [
+            {
+              "NormalRewardGroup" : 29910003,
+              "NormalRewardRate" : 10000
+            },
+
+            {
+              "NormalRewardGroup" : 29910008,
+              "NormalRewardRate" : 10000
+            },
+
+            {
+              "NormalRewardGroup" : 29910111,
+              "NormalRewardRate" : 10000
+            },
+
+            {
+              "NormalRewardGroup" : 29910112,
+              "NormalRewardRate" : 4000
+            }
+          ],
+          "BattleUnlockData" : 
+          [
+            {
+              "BattleUnlockType" : "BATTLE_CLEAR",
+              "BattleUnlockReqId" : 9911103
+            }
+          ]
         }
     ]
 }

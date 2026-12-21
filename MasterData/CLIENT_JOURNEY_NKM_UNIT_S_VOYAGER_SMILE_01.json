@@ -37,7 +37,6 @@
       "UnitTalk_THA": "ตรงนั้น มนุษย์ หยุดนะ",
       "UnitTalk_IND": "Sana, manusia. Berhenti.",
       "UnitTalk_VIE": "Con người kia. Dừng lại.",
-      "UnitTalk_HIN": "वहाँ, इंसान। रुको।",
       "TalkTime": 0.03
     },
     {
@@ -53,10 +52,9 @@
       "UnitTalk_DEU": "Als ich auf dem Platz nach einem Expeditionsmitglied suchte, zog mich jemand von hinten am Jackenärmel und hielt mich an.",
       "UnitTalk_ESP": "Mientras buscaba al Capitán que me llevaría en el viaje, alguien me agarró la falda y me detuvo.",
       "UnitTalk_PRT": "Enquanto eu estava na praça procurando por um dos membros da Jornada, alguém puxou a barra da minha jaqueta por trás e me parou.",
-      "UnitTalk_THA": "ระหว่างที่กำลังตามหาหัวหน้าหน่วยของเส้นทางที่ 1 และกำลังจะพบกับใครบางคน ก็มีคนเข้ามาขวางทางและจับตัวฉันไป",
-      "UnitTalk_IND": "mencari anggota tim perjalanan",
+      "UnitTalk_THA": "ระหว่างที่กำลังตามหาหัวหน้าหน่วยของเส้นทางนั้น ก็มีใครบางคนเข้ามาคว้าชุดของฉันและหยุดฉันไว้",
+      "UnitTalk_IND": "Saat mencari anggota tim perjalanan di lapangan terbuka, seseorang tiba-tiba menggenggam pakaian dari belakang dan menghentikan langkahku.",
       "UnitTalk_VIE": "Khi tôi đang ở quảng trường tìm kiếm thành viên Đoàn Viễn Chinh, ai đó đã kéo vạt áo tôi từ phía sau và dừng tôi lại.",
-      "UnitTalk_HIN": "<glossary:प्लाजा> में <glossary:यात्रा> सदस्य को ढूँढते हुए, किसी ने पीछे से मेरी जैकेट पकड़ी और मुझे रोक दिया।",
       "TalkTime": 0.03
     },
     {
@@ -89,7 +87,6 @@
       "UnitTalk_THA": "พอหันกลับไปก็เห็นเด็กสาวสวมฮู้ดหูแมวสีเหลืองกำลังจ้องมาทางนี้",
       "UnitTalk_IND": "Saat aku menoleh ke belakang, seorang gadis mengenakan hoodie telinga kucing kuning menatapku.",
       "UnitTalk_VIE": "Khi tôi quay lại, một cô gái mặc áo hoodie tai mèo màu vàng đang nhìn chằm chằm về phía này.",
-      "UnitTalk_HIN": "पीछे मुड़कर देखा तो बिल्ली के कान वाली पीली हुडी पहने एक लड़की मुझे घूर रही थी।",
       "TalkTime": 0.03
     },
     {
@@ -115,8 +112,8 @@
       "UnitTalk_THA": "สวัสดี ทักทายและเริ่มแนะนำตัว",
       "UnitTalk_IND": "Halo. Memulai perkenalan diri dengan ramah.",
       "UnitTalk_VIE": "Chào. Bắt đầu giới thiệu bản thân.",
-      "UnitTalk_HIN": "नमस्ते। आत्म-परिचय शुरू।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "GREETING_1"
     },
     {
       "Uid": 6,
@@ -130,14 +127,13 @@
       "UnitTalk_JPN": "私はスマイル。<color=#F7BE45>救援の旅</color>に招待された団員。",
       "UnitTalk_CHN": "我是微笑，也是受邀请参加<color=#F7BE45>旅程</color>的旅程团员。",
       "UnitTalk_TWN": "我是微笑，也是受邀請參加<color=#F7BE45>旅程</color>的旅程團員。",
-      "UnitTalk_FRA": "Je suis Smile. Une membre du <color=#F7BE45>Péripé</color> invitée au Péripé.",
-      "UnitTalk_DEU": "Ich bin Smile. Ein zur <color=#F7BE45>Reise</color> eingeladenes Mitglied.",
+      "UnitTalk_FRA": "Je suis Smile. Je suis un participant de la <color=#F7BE45>Journey</color>.",
+      "UnitTalk_DEU": "Ich bin Smile. Ein Mitglied, das zur <color=#F7BE45>Reise</color> eingeladen wurde.",
       "UnitTalk_ESP": "Soy Smile. Una miembro invitada a la <color=#F7BE45>Travesía</color>.",
       "UnitTalk_PRT": "Eu sou Smile. Fui convidada para a <color=#F7BE45>Jornada</color> como membro da Jornada.",
-      "UnitTalk_THA": "ฉันคือสไมล์ สมาชิก<color=#F7BE45>การเดินทาง</color>ที่ได้รับเชิญ",
-      "UnitTalk_IND": "Aku Smile. Anggota <color=#F7BE45>Perjalanan</color> yang diundang untuk Perjalanan.",
+      "UnitTalk_THA": "ฉันคือสไมล์ สมาชิก<color=#F7BE45>ทีมเดินทาง</color>ที่ได้รับเชิญ",
+      "UnitTalk_IND": "Saya Smile. Anggota <color=#F7BE45>Perjalanan</color> yang diundang untuk Perjalanan.",
       "UnitTalk_VIE": "Tôi là Smile. Đoàn viên <color=#F7BE45>Hành Trình</color> được mời.",
-      "UnitTalk_HIN": "मैं स्माइल हूँ। <color=#F7BE45>यात्रा</color> के लिए आमंत्रित सदस्य।",
       "TalkTime": 0.03
     },
     {
@@ -159,7 +155,6 @@
       "UnitTalk_THA": "แนะนำตัวจบ",
       "UnitTalk_IND": "Perkenalan selesai.",
       "UnitTalk_VIE": "Kết thúc giới thiệu.",
-      "UnitTalk_HIN": "आत्म-परिचय समाप्त।",
       "TalkTime": 0.03
     },
     {
@@ -177,10 +172,9 @@
       "UnitTalk_DEU": "Jetzt bist du dran. Nimm das.",
       "UnitTalk_ESP": "Ahora es tu turno. Toma esto.",
       "UnitTalk_PRT": "Agora é a sua vez. Pegue isto.",
-      "UnitTalk_THA": "คราวนี้ตาคุณแล้ว รับนี่ไป",
+      "UnitTalk_THA": "คราวนี้คุณต้องรับมันไป",
       "UnitTalk_IND": "Sekarang giliranmu. Ambil ini.",
       "UnitTalk_VIE": "Đến lượt bạn rồi. Cầm lấy cái này.",
-      "UnitTalk_HIN": "अब तुम्हारी बारी। इसे लो।",
       "TalkTime": 0.03
     },
     {
@@ -220,8 +214,7 @@
           "JumpAnchorStringId_PRT": "Isto é...?",
           "JumpAnchorStringId_THA": "นี่คือ?",
           "JumpAnchorStringId_IND": "Ini?",
-          "JumpAnchorStringId_VIE": "Cái này...?",
-          "JumpAnchorStringId_HIN": "यह है…?"
+          "JumpAnchorStringId_VIE": "Cái này...?"
         }
       ]
     },
@@ -245,7 +238,6 @@
       "UnitTalk_THA": "เครื่องจับเท็จที่ฉันสร้างขึ้น <color=#F7BE45>สไมล์หมายเลข 66</color>",
       "UnitTalk_IND": "Detektor kebohongan buatanku, <color=#F7BE45>Smile No. 66</color>.",
       "UnitTalk_VIE": "Máy phát hiện nói dối do tôi chế tạo, <color=#F7BE45>Smile số 66</color>.",
-      "UnitTalk_HIN": "यह मेरा बनाया हुआ झूठ पकड़ने वाला यंत्र है, <color=#F7BE45>स्माइल 66 नंबर</color>।",
       "TalkTime": 0.03
     },
     {
@@ -267,7 +259,6 @@
       "UnitTalk_THA": "ตรวจจับความดันโลหิต ชีพจร คลื่นสมอง สามารถตรวจสอบได้ว่าอีกฝ่ายพูดความจริงหรือไม่",
       "UnitTalk_IND": "Mendeteksi tekanan darah, denyut nadi, dan gelombang otak. Dapat memverifikasi apakah lawan bicara mengatakan kebenaran.",
       "UnitTalk_VIE": "Phát hiện huyết áp, nhịp tim, sóng não. Có thể xác nhận đối phương có nói thật hay không.",
-      "UnitTalk_HIN": "रक्तचाप, नाड़ी, मस्तिष्क तरंगों का पता लगाता है। यह पुष्टि कर सकता है कि दूसरा व्यक्ति सच बोल रहा है या नहीं।",
       "TalkTime": 0.03
     },
     {
@@ -289,7 +280,6 @@
       "UnitTalk_THA": "ในกรณีฉุกเฉิน สามารถใช้เป็นออดกันขโมย หรืออาวุธป้องกันตัวได้ด้วย",
       "UnitTalk_IND": "Dalam keadaan darurat, juga bisa digunakan sebagai bel alarm keamanan atau alat bela diri.",
       "UnitTalk_VIE": "Trong trường hợp khẩn cấp, có thể dùng làm còi báo động chống trộm, vũ khí tự vệ.",
-      "UnitTalk_HIN": "ज़रूरत पड़ने पर इसे सुरक्षा अलार्म या आत्मरक्षा हथियार के रूप में भी इस्तेमाल किया जा सकता है।",
       "TalkTime": 0.03
     },
     {
@@ -313,7 +303,6 @@
       "UnitTalk_THA": "เป็นสิ่งประดิษฐ์ลำดับที่ 26 ที่ฉันภาคภูมิใจที่สุด",
       "UnitTalk_IND": "Penemuan ke-26 yang paling kubanggakan.",
       "UnitTalk_VIE": "Phát minh thứ 26 mà tôi tự hào nhất.",
-      "UnitTalk_HIN": "यह मेरा 26वाँ सबसे गर्वित आविष्कार है।",
       "TalkTime": 0.03
     },
     {
@@ -332,7 +321,6 @@
       "UnitTalk_THA": "...เจอหน้ากันครั้งแรกก็เอาเครื่องจับเท็จมาให้เลยเหรอเนี่ย",
       "UnitTalk_IND": "...Sejak awal sudah pakai detektor kebohongan.",
       "UnitTalk_VIE": "...Ngay từ đầu đã đưa máy phát hiện nói dối ra rồi.",
-      "UnitTalk_HIN": "...शुरू से ही झूठ पकड़ने वाला यंत्र सामने रख दिया।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -352,7 +340,6 @@
       "UnitTalk_THA": "ดูท่าจะไม่ใช่สมาชิกหน่วยธรรมดาๆ ซะแล้วสิ ต้องตั้งสติให้ดีหน่อย",
       "UnitTalk_IND": "Sepertinya dia bukan anggota biasa. Aku harus tetap waspada.",
       "UnitTalk_VIE": "Có vẻ như đây không phải là một thành viên bình thường. Mình phải thật tỉnh táo mới được.",
-      "UnitTalk_HIN": "लगता है यह कोई साधारण सदस्य नहीं है। मुझे सतर्क रहना होगा।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -374,8 +361,7 @@
           "JumpAnchorStringId_PRT": "...É assim que se usa?",
           "JumpAnchorStringId_THA": "...แบบนี้คือสวมใส่ถูกต้องแล้วใช่ไหม?",
           "JumpAnchorStringId_IND": "...Begini cara memakainya?",
-          "JumpAnchorStringId_VIE": "...Đeo thế này là đúng rồi chứ?",
-          "JumpAnchorStringId_HIN": "...क्या इसे ऐसे ही पहनना है?"
+          "JumpAnchorStringId_VIE": "...Đeo thế này là đúng rồi chứ?"
         }
       ]
     },
@@ -399,7 +385,6 @@
       "UnitTalk_THA": "ยืนยันการสวมใส่ถูกต้อง",
       "UnitTalk_IND": "Pemasangan yang benar dikonfirmasi.",
       "UnitTalk_VIE": "Xác nhận đeo đúng cách.",
-      "UnitTalk_HIN": "सही ढंग से पहनने की पुष्टि हो गई।",
       "TalkTime": 0.03
     },
     {
@@ -419,7 +404,6 @@
       "UnitTalk_THA": "คำถามแรก. คุณคือหัวหน้าหน่วยที่รับผิดชอบเส้นทางของฉันใช่หรือไม่?",
       "UnitTalk_IND": "Pertanyaan pertama. Apakah Anda Kapten yang bertanggung jawab atas Perjalanan saya?",
       "UnitTalk_VIE": "Câu hỏi đầu tiên. Bạn có phải là Đội trưởng phụ trách hành trình của tôi không?",
-      "UnitTalk_HIN": "पहला सवाल। क्या तुम मेरी <glossary:यात्रा> के प्रभारी <glossary:कप्तान> हो?",
       "TalkTime": 0.03
     },
     {
@@ -442,8 +426,7 @@
           "JumpAnchorStringId_PRT": "Sim, eu sou o seu Capitão.",
           "JumpAnchorStringId_THA": "ใช่ ฉันคือผู้บังคับบัญชาของคุณ",
           "JumpAnchorStringId_IND": "Ya, aku Kaptenmu.",
-          "JumpAnchorStringId_VIE": "Đúng vậy. Tôi là Đội trưởng của bạn.",
-          "JumpAnchorStringId_HIN": "हाँ। मैं ही <glossary:कप्तान> हूँ।"
+          "JumpAnchorStringId_VIE": "Đúng vậy. Tôi là Đội trưởng của bạn."
         }
       ]
     },
@@ -461,15 +444,15 @@
       "UnitTalk_JPN": "血圧、正常。脈拍、正常。",
       "UnitTalk_CHN": "血压，正常。脉搏，正常。",
       "UnitTalk_TWN": "血壓，正常。脈搏，正常。",
-      "UnitTalk_FRA": "Tension artérielle, normale. Pouls, normal.",
+      "UnitTalk_FRA": "Tension artérielle, normale. Fréquence cardiaque, normale.",
       "UnitTalk_DEU": "Blutdruck, normal. Puls, normal.",
       "UnitTalk_ESP": "Presión arterial, normal. Pulso, normal.",
       "UnitTalk_PRT": "Pressão arterial, normal. Pulso, normal.",
       "UnitTalk_THA": "ความดันโลหิตปกติ ชีพจรปกติค่ะ",
       "UnitTalk_IND": "Tekanan darah, normal. Denyut nadi, normal.",
       "UnitTalk_VIE": "Huyết áp, bình thường. Mạch, bình thường.",
-      "UnitTalk_HIN": "रक्तचाप, सामान्य। नब्ज़, सामान्य।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "HAPPY"
     },
     {
       "Uid": 18,
@@ -490,7 +473,6 @@
       "UnitTalk_THA": "สรุปผลการอนุมานของสไมล์หมายเลข 66 เสร็จสมบูรณ์ค่ะ",
       "UnitTalk_IND": "Hasil Senyum No. 66 selesai.",
       "UnitTalk_VIE": "Suy luận kết quả Smile số 66 đã hoàn tất.",
-      "UnitTalk_HIN": "स्माइल 66 का परिणाम अनुमान पूरा हुआ।",
       "TalkTime": 0.03
     },
     {
@@ -510,7 +492,6 @@
       "UnitTalk_THA": "จริงค่ะ",
       "UnitTalk_IND": "Kebenaran.",
       "UnitTalk_VIE": "Sự thật.",
-      "UnitTalk_HIN": "सत्य।",
       "TalkTime": 0.03
     },
     {
@@ -533,7 +514,6 @@
       "UnitTalk_THA": "ยอดเยี่ยมค่ะ คำถามต่อไป",
       "UnitTalk_IND": "Bagus. Pertanyaan berikutnya.",
       "UnitTalk_VIE": "Tuyệt vời. Câu hỏi tiếp theo.",
-      "UnitTalk_HIN": "उत्कृष्ट। अगला प्रश्न।",
       "TalkTime": 0.03
     },
     {
@@ -553,7 +533,6 @@
       "UnitTalk_THA": "คุณกำลังตามหาฉันอยู่ใช่ไหมคะ",
       "UnitTalk_IND": "Kau sedang mencariku?",
       "UnitTalk_VIE": "Anh đang tìm tôi à?",
-      "UnitTalk_HIN": "क्या तुम मुझे ढूँढ रहे थे?",
       "TalkTime": 0.03
     },
     {
@@ -576,8 +555,7 @@
           "JumpAnchorStringId_PRT": "...Parece que sim.",
           "JumpAnchorStringId_THA": "...ดูเหมือนจะเป็นเช่นนั้น",
           "JumpAnchorStringId_IND": "...Sepertinya begitu.",
-          "JumpAnchorStringId_VIE": "...Có vẻ như vậy.",
-          "JumpAnchorStringId_HIN": "...लगता है ऐसा ही है।"
+          "JumpAnchorStringId_VIE": "...Có vẻ như vậy."
         }
       ]
     },
@@ -602,7 +580,6 @@
       "UnitTalk_THA": "…ผลลัพธ์ ความจริง",
       "UnitTalk_IND": "…Hasil. Kebenaran.",
       "UnitTalk_VIE": "…Kết quả. Sự thật.",
-      "UnitTalk_HIN": "…परिणाम। सत्य।",
       "TalkTime": 0.03
     },
     {
@@ -624,7 +601,6 @@
       "UnitTalk_THA": "ข้อมูลจาก Candle Square และการยืนยันตัวตนของเป้าหมายภายนอก",
       "UnitTalk_IND": "Informasi yang didengar dari Candle Square dan penampilan target cocok.",
       "UnitTalk_VIE": "Xác nhận ngoại hình của đối tượng khớp với thông tin nghe được từ Candle Square.",
-      "UnitTalk_HIN": "<glossary:कैंडल स्क्वायर> से मिली जानकारी और लक्ष्य की बाहरी बनावट मेल खाती है।",
       "TalkTime": 0.03
     },
     {
@@ -645,7 +621,6 @@
       "UnitTalk_THA": "ผ่านการทดสอบ 3 ครั้งเสร็จสมบูรณ์ค่ะ",
       "UnitTalk_IND": "Tes 3 tahap selesai.",
       "UnitTalk_VIE": "Đã vượt qua bài kiểm tra 3 lần.",
-      "UnitTalk_HIN": "3 बार का परीक्षण सफलतापूर्वक पूरा हुआ।",
       "TalkTime": 0.03
     },
     {
@@ -662,12 +637,11 @@
       "UnitTalk_TWN": "結論，是真正的團長沒錯。",
       "UnitTalk_FRA": "Conclusion : c'est bien le Capitaine.",
       "UnitTalk_DEU": "Fazit: Du bist wirklich der Anführer.",
-      "UnitTalk_ESP": "Conclusión: es el verdadero líder.",
+      "UnitTalk_ESP": "Conclusión: es el Capitán.",
       "UnitTalk_PRT": "Conclusão: É o verdadeiro líder.",
       "UnitTalk_THA": "สรุปแล้ว ท่านกัปตันตัวจริงสินะ",
       "UnitTalk_IND": "Kesimpulan, kau benar-benar kapten.",
-      "UnitTalk_VIE": "Kết luận, đúng là Đội trưởng thật.",
-      "UnitTalk_HIN": "निष्कर्ष, यह वास्तव में <glossary:कप्तान> ही है।",
+      "UnitTalk_VIE": "Kết luận, đúng là đội trưởng thật.",
       "TalkTime": 0.03
     },
     {
@@ -690,8 +664,8 @@
       "UnitTalk_THA": "ยินดีที่ได้รู้จักค่ะ",
       "UnitTalk_IND": "Senang bertemu denganmu. ",
       "UnitTalk_VIE": "Rất vui được gặp anh.",
-      "UnitTalk_HIN": "नमस्ते।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "GREETING_1"
     },
     {
       "Uid": 68,
@@ -710,7 +684,6 @@
       "UnitTalk_THA": "ทักทายอีกครั้งและสร้างความสัมพันธ์กับเป้าหมายสำเร็จค่ะ",
       "UnitTalk_IND": "Berhasil menyapa lagi dan membangun hubungan dengan target.",
       "UnitTalk_VIE": "Chào hỏi lại một lần nữa và thiết lập mối quan hệ với đối tượng thành công.",
-      "UnitTalk_HIN": "फिर से अभिवादन करके लक्ष्य के साथ संबंध बनाने में सफल।",
       "TalkTime": 0.03
     },
     {
@@ -733,8 +706,7 @@
           "JumpAnchorStringId_PRT": "...Você é bem minucioso nisso.",
           "JumpAnchorStringId_THA": "...คุณละเอียดถี่ถ้วนมากเลยนะคะ",
           "JumpAnchorStringId_IND": "...Kau benar-benar teliti dalam hal ini.",
-          "JumpAnchorStringId_VIE": "...Anh kiểm tra kỹ lưỡng thật đấy.",
-          "JumpAnchorStringId_HIN": "...पुष्टि बहुत गहन है।"
+          "JumpAnchorStringId_VIE": "...Anh kiểm tra kỹ lưỡng thật đấy."
         },
         {
           "Uid": 2,
@@ -749,8 +721,7 @@
           "JumpAnchorStringId_PRT": "Parece um pouco problemático, no entanto.",
           "JumpAnchorStringId_THA": "แต่ดูเหมือนจะค่อนข้างยุ่งยากนะคะ",
           "JumpAnchorStringId_IND": "Tapi sepertinya agak merepotkan.",
-          "JumpAnchorStringId_VIE": "Nhưng có vẻ hơi phiền phức.",
-          "JumpAnchorStringId_HIN": "हालांकि, यह थोड़ा परेशानी भरा लगता है।"
+          "JumpAnchorStringId_VIE": "Nhưng có vẻ hơi phiền phức."
         }
       ]
     },
@@ -774,8 +745,8 @@
       "UnitTalk_THA": "เชิงบวกค่ะ",
       "UnitTalk_IND": "Positif. ",
       "UnitTalk_VIE": "Đồng ý.",
-      "UnitTalk_HIN": "सकारात्मक।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_1"
     },
     {
       "Uid": 70,
@@ -794,7 +765,6 @@
       "UnitTalk_THA": "ขั้นตอนการยืนยันความจริงต้องใช้กระบวนการคำนวณที่มากเกินไปค่ะ",
       "UnitTalk_IND": "Prosedur verifikasi kebenaran membutuhkan proses komputasi yang berlebihan.",
       "UnitTalk_VIE": "Quy trình xác minh sự thật đòi hỏi quá trình tính toán phức tạp.",
-      "UnitTalk_HIN": "सत्य सत्यापन प्रक्रिया के लिए अत्यधिक गणना प्रक्रिया की आवश्यकता होती है।",
       "TalkTime": 0.03
     },
     {
@@ -814,7 +784,6 @@
       "UnitTalk_THA": "แต่เป็นขั้นตอนที่จำเป็นสำหรับการเอาชีวิตรอดในโลกมนุษย์ค่ะ",
       "UnitTalk_IND": "Namun, ini adalah prosedur penting untuk bertahan hidup di dunia manusia.",
       "UnitTalk_VIE": "Tuy nhiên, đây là quy trình cần thiết để tồn tại trong xã hội loài người.",
-      "UnitTalk_HIN": "हालांकि, मानव समाज में जीवित रहने के लिए यह एक आवश्यक प्रक्रिया है।",
       "TalkTime": 0.03
     },
     {
@@ -835,8 +804,7 @@
           "JumpAnchorStringId_PRT": "Não seria possível sobreviver sem tudo isso?",
           "JumpAnchorStringId_THA": "คุณไม่จำเป็นต้องทำขนาดนั้นก็อยู่รอดได้ไม่ใช่เหรอคะ",
           "JumpAnchorStringId_IND": "Bukankah kau bisa bertahan hidup tanpa semua itu?",
-          "JumpAnchorStringId_VIE": "Không làm vậy cũng sống tốt mà, đúng không?",
-          "JumpAnchorStringId_HIN": "\"क्या आप उतना किए बिना जीवित नहीं रह सकते?\""
+          "JumpAnchorStringId_VIE": "Không làm vậy cũng sống tốt mà, đúng không?"
         }
       ]
     },
@@ -858,7 +826,6 @@
       "UnitTalk_THA": "ตรรกะนี้ใช้ได้กับมนุษย์ค่ะ",
       "UnitTalk_IND": "Logika itu berlaku dalam percakapan antar manusia.",
       "UnitTalk_VIE": "Trong cuộc đối thoại giữa loài người, mệnh đề đó có hiệu lực.",
-      "UnitTalk_HIN": "मनुष्यों के बीच बातचीत में, यह तर्क मान्य है।",
       "TalkTime": 0.03
     },
     {
@@ -878,7 +845,6 @@
       "UnitTalk_THA": "แต่ฉันคือ…",
       "UnitTalk_IND": "Tapi aku…",
       "UnitTalk_VIE": "Nhưng tôi...",
-      "UnitTalk_HIN": "लेकिन मैं…",
       "TalkTime": 0.03
     },
     {
@@ -899,8 +865,7 @@
           "JumpAnchorStringId_PRT": "Você é...?",
           "JumpAnchorStringId_THA": "เธอคือ…?",
           "JumpAnchorStringId_IND": "Kamu...?",
-          "JumpAnchorStringId_VIE": "Tôi là...?",
-          "JumpAnchorStringId_HIN": "तुम हो...?"
+          "JumpAnchorStringId_VIE": "Tôi là...?"
         }
       ]
     },
@@ -926,8 +891,8 @@
       "UnitTalk_THA": "เพราะไม่ใช่คนค่ะ",
       "UnitTalk_IND": "Bukan manusia.",
       "UnitTalk_VIE": "Vì không phải con người.",
-      "UnitTalk_HIN": "मनुष्य नहीं।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_4"
     },
     {
       "Uid": 76,
@@ -947,8 +912,7 @@
           "JumpAnchorStringId_PRT": "…Do que você está falando?",
           "JumpAnchorStringId_THA": "…เธอพูดเรื่องอะไรน่ะ?",
           "JumpAnchorStringId_IND": "…Apa yang kamu bicarakan?",
-          "JumpAnchorStringId_VIE": "...Đây lại là chuyện gì nữa?",
-          "JumpAnchorStringId_HIN": "...यह क्या कह रही हो?"
+          "JumpAnchorStringId_VIE": "...Đây lại là chuyện gì nữa?"
         }
       ]
     },
@@ -970,7 +934,6 @@
       "UnitTalk_THA": "ฉันไม่ใช่มนุษย์ค่ะ ฉันคือสิ่งมีชีวิตเทียมชีวภาพที่สร้างเลียนแบบมนุษย์",
       "UnitTalk_IND": "Aku adalah bentuk kehidupan buatan berbasis bio-organik yang dimodelkan dari manusia.",
       "UnitTalk_VIE": "Tôi không phải con người, mà là một sinh vật nhân tạo dựa trên phân tử hữu cơ được tạo ra giống con người.",
-      "UnitTalk_HIN": "मैं मनुष्य नहीं हूँ, बल्कि मनुष्यों के मॉडल पर आधारित एक जैव-कार्बनिक कृत्रिम जीवन रूप हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -985,12 +948,11 @@
       "UnitTalk_TWN": "<color=#F7BE45>人造人</color>。",
       "UnitTalk_FRA": "Un <color=#F7BE45>homoncule</color>.",
       "UnitTalk_DEU": "Ein <color=#F7BE45>Homunkulus</color>.",
-      "UnitTalk_ESP": "Un <color=#F7BE45>homúnculo</color>.",
+      "UnitTalk_ESP": "<color=#F7BE45>homúnculo</color>.",
       "UnitTalk_PRT": "Um <color=#F7BE45>homúnculo</color>.",
       "UnitTalk_THA": "<color=#F7BE45>โฮมุนครุส</color>ค่ะ",
       "UnitTalk_IND": "Sebuah <color=#F7BE45>homunculus</color>.",
       "UnitTalk_VIE": "<color=#F7BE45>Homunculus</color>.",
-      "UnitTalk_HIN": "एक <color=#F7BE45>होमुनकुलस</color>।",
       "TalkTime": 0.03
     },
     {
@@ -1010,7 +972,6 @@
       "UnitTalk_THA": "ไม่สามารถรับรู้อารมณ์หรือจับโกหกได้อย่างแม่นยำหากไม่มีตัวช่วยค่ะ",
       "UnitTalk_IND": "Tidak mampu mendeteksi emosi atau kebohongan secara akurat tanpa bantuan.",
       "UnitTalk_VIE": "Không giỏi nắm bắt cảm xúc của con người và phân biệt thật giả.",
-      "UnitTalk_HIN": "मानव की भावनाओं को समझने और सच-झूठ में भेद करने में असमर्थ।",
       "TalkTime": 0.03
     },
     {
@@ -1031,8 +992,7 @@
           "JumpAnchorStringId_PRT": "Você parece completamente humano para mim, porém…",
           "JumpAnchorStringId_THA": "แต่เธอดูเหมือนมนุษย์ทุกอย่างเลยนะ…?",
           "JumpAnchorStringId_IND": "Tapi bagiku, kamu terlihat seperti manusia seutuhnya.",
-          "JumpAnchorStringId_VIE": "Dù nhìn thế nào cũng là con người...?",
-          "JumpAnchorStringId_HIN": "हालांकि, तुम मुझे पूरी तरह से इंसान लगती हो।"
+          "JumpAnchorStringId_VIE": "Dù nhìn thế nào cũng là con người...?"
         }
       ]
     },
@@ -1053,12 +1013,12 @@
       "UnitTalk_FRA": "Caractéristique n°1 du Capitaine confirmée.",
       "UnitTalk_DEU": "Charakteristik Nr. 1 des Kapitäns bestätigt.",
       "UnitTalk_ESP": "Rasgo de personalidad n.º 1 del Capitán confirmado.",
-      "UnitTalk_PRT": "Traço nº 1 do líder confirmado.",
+      "UnitTalk_PRT": "Traço de personalidade nº 1 do Capitão confirmado.",
       "UnitTalk_THA": "ยืนยันลักษณะนิสัยของกัปตันหมายเลข 1",
       "UnitTalk_IND": "Sifat kepribadian kapten nomor 1 telah dikonfirmasi.",
       "UnitTalk_VIE": "Đặc điểm tính cách số 1 của Đội trưởng đã được xác nhận.",
-      "UnitTalk_HIN": "कप्तान की विशेषता संख्या 1 की पुष्टि हुई।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "ANGER"
     },
     {
       "Uid": 82,
@@ -1077,7 +1037,6 @@
       "UnitTalk_THA": "ขาดความสามารถในการสังเกตค่ะ",
       "UnitTalk_IND": "Kurangnya kesadaran observasi.",
       "UnitTalk_VIE": "Thiếu khả năng quan sát.",
-      "UnitTalk_HIN": "अवलोकन क्षमता की कमी।",
       "TalkTime": 0.03
     },
     {
@@ -1097,7 +1056,6 @@
       "UnitTalk_THA": "ร่างกายนี้มีส่วนที่แตกต่างจากมนุษย์อย่างชัดเจนหลายส่วนค่ะ",
       "UnitTalk_IND": "Tubuh ini memiliki banyak perbedaan jelas dari fisiologi manusia standar.",
       "UnitTalk_VIE": "Cơ thể này có nhiều điểm rõ ràng khác biệt so với con người.",
-      "UnitTalk_HIN": "इस शरीर में मानक मानव शरीर विज्ञान से कई स्पष्ट अंतर मौजूद हैं।",
       "TalkTime": 0.03
     },
     {
@@ -1118,8 +1076,7 @@
           "JumpAnchorStringId_PRT": "Por exemplo...?",
           "JumpAnchorStringId_THA": "เช่น…?",
           "JumpAnchorStringId_IND": "Sebagai contoh...?",
-          "JumpAnchorStringId_VIE": "Ví dụ như?",
-          "JumpAnchorStringId_HIN": "उदाहरण के लिए...?"
+          "JumpAnchorStringId_VIE": "Ví dụ như?"
         }
       ]
     },
@@ -1141,7 +1098,6 @@
       "UnitTalk_THA": "เส้นผมของมนุษย์มีความแข็งแรงเฉลี่ยมากกว่า 2.6% ของคนทั่วไป",
       "UnitTalk_IND": "Kekakuan rambut 2,6% lebih tinggi dari rata-rata.",
       "UnitTalk_VIE": "Độ cứng của tóc cao hơn trung bình 2.6% so với con người.",
-      "UnitTalk_HIN": "बालों की कठोरता औसत से 2.6% अधिक है।",
       "TalkTime": 0.03
     },
     {
@@ -1161,7 +1117,6 @@
       "UnitTalk_THA": "ผิวหนังไวต่อแสงแดดสูงขึ้น 4% ค่ะ",
       "UnitTalk_IND": "Sensitivitas kulit terhadap sinar matahari 4% lebih besar.",
       "UnitTalk_VIE": "Độ nhạy cảm của da với ánh nắng mặt trời cao hơn 4%.",
-      "UnitTalk_HIN": "धूप के प्रति त्वचा की संवेदनशीलता 4% अधिक है।",
       "TalkTime": 0.03
     },
     {
@@ -1181,7 +1136,6 @@
       "UnitTalk_THA": "ความสามารถในการวิเคราะห์และประกอบเครื่องจักรเหนือกว่า 228% ค่ะ",
       "UnitTalk_IND": "Kemampuan analisis dan perakitan mekanis 228% lebih tinggi.",
       "UnitTalk_VIE": "Khả năng phân tích và lắp ráp máy móc vượt trội 228%.",
-      "UnitTalk_HIN": "यांत्रिक समझ और संयोजन कौशल 228% अधिक हैं।",
       "TalkTime": 0.03
     },
     {
@@ -1202,7 +1156,6 @@
       "UnitTalk_THA": "นอกจากนี้ ยังมีความแตกต่างที่วัดได้อีก 18 ชนิดขึ้นไปค่ะ",
       "UnitTalk_IND": "Selain itu, ada lebih dari 18 perbedaan jelas lainnya.",
       "UnitTalk_VIE": "Ngoài ra, còn tồn tại hơn 18 loại khác biệt rõ ràng.",
-      "UnitTalk_HIN": "इसके अतिरिक्त, 18 और अधिक अन्य मापने योग्य अंतर मौजूद हैं।",
       "TalkTime": 0.03
     },
     {
@@ -1223,8 +1176,7 @@
           "JumpAnchorStringId_PRT": "…Sabe, pessoas comuns também diferem umas das outras nessa medida.",
           "JumpAnchorStringId_THA": "…คนทั่วไปก็มีความแตกต่างกันมากขนาดนั้นแหละนะ",
           "JumpAnchorStringId_IND": "…Orang biasa juga berbeda satu sama lain sebanyak itu.",
-          "JumpAnchorStringId_VIE": "…Người bình thường cũng có sự khác biệt đến mức đó mà.",
-          "JumpAnchorStringId_HIN": "…जानते हो, आम लोग भी एक-दूसरे से उतने ही अलग होते हैं।"
+          "JumpAnchorStringId_VIE": "…Người bình thường cũng có sự khác biệt đến mức đó mà."
         }
       ]
     },
@@ -1246,8 +1198,8 @@
       "UnitTalk_THA": "ยืนยันลักษณะนิสัยของกัปตันข้อที่ 2 ค่ะ",
       "UnitTalk_IND": "Sifat kepribadian Kapten No. 2 terkonfirmasi.",
       "UnitTalk_VIE": "Đã xác nhận đặc điểm tính cách số 2 của Đội trưởng.",
-      "UnitTalk_HIN": "कप्तान की दूसरी विशेषता की पुष्टि हुई।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 91,
@@ -1259,14 +1211,13 @@
       "UnitTalk_JPN": "自身の団員に対する信頼度が低い。",
       "UnitTalk_CHN": "对自家团员信赖度低。",
       "UnitTalk_TWN": "對自家團員信賴度低。",
-      "UnitTalk_FRA": "Faible confiance envers ses membres.",
+      "UnitTalk_FRA": "Faible confiance envers ses unités.",
       "UnitTalk_DEU": "Geringes Vertrauen in sein Gruppenmitglied.",
-      "UnitTalk_ESP": "Baja confianza en su compañero de viaje.",
-      "UnitTalk_PRT": "Confiança baixa em seu membro.",
+      "UnitTalk_ESP": "Baja confianza en su unidad.",
+      "UnitTalk_PRT": "Baixa confiança nos seus subordinados.",
       "UnitTalk_THA": "ความเชื่อใจในสมาชิกทีมเดินทางต่ำค่ะ",
-      "UnitTalk_IND": "Kepercayaan rendah pada anggota timnya.",
-      "UnitTalk_VIE": "Lòng tin thấp đối với thành viên đoàn.",
-      "UnitTalk_HIN": "अपने दल के सदस्य पर कम विश्वास।",
+      "UnitTalk_IND": "Kepercayaan pada anggota timnya rendah.",
+      "UnitTalk_VIE": "Lòng tin của bạn với đồng đội thấp.",
       "TalkTime": 0.03
     },
     {
@@ -1287,8 +1238,7 @@
           "JumpAnchorStringId_PRT": "…",
           "JumpAnchorStringId_THA": "…",
           "JumpAnchorStringId_IND": "…",
-          "JumpAnchorStringId_VIE": "…",
-          "JumpAnchorStringId_HIN": "…"
+          "JumpAnchorStringId_VIE": "…"
         }
       ]
     },
@@ -1310,7 +1260,6 @@
       "UnitTalk_THA": "จำเป็นต้องมีคำอธิบายเกี่ยวกับความแตกต่างที่เด็ดขาดเพื่อคลายความสงสัยของกัปตันค่ะ",
       "UnitTalk_IND": "Perlu penjelasan tentang perbedaan yang menentukan untuk menghilangkan kecurigaan Kapten.",
       "UnitTalk_VIE": "Cần giải thích về sự khác biệt quyết định để giải tỏa nghi ngờ của Đội trưởng.",
-      "UnitTalk_HIN": "संदेह दूर करने के लिए निर्णायक प्रमाण देना ज़रूरी है।",
       "TalkTime": 0.03
     },
     {
@@ -1330,7 +1279,6 @@
       "UnitTalk_THA": "ฉัน… ยิ้มไม่เป็น",
       "UnitTalk_IND": "Aku… tidak tahu cara tersenyum.",
       "UnitTalk_VIE": "Tôi… không biết cách cười.",
-      "UnitTalk_HIN": "मैं… मुस्कुराना नहीं जानती।",
       "TalkTime": 0.03
     },
     {
@@ -1351,8 +1299,7 @@
           "JumpAnchorStringId_PRT": "Você não sabe sorrir?",
           "JumpAnchorStringId_THA": "ยิ้มไม่เป็นเหรอคะ?",
           "JumpAnchorStringId_IND": "Kamu tidak tahu cara tersenyum?",
-          "JumpAnchorStringId_VIE": "Cô không biết cách cười sao?",
-          "JumpAnchorStringId_HIN": "तुम्हें मुस्कुराना नहीं आता?"
+          "JumpAnchorStringId_VIE": "Cô không biết cách cười sao?"
         }
       ]
     },
@@ -1374,7 +1321,6 @@
       "UnitTalk_THA": "การยิ้มคือการแสดงออกทางอารมณ์พื้นฐานที่สุดของสิ่งมีชีวิตธรรมชาติค่ะ",
       "UnitTalk_IND": "Tersenyum adalah ekspresi emosi paling mendasar dalam bentuk kehidupan organik.",
       "UnitTalk_VIE": "Cười là cách biểu đạt cảm xúc cơ bản nhất của sinh vật hữu cơ.",
-      "UnitTalk_HIN": "मुस्कुराना जैविक जीवन रूपों में एक मौलिक भावनात्मक अभिव्यक्ति है।",
       "TalkTime": 0.03
     },
     {
@@ -1394,7 +1340,6 @@
       "UnitTalk_THA": "แต่สำหรับฉันซึ่งเป็นสิ่งมีชีวิตเทียม มันคือสิ่งที่ฉันไม่คุ้นเคยที่สุดค่ะ",
       "UnitTalk_IND": "Namun, sebagai bentuk kehidupan buatan, itu adalah fungsi yang paling asing bagiku.",
       "UnitTalk_VIE": "Nhưng đối với tôi, một sinh vật nhân tạo, đó là hành vi xa lạ nhất.",
-      "UnitTalk_HIN": "एक कृत्रिम जीवन रूप के रूप में, यह मेरे लिए सबसे अपरिचित कार्य है।",
       "TalkTime": 0.03
     },
     {
@@ -1414,7 +1359,6 @@
       "UnitTalk_THA": "ดังนั้น ความปรารถนาของฉันคือการเรียนรู้วิธี<color=#F7BE45>ยิ้มจากใจจริง</color>สักวันหนึ่ง",
       "UnitTalk_IND": "Maka, tujuan pribadiku adalah belajar cara <color=#F7BE45>tersenyum dari hati</color>.",
       "UnitTalk_VIE": "Vì vậy, mục tiêu của tôi là học cách <color=#F7BE45>cười thật lòng</color>.",
-      "UnitTalk_HIN": "इस प्रकार, मेरा व्यक्तिगत उद्देश्य <color=#F7BE45>दिल से मुस्कुराना</color> सीखना है।",
       "TalkTime": 0.03
     },
     {
@@ -1435,7 +1379,6 @@
       "UnitTalk_THA": "ฉันเข้าร่วมการเดินทางเพื่อทำตามความปรารถนานั้น",
       "UnitTalk_IND": "Aku bergabung dalam Perjalanan untuk mengejar tujuan itu.",
       "UnitTalk_VIE": "Tôi tham gia Hành trình để theo đuổi mục tiêu đó.",
-      "UnitTalk_HIN": "मैंने उस लक्ष्य को प्राप्त करने के लिए यात्रा में शामिल हुई।",
       "TalkTime": 0.03
     },
     {
@@ -1456,8 +1399,7 @@
           "JumpAnchorStringId_PRT": "Entendo. Então vamos nos esforçar… hã?",
           "JumpAnchorStringId_THA": "เข้าใจแล้วค่ะ งั้นต่อไปก็ตั้งใจ… เอ๊ะ?",
           "JumpAnchorStringId_IND": "Begitu. Jadi kamu akan… tunggu… ya?",
-          "JumpAnchorStringId_VIE": "Ra vậy. Vậy từ giờ cô sẽ chăm chỉ… Ơ?",
-          "JumpAnchorStringId_HIN": "मैं समझ गई। तो तुम… रुको… हमारे नेक लक्ष्य का क्या?"
+          "JumpAnchorStringId_VIE": "Ra vậy. Vậy từ giờ cô sẽ chăm chỉ… Ơ?"
         }
       ]
     },
@@ -1477,7 +1419,6 @@
       "UnitTalk_THA": "เธอเข้าร่วมการเดินทาง... แค่เพื่อเรียนรู้วิธียิ้มเหรอคะ?",
       "UnitTalk_IND": "Dia bergabung dalam Perjalanan… hanya untuk belajar cara tersenyum?",
       "UnitTalk_VIE": "Cô ấy tham gia Hành trình… chỉ để học cách cười sao?",
-      "UnitTalk_HIN": "वह यात्रा में शामिल हुई… सिर्फ मुस्कुराना सीखने के लिए?",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1496,8 +1437,7 @@
       "UnitTalk_PRT": "E quanto ao objetivo de se tornar um grande Salvador ou proteger Lavistar?",
       "UnitTalk_THA": "แล้วเป้าหมายที่จะเป็นผู้กอบกู้ที่ยิ่งใหญ่หรือปกป้องลาวิสตาร์ล่ะคะ?",
       "UnitTalk_IND": "Bagaimana dengan menjadi Penyelamat hebat atau melindungi Lavistar?",
-      "UnitTalk_VIE": "Vậy còn mục tiêu trở thành Cứu Tinh vĩ đại hay bảo vệ Lavista thì sao?",
-      "UnitTalk_HIN": "एक महान उद्धारकर्ता बनने या लविस्टार की रक्षा करने का क्या?",
+      "UnitTalk_VIE": "Vậy mục tiêu của anh là trở thành một Cứu Tinh Vĩ Đại hay bảo vệ Lavista sao?",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -1519,8 +1459,8 @@
       "UnitTalk_THA": "ไม่ใช่เรื่องที่ฉันสนใจเป็นพิเศษค่ะ",
       "UnitTalk_IND": "Itu bukan minat pribadiku.",
       "UnitTalk_VIE": "Đó không phải là điều tôi quan tâm.",
-      "UnitTalk_HIN": "यह मेरी व्यक्तिगत रुचि के दायरे में नहीं है।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "AGREE"
     },
     {
       "Uid": 104,
@@ -1539,7 +1479,6 @@
       "UnitTalk_THA": "ฉันแค่เชื่อสิ่งที่ผู้สังเกตการณ์ระดับ 3 บอกค่ะ",
       "UnitTalk_IND": "Aku hanya memercayai apa yang ditunjukkan oleh Pengamat Tingkat 3.",
       "UnitTalk_VIE": "Tôi chỉ tin vào những gì Quan sát viên cấp 3 đã nói.",
-      "UnitTalk_HIN": "मैंने केवल वही भरोसा किया जो ग्रेड 3 ऑब्जर्वर ने दिखाया था।",
       "TalkTime": 0.03
     },
     {
@@ -1560,8 +1499,7 @@
           "JumpAnchorStringId_PRT": "Observador de Grau 3…? Não me diga…!?",
           "JumpAnchorStringId_THA": "ผู้สังเกตการณ์ระดับ 3…? อย่าบอกนะว่า…!",
           "JumpAnchorStringId_IND": "Pengamat Tingkat 3…? Jangan-jangan…!?",
-          "JumpAnchorStringId_VIE": "Quan sát viên cấp 3…? Đừng nói là!?",
-          "JumpAnchorStringId_HIN": "ग्रेड 3 ऑब्जर्वर…? रुको, मुझे बताओ मत…"
+          "JumpAnchorStringId_VIE": "Quan sát viên cấp 3…? Đừng nói là!?"
         }
       ]
     },
@@ -1612,7 +1550,6 @@
       "UnitTalk_THA": "อะไรนะคะ?! ผู้สมัครที่ได้รับบัตรเชิญเข้าร่วมการเดินทางปฏิเสธเหรอคะ?!",
       "UnitTalk_IND": "Apa? Kandidat anggota yang menerima undangan perjalanan menolak untuk bergabung, katamu?",
       "UnitTalk_VIE": "Hả? Cô nói ứng viên được mời tham gia Hành trình đã từ chối sao?",
-      "UnitTalk_HIN": "क्या?! आप कह रहे हैं कि यात्रा में आमंत्रित उम्मीदवार ने मना कर दिया?!",
       "TalkTime": 0.03
     },
     {
@@ -1634,7 +1571,6 @@
       "UnitTalk_THA": "ก็… การปฏิเสธก็เป็นทางเลือกของเขาเองนี่คะ… ค่ะ…",
       "UnitTalk_IND": "Yah… menolak itu kan pilihan mereka sendiri… ya…",
       "UnitTalk_VIE": "À thì… việc từ chối cũng là lựa chọn của họ mà… Vâng…",
-      "UnitTalk_HIN": "ठीक है… मेरा मतलब है, मना करना अंततः उनकी पसंद है… हाँ…",
       "TalkTime": 0.03
     },
     {
@@ -1656,7 +1592,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -1678,7 +1613,6 @@
       "UnitTalk_THA": "แต่ว่า… เพื่อความแน่ใจ ขอถามหน่อยได้ไหมคะ…",
       "UnitTalk_IND": "Tapi… untuk memastikan, bolehkah aku bertanya…",
       "UnitTalk_VIE": "Vậy thì… để chắc chắn, tôi có thể hỏi không…?",
-      "UnitTalk_HIN": "लेकिन… बस यह सुनिश्चित करने के लिए, क्या मैं पूछ सकती हूँ…",
       "TalkTime": 0.03
     },
     {
@@ -1700,7 +1634,6 @@
       "UnitTalk_THA": "ถ้าผู้สมัครปฏิเสธที่จะเข้าร่วม จะไม่ส่งผลเสียต่อฉัน… ใช่ไหมคะ?",
       "UnitTalk_IND": "Jika kandidat menolak untuk berpartisipasi, itu tidak akan merugikanku… kan?",
       "UnitTalk_VIE": "Nếu ứng viên từ chối tham gia, điều đó sẽ không gây bất lợi gì cho tôi… đúng không?",
-      "UnitTalk_HIN": "अगर उम्मीदवार भाग लेने से इनकार करता है, तो इसका मेरे लिए कोई नुकसान नहीं होगा… है ना?",
       "TalkTime": 0.03
     },
     {
@@ -1724,7 +1657,6 @@
       "UnitTalk_THA": "อะไรนะคะ?! มันจะส่งผลต่อการประเมินผลงานของฉันเหรอคะ?!",
       "UnitTalk_IND": "Apa?! Itu akan memengaruhi evaluasi kinerjaku?!",
       "UnitTalk_VIE": "Cái gì?! Nó sẽ ảnh hưởng đến đánh giá hiệu suất của tôi sao?!",
-      "UnitTalk_HIN": "क्या?! यह मेरे प्रदर्शन मूल्यांकन को प्रभावित करेगा?!",
       "TalkTime": 0.03
     },
     {
@@ -1749,7 +1681,6 @@
       "UnitTalk_THA": "ท-ทำไมล่ะคะ?! ทำไมถึงเป็นอย่างนั้นล่ะ!",
       "UnitTalk_IND": "T-tapi! Kenapa bisa begitu?!",
       "UnitTalk_VIE": "Nh-nhưng! Tại sao lại như vậy?!",
-      "UnitTalk_HIN": "ले-लेकिन! ऐसा क्यों होगा?!",
       "TalkTime": 0.03
     },
     {
@@ -1782,7 +1713,6 @@
       "UnitTalk_THA": "…ฉันได้ลองเกลี้ยกล่อมเธอด้วยตัวเองแล้วหรือยังคะ?",
       "UnitTalk_IND": "…Apakah aku sudah mencoba membujuknya secara pribadi?",
       "UnitTalk_VIE": "…Tôi đã cố gắng thuyết phục cô ấy trực tiếp chưa?",
-      "UnitTalk_HIN": "…क्या मैंने उसे व्यक्तिगत रूप से मनाने की कोशिश की?",
       "TalkTime": 0.03
     },
     {
@@ -1803,7 +1733,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -1828,7 +1757,6 @@
       "UnitTalk_THA": "ฉันจะไปคุยกับเธอเดี๋ยวนี้เลยค่ะ!!",
       "UnitTalk_IND": "Aku akan segera menemuinya!!",
       "UnitTalk_VIE": "Tôi sẽ đi nói chuyện với cô ấy ngay lập tức!!",
-      "UnitTalk_HIN": "मैं अभी उससे बात करने जाऊँगी!!",
       "TalkTime": 0.03
     },
     {
@@ -1889,8 +1817,8 @@
       "UnitTalk_THA": "ไม่สนใจ ไม่สงสัยค่ะ",
       "UnitTalk_IND": "Tidak tertarik. Tidak penasaran.",
       "UnitTalk_VIE": "Không quan tâm. Không tò mò.",
-      "UnitTalk_HIN": "कोई दिलचस्पी नहीं। कोई जिज्ञासा नहीं।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_2"
     },
     {
       "Uid": 173,
@@ -1909,7 +1837,6 @@
       "UnitTalk_THA": "แม้แต่เวลาสำหรับงานวิจัยส่วนตัวก็ยังไม่พอค่ะ",
       "UnitTalk_IND": "Waktu tidak cukup bahkan untuk penelitianku sendiri.",
       "UnitTalk_VIE": "Không đủ thời gian cho cả nghiên cứu của riêng tôi.",
-      "UnitTalk_HIN": "मेरे अपने शोध के लिए भी पर्याप्त समय नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -1930,7 +1857,6 @@
       "UnitTalk_THA": "ไม่มีความคิดที่จะเสี่ยงเวลาทั้งปีเพื่อไล่ตามสิ่งที่คลุมเครือเหมือนตำนานค่ะ",
       "UnitTalk_IND": "Aku tidak berniat mengambil risiko satu tahun penuh mengejar sesuatu yang tidak jelas seperti legenda.",
       "UnitTalk_VIE": "Tôi không có ý định mạo hiểm cả một năm để theo đuổi thứ mơ hồ như một truyền thuyết.",
-      "UnitTalk_HIN": "मेरा एक साल एक किंवदंती जैसी अस्पष्ट चीज़ का पीछा करने में जोखिम उठाने का कोई इरादा नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -1951,7 +1877,6 @@
       "UnitTalk_THA": "ตำนานเหรอคะ?! ท่านอลิเซียเองก็รับรองว่ามันเป็นเรื่องจริงนะคะ!",
       "UnitTalk_IND": "Legenda?! Nona Alicia sendiri menjamin itu nyata!",
       "UnitTalk_VIE": "Một truyền thuyết ư?! Chính Phu nhân Alicia đã đảm bảo nó là thật!",
-      "UnitTalk_HIN": "एक किंवदंती?! लेडी एलिसिया खुद इसकी वास्तविकता की गारंटी देती हैं!",
       "TalkTime": 0.03
     },
     {
@@ -1972,7 +1897,6 @@
       "UnitTalk_THA": "คุณไม่มีอะไรที่หวังหรือต้องการเหรอคะ? ถ้าคุณได้รับพลังของผู้กอบกู้ดวงดาว ฉันมั่นใจว่าคุณจะทำมันสำเร็จได้ค่ะ!",
       "UnitTalk_IND": "Apa kau tidak punya sesuatu yang kau harapkan atau inginkan? Jika kau mendapatkan kekuatan Penyelamat Bintang, aku yakin kau bisa mencapainya!",
       "UnitTalk_VIE": "Cô không có điều gì mình hy vọng hay mong muốn sao? Nếu cô có được sức mạnh của Cứu Tinh Tinh Tú, tôi chắc chắn cô có thể đạt được điều đó!",
-      "UnitTalk_HIN": "क्या आपकी कोई आशा या इच्छा नहीं है? यदि आप स्टार सेवियर की शक्ति प्राप्त करते हैं, तो मुझे यकीन है कि आप उसे प्राप्त कर सकते हैं!",
       "TalkTime": 0.03
     },
     {
@@ -1993,8 +1917,8 @@
       "UnitTalk_THA": "สิ่งที่ฉันต้องการ…?",
       "UnitTalk_IND": "Apa yang kuinginkan…?",
       "UnitTalk_VIE": "Điều tôi muốn…?",
-      "UnitTalk_HIN": "जो मैं चाहती हूँ…?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "DENY"
     },
     {
       "Uid": 178,
@@ -2013,7 +1937,6 @@
       "UnitTalk_THA": "ค่ะ… อะไรก็ได้เลยค่ะ…",
       "UnitTalk_IND": "Ya… Apa pun itu…",
       "UnitTalk_VIE": "Vâng… Bất cứ điều gì…",
-      "UnitTalk_HIN": "हाँ… कुछ भी…",
       "TalkTime": 0.03
     },
     {
@@ -2033,7 +1956,6 @@
       "UnitTalk_THA": "ถ้าอย่างนั้น… ฉันจะเรียนรู้วิธี<color=#F7BE45>ยิ้ม</color>ได้ไหม?",
       "UnitTalk_IND": "Kalau begitu… Bisakah aku belajar cara <color=#F7BE45>tersenyum</color>?",
       "UnitTalk_VIE": "Vậy thì… tôi có thể học cách <color=#F7BE45>mỉm cười</color> không?",
-      "UnitTalk_HIN": "तो... क्या मैं <color=#F7BE45>मुस्कुराना</color> सीख सकती हूँ?",
       "TalkTime": 0.03
     },
     {
@@ -2054,8 +1976,8 @@
       "UnitTalk_THA": "วิธียิ้มเหรอคะ?",
       "UnitTalk_IND": "Cara tersenyum?",
       "UnitTalk_VIE": "Cách mỉm cười ư?",
-      "UnitTalk_HIN": "मुस्कुराना?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "DOUBT"
     },
     {
       "Uid": 181,
@@ -2074,7 +1996,6 @@
       "UnitTalk_THA": "อืม",
       "UnitTalk_IND": "Ya.",
       "UnitTalk_VIE": "Vâng.",
-      "UnitTalk_HIN": "हाँ।",
       "TalkTime": 0.03
     },
     {
@@ -2094,7 +2015,6 @@
       "UnitTalk_THA": "การเรียนรู้วิธีการยิ้ม... ไม่ใช่สิ่งที่ทำได้โดยไม่ต้องพึ่งพลังของผู้กอบกู้ดวงดาวเหรอคะ?",
       "UnitTalk_IND": "Belajar tersenyum… bukankah itu sesuatu yang bisa kau lakukan tanpa mengandalkan kekuatan Star Savior?",
       "UnitTalk_VIE": "Học cách cười… liệu có phải là điều không thể làm được mà không cần dựa vào sức mạnh của Cứu Tinh Sao chứ?",
-      "UnitTalk_HIN": "मुस्कुराना सीखना… क्या यह ऐसा कुछ नहीं है जो आप स्टार सेवियर की शक्ति पर निर्भर किए बिना कर सकते हैं?",
       "TalkTime": 0.03
     },
     {
@@ -2116,7 +2036,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -2137,7 +2056,6 @@
       "UnitTalk_THA": "…ก็ยังไม่สนใจ—",
       "UnitTalk_IND": "…Tetap saja, tidak tertarik—",
       "UnitTalk_VIE": "…Vẫn không có hứng thú—",
-      "UnitTalk_HIN": "…फिर भी, कोई दिलचस्पी नहीं—",
       "TalkTime": 0.03
     },
     {
@@ -2160,7 +2078,6 @@
       "UnitTalk_THA": "เดี๋ยวสิ!! แน่นอนสิคะ! เป็นไปได้อยู่แล้ว! ทุกอย่างเป็นไปได้หมดเลยค่ะ!",
       "UnitTalk_IND": "Tunggu!! Tentu saja! Ya, benar sekali! Apa pun mungkin!",
       "UnitTalk_VIE": "Đợi đã!! Đương nhiên! Vâng, hoàn toàn có thể! Mọi thứ đều có thể!",
-      "UnitTalk_HIN": "रुको!! बेशक! हाँ, बिल्कुल! कुछ भी संभव है!",
       "TalkTime": 0.03
     },
     {
@@ -2180,7 +2097,6 @@
       "UnitTalk_THA": "ถ้าได้พลังของผู้กอบกู้ดวงดาวมาอยู่ในมือแล้วล่ะก็... ต้องรู้สึกดีใจจนเผลอยิ้มออกมาได้เองแน่ๆ เลยค่ะ!",
       "UnitTalk_IND": "Jika kau mendapatkan kekuatan Star Savior, kau akan merasa sangat bahagia sampai kau tersenyum tanpa menyadarinya!",
       "UnitTalk_VIE": "Nếu có được sức mạnh của Cứu Tinh Sao, chắc chắn sẽ vui đến mức cười mà không nhận ra luôn!",
-      "UnitTalk_HIN": "अगर आपको स्टार सेवियर की शक्ति मिल जाती है, तो आप इतने खुश होंगे कि आपको पता भी नहीं चलेगा और आप मुस्कुराने लगेंगे!",
       "TalkTime": 0.03
     },
     {
@@ -2201,8 +2117,8 @@
       "UnitTalk_THA": "เป็นการคาดการณ์ที่อาศัยแค่ความหวัง ขาดความน่าเชื่อถือ ขอจบบทสนทนาเพียงเท่านี้ค่ะ",
       "UnitTalk_IND": "Prediksi hanya berdasarkan harapan. Kurang persuasif. Mengakhiri percakapan.",
       "UnitTalk_VIE": "Dự đoán chỉ dựa vào hy vọng. Thiếu tính thuyết phục. Kết thúc cuộc trò chuyện.",
-      "UnitTalk_HIN": "केवल आशा पर आधारित भविष्यवाणी। प्रेरक नहीं। बातचीत समाप्त कर रहा हूँ।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "ANGER"
     },
     {
       "Uid": 188,
@@ -2222,7 +2138,6 @@
       "UnitTalk_THA": "เดี๋ยวสิ เดี๋ยวสิ—! กัปตันต้องสอนให้ได้แน่ๆ เลยค่ะ!",
       "UnitTalk_IND": "Tunggu, tunggu—! Aku yakin Kapten akan mengajarimu!",
       "UnitTalk_VIE": "Đợi đã, đợi đã—! Chắc chắn Đội trưởng sẽ dạy cho!",
-      "UnitTalk_HIN": "रुको, रुको—! मुझे यकीन है कि कैप्टन आपको सिखाएंगे!",
       "TalkTime": 0.03
     },
     {
@@ -2243,7 +2158,6 @@
       "UnitTalk_THA": "กัปตัน...? กัปตันหน่วยเดินทางเหรอคะ?",
       "UnitTalk_IND": "Kapten…? Kapten Perjalanan?",
       "UnitTalk_VIE": "Đội trưởng…? Đội trưởng của Hành trình?",
-      "UnitTalk_HIN": "कप्तान…? यात्रा का कप्तान?",
       "TalkTime": 0.03
     },
     {
@@ -2259,12 +2173,11 @@
       "UnitTalk_TWN": "對！旅程團長一定會教你的。",
       "UnitTalk_FRA": "Oui ! Le Capitaine du Voyage t'enseignera.",
       "UnitTalk_DEU": "Ja! Ich bin sicher, der Reise-Kommandant wird es dir beibringen.",
-      "UnitTalk_ESP": "¡Sí! Estoy segura de que el Capitán de la Travesía te enseñará.",
+      "UnitTalk_ESP": "¡Sí! El Capitán de la Travesía te enseñará.",
       "UnitTalk_PRT": "Sim! Tenho certeza de que o Capitão da Jornada vai te ensinar.",
       "UnitTalk_THA": "ใช่ค่ะ! กัปตันหน่วยเดินทางต้องสอนให้ได้แน่ๆ เลยค่ะ",
       "UnitTalk_IND": "Ya! Aku yakin Kapten Perjalanan akan mengajarkanmu.",
-      "UnitTalk_VIE": "Chắc chắn Đội trưởng Hành trình sẽ dạy cho.",
-      "UnitTalk_HIN": "हाँ! मुझे यकीन है कि यात्रा का कप्तान आपको सिखाएगा।",
+      "UnitTalk_VIE": "Vâng! Chắc chắn Đội trưởng Hành trình sẽ dạy cho tôi.",
       "TalkTime": 0.03
     },
     {
@@ -2284,7 +2197,6 @@
       "UnitTalk_THA": "วิธีการยิ้มได้อย่างเป็นธรรมชาติเหมือนมนุษย์จริงๆ เลยค่ะ!",
       "UnitTalk_IND": "Cara tersenyum seperti manusia sejati!",
       "UnitTalk_VIE": "Thật lòng, cách cười như một con người thực thụ!",
-      "UnitTalk_HIN": "एक सच्चे इंसान की तरह कैसे मुस्कुराना है!",
       "TalkTime": 0.03
     },
     {
@@ -2305,8 +2217,8 @@
       "UnitTalk_THA": "เพราะหัวหน้าหน่วยเดินทางเป็นคนที่ทำได้ทุกอย่างเลยนี่คะ!",
       "UnitTalk_IND": "Kapten [Journey] adalah seseorang yang bisa melakukan apa saja!",
       "UnitTalk_VIE": "Đội trưởng Hành trình là người có thể làm mọi thứ mà!",
-      "UnitTalk_HIN": "यात्रा कप्तान तो सब कुछ कर सकते हैं, आखिर!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "HAPPY"
     },
     {
       "Uid": 150,
@@ -2349,14 +2261,13 @@
           "JumpAnchorStringId_JPN": "…リサ、私に押し付けたな！",
           "JumpAnchorStringId_CHN": "…原来是你干的好事啊，丽莎！",
           "JumpAnchorStringId_TWN": "…原來是你幹的好事啊，麗莎！",
-          "JumpAnchorStringId_FRA": "…Elle a lâché son poste ? Lisa… !",
+          "JumpAnchorStringId_FRA": "… Tu m'as scotché, Lisa !",
           "JumpAnchorStringId_DEU": "…Sie hat sich gedrückt? Lisa…!",
-          "JumpAnchorStringId_ESP": "…¿Falló en su deber? ¡Lisa…",
+          "JumpAnchorStringId_ESP": "¡Te tomaste un respiro, Lisa!",
           "JumpAnchorStringId_PRT": "…Ela não cumpriu o dever? Lisa…!",
-          "JumpAnchorStringId_THA": "…ท่านหลบหนีข้าไปแล้ว ลิซ่า!",
-          "JumpAnchorStringId_IND": "…Dia melanggar tugasnya, Lisa!",
-          "JumpAnchorStringId_VIE": "…Thì ra là cô đã trốn việc, Lisa!",
-          "JumpAnchorStringId_HIN": "…उसने ड्यूटी छोड़ दी? Lisa…!"
+          "JumpAnchorStringId_THA": "…โยนงานมาสินะ ลิซ่า!",
+          "JumpAnchorStringId_IND": "…Kamu salah, Lisa!",
+          "JumpAnchorStringId_VIE": "…Thì ra là cô đã trốn việc, Lisa!"
         }
       ]
     },
@@ -2378,8 +2289,8 @@
       "UnitTalk_THA": "ก็จริงอย่างที่คิด… เป็นเรื่องโกหกสินะ",
       "UnitTalk_IND": "Seperti yang kuduga… sebuah kebohongan.",
       "UnitTalk_VIE": "Đúng như dự đoán… một lời nói dối.",
-      "UnitTalk_HIN": "जैसा कि अपेक्षित था… एक झूठ।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 139,
@@ -2398,7 +2309,6 @@
       "UnitTalk_THA": "ขอโทษค่ะ การตัดสินความจริงในการสนทนากับมนุษย์ยังคงเป็นเรื่องยาก",
       "UnitTalk_IND": "Maaf. Menentukan kebenaran dalam ucapan manusia masih sulit.",
       "UnitTalk_VIE": "Xin lỗi. Việc xác định sự thật trong lời nói của con người vẫn còn khó khăn.",
-      "UnitTalk_HIN": "क्षमा करें। इंसानी बातों में सच्चाई का पता लगाना अभी भी मुश्किल है।",
       "TalkTime": 0.03
     },
     {
@@ -2418,7 +2328,6 @@
       "UnitTalk_THA": "ที่ทำให้ลำบากใจ… ขอโทษค่ะ",
       "UnitTalk_IND": "Hal yang merepotkan… Permintaan maaf.",
       "UnitTalk_VIE": "Việc đã gây phiền phức… Xin lỗi.",
-      "UnitTalk_HIN": "परेशानी के लिए… क्षमा।",
       "TalkTime": 0.03
     },
     {
@@ -2438,7 +2347,6 @@
       "UnitTalk_THA": "งั้น… ลาก่อนค่ะ…",
       "UnitTalk_IND": "Kalau begitu, selamat tinggal…",
       "UnitTalk_VIE": "Vậy thì… tạm biệt…",
-      "UnitTalk_HIN": "तो फिर, अलविदा…",
       "TalkTime": 0.03
     },
     {
@@ -2459,8 +2367,7 @@
           "JumpAnchorStringId_PRT": "E-espere!",
           "JumpAnchorStringId_THA": "ดะ… เดี๋ยวสิ!",
           "JumpAnchorStringId_IND": "T-tunggu!",
-          "JumpAnchorStringId_VIE": "K-khoan đã!",
-          "JumpAnchorStringId_HIN": "र-रुको!"
+          "JumpAnchorStringId_VIE": "K-khoan đã!"
         }
       ]
     },
@@ -2476,14 +2383,13 @@
       "UnitTalk_JPN": "…団長？",
       "UnitTalk_CHN": "…团长？",
       "UnitTalk_TWN": "…團長？",
-      "UnitTalk_FRA": "…Capitaine ?",
+      "UnitTalk_FRA": "…Chef ?",
       "UnitTalk_DEU": "…Kommandant?",
       "UnitTalk_ESP": "¿…Capitán?",
       "UnitTalk_PRT": "…Capitão?",
       "UnitTalk_THA": "…กัปตัน?",
       "UnitTalk_IND": "…Kapten?",
       "UnitTalk_VIE": "…Đội trưởng?",
-      "UnitTalk_HIN": "…कप्तान?",
       "TalkTime": 0.03
     },
     {
@@ -2504,8 +2410,7 @@
           "JumpAnchorStringId_PRT": "Vou te ensinar! Como sorrir!",
           "JumpAnchorStringId_THA": "ฉันจะสอนเธอเอง! วิธีการยิ้ม!",
           "JumpAnchorStringId_IND": "Aku akan mengajarimu! Cara tersenyum!",
-          "JumpAnchorStringId_VIE": "Tôi sẽ dạy bạn! Cách để cười!",
-          "JumpAnchorStringId_HIN": "मैं तुम्हें सिखाऊँगी! कैसे मुस्कुराते हैं!"
+          "JumpAnchorStringId_VIE": "Tôi sẽ dạy bạn! Cách để cười!"
         }
       ]
     },
@@ -2526,7 +2431,6 @@
       "UnitTalk_THA": "…จริงเหรอคะ?",
       "UnitTalk_IND": "…Benarkah?",
       "UnitTalk_VIE": "…Thật sao?",
-      "UnitTalk_HIN": "…सच में?",
       "TalkTime": 0.03
     },
     {
@@ -2547,8 +2451,7 @@
           "JumpAnchorStringId_PRT": "Sim! Você vai aprender! Assim que terminarmos a Jornada!",
           "JumpAnchorStringId_THA": "ใช่! เธอจะเรียนรู้มันได้! เมื่อเราเดินทางเสร็จสิ้น!",
           "JumpAnchorStringId_IND": "Ya! Kamu pasti akan mempelajarinya! Setelah kita menyelesaikan Perjalanan!",
-          "JumpAnchorStringId_VIE": "Ừm, chắc chắn là bạn sẽ học được! Một khi chúng ta hoàn thành Hành Trình!",
-          "JumpAnchorStringId_HIN": "हाँ! तुम सीख जाओगी! एक बार जब हम यात्रा पूरी कर लेंगे!"
+          "JumpAnchorStringId_VIE": "Ừm, chắc chắn là bạn sẽ học được! Một khi chúng ta hoàn thành Hành Trình!"
         }
       ]
     },
@@ -2569,7 +2472,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -2589,7 +2491,6 @@
       "UnitTalk_THA": "ยังไม่แน่ใจนัก… แต่คำพูดของกัปตันแสดงความจริงใจสูง",
       "UnitTalk_IND": "Masih tidak yakin… Ketulusan terkonfirmasi dari perkataan Kapten.",
       "UnitTalk_VIE": "Vẫn chưa chắc chắn… Nhưng lời của bạn cho thấy sự chân thành cao.",
-      "UnitTalk_HIN": "अभी भी अनिश्चित… लेकिन तुम्हारे शब्दों में बहुत ईमानदारी है।",
       "TalkTime": 0.03
     },
     {
@@ -2610,8 +2511,8 @@
       "UnitTalk_THA": "ฉันจะพยายามอย่างเต็มที่ค่ะ",
       "UnitTalk_IND": "Aku akan mencoba yang terbaik. Aku akan melakukannya.",
       "UnitTalk_VIE": "Bản thân. Sẽ cố gắng hết sức.",
-      "UnitTalk_HIN": "मैं अपना सर्वश्रेष्ठ प्रयास करूँगी।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_1"
     },
     {
       "Uid": 43,
@@ -2633,8 +2534,7 @@
           "JumpAnchorStringId_PRT": "Ótimo! Vamos dar o nosso melhor!",
           "JumpAnchorStringId_THA": "เยี่ยม! มาพยายามกันให้เต็มที่!",
           "JumpAnchorStringId_IND": "Bagus! Mari kita lakukan yang terbaik!",
-          "JumpAnchorStringId_VIE": "Tuyệt vời! Cùng cố gắng hết sức nào!",
-          "JumpAnchorStringId_HIN": "बहुत बढ़िया! चलो अपना सर्वश्रेष्ठ करते हैं!"
+          "JumpAnchorStringId_VIE": "Tuyệt vời! Cùng cố gắng hết sức nào!"
         }
       ]
     },
@@ -2660,7 +2560,6 @@
       "UnitTalk_THA": "กำลังดำเนินการมอบของขวัญ",
       "UnitTalk_IND": "Pemberian hadiah apresiasi.",
       "UnitTalk_VIE": "Truyền đạt quà cảm ơn.",
-      "UnitTalk_HIN": "धन्यवाद का उपहार प्रस्तुत किया।",
       "TalkTime": 0.03
     },
     {
@@ -2678,11 +2577,10 @@
       "UnitTalk_FRA": "Un bonbon spécial de ma marque préférée. Très rare.",
       "UnitTalk_DEU": "Ein seltenes Bonbon. Meine Lieblingsmarke. Es hat Seltenheitswert.",
       "UnitTalk_ESP": "Ofrezco un dulce especial de mi marca favorita. Tiene valor de escasez.",
-      "UnitTalk_PRT": "Doce especial da minha marca. Possui valor de escassez.",
+      "UnitTalk_PRT": "Doce especial da empresa favorita. Possui valor de raridade.",
       "UnitTalk_THA": "ลูกอมพิเศษจากบริษัทโปรดของฉัน มีคุณค่าหายาก",
       "UnitTalk_IND": "Permen khusus dari perusahaan favorit. Memiliki nilai kelangkaan.",
       "UnitTalk_VIE": "Kẹo đặc biệt của công ty yêu thích. Có giá trị khan hiếm.",
-      "UnitTalk_HIN": "पसंदीदा कंपनी की विशेष कैंडी। इसमें दुर्लभता का मूल्य है।",
       "TalkTime": 0.03
     },
     {
@@ -2705,7 +2603,6 @@
       "UnitTalk_THA": "เน้นย้ำความหายากของสิ่งของ และความหมายของของขวัญ ความสัมพันธ์ใกล้ชิดขึ้น",
       "UnitTalk_IND": "Dengan menekankan nilai hadiah, hubungan kita menguat.",
       "UnitTalk_VIE": "Nhấn mạnh tính khan hiếm của vật phẩm và ý nghĩa của món quà. Mối quan hệ đã gần gũi hơn.",
-      "UnitTalk_HIN": "वस्तु की दुर्लभता पर जोर दिया गया और उपहार के अर्थ पर भी। संबंध करीब आ गया।",
       "TalkTime": 0.03
     },
     {
@@ -2737,8 +2634,7 @@
           "JumpAnchorStringId_PRT": "Doce... Não sou muito fã de coisas doces.",
           "JumpAnchorStringId_THA": "ลูกอม... ฉันไม่ค่อยชอบของหวานเท่าไหร่ค่ะ",
           "JumpAnchorStringId_IND": "Permen... Aku tidak terlalu suka yang manis-manis.",
-          "JumpAnchorStringId_VIE": "Kẹo... Tôi không thực sự thích đồ ngọt lắm.",
-          "JumpAnchorStringId_HIN": "कैंडी… मुझे बहुत मीठी चीजें पसंद नहीं हैं।"
+          "JumpAnchorStringId_VIE": "Kẹo... Tôi không thực sự thích đồ ngọt lắm."
         }
       ]
     },
@@ -2760,8 +2656,8 @@
       "UnitTalk_THA": "การปฏิเสธของขวัญ… ตรวจพบ?",
       "UnitTalk_IND": "Hadiah… penolakan terdeteksi?",
       "UnitTalk_VIE": "Quà… bị từ chối?",
-      "UnitTalk_HIN": "उपहार अस्वीकृत… पता चला?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 155,
@@ -2781,8 +2677,7 @@
           "JumpAnchorStringId_PRT": "N-Não! Obrigada! Eu sei que vou gostar!",
           "JumpAnchorStringId_THA": "ม-ไม่ค่ะ! ขอบคุณค่ะ! ฉันรู้ว่าฉันจะชอบมัน!",
           "JumpAnchorStringId_IND": "T-Tidak! Terima kasih! Aku tahu aku akan menyukainya!",
-          "JumpAnchorStringId_VIE": "K-Không! Cảm ơn! Tôi biết tôi sẽ thích nó!",
-          "JumpAnchorStringId_HIN": "न-नहीं! धन्यवाद! मुझे पता है कि मुझे यह पसंद आएगा!!"
+          "JumpAnchorStringId_VIE": "K-Không! Cảm ơn! Tôi biết tôi sẽ thích nó!"
         }
       ]
     },
@@ -2818,8 +2713,7 @@
           "JumpAnchorStringId_PRT": "*Tosse* *Tosse*…?! Isso é picante!",
           "JumpAnchorStringId_THA": "แค่กๆๆ…?! นี่มันเผ็ด!",
           "JumpAnchorStringId_IND": "*Batuk* *Batuk*…?! Ini pedas!",
-          "JumpAnchorStringId_VIE": "Khụ khụ…?! Cái này cay quá!",
-          "JumpAnchorStringId_HIN": "ख-खाँसी…?! यह मसालेदार है!"
+          "JumpAnchorStringId_VIE": "Khụ khụ…?! Cái này cay quá!"
         }
       ]
     },
@@ -2843,7 +2737,6 @@
       "UnitTalk_THA": "รสเผ็ด ความรู้สึกที่ฉันชอบที่สุด",
       "UnitTalk_IND": "Rasa pedas. Masukan sensorik favorit.",
       "UnitTalk_VIE": "Vị cay. Cảm giác ưa thích của bản thân.",
-      "UnitTalk_HIN": "मसालेदार स्वाद। मेरी पसंदीदा संवेदी इनपुट।",
       "TalkTime": 0.03
     },
     {
@@ -2865,7 +2758,6 @@
       "UnitTalk_THA": "กระตุ้นสูง กระตุ้นระบบประสาทซิมพาเทติก ช่วยรักษาสภาวะตื่นตัว",
       "UnitTalk_IND": "Sangat merangsang. Mengaktifkan sistem saraf simpatik. Mempertahankan kewaspadaan.",
       "UnitTalk_VIE": "Kích thích. Kích hoạt thần kinh giao cảm. Hữu ích cho việc duy trì trạng thái căng thẳng.",
-      "UnitTalk_HIN": "उत्तेजक, सहानुभूति तंत्रिका तंत्र सक्रियण, सतर्कता बनाए रखने में सहायक।",
       "TalkTime": 0.03
     },
     {
@@ -2889,7 +2781,6 @@
       "UnitTalk_THA": "อร่อยใช่ไหมคะ?",
       "UnitTalk_IND": "Enak, kan?",
       "UnitTalk_VIE": "Ngon đúng không?",
-      "UnitTalk_HIN": "स्वादिष्ट है ना?",
       "TalkTime": 0.03
     },
     {
@@ -2910,7 +2801,6 @@
       "UnitTalk_THA": "สไมล์มองมาที่ฉันด้วยแววตาคาดหวัง ฉันไม่มีทางเลือกนอกจากพยักหน้า",
       "UnitTalk_IND": "Dia menatapku dengan tatapan penuh harapan. Aku dengan susah payah mengangguk.",
       "UnitTalk_VIE": "Tôi đã gật đầu trước Smile, người đang nhìn tôi với ánh mắt đầy mong đợi.",
-      "UnitTalk_HIN": "आशा भरी निगाहों से देखती स्माइल के सामने, मुझे सिर हिलाने के अलावा कोई विकल्प नहीं था।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -2952,7 +2842,6 @@
       "UnitTalk_THA": "…ฉันกินลูกอมจนหมดได้ยังไงก็ไม่รู้ แต่วันนั้นทั้งวัน น้ำตาฉันก็ไม่หยุดไหลเลย",
       "UnitTalk_IND": "…Aku berhasil menghabiskan permen itu. Tapi air mataku tak berhenti mengalir sepanjang hari itu.",
       "UnitTalk_VIE": "…Dù sao thì kẹo cũng đã được ăn hết, nhưng nước mắt vẫn không ngừng chảy suốt ngày hôm đó.",
-      "UnitTalk_HIN": "…जैसे-तैसे कैंडी खा ली, लेकिन उस दिन मेरी आँखों से आँसू नहीं रुके।",
       "TalkTime": 0.03,
       "DictionaryFinalCut": true,
       "AutoHighlight": "DARK"

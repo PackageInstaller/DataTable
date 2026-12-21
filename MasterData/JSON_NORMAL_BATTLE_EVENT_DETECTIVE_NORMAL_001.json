@@ -1,0 +1,25 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_RAID_BOSS_A",
+        "MapCameraType": "NMCT_RAID_BATTLE_01",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_DOOMSDAY_BEAST_BLACK_BOSS_EVENT_00", // 바스커빌의 괴수
+            "IsBoss": true,
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -7000,
+              "NST_NV_RATE_HP": -2000
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

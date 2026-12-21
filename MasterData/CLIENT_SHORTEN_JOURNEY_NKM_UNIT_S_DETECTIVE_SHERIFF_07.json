@@ -1,0 +1,32 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_07",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_JOURNEY_DETECTIVE_SHERIFF_04.png"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "단장과의 약속을 떠올린 그웬은 취재 결과를 발표해서 공허체를 잡는 데 성공한다.",
+      "UnitTalk_ENG": "Recalling her promise to the Captain, Gwen makes her findings public, leading to her success.",
+      "UnitTalk_JPN": "団長との約束を思い出したグウェンは\n記者会見で推理を披露し、空虚体を捕らえることに成功する。",
+      "UnitTalk_CHN": "想起与团长约定的克温发表了调查结果，成功抓到了虚空体。",
+      "UnitTalk_TWN": "想起與團長約定的克溫發表了調查結果，成功抓到了虛空體。",
+      "UnitTalk_FRA": "Gwen, se souvenant de sa promesse avec le Capitaine, réussit à capturer une entité du Vide grâce à ses révélations.",
+      "UnitTalk_DEU": "Gwen erinnert sich an ihr Versprechen an den Kapitän und veröffentlicht die Ergebnisse ihrer Ermittlungen, um die Leere zu fangen.",
+      "UnitTalk_ESP": "Gwen recuerda su promesa al Comandante y publica sus hallazgos, atrapando al Vacío.",
+      "UnitTalk_PRT": "Gwen lembra do compromisso com o chefe e consegue capturar o Void com base nos resultados da investigação.",
+      "UnitTalk_THA": "กเวนนึกถึงคำสัญญากับผู้นำ จึงประกาศผลการสืบสวนและจับกุมเหล่าปิศาจแห่งความว่างเปล่าได้สำเร็จ",
+      "UnitTalk_IND": "Gwen mengingat janjinya dengan Kapten, lalu mengumumkan hasil investigasinya dan berhasil menangkap Void.",
+      "UnitTalk_VIE": "Gwen nhớ lại lời hứa với Chỉ huy, công bố kết quả điều tra và bắt được Void.",
+      "TalkTime": 0.03
+    }
+  ]
+}

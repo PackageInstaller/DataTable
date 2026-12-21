@@ -1,0 +1,166 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_DRESS_DRAGON_01",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_CANDLE_REST.png",
+      "UnitStrId": "NKM_UNIT_NPC_DRESS_DRAGON",
+      "UnitMotion": "USN_UI_REST_START",
+      "UnitPos": "POS3"
+    },
+    {
+      "Uid": 7,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "레이시는 어떤 신작에 도전할지 고민 중이다...\n",
+      "UnitTalk_ENG": "Lacy is mulling over her next project...",
+      "UnitTalk_JPN": "レイシーはどんな新作に挑戦するか悩んでいる…",
+      "UnitTalk_CHN": "莱希正在烦恼下一部新作要挑战什么题材…",
+      "UnitTalk_TWN": "萊希正在煩惱下一部新作要挑戰什麼題材…",
+      "UnitTalk_FRA": "Lacy réfléchit à sa prochaine œuvre...",
+      "UnitTalk_DEU": "Lacy überlegt, welches neue Werk sie angehen soll...",
+      "UnitTalk_ESP": "Lacy reflexiona sobre cuál será su nueva obra...",
+      "UnitTalk_PRT": "Lacy pondera qual será a sua próxima obra...",
+      "UnitTalk_THA": "เลซี่กำลังครุ่นคิดว่าจะลองเขียนผลงานใหม่แบบไหนดี...",
+      "UnitTalk_IND": "Lacy sedang memikirkan karya baru yang akan dicobanya...",
+      "UnitTalk_VIE": "Lacy đang suy nghĩ xem nên thử sức với tác phẩm mới nào...",
+      "TalkTime": 0.03,
+      "AutoHighlight": "LIGHT"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "JumpAnchorData": [
+        {
+          "Uid": 1,
+          "JumpAnchorStringId_KOR": "시집에 도전해 보자.",
+          "JumpAnchorStringId_ENG": "Let's try a poetry collection.",
+          "JumpAnchorStringId_JPN": "詩集に挑戦してみよう。",
+          "JumpAnchorStringId_CHN": "来挑战写诗集吧。",
+          "JumpAnchorStringId_TWN": "來挑戰寫詩集吧。",
+          "JumpAnchorStringId_FRA": "Tentons un recueil de poèmes.",
+          "JumpAnchorStringId_DEU": "Versuch dich an Gedichten.",
+          "JumpAnchorStringId_ESP": "Intentemos con el libro de poemas.",
+          "JumpAnchorStringId_PRT": "Tente um livro de poesias.",
+          "JumpAnchorStringId_THA": "ลองท้าทายกับรวมบทกวีกันเถอะ",
+          "JumpAnchorStringId_IND": "Mari coba menulis antologi puisi.",
+          "JumpAnchorStringId_VIE": "Hãy thử sức với tập thơ xem.",
+          "JumpAnchorId": "REWARD_ANCHOR_1"
+        },
+        {
+          "Uid": 2,
+          "JumpAnchorStringId_KOR": "내면의 야수를 풀어!",
+          "JumpAnchorStringId_ENG": "Unleash your inner beast!",
+          "JumpAnchorStringId_JPN": "内なる獣を解き放て！",
+          "JumpAnchorStringId_CHN": "释放内心的野兽吧！",
+          "JumpAnchorStringId_TWN": "釋放內心的野獸吧！",
+          "JumpAnchorStringId_FRA": "Libère ta bête intérieure !",
+          "JumpAnchorStringId_DEU": "Entfessle deine innere Bestie!",
+          "JumpAnchorStringId_ESP": "¡Desata a la bestia interior!",
+          "JumpAnchorStringId_PRT": "Liberta a tua fera interior!",
+          "JumpAnchorStringId_THA": "ปลดปล่อยสัตว์ร้ายในตัวออกมา!",
+          "JumpAnchorStringId_IND": "Lepaskan binatang buas dalam dirimu!",
+          "JumpAnchorStringId_VIE": "Giải phóng dã thú bên trong!",
+          "JumpAnchorId": "REWARD_ANCHOR_2"
+        }
+      ]
+    },
+    {
+      "Uid": 9,
+      "JumpAnchorInfo": "JUMPANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.5,
+      "UnitStrId": "NKM_UNIT_NPC_VOYAGER_SMILE",
+      "CameraOffset": "TWIN_3",
+      "CameraOffsetTime": "FA",
+      "UnitMotion": "SMILE",
+      "UnitPos": "POS4"
+    },
+    {
+      "Uid": 10,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DRESS_DRAGON",
+      "UnitMotion": "SMILE",
+      "EmotionEffect": "FUN"
+    },
+    {
+      "Uid": 4,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "스마일이 레이시의 시를 극찬했다!",
+      "UnitTalk_ENG": "Smile praised Lacy's poetry to the skies!",
+      "UnitTalk_JPN": "スマイルはレイシーの詩を褒め称えた！",
+      "UnitTalk_CHN": "微笑对莱希的诗作赞不绝口！",
+      "UnitTalk_TWN": "微笑對萊希的詩作讚不絕口！",
+      "UnitTalk_FRA": "Smile a encensé le poème de Lacy !",
+      "UnitTalk_DEU": "Smile lobte Lacys Gedichte sehr!",
+      "UnitTalk_ESP": "¡Smile alabó el poema de Lacy!",
+      "UnitTalk_PRT": "Smile elogiou a poesia de Lacy!",
+      "UnitTalk_THA": "สไมล์เอ่ยชมบทกวีของเลซีอย่างยกใหญ่!",
+      "UnitTalk_IND": "Smile sangat memuji puisi Lacy!",
+      "UnitTalk_VIE": "Smile đã hết lời khen ngợi thơ của Lacy!",
+      "TalkTime": 0.03,
+      "AutoHighlight": "LIGHT"
+    },
+    {
+      "Uid": 11,
+      "JumpAnchorInfo": "JUMPANCHOR_2",
+      "WaitClick": false,
+      "WaitTime": 0.5,
+      "UnitStrId": "NKM_UNIT_NPC_WEST_LANCER",
+      "CameraOffset": "TWIN_3",
+      "CameraOffsetTime": "FA",
+      "UnitMotion": "SMILE",
+      "UnitPos": "POS4"
+    },
+    {
+      "Uid": 12,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DRESS_DRAGON",
+      "UnitMotion": "SERIOUS",
+      "EmotionEffect": "SWEAT2"
+    },
+    {
+      "Uid": 5,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "레이시는 베스타로부터 도망쳤다!",
+      "UnitTalk_ENG": "Lacy ran away from Besta!",
+      "UnitTalk_JPN": "レイシーはベスタから逃げ出した！",
+      "UnitTalk_CHN": "莱希落荒而逃，甩开了薇丝塔！",
+      "UnitTalk_TWN": "萊希落荒而逃，甩開了薇絲塔！",
+      "UnitTalk_FRA": "Lacy a fui Besta !",
+      "UnitTalk_DEU": "Lacy floh vor Besta!",
+      "UnitTalk_ESP": "¡Lacy huyó de Besta!",
+      "UnitTalk_PRT": "Lacy fugiu de Besta!",
+      "UnitTalk_THA": "เลซีวิ่งหนีมาจากเบสต้าแล้ว!",
+      "UnitTalk_IND": "Lacy melarikan diri dari Besta!",
+      "UnitTalk_VIE": "Lacy đã bỏ chạy khỏi Besta!",
+      "TalkTime": 0.03,
+      "AutoHighlight": "LIGHT"
+    },
+    {
+      "Uid": 6,
+      "JumpAnchorInfo": "JUMPANCHOR_FINISH",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARALL",
+      "CameraOffset": "DEFAULT"
+    },
+    {
+      "Uid": 8,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "AutoHighlight": "LIGHT"
+    }
+  ]
+}

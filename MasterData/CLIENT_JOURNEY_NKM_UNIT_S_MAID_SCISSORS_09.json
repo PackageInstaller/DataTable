@@ -18,7 +18,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "이걸로 마지막이군. ",
       "UnitTalk_ENG": "Looks like this is it. ",
@@ -32,7 +32,6 @@
       "UnitTalk_THA": "นี่คือครั้งสุดท้ายแล้วค่ะ ",
       "UnitTalk_IND": "Ini yang terakhir.",
       "UnitTalk_VIE": "Vậy là xong rồi.",
-      "UnitTalk_HIN": "यह आखिरी है।",
       "TalkTime": 0.03
     },
     {
@@ -41,7 +40,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitTalk_KOR": "뭐, 이 몸이라면 가볍게 <color=#F7BE45>평가전</color>을 통과하겠지만 말이다. 크하하!",
       "UnitTalk_ENG": "For a Dragon like me, passing the <color=#F7BE45>trial</color> will be a piece of cake! Khah-ha!",
       "UnitTalk_JPN": "まぁ、わがはいであれば、軽く<color=#F7BE45>最終試験</color>を通過できるだろうがな。クハハ！",
@@ -53,8 +52,7 @@
       "UnitTalk_PRT": "Bem, se fosse eu, passaria facilmente na <color=#F7BE45>avaliação</color>! Hahaha!",
       "UnitTalk_THA": "สำหรับข้าแล้ว การผ่าน<color=#F7BE45>การทดสอบ</color>นี้มันง่ายยิ่งกว่าปอกกล้วยเข้าปากเสียอีก! คิกคิก!",
       "UnitTalk_IND": "Yah, kalau aku, sih, pasti bisa melewati <color=#F7BE45>ujian</color> ini dengan mudah! Khahaha!",
-      "UnitTalk_VIE": "Hừm, với ta thì vượt qua <color=#F7BE45>vòng đánh giá</color> dễ như ăn kẹo thôi! Khà khà!",
-      "UnitTalk_HIN": "खैर, मेरे जैसा ड्रैगन तो <color=#F7BE45>ट्रायल</color> आसानी से पास कर लेगा! खाह-हा!",
+      "UnitTalk_VIE": "Chà, ta đây thì nhẹ nhàng vượt qua <color=#F7BE45>Thử Thách</color> thôi. Khà khà!",
       "TalkTime": 0.03
     },
     {
@@ -63,7 +61,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "SERIOUS",
       "EmotionEffect": "THINK",
       "UnitTalk_KOR": "그 전에…",
@@ -78,7 +76,6 @@
       "UnitTalk_THA": "ก่อนหน้านั้น…",
       "UnitTalk_IND": "Sebelum itu…",
       "UnitTalk_VIE": "Trước đó thì…",
-      "UnitTalk_HIN": "उससे पहले…",
       "TalkTime": 0.03
     },
     {
@@ -87,7 +84,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitTalk_KOR": "단장. 보여줄 게 있다.",
       "UnitTalk_ENG": "Captain, I have something to show you.",
       "UnitTalk_JPN": "見せたい物があるのだ。",
@@ -100,7 +97,6 @@
       "UnitTalk_THA": "กัปตันคะ ฉันมีอะไรจะให้ดูค่ะ",
       "UnitTalk_IND": "Kapten. Ada yang ingin kutunjukkan.",
       "UnitTalk_VIE": "Đội trưởng. Ta có cái này muốn cho ngươi xem.",
-      "UnitTalk_HIN": "कैप्टन, मुझे आपको कुछ दिखाना है।",
       "TalkTime": 0.03
     },
     {
@@ -123,8 +119,7 @@
           "JumpAnchorStringId_PRT": "Hã?",
           "JumpAnchorStringId_THA": "หืม?",
           "JumpAnchorStringId_IND": "Hah?",
-          "JumpAnchorStringId_VIE": "Hả?",
-          "JumpAnchorStringId_HIN": "क्या?"
+          "JumpAnchorStringId_VIE": "Hả?"
         }
       ]
     },
@@ -146,7 +141,6 @@
       "UnitTalk_THA": "สการ์เล็ตต์โชว์กลีบดอกไม้ <color=#F7BE45>เบลล่า</color> ในกล่องให้ดู",
       "UnitTalk_IND": "Scarlet menunjukkan kelopak bunga <color=#F7BE45>Bella</color> di dalam kotak.",
       "UnitTalk_VIE": "Scarlet cho tôi xem cánh hoa <color=#F7BE45>Bella</color> trong một chiếc hộp. ",
-      "UnitTalk_HIN": "स्कारलेट ने एक डिब्बे में रखी <color=#F7BE45>बेला</color> की पंखुड़ी दिखाई।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -161,14 +155,13 @@
       "UnitTalk_JPN": "しかし前とは違い、その上には派手な刺繍が施されていた。",
       "UnitTalk_CHN": "但与上次不同的是，花瓣上绣有华丽的纹样。 ",
       "UnitTalk_TWN": "但與上次不同的是，花瓣上繡有華麗的紋樣。 ",
-      "UnitTalk_FRA": "Mais contrairement à la dernière fois, une broderie luxueuse l'ornait. ",
+      "UnitTalk_FRA": "Cependant, contrairement à la dernière fois, des motifs luxueux y sont brodés.",
       "UnitTalk_DEU": "Doch anders als beim letzten Mal zierte es eine prächtige Stickerei. ",
       "UnitTalk_ESP": "Pero, a diferencia de la última vez, un lujoso emblema estaba bordado sobre él.",
       "UnitTalk_PRT": "Mas, ao contrário da última vez, um emblema luxuoso estava bordado nela. ",
       "UnitTalk_THA": "แต่ครั้งนี้ต่างจากครั้งก่อน เพราะมีลวดลายอันงดงามปักอยู่บนนั้น",
       "UnitTalk_IND": "Tapi, tidak seperti sebelumnya, ada lambang mewah yang disulam di atasnya.",
       "UnitTalk_VIE": "Nhưng khác với lần trước, trên đó có thêu một hoa văn lộng lẫy. ",
-      "UnitTalk_HIN": "लेकिन पिछली बार के विपरीत, उस पर शानदार कढ़ाई की गई थी।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -178,7 +171,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "소피아를 구했던 날 이후에, 자신감이 들어 용기를 내봤다. ",
       "UnitTalk_ENG": "After I saved Sophia, I gained confidence and decided to try. ",
@@ -192,7 +185,6 @@
       "UnitTalk_THA": "หลังจากวันที่ช่วยโซเฟียได้ ฉันก็มีความมั่นใจและกล้าที่จะลองค่ะ",
       "UnitTalk_IND": "Setelah hari aku menyelamatkan Sophia, aku jadi percaya diri dan berani mencobanya.",
       "UnitTalk_VIE": "Sau ngày cứu Sophia, ta đã tự tin hơn và quyết định thử sức. ",
-      "UnitTalk_HIN": "सोफिया को बचाने के बाद, मुझे आत्मविश्वास मिला और मैंने कोशिश करने का फैसला किया।",
       "TalkTime": 0.03
     },
     {
@@ -201,7 +193,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitTalk_KOR": "지금의 나라면 이걸 다룰 수 있을 것도 같다는 생각이 들었거든!",
       "UnitTalk_ENG": "I felt like I could handle it this time!",
       "UnitTalk_JPN": "今のわがはいであれば、これを扱えそうな気がしたのでな！",
@@ -214,7 +206,6 @@
       "UnitTalk_THA": "ฉันรู้สึกว่าตอนนี้ฉันน่าจะจัดการมันได้แล้วค่ะ!",
       "UnitTalk_IND": "Aku merasa kali ini aku mungkin bisa mengatasinya!",
       "UnitTalk_VIE": "Ta cảm thấy mình có thể xử lý được nó lần này!",
-      "UnitTalk_HIN": "मुझे लगा कि इस बार मैं इसे संभाल सकता हूँ!",
       "TalkTime": 0.03
     },
     {
@@ -223,7 +214,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitTalk_KOR": "그리고 결과는 예상대로. 이번에는 바늘을 대도 부서지지는 않더군.",
       "UnitTalk_ENG": "And the results were as expected. This time, even if I pierced it with a needle, it didn't break.",
       "UnitTalk_JPN": "そして結果は予想通り、今回は針を当てても壊れなかったぞ。",
@@ -236,7 +227,6 @@
       "UnitTalk_THA": "และผลลัพธ์ก็เป็นไปตามคาด ครั้งนี้แม้จะใช้เข็มแทงก็ไม่แตกหักค่ะ",
       "UnitTalk_IND": "Dan hasilnya sesuai dugaan. Kali ini, bahkan jika aku menusuknya dengan jarum, tidak pecah.",
       "UnitTalk_VIE": "Và kết quả đúng như mong đợi. Lần này, dù có dùng kim đâm vào cũng không vỡ.",
-      "UnitTalk_HIN": "और परिणाम उम्मीद के मुताबिक थे। इस बार, अगर मैंने इसे सुई से छेदा भी, तो यह टूटा नहीं।",
       "TalkTime": 0.03
     },
     {
@@ -245,7 +235,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "USN_UI_REST_START",
       "UnitTalk_KOR": "아직 조금만 집중이 흐트러지면 위험하지만… 그래도 시간을 충분히 들이면 괜찮아!",
       "UnitTalk_ENG": "It's still dangerous if I lose focus, even just a little. But if I take my time, it's fine!",
@@ -259,7 +249,6 @@
       "UnitTalk_THA": "ถึงแม้จะยังอันตรายอยู่บ้างถ้าสมาธิหลุดไปนิดหน่อย… แต่ถ้าใช้เวลาให้มากพอก็ไม่เป็นไรค่ะ!",
       "UnitTalk_IND": "Masih berbahaya kalau sedikit saja konsentrasiku buyar… Tapi kalau aku meluangkan waktu, tidak apa-apa!",
       "UnitTalk_VIE": "Vẫn còn nguy hiểm nếu ta mất tập trung một chút… nhưng nếu dành đủ thời gian thì không sao cả!",
-      "UnitTalk_HIN": "अगर मेरा ध्यान थोड़ा भी भटक जाए तो यह अभी भी खतरनाक है… लेकिन अगर मैं अपना समय लूँ, तो ठीक है!",
       "TalkTime": 0.03
     },
     {
@@ -268,7 +257,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitTalk_KOR": "그래서 부적을 하나 만들어 보고 있다. ",
       "UnitTalk_ENG": "So I've been making a charm. ",
       "UnitTalk_JPN": "それでお守りを一つ作ってみることにした。",
@@ -280,8 +269,7 @@
       "UnitTalk_PRT": "Então, estou fazendo um amuleto. ",
       "UnitTalk_THA": "ดังนั้นฉันจึงลองทำเครื่องรางดูค่ะ",
       "UnitTalk_IND": "Jadi, aku sedang membuat jimat.",
-      "UnitTalk_VIE": "Vậy là ta đã làm xong một lá bùa.",
-      "UnitTalk_HIN": "तो मैं एक ताबीज बना रहा हूँ।",
+      "UnitTalk_VIE": "Cho nên ta đang thử làm một lá bùa đây.",
       "TalkTime": 0.03
     },
     {
@@ -290,7 +278,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "<color=#F7BE45>벨라르미니</color> 일족의 문장을 수놓은 부적이지. ",
       "UnitTalk_ENG": "A charm embroidered with the crest of the <color=#F7BE45>Bellarmini</color> clan. ",
@@ -304,7 +292,6 @@
       "UnitTalk_THA": "มันคือเครื่องรางที่ปักตราประจำตระกูล <color=#F7BE45>เบลลาร์มินี</color> น่ะสิ",
       "UnitTalk_IND": "Jimat yang disulam dengan lambang klan <color=#F7BE45>Bellarmini</color>.",
       "UnitTalk_VIE": "Đó là lá bùa thêu huy hiệu của gia tộc <color=#F7BE45>Bellarmini</color>. ",
-      "UnitTalk_HIN": "<color=#F7BE45>बेलारमिनी</color> कबीले के प्रतीक से कढ़ा हुआ एक ताबीज।",
       "TalkTime": 0.03
     },
     {
@@ -313,7 +300,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitTalk_KOR": "완성되면 단장, 네게 선물하마.",
       "UnitTalk_ENG": "When it's finished, I'll gift it to you, Captain.",
       "UnitTalk_JPN": "完成したら団長、お主にプレゼントしよう。",
@@ -326,7 +313,6 @@
       "UnitTalk_THA": "ถ้าทำเสร็จแล้ว ฉันจะมอบให้กัปตันเป็นของขวัญนะคะ",
       "UnitTalk_IND": "Kalau sudah selesai, Kapten, akan kuberikan padamu.",
       "UnitTalk_VIE": "Khi hoàn thành, Đội trưởng, ta sẽ tặng nó cho anh.",
-      "UnitTalk_HIN": "जब यह पूरा हो जाएगा, कैप्टन, मैं इसे आपको उपहार में दूँगा।",
       "TalkTime": 0.03
     },
     {
@@ -335,7 +321,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "SMILE",
       "EmotionEffect": "FUN",
       "UnitTalk_KOR": "어때, 기대되지? 흐하하!",
@@ -350,7 +336,6 @@
       "UnitTalk_THA": "เป็นไงบ้างคะ ตื่นเต้นใช่ไหมล่ะ? ฮ่าฮ่าฮ่า!",
       "UnitTalk_IND": "Bagaimana, tidak sabar, kan? Hahaha!",
       "UnitTalk_VIE": "Sao, ngươi có mong đợi không? Hahaha!",
-      "UnitTalk_HIN": "क्या आप उत्साहित नहीं हैं? हाहाहा!",
       "TalkTime": 0.03
     },
     {
@@ -373,8 +358,7 @@
           "JumpAnchorStringId_PRT": "…Tem certeza de que posso receber algo tão precioso?",
           "JumpAnchorStringId_THA": "…ให้ของมีค่าแบบนี้กับฉันได้จริงๆ เหรอ?",
           "JumpAnchorStringId_IND": "…Apa tidak apa-apa memberiku sesuatu yang begitu berharga?",
-          "JumpAnchorStringId_VIE": "…Ngươi chắc là không sao khi tặng ta thứ quý giá như vậy chứ?",
-          "JumpAnchorStringId_HIN": "…क्या आप वाकई मुझे इतनी कीमती चीज़ दे सकते हैं?"
+          "JumpAnchorStringId_VIE": "…Ngươi chắc là không sao khi tặng ta thứ quý giá như vậy chứ?"
         }
       ]
     },
@@ -384,7 +368,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "괜찮다. ",
       "UnitTalk_ENG": "It's fine. ",
@@ -398,7 +382,6 @@
       "UnitTalk_THA": "ไม่เป็นไรหรอกค่ะ",
       "UnitTalk_IND": "Tidak apa-apa.",
       "UnitTalk_VIE": "Không sao đâu. ",
-      "UnitTalk_HIN": "ठीक है।",
       "TalkTime": 0.03
     },
     {
@@ -407,7 +390,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitTalk_KOR": "어차피 꽃잎 한 장으로는 옷을 만들 수도 없으니까!",
       "UnitTalk_ENG": "One petal isn't enough to make a whole garment anyway!",
       "UnitTalk_JPN": "どうせ花びら一枚では服など作れないのだ！",
@@ -420,7 +403,6 @@
       "UnitTalk_THA": "ยังไงกลีบดอกไม้แค่กลีบเดียวก็ทำเสื้อผ้าไม่ได้อยู่แล้วนี่คะ!",
       "UnitTalk_IND": "Lagipula, satu kelopak bunga tidak cukup untuk membuat pakaian!",
       "UnitTalk_VIE": "Dù sao thì một cánh hoa cũng không đủ để làm thành một bộ quần áo!",
-      "UnitTalk_HIN": "वैसे भी, एक पंखुड़ी से पूरा कपड़ा नहीं बन सकता!",
       "TalkTime": 0.03
     },
     {
@@ -429,7 +411,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "SPECIAL",
       "UnitTalk_KOR": "결국 온전한 <color=#F7BE45>벨라</color>를 찾아내야 하는 건 내 몫이란 거지.",
       "UnitTalk_ENG": "Ultimately, it's my responsibility to find a whole <color=#F7BE45>Bella</color> flower.",
@@ -443,7 +425,6 @@
       "UnitTalk_THA": "ท้ายที่สุดแล้ว การตามหา <color=#F7BE45>เบลล่า</color> ที่สมบูรณ์ก็เป็นหน้าที่ของฉันอยู่ดีค่ะ",
       "UnitTalk_IND": "Pada akhirnya, menemukan <color=#F7BE45>Bella</color> yang utuh adalah tugasku.",
       "UnitTalk_VIE": "Cuối cùng thì việc tìm ra một bông <color=#F7BE45>Bella</color> nguyên vẹn là trách nhiệm của ta.",
-      "UnitTalk_HIN": "आखिरकार, एक पूरा <color=#F7BE45>बेला</color> फूल ढूंढना मेरी जिम्मेदारी है।",
       "TalkTime": 0.03
     },
     {
@@ -452,7 +433,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "그리고 더 중요한 건… 크흠! ",
       "UnitTalk_ENG": "And more importantly... Ahem! ",
@@ -466,7 +447,6 @@
       "UnitTalk_THA": "และที่สำคัญกว่านั้น… แฮ่ม!",
       "UnitTalk_IND": "Dan yang lebih penting… Hem!",
       "UnitTalk_VIE": "Và quan trọng hơn… Khụ khụ!",
-      "UnitTalk_HIN": "और इससे भी महत्वपूर्ण बात… खम्म!",
       "TalkTime": 0.03
     },
     {
@@ -483,11 +463,10 @@
       "UnitTalk_FRA": "Scarlet s'éclaircit la gorge un instant, puis ouvrit la bouche.",
       "UnitTalk_DEU": "Scarlet räusperte sich kurz und sprach dann.",
       "UnitTalk_ESP": "Scarlet se aclaró la garganta un momento y luego habló.",
-      "UnitTalk_PRT": "Scarlet pigarreou e abriu a boca para falar.",
+      "UnitTalk_PRT": "Scarlet ajeitou a voz e abriu a boca.",
       "UnitTalk_THA": "สการ์เล็ตกระแอมไอเล็กน้อยแล้วก็เอ่ยปากพูด",
       "UnitTalk_IND": "Scarlet berdeham sejenak lalu membuka mulutnya.",
       "UnitTalk_VIE": "Scarlet hắng giọng một lúc rồi mở lời.",
-      "UnitTalk_HIN": "स्कारलेट ने अपना गला साफ किया और बोली।",
       "TalkTime": 0.03
     },
     {
@@ -496,7 +475,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "<color=#F7BE45>우연은 진실의 가면이되 필연은 진실의 민낯이니</color>",
       "UnitTalk_ENG": "<color=#F7BE45>Chance is but a mask of truth, inevitability its unveiled face.</color>",
@@ -510,7 +489,6 @@
       "UnitTalk_THA": "<color=#F7BE45>ความบังเอิญคือหน้ากากของความจริง แต่ความจำเป็นคือใบหน้าที่แท้จริงของความจริง</color>",
       "UnitTalk_IND": "<color=#F7BE45>Kebetulan adalah topeng kebenaran, tetapi keniscayaan adalah wajah asli kebenaran.</color>",
       "UnitTalk_VIE": "<color=#F7BE45>Ngẫu nhiên là chiếc mặt nạ của sự thật, còn tất yếu là bộ mặt trần trụi của sự thật</color>",
-      "UnitTalk_HIN": "<color=#F7BE45>संयोग सत्य का मुखौटा है, लेकिन अनिवार्यता सत्य का नग्न चेहरा है।</color>",
       "TalkTime": 0.03
     },
     {
@@ -519,7 +497,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "용족에게 널리 알려진 격언이야!",
       "UnitTalk_ENG": "It's a well-known proverb among Dragons.",
@@ -533,7 +511,6 @@
       "UnitTalk_THA": "เป็นสุภาษิตที่รู้จักกันดีในหมู่เผ่ามังกรเลยนะ!",
       "UnitTalk_IND": "Itu adalah pepatah yang dikenal luas di kalangan ras Naga!",
       "UnitTalk_VIE": "Đó là một câu cách ngôn nổi tiếng trong tộc Rồng!",
-      "UnitTalk_HIN": "यह ड्रैगन जाति में एक प्रसिद्ध कहावत है!",
       "TalkTime": 0.03
     },
     {
@@ -542,20 +519,19 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitTalk_KOR": "인간 단장, 내가 <color=#F7BE45>대재단사</color>가 되겠다는 마음으로 테일리온을 가지고 <color=#F7BE45>용의 계곡</color>을 뛰쳐나온 것이 언제인지 아나?",
       "UnitTalk_ENG": "Captain, do you know when I left the <color=#F7BE45>Valley of Dragons</color> with Tailion, determined to become a <color=#F7BE45>Grand Couturier</color>?",
       "UnitTalk_JPN": "人間の団長よ、わがはいが<color=#F7BE45>大仕立屋</color>になろうと、テイリオンを持ち出し<color=#F7BE45>竜の谷</color>を出たのがいつだったか分かるか？",
       "UnitTalk_CHN": "人类团长，你知道我怀着成为<color=#F7BE45>大裁缝师</color>的志向，带着泰利翁离开<color=#F7BE45>龙之谷</color>是多久以前的事吗？",
       "UnitTalk_TWN": "人類團長，你知道我懷著成為<color=#F7BE45>大裁縫師</color>的志向，帶著泰利翁離開<color=#F7BE45>龍之谷</color>是多久以前的事嗎？",
-      "UnitTalk_FRA": "Capitaine humain, sais-tu quand j'ai quitté la <color=#F7BE45>Vallée des Dragons</color> avec Tailion, déterminée à devenir une <color=#F7BE45>Grande Couturière</color> ?",
+      "UnitTalk_FRA": "Humain Capitaine, te souviens-tu quand j'ai quitté la <color=#F7BE45>Vallée des Dragons</color> avec Teylion, déterminée à devenir la <color=#F7BE45>Grand Maître des Fondations</color> ?",
       "UnitTalk_DEU": "Menschlicher Kommandant, weißt du, wann ich das <color=#F7BE45>Tal der Drachen</color> mit Tailion verlassen habe, entschlossen, eine <color=#F7BE45>Große Schneiderin</color> zu werden?",
       "UnitTalk_ESP": "Capitán humano, ¿sabes cuándo salí del <color=#F7BE45>Valle de los Dragones</color> con Tailion, decidida a convertirme en una <color=#F7BE45>Gran Sastre</color>?",
-      "UnitTalk_PRT": "Capitão humano, você sabe quando eu saí do <color=#F7BE45>Vale dos Dragões</color> com a Tailion, determinada a me tornar uma <color=#F7BE45>Grande Costureira</color>?",
-      "UnitTalk_THA": "ท่านกัปตันมนุษย์ รู้ไหมว่าฉันออกจาก <color=#F7BE45>หุบเขามังกร</color> พร้อมกับเทลเลียน ด้วยความตั้งใจที่จะเป็น <color=#F7BE45>แกรนด์ คูตูริเยร์</color> ตั้งแต่เมื่อไหร่คะ?",
+      "UnitTalk_PRT": "Humano Comandante, você se lembra de quando saiu do <color=#F7BE45>Vale do Dragão</color> com o Tailion, determinada a se tornar a <color=#F7BE45>Grande Fundadora</color>?",
+      "UnitTalk_THA": "มนุษย์กัปตัน เจ้ารู้ไหมว่าข้าออกจาก <color=#F7BE45>หุบเขาแห่งมังกร</color> พร้อมกับเทย์เลี่ยน ด้วยความตั้งใจที่จะเป็น <color=#F7BE45>สุดยอดช่างตัดเสื้อ</color> มานานแค่ไหนแล้ว?",
       "UnitTalk_IND": "Kapten manusia, tahukah kau kapan aku meninggalkan <color=#F7BE45>Lembah Naga</color> dengan Tailion, bertekad untuk menjadi <color=#F7BE45>Daejaedansa</color>?",
-      "UnitTalk_VIE": "Đội trưởng loài người, ngươi có biết ta đã rời khỏi <color=#F7BE45>Thung lũng Rồng</color> với Tailion từ bao giờ, với quyết tâm trở thành một <color=#F7BE45>Đại Thợ May</color> không?",
-      "UnitTalk_HIN": "इंसान कप्तान, क्या तुम्हें पता है कि मैं कब <color=#F7BE45>महान दर्जी</color> बनने के इरादे से टेलियन लेकर <color=#F7BE45>ड्रैगन्स की घाटी</color> से निकली थी?",
+      "UnitTalk_VIE": "Đội trưởng con người, ngươi có biết ta đã mang theo Tailion rời khỏi <color=#F7BE45>Thung Lũng Rồng</color> với quyết tâm trở thành <color=#F7BE45>Đại Thợ May</color> từ khi nào không?",
       "TalkTime": 0.03
     },
     {
@@ -564,7 +540,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitTalk_KOR": "아마 네가 태어나기도 전이었을지도 몰라.",
       "UnitTalk_ENG": "That was probably before you were even born.",
       "UnitTalk_JPN": "多分お主が生まれる前だったかも知れない。",
@@ -577,7 +553,6 @@
       "UnitTalk_THA": "อาจจะก่อนที่ท่านจะเกิดด้วยซ้ำไปค่ะ",
       "UnitTalk_IND": "Mungkin itu sebelum kau lahir.",
       "UnitTalk_VIE": "Có lẽ là trước khi ngươi ra đời nữa đó.",
-      "UnitTalk_HIN": "शायद यह तुम्हारे जन्म से भी पहले की बात हो सकती है।",
       "TalkTime": 0.03
     },
     {
@@ -586,7 +561,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "USN_UI_REST_START",
       "UnitTalk_KOR": "그럼에도 지금까지 어디로 가야 하는지 그 방향조차 감을 잡지 못하고 있었지.",
       "UnitTalk_ENG": "Even so, until now, I didn't even have a clue which direction to go.",
@@ -600,7 +575,6 @@
       "UnitTalk_THA": "ถึงอย่างนั้น จนถึงตอนนี้ ฉันก็ยังไม่รู้เลยว่าจะต้องไปทางไหนดี",
       "UnitTalk_IND": "Meskipun begitu, sampai sekarang, aku bahkan tidak tahu arah mana yang harus kutuju.",
       "UnitTalk_VIE": "Thế mà cho đến tận bây giờ, ta vẫn chưa thể định hướng được mình phải đi đâu.",
-      "UnitTalk_HIN": "फिर भी, अब तक मुझे यह भी नहीं पता था कि किस दिशा में जाना है।",
       "TalkTime": 0.03
     },
     {
@@ -609,7 +583,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitTalk_KOR": "그런데 너와 함께 <color=#F7BE45>여정</color>을 하는 이 1년. 단 1년 사이에 그 실마리를 잡았어. ",
       "UnitTalk_ENG": "But this past year, just this one year of our <color=#F7BE45>Journey</color> together, I've found the way to go. ",
       "UnitTalk_JPN": "しかしお主と<color=#F7BE45>救援の旅</color>をしていた1年。たった1年で手掛かりを掴めたのだ。",
@@ -622,7 +596,6 @@
       "UnitTalk_THA": "แต่ตลอด 1 ปีที่เรา <color=#F7BE45>การเดินทาง</color> ด้วยกัน เพียงแค่ 1 ปีนี้ ฉันก็ได้เจอเบาะแสแล้วค่ะ",
       "UnitTalk_IND": "Namun, selama satu tahun <color=#F7BE45>Perjalanan</color> bersamamu ini. Hanya dalam satu tahun, aku menemukan petunjuknya.",
       "UnitTalk_VIE": "Nhưng trong một năm đồng hành cùng ngươi trong <color=#F7BE45>Hành trình</color> này. Chỉ trong một năm, ta đã tìm thấy manh mối.",
-      "UnitTalk_HIN": "लेकिन तुम्हारे साथ इस <color=#F7BE45>यात्रा</color> का यह एक साल। सिर्फ एक साल में, मुझे रास्ता मिल गया।",
       "TalkTime": 0.03
     },
     {
@@ -631,7 +604,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "이건 절대 <color=#F7BE45>우연</color> 같은 게 아니다!",
       "UnitTalk_ENG": "This is absolutely no <color=#F7BE45>coincidence</color>!",
@@ -645,7 +618,6 @@
       "UnitTalk_THA": "นี่ไม่ใช่เรื่อง <color=#F7BE45>บังเอิญ</color> อย่างแน่นอน!",
       "UnitTalk_IND": "Ini sama sekali bukan <color=#F7BE45>kebetulan</color>!",
       "UnitTalk_VIE": "Đây tuyệt đối không phải là <color=#F7BE45>ngẫu nhiên</color>!",
-      "UnitTalk_HIN": "यह बिल्कुल भी <color=#F7BE45>संयोग</color> नहीं है!",
       "TalkTime": 0.03
     },
     {
@@ -654,7 +626,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitTalk_KOR": "네가 내 곁에 있었기에 일어난 <color=#F7BE45>필연</color>이지. ",
       "UnitTalk_ENG": "It's <color=#F7BE45>inevitable</color>. You being by my side made it so. ",
       "UnitTalk_JPN": "お主がわがはいの傍にいたから起きた、<color=#F7BE45>必然</color>なのだ。",
@@ -667,7 +639,6 @@
       "UnitTalk_THA": "มันเป็น <color=#F7BE45>ความจำเป็น</color> ที่เกิดขึ้นเพราะท่านอยู่ข้างฉันต่างหากค่ะ",
       "UnitTalk_IND": "Ini adalah <color=#F7BE45>keniscayaan</color> yang terjadi karena kau ada di sisiku.",
       "UnitTalk_VIE": "Đó là <color=#F7BE45>tất yếu</color> đã xảy ra vì ngươi ở bên cạnh ta.",
-      "UnitTalk_HIN": "यह एक <color=#F7BE45>अनिवार्यता</color> है जो तुम्हारे मेरे साथ होने के कारण हुई।",
       "TalkTime": 0.03
     },
     {
@@ -676,7 +647,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "그리고… 용족에게는 <color=#F7BE45>필연은 또 다른 필연을 낳는다</color>는 격언도 있다!",
       "UnitTalk_ENG": "And... there's another Dragon proverb... <color=#F7BE45>Inevitability begets further inevitability</color>!",
@@ -690,7 +661,6 @@
       "UnitTalk_THA": "และ… ในหมู่เผ่ามังกรก็มีสุภาษิตที่ว่า <color=#F7BE45>ความจำเป็นจะนำมาซึ่งความจำเป็นอื่น</color> ด้วยนะ!",
       "UnitTalk_IND": "Dan… ada juga pepatah di kalangan ras Naga: <color=#F7BE45>Keniscayaan melahirkan keniscayaan lain</color>!",
       "UnitTalk_VIE": "Và… trong tộc Rồng còn có câu cách ngôn: <color=#F7BE45>Tất yếu sinh ra tất yếu khác</color>!",
-      "UnitTalk_HIN": "और… ड्रैगन जाति में एक और कहावत है… <color=#F7BE45>अनिवार्यता से दूसरी अनिवार्यता जन्म लेती है</color>!",
       "TalkTime": 0.03
     },
     {
@@ -699,7 +669,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitTalk_KOR": "어쩐지 네 녀석이랑 있으면 또 다른 <color=#F7BE45>필연</color>이 나를 <color=#F7BE45>대재단사</color>의 길로 이끌어줄 거란 예감이 드는구나.",
       "UnitTalk_ENG": "Somehow, I have a feeling that being with you will lead to another <color=#F7BE45>inevitability</color> that will guide me on the path to becoming a <color=#F7BE45>Grand Couturier</color>.",
       "UnitTalk_JPN": "なぜだかお主といると、さらなる<color=#F7BE45>必然</color>がわがはいを<color=#F7BE45>大仕立屋</color>に導いてくれそうな予感がするのだ。",
@@ -707,12 +677,11 @@
       "UnitTalk_TWN": "總覺得只要和你這傢伙在一起，另一個<color=#F7BE45>必然</color>就會引領我走上<color=#F7BE45>大裁縫師</color>之路。",
       "UnitTalk_FRA": "Je sens que, être avec toi, me mènera à nouveau sur la voie du <color=#F7BE45>Grand Couturier</color> grâce à une autre <color=#F7BE45>fatalité</color>.",
       "UnitTalk_DEU": "Aus irgendeinem Grund habe ich das Gefühl, dass eine weitere <color=#F7BE45>Fügung</color> mich auf den Weg des <color=#F7BE45>Meisterschneiders</color> führen wird, wenn ich bei dir bin.",
-      "UnitTalk_ESP": "De alguna manera, tengo la sensación de que, si estoy contigo, otra <color=#F7BE45>fatalidad</color> me guiará por el camino para convertirme en un <color=#F7BE45>Gran Couturier</color>.",
+      "UnitTalk_ESP": "Presiento que contigo, otra <color=#F7BE45>inevitabilidad</color> me guiará hacia el camino del <color=#F7BE45>Gran Sastre</color>.",
       "UnitTalk_PRT": "Sinto que, ao seu lado, outra <color=#F7BE45>fatalidade</color> me guiará pelo caminho da <color=#F7BE45>Grande Costureira</color>.",
-      "UnitTalk_THA": "รู้สึกเหมือนว่าถ้าอยู่กับเจ้าแล้ว <color=#F7BE45>ความจำเป็น</color> อื่น ๆ จะนำพาฉันไปสู่เส้นทางของ <color=#F7BE45>ผู้นำแห่งการตัดเย็บ</color> ได้",
+      "UnitTalk_THA": "ไม่รู้ทำไม เวลาอยู่กับเจ้า ข้าถึงรู้สึกว่าจะมี<color=#F7BE45>ชะตาลิขิต</color>อีกอย่างที่นำพาข้าไปสู่เส้นทางแห่ง<color=#F7BE45>มหาช่างตัดเสื้อ</color>ขึ้นมาเลยล่ะ",
       "UnitTalk_IND": "Entah mengapa, aku punya firasat jika bersamamu, <color=#F7BE45>takdir</color> lain akan menuntunku ke jalan <color=#F7BE45>Penjahit Agung</color>.",
-      "UnitTalk_VIE": "Không hiểu sao khi ở cùng ngươi, ta lại có linh cảm rằng một <color=#F7BE45>sự tất yếu</color> khác sẽ dẫn dắt ta đến con đường của <color=#F7BE45>Đại Thợ May</color>.",
-      "UnitTalk_HIN": "किसी तरह, मुझे लगता है कि तुम्हारे साथ रहने से एक और <color=#F7BE45>अनिवार्यता</color> आएगी जो मुझे <color=#F7BE45>महान दर्जी</color> बनने के रास्ते पर ले जाएगी।",
+      "UnitTalk_VIE": "Cứ thế nào đó, tôi có cảm giác rằng khi ở bên cậu, một <color=#F7BE45>duyên phận</color> khác sẽ dẫn lối tôi đến con đường của <color=#F7BE45>Đại Thợ May</color>.",
       "TalkTime": 0.03
     },
     {
@@ -721,7 +690,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "SPECIAL",
       "UnitTalk_KOR": "그러니까! ",
       "UnitTalk_ENG": "That's why...! ",
@@ -735,7 +704,6 @@
       "UnitTalk_THA": "เพราะฉะนั้น!",
       "UnitTalk_IND": "Jadi!",
       "UnitTalk_VIE": "Vậy nên!",
-      "UnitTalk_HIN": "इसलिए!",
       "TalkTime": 0.03
     },
     {
@@ -744,7 +712,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "EmotionEffect": "HEART",
       "UnitTalk_KOR": "넌 이걸 받을 자격이 있다.",
       "UnitTalk_ENG": "You deserve this.",
@@ -758,7 +726,6 @@
       "UnitTalk_THA": "ท่านสมควรได้รับสิ่งนี้ค่ะ",
       "UnitTalk_IND": "Kau pantas menerima ini.",
       "UnitTalk_VIE": "Ngươi xứng đáng nhận được thứ này.",
-      "UnitTalk_HIN": "तुम इसे पाने के हकदार हो।",
       "TalkTime": 0.03
     },
     {
@@ -781,8 +748,7 @@
           "JumpAnchorStringId_PRT": "…",
           "JumpAnchorStringId_THA": "…",
           "JumpAnchorStringId_IND": "…",
-          "JumpAnchorStringId_VIE": "…",
-          "JumpAnchorStringId_HIN": "…"
+          "JumpAnchorStringId_VIE": "…"
         }
       ]
     },
@@ -792,7 +758,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "SMILE",
       "EmotionEffect": "FUN",
       "UnitTalk_KOR": "…랄까! 으하하! 오랜만에 무게 좀 잡아봤더니 몸이 간질간질하구나! ",
@@ -802,12 +768,11 @@
       "UnitTalk_TWN": "…話說回來！呵哈哈！好久沒裝嚴肅了，結果渾身都不自在呢！ ",
       "UnitTalk_FRA": "…Enfin ! Hahaha ! C’est bizarre, j’ai l’impression que mon corps picote en reprenant un peu de poids !",
       "UnitTalk_DEU": "…oder so! Ahahaha! Nachdem ich mich so lange ernst gegeben habe, kribbelt es am ganzen Körper!",
-      "UnitTalk_ESP": "¡…o algo así! ¡Ajajajá! ¡Me siento… extraña!",
+      "UnitTalk_ESP": "…¡O algo así! ¡Jajaja! ¡Hacía tiempo que no trataba de ponerme seria y me entra un cosquilleo por todo el cuerpo!",
       "UnitTalk_PRT": "…Ou algo assim! Ahahaha! Faz tempo que não agia com tanta seriedade, meu corpo está formigando!",
       "UnitTalk_THA": "…อะไรนะ! ฮ่าฮ่าฮ่า! ไม่ได้ทำตัวจริงจังแบบนี้นานแล้ว รู้สึกจั๊กจี้ไปทั้งตัวเลยค่ะ!",
       "UnitTalk_IND": "…Begitu, ya! Hahaha! Sudah lama tidak bersikap serius seperti ini, rasanya geli sekali!",
       "UnitTalk_VIE": "…Nói vậy đó! Ư ha ha! Lâu lắm rồi mới thử nghiêm túc một chút, người ta cứ ngứa ngáy hết cả lên!",
-      "UnitTalk_HIN": "…क्या मैं ऐसा कहूं? अहाहा! इतने समय बाद इस तरह गंभीर अभिनय करना… अजीब लगता है!",
       "TalkTime": 0.03
     },
     {
@@ -816,7 +781,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitTalk_KOR": "완성되면 바로 선물할 테니 기대하고 있어도 좋아!",
       "UnitTalk_ENG": "I'll give it to you as soon as it's done, so look forward to it!",
       "UnitTalk_JPN": "完成したら、すぐにくれてやるから期待して待っておれ！",
@@ -829,7 +794,6 @@
       "UnitTalk_THA": "ถ้าเสร็จแล้วจะมอบให้ทันทีเลยนะคะ รอคอยได้เลยค่ะ!",
       "UnitTalk_IND": "Aku akan memberikannya padamu segera setelah selesai, jadi nantikan saja!",
       "UnitTalk_VIE": "Khi nào xong ta sẽ tặng ngay cho ngươi, cứ mong chờ đi nhé!",
-      "UnitTalk_HIN": "जैसे ही यह बन जाएगा, मैं तुम्हें दे दूंगी, तो इसका इंतजार करो!",
       "TalkTime": 0.03
     },
     {
@@ -838,7 +802,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "<color=#F7BE45>평가전</color>에서 승리하면 오늘 저녁은 팬케이크 어떠냐! 물론 네가 만들어주는 걸로!",
       "UnitTalk_ENG": "If I win the <color=#F7BE45>trial</color>, how about pancakes for dinner tonight? You're making them, of course!",
@@ -852,7 +816,6 @@
       "UnitTalk_THA": "ถ้าชนะการ<color=#F7BE45>ประเมิน</color>คืนนี้ เรากินแพนเค้กกันไหม! แน่นอนว่านายต้องเป็นคนทำนะ!",
       "UnitTalk_IND": "Jika aku menang di <color=#F7BE45>kompetisi evaluasi</color>, bagaimana kalau kita makan pancake untuk makan malam ini? Tentu saja, yang kamu buat!",
       "UnitTalk_VIE": "Nếu tôi thắng <color=#F7BE45>trận đánh giá</color>, tối nay chúng ta ăn bánh kếp nhé? Đương nhiên là do cậu làm rồi!",
-      "UnitTalk_HIN": "अगर मैं <color=#F7BE45>मूल्यांकन मैच</color> जीत जाती हूँ, तो आज रात के खाने में पैनकेक कैसे रहेंगे? बेशक, तुम बनाओगे!",
       "TalkTime": 0.03
     },
     {
@@ -875,8 +838,7 @@
           "JumpAnchorStringId_PRT": "Sim.",
           "JumpAnchorStringId_THA": "ได้เลย!",
           "JumpAnchorStringId_IND": "Baiklah.",
-          "JumpAnchorStringId_VIE": "Được.",
-          "JumpAnchorStringId_HIN": "हाँ।"
+          "JumpAnchorStringId_VIE": "Được."
         }
       ]
     },
@@ -886,7 +848,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitTalk_KOR": "음, 좋다!",
       "UnitTalk_ENG": "Alright, Good!",
       "UnitTalk_JPN": "うむ、良し！",
@@ -899,7 +861,6 @@
       "UnitTalk_THA": "อืม ดีเลย!",
       "UnitTalk_IND": "Hmm, bagus!",
       "UnitTalk_VIE": "Tuyệt vời!",
-      "UnitTalk_HIN": "ठीक है, अच्छा है!",
       "TalkTime": 0.03
     },
     {
@@ -908,7 +869,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_MAID_SCISSORS_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_MAID_SCISSORS",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "그럼 바로 시작하자!",
       "UnitTalk_ENG": "Now then! Let's get started!",
@@ -922,7 +883,6 @@
       "UnitTalk_THA": "งั้นมาเริ่มกันเลย!",
       "UnitTalk_IND": "Kalau begitu, mari kita mulai sekarang!",
       "UnitTalk_VIE": "Vậy thì bắt đầu ngay thôi!",
-      "UnitTalk_HIN": "तो चलो, अभी शुरू करते हैं!",
       "TalkTime": 0.03
     },
     {
@@ -944,7 +904,6 @@
       "UnitTalk_THA": "เตรียมตัวพร้อมแล้วใช่ไหมคะ?",
       "UnitTalk_IND": "Apakah Anda sudah siap?",
       "UnitTalk_VIE": "Cậu đã sẵn sàng chưa?",
-      "UnitTalk_HIN": "क्या आप तैयार हैं?",
       "TalkTime": 0.03
     },
     {
@@ -966,7 +925,6 @@
       "UnitTalk_THA": "ถ้าอย่างนั้น การทดสอบสืบทอดตำแหน่งผู้กอบกู้ดวงดาว <color=#F7BE45>[การเดินทาง]</color> จะเริ่มขึ้นแล้วค่ะ",
       "UnitTalk_IND": "Kalau begitu, mulai sekarang Ujian Suksesi Penyelamat Bintang <color=#F7BE45>[Perjalanan]</color>.",
       "UnitTalk_VIE": "Vậy thì, từ bây giờ, bài kiểm tra kế thừa Cứu tinh của vì sao <color=#F7BE45>[Hành Trình]</color>.",
-      "UnitTalk_HIN": "तो अब से, तारा रक्षक उत्तराधिकार परीक्षा <color=#F7BE45>[यात्रा]</color>।",
       "TalkTime": 0.03
     },
     {
@@ -988,7 +946,6 @@
       "UnitTalk_THA": "การทดสอบสุดท้ายจะเริ่มต้นขึ้นแล้วค่ะ",
       "UnitTalk_IND": "Ujian terakhir akan segera dimulai.",
       "UnitTalk_VIE": "Bài kiểm tra cuối cùng sẽ bắt đầu.",
-      "UnitTalk_HIN": "उसकी अंतिम परीक्षा अब शुरू होगी।",
       "TalkTime": 0.03
     },
     {
@@ -1009,8 +966,7 @@
       "UnitTalk_PRT": "O oponente do teste é <color=#F7BE45>[Gille, o Executor de Aldebaran]</color>.",
       "UnitTalk_THA": "คู่ต่อสู้ในการทดสอบคือ <color=#F7BE45>[กิลเล ผู้บริหารของอัลเดบารัน]</color>",
       "UnitTalk_IND": "Lawan ujian adalah <color=#F7BE45>[Gille, Pelaksana Aldebaran]</color>.",
-      "UnitTalk_VIE": "Kẻ thử nghiệm là <color=#F7BE45>[Thí sinh của Aldebaran Gille]</color>",
-      "UnitTalk_HIN": "आपका प्रतिद्वंद्वी होगा <color=#F7BE45>[एल्डेबरान का निष्पादक, गिल]</color>।",
+      "UnitTalk_VIE": "Đối thủ thử thách là <color=#F7BE45>[Kẻ Thi Hành Aldebaran Gille]</color>.",
       "TalkTime": 0.03
     },
     {
@@ -1032,7 +988,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[บ่อน้ำของดิแรก]</color> กำลังเริ่มฉายภาพค่ะ",
       "UnitTalk_IND": "<color=#F7BE45>[Sumur Dirac]</color> memulai proyeksi.",
       "UnitTalk_VIE": "<color=#F7BE45>[Giếng Dirac]</color> bắt đầu chiếu ảnh.",
-      "UnitTalk_HIN": "<color=#F7BE45>[डिराक का कुआँ]</color> ने प्रक्षेपण शुरू कर दिया है।",
       "TalkTime": 0.03
     }
   ]

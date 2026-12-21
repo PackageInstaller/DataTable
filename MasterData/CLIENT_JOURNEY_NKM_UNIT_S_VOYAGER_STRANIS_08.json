@@ -31,7 +31,6 @@
       "UnitTalk_THA": "หลังจากนั้น การเดินทางร่วมกับอาเชราก็ดำเนินไปอย่างราบรื่นจนน่าประหลาดใจเลยค่ะ",
       "UnitTalk_IND": "Setelah itu, perjalanan bersama Ashera berjalan dengan sangat lancar.",
       "UnitTalk_VIE": "Sau đó, hành trình cùng Ashera diễn ra suôn sẻ đến bất ngờ.",
-      "UnitTalk_HIN": "उसके बाद, असेरा के साथ यात्रा में आश्चर्यजनक रूप से सहज प्रगति हुई।",
       "TalkTime": 0.03
     },
     {
@@ -52,7 +51,6 @@
       "UnitTalk_THA": "ความกระตือรือร้นของเธอกลับมาแล้ว และความเร่งรีบก็ลดลงไปมาก",
       "UnitTalk_IND": "Energi cerianya telah kembali, dan sifat tergesa-gesanya jauh berkurang.",
       "UnitTalk_VIE": "Năng lượng sôi nổi trước đây của cô ấy đã trở lại, và sự vội vàng cũng giảm đi đáng kể.",
-      "UnitTalk_HIN": "उसकी पुरानी जीवंत ऊर्जा लौट आई थी, और उसकी जल्दबाजी बहुत कम हो गई थी।",
       "TalkTime": 0.03
     },
     {
@@ -73,7 +71,6 @@
       "UnitTalk_THA": "เธอผ่านกระบวนการทั้งหมดของการฝึกอบรม ภารกิจ และการประเมินผลได้อย่างราบรื่น ตอนนี้เหลือเพียงการประเมินผลขั้นสุดท้ายเท่านั้น",
       "UnitTalk_IND": "Dia melewati semua tahapan pelatihan, misi, dan evaluasi dengan lancar. Kini, hanya evaluasi akhir yang tersisa.",
       "UnitTalk_VIE": "Cô ấy đã dễ dàng vượt qua tất cả các giai đoạn huấn luyện, nhiệm vụ và đánh giá. Giờ đây, chỉ còn lại bài đánh giá cuối cùng.",
-      "UnitTalk_HIN": "उसने प्रशिक्षण, खोज और परीक्षण के सभी चरणों को आसानी से पार कर लिया था। अब, केवल अंतिम परीक्षण बाकी था।",
       "TalkTime": 0.03
     },
     {
@@ -99,11 +96,10 @@
       "UnitTalk_FRA": "Puis un jour, alors que nous nous entraînions intensivement pour l'évaluation finale avec Ashera…",
       "UnitTalk_DEU": "Eines Tages, als wir uns auf das Training für die Abschlussprüfung mit Ashera konzentrierten …",
       "UnitTalk_ESP": "Entonces, un día, mientras nos concentrábamos en el entrenamiento para la prueba final con Asherah…",
-      "UnitTalk_PRT": "Então, um dia, enquanto nos dedicávamos ao treinamento para o teste final com Asherah…",
-      "UnitTalk_THA": "แล้ววันหนึ่ง ขณะที่เรากำลังมุ่งมั่นกับการฝึกซ้อมเพื่อการประเมินผลขั้นสุดท้ายกับอาเชราห์…",
+      "UnitTalk_PRT": "Certo dia, enquanto treinava arduamente para a Avaliação Final com Asherah…",
+      "UnitTalk_THA": "ดังนั้น วันหนึ่งขณะที่ทุ่มเทฝึกซ้อมเพื่อเตรียมพร้อมสำหรับการประลองครั้งสุดท้ายกับอาเชราห์…",
       "UnitTalk_IND": "Suatu hari, saat kami fokus berlatih untuk evaluasi akhir bersama Ashera…",
       "UnitTalk_VIE": "Rồi một ngày nọ, khi chúng tôi đang tập trung huấn luyện cho bài đánh giá cuối cùng cùng Ashera…",
-      "UnitTalk_HIN": "फिर एक दिन, जब हम अंतिम परीक्षण के लिए प्रशिक्षण पर ध्यान केंद्रित कर रहे थे…",
       "TalkTime": 0.03
     },
     {
@@ -127,8 +123,8 @@
       "UnitTalk_THA": "กัปตันคะ อยู่ไหมคะ?",
       "UnitTalk_IND": "Kapten, apakah Anda ada?",
       "UnitTalk_VIE": "Đội trưởng ơi, anh có ở đây không ạ?",
-      "UnitTalk_HIN": "कप्तान, क्या आप यहाँ हैं?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_4"
     },
     {
       "Uid": 8,
@@ -149,7 +145,6 @@
       "UnitTalk_THA": "จดหมายที่ฉันส่งให้ท่านอลิเซียเมื่อครั้งก่อน…",
       "UnitTalk_IND": "Surat yang Anda kirimkan kepada Nona Alicia melalui saya tempo hari…",
       "UnitTalk_VIE": "Lá thư mà lần trước Đội trưởng đã nhờ tôi gửi cho cô Alicia...",
-      "UnitTalk_HIN": "वह पत्र जो आपने मुझे दूसरे दिन लेडी एलिसिया को भेजने के लिए कहा था…",
       "TalkTime": 0.03
     },
     {
@@ -172,8 +167,8 @@
       "UnitTalk_THA": "ฉัน… ได้รับจดหมายตอบกลับมาแล้วค่ะ!",
       "UnitTalk_IND": "Balasannya… sudah saya terima!",
       "UnitTalk_VIE": "Tôi… đã nhận được thư hồi âm rồi ạ!",
-      "UnitTalk_HIN": "मुझे उसका जवाब मिल गया है!",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "HAPPY"
     },
     {
       "Uid": 10,
@@ -197,8 +192,8 @@
       "UnitTalk_THA": "กัปตันเขียนจดหมายถึงท่านอลิเซียด้วยเหรอคะ?",
       "UnitTalk_IND": "Kapten, Anda menulis surat kepada Nona Alicia?",
       "UnitTalk_VIE": "Đội trưởng, anh đã viết thư cho cô Alicia sao?",
-      "UnitTalk_HIN": "कप्तान, आपने एलिसिया को लिखा था?",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "DOUBT"
     },
     {
       "Uid": 11,
@@ -220,8 +215,7 @@
           "JumpAnchorStringId_PRT": "Ah, aquela carta…",
           "JumpAnchorStringId_THA": "อ่า อ่า ครั้งที่แล้ว…",
           "JumpAnchorStringId_IND": "Ah, surat itu…",
-          "JumpAnchorStringId_VIE": "À, lá thư đó…",
-          "JumpAnchorStringId_HIN": "ओह, वह पत्र…"
+          "JumpAnchorStringId_VIE": "À, lá thư đó…"
         }
       ]
     },
@@ -245,7 +239,6 @@
       "UnitTalk_THA": "ท่านเป็นคนยุ่งมาก และมักจะไม่อยู่ที่โต๊ะทำงานบ่อยๆ ค่ะ",
       "UnitTalk_IND": "Beliau sangat sibuk dan sering tidak berada di tempat, jadi...",
       "UnitTalk_VIE": "Vì cô ấy là người rất bận rộn và thường xuyên vắng mặt nên khó gặp lắm ạ.",
-      "UnitTalk_HIN": "वह इतनी व्यस्त व्यक्ति हैं और वह आमतौर पर दूर रहती हैं, आप जानते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -261,13 +254,12 @@
       "UnitTalk_CHN": "我当时也只能把信放在办公室的桌上就走。",
       "UnitTalk_TWN": "我當時也只能把信放在辦公室的桌上就走。",
       "UnitTalk_FRA": "Tout ce que j'ai pu faire, c'est laisser la lettre sur son bureau et espérer qu'elle la verrait.",
-      "UnitTalk_DEU": "Ich konnte nur den Brief auf ihrem Schreibtisch im Büro hinterlassen.",
+      "UnitTalk_DEU": "Ich konnte nur den Brief auf ihrem Schreibtisch hinterlassen und das Büro verlassen.",
       "UnitTalk_ESP": "Todo lo que pude hacer fue dejar la carta en su escritorio y esperar que la viera.",
       "UnitTalk_PRT": "Tudo o que pude fazer foi deixar a carta na escrivaninha dela e esperar que ela visse.",
       "UnitTalk_THA": "ฉันทำได้แค่ทิ้งจดหมายไว้บนโต๊ะทำงานของท่านเท่านั้นเองค่ะ",
       "UnitTalk_IND": "Saya hanya bisa meletakkan surat di meja kantornya dan keluar saja.",
       "UnitTalk_VIE": "Tôi cũng chỉ có thể để thư lên bàn làm việc rồi đi ra thôi.",
-      "UnitTalk_HIN": "मैं बस इतना कर सकती थी कि पत्र को उसके डेस्क पर रख दूं और निकल जाऊं।",
       "TalkTime": 0.03
     },
     {
@@ -289,7 +281,6 @@
       "UnitTalk_THA": "ดังนั้นฉันจึงไม่คิดเลยว่าจะได้รับจดหมายตอบกลับมา…",
       "UnitTalk_IND": "Jadi, saya tidak menyangka akan ada balasan…",
       "UnitTalk_VIE": "Vì vậy, tôi không nghĩ sẽ nhận được thư hồi âm đâu…",
-      "UnitTalk_HIN": "मुझे सच में उम्मीद नहीं थी कि वह बिल्कुल भी जवाब देगी…",
       "TalkTime": 0.03
     },
     {
@@ -306,11 +297,10 @@
       "UnitTalk_FRA": "J'ai reçu la lettre de Lisa et j'en ai lu le contenu.",
       "UnitTalk_DEU": "Ich erhielt den Brief von Lisa und las den Inhalt.",
       "UnitTalk_ESP": "Recibí la carta de Lisa y la leí.",
-      "UnitTalk_PRT": "Recebi a carta de Lisa e a li.",
+      "UnitTalk_PRT": "Recebi uma carta da Lisa e verifiquei o conteúdo.",
       "UnitTalk_THA": "ฉันได้รับจดหมายจากลิซ่าและตรวจสอบเนื้อหาค่ะ",
       "UnitTalk_IND": "Saya menerima surat dari Lisa dan membaca isinya.",
       "UnitTalk_VIE": "Tôi nhận thư từ Lisa và kiểm tra nội dung.",
-      "UnitTalk_HIN": "मैंने लिसा से पत्र प्राप्त किया और उसे पढ़ा।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -334,8 +324,7 @@
           "JumpAnchorStringId_PRT": "Uhm...",
           "JumpAnchorStringId_THA": "อืมมม…",
           "JumpAnchorStringId_IND": "Hmm...",
-          "JumpAnchorStringId_VIE": "Ưm…",
-          "JumpAnchorStringId_HIN": "हम्म…"
+          "JumpAnchorStringId_VIE": "Ưm…"
         }
       ]
     },
@@ -360,7 +349,6 @@
       "UnitTalk_THA": "เนื้อหา… ว่ายังไงบ้างคะ?",
       "UnitTalk_IND": "Apa… isinya?",
       "UnitTalk_VIE": "Nội dung… là gì vậy?",
-      "UnitTalk_HIN": "क्या… लिखा है इसमें?",
       "TalkTime": 0.03
     },
     {
@@ -383,8 +371,7 @@
           "JumpAnchorStringId_PRT": "Aqui, leia você mesma.",
           "JumpAnchorStringId_THA": "นี่ค่ะ ลองอ่านดูสิคะ",
           "JumpAnchorStringId_IND": "Ini, bacalah sendiri jika penasaran.",
-          "JumpAnchorStringId_VIE": "Đây, đọc đi.",
-          "JumpAnchorStringId_HIN": "यहाँ, पढ़ो।"
+          "JumpAnchorStringId_VIE": "Đây, đọc đi."
         }
       ]
     },
@@ -406,7 +393,6 @@
       "UnitTalk_THA": "อาเชรารับจดหมายด้วยสีหน้าสงสัย",
       "UnitTalk_IND": "Ashera menerima surat itu dengan ekspresi bingung.",
       "UnitTalk_VIE": "Ashera cầm lá thư với vẻ mặt bối rối.",
-      "UnitTalk_HIN": "असेरा ने उलझन भरे चेहरे के साथ पत्र ले लिया।",
       "TalkTime": 0.03
     },
     {
@@ -458,7 +444,6 @@
       "UnitTalk_THA": "สวัสดีค่ะ กัปตัน",
       "UnitTalk_IND": "Halo, Kapten.",
       "UnitTalk_VIE": "Chào Đội trưởng.",
-      "UnitTalk_HIN": "नमस्ते, कप्तान।",
       "TalkTime": 0.03
     },
     {
@@ -482,7 +467,6 @@
       "UnitTalk_THA": "ฉันควรจะทักทายคุณเร็วกว่านี้ แต่ด้วยสถานการณ์บางอย่างทำให้ฉันทำไม่ได้ ฉันหวังว่าคุณจะยกโทษให้ฉันนะคะ",
       "UnitTalk_IND": "Maaf karena tidak bisa memperkenalkan diri lebih awal. Mohon dimaafkan atas keterlambatan ini, mengingat keadaan saat ini.",
       "UnitTalk_VIE": "Tôi nên chào hỏi sớm hơn, nhưng vì một số lý do mà tôi đã không thể làm được. Mong bạn thứ lỗi.",
-      "UnitTalk_HIN": "मुझे पहले ही आपका अभिवादन करना चाहिए था, लेकिन परिस्थितियों के कारण मैं ऐसा नहीं कर पाया, इसके लिए मैं क्षमा चाहता हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -506,7 +490,6 @@
       "UnitTalk_THA": "แต่ก็ค่อนข้างคาดไม่ถึงเลยค่ะ",
       "UnitTalk_IND": "Tapi, ini sedikit tidak terduga.",
       "UnitTalk_VIE": "Nhưng tôi phải nói, điều này hơi bất ngờ.",
-      "UnitTalk_HIN": "लेकिन यह थोड़ा अप्रत्याशित है।",
       "TalkTime": 0.03
     },
     {
@@ -530,7 +513,6 @@
       "UnitTalk_THA": "จดหมายฉบับแรกที่คุณส่งมาให้ฉันเป็นเรื่องเกี่ยวกับ <color=#F7BE45>ผู้กอบกู้ดวงดาว</color>…",
       "UnitTalk_IND": "Surat pertamamu kepadaku tentang <color=#F7BE45>[Penyelamat Bintang]</color>…",
       "UnitTalk_VIE": "Lá thư đầu tiên bạn gửi cho tôi lại nói về <color=#F7BE45>[Cứu tinh của vì sao]</color>...",
-      "UnitTalk_HIN": "आपका मुझे भेजा गया पहला पत्र <color=#F7BE45>[तारा रक्षक]</color> के बारे में था…",
       "TalkTime": 0.03
     },
     {
@@ -547,14 +529,13 @@
       "UnitTalk_JPN": "団長が、あの人に興味を持っているとは思いませんでした。",
       "UnitTalk_CHN": "我没想到团长你会对那个人感兴趣。",
       "UnitTalk_TWN": "我沒想到團長你會對那個人感興趣。",
-      "UnitTalk_FRA": "Je ne pensais pas que vous seriez intéressé par cette personne.",
+      "UnitTalk_FRA": "Je ne savais pas que le directeur s'intéressait à cette personne.",
       "UnitTalk_DEU": "Ich hätte nicht gedacht, dass Sie sich für diese Person interessieren würden, Kommandant.",
       "UnitTalk_ESP": "No sabía que al Jefe le interesaría esa persona.",
       "UnitTalk_PRT": "Eu não sabia que o comandante estaria interessado nessa pessoa.",
       "UnitTalk_THA": "ฉันไม่คิดเลยว่ากัปตันจะสนใจคนคนนั้นค่ะ",
       "UnitTalk_IND": "Aku tidak menyangka Kapten tertarik pada orang itu.",
       "UnitTalk_VIE": "Tôi không nghĩ Đội trưởng lại quan tâm đến người đó đâu.",
-      "UnitTalk_HIN": "मुझे नहीं पता था कि आपको उस व्यक्ति में दिलचस्पी होगी।",
       "TalkTime": 0.03
     },
     {
@@ -603,8 +584,7 @@
       "UnitTalk_PRT": "Você perguntou à Alicia sobre o Star Savior?",
       "UnitTalk_THA": "คุณถามท่านอลิเซียเกี่ยวกับผู้กอบกู้ดวงดาวเหรอคะ?",
       "UnitTalk_IND": "Kau bertanya pada Alicia tentang Penyelamat Bintang?",
-      "UnitTalk_VIE": "Cứu tinh của sao",
-      "UnitTalk_HIN": "क्या आपने एलिसिया से तारा रक्षक के बारे में पूछा?",
+      "UnitTalk_VIE": "Bạn đã hỏi cô Alicia về Cứu tinh của sao à?",
       "TalkTime": 0.03
     },
     {
@@ -625,7 +605,6 @@
       "UnitTalk_THA": "ตอนที่อาเชราพูดถึงผู้กอบกู้ดวงดาวเป็นครั้งแรก ฉันคิดว่าจะมีอะไรที่พอจะช่วยได้บ้างไหม แล้วฉันก็นึกถึงท่านอลิเซียขึ้นมา",
       "UnitTalk_IND": "Ketika Asherah pertama kali menyebutkan Penyelamat Bintang, aku berpikir apa yang bisa membantunya. Dan saat itulah aku teringat Alicia.",
       "UnitTalk_VIE": "Khi Ashera lần đầu tiên nhắc đến Cứu tinh của vì sao, tôi đã nghĩ xem có điều gì có thể giúp cô ấy không. Và đó là lúc tôi nghĩ đến Alicia.",
-      "UnitTalk_HIN": "जब असेरा ने पहली बार तारा रक्षक की बात छेड़ी, तो मैंने सोचा कि क्या कुछ ऐसा है जो उसकी मदद कर सकता है, और तभी मुझे एलिसिया की याद आई।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -643,11 +622,10 @@
       "UnitTalk_FRA": "Après tout, personne n'en sait plus sur le Sauveur des Étoiles qu'Alicia.",
       "UnitTalk_DEU": "Denn niemand weiß mehr über den Sternenretter als Alicia.",
       "UnitTalk_ESP": "Después de todo, nadie sabe más sobre el Salvador Estelar que Alicia.",
-      "UnitTalk_PRT": "Afinal, ninguém sabe mais sobre o Salvador Estelar do que a Alicia.",
+      "UnitTalk_PRT": "Afinal, ninguém sabe mais sobre o Salvador Estelar do que a Alicia Le Mégeoton.",
       "UnitTalk_THA": "เพราะไม่มีใครรู้เรื่องผู้กอบกู้ดวงดาวดีเท่าท่านอลิเซียอีกแล้วค่ะ",
       "UnitTalk_IND": "Lagipula, tidak ada yang tahu lebih banyak tentang Penyelamat Bintang selain Alicia.",
       "UnitTalk_VIE": "Rốt cuộc, không ai biết nhiều về Cứu tinh của vì sao hơn Alicia.",
-      "UnitTalk_HIN": "क्योंकि एलिसिया से बेहतर तारा रक्षक के बारे में कोई नहीं जानता।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -699,7 +677,6 @@
       "UnitTalk_THA": "หลายคนเข้าใจผิดเกี่ยวกับเขาค่ะ",
       "UnitTalk_IND": "Banyak orang salah paham tentang dia.",
       "UnitTalk_VIE": "Nhiều người thường hiểu lầm về anh ấy.",
-      "UnitTalk_HIN": "बहुत से लोग उनके बारे में गलत धारणा रखते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -723,7 +700,6 @@
       "UnitTalk_THA": "พวกเขาเชื่อว่าเขาเป็นคนยิ่งใหญ่ได้เพราะเขาพิเศษมาตั้งแต่แรก",
       "UnitTalk_IND": "Mereka percaya dia menjadi hebat karena dia istimewa sejak awal.",
       "UnitTalk_VIE": "Họ tin rằng anh ấy trở thành một người vĩ đại vì anh ấy đặc biệt ngay từ đầu.",
-      "UnitTalk_HIN": "कि वह शुरू से ही खास थे, इसलिए वह एक महान व्यक्ति बन सके।",
       "TalkTime": 0.03
     },
     {
@@ -747,7 +723,6 @@
       "UnitTalk_THA": "แต่ภาพแรกที่ฉันจำได้เกี่ยวกับเขาคือ…",
       "UnitTalk_IND": "Tapi kesan pertamaku tentang dia adalah…",
       "UnitTalk_VIE": "Nhưng ấn tượng đầu tiên của tôi về anh ấy thì không như vậy…",
-      "UnitTalk_HIN": "लेकिन मुझे उनकी पहली झलक याद है…",
       "TalkTime": 0.03
     },
     {
@@ -771,7 +746,6 @@
       "UnitTalk_THA": "เขาเป็นคนขี้กลัวและจิตใจอ่อนแอ เป็นคนธรรมดาที่คุณจะพบได้ทั่วไปค่ะ",
       "UnitTalk_IND": "Dia pemalu, lembut. Orang biasa yang bisa kau temukan di mana saja.",
       "UnitTalk_VIE": "Anh ấy nhút nhát, yếu đuối. Một người bình thường mà bạn có thể tìm thấy ở bất cứ đâu.",
-      "UnitTalk_HIN": "वह एक डरपोक और कमजोर दिल वाले, कहीं भी मिलने वाले एक साधारण व्यक्ति थे।",
       "TalkTime": 0.03
     },
     {
@@ -821,8 +795,8 @@
       "UnitTalk_THA": "อ่า…",
       "UnitTalk_IND": "Oh…",
       "UnitTalk_VIE": "À…",
-      "UnitTalk_HIN": "ओह…",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 45,
@@ -844,7 +818,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -895,7 +868,6 @@
       "UnitTalk_THA": "เมื่อเวลาผ่านไป หนังสือและเรื่องราวมากมายก็พูดถึงความยิ่งใหญ่ของเขา…",
       "UnitTalk_IND": "Seiring waktu, banyak buku dan cerita yang berbicara tentang kehebatannya...",
       "UnitTalk_VIE": "Theo thời gian, nhiều sách và câu chuyện đã kể về sự vĩ đại của anh ấy...",
-      "UnitTalk_HIN": "समय के साथ, उनकी महानता के बारे में कई किताबें और कहानियाँ सुनाई गईं।",
       "TalkTime": 0.03
     },
     {
@@ -919,7 +891,6 @@
       "UnitTalk_THA": "แต่เขาไม่ใช่ยอดมนุษย์ที่ทำได้ทุกอย่างเหมือนที่เล่าขานกันในตำนานหรอกนะคะ",
       "UnitTalk_IND": "Tapi dia bukanlah tipe pahlawan super yang bisa melakukan segalanya, tidak seperti yang digambarkan dalam legenda.",
       "UnitTalk_VIE": "Nhưng anh ấy không phải là loại siêu anh hùng có thể làm mọi thứ, không giống như những gì truyền thuyết kể về anh ấy.",
-      "UnitTalk_HIN": "लेकिन वह ऐसे सुपरहीरो नहीं थे जो सब कुछ कर सकें, जैसा कि उन्हें कहानियों में बताया जाता है।",
       "TalkTime": 0.03
     },
     {
@@ -943,7 +914,6 @@
       "UnitTalk_THA": "มีเพียงสิ่งเดียวเท่านั้นที่ทำให้เขาแตกต่างจากคนอื่น",
       "UnitTalk_IND": "Hanya ada satu hal yang membedakannya dari yang lain.",
       "UnitTalk_VIE": "Chỉ có một điều khiến anh ấy khác biệt so với những người khác.",
-      "UnitTalk_HIN": "एक ही बात थी जो उन्हें दूसरों से अलग करती थी।",
       "TalkTime": 0.03
     },
     {
@@ -967,7 +937,6 @@
       "UnitTalk_THA": "คือความมุ่งมั่นที่ไม่ย่อท้อที่จะก้าวไปข้างหน้าสู่เป้าหมายของเขาอย่างต่อเนื่อง",
       "UnitTalk_IND": "Ketekunannya yang tak tergoyahkan untuk terus bergerak menuju tujuannya.",
       "UnitTalk_VIE": "Sự kiên trì không lay chuyển của anh ấy để tiếp tục tiến về phía mục tiêu của mình.",
-      "UnitTalk_HIN": "अपने लक्ष्य की ओर लगातार बढ़ते रहने की उनकी दृढ़ता।",
       "TalkTime": 0.03
     },
     {
@@ -991,7 +960,6 @@
       "UnitTalk_THA": "ในตอนแรก คนรอบข้างต่างหัวเราะเยาะ แต่ทีละน้อย พวกเขาก็ได้รับแรงบันดาลใจจากความมุ่งมั่นของเขา",
       "UnitTalk_IND": "Awalnya, orang-orang di sekitarnya menertawakan, tetapi sedikit demi sedikit, mereka tergerak oleh tekadnya.",
       "UnitTalk_VIE": "Ban đầu, những người xung quanh anh ấy đã cười nhạo, nhưng dần dần, họ đã bị lay động bởi sự quyết tâm của anh ấy.",
-      "UnitTalk_HIN": "शुरुआत में, आस-पास के लोग उनका मज़ाक उड़ाते थे, लेकिन धीरे-धीरे, वे उनकी दृढ़ता से प्रभावित होते गए।",
       "TalkTime": 0.03
     },
     {
@@ -1015,7 +983,6 @@
       "UnitTalk_THA": "แม้แต่คนที่เคยต่อต้านเขาก็ยังหันมาสนับสนุนเขาในที่สุดค่ะ",
       "UnitTalk_IND": "Bahkan orang-orang yang menentangnya pun akhirnya mendukungnya.",
       "UnitTalk_VIE": "Ngay cả những người từng đối đầu với anh ấy cũng đã chung sức giúp đỡ anh ấy.",
-      "UnitTalk_HIN": "जो लोग कभी उसके विरोधी थे, वे भी अंततः उसका समर्थन करने लगे।",
       "TalkTime": 0.03
     },
     {
@@ -1039,7 +1006,6 @@
       "UnitTalk_THA": "มีคนมากมายมารวมตัวกันรอบตัวเขา และร่วมมือกันเพื่อเขาค่ะ",
       "UnitTalk_IND": "Banyak orang berkumpul di sekelilingnya dan menyatukan kekuatan untuknya.",
       "UnitTalk_VIE": "Rất nhiều người đã tập trung quanh anh ấy và cùng nhau góp sức vì anh ấy.",
-      "UnitTalk_HIN": "बहुत से लोग उसके इर्द-गिर्द जमा हुए और उसकी खातिर अपनी ताकत एकजुट की।",
       "TalkTime": 0.03
     },
     {
@@ -1063,7 +1029,6 @@
       "UnitTalk_THA": "และผู้กอบกู้ดวงดาวก็สามารถปกป้องโลกไว้ได้ค่ะ",
       "UnitTalk_IND": "Dan Sang Penyelamat Bintang, berhasil melindungi dunia.",
       "UnitTalk_VIE": "Và Cứu tinh của vì sao đã có thể bảo vệ thế giới.",
-      "UnitTalk_HIN": "और अंत में, तारा रक्षक दुनिया को बचाने में कामयाब रहा।",
       "TalkTime": 0.03
     },
     {
@@ -1087,7 +1052,6 @@
       "UnitTalk_THA": "…ตอนนี้เวลาผ่านไปนานมาก ทุกคนจำได้แค่พลังที่เขามีเท่านั้นค่ะ",
       "UnitTalk_IND": "…Kini, setelah sekian lama, semua orang hanya mengingat kekuatan yang dimilikinya.",
       "UnitTalk_VIE": "…Giờ đây, sau bao nhiêu thời gian trôi qua, mọi người chỉ còn nhớ đến sức mạnh mà anh ấy từng có.",
-      "UnitTalk_HIN": "…अब, इतने समय बाद, हर कोई उसके पास मौजूद शक्ति को ही याद करता है।",
       "TalkTime": 0.03
     },
     {
@@ -1111,7 +1075,6 @@
       "UnitTalk_THA": "แต่ดังที่ฉันได้กล่าวไปแล้ว เขาไม่ได้แข็งแกร่งมาตั้งแต่แรกค่ะ",
       "UnitTalk_IND": "Namun seperti yang kubilang sebelumnya, dia tidaklah kuat sejak awal.",
       "UnitTalk_VIE": "Nhưng như tôi đã nói trước đó, anh ấy không mạnh mẽ ngay từ đầu.",
-      "UnitTalk_HIN": "लेकिन जैसा कि मैंने पहले कहा, वह शुरू से ही मजबूत नहीं था।",
       "TalkTime": 0.03
     },
     {
@@ -1135,7 +1098,6 @@
       "UnitTalk_THA": "เขาพูดเสมอว่าใครๆ ก็สามารถเป็นเหมือนเขาได้ค่ะ",
       "UnitTalk_IND": "Dia selalu berkata. Siapa pun bisa menjadi sepertinya.",
       "UnitTalk_VIE": "Anh ấy luôn nói rằng bất cứ ai cũng có thể trở thành như anh ấy.",
-      "UnitTalk_HIN": "वह हमेशा कहता था कि कोई भी उसके जैसा बन सकता है।",
       "TalkTime": 0.03
     },
     {
@@ -1159,7 +1121,6 @@
       "UnitTalk_THA": "ตอนนี้ฉันก็เชื่อคำพูดของเขาแล้วค่ะ",
       "UnitTalk_IND": "Sekarang aku pun percaya kata-katanya.",
       "UnitTalk_VIE": "Bây giờ, tôi cũng tin vào lời anh ấy nói.",
-      "UnitTalk_HIN": "और अब, मैं उन शब्दों पर विश्वास करती हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -1181,9 +1142,8 @@
       "UnitTalk_ESP": "El <color=#F7BE45>[miembro de la Travesía]</color> que tienes a tu cargo, seguramente podrá ser como él.",
       "UnitTalk_PRT": "O <color=#F7BE45>[membro da Jornada]</color> que você está encarregado também pode se tornar como ele.",
       "UnitTalk_THA": "และ <color=#F7BE45>สมาชิกหน่วยสำรวจ</color> ที่คุณดูแลอยู่ก็สามารถเป็นเหมือนเขาได้อย่างแน่นอนค่ะ",
-      "UnitTalk_IND": "<color=#F7BE45>[Anggota Perjalanan]</color> yang Anda pimpin juga pasti bisa menjadi seperti orang itu.",
+      "UnitTalk_IND": "Anggota dalam <color=#F7BE45>[Tim Perjalananmu]</color> juga pasti bisa menjadi seperti orang itu.",
       "UnitTalk_VIE": "<color=#F7BE45>[Thành viên Hành trình]</color> mà bạn phụ trách chắc chắn cũng có thể trở thành như anh ấy.",
-      "UnitTalk_HIN": "आप जिस <color=#F7BE45>[여정 단원]</color> का नेतृत्व करते हैं, वह भी निश्चित रूप से उस व्यक्ति जैसा बन सकता है।",
       "TalkTime": 0.03
     },
     {
@@ -1207,7 +1167,6 @@
       "UnitTalk_THA": "ขอให้พรจากดวงดาวจงอยู่กับคุณและการเดินทางของคุณค่ะ",
       "UnitTalk_IND": "Semoga berkat bintang menyertai kau dan Perjalananmu.",
       "UnitTalk_VIE": "Tôi cầu chúc phước lành của các vì sao sẽ đồng hành cùng bạn và cuộc hành trình của bạn.",
-      "UnitTalk_HIN": "आप और आपकी यात्रा पर सितारों का आशीर्वाद बना रहे, यही मेरी कामना है।",
       "TalkTime": 0.03
     },
     {
@@ -1259,8 +1218,8 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 67,
@@ -1281,7 +1240,6 @@
       "UnitTalk_THA": "อย่างนี้นี่เอง…",
       "UnitTalk_IND": "Begitu ya…",
       "UnitTalk_VIE": "Thì ra là vậy…",
-      "UnitTalk_HIN": "अच्छा तो ऐसा था…",
       "TalkTime": 0.03
     },
     {
@@ -1303,7 +1261,6 @@
       "UnitTalk_THA": "ไม่ใช่ว่าฉันเชื่อทุกอย่างที่เขียนในหนังสือหรอกนะคะ…",
       "UnitTalk_IND": "Bukan berarti aku percaya semua yang tertulis di buku, tapi…",
       "UnitTalk_VIE": "Không phải tôi tin tất cả những gì viết trong sách, nhưng…",
-      "UnitTalk_HIN": "ऐसा नहीं है कि मैंने उन किताबों में लिखी हर बात पर विश्वास किया, लेकिन…",
       "TalkTime": 0.03
     },
     {
@@ -1325,7 +1282,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -1348,7 +1304,6 @@
       "UnitTalk_THA": "…ฮุฮุ ว่าแต่… แม้แต่เรื่องแบบนั้น…",
       "UnitTalk_IND": "…Fufufu. Ngomong-ngomong… sampai bagian itu pun…",
       "UnitTalk_VIE": "…Hì hì. Mà này… ngay cả những khía cạnh đó…",
-      "UnitTalk_HIN": "हँसते हुए… वैसे भी… सच में, उन सभी पहलुओं में भी…",
       "TalkTime": 0.03
     },
     {
@@ -1365,12 +1320,11 @@
       "UnitTalk_TWN": "好像跟你很像呢…團長…",
       "UnitTalk_FRA": "Tu lui ressembles… Capitaine…",
       "UnitTalk_DEU": "Du bist ihm so ähnlich… Kommandant…",
-      "UnitTalk_ESP": "Capitán",
+      "UnitTalk_ESP": "Capitán, nos parecemos…",
       "UnitTalk_PRT": "Parece que você é igual… Capitão…",
       "UnitTalk_THA": "ก็ยังเหมือนกันเลยนะ… กัปตัน…",
       "UnitTalk_IND": "Kau mirip dengannya… Kapten…",
       "UnitTalk_VIE": "Trông quen lắm… Đội trưởng…",
-      "UnitTalk_HIN": "आप बिल्कुल उसके जैसे हैं… कैप्टन…",
       "TalkTime": 0.03
     },
     {
@@ -1393,8 +1347,7 @@
           "JumpAnchorStringId_PRT": "Hã? Você disse algo?",
           "JumpAnchorStringId_THA": "หือ? เมื่อกี้พูดว่าอะไรเหรอคะ?",
           "JumpAnchorStringId_IND": "Hah? Apa kau bilang sesuatu?",
-          "JumpAnchorStringId_VIE": "Hả? Anh vừa nói gì cơ?",
-          "JumpAnchorStringId_HIN": "हम्म? क्या तुमने कुछ कहा?"
+          "JumpAnchorStringId_VIE": "Hả? Anh vừa nói gì cơ?"
         }
       ]
     },
@@ -1418,7 +1371,6 @@
       "UnitTalk_THA": "อื้อ อะ ไม่มีอะไรหรอกค่ะ!",
       "UnitTalk_IND": "U-uh, tidak, tidak ada apa-apa!",
       "UnitTalk_VIE": "Ưm, à, không có gì đâu!",
-      "UnitTalk_HIN": "ओ-ओह, कुछ नहीं, कुछ नहीं!",
       "TalkTime": 0.03
     },
     {
@@ -1440,7 +1392,6 @@
       "UnitTalk_THA": "แค่พูดกับตัวเองน่ะค่ะ พูดกับตัวเอง ฮิฮิ!",
       "UnitTalk_IND": "Hanya bicara sendiri, bicara sendiri. Uhm!",
       "UnitTalk_VIE": "Chỉ là tôi tự nói một mình thôi. Khụ khụ!",
-      "UnitTalk_HIN": "बस खुद से बात कर रही थी, तुम जानते हो। हम्म!",
       "TalkTime": 0.03
     },
     {
@@ -1463,7 +1414,6 @@
       "UnitTalk_THA": "ยังไงก็ขอบคุณมากนะคะ กัปตัน ที่เขียนจดหมายถึงคุณอลิเซียให้ฉันด้วย",
       "UnitTalk_IND": "Bagaimanapun, terima kasih, Kapten. Sungguh. Kamu bahkan menulis surat untuk Alicia untukku.",
       "UnitTalk_VIE": "Dù sao thì… cảm ơn anh nhiều lắm, Đội trưởng. Anh còn viết thư cho cô Alicia giúp em nữa chứ.",
-      "UnitTalk_HIN": "वैसे भी, धन्यवाद, कैप्टन। सच में। आपने मेरे लिए एलिसिया को पत्र भी लिखा।",
       "TalkTime": 0.03
     },
     {
@@ -1487,7 +1437,6 @@
       "UnitTalk_THA": "รู้สึกเหมือน… เหมือนว่าหัวโล่งขึ้นเยอะเลยค่ะ",
       "UnitTalk_IND": "Rasanya… Rasanya kepalaku jadi lebih jernih.",
       "UnitTalk_VIE": "Em thấy… đầu óc mình như được thông suốt vậy.",
-      "UnitTalk_HIN": "कुछ… कुछ ऐसा है कि मेरा सिर किसी तरह साफ महसूस हो रहा है।",
       "TalkTime": 0.03
     },
     {
@@ -1506,11 +1455,10 @@
       "UnitTalk_FRA": "Maintenant, j'ai vraiment l'impression… de pouvoir enfin tourner la page de l'enfant Ashera qui lisait des contes de fées.",
       "UnitTalk_DEU": "Jetzt habe ich wirklich das Gefühl… dass ich die kleine Ashera, die Märchenbücher las, endlich hinter mir lassen kann.",
       "UnitTalk_ESP": "Ahora sí que siento que… puedo graduarme por completo de la niña Ashera que leía cuentos de hadas.",
-      "UnitTalk_PRT": "Agora eu realmente sinto que… posso me formar completamente da Ashera criança que lia livros de contos de fadas.",
+      "UnitTalk_PRT": "Parece que posso me formar completamente como Ashera, a criança que lia contos de fadas.",
       "UnitTalk_THA": "ตอนนี้ฉันรู้สึกเหมือน… ได้จบการศึกษาจากเด็กหญิงอาเชร่าผู้อ่านนิทานได้อย่างสมบูรณ์แล้วค่ะ",
       "UnitTalk_IND": "Sekarang aku benar-benar merasa… aku bisa sepenuhnya keluar dari masa kecil Ashera yang dulu membaca buku dongeng.",
       "UnitTalk_VIE": "Giờ thì em thực sự cảm thấy… mình có thể hoàn toàn tốt nghiệp khỏi hình ảnh Ashera bé nhỏ ngày xưa đọc truyện cổ tích rồi.",
-      "UnitTalk_HIN": "अब मुझे आखिरकार ऐसा लगता है कि… मैं उस छोटी बच्ची <glossary:अशेरा>अशेरा</glossary> से आगे बढ़ सकती हूँ जो कहानियों की किताबें पढ़ा करती थी।",
       "TalkTime": 0.03
     },
     {
@@ -1528,13 +1476,13 @@
       "UnitTalk_TWN": "最後也請多多指教了，團長。",
       "UnitTalk_FRA": "Faites bonne figure jusqu'au bout, Capitaine.",
       "UnitTalk_DEU": "Lass uns bis zum Schluss zusammenhalten, Kommandant.",
-      "UnitTalk_ESP": "Que tengas un buen viaje, Capitán.",
+      "UnitTalk_ESP": "Espero contar contigo, Capitán.",
       "UnitTalk_PRT": "Conte comigo até o fim, Capitão.",
       "UnitTalk_THA": "ฝากตัวด้วยจนถึงที่สุดนะคะ กัปตัน",
       "UnitTalk_IND": "Tolong bantu aku sampai akhir, Kapten.",
       "UnitTalk_VIE": "Đội trưởng, hãy cùng nhau cố gắng đến cuối cùng nhé.",
-      "UnitTalk_HIN": "अंत तक साथ बने रहें, कैप्टन।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "HAPPY"
     },
     {
       "Uid": 79,
@@ -1556,8 +1504,7 @@
           "JumpAnchorStringId_PRT": "Eu que o diga.",
           "JumpAnchorStringId_THA": "เช่นกันครับ",
           "JumpAnchorStringId_IND": "Ya, mari kita lakukan itu.",
-          "JumpAnchorStringId_VIE": "Ừ, làm vậy đi.",
-          "JumpAnchorStringId_HIN": "मैं भी।"
+          "JumpAnchorStringId_VIE": "Ừ, làm vậy đi."
         }
       ]
     },
@@ -1579,7 +1526,6 @@
       "UnitTalk_THA": "ดูเหมือนว่าการเตรียมตัวของอาเซร่าสำหรับการประเมินขั้นสุดท้าย… จะเสร็จสิ้นทั้งหมดแล้ว",
       "UnitTalk_IND": "Persiapan Ashera untuk ujian akhir… sepertinya sudah selesai.",
       "UnitTalk_VIE": "Có vẻ như Ashera đã hoàn tất mọi công tác chuẩn bị cho trận đánh giá cuối cùng.",
-      "UnitTalk_HIN": "ऐसा लगता है कि <glossary:अशेरा>अशेरा</glossary> की अंतिम परीक्षा की तैयारी… पूरी हो चुकी है।",
       "TalkTime": 0.03,
       "DictionaryFinalCut": true,
       "AutoHighlight": "DARK"

@@ -1,0 +1,25 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "VictoryUnderBossHpPercent": 100,
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_2_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_INCOGNITA_FLOWER_BLACK_BOSS_EVENT_STORY_00",  // 에데(스킨 폼)
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -3000,
+              "NST_NV_RATE_HP": 6000
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

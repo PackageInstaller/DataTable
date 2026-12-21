@@ -1,0 +1,454 @@
+﻿{
+    "_Version": 1,
+    "Data": {
+        "JourneyHelperUnitId": 100000, // 단장 유닛 아이디
+        "JourneyBlessRerollCountMax": 5, // 여정 축복리롤 횟수
+        "JourneyTraining": {
+            "FailureExponent": 2,
+            "FailureConst": 225
+        },
+        "JourneyStart": {
+            "ArcanaRentalCountItemId" : 108, // 아르카나 대여 카운트용 노말아이템
+            "OldInvitationItemId" : 415 // 빛바랜 초대장 아이템
+        },
+        "JourneyItem": {
+            "UseTypeCondition": "SI_CONDITION",
+            "UseTypeStamina": "SI_STAMINA",
+            "UseTypeExp": "SI_FAME_EXP",
+            "UseTypePower": "JST_POWER",
+            "UseTypeHealth": "JST_HEALTH",
+            "UseTypeEndurance": "JST_ENDURANCE",
+            "UseTypeFocus": "JST_FOCUS",
+            "UseTypeProtect": "JST_PROTECT",
+            "UseTypePP": "SI_POTEN_POINT",
+            "InventoryLimitCount": 30, // 여정 아이템 인벤토리 한계치
+            "CoinToPotenPointConvertRatio": 5000 // 코인에서 잠재력 포인트 변환율
+        },
+        "JourneyBattle": {
+            // 여정 스텟 패널티
+            "PenaltyPerPower": {
+                "StatType": "NST_RATE_DAMAGE_UP", // 패널티 적용 스텟
+                "Value": -100 // 패널티 적용 수치
+            },
+            "PenaltyPerHealth": {
+                "StatType": "NST_RATE_DAMAGE_REDUCE",
+                "Value": -50
+            },
+            "PenaltyPerEndurance": {
+                "StatType": "NST_RATE_DAMAGE_REDUCE",
+                "Value": -50
+            },
+            "PenaltyPerFocus": {
+                "StatType": "NST_RATE_EFFECT_HIT",
+                "Value": -50
+            },
+            "PenaltyPerProtect": {
+                "StatType": "NST_RATE_EFFECT_EVADE",
+                "Value": -50
+            },
+            "PenaltyPerJourneyStatInterval": 10, // 이 수치 이상 부족할 때 마다 패널티 적용
+            "PenaltyPerJourneyStatLimit": 20, // 여정 스텟 패널티 최대 적용 횟수
+            "SafeJourneyBattleLevelDistance": -7, // 스킵 권장
+            "RecommendJourneyBattleLevelDistance": 2 // 권장 레벨 차이
+        },
+        "JourneyStat": {
+            "MultiplyPower": {
+                "NST_ATK": 10000 // 이제 바꿀 일 X
+            },
+            "MultiplyHealth": {
+                "NST_HP": 60000 // 이제 바꿀 일 X
+            },
+            "MultiplyEndurance": {
+                "NST_DEF": 5000 // 이제 바꿀 일 X
+            },
+            "MultiplyFocus": {
+                "NST_RATE_EFFECT_HIT": 4, // 0.04% , 0.04점 NST_RATE_EFFECT_HIT // 25.09.18 효적 효저 구간 예측이 어려워서 최대 +40% 구간에서 멈추도록 설계
+            },
+            "MultiplyProtect": {
+                "NST_RATE_EFFECT_EVADE": 4, // 0.04% , 0.04점 NST_RATE_EFFECT_EVADE // 25.09.18 효적 효저 구간 예측이 어려워서 최대 +40% 구간에서 멈추도록 설계
+            },
+            "ParentStatBlessApplyRatio": 10000, // 부모 유닛의 스텟 블레스 계승시 스텟 적용율
+            "GrandParentStatBlessApplyRatio": 5000 // 조부모 유닛의 스텟 블레스 계승시 스텟 적용율
+        },
+        "AutoDeckSetting": {
+            //전투력 보정값을 받는 전열 유닛 클래스 설정
+            "PriorityFrontClass": [
+                "NURT_DEFENDER",
+                "NURT_STRIKER",
+                "NURT_SUPPORTER"
+            ],
+            //전투력 보정값을 받는 후열 유닛 클래스 설정
+            "PriorityBackClass": [
+                "NURT_RANGER",
+                "NURT_CASTER",
+                "NURT_ASSASSIN"
+            ],
+            //전열 유닛 클래스의 전투력 보정값 배율 설정
+            "FrontClassBattlePowerCorrection": 2000,
+            //후열 유닛 클래스의 전투력 보정값 배율 설정
+            "BackClassBattlePowerCorrection": 2000
+        },
+        "Battle": {
+            "BattlePowerScale":12, // 유닛 전투력 계산 시에 사용
+            
+            "BattlePowerATKScale":10, // 유닛 전투력 계산 시 공격력 상수
+            "BattlePowerHPScale":55, // 유닛 전투력 계산 시 생명력 상수
+            "BattlePowerDEFScale":5, // 유닛 전투력 계산 시 방어력 상수
+            "BattlePowerTurnSpeedScale":5, // 유닛 전투력 계산 시 속도 상수
+            "PotenPowerScale": 1, // 잠재력 전투력 배율
+
+            "BattlePowerBalance1": 1.0, // 전투력 계산 : 밸런스 항목에서, 공격력에 영향을 주는 상수
+            "BattlePowerBalance2": 1.0, // 전투력 계산 : 밸런스 항목에서, 생명력에 영향을 주는 상수
+            "BattlePowerBalance3": 1.0, // 전투력 계산 : 밸런스 항목에서, 방어력에 영향을 주는 상수
+            "BattlePowerCritDefault1": 0, // 캐릭터의 치명타 확률에서 기본 값을 제하는 상수
+            "BattlePowerCritDefault2": 1.0, // 캐릭터의 치명타 확률에 부여되는 상수
+            "BattlePowerCritDefault3": 0, // 캐릭터의 치명타 피해에서 기본 값을 제하는 상수
+            "BattlePowerCritDefault4": 2.0, // 캐릭터의 치명타 피해에 부여되는 상수
+            "BattlePowerCritDefault5": 3.0,
+
+            "DamageScale": 18500, // 데미지 배율
+            "DefenceConst": 3000, // 데미지 계산식의 방어율 상수
+            "CounterSkill": {
+                "Enable": true, // 카운터 스킬 기능 on/off
+                "DamageUpRate": 1000, // 카운터 스킬 데미지 증가율 (만분율)
+                "SpeedDamageRate": 0 // 행동 게이지 데미지 (만분율) //24.05.27 - 보스 바보화 우려로 0으로 설정
+            },
+            "NovaBurst": {
+                "MaxNovaForceValue": 12, //노바 포스 최대 수치
+                "UseNovaForceValue": 4 //노바 버스트 발동 코스트(노바 포스)
+            },
+            "PotenCoreGetMaxCount": 6, // 잠재력 코어 최대 보유 개수            
+            "SuperArmor": {
+                "AdjustSuperArmorBreakScale": 20000, //상성 타격 시 강인도 피해 배율
+                "BreakImpossibleLevelDistance": 9999 // 공격자보다 피격자가 해당 레벨값 이상이면 강인도를 깎을 수 없다
+            },
+            "MissionBonusRewardGoldRate": 300, // 전투 미션 보너스 보상 골드 배율            
+            "OrbitalArray": { // 오비탈 어레이
+                "BossSuperArmorBreakGetPointValue": 3 //보스 유닛 강인도 격파 시 획득하는 포인트 수치
+            },
+            "LeaderBattleEffectIdList": [
+                9000001
+            ],
+            "DomainGlobalLifeTurn": 5, // 영역 전개 글로벌 턴 수 25.02.17 : 5 -> 3 으로 수정 / 25.11.24 : 3 -> 5로 수정
+            "CombatPowerOverSpecRatio": 1.2, // 전투력 초과 알림 배율, 해당 전투력 이상일 시 초과 알림
+            "CombatPowerUnderSpecRatio": 0.999, // 전투력 부족 알림 배율, 해당 전투력 이하일 시 부족 알림
+            "CalculatedDataCap": {
+                "RATE_DAMAGE_REDUCE_TOTAL_LIMIT": 5000 // 피해량 감소에 대한 최대 캡
+            },
+            "StatDataCap": {
+                "NST_RATE_CRITICAL": 10000,
+                "NST_RATE_CRITICAL_DAMAGE": 30000,
+                //"NST_RATE_CROSS_ATTACK": 3000    //25.12.12 이전 캡협공확률수치는 30% -> 협공 확률을 에픽세븐과 같이 공격적으로 사용하고 있지 않기 때문에 캡을 걸 필요가 없다고 판단.
+            }
+        },
+        "StellarMemory": {
+            "SlotOpenReqItemId": 103, // 슬롯 오픈 아이템 아이디
+            "SlotOpenReqItemCount": 3000, // 슬롯 오픈 아이템 개수
+            "MinimumCount": 4 // 스텔라 메모리 최소 보유 수량
+        },
+        "Unit": {
+            "LevelResetItemCount": 10, // 구원자 레벨 리셋에 필요한 성광석 수
+            "FavorLevelLimit": [ // 호감도 레벨 한계치
+                30,
+                40,
+                50,
+                60
+            ],
+            "BlossomGuideId": 11501, // 수호성 개화 가이드
+            "SaviorPointGain": { // 구원자 포인트 획득 (StepMins의 각 단계에 도달할 때마다 PointPerStep 만큼 지급)
+                "Resonance": { // 공명
+                    "PointPerStep": 3,
+                    "StepMins": [ 2, 4, 6, 8, 10 ]
+                },
+                "Favor": { // 호감도
+                    "PointPerStep": 5,
+                    "StepMins": [ 30, 60 ]
+                },
+                "LimitBreak": { // 한계 돌파
+                    "PointPerStep": 10,
+                    "StepMins": [ 1, 2, 3 ]
+                },
+                "StarGrade": { // 수호성 각인
+                    "PointPerStep": 10,
+                    "StepMins": [ 1, 2, 3, 4, 5, 6, 7 ]
+                },
+                "SkillLevel": { // 스킬 레벨 (스킬 1개 기준)
+                    "PointPerStep": 5,
+                    "StepMins": [ 2, 4, 6, 8, 10 ]
+                }
+            }
+        },
+        "Arcana": {
+            "GradeData": [
+                {
+                    "ArcanaGrade": "R",
+                    "StartLevel": 25, // 시작 레벨
+                    "MaxLevelPerGrade": 5 // 등급 업그레이드시 추가되는 레벨 상한
+                },
+                {
+                    "ArcanaGrade": "SR",
+                    "StartLevel": 30,
+                    "MaxLevelPerGrade": 5
+                },
+                {
+                    "ArcanaGrade": "SSR",
+                    "StartLevel": 35,
+                    "MaxLevelPerGrade": 5
+                }
+            ]
+        },
+        "Synchro": {
+            "SlotUnlockItemId": 103, // 슬롯 오픈 아이템 아이디
+            "SlotUnlockItemCount": 500, // 슬롯 오픈 아이템 개수
+            "SlotUnlockSpecialItemId" : 9995, // 슬롯 오픈 아이템 아이디 (우선순위)
+            "SlotUnlockSpecialItemCount" : 1, // 슬롯 오픈 아이템 개수
+            "LevelLimitTable": [
+                {
+                    "LevelLimit": 40, // 최대 레벨업 가능한 레벨
+                    "ReqLevel": 20 // 요구 레벨
+                },
+                {
+                    "LevelLimit": 80,
+                    "ReqLevel": 60
+                },
+                {
+                    "LevelLimit": 120,
+                    "ReqLevel": 100
+                },
+                {
+                    "LevelLimit": 160,
+                    "ReqLevel": 140
+                }
+            ]
+        },
+        "MainLobby": {
+            // 0 : Basic, 1 : Arcpoint, 2 : Wallpaper
+            "MainLobbyDefaultBackgroundType": 2,
+            "MainLobbyDefaultBasicUnitId": 1001,
+            "MainLobbyDefaultBasicBackgroundId": 80000004,
+            "MainLobbyDefaultArcpointId": 90102101,
+            "MainLobbyDefaultWallpaperId": 100000001,
+            "OperationContentsId": 99,
+            "MainStoryContentsId": 100,
+            "ReturnUserCutsceneId": 999990080, // 복귀유저 접속 컷신
+        },
+        "SpecialLobbyViewRequirement": {
+            "FavorLevel": 10, // 호감도 요구 수치
+            "LimitBreakGrade": 3 // 한계돌파 요구 수치
+        },
+        "UserProfile": {
+            "NicknameChangeReqItemId": 2600002, // 닉네임 변경 아이템 아이디
+            "NicknameChangeReqItemCount": 1, // 닉네임 변경 아이템 개수
+            "DailyLikePoint" : 5, //일일 좋아요 포인트
+            "MiniGameSupportWeeklyLikeLimit" : 300, // 미니게임 응원하기로 받을 수 있는 주간 좋아요 최대치 (미니게임별)
+        },
+        "PvpBattle": {
+            "PvpDefenceConst": 300, // Pvp 데미지 계산식의 방어율 상수
+            "StatScale" : 1000, //Pvp 기본 적용 스케일링 (만분율)
+            "TacticsScale" : 500, // 전술 분석을 통한 성장 능력치에 적용 스케일링 값 (만분율)
+            "StarLinkScale" : 500, // 스타 링크를 통한 성장 능력치에 적용 스케일링 값 (만분율)
+        },
+        "Pvp": {
+            "PrivatePvpMinUnitCount": 16, // 친선전 진입 조건 유닛 수량
+            "TurnTimeOverSec": 20, // PVP 1턴 내 유닛 행동하기까지 제한 시간(초) 설정
+            "TurnTimeDelaySec": 5, // 연출 발생(노바버스트 발동 등)으로 추가되는 제한시간 지연 시간(초)
+        },
+        "AsyncPvp": {
+            "TicketItemId": 402, // 전략전 소모 티켓 아이템 아이디
+            "TicketMaxCount": 6, // 전략전 최대 티켓 보유 개수
+            "TicketChargeMinutes": 240, // 전략전 티켓 충전 시간 (분)
+            "RewardItemId": 107 // 전략전 보상 아이템 아이디
+        },
+        "PvpRankDelayTime": {
+            "BattleDelayTimeMax": 4 // 랭크전 (NPC) 전투 중 스킬 준비 연출 시간
+        },
+        "RotationBan": {
+            "MaxBanLevel": 4, // 유닛 최대 밴 레벨
+            "ApplyBanLevel": true, // 밴 능력치 패널티 여부
+            "TopUserRankingTier": "TT_PLATINUM", // 로테이션밴 집계에 사용되는 최소 티어. 플래티엄 티어부터 집계된다.
+            "TopUserUnitBanCount": 3, // 집계 후 밴 리스트업에 사용되는 유닛 수량. 상위 3종의 유닛이 리스트업 된다.
+            "RankExceptUnit": [ 1064,1065 ], // 랭크전 집계 선정에서 제외할 유닛 리스트.
+            "AsyncExceptUnit" : [ 1064,1065 ] // 전략전 집계 선정에서 제외할 유닛 리스트.
+        },
+        "RotationUp": {
+            "TopUserRankingTier": "TT_PLATINUM", // 로테이션업 집계에 사용되는 최소 티어. 플래티엄 티어부터 집계된다.
+            "TopUserUnitUpCount": 3, // 집계 후 업 리스트업에 사용되는 유닛 수량. 상위 3종의 유닛이 리스트업 된다.
+            "RankExceptUnit": [ 1064,1065 ], // 랭크전 집계 선정에서 제외할 유닛 리스트.
+            "AsyncExceptUnit" : [ 1064,1065 ] // 전략전 집계 선정에서 제외할 유닛 리스트.
+        },
+        "TitleCall": {
+            "TitleCallFileNames": [
+                "UNIT_1021_UI_TITLE_CALL-5.ogg",
+                "UNIT_1021_UI_TITLE_CALL-6.ogg",
+                "UNIT_1021_UI_TITLE_CALL-8.ogg"
+            ]
+        },
+        "Shop": {
+            "ShopNpcId": 117, // 상점 NPC
+            "PayShopTabId": 14, // 유료 상점 연결 (성광석 구매)
+            "ObserveShopId": 3, // 관측 상점 연결
+            "PvpShopTabId": 5, // 건틀렛 상점 연결
+            "NormalPackageTabId": 12, // 일반 패키지 상점 연결
+            "RandomDailyTabId": 2, // 랜덤 상점 연결
+            "CampaignShopTabId": 6, // 캠페인 상점 연결
+            "RandomShopRefreshCostItemId": 103, // 랜덤 상점 새로고침 아이템 아이디
+            "RandomShopRefreshCostItemCount": 100, // 랜덤 상점 새로고침 비용
+            "BuyPopupShortcuts": [
+                {
+                    "CheckItemId": 401,
+                    "ProductId": 100004
+                },
+                {
+                    "CheckItemId": 402,
+                    "ProductId": 100501 // 전략전에서 건틀렛 구매 숏컷 상품
+                }
+            ]
+        },
+        "Equip": {
+            "InventoryReqCountPerExpend": 20, // 장비 인벤토리 확장 횟수별 필요 성광석 갯수
+            "FilterMaxTier": 2, // 현재 존재하는 티어 최대치이며 장비 필터에서 자동으로 확인하는데 사용하는 값
+            "FilterMainStatList": [
+                "NST_ATK", 
+                "NST_HP",
+                "NST_DEF",
+                "NST_TURN_SPEED",
+                "NST_NV_RATE_ATK",
+                "NST_NV_RATE_HP",
+                "NST_NV_RATE_DEF",
+                "NST_RATE_CRITICAL",
+                "NST_RATE_CRITICAL_DAMAGE",
+                "NST_RATE_EFFECT_HIT",
+                "NST_RATE_EFFECT_EVADE"
+                ], // 필터에 표시할 장비 주옵션 값
+            "FilterSubStatList": [
+                "NST_ATK", 
+                "NST_HP",
+                "NST_DEF",
+                "NST_TURN_SPEED",
+                "NST_NV_RATE_ATK",
+                "NST_NV_RATE_HP",
+                "NST_NV_RATE_DEF",
+                "NST_RATE_CRITICAL",
+                "NST_RATE_CRITICAL_DAMAGE",
+                "NST_RATE_EFFECT_HIT",
+                "NST_RATE_EFFECT_EVADE"
+                ], // 필터에 표시할 장비 보조옵션 값
+            "EnchantReqGoldPerExp": 1, // 장비 강화시 경험치1당 필요한 골드량
+            "EnchantExpRate": 50, // 장비 강화에 재료아이템의 경험치 추가 비율
+            "EnchantReturnItemIds": [ 210, 209, 220 ] // 장비 강화 초과 경험치 반환 아이템, 경험치 내림차순으로 기입 (상급1000 → 일반200 → 하급50)
+        },
+        "Facility": {
+            "TacticsMaxLevel": 200, // 전술분석 최대 레벨 // 26-04-02 200레벨로 확장
+
+            "AdvancedCraftFuelItemId": 120, // 정밀 제작 자원 아이템 아이디
+            "AdvancedCraftFuelChargeMax": 5000, // 정밀 제작 자원 최대 보유 수량
+            "AdvancedCraftGuideId": 90604 // 정밀 제작 가이드
+        },
+        "Guild": {
+            "CreateCostItemId": 103, // 길드 생성 비용 아이템 아이디
+            "CreateCostItemCount": 300 // 길드 생성 비용 아이템 개수
+        },
+        "Friend": {
+            "FriendListMax": 50, // 보유 가능 친구 최대치
+            "FriendRequestSendMax": 30, // 보낸 친구 신청 최대치
+            "FriendRequestRecvMax": 30, // 받은 친구 신청 최대치
+            "RecommendLevelGapMin": 0, // 친구 추천목록 최소 레벨차이
+            "RecommendLevelGapMax": 30, // 친구 추천목록 최대 레벨차이
+            "FriendshipPointMax" : 20, // 수령 가능한 우정 포인트 최대치
+            "FriendshipPointItemId": 106 // 우정 포인트 ITEM ID
+        },
+        "JourneyTutorial": {
+            "ScenarioId": 99,
+            "UnlockPotenProgressId": 10071, // 다음 프로그래스를 클리어하면, 여정 메인의 잠재력 버튼이 언락됩니다.
+            "UnlockPartyProgressId": 10071, // 다음 프로그래스를 클리어하면, 여정 메인의 파티 버튼이 언락됩니다.
+            "UnlockInvenProgressId": 10071 // 다음 프로그래스를 클리어하면, 여정 메인의 가방 버튼이 언락됩니다.
+        },
+        "Tutorial": {
+            "DailyResetEnableProgressId": 10131, // 다음 프로그래스를 클리어이후부터 일일 리셋 처리가 적용됩니다. 튜토리얼 여정 종료 프로그레스 
+        },
+        "CubePalace": {
+            "SkillResetReqItemId": 101,
+            "SkillResetReqItemCount": 2000
+        },
+        
+        "EventCubePalace": {
+            "SkillResetReqItemId": 101,
+            "SkillResetReqItemCount": 0,
+            "RerollReqItemId": 420,
+            "RerollReqItemCount": 1,
+            "ExpItemId":10001
+        },
+
+        
+        "NormalItemCharge": {
+            "WillpowerChargeMax": 240,
+            "WillpowerChargeSpan": 6 // 몇 분마다 행동력 1이 증가하는 가에 대한 값
+        },
+        "SaviorCentralMenuSorting": {
+            "Sorting": [
+                "SAVIOR_CENTRAL_DISPATCH", // 지역파견 작전 2-10 클리어
+                "SAVIOR_CENTRAL_SYNCHRO", // 스타링크 작전 3-18 클리어
+                "SAVIOR_CENTRAL_CRAFT", // 제작 공방 작전 4-25 클리어
+                "SAVIOR_CENTRAL_TACTICS", // 전술분석 작전 5-28 클리어
+                "SAVIOR_CENTRAL_FORTUNE", // 달의정원 아직 개발중 오픈 X
+                "SAVIOR_CENTRAL_DICTIANARY" // 데이터베이스 작전 2-15 클리어               
+                
+
+                // "SAVIOR_CENTRAL_TACTICS", // 변경 이전 순서들
+                // "SAVIOR_CENTRAL_CRAFT", 
+                // "SAVIOR_CENTRAL_SYNCHRO",
+                // "SAVIOR_CENTRAL_DISPATCH",
+                // "SAVIOR_CENTRAL_FORTUNE", 
+                // "SAVIOR_CENTRAL_DICTIANARY",
+            ]
+        },
+        "RankingRaid": {
+            "ScoreResetReqItemCount": 1000
+        },
+        "InitialRedDot": {
+            "InitialProfileIcon": 60000001, // 프로필 아이콘 없음
+            "InitialProfileFrame": 70000001, // 기본 프레임
+            "InitialProfileTitle" : 50000001, // 기본 칭호
+            "InitialUnits": [
+                1001,
+                1502,
+                1507,
+                1508
+            ],
+            "InitialBackgrounds": [
+                80000004, // NOA 중심가
+            ],
+            "InitialWallpapers": [
+                100000001, // 아스트로 생텀 웰페이퍼
+            ],
+            "InitialEmoticons": [
+                801, // 리사 끄덕
+                802, // 리사 응원
+                803, // 리사 눈치
+            ],
+        },
+        "EventPass": {
+            "ExpBuyReqItemCount": 100 // 이벤트 패스 1레벨당 필요한 성광석
+        },
+        "Newbie":{
+            "DurationDays": 14
+        },
+        "Dictionary":{
+            "StoryRewardCount": 50, // 도감에서 컷씬 모두 감상시 보상
+            "EventTabOpenItemId": 10002, // 이벤트 다시보기 개방 아이템 ID
+            "EventTabOpenItemCount": 1
+        },
+        // 스테이지, 전투 스킵 관련
+        "BattleSkip": {
+            "BattleSkipMaxCount": 3, // 한 스테이지에 적용될 최대 전투 스킵 횟수
+            "OperationNormalTicketItemId": 421, // 작전 노말 스킵권 아이템 ID
+            "OperationHardTicketItemId": 422, // 작전 하드 스킵권 아이템 ID
+            "CloisterInfiniteTicketItemId": 423, // 성간회랑 무한 스킵권 아이템 ID
+            "CloisterSunTicketItemId": 424, // 성간회랑 태양 스킵권 아이템 ID
+			"CloisterMoonTicketItemId": 425, // 성간회랑 달 스킵권 아이템 ID
+			"CloisterStarTicketItemId": 426, // 성간회랑 별 스킵권 아이템 ID
+			"CloisterOrderTicketItemId": 427, // 성간회랑 질서 스킵권 아이템 ID
+			"CloisterChaosTicketItemId": 428 // 성간회랑 혼돈 스킵권 아이템 ID
+        }
+    }
+}

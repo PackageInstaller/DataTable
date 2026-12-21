@@ -145,6 +145,26 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7101401,
+          "JourneyEventGroupId" : 710140101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7101401,
+          "JourneyEventGroupId" : 710140102,
+          "ReqEventClear" : 710140101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7101401,
+          "JourneyEventGroupId" : 710140103,
+          "ReqEventClear" : 710140102,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "ArcanaEventGroupId" : 7101601,
           "JourneyEventGroupId" : 710160101,
           "IsEventRepeat" : false
@@ -201,6 +221,25 @@
           "ArcanaEventGroupId" : 7101701,
           "JourneyEventGroupId" : 710170103,
           "ReqEventClear" : 710170102,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7102001,
+          "JourneyEventGroupId" : 710200101
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7102001,
+          "JourneyEventGroupId" : 710200102,
+          "ReqEventClear" : 710200101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7102001,
+          "JourneyEventGroupId" : 710200103,
+          "ReqEventClear" : 710200102,
           "IsEventRepeat" : false
         },
         {
@@ -401,6 +440,46 @@
           "ArcanaEventGroupId" : 7103302,
           "JourneyEventGroupId" : 710330203,
           "ReqEventClear" : 710330202,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7103901,
+          "JourneyEventGroupId" : 710390101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7103901,
+          "JourneyEventGroupId" : 710390102,
+          "ReqEventClear" : 710390101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7103901,
+          "JourneyEventGroupId" : 710390103,
+          "ReqEventClear" : 710390102,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7104001,
+          "JourneyEventGroupId" : 710400101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7104001,
+          "JourneyEventGroupId" : 710400102,
+          "ReqEventClear" : 710400101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7104001,
+          "JourneyEventGroupId" : 710400103,
+          "ReqEventClear" : 710400102,
           "IsEventRepeat" : false
         },
         {
@@ -701,6 +780,106 @@
           "ArcanaEventGroupId" : 7105801,
           "JourneyEventGroupId" : 710580103,
           "ReqEventClear" : 710580102,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7105901,
+          "JourneyEventGroupId" : 710590101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7105901,
+          "JourneyEventGroupId" : 710590102,
+          "ReqEventClear" : 710590101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7105901,
+          "JourneyEventGroupId" : 710590103,
+          "ReqEventClear" : 710590102,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7106001,
+          "JourneyEventGroupId" : 710600101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7106001,
+          "JourneyEventGroupId" : 710600102,
+          "ReqEventClear" : 710600101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7106001,
+          "JourneyEventGroupId" : 710600103,
+          "ReqEventClear" : 710600102,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7106101,
+          "JourneyEventGroupId" : 710610101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7106101,
+          "JourneyEventGroupId" : 710610102,
+          "ReqEventClear" : 710610101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7106101,
+          "JourneyEventGroupId" : 710610103,
+          "ReqEventClear" : 710610102,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7106401,
+          "JourneyEventGroupId" : 710640101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7106401,
+          "JourneyEventGroupId" : 710640102,
+          "ReqEventClear" : 710640101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7106401,
+          "JourneyEventGroupId" : 710640103,
+          "ReqEventClear" : 710640102,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7106501,
+          "JourneyEventGroupId" : 710650101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7106501,
+          "JourneyEventGroupId" : 710650102,
+          "ReqEventClear" : 710650101,
+          "IsEventRepeat" : false
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ArcanaEventGroupId" : 7106501,
+          "JourneyEventGroupId" : 710650103,
+          "ReqEventClear" : 710650102,
           "IsEventRepeat" : false
         },
         {

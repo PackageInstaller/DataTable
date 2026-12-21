@@ -1,0 +1,144 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_DETECTIVE_PROFESSOR_01",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_NOA_DOWNTOWN.png",
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_PROFESSOR",
+      "UnitMotion": "USN_UI_REST",
+      "EmotionEffect": "THINK"
+    },
+    {
+      "Uid": 6,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "교수가 학생들의 인기를 끌 방법을 고민 중이다.",
+      "UnitTalk_ENG": "The Professor is trying to figure out how to win over her students.",
+      "UnitTalk_JPN": "教授は、学生たちの人気を集める方法を考えている。",
+      "UnitTalk_CHN": "教授正在烦恼如何吸引学生们的人气。",
+      "UnitTalk_TWN": "教授正在煩惱如何吸引學生們的人氣。",
+      "UnitTalk_FRA": "Le professeur réfléchit à une méthode pour rendre les élèves populaires.",
+      "UnitTalk_DEU": "Der Lehrer überlegt, wie er die Schüler begeistern kann.",
+      "UnitTalk_ESP": "El profesor medita sobre cómo inspirar a los alumnos.",
+      "UnitTalk_PRT": "O professor está pensando em como atrair a popularidade dos alunos.",
+      "UnitTalk_THA": "ครูกำลังคิดหาวิธีสร้างความนิยมในหมู่นักเรียน",
+      "UnitTalk_IND": "Guru sedang memikirkan cara membangkitkan minat siswa.",
+      "UnitTalk_VIE": "Giáo viên đang suy nghĩ cách thu hút học sinh.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "JumpAnchorData": [
+        {
+          "Uid": 1,
+          "JumpAnchorStringId_KOR": "강의 주제의 문제가 아닐까?",
+          "JumpAnchorStringId_ENG": "Could the lecture topic be the problem?",
+          "JumpAnchorStringId_JPN": "講義のテーマに問題があるんじゃないかな？",
+          "JumpAnchorStringId_CHN": "会不会是授课主题的问题？",
+          "JumpAnchorStringId_TWN": "會不會是授課主題的問題？",
+          "JumpAnchorStringId_FRA": "Ce n'est pas le sujet du cours ?",
+          "JumpAnchorStringId_DEU": "Ist das nicht das Thema der Vorlesung?",
+          "JumpAnchorStringId_ESP": "¿Es un problema con el tema?",
+          "JumpAnchorStringId_PRT": "Não é o tema da aula?",
+          "JumpAnchorStringId_THA": "ไม่ใช่ประเด็นหลักของการสอนหรือ?",
+          "JumpAnchorStringId_IND": "Masalah utama kuliahnya bukan?",
+          "JumpAnchorStringId_VIE": "Có vấn đề gì với bài giảng của thầy sao?",
+          "JumpAnchorId": "REWARD_ANCHOR_1"
+        },
+        {
+          "Uid": 2,
+          "JumpAnchorStringId_KOR": "강의 방식의 문제가 아닐까?",
+          "JumpAnchorStringId_ENG": "Could the teaching style be the problem?",
+          "JumpAnchorStringId_JPN": "講義のやり方に問題があるんじゃないかな？",
+          "JumpAnchorStringId_CHN": "会不会是授课方式的问题？",
+          "JumpAnchorStringId_TWN": "會不會是授課方式的問題？",
+          "JumpAnchorStringId_FRA": "Est-ce que le problème vient de la méthode de cours ?",
+          "JumpAnchorStringId_DEU": "Ist das nicht die Methode der Vorlesung?",
+          "JumpAnchorStringId_ESP": "¿Es un problema del método?",
+          "JumpAnchorStringId_PRT": "Não será o método da aula?",
+          "JumpAnchorStringId_THA": "ไม่ใช่เรื่องวิธีการสอนหรือ?",
+          "JumpAnchorStringId_IND": "Masalah metode kuliahnya bukan?",
+          "JumpAnchorStringId_VIE": "Có vấn đề gì với phương pháp của thầy sao?",
+          "JumpAnchorId": "REWARD_ANCHOR_2"
+        }
+      ]
+    },
+    {
+      "Uid": 9,
+      "JumpAnchorInfo": "JUMPANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_PROFESSOR",
+      "UnitMotion": "SERIOUS",
+      "EmotionEffect": "EMARK"
+    },
+    {
+      "Uid": 7,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "교수는 불길한 계획을 꾸미고 있는 것 같다.",
+      "UnitTalk_ENG": "The Professor appears to be hatching a sinister plan.",
+      "UnitTalk_JPN": "教授は、不穏なことを企てているようだ。",
+      "UnitTalk_CHN": "教授似乎正在策划某种不祥的计划。",
+      "UnitTalk_TWN": "教授似乎正在策劃某種不祥的計畫。",
+      "UnitTalk_FRA": "Le professeur semble tramer un sinistre projet.",
+      "UnitTalk_DEU": "Der Professor scheint einen finsteren Plan zu schmieden.",
+      "UnitTalk_ESP": "Parece que el profesor tiene un plan poco claro.",
+      "UnitTalk_PRT": "O professor parece estar traçando um plano maligno.",
+      "UnitTalk_THA": "ดูเหมือนครูกำลังวางแผนเรื่องนอกรีตอยู่",
+      "UnitTalk_IND": "Guru tampak sedang menyusun rencana.",
+      "UnitTalk_VIE": "Trông thầy như đang lên một kế hoạch bất chính.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 10,
+      "JumpAnchorInfo": "JUMPANCHOR_2",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_PROFESSOR",
+      "UnitMotion": "SPECIAL",
+      "EmotionEffect": "UPSET2"
+    },
+    {
+      "Uid": 8,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "교수는 강의보다 연구에 매진하기로 했다.",
+      "UnitTalk_ENG": "The Professor decided to focus on her research over her lectures.",
+      "UnitTalk_JPN": "教授は講義より研究に打ち込むことにした。",
+      "UnitTalk_CHN": "教授决定比起授课，更专注于研究。",
+      "UnitTalk_TWN": "教授決定比起授課，更專注於研究。",
+      "UnitTalk_FRA": "Le professeur a décidé de se consacrer à la recherche plutôt qu'aux cours.",
+      "UnitTalk_DEU": "Der Lehrer hat sich mehr auf die Forschung als auf die Lehre konzentriert.",
+      "UnitTalk_ESP": "El profesor decidió dedicarse a la investigación en lugar de a la docencia.",
+      "UnitTalk_PRT": "O professor decidiu focar em pesquisa.",
+      "UnitTalk_THA": "ครูเลือกที่จะอุทิศตนให้กับการศึกษามากกว่าการสอน",
+      "UnitTalk_IND": "Guru lebih memilih untuk berfokus pada cerita daripada kuliah.",
+      "UnitTalk_VIE": "Giáo sư quyết định tập trung nghiên cứu hơn giảng dạy.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 5,
+      "JumpAnchorInfo": "JUMPANCHOR_FINISH",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARALL"
+    },
+    {
+      "Uid": 11,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "AutoHighlight": "LIGHT"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_02",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_CANDLE_GROUND_NIGHT.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "ANGRY",
+      "UnitTalk_FRA": "Entraînement nocturne avec Gille.",
+      "UnitTalk_DEU": "Mit Gille begann das Nachtraining.",
+      "UnitTalk_ESP": "Empezamos el entrenamiento nocturno con Gille.",
+      "UnitTalk_PRT": "Comecei o treino noturno com Gille.",
+      "UnitTalk_THA": "เริ่มฝึกกลางคืนกับกิลเล่",
+      "UnitTalk_IND": "Mulai latihan malam bersama Gille.",
+      "UnitTalk_VIE": "Bắt đầu huấn luyện đêm cùng Gile."
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "길레와 함께 야간 훈련을 시작했다.",
+      "UnitTalk_ENG": "Gille and I conducted some nighttime training activities.",
+      "UnitTalk_JPN": "ギーレと一緒に夜間トレーニングを始めた。",
+      "UnitTalk_CHN": "与吉莱一起展开了夜间训练。",
+      "UnitTalk_TWN": "與吉萊一起展開了夜間訓練。",
+      "UnitTalk_FRA": "J'ai commencé l'entraînement nocturne avec Gille.",
+      "UnitTalk_DEU": "Nachttraining mit Gille begonnen.",
+      "UnitTalk_ESP": "Inicié el entrenamiento nocturno con Gille.",
+      "UnitTalk_PRT": "Comecei o treino noturno com Gille.",
+      "UnitTalk_THA": "เริ่มฝึกภาคค่ำกับกิลเล",
+      "UnitTalk_IND": "Memulai latihan malam bersama Gille.",
+      "UnitTalk_VIE": "Bắt đầu huấn luyện đêm cùng Gille.",
+      "TalkTime": 0.03
+    }
+  ]
+}

@@ -4,7 +4,7 @@
     "_Version": 0,
     "Data": [
         {
-          "ContentsTag" : "MAIN_OPEN",
+          "ContentsTag" : "SS_EVENT_CASINO2",
           "BingoId" : 1001,
           "EventItemId" : 414,
           "EventItemCount" : 10,
@@ -175,6 +175,146 @@
               "SingleRewardGroupId" : 2160102,
               "LineRewardGroupId" : 2160112,
               "ClearRewardGroupId" : 2160124
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BingoId" : 21901,
+          "EventItemId" : 2190204,
+          "EventItemCount" : 10,
+          "MissionTabGroupId" : 101006,
+          "MissionThumbnail" : "NEWS_B_BINGO_BOARD_DETECTIVE_MISSION.png",
+          "Repeatable" : true,
+          "BingoReward" : 
+          [
+            {
+              "SingleRewardGroupId" : 2190101,
+              "LineRewardGroupId" : 2190111,
+              "ClearRewardGroupId" : 2190121
+            },
+
+            {
+              "SingleRewardGroupId" : 2190101,
+              "LineRewardGroupId" : 2190111,
+              "ClearRewardGroupId" : 2190122
+            },
+
+            {
+              "SingleRewardGroupId" : 2190101,
+              "LineRewardGroupId" : 2190111,
+              "ClearRewardGroupId" : 2190123
+            },
+
+            {
+              "SingleRewardGroupId" : 2190102,
+              "LineRewardGroupId" : 2190112,
+              "ClearRewardGroupId" : 2190124
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BingoId" : 22201,
+          "EventItemId" : 2220204,
+          "EventItemCount" : 10,
+          "MissionTabGroupId" : 101007,
+          "MissionThumbnail" : "NEWS_B_BINGO_BOARD_WESTERN_MISSION.png",
+          "Repeatable" : true,
+          "BingoReward" : 
+          [
+            {
+              "SingleRewardGroupId" : 2220101,
+              "LineRewardGroupId" : 2220111,
+              "ClearRewardGroupId" : 2220121
+            },
+
+            {
+              "SingleRewardGroupId" : 2220101,
+              "LineRewardGroupId" : 2220111,
+              "ClearRewardGroupId" : 2220122
+            },
+
+            {
+              "SingleRewardGroupId" : 2220101,
+              "LineRewardGroupId" : 2220111,
+              "ClearRewardGroupId" : 2220123
+            },
+
+            {
+              "SingleRewardGroupId" : 2220102,
+              "LineRewardGroupId" : 2220112,
+              "ClearRewardGroupId" : 2220124
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BingoId" : 22401,
+          "EventItemId" : 2240204,
+          "EventItemCount" : 10,
+          "MissionTabGroupId" : 101008,
+          "MissionThumbnail" : "NEWS_B_BINGO_BOARD_EPISODE_8_MISSION.png",
+          "Repeatable" : true,
+          "BingoReward" : 
+          [
+            {
+              "SingleRewardGroupId" : 2240101,
+              "LineRewardGroupId" : 2240111,
+              "ClearRewardGroupId" : 2240121
+            },
+
+            {
+              "SingleRewardGroupId" : 2240101,
+              "LineRewardGroupId" : 2240111,
+              "ClearRewardGroupId" : 2240122
+            },
+
+            {
+              "SingleRewardGroupId" : 2240101,
+              "LineRewardGroupId" : 2240111,
+              "ClearRewardGroupId" : 2240123
+            },
+
+            {
+              "SingleRewardGroupId" : 2240102,
+              "LineRewardGroupId" : 2240112,
+              "ClearRewardGroupId" : 2240124
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "BingoId" : 22501,
+          "EventItemId" : 2250204,
+          "EventItemCount" : 10,
+          "MissionTabGroupId" : 101009,
+          "MissionThumbnail" : "NEWS_B_BINGO_BOARD_ROYAL_MISSION.png",
+          "Repeatable" : true,
+          "BingoReward" : 
+          [
+            {
+              "SingleRewardGroupId" : 2250101,
+              "LineRewardGroupId" : 2250111,
+              "ClearRewardGroupId" : 2250121
+            },
+
+            {
+              "SingleRewardGroupId" : 2250101,
+              "LineRewardGroupId" : 2250111,
+              "ClearRewardGroupId" : 2250122
+            },
+
+            {
+              "SingleRewardGroupId" : 2250101,
+              "LineRewardGroupId" : 2250111,
+              "ClearRewardGroupId" : 2250123
+            },
+
+            {
+              "SingleRewardGroupId" : 2250102,
+              "LineRewardGroupId" : 2250112,
+              "ClearRewardGroupId" : 2250124
             }
           ]
         }

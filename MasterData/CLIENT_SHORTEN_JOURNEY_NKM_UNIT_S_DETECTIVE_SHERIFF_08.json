@@ -1,0 +1,35 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_08",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_COMMON_WAREHOUSE.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SPECIAL",
+      "EmotionEffect": "FUN"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "그웬은 처음으로 자신만의 답을 찾아냈다.",
+      "UnitTalk_ENG": "Gwen finally succeeded in finding her own answer for the first time.",
+      "UnitTalk_JPN": "グウェンは初めて、自分だけの答えを見つけ出した。",
+      "UnitTalk_CHN": "克温第一次找到了属于自己的答案。",
+      "UnitTalk_TWN": "克溫第一次找到了屬於自己的答案。",
+      "UnitTalk_FRA": "Gwen a trouvé sa propre réponse.",
+      "UnitTalk_DEU": "Gwen fand ihren eigenen Weg.",
+      "UnitTalk_ESP": "Gwen encontró su propia respuesta.",
+      "UnitTalk_PRT": "Gwen encontrou sua própria resposta.",
+      "UnitTalk_THA": "กเวนค้นพบคำตอบของตัวเองเป็นครั้งแรก",
+      "UnitTalk_IND": "Gwen akhirnya menemukan jawabannya sendiri.",
+      "UnitTalk_VIE": "Gwen đã tìm ra câu trả lời của riêng mình lần đầu tiên.",
+      "TalkTime": 0.03
+    }
+  ]
+}

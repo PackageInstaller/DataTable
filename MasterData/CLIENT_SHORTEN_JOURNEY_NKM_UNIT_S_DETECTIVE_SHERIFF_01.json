@@ -1,0 +1,35 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_01",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_COMMON_WAREHOUSE.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SAD",
+      "EmotionEffect": "SWEAT2"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "간담이 서늘해지는 그웬과의 첫 만남이었다...",
+      "UnitTalk_ENG": "I had my chilling first encounter with Gwen.",
+      "UnitTalk_JPN": "肝が冷えるような、グウェンとの出会いだった…",
+      "UnitTalk_CHN": "那是令人心惊胆战的、与克温的初次见面…",
+      "UnitTalk_TWN": "那是令人心驚膽戰的、與克溫的初次見面…",
+      "UnitTalk_FRA": "Ma première rencontre avec Gwen fut glaçante...",
+      "UnitTalk_DEU": "Ein eisiger erster Treff mit Gwen...",
+      "UnitTalk_ESP": "Fue el primer encuentro con Gwen, donde el ambiente se volvió frío.",
+      "UnitTalk_PRT": "O primeiro encontro com Gwen foi arrepiante...",
+      "UnitTalk_THA": "การพบกันครั้งแรกกับเกวนที่ทำให้ใจเย็นยะเยือก...",
+      "UnitTalk_IND": "Pertemuan pertama dengan Gwen yang membuat jantung berdebar...",
+      "UnitTalk_VIE": "Cuộc gặp Gwen lần đầu lạnh sống lưng...",
+      "TalkTime": 0.03
+    }
+  ]
+}

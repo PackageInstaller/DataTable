@@ -11,7 +11,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_CANDLE",
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE",
       "EmotionEffect": "FUN"
     },
@@ -27,11 +27,10 @@
       "UnitTalk_FRA": "<color=#F7BE45>[CHARACTER_NAME]</color> rit, trouvant cela trop facile.",
       "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color> lachte und meinte, das sei nicht mal ein Aufwärmtraining gewesen.",
       "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> se rio, diciendo que esto ni siquiera sirve como calentamiento.",
-      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> riu, dizendo que isso nem era aquecimento.",
+      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> riu, dizendo que isso nem era um aquecimento.",
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color>หัวเราะพลางบอกว่าแค่นี้ยังไม่ถึงขั้นวอร์มอัพเลย",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> tertawa dan mengklaim bahwa misi ini terlalu mudah, bahkan tidak bisa disebut pemanasan.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> cười nói nhiệm vụ này dễ đến mức chưa đủ để khởi động.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> हँसते हुए बोला कि यह तो वार्म-अप भी नहीं था।",
       "TalkTime": 0.03
     }
   ]

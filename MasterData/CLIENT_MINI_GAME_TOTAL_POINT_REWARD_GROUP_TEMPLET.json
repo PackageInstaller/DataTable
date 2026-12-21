@@ -1,0 +1,547 @@
+﻿{
+    "$schema" :"../../../../../DataSchema/Exported.jsonc",
+    "$comment": "name: MINI_GAME/MINI_GAME_TOTAL_POINT_REWARD_GROUP_TEMPLET",
+    "_Version": 0,
+    "Data": [
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 1,
+          "TotalPoint" : 10000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000001,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 2,
+          "TotalPoint" : 20000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000007,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 192,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 3,
+          "TotalPoint" : 30000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000013,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 193,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 4,
+          "TotalPoint" : 40000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000001,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 5,
+          "TotalPoint" : 50000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000007,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 192,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 6,
+          "TotalPoint" : 60000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000013,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 193,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 7,
+          "TotalPoint" : 70000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000001,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 8,
+          "TotalPoint" : 80000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000007,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 192,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 9,
+          "TotalPoint" : 90000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000013,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 193,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 10,
+          "TotalPoint" : 100000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 194,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 33000011,
+              "RewardItemCount" : 100
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 11,
+          "TotalPoint" : 110000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 32100613,
+              "RewardItemCount" : 2
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 12,
+          "TotalPoint" : 120000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 32100613,
+              "RewardItemCount" : 2
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 13,
+          "TotalPoint" : 130000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 32100613,
+              "RewardItemCount" : 2
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 14,
+          "TotalPoint" : 140000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 32100613,
+              "RewardItemCount" : 2
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.5.0",
+          "GroupId" : 101,
+          "RewardId" : 15,
+          "TotalPoint" : 150000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 32100613,
+              "RewardItemCount" : 2
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 1,
+          "TotalPoint" : 5000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000001,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 2,
+          "TotalPoint" : 10000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000007,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 192,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 3,
+          "TotalPoint" : 15000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000013,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 193,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 4,
+          "TotalPoint" : 20000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000001,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 5,
+          "TotalPoint" : 25000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000007,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 192,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 6,
+          "TotalPoint" : 30000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000013,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 193,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 7,
+          "TotalPoint" : 35000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000001,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 8,
+          "TotalPoint" : 40000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000007,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 192,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 9,
+          "TotalPoint" : 45000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 30000013,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 193,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 10,
+          "TotalPoint" : 50000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 194,
+              "RewardItemCount" : 5
+            },
+
+            {
+              "RewardItemId" : 33000011,
+              "RewardItemCount" : 100
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 11,
+          "TotalPoint" : 60000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 32100613,
+              "RewardItemCount" : 2
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 12,
+          "TotalPoint" : 70000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 32100613,
+              "RewardItemCount" : 2
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 13,
+          "TotalPoint" : 80000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 32100613,
+              "RewardItemCount" : 2
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 14,
+          "TotalPoint" : 90000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 32100613,
+              "RewardItemCount" : 2
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "TAG_TRANS_STRING_2.8.0",
+          "GroupId" : 102,
+          "RewardId" : 15,
+          "TotalPoint" : 100000,
+          "TotalPointReward" : 
+          [
+            {
+              "RewardItemId" : 32100613,
+              "RewardItemCount" : 2
+            },
+
+            {
+              "RewardItemId" : 191,
+              "RewardItemCount" : 2
+            }
+          ]
+        }
+    ]
+}

@@ -1,0 +1,169 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_DETECTIVE_PROFESSOR_02",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 11,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_OFFICE_01.png",
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_SHERIFF",
+      "UnitMotion": "SERIOUS",
+      "UnitPos": "POS7",
+      "EmotionEffect": "EMARK"
+    },
+    {
+      "Uid": 12,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_PROFESSOR",
+      "UnitMotion": "NORMAL",
+      "UnitPos": "POS8"
+    },
+    {
+      "Uid": 10,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "그웬과 교수가 도넛 교환권을 누가 가질지 다투고 있다.",
+      "UnitTalk_ENG": "Gwen and the Professor are arguing over who gets the donut voucher.",
+      "UnitTalk_JPN": "グウェンと教授は、ドーナツと引き換えられる新聞をどちらが手にするか争っている。",
+      "UnitTalk_CHN": "克温和教授正为了甜甜圈兑换券该归谁而争执不下。",
+      "UnitTalk_TWN": "克溫和教授正為了甜甜圈兌換券該歸誰而爭執不下。",
+      "UnitTalk_FRA": "Gwen et le professeur se disputent le coupon.",
+      "UnitTalk_DEU": "Der Engel und der Professor streiten darüber, wer den Donut-Wechselgutschein bekommt.",
+      "UnitTalk_ESP": "El Sumo Sacerdote y el Maestro están discutiendo quién tendrá el derecho al donut intercambiable.",
+      "UnitTalk_PRT": "Gwen e o Professor disputam quem fica com o vale de troca de donuts.",
+      "UnitTalk_THA": "ท่านผู้บัญชาการและท่านนักบวชกำลังต่อสู้กันเพื่อแย่งชิงสิทธิ์ในการแลกเปลี่ยนโดนัท",
+      "UnitTalk_IND": "Grave dan Guru sedang bertengkar siapa yang akan mendapatkan hak pertukaran donat.",
+      "UnitTalk_VIE": "Gwen và Giáo sư đang tranh giành phiếu đổi bánh donut.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 3,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "JumpAnchorData": [
+        {
+          "Uid": 1,
+          "JumpAnchorStringId_KOR": "그웬에게 준다.",
+          "JumpAnchorStringId_ENG": "Give it to Gwen.",
+          "JumpAnchorStringId_JPN": "グウェンに渡す。",
+          "JumpAnchorStringId_CHN": "给克温。",
+          "JumpAnchorStringId_TWN": "給克溫。",
+          "JumpAnchorStringId_FRA": "C'est pour Gwen.",
+          "JumpAnchorStringId_DEU": "Ich gebe sie dem Engel.",
+          "JumpAnchorStringId_ESP": "Se lo doy a Gwen.",
+          "JumpAnchorStringId_PRT": "Dou para a Gwen.",
+          "JumpAnchorStringId_THA": "มอบให้เกวน",
+          "JumpAnchorStringId_IND": "Diberikan kepada Gwen.",
+          "JumpAnchorStringId_VIE": "Đưa cho Gwen.",
+          "JumpAnchorId": "REWARD_ANCHOR_1"
+        },
+        {
+          "Uid": 2,
+          "JumpAnchorStringId_KOR": "교수에게 준다.",
+          "JumpAnchorStringId_ENG": "Give it to the Professor.",
+          "JumpAnchorStringId_JPN": "教授に渡す。",
+          "JumpAnchorStringId_CHN": "给教授。",
+          "JumpAnchorStringId_TWN": "給教授。",
+          "JumpAnchorStringId_FRA": "Donne au professeur.",
+          "JumpAnchorStringId_DEU": "Dem Professor geben.",
+          "JumpAnchorStringId_ESP": "Le doy al profesor.",
+          "JumpAnchorStringId_PRT": "Dou ao professor.",
+          "JumpAnchorStringId_THA": "มอบให้ศาสตราจารย์",
+          "JumpAnchorStringId_IND": "Diberikan ke Profesor",
+          "JumpAnchorStringId_VIE": "Trao cho Giáo sư.",
+          "JumpAnchorId": "REWARD_ANCHOR_2"
+        }
+      ]
+    },
+    {
+      "Uid": 14,
+      "JumpAnchorInfo": "JUMPANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_SHERIFF",
+      "UnitMotion": "ANGRY",
+      "EmotionEffect": "UPSET2"
+    },
+    {
+      "Uid": 13,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_PROFESSOR",
+      "UnitMotion": "SMILE",
+      "EmotionEffect": "LAUGH"
+    },
+    {
+      "Uid": 7,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "그 교환권은 이미 날짜가 지나 있었다.",
+      "UnitTalk_ENG": "The voucher had already expired.",
+      "UnitTalk_JPN": "その新聞は、すでにイベントの期限が切れていた。",
+      "UnitTalk_CHN": "那张兑换券早就过期了。",
+      "UnitTalk_TWN": "那張兌換券早就過期了。",
+      "UnitTalk_FRA": "Cette échange de droits est déjà expirée.",
+      "UnitTalk_DEU": "Der Gutschein war bereits abgelaufen.",
+      "UnitTalk_ESP": "Ese cupón ya estaba caducado.",
+      "UnitTalk_PRT": "Esse poder já expirou.",
+      "UnitTalk_THA": "บัตรแลกนั้นหมดอายุแล้ว",
+      "UnitTalk_IND": "Otoritas perpindahan itu sudah usang.",
+      "UnitTalk_VIE": "Thần Quyền đó đã hết hạn rồi.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 16,
+      "JumpAnchorInfo": "JUMPANCHOR_2",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_SHERIFF",
+      "UnitMotion": "SMILE",
+      "EmotionEffect": "FUN"
+    },
+    {
+      "Uid": 15,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_PROFESSOR",
+      "UnitMotion": "SMILE",
+      "EmotionEffect": "LAUGH"
+    },
+    {
+      "Uid": 8,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "교수의 기지로 도넛을 잔뜩 먹게 되었다.",
+      "UnitTalk_ENG": "Thanks to the Professor's quick thinking, we ended up eating a whole lot of donuts.",
+      "UnitTalk_JPN": "教授の機転で、ドーナツをたくさん食べることになった。",
+      "UnitTalk_CHN": "多亏教授的机智，得以大口享用甜甜圈。",
+      "UnitTalk_TWN": "多虧教授的機智，得以大口享用甜甜圈。",
+      "UnitTalk_FRA": "J'ai mangé beaucoup de donuts grâce à la base du professeur.",
+      "UnitTalk_DEU": "Ich habe viele Donuts gegessen, weil ich die Fähigkeiten des Professors nutzte.",
+      "UnitTalk_ESP": "Gracias a la astucia del profesor, comí muchos donuts.",
+      "UnitTalk_PRT": "Graças à astúcia do Professor, acabei por comer imensos dónuts.",
+      "UnitTalk_THA": "ด้วยความสามารถของท่านนักบวช ท่านจึงสามารถกินโดนัทได้มาก",
+      "UnitTalk_IND": "Dengan kekuatan profesor, aku bisa makan banyak donat.",
+      "UnitTalk_VIE": "Nhờ sự khéo léo của giáo sư mà tôi đã ăn hết bánh donut.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 6,
+      "JumpAnchorInfo": "JUMPANCHOR_FINISH",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARALL"
+    },
+    {
+      "Uid": 17,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "AutoHighlight": "LIGHT"
+    }
+  ]
+}

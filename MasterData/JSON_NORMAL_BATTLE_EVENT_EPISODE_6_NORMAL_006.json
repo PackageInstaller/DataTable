@@ -1,0 +1,61 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_RAID_BOSS_WIDE",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_01",
+            "ChangeAdjustType": "NUAT_ORDER",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000
+            }
+          },
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_01",
+            "ChangeAdjustType": "NUAT_SUN",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_OLBERS_JOUST_BLACK_BOSS_EVENT_01", // 올베로스
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -4000,
+              "NST_NV_RATE_HP": -2000
+            }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_01",
+            "ChangeAdjustType": "NUAT_STAR",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000
+            }
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_SHADOW_FORCE_BLACK_EVENT_01",
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -6000,
+              "NST_NV_RATE_HP": -2000
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

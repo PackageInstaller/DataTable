@@ -1,0 +1,63 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_DARK_UNKNOWN_03",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 17,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": -1.0,
+      "BgFileName": "ILLUST_BG_NOA_DOWNTOWN.png",
+      "UnitStrId": "NKM_UNIT_NPC_DARK_UNKNOWN",
+      "UnitMotion": "SAD",
+      "UnitPos": "POS8"
+    },
+    {
+      "Uid": 20,
+      "WaitClick": false,
+      "WaitTime": -1.0,
+      "UnitStrId": "NKM_UNIT_NPC_VOYAGER_ORACLE",
+      "UnitPos": "POS7"
+    },
+    {
+      "Uid": 19,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_VOYAGER_SMILE",
+      "UnitPos": "POS2"
+    },
+    {
+      "Uid": 18,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "편애의 마녀는 자신을 기억하지 못하는 스마일과 루나를 만나, 혼자만 간직한 추억은 <color=#F7BE45>미망</color>에 불과하다는 사실을 깨닫는다.",
+      "UnitTalk_ENG": "The Witch of Favoritism meets Smile and Luna, who don't remember her, and realizes that the memories she tried to preserve by herself are just <color=#F7BE45>delusions</color>.",
+      "UnitTalk_JPN": "偏愛の魔女は、自分を覚えていないスマイルとルナに会い\n一人きりで抱える思い出は<color=#F7BE45>「迷妄」</color>にすぎないと悟る。",
+      "UnitTalk_CHN": "偏爱魔女遇见了已经不记得自己的微笑与露娜，并明白到，只有自己一个人珍藏的回忆，终究只是<color=#F7BE45>执念</color>罢了。",
+      "UnitTalk_TWN": "偏愛魔女遇見了已經不記得自己的微笑與露娜，並明白到，只有自己一個人珍藏的回憶，終究只是<color=#F7BE45>執念</color>罷了。",
+      "UnitTalk_FRA": "La Sorcière du Favoritisme rencontre Smile et Luna, qui ne se souviennent pas d'elle, et réalise que les souvenirs gardés seule ne sont qu'une <color=#F7BE45>illusion</color>.",
+      "UnitTalk_DEU": "Die Hexe der Bevorzugung trifft Smile und Luna, die sich nicht an sie erinnern, und erkennt, dass allein gehegte Erinnerungen nur eine <color=#F7BE45>Illusion</color> sind.",
+      "UnitTalk_ESP": "La Bruja del Favoritismo encuentra a Smile y Luna, que no la recuerdan, y comprende que los recuerdos guardados en soledad son solo una <color=#F7BE45>ilusión</color>.",
+      "UnitTalk_PRT": "Ao encontrar Smile e Luna, que não se lembram dela, a Bruxa do Favoritismo percebe que memórias guardadas a sós não passam de uma <color=#F7BE45>ilusão</color>.",
+      "UnitTalk_THA": "แม่มดแห่งความลำเอียงได้พบกับสไมล์และลูนาที่จำเธอไม่ได้ จึงตระหนักว่าความทรงจำที่เก็บไว้เพียงลำพังเป็นเพียง<color=#F7BE45>ความเพ้อฝัน</color>เท่านั้น",
+      "UnitTalk_IND": "Penyihir Favoritisme bertemu Smile dan Luna yang tidak mengingatnya, lalu menyadari bahwa kenangan yang ia simpan sendirian hanyalah <color=#F7BE45>delusi</color>.",
+      "UnitTalk_VIE": "Phù Thủy Thiên Vị gặp Smile và Luna, những người không nhớ gì về cô, và nhận ra những ký ức một mình cất giữ chỉ là <color=#F7BE45>ảo vọng</color>.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 22,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARALL"
+    },
+    {
+      "Uid": 21,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "AutoHighlight": "LIGHT"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_04",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_HOTEL_2.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SURPRISE",
+      "UnitTalk_FRA": "Face aux vestiges du passé, elle se souvint.",
+      "UnitTalk_DEU": "Sie sah die Schatten der Vergangenheit.",
+      "UnitTalk_ESP": "Ella recordó el pasado al ver el eco.",
+      "UnitTalk_PRT": "Ela encarou os ecos do passado e lembrou-se.",
+      "UnitTalk_THA": "เธอเผชิญหน้าเงาอดีต นึกถึงวันวาน",
+      "UnitTalk_IND": "Dia teringat masa lalu saat menghadapi sisa-sisa masa lalu.",
+      "UnitTalk_VIE": "Cô ấy đối mặt tàn ảnh quá khứ, nhớ lại ngày xưa."
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "과거의 잔상을 마주한 그녀는 지난날을 떠올렸다.",
+      "UnitTalk_ENG": "Faced with remnants of her past self, she recalls the past.",
+      "UnitTalk_JPN": "過去の残像と向き合った彼女は、過ぎ去った日々を思い出した。",
+      "UnitTalk_CHN": "与过去的残影重逢后，她回想起了往日的时光。",
+      "UnitTalk_TWN": "與過去的殘影重逢後，她回想起了往日的時光。",
+      "UnitTalk_FRA": "Elle se souvint du passé.",
+      "UnitTalk_DEU": "Angesichts der Nachbilder der Vergangenheit dachte sie an frühere Tage.",
+      "UnitTalk_ESP": "Ella recordó el pasado con una sombra de tristeza.",
+      "UnitTalk_PRT": "Ela encarou o passado e relembrou.",
+      "UnitTalk_THA": "เธอเผชิญหน้าเงาอดีต นึกถึงวันวาน",
+      "UnitTalk_IND": "Dia teringat masa lalu saat berhadapan dengan sisa-sisa masa lalu.",
+      "UnitTalk_VIE": "Đối mặt ảo ảnh quá khứ, nàng nhớ lại ngày xưa.",
+      "TalkTime": 0.03
+    }
+  ]
+}

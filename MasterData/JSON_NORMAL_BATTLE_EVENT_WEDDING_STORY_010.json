@@ -1,0 +1,81 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_2_BOSS_A",
+        "BattleEvents": [
+          {
+            "OnWaveStart": {},
+            "PlayCutscene": {
+              "CutsceneId": 210103
+            }
+          }
+        ],
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_VOYAGER_INDEPENDENT_VAGABOND_BOSS_EVENT_STORY_00", // 페이
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -3000,
+              "NST_NV_RATE_HP": -3000
+            }
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_2_BOSS_A",
+        "BattleEvents": [
+          {
+            "OnWaveStart": {},
+            "PlayCutscene": {
+              "CutsceneId": 210104
+            }
+          }
+        ],
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_VOYAGER_CONSTRUCT_BOMB_BOSS_EVENT_STORY_00", // 페트라
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -3000,
+              "NST_NV_RATE_HP": -2300
+            }
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_2_BOSS_A",
+        "BattleEvents": [
+          {
+            "OnWaveStart": {},
+            "PlayCutscene": {
+              "CutsceneId": 210105
+            }
+          }
+        ],
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_VOYAGER_MUTANT_MASK_BOSS_EVENT_STORY_00", // 키라
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -3000,
+              "NST_NV_RATE_HP": -2300
+            }
+          }
+        ]
+      }
+
+    ]
+  }
+}

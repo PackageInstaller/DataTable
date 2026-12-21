@@ -11,7 +11,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_CANDLE",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS"
     },
     {
@@ -32,7 +32,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ที่ทำภารกิจสำเร็จแล้ว ได้เสนอการฝึกครั้งต่อไปทันที",
       "UnitTalk_IND": "Setelah menyelesaikan misi, <color=#F7BE45>[CHARACTER_NAME]</color> segera mengusulkan sesi latihan berikutnya.",
       "UnitTalk_VIE": "Sau khi hoàn thành nhiệm vụ, <color=#F7BE45>[CHARACTER_NAME]</color> đã đề xuất ngay buổi huấn luyện tiếp theo.",
-      "UnitTalk_HIN": "अनुरोध पूरा करने के बाद, <color=#F7BE45>[CHARACTER_NAME]</color> ने तुरंत अगले प्रशिक्षण का सुझाव दिया।",
       "TalkTime": 0.03
     }
   ]

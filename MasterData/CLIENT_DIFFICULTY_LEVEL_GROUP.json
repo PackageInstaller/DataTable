@@ -7,11 +7,15 @@
           "ContentsTag" : "MAIN_OPEN",
           "DifficultyGroupId" : 1001,
           "DifficultySetId" : 100101,
+          "IsStarChallengeLock" : true,
           "Level" : 1,
           "ScaleFactorAttack" : 2000,
           "ScaleFactorHp" : 1000,
           "ScaleFactorDefence" : 1000,
-          "DifficultyValue" : 4000
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -21,7 +25,10 @@
           "ScaleFactorAttack" : 3000,
           "ScaleFactorHp" : 1500,
           "ScaleFactorDefence" : 1500,
-          "DifficultyValue" : 8000
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -33,6 +40,9 @@
           "ScaleFactorDefence" : 2000,
           "IsEffectUi" : true,
           "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
           "ChallengeEffect" : 
           [
             {
@@ -49,6 +59,9 @@
           "ScaleFactorHp" : 2500,
           "ScaleFactorDefence" : 2500,
           "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
           "ChallengeEffect" : 
           [
             {
@@ -65,6 +78,9 @@
           "ScaleFactorHp" : 3000,
           "ScaleFactorDefence" : 3000,
           "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
           "ChallengeEffect" : 
           [
             {
@@ -82,6 +98,9 @@
           "ScaleFactorDefence" : 3500,
           "IsEffectUi" : true,
           "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
           "ChallengeEffect" : 
           [
             {
@@ -102,6 +121,9 @@
           "ScaleFactorHp" : 4000,
           "ScaleFactorDefence" : 4000,
           "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
           "ChallengeEffect" : 
           [
             {
@@ -122,6 +144,9 @@
           "ScaleFactorHp" : 4500,
           "ScaleFactorDefence" : 4500,
           "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
           "ChallengeEffect" : 
           [
             {
@@ -143,6 +168,9 @@
           "ScaleFactorDefence" : 5000,
           "IsEffectUi" : true,
           "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
           "ChallengeEffect" : 
           [
             {
@@ -166,7 +194,10 @@
           "ScaleFactorAttack" : 11000,
           "ScaleFactorHp" : 5500,
           "ScaleFactorDefence" : 5500,
-          "DifficultyValue" : 28500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
           "ChallengeEffect" : 
           [
             {
@@ -190,7 +221,10 @@
           "ScaleFactorAttack" : 12000,
           "ScaleFactorHp" : 6000,
           "ScaleFactorDefence" : 6000,
-          "DifficultyValue" : 30000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
           "ChallengeEffect" : 
           [
             {
@@ -215,7 +249,10 @@
           "ScaleFactorHp" : 6500,
           "ScaleFactorDefence" : 6500,
           "IsEffectUi" : true,
-          "DifficultyValue" : 31500,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
           "ChallengeEffect" : 
           [
             {
@@ -243,7 +280,10 @@
           "ScaleFactorAttack" : 14000,
           "ScaleFactorHp" : 7000,
           "ScaleFactorDefence" : 7000,
-          "DifficultyValue" : 32500,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
           "ChallengeEffect" : 
           [
             {
@@ -271,7 +311,10 @@
           "ScaleFactorAttack" : 15000,
           "ScaleFactorHp" : 7500,
           "ScaleFactorDefence" : 7500,
-          "DifficultyValue" : 33500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
           "ChallengeEffect" : 
           [
             {
@@ -300,7 +343,10 @@
           "ScaleFactorHp" : 8000,
           "ScaleFactorDefence" : 8000,
           "IsEffectUi" : true,
-          "DifficultyValue" : 34500,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
           "ChallengeEffect" : 
           [
             {
@@ -321,6 +367,7061 @@
 
             {
               "BattleEffectId" : "940051"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100201,
+          "IsStarChallengeLock" : true,
+          "Level" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100202,
+          "Level" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100203,
+          "Level" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100204,
+          "Level" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100205,
+          "Level" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100206,
+          "Level" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 3500,
+          "ScaleFactorDefence" : 3500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100207,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100208,
+          "Level" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 4500,
+          "ScaleFactorDefence" : 4500,
+          "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100209,
+          "Level" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100210,
+          "Level" : 10,
+          "ScaleFactorAttack" : 11000,
+          "ScaleFactorHp" : 5500,
+          "ScaleFactorDefence" : 5500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100211,
+          "Level" : 11,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100212,
+          "Level" : 12,
+          "ScaleFactorAttack" : 13000,
+          "ScaleFactorHp" : 6500,
+          "ScaleFactorDefence" : 6500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100213,
+          "Level" : 13,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100214,
+          "Level" : 14,
+          "ScaleFactorAttack" : 15000,
+          "ScaleFactorHp" : 7500,
+          "ScaleFactorDefence" : 7500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100215,
+          "Level" : 15,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940091"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100216,
+          "Level" : 16,
+          "ScaleFactorAttack" : 17000,
+          "ScaleFactorHp" : 8500,
+          "ScaleFactorDefence" : 8500,
+          "DifficultyValue" : 36000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940091"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100217,
+          "Level" : 17,
+          "ScaleFactorAttack" : 18000,
+          "ScaleFactorHp" : 9000,
+          "ScaleFactorDefence" : 9000,
+          "DifficultyValue" : 37000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940091"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1002,
+          "DifficultySetId" : 100218,
+          "Level" : 18,
+          "ScaleFactorAttack" : 19000,
+          "ScaleFactorHp" : 9500,
+          "ScaleFactorDefence" : 9500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 39000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940091"
+            },
+
+            {
+              "BattleEffectId" : "940321"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100301,
+          "IsStarChallengeLock" : true,
+          "Level" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100302,
+          "Level" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100303,
+          "Level" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100304,
+          "Level" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100305,
+          "Level" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100306,
+          "Level" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 3500,
+          "ScaleFactorDefence" : 3500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100307,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100308,
+          "Level" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 4500,
+          "ScaleFactorDefence" : 4500,
+          "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100309,
+          "Level" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100310,
+          "Level" : 10,
+          "ScaleFactorAttack" : 11000,
+          "ScaleFactorHp" : 5500,
+          "ScaleFactorDefence" : 5500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100311,
+          "Level" : 11,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100312,
+          "Level" : 12,
+          "ScaleFactorAttack" : 13000,
+          "ScaleFactorHp" : 6500,
+          "ScaleFactorDefence" : 6500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100313,
+          "Level" : 13,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100314,
+          "Level" : 14,
+          "ScaleFactorAttack" : 15000,
+          "ScaleFactorHp" : 7500,
+          "ScaleFactorDefence" : 7500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1003,
+          "DifficultySetId" : 100315,
+          "Level" : 15,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940091"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100401,
+          "IsStarChallengeLock" : true,
+          "Level" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100402,
+          "Level" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100403,
+          "Level" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100404,
+          "Level" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100405,
+          "Level" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100406,
+          "Level" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 3500,
+          "ScaleFactorDefence" : 3500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100407,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100408,
+          "Level" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 4500,
+          "ScaleFactorDefence" : 4500,
+          "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100409,
+          "Level" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100410,
+          "Level" : 10,
+          "ScaleFactorAttack" : 11000,
+          "ScaleFactorHp" : 5500,
+          "ScaleFactorDefence" : 5500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100411,
+          "Level" : 11,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100412,
+          "Level" : 12,
+          "ScaleFactorAttack" : 13000,
+          "ScaleFactorHp" : 6500,
+          "ScaleFactorDefence" : 6500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100413,
+          "Level" : 13,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100414,
+          "Level" : 14,
+          "ScaleFactorAttack" : 15000,
+          "ScaleFactorHp" : 7500,
+          "ScaleFactorDefence" : 7500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100415,
+          "Level" : 15,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            },
+
+            {
+              "BattleEffectId" : "940131"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100416,
+          "Level" : 16,
+          "ScaleFactorAttack" : 17000,
+          "ScaleFactorHp" : 8500,
+          "ScaleFactorDefence" : 8500,
+          "DifficultyValue" : 36000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            },
+
+            {
+              "BattleEffectId" : "940131"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100417,
+          "Level" : 17,
+          "ScaleFactorAttack" : 18000,
+          "ScaleFactorHp" : 9000,
+          "ScaleFactorDefence" : 9000,
+          "DifficultyValue" : 37000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            },
+
+            {
+              "BattleEffectId" : "940131"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1004,
+          "DifficultySetId" : 100418,
+          "Level" : 18,
+          "ScaleFactorAttack" : 19000,
+          "ScaleFactorHp" : 9500,
+          "ScaleFactorDefence" : 9500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 39000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            },
+
+            {
+              "BattleEffectId" : "940131"
+            },
+
+            {
+              "BattleEffectId" : "940331"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100501,
+          "IsStarChallengeLock" : true,
+          "Level" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100502,
+          "Level" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100503,
+          "Level" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100504,
+          "Level" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100505,
+          "Level" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100506,
+          "Level" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 3500,
+          "ScaleFactorDefence" : 3500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100507,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100508,
+          "Level" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 4500,
+          "ScaleFactorDefence" : 4500,
+          "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100509,
+          "Level" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100510,
+          "Level" : 10,
+          "ScaleFactorAttack" : 11000,
+          "ScaleFactorHp" : 5500,
+          "ScaleFactorDefence" : 5500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100511,
+          "Level" : 11,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100512,
+          "Level" : 12,
+          "ScaleFactorAttack" : 13000,
+          "ScaleFactorHp" : 6500,
+          "ScaleFactorDefence" : 6500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100513,
+          "Level" : 13,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100514,
+          "Level" : 14,
+          "ScaleFactorAttack" : 15000,
+          "ScaleFactorHp" : 7500,
+          "ScaleFactorDefence" : 7500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1005,
+          "DifficultySetId" : 100515,
+          "Level" : 15,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940051"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100601,
+          "IsStarChallengeLock" : true,
+          "Level" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100602,
+          "Level" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100603,
+          "Level" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100604,
+          "Level" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100605,
+          "Level" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100606,
+          "Level" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 3500,
+          "ScaleFactorDefence" : 3500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100607,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100608,
+          "Level" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 4500,
+          "ScaleFactorDefence" : 4500,
+          "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100609,
+          "Level" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100610,
+          "Level" : 10,
+          "ScaleFactorAttack" : 11000,
+          "ScaleFactorHp" : 5500,
+          "ScaleFactorDefence" : 5500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100611,
+          "Level" : 11,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100612,
+          "Level" : 12,
+          "ScaleFactorAttack" : 13000,
+          "ScaleFactorHp" : 6500,
+          "ScaleFactorDefence" : 6500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100613,
+          "Level" : 13,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100614,
+          "Level" : 14,
+          "ScaleFactorAttack" : 15000,
+          "ScaleFactorHp" : 7500,
+          "ScaleFactorDefence" : 7500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100615,
+          "Level" : 15,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100616,
+          "Level" : 16,
+          "ScaleFactorAttack" : 17000,
+          "ScaleFactorHp" : 8500,
+          "ScaleFactorDefence" : 8500,
+          "DifficultyValue" : 36000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100617,
+          "Level" : 17,
+          "ScaleFactorAttack" : 18000,
+          "ScaleFactorHp" : 9000,
+          "ScaleFactorDefence" : 9000,
+          "DifficultyValue" : 37000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1006,
+          "DifficultySetId" : 100618,
+          "Level" : 18,
+          "ScaleFactorAttack" : 19000,
+          "ScaleFactorHp" : 9500,
+          "ScaleFactorDefence" : 9500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 39000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            },
+
+            {
+              "BattleEffectId" : "940171"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100701,
+          "IsStarChallengeLock" : true,
+          "Level" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100702,
+          "Level" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100703,
+          "Level" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940161"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100704,
+          "Level" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940161"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100705,
+          "Level" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940161"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100706,
+          "Level" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 3500,
+          "ScaleFactorDefence" : 3500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100707,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100708,
+          "Level" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 4500,
+          "ScaleFactorDefence" : 4500,
+          "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100709,
+          "Level" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100710,
+          "Level" : 10,
+          "ScaleFactorAttack" : 11000,
+          "ScaleFactorHp" : 5500,
+          "ScaleFactorDefence" : 5500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100711,
+          "Level" : 11,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100712,
+          "Level" : 12,
+          "ScaleFactorAttack" : 13000,
+          "ScaleFactorHp" : 6500,
+          "ScaleFactorDefence" : 6500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100713,
+          "Level" : 13,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100714,
+          "Level" : 14,
+          "ScaleFactorAttack" : 15000,
+          "ScaleFactorHp" : 7500,
+          "ScaleFactorDefence" : 7500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1007,
+          "DifficultySetId" : 100715,
+          "Level" : 15,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940151"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100801,
+          "IsStarChallengeLock" : true,
+          "Level" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100802,
+          "Level" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100803,
+          "Level" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100804,
+          "Level" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100805,
+          "Level" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100806,
+          "Level" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 3500,
+          "ScaleFactorDefence" : 3500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100807,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100808,
+          "Level" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 4500,
+          "ScaleFactorDefence" : 4500,
+          "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100809,
+          "Level" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100810,
+          "Level" : 10,
+          "ScaleFactorAttack" : 11000,
+          "ScaleFactorHp" : 5500,
+          "ScaleFactorDefence" : 5500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100811,
+          "Level" : 11,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100812,
+          "Level" : 12,
+          "ScaleFactorAttack" : 13000,
+          "ScaleFactorHp" : 6500,
+          "ScaleFactorDefence" : 6500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940181"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100813,
+          "Level" : 13,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940181"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100814,
+          "Level" : 14,
+          "ScaleFactorAttack" : 15000,
+          "ScaleFactorHp" : 7500,
+          "ScaleFactorDefence" : 7500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940181"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100815,
+          "Level" : 15,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940181"
+            },
+
+            {
+              "BattleEffectId" : "940051"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100816,
+          "Level" : 16,
+          "ScaleFactorAttack" : 17000,
+          "ScaleFactorHp" : 8500,
+          "ScaleFactorDefence" : 8500,
+          "DifficultyValue" : 36000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940181"
+            },
+
+            {
+              "BattleEffectId" : "940051"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100817,
+          "Level" : 17,
+          "ScaleFactorAttack" : 18000,
+          "ScaleFactorHp" : 9000,
+          "ScaleFactorDefence" : 9000,
+          "DifficultyValue" : 37000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940181"
+            },
+
+            {
+              "BattleEffectId" : "940051"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1008,
+          "DifficultySetId" : 100818,
+          "Level" : 18,
+          "ScaleFactorAttack" : 19000,
+          "ScaleFactorHp" : 9500,
+          "ScaleFactorDefence" : 9500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 39000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940171"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940181"
+            },
+
+            {
+              "BattleEffectId" : "940051"
+            },
+
+            {
+              "BattleEffectId" : "940311"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100901,
+          "IsStarChallengeLock" : true,
+          "Level" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100902,
+          "Level" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100903,
+          "Level" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100904,
+          "Level" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100905,
+          "Level" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100906,
+          "Level" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 3500,
+          "ScaleFactorDefence" : 3500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940201"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100907,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940201"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100908,
+          "Level" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 4500,
+          "ScaleFactorDefence" : 4500,
+          "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940201"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100909,
+          "Level" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940201"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100910,
+          "Level" : 10,
+          "ScaleFactorAttack" : 11000,
+          "ScaleFactorHp" : 5500,
+          "ScaleFactorDefence" : 5500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940201"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100911,
+          "Level" : 11,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940201"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100912,
+          "Level" : 12,
+          "ScaleFactorAttack" : 13000,
+          "ScaleFactorHp" : 6500,
+          "ScaleFactorDefence" : 6500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940201"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100913,
+          "Level" : 13,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940201"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100914,
+          "Level" : 14,
+          "ScaleFactorAttack" : 15000,
+          "ScaleFactorHp" : 7500,
+          "ScaleFactorDefence" : 7500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940201"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100915,
+          "Level" : 15,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940201"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940211"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100916,
+          "Level" : 16,
+          "ScaleFactorAttack" : 17000,
+          "ScaleFactorHp" : 8500,
+          "ScaleFactorDefence" : 8500,
+          "DifficultyValue" : 36000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940201"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940211"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100917,
+          "Level" : 17,
+          "ScaleFactorAttack" : 18000,
+          "ScaleFactorHp" : 9000,
+          "ScaleFactorDefence" : 9000,
+          "DifficultyValue" : 37000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940201"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940211"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1009,
+          "DifficultySetId" : 100918,
+          "Level" : 18,
+          "ScaleFactorAttack" : 19000,
+          "ScaleFactorHp" : 9500,
+          "ScaleFactorDefence" : 9500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 39000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940201"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940211"
+            },
+
+            {
+              "BattleEffectId" : "940061"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101001,
+          "IsStarChallengeLock" : true,
+          "Level" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101002,
+          "Level" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101003,
+          "Level" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101004,
+          "Level" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101005,
+          "Level" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101006,
+          "Level" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 3500,
+          "ScaleFactorDefence" : 3500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940251"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101007,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940251"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101008,
+          "Level" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 4500,
+          "ScaleFactorDefence" : 4500,
+          "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940251"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101009,
+          "Level" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940251"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101010,
+          "Level" : 10,
+          "ScaleFactorAttack" : 11000,
+          "ScaleFactorHp" : 5500,
+          "ScaleFactorDefence" : 5500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940251"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101011,
+          "Level" : 11,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940251"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101012,
+          "Level" : 12,
+          "ScaleFactorAttack" : 13000,
+          "ScaleFactorHp" : 6500,
+          "ScaleFactorDefence" : 6500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940251"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101013,
+          "Level" : 13,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940251"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101014,
+          "Level" : 14,
+          "ScaleFactorAttack" : 15000,
+          "ScaleFactorHp" : 7500,
+          "ScaleFactorDefence" : 7500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940251"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101015,
+          "Level" : 15,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940251"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940261"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101016,
+          "Level" : 16,
+          "ScaleFactorAttack" : 17000,
+          "ScaleFactorHp" : 8500,
+          "ScaleFactorDefence" : 8500,
+          "DifficultyValue" : 36000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940251"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940261"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101017,
+          "Level" : 17,
+          "ScaleFactorAttack" : 18000,
+          "ScaleFactorHp" : 9000,
+          "ScaleFactorDefence" : 9000,
+          "DifficultyValue" : 37000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940251"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940261"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1010,
+          "DifficultySetId" : 101018,
+          "Level" : 18,
+          "ScaleFactorAttack" : 19000,
+          "ScaleFactorHp" : 9500,
+          "ScaleFactorDefence" : 9500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 39000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940251"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940261"
+            },
+
+            {
+              "BattleEffectId" : "940221"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101101,
+          "IsStarChallengeLock" : true,
+          "Level" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101102,
+          "Level" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101103,
+          "Level" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101104,
+          "Level" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101105,
+          "Level" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101106,
+          "Level" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 3500,
+          "ScaleFactorDefence" : 3500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940231"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101107,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940231"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101108,
+          "Level" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 4500,
+          "ScaleFactorDefence" : 4500,
+          "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940231"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101109,
+          "Level" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940231"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101110,
+          "Level" : 10,
+          "ScaleFactorAttack" : 11000,
+          "ScaleFactorHp" : 5500,
+          "ScaleFactorDefence" : 5500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940231"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101111,
+          "Level" : 11,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940231"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101112,
+          "Level" : 12,
+          "ScaleFactorAttack" : 13000,
+          "ScaleFactorHp" : 6500,
+          "ScaleFactorDefence" : 6500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940231"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101113,
+          "Level" : 13,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940231"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101114,
+          "Level" : 14,
+          "ScaleFactorAttack" : 15000,
+          "ScaleFactorHp" : 7500,
+          "ScaleFactorDefence" : 7500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940231"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101115,
+          "Level" : 15,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940231"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940241"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101116,
+          "Level" : 16,
+          "ScaleFactorAttack" : 17000,
+          "ScaleFactorHp" : 8500,
+          "ScaleFactorDefence" : 8500,
+          "DifficultyValue" : 36000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940231"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940241"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101117,
+          "Level" : 17,
+          "ScaleFactorAttack" : 18000,
+          "ScaleFactorHp" : 9000,
+          "ScaleFactorDefence" : 9000,
+          "DifficultyValue" : 37000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940231"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940241"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1011,
+          "DifficultySetId" : 101118,
+          "Level" : 18,
+          "ScaleFactorAttack" : 19000,
+          "ScaleFactorHp" : 9500,
+          "ScaleFactorDefence" : 9500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 39000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940231"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940241"
+            },
+
+            {
+              "BattleEffectId" : "940271"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101201,
+          "IsStarChallengeLock" : true,
+          "Level" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101202,
+          "Level" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101203,
+          "Level" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101204,
+          "Level" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101205,
+          "Level" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101206,
+          "Level" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 3500,
+          "ScaleFactorDefence" : 3500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101207,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101208,
+          "Level" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 4500,
+          "ScaleFactorDefence" : 4500,
+          "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101209,
+          "Level" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101210,
+          "Level" : 10,
+          "ScaleFactorAttack" : 11000,
+          "ScaleFactorHp" : 5500,
+          "ScaleFactorDefence" : 5500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101211,
+          "Level" : 11,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101212,
+          "Level" : 12,
+          "ScaleFactorAttack" : 13000,
+          "ScaleFactorHp" : 6500,
+          "ScaleFactorDefence" : 6500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940301"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101213,
+          "Level" : 13,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940301"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101214,
+          "Level" : 14,
+          "ScaleFactorAttack" : 15000,
+          "ScaleFactorHp" : 7500,
+          "ScaleFactorDefence" : 7500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940301"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101215,
+          "Level" : 15,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940301"
+            },
+
+            {
+              "BattleEffectId" : "940091"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101216,
+          "Level" : 16,
+          "ScaleFactorAttack" : 17000,
+          "ScaleFactorHp" : 8500,
+          "ScaleFactorDefence" : 8500,
+          "DifficultyValue" : 36000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940301"
+            },
+
+            {
+              "BattleEffectId" : "940091"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101217,
+          "Level" : 17,
+          "ScaleFactorAttack" : 18000,
+          "ScaleFactorHp" : 9000,
+          "ScaleFactorDefence" : 9000,
+          "DifficultyValue" : 37000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940301"
+            },
+
+            {
+              "BattleEffectId" : "940091"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1012,
+          "DifficultySetId" : 101218,
+          "Level" : 18,
+          "ScaleFactorAttack" : 19000,
+          "ScaleFactorHp" : 9500,
+          "ScaleFactorDefence" : 9500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 39000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940301"
+            },
+
+            {
+              "BattleEffectId" : "940091"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101301,
+          "IsStarChallengeLock" : true,
+          "Level" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101302,
+          "Level" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101303,
+          "Level" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101304,
+          "Level" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101305,
+          "Level" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101306,
+          "Level" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 3500,
+          "ScaleFactorDefence" : 3500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101307,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101308,
+          "Level" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 4500,
+          "ScaleFactorDefence" : 4500,
+          "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101309,
+          "Level" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101310,
+          "Level" : 10,
+          "ScaleFactorAttack" : 11000,
+          "ScaleFactorHp" : 5500,
+          "ScaleFactorDefence" : 5500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101311,
+          "Level" : 11,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101312,
+          "Level" : 12,
+          "ScaleFactorAttack" : 13000,
+          "ScaleFactorHp" : 6500,
+          "ScaleFactorDefence" : 6500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101313,
+          "Level" : 13,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101314,
+          "Level" : 14,
+          "ScaleFactorAttack" : 15000,
+          "ScaleFactorHp" : 7500,
+          "ScaleFactorDefence" : 7500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101315,
+          "Level" : 15,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940291"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101316,
+          "Level" : 16,
+          "ScaleFactorAttack" : 17000,
+          "ScaleFactorHp" : 8500,
+          "ScaleFactorDefence" : 8500,
+          "DifficultyValue" : 36000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940291"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101317,
+          "Level" : 17,
+          "ScaleFactorAttack" : 18000,
+          "ScaleFactorHp" : 9000,
+          "ScaleFactorDefence" : 9000,
+          "DifficultyValue" : 37000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940291"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1013,
+          "DifficultySetId" : 101318,
+          "Level" : 18,
+          "ScaleFactorAttack" : 19000,
+          "ScaleFactorHp" : 9500,
+          "ScaleFactorDefence" : 9500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 39000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940101"
+            },
+
+            {
+              "BattleEffectId" : "940291"
+            },
+
+            {
+              "BattleEffectId" : "940191"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101401,
+          "IsStarChallengeLock" : true,
+          "Level" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101402,
+          "Level" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101403,
+          "Level" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101404,
+          "Level" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101405,
+          "Level" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101406,
+          "Level" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 3500,
+          "ScaleFactorDefence" : 3500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101407,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101408,
+          "Level" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 4500,
+          "ScaleFactorDefence" : 4500,
+          "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101409,
+          "Level" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101410,
+          "Level" : 10,
+          "ScaleFactorAttack" : 11000,
+          "ScaleFactorHp" : 5500,
+          "ScaleFactorDefence" : 5500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101411,
+          "Level" : 11,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101412,
+          "Level" : 12,
+          "ScaleFactorAttack" : 13000,
+          "ScaleFactorHp" : 6500,
+          "ScaleFactorDefence" : 6500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            },
+
+            {
+              "BattleEffectId" : "940211"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101413,
+          "Level" : 13,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            },
+
+            {
+              "BattleEffectId" : "940211"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101414,
+          "Level" : 14,
+          "ScaleFactorAttack" : 15000,
+          "ScaleFactorHp" : 7500,
+          "ScaleFactorDefence" : 7500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            },
+
+            {
+              "BattleEffectId" : "940211"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101415,
+          "Level" : 15,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            },
+
+            {
+              "BattleEffectId" : "940211"
+            },
+
+            {
+              "BattleEffectId" : "940341"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101416,
+          "Level" : 16,
+          "ScaleFactorAttack" : 17000,
+          "ScaleFactorHp" : 8500,
+          "ScaleFactorDefence" : 8500,
+          "DifficultyValue" : 36000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            },
+
+            {
+              "BattleEffectId" : "940211"
+            },
+
+            {
+              "BattleEffectId" : "940341"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101417,
+          "Level" : 17,
+          "ScaleFactorAttack" : 18000,
+          "ScaleFactorHp" : 9000,
+          "ScaleFactorDefence" : 9000,
+          "DifficultyValue" : 37000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            },
+
+            {
+              "BattleEffectId" : "940211"
+            },
+
+            {
+              "BattleEffectId" : "940341"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1014,
+          "DifficultySetId" : 101418,
+          "Level" : 18,
+          "ScaleFactorAttack" : 19000,
+          "ScaleFactorHp" : 9500,
+          "ScaleFactorDefence" : 9500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 39000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940281"
+            },
+
+            {
+              "BattleEffectId" : "940031"
+            },
+
+            {
+              "BattleEffectId" : "940141"
+            },
+
+            {
+              "BattleEffectId" : "940211"
+            },
+
+            {
+              "BattleEffectId" : "940341"
+            },
+
+            {
+              "BattleEffectId" : "940082"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101501,
+          "IsStarChallengeLock" : true,
+          "Level" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 4000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101502,
+          "Level" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 8000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101503,
+          "Level" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101504,
+          "Level" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 15000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101505,
+          "Level" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 18000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101506,
+          "Level" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 3500,
+          "ScaleFactorDefence" : 3500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 21000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940161"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101507,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "DifficultyValue" : 23000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940161"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101508,
+          "Level" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 4500,
+          "ScaleFactorDefence" : 4500,
+          "DifficultyValue" : 25000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940161"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101509,
+          "Level" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101510,
+          "Level" : 10,
+          "ScaleFactorAttack" : 11000,
+          "ScaleFactorHp" : 5500,
+          "ScaleFactorDefence" : 5500,
+          "DifficultyValue" : 28000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101511,
+          "Level" : 11,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 29000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101512,
+          "Level" : 12,
+          "ScaleFactorAttack" : 13000,
+          "ScaleFactorHp" : 6500,
+          "ScaleFactorDefence" : 6500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 31000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940351"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101513,
+          "Level" : 13,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "DifficultyValue" : 32000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940351"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101514,
+          "Level" : 14,
+          "ScaleFactorAttack" : 15000,
+          "ScaleFactorHp" : 7500,
+          "ScaleFactorDefence" : 7500,
+          "DifficultyValue" : 33000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940351"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101515,
+          "Level" : 15,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 35000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940351"
+            },
+
+            {
+              "BattleEffectId" : "940131"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101516,
+          "Level" : 16,
+          "ScaleFactorAttack" : 17000,
+          "ScaleFactorHp" : 8500,
+          "ScaleFactorDefence" : 8500,
+          "DifficultyValue" : 36000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940351"
+            },
+
+            {
+              "BattleEffectId" : "940131"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101517,
+          "Level" : 17,
+          "ScaleFactorAttack" : 18000,
+          "ScaleFactorHp" : 9000,
+          "ScaleFactorDefence" : 9000,
+          "DifficultyValue" : 37000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940351"
+            },
+
+            {
+              "BattleEffectId" : "940131"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 1015,
+          "DifficultySetId" : 101518,
+          "Level" : 18,
+          "ScaleFactorAttack" : 19000,
+          "ScaleFactorHp" : 9500,
+          "ScaleFactorDefence" : 9500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 39000,
+          "HalfHPScore" : 300000,
+          "KillScore" : 600000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "940161"
+            },
+
+            {
+              "BattleEffectId" : "940021"
+            },
+
+            {
+              "BattleEffectId" : "940351"
+            },
+
+            {
+              "BattleEffectId" : "940131"
+            },
+
+            {
+              "BattleEffectId" : "940331"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5001,
+          "DifficultySetId" : 500101,
+          "Level" : 1,
+          "ScaleFactorAttack" : 1000,
+          "ScaleFactorHp" : 3000,
+          "DifficultyValue" : 3000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95001"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5001,
+          "DifficultySetId" : 500102,
+          "Level" : 2,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 6000,
+          "DifficultyValue" : 6000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95001"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5001,
+          "DifficultySetId" : 500103,
+          "Level" : 3,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 9000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 9000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95001"
+            },
+
+            {
+              "BattleEffectId" : "95002"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5001,
+          "DifficultySetId" : 500104,
+          "Level" : 4,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 12000,
+          "DifficultyValue" : 12000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95001"
+            },
+
+            {
+              "BattleEffectId" : "95002"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5001,
+          "DifficultySetId" : 500105,
+          "Level" : 5,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 15000,
+          "DifficultyValue" : 15000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95001"
+            },
+
+            {
+              "BattleEffectId" : "95002"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5001,
+          "DifficultySetId" : 500106,
+          "Level" : 6,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 18000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 18000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95001"
+            },
+
+            {
+              "BattleEffectId" : "95002"
+            },
+
+            {
+              "BattleEffectId" : "95003"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5001,
+          "DifficultySetId" : 500107,
+          "Level" : 7,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 21000,
+          "DifficultyValue" : 21000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95001"
+            },
+
+            {
+              "BattleEffectId" : "95002"
+            },
+
+            {
+              "BattleEffectId" : "95003"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5001,
+          "DifficultySetId" : 500108,
+          "Level" : 8,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 24000,
+          "DifficultyValue" : 24000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95001"
+            },
+
+            {
+              "BattleEffectId" : "95002"
+            },
+
+            {
+              "BattleEffectId" : "95003"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5001,
+          "DifficultySetId" : 500109,
+          "Level" : 9,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 27000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 27000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95001"
+            },
+
+            {
+              "BattleEffectId" : "95002"
+            },
+
+            {
+              "BattleEffectId" : "95003"
+            },
+
+            {
+              "BattleEffectId" : "95004"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5002,
+          "DifficultySetId" : 500201,
+          "Level" : 1,
+          "ScaleFactorAttack" : 1000,
+          "ScaleFactorHp" : 3000,
+          "DifficultyValue" : 3000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5002,
+          "DifficultySetId" : 500202,
+          "Level" : 2,
+          "UnlockLevel" : 1,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 6000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 6000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95005"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5002,
+          "DifficultySetId" : 500203,
+          "Level" : 3,
+          "UnlockLevel" : 2,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 9000,
+          "DifficultyValue" : 9000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95005"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5002,
+          "DifficultySetId" : 500204,
+          "Level" : 4,
+          "UnlockLevel" : 3,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 12000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 12000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95005"
+            },
+
+            {
+              "BattleEffectId" : "95006"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5002,
+          "DifficultySetId" : 500205,
+          "Level" : 5,
+          "UnlockLevel" : 4,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 15000,
+          "DifficultyValue" : 15000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95005"
+            },
+
+            {
+              "BattleEffectId" : "95006"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5002,
+          "DifficultySetId" : 500206,
+          "Level" : 6,
+          "UnlockLevel" : 5,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 18000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 18000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95005"
+            },
+
+            {
+              "BattleEffectId" : "95006"
+            },
+
+            {
+              "BattleEffectId" : "95007"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5002,
+          "DifficultySetId" : 500207,
+          "Level" : 7,
+          "UnlockLevel" : 6,
+          "ScaleFactorAttack" : 7000,
+          "ScaleFactorHp" : 21000,
+          "DifficultyValue" : 21000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95005"
+            },
+
+            {
+              "BattleEffectId" : "95006"
+            },
+
+            {
+              "BattleEffectId" : "95007"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5002,
+          "DifficultySetId" : 500208,
+          "Level" : 8,
+          "UnlockLevel" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 24000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 24000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95005"
+            },
+
+            {
+              "BattleEffectId" : "95006"
+            },
+
+            {
+              "BattleEffectId" : "95007"
+            },
+
+            {
+              "BattleEffectId" : "95008"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5002,
+          "DifficultySetId" : 500209,
+          "Level" : 9,
+          "UnlockLevel" : 8,
+          "ScaleFactorAttack" : 9000,
+          "ScaleFactorHp" : 27000,
+          "DifficultyValue" : 27000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95005"
+            },
+
+            {
+              "BattleEffectId" : "95006"
+            },
+
+            {
+              "BattleEffectId" : "95007"
+            },
+
+            {
+              "BattleEffectId" : "95008"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 5002,
+          "DifficultySetId" : 500210,
+          "Level" : 10,
+          "UnlockLevel" : 9,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 30000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 30000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "95005"
+            },
+
+            {
+              "BattleEffectId" : "95006"
+            },
+
+            {
+              "BattleEffectId" : "95007"
+            },
+
+            {
+              "BattleEffectId" : "95008"
+            },
+
+            {
+              "BattleEffectId" : "95009"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 2001,
+          "DifficultySetId" : 200101,
+          "Level" : 1,
+          "ScaleFactorAttack" : 1000,
+          "ScaleFactorHp" : 500,
+          "ScaleFactorDefence" : 500,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 1000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940003"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 2001,
+          "DifficultySetId" : 200102,
+          "Level" : 2,
+          "ScaleFactorAttack" : 2000,
+          "ScaleFactorHp" : 1000,
+          "ScaleFactorDefence" : 1000,
+          "DifficultyValue" : 2000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940002"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 2001,
+          "DifficultySetId" : 200103,
+          "Level" : 3,
+          "ScaleFactorAttack" : 3000,
+          "ScaleFactorHp" : 1500,
+          "ScaleFactorDefence" : 1500,
+          "DifficultyValue" : 3000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 2001,
+          "DifficultySetId" : 200104,
+          "Level" : 4,
+          "ScaleFactorAttack" : 4000,
+          "ScaleFactorHp" : 2000,
+          "ScaleFactorDefence" : 2000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 4000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940013"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 2001,
+          "DifficultySetId" : 200105,
+          "Level" : 5,
+          "ScaleFactorAttack" : 5000,
+          "ScaleFactorHp" : 2500,
+          "ScaleFactorDefence" : 2500,
+          "DifficultyValue" : 5000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940012"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 2001,
+          "DifficultySetId" : 200106,
+          "Level" : 6,
+          "ScaleFactorAttack" : 6000,
+          "ScaleFactorHp" : 3000,
+          "ScaleFactorDefence" : 3000,
+          "DifficultyValue" : 6000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 2001,
+          "DifficultySetId" : 200107,
+          "Level" : 7,
+          "ScaleFactorAttack" : 8000,
+          "ScaleFactorHp" : 4000,
+          "ScaleFactorDefence" : 4000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 7000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "92031"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 2001,
+          "DifficultySetId" : 200108,
+          "Level" : 8,
+          "ScaleFactorAttack" : 10000,
+          "ScaleFactorHp" : 5000,
+          "ScaleFactorDefence" : 5000,
+          "DifficultyValue" : 8000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "92032"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 2001,
+          "DifficultySetId" : 200109,
+          "Level" : 9,
+          "ScaleFactorAttack" : 12000,
+          "ScaleFactorHp" : 6000,
+          "ScaleFactorDefence" : 6000,
+          "DifficultyValue" : 9000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "92033"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 2001,
+          "DifficultySetId" : 200110,
+          "Level" : 10,
+          "ScaleFactorAttack" : 14000,
+          "ScaleFactorHp" : 7000,
+          "ScaleFactorDefence" : 7000,
+          "IsEffectUi" : true,
+          "DifficultyValue" : 10000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "92033"
+            },
+
+            {
+              "BattleEffectId" : "92041"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 2001,
+          "DifficultySetId" : 200111,
+          "Level" : 11,
+          "ScaleFactorAttack" : 16000,
+          "ScaleFactorHp" : 8000,
+          "ScaleFactorDefence" : 8000,
+          "DifficultyValue" : 11000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "92033"
+            },
+
+            {
+              "BattleEffectId" : "92042"
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "DifficultyGroupId" : 2001,
+          "DifficultySetId" : 200112,
+          "Level" : 12,
+          "ScaleFactorAttack" : 18000,
+          "ScaleFactorHp" : 9000,
+          "ScaleFactorDefence" : 9000,
+          "DifficultyValue" : 12000,
+          "ScoreDesc" : "SI_ACHIEVEMENT_SCORE_DESC_01",
+          "ChallengeEffect" : 
+          [
+            {
+              "BattleEffectId" : "940001"
+            },
+
+            {
+              "BattleEffectId" : "940011"
+            },
+
+            {
+              "BattleEffectId" : "92033"
+            },
+
+            {
+              "BattleEffectId" : "92043"
             }
           ]
         }

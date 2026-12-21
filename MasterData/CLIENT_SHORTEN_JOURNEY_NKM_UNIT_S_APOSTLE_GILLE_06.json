@@ -1,0 +1,42 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_06",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_COMMON_CORRIDOR_DOOR.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "ANGRY",
+      "EmotionEffect": "UPSET",
+      "UnitTalk_FRA": "Les brimades envers Gile s'intensifient...",
+      "UnitTalk_DEU": "Die Schikanen gegen Gille nehmen zu...",
+      "UnitTalk_ESP": "La intimidación hacia Gile se intensifica...",
+      "UnitTalk_PRT": "O assédio a Gile está a piorar...",
+      "UnitTalk_THA": "การกลั่นแกล้งกิลเล่ทวีความรุนแรงขึ้น...",
+      "UnitTalk_IND": "Perundungan terhadap Gile semakin parah...",
+      "UnitTalk_VIE": "Sự bắt nạt Gire đang gia tăng..."
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "길레를 향한 괴롭힘이 심해지고 있다...",
+      "UnitTalk_ENG": "The harassment against Gille seems to be getting worse...",
+      "UnitTalk_JPN": "ギーレへの嫌がらせがひどくなってきている…",
+      "UnitTalk_CHN": "吉莱受到的欺负越来越严重了…",
+      "UnitTalk_TWN": "吉萊受到的欺負越來越嚴重了…",
+      "UnitTalk_FRA": "Le harcèlement de Gille s'aggrave...",
+      "UnitTalk_DEU": "Das Mobbing gegen Gille wird schlimmer...",
+      "UnitTalk_ESP": "El acoso a Gille empeora...",
+      "UnitTalk_PRT": "O assédio a Gille piora...",
+      "UnitTalk_THA": "การรังแกกิลเล่รุนแรงขึ้น...",
+      "UnitTalk_IND": "Perundungan pada Gille kian parah...",
+      "UnitTalk_VIE": "Trò bắt nạt Gille ngày càng tồi tệ...",
+      "TalkTime": 0.03
+    }
+  ]
+}

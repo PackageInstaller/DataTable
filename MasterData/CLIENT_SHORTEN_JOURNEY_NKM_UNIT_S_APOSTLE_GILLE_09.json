@@ -1,0 +1,40 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_APOSTLE_GILLE_09",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_WELL_DIRAC.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "NORMAL",
+      "UnitTalk_FRA": "Pour avancer, j'ai projeté <color=#F7BE45>Gille</color>.",
+      "UnitTalk_DEU": "Um fortzufahren, projizierte ich <color=#F7BE45>Gile</color>.",
+      "UnitTalk_ESP": "Para avanzar, proyecté <color=#F7BE45>Gile</color>.",
+      "UnitTalk_PRT": "Para avançar, projetei <color=#F7BE45>Gile</color>.",
+      "UnitTalk_THA": "เพื่อก้าวต่อไป ฉันได้ฉายภาพ <color=#F7BE45>กิล</color> ออกมา",
+      "UnitTalk_IND": "Untuk maju, aku memproyeksikan <color=#F7BE45>Gile</color>.",
+      "UnitTalk_VIE": "Để tiến về phía trước, tôi đã phóng chiếu <color=#F7BE45>Gille</color>."
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "다음으로 나아가기 위해 <color=#F7BE45>길레</color>를 투영했다.",
+      "UnitTalk_ENG": "We projected <color=#F7BE45>Gille</color> so she could find what came next.",
+      "UnitTalk_JPN": "次へ進むために、<color=#F7BE45>「ギーレ」</color>を投影した。",
+      "UnitTalk_CHN": "为了迈向未来，投影出了<color=#F7BE45>吉莱</color>。",
+      "UnitTalk_TWN": "為了邁向未來，投影出了<color=#F7BE45>吉萊</color>。",
+      "UnitTalk_FRA": "J'ai projeté <color=#F7BE45>Gille</color> pour avancer.",
+      "UnitTalk_DEU": "Um voranzukommen, wurde <color=#F7BE45>Gille</color> projiziert.",
+      "UnitTalk_ESP": "Proyecté a <color=#F7BE45>Gille</color> para avanzar.",
+      "UnitTalk_PRT": "Projetei a <color=#F7BE45>Gille</color> para avançar.",
+      "UnitTalk_THA": "ฉายภาพ<color=#F7BE45>กิลเล</color>เพื่อก้าวไปข้างหน้า",
+      "UnitTalk_IND": "Memproyeksikan <color=#F7BE45>Gill</color> untuk melangkah maju.",
+      "UnitTalk_VIE": "Đã phóng chiếu <color=#F7BE45>Gille</color> để tiến lên phía trước.",
+      "TalkTime": 0.03
+    }
+  ]
+}

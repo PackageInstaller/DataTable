@@ -12,7 +12,7 @@
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_REST",
       "StartBgmFileName": "MUSIC_REQUEST_FAILED.mp3",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "후우… ",
       "UnitTalk_ENG": "Whew... ",
@@ -26,7 +26,6 @@
       "UnitTalk_THA": "เฮ้อ…",
       "UnitTalk_IND": "Fiuh…",
       "UnitTalk_VIE": "Phù…",
-      "UnitTalk_HIN": "हफ़्फ़…",
       "TalkTime": 0.03
     },
     {
@@ -35,7 +34,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REST_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "하아… 으으… ",
       "UnitTalk_ENG": "*Sigh* Ugh... ",
       "UnitTalk_JPN": "はぁ…うぅ… ",
@@ -48,7 +47,6 @@
       "UnitTalk_THA": "เฮ้อ… อื้อ…",
       "UnitTalk_IND": "Haaah… Ugh…",
       "UnitTalk_VIE": "Haa… Ư ư…",
-      "UnitTalk_HIN": "आह… उफ़्फ़…",
       "TalkTime": 0.03
     },
     {
@@ -57,7 +55,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REST_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "음? 아아, 왜 이렇게 기운이 없어 보이냐구요?",
       "UnitTalk_ENG": "Hmm? Oh, do I look tired?",
@@ -71,7 +69,6 @@
       "UnitTalk_THA": "หืม? อ๋อ ทำไมฉันถึงดูไม่มีแรงน่ะเหรอคะ?",
       "UnitTalk_IND": "Hm? Oh, apa aku terlihat lelah?",
       "UnitTalk_VIE": "Hửm? À, sao lại trông tôi có vẻ mệt mỏi vậy ư?",
-      "UnitTalk_HIN": "हम्म? ओह, क्या मैं थकी हुई लग रही हूँ?",
       "TalkTime": 0.03
     },
     {
@@ -80,7 +77,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REST_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "어젯밤에 한숨도 못 자서 그래요.",
       "UnitTalk_ENG": "It's because I couldn't sleep at all last night.",
       "UnitTalk_JPN": "昨夜、一睡もできなかったんです。",
@@ -93,7 +90,6 @@
       "UnitTalk_THA": "ก็เมื่อคืนฉันนอนไม่หลับเลยน่ะสิคะ",
       "UnitTalk_IND": "Itu karena aku tidak bisa tidur semalam suntuk.",
       "UnitTalk_VIE": "Là vì tối qua tôi không ngủ được chút nào cả.",
-      "UnitTalk_HIN": "ऐसा इसलिए है क्योंकि मैं कल रात बिल्कुल सो नहीं पाई।",
       "TalkTime": 0.03
     },
     {
@@ -102,7 +98,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REST_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "뭘 잘못 먹기라도 한 건지, 밤새도록 쿠쿠가 덜컹거리는 바람에…",
       "UnitTalk_ENG": "Kuku kept rattling around all night. Maybe he ate something spoiled?",
@@ -116,7 +112,6 @@
       "UnitTalk_THA": "ไม่รู้ว่ากินอะไรผิดไปหรือเปล่า คุคุส่งเสียงดังทั้งคืนเลย…",
       "UnitTalk_IND": "Entah apa yang salah dimakan, Kuku terus berisik sepanjang malam…",
       "UnitTalk_VIE": "Không biết đã ăn phải cái gì mà Kuku cứ lạch cạch suốt đêm…",
-      "UnitTalk_HIN": "कुक्कू रात भर खड़खड़ करता रहा। शायद उसने कुछ खराब खा लिया था?",
       "TalkTime": 0.03
     },
     {
@@ -125,7 +120,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REST_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "조만간 엄격한 훈육이 필요할 것 같단 말이죠…?",
       "UnitTalk_ENG": "I think some strict discipline might be necessary soon...",
       "UnitTalk_JPN": "そろそろ、厳しくしつけないといけませんね…",
@@ -138,7 +133,6 @@
       "UnitTalk_THA": "สงสัยคงต้องมีการฝึกวินัยที่เข้มงวดในเร็ว ๆ นี้แล้วนะคะ…?",
       "UnitTalk_IND": "Sepertinya sebentar lagi aku harus mendisiplinkannya dengan ketat…?",
       "UnitTalk_VIE": "Chắc là sắp tới cần phải huấn luyện nghiêm khắc một chút rồi…?",
-      "UnitTalk_HIN": "मुझे लगता है कि जल्द ही कुछ सख्त अनुशासन की ज़रूरत पड़ सकती है…?",
       "TalkTime": 0.03
     },
     {
@@ -147,7 +141,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_ROD_REST_BAD",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "USN_UI_REST_START",
       "UnitTalk_KOR": "뭐가 좋으려나…",
       "UnitTalk_ENG": "What would work best...?",
@@ -161,7 +155,6 @@
       "UnitTalk_THA": "อะไรจะดีนะ…?",
       "UnitTalk_IND": "Apa ya yang paling bagus…?",
       "UnitTalk_VIE": "Cái gì sẽ tốt nhất…?",
-      "UnitTalk_HIN": "क्या सबसे अच्छा काम करेगा…?",
       "TalkTime": 0.03
     }
   ]

@@ -1,0 +1,49 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_DETECTIVE_SHERIFF_03",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_PARK_PUBLIC.png",
+      "UnitStrId": "NKM_UNIT_NPC_DETECTIVE_SHERIFF",
+      "UnitMotion": "SAD",
+      "EmotionEffect": "SWEAT2"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "그웬과 함께, 의뢰를 완수하기 위해 커플인 척 위장 조사를 진행했다.",
+      "UnitTalk_ENG": "Gwen and I went undercover as a couple to solve a case.",
+      "UnitTalk_JPN": "グウェンと共に、依頼を果たすためカップルのふりをして潜入調査を行った。",
+      "UnitTalk_CHN": "为了完成委托，和克温一起假扮成情侣进行了伪装调查。",
+      "UnitTalk_TWN": "為了完成委託，和克溫一起假扮成情侶進行了偽裝調查。",
+      "UnitTalk_FRA": "Avec Gwen, j'ai mené une enquête sous couverture en prétendant être un couple.",
+      "UnitTalk_DEU": "Mit Gwen gab ich vor, ein Paar zu sein, um den Auftrag zu erfüllen.",
+      "UnitTalk_ESP": "Con Gwen, fingimos ser pareja para completar el encargo.",
+      "UnitTalk_PRT": "Com Gwen, fingimos ser um casal para concluir a missão.",
+      "UnitTalk_THA": "ร่วมมือกับเกวน ปลอมตัวเป็นคู่รักเพื่อทำภารกิจให้สำเร็จ",
+      "UnitTalk_IND": "Bersama Gwen, kami menyamar sebagai pasangan untuk menyelesaikan misi.",
+      "UnitTalk_VIE": "Cùng Gwen, chúng tôi giả làm cặp đôi để hoàn thành nhiệm vụ.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 3,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARALL"
+    },
+    {
+      "Uid": 4,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "AutoHighlight": "LIGHT"
+    }
+  ]
+}

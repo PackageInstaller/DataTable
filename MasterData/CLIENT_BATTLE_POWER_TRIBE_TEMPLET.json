@@ -9,7 +9,8 @@
           "UnderBattlePowerMin" : 10,
           "UnderBattlePowerMax" : 1000,
           "RangeType" : "WARN",
-          "RangeDesc" : "SI_BATTLE_WARN_DESC"
+          "RangeDesc" : "SI_BATTLE_WARN_DESC_CHANGE",
+          "IsRangeBattleSkip" : true
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -19,7 +20,8 @@
           "RangeType" : "ALERT",
           "RangeValue" : 1,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_ALERT_DESC_01"
+          "RangeDesc" : "SI_BATTLE_ALERT_DESC_CHANGE_01",
+          "IsRangeBattleSkip" : true
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -29,7 +31,8 @@
           "RangeType" : "ALERT",
           "RangeValue" : 2,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_ALERT_DESC_02"
+          "RangeDesc" : "SI_BATTLE_ALERT_DESC_CHANGE_02",
+          "IsRangeBattleSkip" : true
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -39,7 +42,8 @@
           "RangeType" : "ALERT",
           "RangeValue" : 3,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_ALERT_DESC_03"
+          "RangeDesc" : "SI_BATTLE_ALERT_DESC_CHANGE_03",
+          "IsRangeBattleSkip" : true
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -49,7 +53,8 @@
           "RangeType" : "ALERT",
           "RangeValue" : 4,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_ALERT_DESC_04"
+          "RangeDesc" : "SI_BATTLE_ALERT_DESC_CHANGE_04",
+          "IsRangeBattleSkip" : true
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -59,7 +64,8 @@
           "RangeType" : "ALERT",
           "RangeValue" : 5,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_ALERT_DESC_05"
+          "RangeDesc" : "SI_BATTLE_ALERT_DESC_CHANGE_05",
+          "IsRangeBattleSkip" : true
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -68,8 +74,10 @@
           "UnderBattlePowerMax" : 2200,
           "RangeType" : "HARD",
           "RangeValue" : 1,
+          "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_HARD_DESC_01"
+          "RangeDesc" : "SI_BATTLE_HARD_DESC_CHANGE_01",
+          "IsRangeBattleSkip" : false
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -78,8 +86,10 @@
           "UnderBattlePowerMax" : 2400,
           "RangeType" : "HARD",
           "RangeValue" : 2,
+          "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_HARD_DESC_02"
+          "RangeDesc" : "SI_BATTLE_HARD_DESC_CHANGE_02",
+          "IsRangeBattleSkip" : false
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -88,8 +98,10 @@
           "UnderBattlePowerMax" : 2600,
           "RangeType" : "HARD",
           "RangeValue" : 3,
+          "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_HARD_DESC_03"
+          "RangeDesc" : "SI_BATTLE_HARD_DESC_CHANGE_03",
+          "IsRangeBattleSkip" : false
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -98,8 +110,10 @@
           "UnderBattlePowerMax" : 2800,
           "RangeType" : "HARD",
           "RangeValue" : 4,
+          "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_HARD_DESC_04"
+          "RangeDesc" : "SI_BATTLE_HARD_DESC_CHANGE_04",
+          "IsRangeBattleSkip" : false
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -108,8 +122,10 @@
           "UnderBattlePowerMax" : 3000,
           "RangeType" : "HARD",
           "RangeValue" : 5,
+          "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_HARD_DESC_05"
+          "RangeDesc" : "SI_BATTLE_HARD_DESC_CHANGE_05",
+          "IsRangeBattleSkip" : false
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -120,7 +136,8 @@
           "RangeValue" : 1,
           "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_VERY_HARD_DESC_01"
+          "RangeDesc" : "SI_BATTLE_VERY_HARD_DESC_CHANGE_01",
+          "IsRangeBattleSkip" : false
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -131,7 +148,8 @@
           "RangeValue" : 2,
           "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_VERY_HARD_DESC_02"
+          "RangeDesc" : "SI_BATTLE_VERY_HARD_DESC_CHANGE_02",
+          "IsRangeBattleSkip" : false
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -142,7 +160,8 @@
           "RangeValue" : 3,
           "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_VERY_HARD_DESC_03"
+          "RangeDesc" : "SI_BATTLE_VERY_HARD_DESC_CHANGE_03",
+          "IsRangeBattleSkip" : false
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -153,7 +172,8 @@
           "RangeValue" : 4,
           "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_VERY_HARD_DESC_04"
+          "RangeDesc" : "SI_BATTLE_VERY_HARD_DESC_CHANGE_04",
+          "IsRangeBattleSkip" : false
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -164,7 +184,8 @@
           "RangeValue" : 5,
           "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_VERY_HARD_DESC_05"
+          "RangeDesc" : "SI_BATTLE_VERY_HARD_DESC_CHANGE_05",
+          "IsRangeBattleSkip" : false
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -175,7 +196,8 @@
           "RangeValue" : 1,
           "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_VILLAINY_DESC_01"
+          "RangeDesc" : "SI_BATTLE_VILLAINY_DESC_CHANGE_01",
+          "IsRangeBattleSkip" : false
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -186,7 +208,8 @@
           "RangeValue" : 2,
           "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_VILLAINY_DESC_02"
+          "RangeDesc" : "SI_BATTLE_VILLAINY_DESC_CHANGE_02",
+          "IsRangeBattleSkip" : false
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -197,7 +220,8 @@
           "RangeValue" : 3,
           "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_VILLAINY_DESC_03"
+          "RangeDesc" : "SI_BATTLE_VILLAINY_DESC_CHANGE_03",
+          "IsRangeBattleSkip" : false
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -208,7 +232,8 @@
           "RangeValue" : 4,
           "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_VILLAINY_DESC_04"
+          "RangeDesc" : "SI_BATTLE_VILLAINY_DESC_CHANGE_04",
+          "IsRangeBattleSkip" : false
         },
         {
           "ContentsTag" : "MAIN_OPEN",
@@ -219,7 +244,8 @@
           "RangeValue" : 5,
           "BattlePowerFontColorChange" : true,
           "IsBattlePowerPopup" : true,
-          "RangeDesc" : "SI_BATTLE_VILLAINY_DESC_05"
+          "RangeDesc" : "SI_BATTLE_VILLAINY_DESC_CHANGE_05",
+          "IsRangeBattleSkip" : false
         }
     ]
 }

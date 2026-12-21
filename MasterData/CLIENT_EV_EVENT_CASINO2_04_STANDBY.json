@@ -17,7 +17,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_KNIGHT",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "킁킁… 달콤한 냄새…",
+      "UnitTalk_ENG": "*Sniff, sniff*... Something smells sweet...",
       "UnitTalk_JPN": "クンクン…甘い香り…",
+      "UnitTalk_CHN": "嗅嗅…甜甜的味道…",
+      "UnitTalk_TWN": "嗅嗅…甜甜的味道…",
       "UnitTalk_FRA": "Snif, snif… Une odeur sucrée…",
       "UnitTalk_DEU": "Schnüffel, schnüffel… Ein süßer Geruch…",
       "UnitTalk_ESP": "Snif, snif… Qué dulce aroma…",
@@ -25,7 +28,6 @@
       "UnitTalk_THA": "ฟุดฟิด… กลิ่นหอมหวาน…",
       "UnitTalk_IND": "Hmph, hmph… Bau manis…",
       "UnitTalk_VIE": "Khịt khịt… Mùi ngọt ngào…",
-      "UnitTalk_HIN": "सूँघ-सूँघ… मीठी खुशबू…",
       "TalkTime": 0.03
     },
     {
@@ -36,7 +38,10 @@
       "UnitMotion": "SAD",
       "EmotionEffect": "STRESS",
       "UnitTalk_KOR": "하필 이럴 때 달콤한 냄새라니… 배고파졌어요…",
+      "UnitTalk_ENG": "Of all times to smell something sweet... It's making me hungry...",
       "UnitTalk_JPN": "こんな時に甘い香りだなんて…お腹が空いてきちゃいました…",
+      "UnitTalk_CHN": "偏偏在这种时候闻到甜甜的味道…肚子好饿…",
+      "UnitTalk_TWN": "偏偏在這種時候聞到甜甜的味道…肚子好餓…",
       "UnitTalk_FRA": "Pourquoi une odeur sucrée, justement à ce moment-là… J'ai faim…",
       "UnitTalk_DEU": "Ausgerechnet jetzt dieser süße Geruch… Ich habe Hunger…",
       "UnitTalk_ESP": "¡Un aroma tan dulce, justo ahora!... Me ha dado hambre…",
@@ -44,7 +49,6 @@
       "UnitTalk_THA": "ทำไมต้องมีกลิ่นหอมหวานตอนนี้ด้วยนะ… หิวเลยค่ะ…",
       "UnitTalk_IND": "Kenapa harus ada bau manis di saat seperti ini… Aku jadi lapar…",
       "UnitTalk_VIE": "Sao lại là mùi ngọt ngào vào lúc này chứ… Tôi đói bụng quá…",
-      "UnitTalk_HIN": "ठीक इसी समय मीठी खुशबू… मुझे भूख लग गई है…",
       "TalkTime": 0.03
     },
     {
@@ -52,7 +56,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "샤를의 말대로, 문을 열자마자 밀려드는 지독하리만큼 달콤한 냄새에 숨이 막힐 것 같았다.",
-      "UnitTalk_JPN": "シャルルの言う通り、扉を開けた途端に押し寄せてきたのは\\nむせ返るほどに甘い香りだった。",
+      "UnitTalk_ENG": "Just as Charlotte said, a suffocating sweetness washed over us the moment the door opened.",
+      "UnitTalk_JPN": "シャルルの言う通り、扉を開けた途端に押し寄せてきたのは\nむせ返るほどに甘い香りだった。",
+      "UnitTalk_CHN": "正如夏尔所说，一开门就有一股浓烈到令人窒息的甜美香气扑鼻而来。",
+      "UnitTalk_TWN": "正如夏爾所說，一開門就有一股濃烈到令人窒息的甜美香氣撲鼻而來。",
       "UnitTalk_FRA": "Comme Charles l'avait dit, dès que la porte s'est ouverte, une odeur douce et entêtante nous a envahis, à en couper le souffle.",
       "UnitTalk_DEU": "Wie Charles sagte, strömte ein unerträglich süßer Geruch herein, sobald wir die Tür öffneten, und es fühlte sich an, als würde mir der Atem stocken.",
       "UnitTalk_ESP": "Tal como dijo Charles, al abrir la puerta, el dulce aroma era tan intenso que me ahogaba.",
@@ -60,7 +67,6 @@
       "UnitTalk_THA": "ตามที่ชาร์ลบอก พอเปิดประตูออก กลิ่นหอมหวานที่รุนแรงจนแทบหยุดหายใจก็โชยเข้ามาจนรู้สึกอึดอัด",
       "UnitTalk_IND": "Seperti yang Charles katakan, begitu pintu terbuka, aroma manis yang begitu kuat langsung menyeruak, membuatku hampir sesak napas.",
       "UnitTalk_VIE": "Đúng như Charles nói, ngay khi mở cửa, một mùi hương ngọt ngào đến ngột ngạt ập vào, khiến tôi gần như không thở được.",
-      "UnitTalk_HIN": "चार्ल्स के कहने पर, जैसे ही दरवाज़ा खुला, मीठी खुशबू इतनी तेज़ थी कि मेरा दम घुटने लगा।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -72,15 +78,17 @@
         {
           "Uid": 1,
           "JumpAnchorStringId_KOR": "여긴 분명…",
+          "JumpAnchorStringId_ENG": "This is...",
           "JumpAnchorStringId_JPN": "ここは、たしか…",
+          "JumpAnchorStringId_CHN": "这里肯定是…",
+          "JumpAnchorStringId_TWN": "這裡肯定是…",
           "JumpAnchorStringId_FRA": "Ici, c'est clairement…",
           "JumpAnchorStringId_DEU": "Hier ist definitiv…",
           "JumpAnchorStringId_ESP": "Aquí, sin duda…",
           "JumpAnchorStringId_PRT": "Aqui é, com certeza…",
           "JumpAnchorStringId_THA": "ที่นี่ชัดเจนเลย…",
           "JumpAnchorStringId_IND": "Di sini jelas…",
-          "JumpAnchorStringId_VIE": "Chắc chắn đây là…",
-          "JumpAnchorStringId_HIN": "यहाँ निश्चित रूप से…"
+          "JumpAnchorStringId_VIE": "Chắc chắn đây là…"
         }
       ]
     },
@@ -90,7 +98,10 @@
       "WaitTime": 0.0,
       "CutsceneClear": "CLEARUNIT",
       "UnitTalk_KOR": "주위를 둘러보니 조명이 비치는 곳엔 무대가 있었고, 어두운 객석에는 사람들이 앉아 있었다.",
-      "UnitTalk_JPN": "辺りを見渡すと、照明に照らされたステージがあり\\n暗い客席には人々が座っていた。",
+      "UnitTalk_ENG": "I looked around. Lights illuminated the stage, while people sat in the dim seating beyond it.",
+      "UnitTalk_JPN": "辺りを見渡すと、照明に照らされたステージがあり\n暗い客席には人々が座っていた。",
+      "UnitTalk_CHN": "环顾四周，灯光照耀之处设有舞台，而昏暗的观众席上则坐满了人。",
+      "UnitTalk_TWN": "環顧四周，燈光照耀之處設有舞台，而昏暗的觀眾席上則坐滿了人。",
       "UnitTalk_FRA": "En regardant autour de nous, il y avait une scène éclairée et des gens assis dans les sièges sombres.",
       "UnitTalk_DEU": "Als ich mich umsah, war dort eine Bühne, die beleuchtet war, und im dunklen Zuschauerraum saßen Menschen.",
       "UnitTalk_ESP": "Al mirar alrededor, vi un escenario iluminado y gente sentada en las butacas oscuras.",
@@ -98,7 +109,6 @@
       "UnitTalk_THA": "เมื่อมองไปรอบๆ ก็เห็นเวทีที่มีแสงไฟส่องถึง และมีผู้คนนั่งอยู่ในที่นั่งผู้ชมที่มืดมิด",
       "UnitTalk_IND": "Saat aku melihat sekeliling, ada panggung di bawah sorotan lampu, dan orang-orang duduk di kursi penonton yang gelap.",
       "UnitTalk_VIE": "Nhìn quanh, tôi thấy một sân khấu được chiếu sáng và những người đang ngồi ở khu vực khán giả tối tăm.",
-      "UnitTalk_HIN": "चारों ओर देखने पर, रोशनी से जगमगाते हुए एक मंच था, और अंधेरे दर्शक दीर्घा में लोग बैठे थे।",
       "TalkTime": 0.03
     },
     {
@@ -107,7 +117,10 @@
       "WaitTime": 0.0,
       "CameraOffset": "TWIN_5",
       "UnitTalk_KOR": "지난번에는 무대로 올라가서 몰랐는데, 여긴 확실히-",
+      "UnitTalk_ENG": "I hadn't noticed last time, since I'd gone up onstage, but this was definitely...",
       "UnitTalk_JPN": "前回はステージ側にいたから気づかなかったが、ここは確実に──",
+      "UnitTalk_CHN": "上次是直接走上舞台所以没发现，这里确实——",
+      "UnitTalk_TWN": "上次是直接走上舞台所以沒發現，這裡確實——",
       "UnitTalk_FRA": "La dernière fois, j'étais sur scène, donc je ne savais pas, mais ici, c'est vraiment…",
       "UnitTalk_DEU": "Letztes Mal war ich auf der Bühne und habe es nicht gemerkt, aber hier ist es definitiv –",
       "UnitTalk_ESP": "La última vez subí al escenario y no me di cuenta, pero aquí, definitivamente...",
@@ -115,7 +128,6 @@
       "UnitTalk_THA": "ครั้งที่แล้วขึ้นไปบนเวทีเลยไม่รู้ แต่ที่นี่ชัดเจนเลยว่า-",
       "UnitTalk_IND": "Terakhir kali aku tidak tahu karena naik ke panggung, tapi di sini jelas-",
       "UnitTalk_VIE": "Lần trước lên sân khấu nên không biết, nhưng ở đây chắc chắn là…",
-      "UnitTalk_HIN": "पिछली बार जब मैं मंच पर थी तो मुझे पता नहीं चला, लेकिन यह निश्चित रूप से—",
       "TalkTime": 0.03
     },
     {
@@ -126,15 +138,17 @@
         {
           "Uid": 1,
           "JumpAnchorStringId_KOR": "딥 필드의 홀이잖아…",
+          "JumpAnchorStringId_ENG": "The hall of Deep Field.",
           "JumpAnchorStringId_JPN": "ディープフィールドのホールじゃないか…",
+          "JumpAnchorStringId_CHN": "不就是深域的大厅吗…？",
+          "JumpAnchorStringId_TWN": "不就是深域的大廳嗎…？",
           "JumpAnchorStringId_FRA": "C'est le hall de Deep Field…",
           "JumpAnchorStringId_DEU": "Das ist doch die Halle von Deep Field…",
           "JumpAnchorStringId_ESP": "¡Es la sala del Deep Field!",
           "JumpAnchorStringId_PRT": "É o salão do Deep Field…",
           "JumpAnchorStringId_THA": "ดีปฟิลด์ฮอลล์นี่นา…",
           "JumpAnchorStringId_IND": "Ini wilayah Deep Field, kan…",
-          "JumpAnchorStringId_VIE": "Đây là đại sảnh Deep Field mà…",
-          "JumpAnchorStringId_HIN": "यह डीप फील्ड का हॉल है..."
+          "JumpAnchorStringId_VIE": "Đây là đại sảnh của Deep Field mà…"
         }
       ]
     },
@@ -146,7 +160,10 @@
       "UnitMotion": "SAD",
       "UnitPos": "POS2",
       "UnitTalk_KOR": "홀로 이어지는 통로일 줄은 몰랐네요. 하지만 생각보다 관객이 많은걸요.",
+      "UnitTalk_ENG": "So that corridor connects to the hall. I wasn't expecting that... or such a large audience.",
       "UnitTalk_JPN": "ホールへと続く通路だとは思いませんでした。\nそれにしても、想像以上に観客がたくさんいるのですね。",
+      "UnitTalk_CHN": "没想到是通往大厅的通道呢，不过观众比想像中还要多。",
+      "UnitTalk_TWN": "沒想到是通往大廳的通道呢，不過觀眾比想像中還要多。",
       "UnitTalk_FRA": "Je ne savais pas que c'était un passage menant à la salle. Mais il y a plus de spectateurs que je ne le pensais.",
       "UnitTalk_DEU": "Ich wusste nicht, dass es ein Gang zur Halle ist. Aber es sind mehr Zuschauer, als ich dachte.",
       "UnitTalk_ESP": "No sabía que era un pasillo que llevaba a la sala. Pero hay más público de lo que pensaba.",
@@ -154,7 +171,6 @@
       "UnitTalk_THA": "ไม่คิดเลยว่าจะ เป็นทางเดินที่เชื่อมไปถึงฮอลล์… แต่คนดูเยอะกว่าที่คิดนะคะ",
       "UnitTalk_IND": "Aku tidak menyangka ini adalah lorong yang mengarah ke aula. Tapi penontonnya lebih banyak dari yang kukira.",
       "UnitTalk_VIE": "Tôi không ngờ đây là một lối đi dẫn đến hội trường. Nhưng có vẻ có nhiều khán giả hơn tôi nghĩ.",
-      "UnitTalk_HIN": "मुझे नहीं पता था कि यह हॉल में जाने वाला रास्ता होगा। लेकिन उम्मीद से ज़्यादा दर्शक हैं।",
       "TalkTime": 0.03
     },
     {
@@ -168,7 +184,10 @@
       "UnitPos": "POS1",
       "EmotionEffect": "QMARK",
       "UnitTalk_KOR": "공녀님도 여길 알고 계세요?",
+      "UnitTalk_ENG": "Are you familiar with this place?",
       "UnitTalk_JPN": "公女様もここをご存知なんですか？",
+      "UnitTalk_CHN": "公女也知道这里吗？",
+      "UnitTalk_TWN": "公女也知道這裡嗎？",
       "UnitTalk_FRA": "Mademoiselle la Duchesse, vous connaissez aussi cet endroit ?",
       "UnitTalk_DEU": "Wussten auch Sie, Prinzessin, davon?",
       "UnitTalk_ESP": "¿Usted también conoce este lugar, Princesa?",
@@ -176,7 +195,6 @@
       "UnitTalk_THA": "ท่านหญิงก็รู้จักที่นี่ด้วยเหรอคะ?",
       "UnitTalk_IND": "Putri juga tahu tempat ini?",
       "UnitTalk_VIE": "Công chúa cũng biết nơi này sao?",
-      "UnitTalk_HIN": "क्या राजकुमारी भी इसे जानती हैं?",
       "TalkTime": 0.03
     },
     {
@@ -186,7 +204,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "<color=#F7BE45>황금 초콜릿</color>이 나타나는 이벤트가 여기서 진행될 예정이었으니까.",
+      "UnitTalk_ENG": "This is where they were planning to hold the event featuring the <color=#F7BE45>golden chocolate</color>.",
       "UnitTalk_JPN": "<color=#F7BE45>ゴールデンチョコレート</color>がお披露目されるイベントが\nここで開催される予定だったのよ。",
+      "UnitTalk_CHN": "因为<color=#F7BE45>黄金巧克力</color>登场的活动原本预定要在这里举行。",
+      "UnitTalk_TWN": "因為<color=#F7BE45>黃金巧克力</color>登場的活動原本預定要在這裡舉行。",
       "UnitTalk_FRA": "Parce que l'événement où le <color=#F7BE45>chocolat doré</color> devait apparaître était prévu ici.",
       "UnitTalk_DEU": "Weil hier ein Event stattfinden sollte, bei dem die <color=#F7BE45>Goldene Schokolade</color> erscheint.",
       "UnitTalk_ESP": "Porque aquí se iba a celebrar el evento donde aparecería el <color=#F7BE45>Chocolate Dorado</color>.",
@@ -194,7 +215,6 @@
       "UnitTalk_THA": "เพราะอีเวนต์ที่ <color=#F7BE45>ช็อกโกแลตทองคำ</color> จะปรากฏตัว มีกำหนดจัดขึ้นที่นี่ไงล่ะ",
       "UnitTalk_IND": "Karena acara di mana <color=#F7BE45>Cokelat Emas</color> akan muncul, memang dijadwalkan di sini.",
       "UnitTalk_VIE": "Vì sự kiện <color=#F7BE45>Chocolate Vàng</color> sẽ được tổ chức ở đây mà.",
-      "UnitTalk_HIN": "क्योंकि <color=#F7BE45>गोल्डन चॉकलेट</color> का कार्यक्रम यहीं होने वाला था।",
       "TalkTime": 0.03
     },
     {
@@ -211,7 +231,10 @@
       "WaitTime": 0.0,
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitTalk_KOR": "하지만 초콜릿이 사라진 이상 행사를 열 수 없을 텐데…",
+      "UnitTalk_ENG": "But with the chocolate missing, they shouldn't be able to hold the event...",
       "UnitTalk_JPN": "でもチョコレートが消えた以上、イベントは中止になるはず…",
+      "UnitTalk_CHN": "不过既然巧克力已经消失了，应该无法举办活动才对…",
+      "UnitTalk_TWN": "不過既然巧克力已經消失了，應該無法舉辦活動才對…",
       "UnitTalk_FRA": "Mais si le chocolat a disparu, l'événement ne peut pas avoir lieu…",
       "UnitTalk_DEU": "Aber da die Schokolade verschwunden ist, kann das Event nicht stattfinden…",
       "UnitTalk_ESP": "Pero si el chocolate ha desaparecido, no podremos celebrar el evento…",
@@ -219,7 +242,6 @@
       "UnitTalk_THA": "แต่ถ้าช็อกโกแลตหายไปแล้ว ก็คงจัดงานไม่ได้สินะคะ…",
       "UnitTalk_IND": "Tapi karena cokelatnya sudah hilang, acara tidak bisa diadakan…",
       "UnitTalk_VIE": "Nhưng nếu chocolate đã biến mất thì không thể tổ chức sự kiện được…",
-      "UnitTalk_HIN": "लेकिन चॉकलेट के गायब होने के बाद, कार्यक्रम नहीं हो पाएगा…",
       "TalkTime": 0.03
     },
     {
@@ -229,7 +251,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_KNIGHT",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "앗! 저기, 무대 위에 누가 올라왔어요!",
+      "UnitTalk_ENG": "Oh! Look, there's someone up on the stage!",
       "UnitTalk_JPN": "あっ！見てください、ステージに誰かが現れました！",
+      "UnitTalk_CHN": "啊！你们看，有人站到舞台上了！",
+      "UnitTalk_TWN": "啊！你們看，有人站到舞台上了！",
       "UnitTalk_FRA": "Ah ! Regardez, quelqu'un est monté sur scène !",
       "UnitTalk_DEU": "Oh! Da! Jemand ist auf die Bühne gegangen!",
       "UnitTalk_ESP": "¡Ah! ¡Mire, alguien ha subido al escenario!",
@@ -237,7 +262,6 @@
       "UnitTalk_THA": "อ๊ะ! นั่นไง มีใครบางคนขึ้นไปบนเวทีแล้วค่ะ!",
       "UnitTalk_IND": "Astaga! Lihat, ada seseorang di atas panggung!",
       "UnitTalk_VIE": "Á! Nhìn kìa, có ai đó lên sân khấu!",
-      "UnitTalk_HIN": "अरे! वहाँ, मंच पर कोई आया है!",
       "TalkTime": 0.03
     },
     {
@@ -247,7 +271,10 @@
       "CameraOffset": "TWIN_4",
       "CameraOffsetTime": "FA",
       "UnitTalk_KOR": "샤를이 가리킨 곳으로 시선을 돌리니, 사회자가 무대 위에 올라와 있었다.",
+      "UnitTalk_ENG": "I looked where Charlotte was pointing and saw that the host had taken the stage.",
       "UnitTalk_JPN": "シャルルが指差した先には、司会者が立っていた。",
+      "UnitTalk_CHN": "顺着夏尔指的方向看去，一名主持人站到了舞台上。",
+      "UnitTalk_TWN": "順著夏爾指的方向看去，一名主持人站到了舞台上。",
       "UnitTalk_FRA": "Quand j'ai tourné mon regard vers l'endroit que Charles montrait, l'animateur était monté sur scène.",
       "UnitTalk_DEU": "Als ich meinen Blick dorthin richtete, wohin Charles zeigte, stand der Moderator auf der Bühne.",
       "UnitTalk_ESP": "Dirigí la mirada hacia donde Charles señalaba, y vi a un presentador en el escenario.",
@@ -255,7 +282,6 @@
       "UnitTalk_THA": "เมื่อหันไปมองตามที่ชาร์ลชี้ ก็เห็นพิธีกรขึ้นไปยืนอยู่บนเวที",
       "UnitTalk_IND": "Ketika aku menoleh ke arah yang ditunjuk Charles, seorang pembawa acara sudah berdiri di atas panggung.",
       "UnitTalk_VIE": "Tôi nhìn theo hướng Charles chỉ, thấy người dẫn chương trình đang đứng trên sân khấu.",
-      "UnitTalk_HIN": "चार्ल्स ने जिस ओर इशारा किया, उस ओर देखने पर, उद्घोषक मंच पर खड़ा था।",
       "TalkTime": 0.03
     },
     {
@@ -268,7 +294,10 @@
       ],
       "UnitPos": "POS9",
       "UnitTalk_KOR": "고옫… 행사가… 진행될 예정입니다. ",
+      "UnitTalk_ENG": "The event... will begin... shooortly.",
       "UnitTalk_JPN": "まもなく…イベントを…開始いたします。",
+      "UnitTalk_CHN": "活动…即…将开始。",
+      "UnitTalk_TWN": "活動…即…將開始。",
       "UnitTalk_FRA": "Bientôt… l'événement… va commencer.",
       "UnitTalk_DEU": "Bald… wird das Event… beginnen.",
       "UnitTalk_ESP": "Pronto… el evento… dará comienzo.",
@@ -276,7 +305,6 @@
       "UnitTalk_THA": "อีกไม่นาน… งาน… จะเริ่มขึ้นแล้วครับ",
       "UnitTalk_IND": "Segera… acara… akan dimulai.",
       "UnitTalk_VIE": "Chẳng mấy chốc… sự kiện… sẽ bắt đầu.",
-      "UnitTalk_HIN": "जल्द ही… कार्यक्रम… शुरू होने वाला है।",
       "TalkTime": 0.03
     },
     {
@@ -288,7 +316,10 @@
         "SI_EMCEE"
       ],
       "UnitTalk_KOR": "귀빈 여러분께서는… 한 분도 빠짐없이 객석에 착석하시길 부탁드립니다.",
+      "UnitTalk_ENG": "We ask that... every one of you... take a seaaat... in the audience.",
       "UnitTalk_JPN": "ご来場の皆様は…ご着席願います。",
+      "UnitTalk_CHN": "请各位贵宾…务必全员就座。",
+      "UnitTalk_TWN": "請各位貴賓…務必全員就座。",
       "UnitTalk_FRA": "Nous demandons… à tous les invités… de bien vouloir s'asseoir dans l'auditorium.",
       "UnitTalk_DEU": "Sehr geehrte Gäste… bitte nehmen Sie alle… im Zuschauerraum Platz.",
       "UnitTalk_ESP": "Les rogamos a todos los distinguidos invitados… que tomen asiento en la audiencia sin excepción.",
@@ -296,7 +327,6 @@
       "UnitTalk_THA": "แขกผู้มีเกียรติทุกท่าน… กรุณานั่งประจำที่ให้ครบทุกท่านด้วยครับ",
       "UnitTalk_IND": "Para tamu terhormat… dimohon untuk duduk di kursi penonton.",
       "UnitTalk_VIE": "Kính mời quý vị khách quý… vui lòng an tọa tại khán đài, không thiếu một ai.",
-      "UnitTalk_HIN": "सभी गणमान्य व्यक्तियों से… अनुरोध है कि वे दर्शक दीर्घा में अपनी-अपनी सीटों पर बैठ जाएँ।",
       "TalkTime": 0.03
     },
     {
@@ -308,7 +338,10 @@
         "SI_EMCEE"
       ],
       "UnitTalk_KOR": "입구 쪽에 계신 귀빈께서도오… 편히 자리에 착석해 주시면 감사하겠습니다…",
+      "UnitTalk_ENG": "Our distinguished guests at the doooor... kindly settle into your seats as weeell...",
       "UnitTalk_JPN": "入口付近におられる方も…どうぞお席へ…",
+      "UnitTalk_CHN": "位于入口处的贵宾…也麻烦你们尽快就座…",
+      "UnitTalk_TWN": "位於入口處的貴賓…也麻煩你們盡快就座…",
       "UnitTalk_FRA": "Nous serions reconnaissants si les invités près de l'entrée… voulaient bien s'asseoir confortablement…",
       "UnitTalk_DEU": "Auch die Gäste am Eingang… werden gebeten, bequem Platz zu nehmen…",
       "UnitTalk_ESP": "También a los distinguidos invitados que se encuentran cerca de la entrada… les agradeceríamos que tomen asiento cómodamente…",
@@ -316,7 +349,6 @@
       "UnitTalk_THA": "แขกผู้มีเกียรติที่อยู่ทางเข้า… กรุณานั่งประจำที่อย่างสบายใจด้วยครับ…",
       "UnitTalk_IND": "Para tamu terhormat yang berada di dekat pintu masuk… mohon untuk duduk dengan nyaman.",
       "UnitTalk_VIE": "Kính mời quý vị khách quý ở gần lối vào… cũng vui lòng an tọa…",
-      "UnitTalk_HIN": "प्रवेश द्वार के पास बैठे गणमान्य व्यक्तियों से भी… अनुरोध है कि वे आराम से अपनी सीटों पर बैठ जाएँ…",
       "TalkTime": 0.03
     },
     {
@@ -327,7 +359,10 @@
       "CameraOffset": "TWIN_1",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "네, 넵! 죄송합니다-!",
+      "UnitTalk_ENG": "O-Of course! Sorry!",
       "UnitTalk_JPN": "は、はいっ！すみませーん！",
+      "UnitTalk_CHN": "是、是的！非常抱歉——！",
+      "UnitTalk_TWN": "是、是的！非常抱歉——！",
       "UnitTalk_FRA": "Oui, oui ! Pardon- !",
       "UnitTalk_DEU": "Ja, ja! Entschuldigung-!",
       "UnitTalk_ESP": "¡Sí, sí! ¡Lo siento…!",
@@ -335,7 +370,6 @@
       "UnitTalk_THA": "ค่ะ, ค่ะ! ขอโทษค่ะ-!",
       "UnitTalk_IND": "Ya, siap! Maaf-!",
       "UnitTalk_VIE": "Vâng, vâng! Xin lỗi ạ-!",
-      "UnitTalk_HIN": "हाँ, हाँ! माफ़ करना-!",
       "TalkTime": 0.03
     },
     {
@@ -346,7 +380,10 @@
       "CameraOffsetTime": "FA",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "그렇게 우렁차게 대답하지 않아도 돼, 샤를.",
+      "UnitTalk_ENG": "You don't have to answer so loudly, Charlotte.",
       "UnitTalk_JPN": "シャルル、そんな大声で返事しなくていいのよ。",
+      "UnitTalk_CHN": "不用回答得那么大声啦，夏尔。",
+      "UnitTalk_TWN": "不用回答得那麼大聲啦，夏爾。",
       "UnitTalk_FRA": "Tu n'as pas besoin de répondre si fort, Charles.",
       "UnitTalk_DEU": "Du musst nicht so laut antworten, Charles.",
       "UnitTalk_ESP": "No tienes que responder tan fuerte, Charles.",
@@ -354,7 +391,6 @@
       "UnitTalk_THA": "ไม่ต้องตอบเสียงดังขนาดนั้นก็ได้ ชาร์ล",
       "UnitTalk_IND": "Tidak perlu menjawab sekeras itu, Charles.",
       "UnitTalk_VIE": "Không cần phải trả lời to như vậy đâu, Charles.",
-      "UnitTalk_HIN": "इतनी ज़ोर से जवाब देने की ज़रूरत नहीं है, चार्ल्स।",
       "TalkTime": 0.03
     },
     {
@@ -364,7 +400,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_KNIGHT",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "헤헤… 어쩐지 습관이 돼서요. 죄송합니다!",
+      "UnitTalk_ENG": "Hehe... I do it out of habit, I guess. Sorry!",
       "UnitTalk_JPN": "えへへ…すみません、つい癖で。",
+      "UnitTalk_CHN": "嘿嘿…不知不觉就变成习惯了，抱歉！",
+      "UnitTalk_TWN": "嘿嘿…不知不覺就變成習慣了，抱歉！",
       "UnitTalk_FRA": "Héhé… C'est devenu une habitude. Pardon !",
       "UnitTalk_DEU": "Hehe… Es ist mir zur Gewohnheit geworden. Entschuldigung!",
       "UnitTalk_ESP": "Jeje… Es que ya se me hizo costumbre. ¡Lo siento!",
@@ -372,7 +411,6 @@
       "UnitTalk_THA": "ฮิฮิ… พอดีว่ามันติดเป็นนิสัยไปแล้วค่ะ ขอโทษด้วยนะคะ!",
       "UnitTalk_IND": "Hehehe… Entah kenapa jadi kebiasaan. Maafkan saya!",
       "UnitTalk_VIE": "Hehe… Xin lỗi ạ! Có vẻ như nó đã thành thói quen rồi.",
-      "UnitTalk_HIN": "हेहे… यह मेरी आदत बन गई है। माफ़ करना!",
       "TalkTime": 0.03
     },
     {
@@ -382,7 +420,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "…단장님, 일단 저희도 자리에 앉죠. 사람들이 전부 이쪽을 쳐다보고 있어요.",
+      "UnitTalk_ENG": "Captain, let's take our seats for now. Everyone is staring this way.",
       "UnitTalk_JPN": "…団長、ひとまずわたくしたちも座りましょう。皆がこちらを見ています。",
+      "UnitTalk_CHN": "…团长，总之我们也先坐下吧，所有人都在看这边了。",
+      "UnitTalk_TWN": "…團長，總之我們也先坐下吧，所有人都在看這邊了。",
       "UnitTalk_FRA": "…Capitaine, asseyons-nous d'abord. Tout le monde nous regarde.",
       "UnitTalk_DEU": "…Anführer, setzen wir uns erst mal. Alle starren uns an.",
       "UnitTalk_ESP": "…Capitán, por favor, siéntense primero. Todos nos están mirando.",
@@ -390,7 +431,6 @@
       "UnitTalk_THA": "…หัวหน้าคะ พวกเราไปนั่งที่กันเถอะค่ะ ทุกคนมองมาทางนี้หมดแล้ว",
       "UnitTalk_IND": "…Komandan, mari kita duduk dulu. Semua orang melihat ke arah sini.",
       "UnitTalk_VIE": "…Đội trưởng, trước tiên chúng ta hãy ngồi xuống. Mọi người đều đang nhìn về phía này.",
-      "UnitTalk_HIN": "…कमांडर, चलो हम भी बैठ जाते हैं। सब हमारी तरफ़ देख रहे हैं।",
       "TalkTime": 0.03
     },
     {
@@ -405,7 +445,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "어차피 밖에서 돌아다니고 있을 경비대원들을 생각하면, 지금 당장 나갈 수도 없었다.",
+      "UnitTalk_ENG": "With guards likely still roaming outside, we couldn't leave right away anyway.",
       "UnitTalk_JPN": "外をうろつく警備隊員のことを考えると、今すぐ飛び出すわけにはいかない。",
+      "UnitTalk_CHN": "反正考虑到外面还在巡逻的警备队员，现在也没办法马上离开。",
+      "UnitTalk_TWN": "反正考慮到外面還在巡邏的警備隊員，現在也沒辦法馬上離開。",
       "UnitTalk_FRA": "De toute façon, vu que les gardes devaient être en patrouille dehors, je ne pouvais pas sortir tout de suite.",
       "UnitTalk_DEU": "Da die Wachen sowieso draußen unterwegs waren, konnten wir jetzt nicht einfach gehen.",
       "UnitTalk_ESP": "De todas formas, pensando en los guardias que andaban afuera, no podía salir en ese momento.",
@@ -413,7 +456,6 @@
       "UnitTalk_THA": "เมื่อคิดถึงเจ้าหน้าที่รักษาความปลอดภัยที่คงกำลังเดินตรวจตราอยู่ข้างนอก ก็ยังออกไปตอนนี้ไม่ได้",
       "UnitTalk_IND": "Mengingat para penjaga yang berkeliaran di luar, kita tidak bisa langsung keluar sekarang.",
       "UnitTalk_VIE": "Dù sao thì, nghĩ đến các nhân viên bảo vệ đang tuần tra bên ngoài, tôi cũng không thể ra ngoài ngay lúc này.",
-      "UnitTalk_HIN": "वैसे भी, बाहर घूम रहे गार्डों को देखते हुए, अभी बाहर नहीं जा सकते थे।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -447,28 +489,32 @@
         {
           "Uid": 1,
           "JumpAnchorStringId_KOR": "응. 잠깐 앉아 있다가…",
+          "JumpAnchorStringId_ENG": "Okay. We'll stay seated for a while...",
           "JumpAnchorStringId_JPN": "うん。少し座ってから…",
+          "JumpAnchorStringId_CHN": "嗯，我们就先坐一下…",
+          "JumpAnchorStringId_TWN": "嗯，我們就先坐一下…",
           "JumpAnchorStringId_FRA": "Hmm. Après s'être assise un instant…",
           "JumpAnchorStringId_DEU": "Hmm. Wir setzen uns kurz hin…",
           "JumpAnchorStringId_ESP": "Uhm. Me sentaré un poco…",
           "JumpAnchorStringId_PRT": "Uhm. Vou esperar um pouco…",
           "JumpAnchorStringId_THA": "อืม… ขอรอนั่งสักพัก…",
           "JumpAnchorStringId_IND": "Hmm. Sebentar lagi…",
-          "JumpAnchorStringId_VIE": "Ừm. Đợi một chút…",
-          "JumpAnchorStringId_HIN": "हाँ। थोड़ी देर बैठने के बाद…"
+          "JumpAnchorStringId_VIE": "Ừm. Đợi một chút…"
         },
         {
           "Uid": 2,
           "JumpAnchorStringId_KOR": "상황을 봐서 조용히 빠져나가자.",
+          "JumpAnchorStringId_ENG": "Then slip out when we get the chance.",
           "JumpAnchorStringId_JPN": "状況を見て、静かに抜け出そう。",
+          "JumpAnchorStringId_CHN": "看情况再悄悄溜走吧。",
+          "JumpAnchorStringId_TWN": "看情況再悄悄溜走吧。",
           "JumpAnchorStringId_FRA": "Observons la situation et éclipsons-nous discrètement.",
           "JumpAnchorStringId_DEU": "Ich werde die Situation beobachten und mich leise davonschleichen.",
           "JumpAnchorStringId_ESP": "Veré la situación y me escabulliré en silencio.",
           "JumpAnchorStringId_PRT": "Vou observar a situação e sair discretamente.",
           "JumpAnchorStringId_THA": "ดูสถานการณ์แล้วค่อยแอบออกไปเงียบ ๆ ดีกว่า",
           "JumpAnchorStringId_IND": "Mari kita lihat situasinya dan menyelinap keluar dengan tenang.",
-          "JumpAnchorStringId_VIE": "Hãy xem xét tình hình và lặng lẽ rút lui.",
-          "JumpAnchorStringId_HIN": "हालात देखकर चुपचाप निकल जाते हैं।"
+          "JumpAnchorStringId_VIE": "Hãy xem xét tình hình và lặng lẽ rút lui."
         }
       ]
     },
@@ -479,7 +525,10 @@
       "CutsceneClear": "CLEARUNIT",
       "CameraOffsetTime": "FA",
       "UnitTalk_KOR": "두 사람과 함께 빈 자리를 찾아 앉으니, 근처에서 들뜬 목소리로 주고받는 이야기가 들려왔다.",
+      "UnitTalk_ENG": "After finding seats for the three of us, I sat down and caught the sound of people chatting close by.",
       "UnitTalk_JPN": "二人と共に空いている席に座ると、近くから浮き足立った話し声が聞こえてきた。",
+      "UnitTalk_CHN": "我和她们两人一起找了个空位坐下，就听到附近传来兴奋的交谈声。",
+      "UnitTalk_TWN": "我和她們兩人一起找了個空位坐下，就聽到附近傳來興奮的交談聲。",
       "UnitTalk_FRA": "En m'asseyant avec les deux autres à une place libre, j'entendis des voix excitées échanger des propos non loin.",
       "UnitTalk_DEU": "Als wir uns mit den beiden auf einen freien Platz setzten, hörten wir in der Nähe aufgeregte Gespräche.",
       "UnitTalk_ESP": "Me senté con las dos en un asiento vacío y escuché las voces emocionadas de la gente que conversaba cerca.",
@@ -487,7 +536,6 @@
       "UnitTalk_THA": "เมื่อหาที่ว่างและนั่งลงพร้อมกับทั้งสองคน ก็ได้ยินเสียงพูดคุยอย่างตื่นเต้นจากบริเวณใกล้เคียง",
       "UnitTalk_IND": "Setelah duduk di kursi kosong bersama kedua orang itu, terdengar percakapan riang dari dekat.",
       "UnitTalk_VIE": "Khi tôi cùng hai người tìm một chỗ trống và ngồi xuống, những câu chuyện hào hứng trao đổi gần đó vọng đến tai tôi.",
-      "UnitTalk_HIN": "दोनों के साथ एक खाली जगह पर बैठने पर, पास से उत्साहित आवाज़ों में बातचीत सुनाई दी।",
       "TalkTime": 0.03
     },
     {
@@ -513,7 +561,10 @@
       "UnitMotion": "SMILE",
       "UnitPos": "POS1",
       "UnitTalk_KOR": "드디어 공개된다니, 너무 기대되네요.",
+      "UnitTalk_ENG": "It's finally being revealed. How exciting!",
       "UnitTalk_JPN": "ついに公開されるなんて、本当に楽しみですね。",
+      "UnitTalk_CHN": "终于要公开了，真是太期待了。",
+      "UnitTalk_TWN": "終於要公開了，真是太期待了。",
       "UnitTalk_FRA": "Enfin révélé, j'ai tellement hâte !",
       "UnitTalk_DEU": "Es wird endlich enthüllt, ich bin so gespannt!",
       "UnitTalk_ESP": "¡Por fin se revela! ¡Qué emoción!",
@@ -521,7 +572,6 @@
       "UnitTalk_THA": "ในที่สุดก็เปิดตัวเสียที ตื่นเต้นมากเลยค่ะ",
       "UnitTalk_IND": "Akhirnya dirilis, saya sangat tidak sabar.",
       "UnitTalk_VIE": "Cuối cùng cũng được công bố, tôi rất mong chờ.",
-      "UnitTalk_HIN": "आखिरकार इसे सार्वजनिक किया जा रहा है, मैं बहुत उत्साहित हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -534,7 +584,10 @@
       ],
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "그러게요. 소문이 정말이라면 얼마를 줘서라도 갖고 말 텐데요.",
+      "UnitTalk_ENG": "Likewise. If the rumors prove true, I'll pay any price to have it.",
       "UnitTalk_JPN": "ええ。噂が本当なら、いくら払っても手に入れたいものです。",
+      "UnitTalk_CHN": "是啊，如果传闻是真的，不管花多少钱我都想得到。",
+      "UnitTalk_TWN": "是啊，如果傳聞是真的，不管花多少錢我都想得到。",
       "UnitTalk_FRA": "Oui, c'est vrai. Si la rumeur est vraie, je l'aurais même si ça coûte cher.",
       "UnitTalk_DEU": "Ja, wirklich. Wenn die Gerüchte stimmen, würde ich alles dafür geben, es zu bekommen.",
       "UnitTalk_ESP": "Sí. Si los rumores son ciertos, lo compraría sin importar el precio.",
@@ -542,7 +595,6 @@
       "UnitTalk_THA": "นั่นสิคะ ถ้าข่าวลือเป็นจริงล่ะก็ ไม่ว่าจะต้องจ่ายเท่าไหร่ก็จะเอามาให้ได้เลยค่ะ",
       "UnitTalk_IND": "Benar. Jika rumor itu benar, saya akan membelinya berapa pun harganya.",
       "UnitTalk_VIE": "Đúng vậy. Nếu tin đồn là thật, tôi sẽ mua nó dù có phải trả bao nhiêu đi chăng nữa.",
-      "UnitTalk_HIN": "हाँ, मुझे भी। अगर अफवाहें सच हैं, तो मैं इसे किसी भी कीमत पर खरीद लूँगा।",
       "TalkTime": 0.03
     },
     {
@@ -556,7 +608,10 @@
       "UnitMotion": "SERIOUS",
       "EmotionEffect": "QMARK",
       "UnitTalk_KOR": "뭔가 이루고 싶은 게 있으신가 봐요?",
+      "UnitTalk_ENG": "You must have a wish you'd like fulfilled?",
       "UnitTalk_JPN": "何か叶えたい望みがあるようですね。",
+      "UnitTalk_CHN": "看来你有什么想实现的愿望啊？",
+      "UnitTalk_TWN": "看來你有什麼想實現的願望啊？",
       "UnitTalk_FRA": "Vous avez quelque chose que vous voulez accomplir ?",
       "UnitTalk_DEU": "Sie scheinen etwas erreichen zu wollen?",
       "UnitTalk_ESP": "¿Parece que tiene algo que quiere lograr?",
@@ -564,7 +619,6 @@
       "UnitTalk_THA": "ดูเหมือนว่าคุณจะมีบางอย่างที่อยากทำให้สำเร็จใช่ไหมคะ?",
       "UnitTalk_IND": "Sepertinya Anda punya sesuatu yang ingin dicapai?",
       "UnitTalk_VIE": "Có vẻ như cô có điều gì đó muốn đạt được phải không?",
-      "UnitTalk_HIN": "क्या आपकी कोई इच्छा है जिसे आप पूरा करना चाहते हैं?",
       "TalkTime": 0.03
     },
     {
@@ -577,15 +631,17 @@
       ],
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "그럼요. 공허체가 사라진 평화로운 세상을 위해서라면 얼마를 써도 아깝지 않죠.",
+      "UnitTalk_ENG": "Certainly. Money is no object when it comes to creating a world without Voidborns.",
       "UnitTalk_JPN": "空虚体のいない平和な世界のためなら、いくら使っても惜しくありませんから。",
+      "UnitTalk_CHN": "那当然，如果能换来没有虚空体的和平世界，不管花多少钱都不心疼。",
+      "UnitTalk_TWN": "那當然，如果能換來沒有虛空體的和平世界，不管花多少錢都不心疼。",
       "UnitTalk_FRA": "Pour un monde paisible sans l'Étre du Vide, aucune somme n'est trop grande.",
       "UnitTalk_DEU": "Absolut. Für eine friedliche Welt ohne Leerewesen würde ich jeden Preis zahlen.",
       "UnitTalk_ESP": "¡Claro! No me importaría gastar lo que sea por un mundo pacífico sin Nacidos del Vacío.",
       "UnitTalk_PRT": "Claro. Para um mundo pacífico onde os Entes do Vazio desapareceram, qualquer quantia vale a pena.",
       "UnitTalk_THA": "แน่นอนค่ะ เพื่อโลกที่สงบสุขไร้วอยด์บอร์น ไม่ว่าจะใช้เงินเท่าไหร่ก็ไม่เสียดายหรอกค่ะ",
-      "UnitTalk_IND": "Untuk dunia yang damai tanpa keberadaan Voidborn, berapa pun biaya yang dikeluarkan tidak akan sia-sia.",
+      "UnitTalk_IND": "Untuk dunia yang damai tanpa keberadaan Void, berapa pun biaya yang dikeluarkan tidak akan sia-sia.",
       "UnitTalk_VIE": "Tất nhiên rồi. Tôi không tiếc gì cho một thế giới hòa bình không còn Sinh vật Hư Không.",
-      "UnitTalk_HIN": "ज़रूर। शून्य प्राणियों के बिना एक शांतिपूर्ण दुनिया के लिए, मैं कितना भी खर्च करूँ, मुझे कोई अफ़सोस नहीं होगा।",
       "TalkTime": 0.03
     },
     {
@@ -598,7 +654,10 @@
       ],
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "어머. 역시 교양 있으시네요. 저도 마침 같은 소원을 가지고 있었는데, 오호호…",
+      "UnitTalk_ENG": "Oh, such admirable sensibilities. I was wishing for the same thing!",
       "UnitTalk_JPN": "あら、さすが教養がおありですね。\n私も偶然、同じ望みだったのですよ。オホホ…",
+      "UnitTalk_CHN": "哎呀，你真有教养，刚好我也有同样的愿望，呵呵呵…",
+      "UnitTalk_TWN": "哎呀，你真有教養，剛好我也有同樣的願望，呵呵呵…",
       "UnitTalk_FRA": "Oh. Vous êtes vraiment cultivée. J'avais justement le même souhait, hahaha…",
       "UnitTalk_DEU": "Oh. Sie sind wirklich kultiviert. Ich hatte zufällig denselben Wunsch, ohoho…",
       "UnitTalk_ESP": "Oh. Qué educada. Yo también tenía el mismo deseo, jo jo jo…",
@@ -606,7 +665,6 @@
       "UnitTalk_THA": "โอ้โห คุณนี่มีรสนิยมดีจริง ๆ เลยนะคะ บังเอิญว่าฉันก็มีความปรารถนาเดียวกันเลยค่ะ โอะโฮะโฮะ…",
       "UnitTalk_IND": "Oh. Anda memang berbudaya. Saya juga kebetulan memiliki keinginan yang sama, ohoho…",
       "UnitTalk_VIE": "Ôi. Quả nhiên là người có học thức. Tôi cũng có cùng một ước nguyện, ô hô hô…",
-      "UnitTalk_HIN": "ओह। आप वाकई सभ्य हैं। मेरी भी यही इच्छा थी, ओहोहो…",
       "TalkTime": 0.03
     },
     {
@@ -622,7 +680,10 @@
       "UnitMotion": "SAD",
       "UnitPos": "POS9",
       "UnitTalk_KOR": "…네에에, 오래 기다리셨습니다아…",
+      "UnitTalk_ENG": "...Well nooow, thank you all for waaaiting...",
       "UnitTalk_JPN": "…えぇ…お待たせいたしましたぁ…",
+      "UnitTalk_CHN": "…让各位…久等了…",
+      "UnitTalk_TWN": "…讓各位…久等了…",
       "UnitTalk_FRA": "…Ouiii, vous avez attendu longtemps…",
       "UnitTalk_DEU": "…Jaa, Sie haben lange gewartet…",
       "UnitTalk_ESP": "…Síííí, ¡gracias por esperar tanto!",
@@ -630,7 +691,6 @@
       "UnitTalk_THA": "…เอาล่ะครับ ทุกท่านที่รอคอยมานาน…",
       "UnitTalk_IND": "…Ya, ya, terima kasih sudah menunggu lamaaa…",
       "UnitTalk_VIE": "…Vâng, quý vị đã chờ đợi lâu rồi ạ…",
-      "UnitTalk_HIN": "…हाँ, आपने बहुत इंतज़ार किया…",
       "TalkTime": 0.03
     },
     {
@@ -642,7 +702,10 @@
         "SI_EMCEE"
       ],
       "UnitTalk_KOR": "이곳-까지 귀중한 시간을 내어-…",
+      "UnitTalk_ENG": "We would like to express our heartfelt... gratitude...",
       "UnitTalk_JPN": "貴重なお時間を割いて──…",
+      "UnitTalk_CHN": "感谢各位…在百忙之中抽空…",
+      "UnitTalk_TWN": "感謝各位…在百忙之中抽空…",
       "UnitTalk_FRA": "Pour être venus jusqu'ici…",
       "UnitTalk_DEU": "Dass Sie sich die kostbare Zeit genommen haben, hierherzukommen…",
       "UnitTalk_ESP": "A todos los distinguidos invitados que dedicaron su valioso tiempo…",
@@ -650,7 +713,6 @@
       "UnitTalk_THA": "ที่สละเวลาอันมีค่ามาถึงที่นี่…",
       "UnitTalk_IND": "Untuk datang ke sini—meluangkan waktu berharga—…",
       "UnitTalk_VIE": "Đã dành thời gian quý báu đến đây…",
-      "UnitTalk_HIN": "यहाँ तक—अपना कीमती समय निकालकर—…",
       "TalkTime": 0.03
     },
     {
@@ -662,7 +724,10 @@
         "SI_EMCEE"
       ],
       "UnitTalk_KOR": "기꺼이 걸음 해 주신 귀빈 여러분께- 진심으로… 감사드립니다…",
+      "UnitTalk_ENG": "For taking time out of your precious daaay... to join us heeere...",
       "UnitTalk_JPN": "お越しくださった皆様に──心より…感謝申し上げます…",
+      "UnitTalk_CHN": "我向愿意来到这里的贵宾们…致上最诚挚的…谢意…",
+      "UnitTalk_TWN": "我向願意來到這裡的貴賓們…致上最誠摯的…謝意…",
       "UnitTalk_FRA": "À tous les invités qui ont bien voulu faire le déplacement, je vous remercie… sincèrement…",
       "UnitTalk_DEU": "An alle geschätzten Gäste, die sich die Mühe gemacht haben, hierherzukommen – ich danke Ihnen von ganzem Herzen…",
       "UnitTalk_ESP": "…su valioso tiempo para venir hasta aquí… ¡muchas gracias de todo corazón!",
@@ -670,7 +735,6 @@
       "UnitTalk_THA": "แขกผู้มีเกียรติทุกท่านที่กรุณาให้เกียรติมา… ขอขอบคุณจากใจจริง…",
       "UnitTalk_IND": "Kepada para tamu terhormat yang telah bersedia datang—dengan tulus… terima kasih banyak…",
       "UnitTalk_VIE": "Xin chân thành… cảm ơn quý vị khách quý đã không quản ngại đường sá xa xôi…",
-      "UnitTalk_HIN": "उपस्थित सभी गणमान्य व्यक्तियों को—दिल से… धन्यवाद…",
       "TalkTime": 0.03
     },
     {
@@ -678,7 +742,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "왠지 모르게… 사회자의 말투가 조금 어색했다.",
+      "UnitTalk_ENG": "For some reason, the host's delivery sounded a bit awkward.",
       "UnitTalk_JPN": "なんだか…司会者の話し方に違和感を感じた。",
+      "UnitTalk_CHN": "不知为何…主持人的语气听起来有点不自然。",
+      "UnitTalk_TWN": "不知為何…主持人的語氣聽起來有點不自然。",
       "UnitTalk_FRA": "Pour une raison quelconque… le ton de l'animateur était un peu étrange.",
       "UnitTalk_DEU": "Irgendwie… klang die Art des Moderators etwas seltsam.",
       "UnitTalk_ESP": "Por alguna razón… el tono del presentador era un poco incómodo.",
@@ -686,7 +753,6 @@
       "UnitTalk_THA": "ไม่รู้ทำไม… น้ำเสียงของพิธีกรถึงได้ฟังดูแปลก ๆ เล็กน้อย",
       "UnitTalk_IND": "Entah kenapa… cara bicara pembawa acara sedikit canggung.",
       "UnitTalk_VIE": "Không hiểu sao… cách nói chuyện của người dẫn chương trình có chút gượng gạo.",
-      "UnitTalk_HIN": "किसी कारणवश… उद्घोषक का लहजा थोड़ा अजीब था।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -699,7 +765,10 @@
         "SI_EMCEE"
       ],
       "UnitTalk_KOR": "본 행사가 시작하기 전에, 그 마음에 보답드리고자…",
+      "UnitTalk_ENG": "Befooore the main event begins, as a token of your appreciatiooon...",
       "UnitTalk_JPN": "本イベントに先立ち、皆様のお気持ちにお応えしたく…",
+      "UnitTalk_CHN": "在正式活动开始之前，为了报答各位的心意…",
+      "UnitTalk_TWN": "在正式活動開始之前，為了報答各位的心意…",
       "UnitTalk_FRA": "Avant le début de cet événement, pour vous remercier de votre présence…",
       "UnitTalk_DEU": "Bevor die Hauptveranstaltung beginnt, um Ihre Freundlichkeit zu erwidern…",
       "UnitTalk_ESP": "Antes de que comience el evento, para corresponder a su amabilidad…",
@@ -707,7 +776,6 @@
       "UnitTalk_THA": "ก่อนที่งานหลักจะเริ่มขึ้น เพื่อเป็นการตอบแทนน้ำใจนั้น…",
       "UnitTalk_IND": "Sebelum acara utama dimulai, untuk membalas kebaikan hati Anda…",
       "UnitTalk_VIE": "Trước khi sự kiện chính bắt đầu, để đáp lại tấm lòng đó…",
-      "UnitTalk_HIN": "इस कार्यक्रम के शुरू होने से पहले, आपके इस भाव का सम्मान करने के लिए…",
       "TalkTime": 0.03
     },
     {
@@ -719,7 +787,10 @@
         "SI_EMCEE"
       ],
       "UnitTalk_KOR": "저희 주최 측에서어… 트윽별한 선물을- 준비했습니다아…!",
+      "UnitTalk_ENG": "Weee... have prepared a veeery special gift...!",
       "UnitTalk_JPN": "特別なプレゼントを…ご用意いたしましたぁ…！",
+      "UnitTalk_CHN": "我们主办单位…准备了特别的礼物…！",
+      "UnitTalk_TWN": "我們主辦單位…準備了特別的禮物…！",
       "UnitTalk_FRA": "Notre organisation… a préparé un cadeau spécial… !",
       "UnitTalk_DEU": "hat unser Veranstalter… ein besonderes Geschenk vorbereitet…!",
       "UnitTalk_ESP": "¡Nuestro equipo organizador ha preparado… un regalo especial!",
@@ -727,7 +798,6 @@
       "UnitTalk_THA": "ทางผู้จัดงานของเรา… ได้เตรียมของขวัญพิเศษ… ไว้ให้ครับ…!",
       "UnitTalk_IND": "Pihak penyelenggara kami—telah menyiapkan hadiah istimewa—!",
       "UnitTalk_VIE": "Ban tổ chức chúng tôi… đã chuẩn bị một món quà đặc biệt…!",
-      "UnitTalk_HIN": "हमारे आयोजकों ने—एक विशेष उपहार—तैयार किया है…!",
       "TalkTime": 0.03
     },
     {
@@ -740,7 +810,10 @@
       ],
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "발렌타인 데이의 달콤함을 만끽할 수 있는, 수제 고급 초콜릿입니다!",
+      "UnitTalk_ENG": "Fine handmade chocolateee... for a delicious taste of Valentine's Day's sweetneeess...!",
       "UnitTalk_JPN": "バレンタインの甘さを満喫できる、特製高級チョコレートです！",
+      "UnitTalk_CHN": "这是能让各位尽情享受情人节甜蜜的手工高级巧克力！",
+      "UnitTalk_TWN": "這是能讓各位盡情享受情人節甜蜜的手工高級巧克力！",
       "UnitTalk_FRA": "Ce sont des chocolats artisanaux de luxe pour savourer la douceur de la Saint-Valentin !",
       "UnitTalk_DEU": "Es ist handgemachte Premium-Schokolade, mit der Sie die Süße des Valentinstags genießen können!",
       "UnitTalk_ESP": "¡Son chocolates artesanales de alta calidad para disfrutar la dulzura del Día de San Valentín!",
@@ -748,7 +821,6 @@
       "UnitTalk_THA": "เป็นช็อกโกแลตโฮมเมดสุดหรู ที่จะทำให้คุณได้ลิ้มรสความหวานฉ่ำของวันวาเลนไทน์ครับ!",
       "UnitTalk_IND": "Ini adalah cokelat mewah buatan tangan, untuk menikmati manisnya Hari Valentine!",
       "UnitTalk_VIE": "Đó là sô cô la thủ công cao cấp, để quý vị có thể tận hưởng vị ngọt ngào của Ngày Valentine!",
-      "UnitTalk_HIN": "यह वेलेंटाइन डे की मिठास का आनंद लेने के लिए हस्तनिर्मित प्रीमियम चॉकलेट है!",
       "TalkTime": 0.03
     },
     {
@@ -758,7 +830,10 @@
       "StartFxSoundName": "SFX_CUTSCENE_COMMON_MOVEMENT_15.wav",
       "CutsceneClear": "CLEARUNIT",
       "UnitTalk_KOR": "사회자의 말과 함께, 객석을 돌아다니는 직원들이 우리에게도 작은 초콜릿을 건넸다.",
+      "UnitTalk_ENG": "As the host spoke, staff passed through the audience and handed us small pieces of chocolate.",
       "UnitTalk_JPN": "司会者の言葉と同時に、客席を回るスタッフが\n私たちにも小さなチョコレートを手渡した。",
+      "UnitTalk_CHN": "随着主持人的话语，穿梭在观众席的职员们也递给了我们一人一块小小的巧克力。",
+      "UnitTalk_TWN": "隨著主持人的話語，穿梭在觀眾席的職員們也遞給了我們一人一塊小小的巧克力。",
       "UnitTalk_FRA": "Avec les mots de l'organisateur, les employés qui faisaient le tour des invités nous ont aussi donné un petit chocolat.",
       "UnitTalk_DEU": "Der Moderator sprach, und die Mitarbeiter, die durch die Reihen gingen, reichten uns kleine Schokolade.",
       "UnitTalk_ESP": "Junto con las palabras del presentador, los asistentes que recorrían el público nos entregaron un pequeño chocolate.",
@@ -766,7 +841,6 @@
       "UnitTalk_THA": "พร้อมกับคำพูดของพิธีกร พนักงานที่เดินไปรอบ ๆ แขกก็ยื่นช็อกโกแลตชิ้นเล็ก ๆ ให้กับพวกเราด้วยค่ะ",
       "UnitTalk_IND": "Bersamaan dengan ucapan pembawa acara, para staf yang berkeliling di antara para tamu memberikan cokelat kecil kepada kami.",
       "UnitTalk_VIE": "Cùng với lời của người dẫn chương trình, các nhân viên đi vòng quanh khán phòng và đưa cho chúng tôi những viên sô cô la nhỏ.",
-      "UnitTalk_HIN": "घूमते हुए कर्मचारियों ने उद्घोषक के साथ हमें एक छोटा चॉकलेट का नमूना दिया।",
       "TalkTime": 0.03
     },
     {
@@ -778,7 +852,10 @@
       "UnitMotion": "SERIOUS",
       "UnitPos": "POS6",
       "UnitTalk_KOR": "킁킁…",
+      "UnitTalk_ENG": "*Sniff, sniff...*",
       "UnitTalk_JPN": "クンクン…",
+      "UnitTalk_CHN": "嗅嗅…",
+      "UnitTalk_TWN": "嗅嗅…",
       "UnitTalk_FRA": "Renifle…",
       "UnitTalk_DEU": "Schnüff, schnüff…",
       "UnitTalk_ESP": "Snif, snif…",
@@ -786,7 +863,6 @@
       "UnitTalk_THA": "ฮึ่ม ๆ…",
       "UnitTalk_IND": "Hmph, hmph…",
       "UnitTalk_VIE": "Khịt khịt…",
-      "UnitTalk_HIN": "सूँघ-सूँघ…",
       "TalkTime": 0.03
     },
     {
@@ -796,7 +872,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_KNIGHT",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "아, 아까부터 홀에서 풍기던 달콤한 냄새는 이 초콜릿 냄새였나 봐요!",
+      "UnitTalk_ENG": "Oh, this chocolate must be where that sweet smell in the hall was coming from!",
       "UnitTalk_JPN": "あっ！ホールに漂っていた甘い香りの正体は、このチョコレートだったんですね！",
+      "UnitTalk_CHN": "啊，从刚才就一直飘散在大厅里的甜味，看来就是这个巧克力的味道！",
+      "UnitTalk_TWN": "啊，從剛才就一直飄散在大廳裡的甜味，看來就是這個巧克力的味道！",
       "UnitTalk_FRA": "Ah, l'odeur sucrée qui flottait dans le hall depuis tout à l'heure, c'était celle de ce chocolat !",
       "UnitTalk_DEU": "Ah, der süße Geruch, der schon die ganze Zeit durch die Halle zog, war also der Geruch dieser Schokolade!",
       "UnitTalk_ESP": "¡Ah, el dulce aroma que flotaba en el salón desde hace un rato era el de este chocolate!",
@@ -804,7 +883,6 @@
       "UnitTalk_THA": "อ่า กลิ่นหอมหวานที่โชยมาจากฮอลล์เมื่อกี้คงเป็นกลิ่นช็อกโกแลตนี่เอง!",
       "UnitTalk_IND": "Ah, ternyata bau manis yang tercium di aula sejak tadi adalah bau cokelat ini!",
       "UnitTalk_VIE": "À, mùi ngọt ngào thoang thoảng trong sảnh từ nãy đến giờ chắc là mùi sô cô la này đây!",
-      "UnitTalk_HIN": "आह, हॉल से आ रही मीठी खुशबू इसी चॉकलेट की थी!",
       "TalkTime": 0.03
     },
     {
@@ -815,7 +893,10 @@
       "UnitMotion": "SAD",
       "EmotionEffect": "STRESS",
       "UnitTalk_KOR": "으으- 이렇게 가까이서 맡으니까, 냄새가 너무 달아서 머리 아플 정도예요…",
+      "UnitTalk_ENG": "Ugh... The smell is almost sweet enough to make my head hurt...",
       "UnitTalk_JPN": "うぅ…こんなに近くで嗅ぐと、甘すぎて頭が痛くなりそうです…",
+      "UnitTalk_CHN": "唔唔——靠这么近闻，感觉味道太甜了，甜到让人有点头痛了…",
+      "UnitTalk_TWN": "唔唔——靠這麼近聞，感覺味道太甜了，甜到讓人有點頭痛了…",
       "UnitTalk_FRA": "Ouh là… En le sentant d'aussi près, l'odeur est si sucrée que ça me donne mal à la tête…",
       "UnitTalk_DEU": "Ugh – so nah riecht es so süß, dass ich Kopfschmerzen bekomme…",
       "UnitTalk_ESP": "Ugh… Al olerlo tan de cerca, el aroma es tan dulce que me duele la cabeza…",
@@ -823,7 +904,6 @@
       "UnitTalk_THA": "อื้ออออ- พอได้กลิ่นใกล้ ๆ แบบนี้ กลิ่นมันหวานจนปวดหัวเลยค่ะ…",
       "UnitTalk_IND": "Ugh—menciumnya sedekat ini, baunya terlalu manis sampai membuat kepalaku pusing…",
       "UnitTalk_VIE": "Ư ư… Ngửi gần thế này, mùi ngọt quá đến mức đau cả đầu…",
-      "UnitTalk_HIN": "उह- इतनी पास से सूंघने पर, खुशबू इतनी मीठी है कि मेरा सिर दर्द करने लगा है…",
       "TalkTime": 0.03
     },
     {
@@ -836,7 +916,10 @@
       "UnitMotion": "SERIOUS",
       "UnitPos": "POS7",
       "UnitTalk_KOR": "달콤한 냄새부터 샘플로 주는 초콜릿까지…",
+      "UnitTalk_ENG": "First that sweet aroma, and now free chocolate samples...",
       "UnitTalk_JPN": "甘い香りに、サンプルのチョコレートまで…",
+      "UnitTalk_CHN": "从甜美的香气到当作样品发放的巧克力…",
+      "UnitTalk_TWN": "從甜美的香氣到當作樣品發放的巧克力…",
       "UnitTalk_FRA": "De l'odeur sucrée aux chocolats offerts en échantillon…",
       "UnitTalk_DEU": "Vom süßen Duft bis zur Probeschokolade…",
       "UnitTalk_ESP": "Desde el dulce aroma hasta el chocolate de muestra…",
@@ -844,7 +927,6 @@
       "UnitTalk_THA": "ตั้งแต่กลิ่นหอมหวานไปจนถึงช็อกโกแลตตัวอย่าง…",
       "UnitTalk_IND": "Mulai dari bau manis hingga cokelat sampel yang diberikan…",
       "UnitTalk_VIE": "Từ mùi ngọt ngào cho đến sô cô la mẫu…",
-      "UnitTalk_HIN": "मीठी खुशबू से लेकर नमूने के तौर पर दी जाने वाली चॉकलेट तक…",
       "TalkTime": 0.03
     },
     {
@@ -853,7 +935,10 @@
       "WaitTime": 0.0,
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitTalk_KOR": "황금 초콜릿이 사라져서 다른 초콜릿 관련 행사로 대체된 거 같군요.",
+      "UnitTalk_ENG": "With the golden chocolate gone, they appear to have switched to a different chocolate event.",
       "UnitTalk_JPN": "ゴールデンチョコレートが消えたため、\n他のチョコレートイベントに差し替えられたようですね。",
+      "UnitTalk_CHN": "看来是因为黄金巧克力不见了，所以改用其他巧克力相关的活动来代替了。",
+      "UnitTalk_TWN": "看來是因為黃金巧克力不見了，所以改用其他巧克力相關的活動來代替了。",
       "UnitTalk_FRA": "Il semble que le chocolat doré ait disparu et ait été remplacé par un autre événement lié au chocolat.",
       "UnitTalk_DEU": "Es scheint, als sei die goldene Schokolade verschwunden und durch ein anderes Schokoladen-Event ersetzt worden.",
       "UnitTalk_ESP": "Parece que el chocolate dorado desapareció y fue reemplazado por otro evento relacionado con el chocolate.",
@@ -861,7 +946,6 @@
       "UnitTalk_THA": "ดูเหมือนว่าช็อกโกแลตทองคำจะหายไป และถูกแทนที่ด้วยกิจกรรมเกี่ยวกับช็อกโกแลตอื่น ๆ นะคะ",
       "UnitTalk_IND": "Sepertinya cokelat emas telah digantikan dengan acara terkait cokelat lainnya.",
       "UnitTalk_VIE": "Có vẻ như sô cô la vàng đã biến mất và được thay thế bằng một sự kiện liên quan đến sô cô la khác.",
-      "UnitTalk_HIN": "लगता है गोल्डन चॉकलेट के गायब होने के बाद इसे किसी और चॉकलेट से जुड़े कार्यक्रम से बदल दिया गया है।",
       "TalkTime": 0.03
     },
     {
@@ -872,7 +956,10 @@
       "UnitMotion": "ANGRY",
       "EmotionEffect": "UPSET",
       "UnitTalk_KOR": "…이익! 이 자리에서 나왔어야 하는 건 바로 제 <color=#F7BE45>발렌타인 명품 초콜릿</color>인데!",
+      "UnitTalk_ENG": "...Argh! This was supposed to be the moment for my <color=#F7BE45>Valentine's Premium Chocolate</color>!",
       "UnitTalk_JPN": "…いぎぎっ！わたくしの<color=#F7BE45>高級バレンタインチョコレート</color>が配られるべきなのに！",
+      "UnitTalk_CHN": "…可恶！在这里登场的本来应该是我的<color=#F7BE45>情人节精品巧克力</color>才对啊！",
+      "UnitTalk_TWN": "…可惡！在這裡登場的本來應該是我的<color=#F7BE45>情人節精品巧克力</color>才對啊！",
       "UnitTalk_FRA": "…Argh ! C'est mon <color=#F7BE45>chocolat de luxe de la Saint-Valentin</color> qui aurait dû être ici !",
       "UnitTalk_DEU": "…Iih! Dabei hätte hier doch meine <color=#F7BE45>Valentins-Luxusschokolade</color> sein sollen!",
       "UnitTalk_ESP": "…¡Ugh! ¡Lo que debería haber salido aquí es mi <color=#F7BE45>chocolate de lujo de San Valentín</color>!",
@@ -880,7 +967,6 @@
       "UnitTalk_THA": "…อึ๋ย! สิ่งที่ควรจะออกมาในงานนี้คือ <color=#F7BE45>ช็อกโกแลตวาเลนไทน์ระดับพรีเมียม</color>ของฉันต่างหาก!",
       "UnitTalk_IND": "…Sial! Yang seharusnya ada di sini adalah <color=#F7BE45>Cokelat Mewah Valentine</color> milikku!",
       "UnitTalk_VIE": "…Chậc! Đáng lẽ ra ở đây phải là <color=#F7BE45>sô cô la Valentine cao cấp</color> của ta mới đúng!",
-      "UnitTalk_HIN": "…ईक! इस जगह पर मेरी <color=#F7BE45>वेलेंटाइन लक्ज़री चॉकलेट</color> होनी चाहिए थी!",
       "TalkTime": 0.03
     },
     {
@@ -907,7 +993,10 @@
       "UnitMotion": "SMILE",
       "UnitPos": "POS4",
       "UnitTalk_KOR": "음. 확실히 고급스러운 맛이네요. 팔기만 하면 주변에도 선물하고 싶을 정도예요.",
+      "UnitTalk_ENG": "Mmm. The flavor is undeniably refined. I'd love to buy some for friends if it were available.",
       "UnitTalk_JPN": "確かに高級感のある味わいですね。販売されれば、周りにも配りたいほどです。",
+      "UnitTalk_CHN": "嗯，确实是很高级的味道。如果有卖的话，真想买来送给周遭的人。",
+      "UnitTalk_TWN": "嗯，確實是很高級的味道。如果有賣的話，真想買來送給周遭的人。",
       "UnitTalk_FRA": "Hmm. C'est vraiment un goût raffiné. Si je le vendais, j'aurais envie d'en offrir à mon entourage.",
       "UnitTalk_DEU": "Hmm. Der Geschmack ist wirklich edel. Wenn sie verkauft würde, würde ich sie auch gerne meinen Freunden schenken.",
       "UnitTalk_ESP": "Mmm. Definitivamente tiene un sabor sofisticado. Si lo vendieran, querría regalárselo a mis conocidos.",
@@ -915,7 +1004,6 @@
       "UnitTalk_THA": "อืม รสชาติหรูหราจริง ๆ ค่ะ ถ้าขายได้ก็อยากจะซื้อไปเป็นของขวัญให้คนรอบข้างเลย",
       "UnitTalk_IND": "Hmm. Rasanya memang mewah. Kalau dijual, aku ingin memberikannya sebagai hadiah kepada orang-orang di sekitarku.",
       "UnitTalk_VIE": "Ừm. Chắc chắn là một hương vị cao cấp. Nếu bán được, tôi cũng muốn tặng cho những người xung quanh.",
-      "UnitTalk_HIN": "हम्म। निश्चित रूप से एक शानदार स्वाद है। अगर मैं इसे बेच पाती, तो मैं इसे अपने आस-पास के लोगों को भी उपहार में देना चाहूंगी।",
       "TalkTime": 0.03
     },
     {
@@ -943,7 +1031,10 @@
       ],
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "호호. 깔끔하면서도 달콤한 향이 입안 가득 맴도는 게 <color=#F7BE45>딥 필드</color>의 수준에 걸맞네요.",
+      "UnitTalk_ENG": "Hehe. That clean, sweet aroma is just what I'd expect from <color=#F7BE45>Deep Field</color>.",
       "UnitTalk_JPN": "オホホ。あっさりしているのに、甘い香りが口いっぱいに広がるなんて…<color=#F7BE45>ディープフィールド</color>の格にふさわしいですね。",
+      "UnitTalk_CHN": "呵呵，清爽却又在口中萦绕着浓郁香气，真是配得上<color=#F7BE45>深域</color>的水准。",
+      "UnitTalk_TWN": "呵呵，清爽卻又在口中縈繞著濃郁香氣，真是配得上<color=#F7BE45>深域</color>的水準。",
       "UnitTalk_FRA": "Ho ho. Le parfum net et sucré qui emplit la bouche est digne du niveau de <color=#F7BE45>Deep Field</color>.",
       "UnitTalk_DEU": "Hoho. Der saubere und doch süße Duft, der den Mund erfüllt, passt zum Niveau von <color=#F7BE45>Deep Field</color>.",
       "UnitTalk_ESP": "Jojojo. El aroma limpio y dulce que inunda la boca es digno del nivel de <color=#F7BE45>Deep Field</color>.",
@@ -951,7 +1042,6 @@
       "UnitTalk_THA": "โฮะ ๆ กลิ่นหอมหวานที่สะอาดและอบอวลเต็มปากนี้สมกับเป็นระดับของ <color=#F7BE45>ดีปฟิลด์</color> จริง ๆ ค่ะ",
       "UnitTalk_IND": "Hoho. Aroma manis yang bersih memenuhi mulut, sangat cocok dengan standar <color=#F7BE45>Deep Field</color>.",
       "UnitTalk_VIE": "Hô hô. Hương thơm ngọt ngào mà thanh thoát tràn ngập khoang miệng, đúng là xứng tầm với <color=#F7BE45>Deep Field</color>.",
-      "UnitTalk_HIN": "हो हो। साफ-सुथरी और मीठी सुगंध मुंह में भर जाती है, जो <color=#F7BE45>डीप फील्ड</color> के स्तर के अनुरूप है।",
       "TalkTime": 0.03
     },
     {
@@ -963,7 +1053,10 @@
       "CameraOffsetTime": "FA",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "으음… 사람들 반응도 좋은 것 같은데요.",
+      "UnitTalk_ENG": "Mmm... The audience seems pretty pleased.",
       "UnitTalk_JPN": "うーん…観客の反応も良さげですね。",
+      "UnitTalk_CHN": "嗯…看来大家的反应都不错呢。",
+      "UnitTalk_TWN": "嗯…看來大家的反應都不錯呢。",
       "UnitTalk_FRA": "Hmm… Les gens semblent bien réagir.",
       "UnitTalk_DEU": "Uhm… Die Reaktionen der Leute scheinen auch gut zu sein.",
       "UnitTalk_ESP": "Mmm… La reacción de la gente parece ser buena.",
@@ -971,7 +1064,6 @@
       "UnitTalk_THA": "อืมมม… ดูเหมือนว่าคนอื่น ๆ ก็ชอบกันนะคะ",
       "UnitTalk_IND": "Hmm… Sepertinya reaksi orang-orang juga bagus.",
       "UnitTalk_VIE": "Ưm… Phản ứng của mọi người cũng có vẻ tốt đấy chứ.",
-      "UnitTalk_HIN": "हम्म… लोगों की प्रतिक्रिया भी अच्छी लग रही है।",
       "TalkTime": 0.03
     },
     {
@@ -981,7 +1073,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_KNIGHT",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "…공녀님 사업, 이대로 괜찮을까요?",
+      "UnitTalk_ENG": "...Will your business be all right, my lady?",
       "UnitTalk_JPN": "…公女様のビジネスは、このままで大丈夫でしょうか？",
+      "UnitTalk_CHN": "…公女的生意，这样下去没问题吗？",
+      "UnitTalk_TWN": "…公女的生意，這樣下去沒問題嗎？",
       "UnitTalk_FRA": "…L'entreprise de la Princesse, est-ce que ça va aller comme ça ?",
       "UnitTalk_DEU": "…Ist das Geschäft Ihrer Hoheit so in Ordnung?",
       "UnitTalk_ESP": "…Dama, ¿su negocio seguirá bien así?",
@@ -989,7 +1084,6 @@
       "UnitTalk_THA": "…ธุรกิจของท่านหญิงจะยังโอเคอยู่ไหมคะ?",
       "UnitTalk_IND": "…Apakah bisnis Putri ini berjalan baik-baik saja?",
       "UnitTalk_VIE": "…Công việc kinh doanh của Công chúa, cứ thế này có ổn không ạ?",
-      "UnitTalk_HIN": "…राजकुमारी का व्यवसाय, क्या यह ऐसे ही ठीक रहेगा?",
       "TalkTime": 0.03
     },
     {
@@ -999,7 +1093,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitMotion": "SPECIAL",
       "UnitTalk_KOR": "흥. 경쟁사가 나타났다고 해서 내 사업이 흔들릴 줄 알아?",
+      "UnitTalk_ENG": "Tch. A little competition isn't going to threaten my business.",
       "UnitTalk_JPN": "ふん！競合が現れたぐらいで、わたくしのビジネスが揺らぐとでも？",
+      "UnitTalk_CHN": "哼，难道出现竞争对手，我的生意就会动摇吗？",
+      "UnitTalk_TWN": "哼，難道出現競爭對手，我的生意就會動搖嗎？",
       "UnitTalk_FRA": "Hmph. Tu crois que mon entreprise va trembler juste parce qu'un concurrent est apparu ?",
       "UnitTalk_DEU": "Hmpf. Glaubt ihr, mein Geschäft würde ins Wanken geraten, nur weil ein Konkurrent aufgetaucht ist?",
       "UnitTalk_ESP": "Hmph. ¿Crees que mi negocio se tambaleará solo porque apareció un competidor?",
@@ -1007,7 +1104,6 @@
       "UnitTalk_THA": "หึ คู่แข่งปรากฏตัวแค่นี้คิดว่าจะทำให้ธุรกิจของฉันสั่นคลอนได้งั้นเหรอ?",
       "UnitTalk_IND": "Hmph. Apa kau pikir bisnisku akan goyah hanya karena ada pesaing?",
       "UnitTalk_VIE": "Hừ. Ngươi nghĩ rằng công việc kinh doanh của ta sẽ lung lay chỉ vì có đối thủ cạnh tranh xuất hiện sao?",
-      "UnitTalk_HIN": "हम्म। क्या तुम्हें लगता है कि एक प्रतियोगी के आने से मेरा व्यवसाय डगमगा जाएगा?",
       "TalkTime": 0.03
     },
     {
@@ -1018,15 +1114,17 @@
         {
           "Uid": 1,
           "JumpAnchorStringId_KOR": "정말 괜찮을까…",
+          "JumpAnchorStringId_ENG": "Really...?",
           "JumpAnchorStringId_JPN": "本当に大丈夫だろうか…",
+          "JumpAnchorStringId_CHN": "真的没问题吗…？",
+          "JumpAnchorStringId_TWN": "真的沒問題嗎…？",
           "JumpAnchorStringId_FRA": "Est-ce que ça va vraiment…",
           "JumpAnchorStringId_DEU": "Ist das wirklich in Ordnung…",
           "JumpAnchorStringId_ESP": "¿Realmente estará bien…?",
           "JumpAnchorStringId_PRT": "Será que está tudo bem mesmo…",
           "JumpAnchorStringId_THA": "จะโอเคจริง ๆ เหรอคะ…",
           "JumpAnchorStringId_IND": "Apakah benar-benar baik-baik saja…",
-          "JumpAnchorStringId_VIE": "Liệu có ổn thật không…",
-          "JumpAnchorStringId_HIN": "क्या यह वास्तव में ठीक रहेगा…"
+          "JumpAnchorStringId_VIE": "Liệu có ổn thật không…"
         }
       ]
     },
@@ -1039,7 +1137,10 @@
       "CameraOffsetTime": "FA",
       "UnitMotion": "SPECIAL3",
       "UnitTalk_KOR": "이런 거, 안 먹어 봐도 제 <color=#F7BE45>발렌타인 명품 초콜릿</color>보단 못하겠지만…",
+      "UnitTalk_ENG": "Even without trying it, I know it falls short of my <color=#F7BE45>Valentine's Premium Chocolate</color>.",
       "UnitTalk_JPN": "こんなもの、食べなくても分かりますわ。\n<color=#F7BE45>高級バレンタインチョコレート</color>より劣るに決まっていますが…",
+      "UnitTalk_CHN": "虽然这种东西，不尝也知道比不上我的<color=#F7BE45>情人节精品巧克力</color>…",
+      "UnitTalk_TWN": "雖然這種東西，不嚐也知道比不上我的<color=#F7BE45>情人節精品巧克力</color>…",
       "UnitTalk_FRA": "Même sans y goûter, je suis sûre que ce n'est pas aussi bon que mon <color=#F7BE45>chocolat de luxe de la Saint-Valentin</color>…",
       "UnitTalk_DEU": "Auch wenn ich es nicht probiert habe, wird es wohl schlechter sein als meine <color=#F7BE45>Valentins-Luxusschokolade</color>…",
       "UnitTalk_ESP": "Aunque no lo pruebe, sé que no es tan bueno como mi <color=#F7BE45>chocolate de lujo de San Valentín</color>…",
@@ -1047,7 +1148,6 @@
       "UnitTalk_THA": "ถึงจะไม่ลองชิมก็รู้ว่าสู้ <color=#F7BE45>ช็อกโกแลตวาเลนไทน์ระดับพรีเมียม</color>ของฉันไม่ได้หรอก…",
       "UnitTalk_IND": "Meskipun aku tidak perlu mencicipinya untuk tahu bahwa ini tidak akan lebih baik dari <color=#F7BE45>Cokelat Mewah Valentine</color> milikku…",
       "UnitTalk_VIE": "Cái này, dù chưa ăn thử nhưng chắc chắn không thể bằng <color=#F7BE45>sô cô la Valentine cao cấp</color> của ta được…",
-      "UnitTalk_HIN": "यह सब, बिना चखे भी, मेरी <color=#F7BE45>वेलेंटाइन लक्ज़री चॉकलेट</color> से बेहतर नहीं होगा…",
       "TalkTime": 0.03
     },
     {
@@ -1056,7 +1156,10 @@
       "WaitTime": 0.0,
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitTalk_KOR": "경쟁사의 제품을 시식해 볼 기회는 쉽게 오는 게 아니니까요.",
+      "UnitTalk_ENG": "Still, it's not often you get a chance to sample a competitor's product.",
       "UnitTalk_JPN": "競合他社の製品を試食する機会は、滅多にありませんもの。",
+      "UnitTalk_CHN": "但是试吃竞争对手产品的机会可不常有。",
+      "UnitTalk_TWN": "但是試吃競爭對手產品的機會可不常有。",
       "UnitTalk_FRA": "Ce n'est pas tous les jours qu'on a l'occasion de goûter le produit d'un concurrent.",
       "UnitTalk_DEU": "Eine Gelegenheit, das Produkt eines Konkurrenten zu probieren, bietet sich nicht oft.",
       "UnitTalk_ESP": "No es fácil tener la oportunidad de probar el producto de un competidor.",
@@ -1064,7 +1167,6 @@
       "UnitTalk_THA": "แต่โอกาสที่จะได้ชิมผลิตภัณฑ์ของคู่แข่งไม่ได้มีมาง่าย ๆ หรอกนะคะ",
       "UnitTalk_IND": "Kesempatan untuk mencicipi produk pesaing tidak datang dengan mudah.",
       "UnitTalk_VIE": "Vì cơ hội nếm thử sản phẩm của đối thủ cạnh tranh không phải lúc nào cũng có.",
-      "UnitTalk_HIN": "क्योंकि प्रतियोगी के उत्पाद को चखने का अवसर आसानी से नहीं मिलता।",
       "TalkTime": 0.03
     },
     {
@@ -1074,7 +1176,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "그럼, 잘 먹겠습니다-",
+      "UnitTalk_ENG": "Well then, I'll help myself—",
       "UnitTalk_JPN": "では、いただきます──",
+      "UnitTalk_CHN": "那么，我就开动了——",
+      "UnitTalk_TWN": "那麼，我就開動了——",
       "UnitTalk_FRA": "Alors, je vais me régaler !",
       "UnitTalk_DEU": "Dann, guten Appetit!",
       "UnitTalk_ESP": "Entonces, ¡buen provecho!",
@@ -1082,7 +1187,6 @@
       "UnitTalk_THA": "งั้น ฉันจะกินแล้วนะคะ-",
       "UnitTalk_IND": "Kalau begitu, selamat makan—",
       "UnitTalk_VIE": "Vậy thì, ta ăn đây-",
-      "UnitTalk_HIN": "तो, मैं खाती हूँ-",
       "TalkTime": 0.03
     },
     {
@@ -1092,7 +1196,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "냐암…",
+      "UnitTalk_ENG": "Ahh...",
       "UnitTalk_JPN": "あーん…",
+      "UnitTalk_CHN": "啊姆…",
+      "UnitTalk_TWN": "啊姆…",
       "UnitTalk_FRA": "Miam…",
       "UnitTalk_DEU": "Mmmh…",
       "UnitTalk_ESP": "Ñam…",
@@ -1100,7 +1207,6 @@
       "UnitTalk_THA": "งั่ม…",
       "UnitTalk_IND": "Nyam…",
       "UnitTalk_VIE": "Nyam…",
-      "UnitTalk_HIN": "याम्म…",
       "TalkTime": 0.03
     },
     {
@@ -1108,7 +1214,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "프레이가 샘플 초콜릿을 입에 가져다 대려고 하는 순간이었다.",
+      "UnitTalk_ENG": "Frey opened her mouth, and she was just about to bring the sample chocolate to her lips.",
       "UnitTalk_JPN": "フレイがサンプルのチョコレートを口に運ぼうとした瞬間。",
+      "UnitTalk_CHN": "就在芙蕾正要把样品巧克力送入口中的瞬间。",
+      "UnitTalk_TWN": "就在芙蕾正要把樣品巧克力送入口中的瞬間。",
       "UnitTalk_FRA": "C'était le moment où Frey s'apprêtait à porter l'échantillon de chocolat à sa bouche.",
       "UnitTalk_DEU": "In diesem Moment wollte Frey die Probeschokolade zum Mund führen.",
       "UnitTalk_ESP": "Fue en el momento en que Frey estaba a punto de llevarse el chocolate de muestra a la boca.",
@@ -1116,7 +1225,6 @@
       "UnitTalk_THA": "เป็นช่วงเวลาที่เฟรย์กำลังจะเอาช็อกโกแลตตัวอย่างเข้าปากพอดี",
       "UnitTalk_IND": "Saat Frey hendak memasukkan cokelat sampel ke mulutnya.",
       "UnitTalk_VIE": "Đó là khoảnh khắc Frey định đưa miếng sô cô la mẫu lên miệng.",
-      "UnitTalk_HIN": "यह वह क्षण था जब फ्रे नमूना चॉकलेट को अपने मुंह के पास ले जाने वाली थी।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1172,7 +1280,10 @@
       "UnitMotion": "SPECIAL",
       "EmotionEffect": "EMARK",
       "UnitTalk_KOR": "자, 잠깐만요 공녀님-!",
+      "UnitTalk_ENG": "J-Just a moment, Lady Frey!",
       "UnitTalk_JPN": "お、お待ちください、公女様ーッ！",
+      "UnitTalk_CHN": "等、等一下，公女——！",
+      "UnitTalk_TWN": "等、等一下，公女——！",
       "UnitTalk_FRA": "Un instant, Princesse...!",
       "UnitTalk_DEU": "Moment, Prinzessin-!",
       "UnitTalk_ESP": "¡Espera un momento, Princesa...!",
@@ -1180,7 +1291,6 @@
       "UnitTalk_THA": "เดี๋ยวสิคะ ท่านหญิง—!",
       "UnitTalk_IND": "Tunggu sebentar, Putri—!",
       "UnitTalk_VIE": "Khoan đã, Công chúa—!",
-      "UnitTalk_HIN": "ज़रा रुकिए, राजकुमारी-!",
       "TalkTime": 0.03
     },
     {
@@ -1193,7 +1303,10 @@
       "UnitMotion": "SURPRISE",
       "EmotionEffect": "QMARK",
       "UnitTalk_KOR": "응? 왜?",
+      "UnitTalk_ENG": "Hmm? What is it?",
       "UnitTalk_JPN": "んん？どうしてよ？",
+      "UnitTalk_CHN": "嗯？怎么了？",
+      "UnitTalk_TWN": "嗯？怎麼了？",
       "UnitTalk_FRA": "Hein ? Pourquoi ?",
       "UnitTalk_DEU": "Hä? Warum?",
       "UnitTalk_ESP": "¿Eh? ¿Por qué?",
@@ -1201,7 +1314,6 @@
       "UnitTalk_THA": "หืม? ทำไมล่ะ?",
       "UnitTalk_IND": "Huh? Kenapa?",
       "UnitTalk_VIE": "Hả? Sao vậy?",
-      "UnitTalk_HIN": "क्या? क्यों?",
       "TalkTime": 0.03
     },
     {
@@ -1211,7 +1323,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_KNIGHT",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "갑자기 주변이 너무 조용해졌어요! 무대 불도 다 꺼지고…",
+      "UnitTalk_ENG": "It's suddenly gone so quiet! All the stage lights have gone out, too...",
       "UnitTalk_JPN": "急に、周りが静かになりました！ステージの照明もぜんぶ消えましたし…",
+      "UnitTalk_CHN": "周围突然变得好安静！舞台的灯也全暗了…",
+      "UnitTalk_TWN": "周圍突然變得好安靜！舞台的燈也全暗了…",
       "UnitTalk_FRA": "Soudain, le silence est tombé ! Les lumières de la scène se sont éteintes…",
       "UnitTalk_DEU": "Plötzlich ist es hier so still geworden! Und die Bühnenlichter sind aus…",
       "UnitTalk_ESP": "¡De repente, el ambiente se puso muy silencioso! Las luces del escenario también se apagaron…",
@@ -1219,7 +1334,6 @@
       "UnitTalk_THA": "จู่ ๆ รอบตัวก็เงียบไปหมดเลยค่ะ! ไฟบนเวทีก็ดับด้วย…",
       "UnitTalk_IND": "Tiba-tiba, suasana di sekitar jadi terlalu sepi! Lampu panggung juga mati semua…",
       "UnitTalk_VIE": "Đột nhiên xung quanh yên tĩnh quá! Đèn sân khấu cũng tắt hết rồi…",
-      "UnitTalk_HIN": "अचानक आस-पास बहुत शांति हो गई है! स्टेज की सारी लाइटें भी बुझ गई हैं…",
       "TalkTime": 0.03
     },
     {
@@ -1228,7 +1342,10 @@
       "WaitTime": 0.0,
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_KNIGHT",
       "UnitTalk_KOR": "여기 있는 사람들 전부… 뭔가 이상해요!",
+      "UnitTalk_ENG": "All these people... They're acting strange!",
       "UnitTalk_JPN": "ここにいる人たち…何だかおかしいですよ！",
+      "UnitTalk_CHN": "在这里的所有人…全都变得怪怪的！",
+      "UnitTalk_TWN": "在這裡的所有人…全都變得怪怪的！",
       "UnitTalk_FRA": "Tous les gens ici… sont étranges !",
       "UnitTalk_DEU": "Alle Leute hier… sind irgendwie seltsam!",
       "UnitTalk_ESP": "Toda la gente aquí… ¡hay algo raro en ellos!",
@@ -1236,7 +1353,6 @@
       "UnitTalk_THA": "ทุกคนที่นี่… ดูแปลกไปหมดเลยค่ะ!",
       "UnitTalk_IND": "Semua orang di sini… ada yang aneh!",
       "UnitTalk_VIE": "Tất cả mọi người ở đây… có gì đó lạ lắm!",
-      "UnitTalk_HIN": "यहां मौजूद सभी लोग… कुछ अजीब से लग रहे हैं!",
       "TalkTime": 0.03
     },
     {
@@ -1247,7 +1363,10 @@
         "SI_PEOPLECROWD"
       ],
       "UnitTalk_KOR": "…",
+      "UnitTalk_ENG": "...",
       "UnitTalk_JPN": "…",
+      "UnitTalk_CHN": "…",
+      "UnitTalk_TWN": "…",
       "UnitTalk_FRA": "…",
       "UnitTalk_DEU": "…",
       "UnitTalk_ESP": "…",
@@ -1255,7 +1374,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1286,7 +1404,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "샤를의 말대로, 관객들은 모두들 표정 없이 멍한 눈으로 무대만 바라보고 있었다.",
+      "UnitTalk_ENG": "Charlotte was right. Everyone in the audience was staring blankly at the stage, their faces expressionless.",
       "UnitTalk_JPN": "シャルルの言う通り…観客たちは皆、虚ろな目でステージの方を見つめている。",
+      "UnitTalk_CHN": "正如夏尔所说，观众们全都面无表情，双眼无神地盯着舞台。",
+      "UnitTalk_TWN": "正如夏爾所說，觀眾們全都面無表情，雙眼無神地盯著舞台。",
       "UnitTalk_FRA": "Comme Charles l'avait dit, tous les spectateurs regardaient la scène, le regard vide et sans expression.",
       "UnitTalk_DEU": "Wie Charles sagte, starrten alle Zuschauer ausdruckslos und mit leeren Augen auf die Bühne.",
       "UnitTalk_ESP": "Como dijo Charles, todos los espectadores miraban el escenario con ojos vacíos y sin expresión.",
@@ -1294,7 +1415,6 @@
       "UnitTalk_THA": "ตามที่ชาร์ลพูด ผู้ชมทุกคนต่างจ้องมองไปที่เวทีด้วยดวงตาที่ว่างเปล่าไร้อารมณ์",
       "UnitTalk_IND": "Sesuai perkataan Charles, semua penonton menatap panggung dengan mata kosong tanpa ekspresi.",
       "UnitTalk_VIE": "Đúng như Charles nói, tất cả khán giả đều nhìn chằm chằm lên sân khấu với ánh mắt vô hồn.",
-      "UnitTalk_HIN": "चार्ल्स के कहने पर, सभी दर्शक बिना किसी भाव के, खाली आँखों से बस स्टेज को देख रहे थे।",
       "TalkTime": 0.03
     },
     {
@@ -1309,7 +1429,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "그때, 불이 꺼진 무대 위로 검은 그림자 하나가 모습을 드러냈다.",
+      "UnitTalk_ENG": "Just then, a dark silhouette revealed itself onstage.",
       "UnitTalk_JPN": "その時、暗転したステージの上に黒い影が姿を現した。",
+      "UnitTalk_CHN": "就在那时，灯光熄灭的舞台上，一道黑色人影显露了身形。",
+      "UnitTalk_TWN": "就在那時，燈光熄滅的舞台上，一道黑色人影顯露了身形。",
       "UnitTalk_FRA": "À ce moment-là, une ombre noire est apparue sur la scène éteinte.",
       "UnitTalk_DEU": "Da erschien ein schwarzer Schatten auf der dunklen Bühne.",
       "UnitTalk_ESP": "En ese momento, una sombra negra apareció en el escenario apagado.",
@@ -1317,7 +1440,6 @@
       "UnitTalk_THA": "ในตอนนั้นเอง เงาดำร่างหนึ่งก็ปรากฏขึ้นบนเวทีที่มืดมิด",
       "UnitTalk_IND": "Saat itu, sebuah bayangan hitam muncul di atas panggung yang gelap.",
       "UnitTalk_VIE": "Khi đó, một bóng đen xuất hiện trên sân khấu đã tắt đèn.",
-      "UnitTalk_HIN": "तभी, बुझे हुए स्टेज पर एक काली परछाई दिखाई दी।",
       "TalkTime": 0.03
     },
     {
@@ -1352,7 +1474,10 @@
       "StartFxSoundName": "SFX_CUTSCENE_COMMON_FINGER_SNAP.wav",
       "CameraOffset": "TWIN_4",
       "UnitTalk_KOR": "파앗-!",
+      "UnitTalk_ENG": "*Fwoosh!*",
       "UnitTalk_JPN": "パッ！",
+      "UnitTalk_CHN": "啪——！",
+      "UnitTalk_TWN": "啪——！",
       "UnitTalk_FRA": "Paff-!",
       "UnitTalk_DEU": "Paff-!",
       "UnitTalk_ESP": "¡Paf!",
@@ -1360,7 +1485,6 @@
       "UnitTalk_THA": "ปัง-!",
       "UnitTalk_IND": "Paaat—!",
       "UnitTalk_VIE": "Phụt—!",
-      "UnitTalk_HIN": "फटाक-!",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1376,7 +1500,10 @@
       "UnitMotion": "NORMAL",
       "UnitPos": "POS9",
       "UnitTalk_KOR": "<color=#F7BE45>욕망은 달콤한 초콜릿.</color>",
+      "UnitTalk_ENG": "<color=#F7BE45>Desire is chocolate in all its sweetness.</color>",
       "UnitTalk_JPN": "<color=#F7BE45>欲望とは、甘美なチョコレート。</color>",
+      "UnitTalk_CHN": "<color=#F7BE45>欲望就像甜美的巧克力。</color>",
+      "UnitTalk_TWN": "<color=#F7BE45>欲望就像甜美的巧克力。</color>",
       "UnitTalk_FRA": "<color=#F7BE45>Le désir est un chocolat doux.</color>",
       "UnitTalk_DEU": "<color=#F7BE45>Verlangen ist süße Schokolade.</color>",
       "UnitTalk_ESP": "<color=#F7BE45>El deseo es un chocolate dulce.</color>",
@@ -1384,7 +1511,6 @@
       "UnitTalk_THA": "<color=#F7BE45>ความปรารถนาคือช็อกโกแลตแสนหวาน</color>",
       "UnitTalk_IND": "<color=#F7BE45>Keinginan adalah cokelat manis.</color>",
       "UnitTalk_VIE": "<color=#F7BE45>Dục vọng là sô cô la ngọt ngào.</color>",
-      "UnitTalk_HIN": "<color=#F7BE45>इच्छा एक मीठी चॉकलेट है।</color>",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1396,7 +1522,10 @@
         "SI_UNKNOWN"
       ],
       "UnitTalk_KOR": "<color=#F7BE45>씁쓸한 끝이 기다린다는 걸 알면서도, 순간의 행복을 위해 계속 손을 뻗게 하는 본능이죠.</color>",
+      "UnitTalk_ENG": "<color=#F7BE45>The instinct that makes you keep reaching for a moment's bliss, despite knowing the bitter end to come.</color>",
       "UnitTalk_JPN": "<color=#F7BE45>苦い結末が待っていると知りながらも、\n一瞬の幸福のために手を伸ばさずにはいられない…本能。</color>",
+      "UnitTalk_CHN": "<color=#F7BE45>明知道等待着的是苦涩的结局，却为了瞬间的幸福而忍不住伸出手的本能。</color>",
+      "UnitTalk_TWN": "<color=#F7BE45>明知道等待著的是苦澀的結局，卻為了瞬間的幸福而忍不住伸出手的本能。</color>",
       "UnitTalk_FRA": "<color=#F7BE45>C'est l'instinct qui nous pousse à tendre la main pour un bonheur éphémère, même en sachant qu'une fin amère nous attend.</color>",
       "UnitTalk_DEU": "<color=#F7BE45>Es ist ein Instinkt, der uns immer wieder nach dem Glück des Augenblicks greifen lässt, obwohl wir wissen, dass ein bitteres Ende wartet.</color>",
       "UnitTalk_ESP": "<color=#F7BE45>Es un instinto que te hace seguir extendiendo la mano por un momento de felicidad, incluso sabiendo que te espera un final amargo.</color>",
@@ -1404,7 +1533,6 @@
       "UnitTalk_THA": "<color=#F7BE45>แม้จะรู้ว่าจุดจบอันขมขื่นกำลังรออยู่ แต่ก็เป็นสัญชาตญาณที่ทำให้เราเอื้อมมือออกไปเพื่อความสุขชั่วขณะ</color>",
       "UnitTalk_IND": "<color=#F7BE45>Meskipun tahu akan ada akhir yang pahit, itu adalah naluri yang membuat kita terus meraih kebahagiaan sesaat.</color>",
       "UnitTalk_VIE": "<color=#F7BE45>Dù biết rằng một kết cục cay đắng đang chờ đợi, nhưng đó là bản năng khiến ta cứ vươn tay vì hạnh phúc nhất thời.</color>",
-      "UnitTalk_HIN": "<color=#F7BE45>यह एक ऐसी प्रवृत्ति है जो आपको क्षणिक खुशी के लिए हाथ बढ़ाने पर मजबूर करती है, भले ही आप जानते हों कि अंत में कड़वाहट ही मिलेगी।</color>",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1415,7 +1543,10 @@
       "CameraOffset": "POS9_2X",
       "CameraOffsetTime": "FA",
       "UnitTalk_KOR": "갑자기 불이 켜진 무대 위에 나타난 사람은…",
+      "UnitTalk_ENG": "As the stage suddenly lit up, the person standing there was...",
       "UnitTalk_JPN": "突如として、ライトに照らされたステージに現れたのは…",
+      "UnitTalk_CHN": "灯光突然亮起的舞台上出现的人是…",
+      "UnitTalk_TWN": "燈光突然亮起的舞台上出現的人是…",
       "UnitTalk_FRA": "Soudain, la personne apparue sur la scène illuminée était…",
       "UnitTalk_DEU": "Plötzlich erschien auf der beleuchteten Bühne eine Person…",
       "UnitTalk_ESP": "Entonces, la persona que apareció en el escenario de repente iluminado fue…",
@@ -1423,7 +1554,6 @@
       "UnitTalk_THA": "ทันใดนั้น คนที่ปรากฏตัวบนเวทีที่ไฟสว่างขึ้นก็คือ…",
       "UnitTalk_IND": "Tiba-tiba, orang yang muncul di atas panggung yang menyala adalah…",
       "UnitTalk_VIE": "Đột nhiên, người xuất hiện trên sân khấu sáng đèn là…",
-      "UnitTalk_HIN": "अचानक जलती हुई स्टेज पर जो व्यक्ति प्रकट हुआ, वह था…",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1434,7 +1564,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_KNIGHT",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "앗, 아까 봤던-",
+      "UnitTalk_ENG": "Wait, isn't she...",
       "UnitTalk_JPN": "あっ、さっきの──",
+      "UnitTalk_CHN": "啊，是刚才那位——",
+      "UnitTalk_TWN": "啊，是剛才那位——",
       "UnitTalk_FRA": "Ah, celle que j'ai vue tout à l'heure-",
       "UnitTalk_DEU": "Oh, der, den wir vorhin gesehen haben-",
       "UnitTalk_ESP": "¡Ah, el que vimos antes…!",
@@ -1442,7 +1575,6 @@
       "UnitTalk_THA": "อ๊ะ คนที่เจอเมื่อกี้—",
       "UnitTalk_IND": "Ah, yang tadi—",
       "UnitTalk_VIE": "Á, người vừa nãy—",
-      "UnitTalk_HIN": "अरे, वही जो अभी देखा था-",
       "TalkTime": 0.03
     },
     {
@@ -1453,15 +1585,17 @@
         {
           "Uid": 1,
           "JumpAnchorStringId_KOR": "마술사… 잖아?",
+          "JumpAnchorStringId_ENG": "The magician from earlier...?",
           "JumpAnchorStringId_JPN": "マジシャン…じゃないか。",
+          "JumpAnchorStringId_CHN": "魔术师…对吧？",
+          "JumpAnchorStringId_TWN": "魔術師…對吧？",
           "JumpAnchorStringId_FRA": "Le magicien… n'est-ce pas ?",
           "JumpAnchorStringId_DEU": "Der Magier… oder?",
           "JumpAnchorStringId_ESP": "¿El mago… no?",
           "JumpAnchorStringId_PRT": "O mágico… certo?",
           "JumpAnchorStringId_THA": "นักมายากล… ใช่ไหมคะ?",
-          "JumpAnchorStringId_IND": "Pesulap… kan?",
-          "JumpAnchorStringId_VIE": "Ảo thuật gia… phải không?",
-          "JumpAnchorStringId_HIN": "जादूगर… है ना?"
+          "JumpAnchorStringId_IND": "Pesulap… kana?",
+          "JumpAnchorStringId_VIE": "Ảo thuật gia… phải không?"
         }
       ]
     },
@@ -1475,15 +1609,17 @@
       ],
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "오늘 모이신 분들께선, 그 본능을 아름다운 드레스와 정장으로 꽁꽁 묶어 두셨군요.",
+      "UnitTalk_ENG": "You have all come here with that instinct wrapped up tight in your lovely gowns and fine suits.",
       "UnitTalk_JPN": "今日お集まりの皆様は、その本能を\n美しいドレスやスーツで縛りつけていらっしゃる。",
-      "UnitTalk_FRA": "Vous tous ici, vous avez bien enveloppé cet instinct dans des robes élégantes et des costumes.",
+      "UnitTalk_CHN": "今天齐聚于此的各位，用美丽的礼服和西装，将那份本能紧紧束缚住了呢。",
+      "UnitTalk_TWN": "今天齊聚於此的各位，用美麗的禮服和西裝，將那份本能緊緊束縛住了呢。",
+      "UnitTalk_FRA": "Vous avez enfermé vos instincts dans de belles robes et costumes.",
       "UnitTalk_DEU": "Die hier Versammelten haben diesen Instinkt mit schönen Kleidern und Anzügen fest im Griff.",
-      "UnitTalk_ESP": "Han atado ese instinto con bellos vestidos y trajes.",
+      "UnitTalk_ESP": "Hoy, han atado sus instintos con trajes elegantes y vestidos bonitos.",
       "UnitTalk_PRT": "Os que se reuniram hoje amarraram esse instinto com belos vestidos e ternos.",
       "UnitTalk_THA": "ผู้ที่มารวมตัวกันในวันนี้ ได้ผูกมัดสัญชาตญาณนั้นไว้ด้วยชุดเดรสและชุดสูทที่สวยงาม",
       "UnitTalk_IND": "Para hadirin yang berkumpul hari ini, kalian telah mengikat naluri itu erat-erat dengan gaun dan setelan jas yang indah.",
       "UnitTalk_VIE": "Những vị khách quý hôm nay, các vị đã trói chặt bản năng đó bằng những bộ váy và veston lộng lẫy.",
-      "UnitTalk_HIN": "आज यहां आए सभी लोगों ने अपनी उस प्रवृत्ति को सुंदर पोशाकों और सूटों से कसकर बांध रखा है।",
       "TalkTime": 0.03
     },
     {
@@ -1496,7 +1632,10 @@
       ],
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "하지만 마음 속 깊숙한 곳의 욕망을 억누르면 억누를수록…",
+      "UnitTalk_ENG": "But the harder you try to suppress your innermost desires...",
       "UnitTalk_JPN": "しかし、心の奥底にある欲望を抑え込めば抑え込むほど…",
+      "UnitTalk_CHN": "但是越是压抑内心深处的欲望…",
+      "UnitTalk_TWN": "但是越是壓抑內心深處的欲望…",
       "UnitTalk_FRA": "Mais plus vous réprimez les désirs profonds de votre cœur…",
       "UnitTalk_DEU": "Aber je mehr man das Verlangen tief in seinem Herzen unterdrückt…",
       "UnitTalk_ESP": "Pero cuanto más reprimes el deseo en lo más profundo de tu corazón…",
@@ -1504,7 +1643,6 @@
       "UnitTalk_THA": "แต่ยิ่งคุณกดขี่ความปรารถนาที่อยู่ลึกสุดในใจมากเท่าไหร่…",
       "UnitTalk_IND": "Namun, semakin dalam kalian menekan keinginan di lubuk hati…",
       "UnitTalk_VIE": "Nhưng càng kìm nén dục vọng sâu thẳm trong lòng…",
-      "UnitTalk_HIN": "लेकिन आप अपने दिल की गहराई में छिपी इच्छा को जितना दबाएंगे…",
       "TalkTime": 0.03
     },
     {
@@ -1517,7 +1655,10 @@
       ],
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "한편으로는 그 더러운 속내를 모조리 드러내버리고 싶다는 생각이 커지지 않던가요?",
+      "UnitTalk_ENG": "Haven't you found yourself wanting, more and more, to reveal every dirty thought you hide within?",
       "UnitTalk_JPN": "一方で、その醜い本心を全てさらけ出したいという思いが\n強くなるものではありませんか？",
+      "UnitTalk_CHN": "另一方面，想将那份肮脏的内心全部暴露出来的念头，不也会越来越强烈吗？",
+      "UnitTalk_TWN": "另一方面，想將那份骯髒的內心全部暴露出來的念頭，不也會越來越強烈嗎？",
       "UnitTalk_FRA": "Plus vous avez envie de révéler toute cette saleté intérieure, n'est-ce pas ?",
       "UnitTalk_DEU": "…desto größer wird nicht der Wunsch, all diese schmutzigen Absichten preiszugeben?",
       "UnitTalk_ESP": "¿No crece el deseo de revelar toda esa sucia verdad?",
@@ -1525,7 +1666,6 @@
       "UnitTalk_THA": "คุณก็ยิ่งอยากจะเปิดเผยความสกปรกภายในใจทั้งหมดออกมาไม่ใช่หรือไง?",
       "UnitTalk_IND": "Tidakkah kalian merasa semakin ingin mengungkapkan semua isi hati yang kotor itu?",
       "UnitTalk_VIE": "Chẳng phải đôi khi các vị lại càng muốn bộc lộ hết những điều thầm kín dơ bẩn đó sao?",
-      "UnitTalk_HIN": "क्या आपको कभी ऐसा नहीं लगता कि आप अपनी उस गंदी सच्चाई को पूरी तरह से उजागर कर देना चाहते हैं?",
       "TalkTime": 0.03
     },
     {
@@ -1533,7 +1673,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "마술사가 질문을 던지자, 객석에 싸늘한 기운이 감돌았다.",
+      "UnitTalk_ENG": "A cold atmosphere settled over the audience as the magician posed the question.",
       "UnitTalk_JPN": "マジシャンが問いかけると、客席に凍てつくような空気が張り詰めた。",
+      "UnitTalk_CHN": "魔术师一抛出问题，观众席便笼罩着一股冰冷的气息。",
+      "UnitTalk_TWN": "魔術師一拋出問題，觀眾席便籠罩著一股冰冷的氣息。",
       "UnitTalk_FRA": "Lorsque le magicien posa sa question, une atmosphère glaciale envahit l'auditorium.",
       "UnitTalk_DEU": "Als der Magier die Frage stellte, breitete sich eine eisige Stimmung im Publikum aus.",
       "UnitTalk_ESP": "Cuando el mago hizo la pregunta, un escalofrío recorrió la audiencia.",
@@ -1541,7 +1684,6 @@
       "UnitTalk_THA": "เมื่อนักมายากลตั้งคำถาม บรรยากาศในห้องโถงก็เย็นยะเยือก",
       "UnitTalk_IND": "Ketika pesulap melontarkan pertanyaan, suasana dingin menyelimuti auditorium.",
       "UnitTalk_VIE": "Khi ảo thuật gia đặt câu hỏi, một luồng khí lạnh lẽo bao trùm khán phòng.",
-      "UnitTalk_HIN": "जैसे ही जादूगर ने सवाल पूछा, दर्शकों में एक ठंडी हवा दौड़ गई।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1553,7 +1695,10 @@
       "CameraOffset": "TWIN_1",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "가, 갑자기 분위기가 달라졌어요…",
+      "UnitTalk_ENG": "Wh-What's going on...?",
       "UnitTalk_JPN": "き、急に雰囲気が変わりました…",
+      "UnitTalk_CHN": "气、气氛突然变了…",
+      "UnitTalk_TWN": "氣、氣氛突然變了…",
       "UnitTalk_FRA": "L'ambiance a soudainement changé…",
       "UnitTalk_DEU": "D-die Stimmung hat sich plötzlich geändert…",
       "UnitTalk_ESP": "La, la atmósfera cambió de repente…",
@@ -1561,7 +1706,6 @@
       "UnitTalk_THA": "จู่ ๆ บรรยากาศก็เปลี่ยนไปเลยค่ะ…",
       "UnitTalk_IND": "K, keadaan tiba-tiba berubah…",
       "UnitTalk_VIE": "Ôi, đột nhiên không khí thay đổi rồi…",
-      "UnitTalk_HIN": "अचानक, माहौल बदल गया है…",
       "TalkTime": 0.03
     },
     {
@@ -1571,7 +1715,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "경비대원들은 제지 안 하는 건가요? 직원이 손님들에게 저런 망발을 하는데도?",
+      "UnitTalk_ENG": "Aren't the guards going to intervene? Even with a staff member saying such outrageous things?",
       "UnitTalk_JPN": "警備隊員は何をしているのですか？\nスタッフが観客に向かって、あんな暴言を吐いているというのに。",
+      "UnitTalk_CHN": "警备队员们都不阻止吗？职员对客人们说出那种妄言耶？",
+      "UnitTalk_TWN": "警備隊員們都不阻止嗎？職員對客人們說出那種妄言耶？",
       "UnitTalk_FRA": "Les gardes ne font rien ? Le personnel insulte les clients comme ça ?",
       "UnitTalk_DEU": "Was machen die Wachen? Sagt das Personal den Gästen solche Unverschämtheiten?",
       "UnitTalk_ESP": "¿Los guardias no van a hacer nada? ¿Cómo es que el personal les habla así a los clientes?",
@@ -1579,7 +1726,6 @@
       "UnitTalk_THA": "พวกเจ้าหน้าที่รักษาความปลอดภัยไม่ห้ามเลยหรือคะ? ทั้งที่พนักงานพูดจาไม่ดีกับลูกค้าแบบนั้นนะคะ?",
       "UnitTalk_IND": "Apa para penjaga tidak melakukan apa-apa? Bahkan saat staf berbicara kasar kepada para tamu?",
       "UnitTalk_VIE": "Đội bảo vệ không làm gì sao? Nhân viên lại có thể nói những lời như vậy với khách hàng ư?",
-      "UnitTalk_HIN": "क्या गार्ड कुछ नहीं कर रहे? कर्मचारी मेहमानों के साथ ऐसा व्यवहार कर रहे हैं, फिर भी?",
       "TalkTime": 0.03
     },
     {
@@ -1594,7 +1740,10 @@
       "CameraOffsetTime": "FA",
       "UnitMotion": "SPECIAL",
       "UnitTalk_KOR": "이제부터는 솔직해지셔도 좋습니다.",
+      "UnitTalk_ENG": "You are free to be honest at last.",
       "UnitTalk_JPN": "ここからは、素直になっていただいて結構です。",
+      "UnitTalk_CHN": "从现在起，各位可以诚实面对自己了。",
+      "UnitTalk_TWN": "從現在起，各位可以誠實面對自己了。",
       "UnitTalk_FRA": "À partir de maintenant, vous pouvez être honnête.",
       "UnitTalk_DEU": "Von nun an ist es in Ordnung, ehrlich zu sein.",
       "UnitTalk_ESP": "A partir de ahora, está bien ser honesto.",
@@ -1602,7 +1751,6 @@
       "UnitTalk_THA": "จากนี้ไปก็ซื่อสัตย์ได้แล้วค่ะ",
       "UnitTalk_IND": "Mulai sekarang, Anda bisa jujur.",
       "UnitTalk_VIE": "Từ giờ thì thành thật cũng được rồi.",
-      "UnitTalk_HIN": "अब से, आप ईमानदार हो सकते हैं।",
       "TalkTime": 0.03
     },
     {
@@ -1614,7 +1762,10 @@
         "SI_MAGICIAN"
       ],
       "UnitTalk_KOR": "지금부터 그 순수한 욕망을 마음껏 드러낼 수 있는…",
+      "UnitTalk_ENG": "For now begins your chance to freely reveal those pure desires...",
       "UnitTalk_JPN": "これより、その純粋な欲望を思う存分解放できる…",
+      "UnitTalk_CHN": "现在开始，能让各位尽情展现那纯粹欲望的…",
+      "UnitTalk_TWN": "現在開始，能讓各位盡情展現那純粹欲望的…",
       "UnitTalk_FRA": "À partir de maintenant, vous pouvez laisser vos désirs les plus purs s'exprimer…",
       "UnitTalk_DEU": "Von jetzt an könnt Ihr Eure reinen Wünsche frei äußern …",
       "UnitTalk_ESP": "De ahora en adelante, podrán expresar libremente sus deseos más puros…",
@@ -1622,7 +1773,6 @@
       "UnitTalk_THA": "จากนี้ไปก็สามารถแสดงความปรารถนาอันบริสุทธิ์นั้นออกมาได้อย่างเต็มที่เลยค่ะ…",
       "UnitTalk_IND": "Mulai sekarang, Anda bisa mengungkapkan keinginan murni itu sesuka hati…",
       "UnitTalk_VIE": "Từ giờ, mọi người có thể thoải mái bộc lộ những dục vọng thuần khiết của mình…",
-      "UnitTalk_HIN": "अब से, आप अपनी शुद्ध इच्छाओं को खुलकर व्यक्त कर सकते हैं…",
       "TalkTime": 0.03
     },
     {
@@ -1638,7 +1788,10 @@
       "CameraOffsetTime": "FA",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "<color=#F7BE45>황금 초콜릿</color> 쇼케이스를 시작할 테니까―!",
+      "UnitTalk_ENG": "Let the <color=#F7BE45>golden chocolate</color> showcase begin!",
       "UnitTalk_JPN": "<color=#F7BE45>ゴールデンチョコレート</color>イベントを開催します！",
+      "UnitTalk_CHN": "<color=#F7BE45>黄金巧克力</color>发布会，正式开始——！",
+      "UnitTalk_TWN": "<color=#F7BE45>黃金巧克力</color>發布會，正式開始——！",
       "UnitTalk_FRA": "Le showcase du <color=#F7BE45>Chocolat d'Or</color> va commencer !",
       "UnitTalk_DEU": "Ich werde das <color=#F7BE45>Goldene Schokolade</color>-Showcase starten!",
       "UnitTalk_ESP": "¡El escaparate del <color=#F7BE45>Chocolate Dorado</color> está a punto de comenzar…!",
@@ -1646,7 +1799,6 @@
       "UnitTalk_THA": "<color=#F7BE45>โกลเด้นช็อกโกแลต</color>จะเริ่มขึ้นแล้ว—!",
       "UnitTalk_IND": "Aku akan memulai pameran <color=#F7BE45>Cokelat Emas</color>!",
       "UnitTalk_VIE": "Tôi sẽ bắt đầu buổi trưng bày <color=#F7BE45>Sô cô la Vàng</color>!",
-      "UnitTalk_HIN": "<color=#F7BE45>गोल्डन चॉकलेट</color> शोकेस अब शुरू होगा—!",
       "TalkTime": 0.03
     },
     {
@@ -1657,15 +1809,17 @@
         {
           "Uid": 1,
           "JumpAnchorStringId_KOR": "잠깐, 방금…",
+          "JumpAnchorStringId_ENG": "Wait a minute.",
           "JumpAnchorStringId_JPN": "待った、今なんて…",
+          "JumpAnchorStringId_CHN": "等等，刚才…",
+          "JumpAnchorStringId_TWN": "等等，剛才…",
           "JumpAnchorStringId_FRA": "Attendez, maintenant…",
           "JumpAnchorStringId_DEU": "Moment, halt …",
           "JumpAnchorStringId_ESP": "Espera, ahora…",
           "JumpAnchorStringId_PRT": "Espere, agora…",
           "JumpAnchorStringId_THA": "เดี๋ยวก่อนนะคะ…",
           "JumpAnchorStringId_IND": "Tunggu, sekarang…",
-          "JumpAnchorStringId_VIE": "Chờ đã, vừa rồi…",
-          "JumpAnchorStringId_HIN": "एक मिनट, अभी…"
+          "JumpAnchorStringId_VIE": "Chờ đã, vừa rồi…"
         }
       ]
     },
@@ -1677,7 +1831,10 @@
       "CameraOffset": "POS1_2X",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "<color=#F7BE45>황금 초콜릿</color> 쇼케이스라고…? 그 초콜릿은 도난당했다고 하지 않았어요?",
+      "UnitTalk_ENG": "The <color=#F7BE45>golden chocolate</color> showcase? Wasn't it supposed to be stolen?",
       "UnitTalk_JPN": "<color=#F7BE45>ゴールデンチョコレート</color>イベント…？盗まれたのではなかったのですか？",
+      "UnitTalk_CHN": "<color=#F7BE45>黄金巧克力</color>展示会…？不是说那巧克力被盗走了吗？",
+      "UnitTalk_TWN": "<color=#F7BE45>黃金巧克力</color>展示會…？不是說那巧克力被盜走了嗎？",
       "UnitTalk_FRA": "Un showcase du <color=#F7BE45>Chocolat d'Or</color>… ? Ce chocolat n'a pas été volé ?",
       "UnitTalk_DEU": "Das <color=#F7BE45>Goldene Schokolade</color>-Showcase …? Wurde diese Schokolade nicht gestohlen?",
       "UnitTalk_ESP": "¿El escaparate del <color=#F7BE45>Chocolate Dorado</color>…? ¿No se suponía que ese chocolate había sido robado?",
@@ -1685,7 +1842,6 @@
       "UnitTalk_THA": "<color=#F7BE45>โกลเด้นช็อกโกแลต</color>โชว์เคสเหรอคะ…? ช็อกโกแลตนั้นไม่ได้ถูกขโมยไปแล้วเหรอคะ?",
       "UnitTalk_IND": "Pameran <color=#F7BE45>Cokelat Emas</color>…? Bukankah cokelat itu dicuri?",
       "UnitTalk_VIE": "Buổi trưng bày <color=#F7BE45>Sô cô la Vàng</color> sao…? Chẳng phải sô cô la đó đã bị đánh cắp rồi ư?",
-      "UnitTalk_HIN": "<color=#F7BE45>गोल्डन चॉकलेट</color> शोकेस…? क्या वह चॉकलेट चोरी नहीं हुई थी?",
       "TalkTime": 0.03
     },
     {
@@ -1699,7 +1855,10 @@
       "CameraOffset": "POS9_2X",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "자! 여러분의 욕망을 마음껏 드러내세요!",
+      "UnitTalk_ENG": "Come! Lay bare your desires to your heart's content!",
       "UnitTalk_JPN": "さぁ！皆様の欲望を解き放つのです！",
+      "UnitTalk_CHN": "来！尽情展现你们的欲望吧！",
+      "UnitTalk_TWN": "來！盡情展現你們的欲望吧！",
       "UnitTalk_FRA": "Allez ! Laissez vos désirs s'exprimer librement !",
       "UnitTalk_DEU": "Also! Zeigt Eure Wünsche nach Herzenslust!",
       "UnitTalk_ESP": "¡Vamos! ¡Expresen sus deseos libremente!",
@@ -1707,7 +1866,6 @@
       "UnitTalk_THA": "เอาล่ะ! ทุกคนจงแสดงความปรารถนาของตัวเองออกมาให้เต็มที่เลย!",
       "UnitTalk_IND": "Ayo! Ungkapkan keinginanmu sesuka hati!",
       "UnitTalk_VIE": "Nào! Mọi người hãy thoải mái bộc lộ dục vọng của mình đi!",
-      "UnitTalk_HIN": "जाओ! अपनी इच्छाओं को खुलकर व्यक्त करो!",
       "TalkTime": 0.03
     },
     {
@@ -1720,7 +1878,10 @@
       ],
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "여기 들어 있는 <color=#F7BE45>황금 초콜릿</color>이 그 어떤 욕망이라도 받아 줄 테니!",
+      "UnitTalk_ENG": "The <color=#F7BE45>golden chocolate</color> inside will embrace any desire you have!",
       "UnitTalk_JPN": "ここにある<color=#F7BE45>ゴールデンチョコレート</color>が、いかなる欲望をも受け止めてくれるでしょう！",
+      "UnitTalk_CHN": "因为这里面的<color=#F7BE45>黄金巧克力</color>，无论什么样的欲望都能包容！",
+      "UnitTalk_TWN": "因為這裡面的<color=#F7BE45>黃金巧克力</color>，無論什麼樣的欲望都能包容！",
       "UnitTalk_FRA": "Le <color=#F7BE45>Chocolat d'Or</color> qu'il contient acceptera n'importe quel désir !",
       "UnitTalk_DEU": "Die <color=#F7BE45>Goldene Schokolade</color> hier wird jeden Wunsch erfüllen!",
       "UnitTalk_ESP": "¡El <color=#F7BE45>Chocolate Dorado</color> que está aquí dentro aceptará cualquier deseo!",
@@ -1728,7 +1889,6 @@
       "UnitTalk_THA": "ที่นี่มี<color=#F7BE45>โกลเด้นช็อกโกแลต</color>ที่จะเติมเต็มทุกความปรารถนา!",
       "UnitTalk_IND": "<color=#F7BE45>Cokelat Emas</color> di sini akan menerima keinginan apa pun!",
       "UnitTalk_VIE": "<color=#F7BE45>Sô cô la Vàng</color> ở đây sẽ chấp nhận mọi dục vọng của các bạn!",
-      "UnitTalk_HIN": "इसमें मौजूद <color=#F7BE45>गोल्डन चॉकलेट</color> किसी भी इच्छा को स्वीकार करेगा!",
       "TalkTime": 0.03
     },
     {
@@ -1745,7 +1905,10 @@
       "WaitTime": 0.0,
       "BgFlashBang": 0.3,
       "UnitTalk_KOR": "마술사가 외치며 손에 든 상자를 크게 치켜들었다.",
+      "UnitTalk_ENG": "The magician cried out and raised the box high in the air.",
       "UnitTalk_JPN": "マジシャンは叫びながら、手にした箱を高く掲げた。",
+      "UnitTalk_CHN": "魔术师一边大喊，一边高高举起手中的盒子。",
+      "UnitTalk_TWN": "魔術師一邊大喊，一邊高高舉起手中的盒子。",
       "UnitTalk_FRA": "Le magicien cria et leva haut la caisse qu'il tenait.",
       "UnitTalk_DEU": "Der Magier rief und hob die Schachtel in seiner Hand hoch.",
       "UnitTalk_ESP": "El mago gritó y levantó la caja que tenía en la mano.",
@@ -1753,7 +1916,6 @@
       "UnitTalk_THA": "นักมายากลตะโกนพร้อมกับชูลังที่อยู่ในมือขึ้นสูง",
       "UnitTalk_IND": "Pesulap itu berteriak sambil mengangkat tinggi-tinggi kotak di tangannya.",
       "UnitTalk_VIE": "Ảo thuật gia hét lên và giơ cao chiếc hộp trên tay.",
-      "UnitTalk_HIN": "जादूगर चिल्लाया और अपने हाथ में पकड़े बक्से को ऊपर उठाया।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1765,7 +1927,10 @@
       "CameraOffset": "POS2_2X",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "저 상자에… 황금 초콜릿이…?",
+      "UnitTalk_ENG": "The golden chocolate... is in that box...?",
       "UnitTalk_JPN": "あの箱に…ゴールデンチョコレートが…？",
+      "UnitTalk_CHN": "在那盒子里的是…黄金巧克力…？",
+      "UnitTalk_TWN": "在那盒子裡的是…黃金巧克力…？",
       "UnitTalk_FRA": "Dans cette caisse… le Chocolat d'Or… ?",
       "UnitTalk_DEU": "In dieser Schachtel … die Goldene Schokolade …?",
       "UnitTalk_ESP": "En esa caja… ¿hay Chocolate Dorado…?",
@@ -1773,7 +1938,6 @@
       "UnitTalk_THA": "ในกล่องนั้น… ช็อกโกแลตทองคำ…เหรอ?",
       "UnitTalk_IND": "Di kotak itu… ada Cokelat Emas…?",
       "UnitTalk_VIE": "Trong hộp đó… Sô cô la vàng…?",
-      "UnitTalk_HIN": "उस बक्से में… गोल्डन चॉकलेट…?",
       "TalkTime": 0.03
     },
     {
@@ -1781,7 +1945,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "조금 거리가 떨어져 있어서 자세히 보이지는 않았지만, 저 상자는 왠지…",
+      "UnitTalk_ENG": "It was too far away to make out clearly, but something about that box...",
       "UnitTalk_JPN": "少し距離があってよく見えなかったが、あの箱はどこか…",
+      "UnitTalk_CHN": "虽然距离有点远看不清楚，但总觉得那个盒子…",
+      "UnitTalk_TWN": "雖然距離有點遠看不清楚，但總覺得那個盒子…",
       "UnitTalk_FRA": "Bien que la distance ne permette pas de voir clairement, cette caisse…",
       "UnitTalk_DEU": "Es war etwas weit entfernt, sodass ich es nicht genau sehen konnte, aber diese Schachtel war irgendwie …",
       "UnitTalk_ESP": "Estaba un poco lejos y no podía ver bien, pero esa caja, por alguna razón…",
@@ -1789,7 +1956,6 @@
       "UnitTalk_THA": "แม้จะอยู่ห่างออกไปเล็กน้อยจึงมองไม่เห็นรายละเอียด แต่ลังนั้นดูเหมือนว่า…",
       "UnitTalk_IND": "Meskipun agak jauh sehingga tidak terlihat jelas, kotak itu entah mengapa…",
       "UnitTalk_VIE": "Dù đứng hơi xa nên không nhìn rõ, nhưng chiếc hộp đó có vẻ…",
-      "UnitTalk_HIN": "थोड़ी दूरी पर होने के कारण मैं उसे ठीक से देख नहीं पा रहा था, लेकिन वह बक्सा किसी तरह…",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1801,15 +1967,17 @@
         {
           "Uid": 1,
           "JumpAnchorStringId_KOR": "…프레이의 초콜릿 상자랑 굉장히 닮지 않았어?",
+          "JumpAnchorStringId_ENG": "...Doesn't it look a lot like Frey's box of chocolates?",
           "JumpAnchorStringId_JPN": "…フレイのチョコレートにそっくりじゃないか？",
+          "JumpAnchorStringId_CHN": "…和芙蕾的巧克力盒长得很像？",
+          "JumpAnchorStringId_TWN": "…和芙蕾的巧克力盒長得很像？",
           "JumpAnchorStringId_FRA": "…Ne ressemble-t-il pas beaucoup à la boîte de chocolat de Frey ?",
           "JumpAnchorStringId_DEU": "… War das nicht Freys Schokoladenbox?",
           "JumpAnchorStringId_ESP": "…¿No se parece mucho a la caja de chocolate de Frey?",
           "JumpAnchorStringId_PRT": "…Não se parece muito com a caixa de chocolate de Frey?",
           "JumpAnchorStringId_THA": "…มันเหมือนกับกล่องช็อกโกแลตของเฟรย์มากเลยใช่ไหมล่ะ?",
-          "JumpAnchorStringId_IND": "…Bukankah itu sangat mirip dengan kotak cokelat Frey?",
-          "JumpAnchorStringId_VIE": "…Chẳng phải nó rất giống hộp sô cô la của Frey sao?",
-          "JumpAnchorStringId_HIN": "…क्या यह फ्रे के चॉकलेट बॉक्स जैसा नहीं है?"
+          "JumpAnchorStringId_IND": "…bukankah ini sangat mirip dengan kotak cokelat Frey?",
+          "JumpAnchorStringId_VIE": "…Chẳng phải nó rất giống hộp sô cô la của Frey sao?"
         }
       ]
     },
@@ -1826,7 +1994,10 @@
       "CameraOffset": "TWIN_1",
       "CameraOffsetTime": "FA",
       "UnitTalk_KOR": "와아아―!!",
+      "UnitTalk_ENG": "Waaaah!!",
       "UnitTalk_JPN": "わぁーーー！！",
+      "UnitTalk_CHN": "哇啊啊——！！",
+      "UnitTalk_TWN": "哇啊啊——！！",
       "UnitTalk_FRA": "Ouaaah――!!",
       "UnitTalk_DEU": "Waaah—!!",
       "UnitTalk_ESP": "¡¡Waaah—!!",
@@ -1834,7 +2005,6 @@
       "UnitTalk_THA": "ว้าววว—!!",
       "UnitTalk_IND": "Waaah—!!",
       "UnitTalk_VIE": "Oa oa—!!",
-      "UnitTalk_HIN": "वाह्ह्ह्ह—!!",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1863,7 +2033,10 @@
         "SI_PRAY"
       ],
       "UnitTalk_KOR": "히익?!",
+      "UnitTalk_ENG": "Huh?!",
       "UnitTalk_JPN": "ヒィッ！？",
+      "UnitTalk_CHN": "噫啊？！",
+      "UnitTalk_TWN": "噫啊？！",
       "UnitTalk_FRA": "Hé !?",
       "UnitTalk_DEU": "Iih?!",
       "UnitTalk_ESP": "¡¿Hiiik?!",
@@ -1871,7 +2044,6 @@
       "UnitTalk_THA": "กรี๊ด?!",
       "UnitTalk_IND": "Hiiik?!",
       "UnitTalk_VIE": "Híc?!",
-      "UnitTalk_HIN": "चीख़?!",
       "TalkTime": 0.03,
       "AutoHighlight": "LIGHT"
     },
@@ -1884,7 +2056,10 @@
       "StartFxSoundName": "SFX_CUTSCENE_COMMON_MOVEMENT_FOOT_STEP_CHASE.wav",
       "CutsceneClear": "CLEARUNIT",
       "UnitTalk_KOR": "조용하던 홀이 한순간 엄청난 환호성으로 흔들리고, 관객들이 일제히 무대로 몰려들었다.",
+      "UnitTalk_ENG": "The hall suddenly shook with thunderous cheers as the entire audience surged toward the stage.",
       "UnitTalk_JPN": "静まり返っていたホールが一瞬にして大歓声に包まれ、\n観客が一斉にステージへと押し寄せた。",
+      "UnitTalk_CHN": "原本安静的大厅瞬间因巨大的欢呼声而震动，观众们一同涌向了舞台。",
+      "UnitTalk_TWN": "原本安靜的大廳瞬間因巨大的歡呼聲而震動，觀眾們一同湧向了舞台。",
       "UnitTalk_FRA": "La salle silencieuse fut soudainement secouée par d'énormes acclamations, et les spectateurs se précipitèrent tous vers la scène.",
       "UnitTalk_DEU": "Die stille Halle bebte plötzlich von einem ohrenbetäubenden Jubel, und die Zuschauer strömten alle auf die Bühne.",
       "UnitTalk_ESP": "El silencioso salón se sacudió por un momento con un estruendoso aplauso, y los espectadores se abalanzaron hacia el escenario.",
@@ -1892,7 +2067,6 @@
       "UnitTalk_THA": "โถงที่เงียบสงบพลันสั่นสะเทือนด้วยเสียงเชียร์อันกึกก้อง และผู้ชมก็กรูกันขึ้นไปบนเวทีพร้อมกัน",
       "UnitTalk_IND": "Aula yang tadinya sunyi seketika bergetar dengan sorakan keras, dan para penonton serentak menyerbu panggung.",
       "UnitTalk_VIE": "Hội trường yên tĩnh bỗng chốc rung chuyển bởi tiếng reo hò vang dội, khán giả đồng loạt đổ xô lên sân khấu.",
-      "UnitTalk_HIN": "शांत हॉल अचानक एक ज़ोरदार जयकार से हिल गया, और दर्शक एक साथ मंच की ओर उमड़ पड़े।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1906,7 +2080,10 @@
       "UnitMotion": "ANGRY",
       "UnitPos": "POS6",
       "UnitTalk_KOR": "으, 으앗…! 밀지 마세요!",
+      "UnitTalk_ENG": "A-Ah...! Please stop pushing!",
       "UnitTalk_JPN": "うっ、ううっ…！押さないでくださいな！",
+      "UnitTalk_CHN": "唔、唔啊…！别推我！",
+      "UnitTalk_TWN": "唔、唔啊…！別推我！",
       "UnitTalk_FRA": "O-ouh… ! Ne me poussez pas !",
       "UnitTalk_DEU": "U-uuh …! Schiebt nicht!",
       "UnitTalk_ESP": "¡U-uh…! ¡No empujen!",
@@ -1914,7 +2091,6 @@
       "UnitTalk_THA": "อึ่ก, อึ่ก…! อย่าดันสิคะ!",
       "UnitTalk_IND": "Ugh, ugh…! Jangan dorong!",
       "UnitTalk_VIE": "Ư, ư ư…! Đừng dậy!",
-      "UnitTalk_HIN": "उह, उह्ह्ह…! धक्का मत दो!",
       "TalkTime": 0.03
     },
     {
@@ -1932,7 +2108,10 @@
       "BgCrashTime": 0.5,
       "StartFxSoundName": "SFX_CUTSCENE_COMMON_MOVEMENT_FALL_DOWN_04.wav",
       "UnitTalk_KOR": "툭-",
+      "UnitTalk_ENG": "*Thump*",
       "UnitTalk_JPN": "トンッ──",
+      "UnitTalk_CHN": "砰——",
+      "UnitTalk_TWN": "砰——",
       "UnitTalk_FRA": "Toc—",
       "UnitTalk_DEU": "Tock-",
       "UnitTalk_ESP": "Toc—",
@@ -1940,7 +2119,6 @@
       "UnitTalk_THA": "ตุบ—",
       "UnitTalk_IND": "Tuk—",
       "UnitTalk_VIE": "Cộp-",
-      "UnitTalk_HIN": "ठक-",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -1949,7 +2127,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "갑작스러운 인파에 떠밀린 프레이가 품에 안고 있던 상자를 떨어뜨렸다.",
+      "UnitTalk_ENG": "Caught in the unexpected rush, Frey lost her grip on the box she was holding.",
       "UnitTalk_JPN": "人波に押されたフレイが、抱えていた箱を落としてしまった。",
+      "UnitTalk_CHN": "被突如其来的人群推挤，芙蕾怀中抱着的盒子掉了下来。",
+      "UnitTalk_TWN": "被突如其來的人群推擠，芙蕾懷中抱著的盒子掉了下來。",
       "UnitTalk_FRA": "Poussée par la foule soudaine, Frey laissa tomber la caisse qu'elle tenait.",
       "UnitTalk_DEU": "Frey, von der plötzlichen Menschenmenge weggestoßen, ließ die Schachtel fallen, die sie in den Armen hielt.",
       "UnitTalk_ESP": "Empujada por la repentina multitud, Frey dejó caer la caja que llevaba en brazos.",
@@ -1957,7 +2138,6 @@
       "UnitTalk_THA": "เฟรย์ถูกผลักจากฝูงชนและทำให้กล่องที่เธอพกพาตกพื้น",
       "UnitTalk_IND": "Terdesak oleh kerumunan yang tiba-tiba, Frey menjatuhkan kotak yang dipeluknya.",
       "UnitTalk_VIE": "Bị đám đông bất ngờ xô đẩy, Frey làm rơi chiếc hộp đang ôm trong lòng.",
-      "UnitTalk_HIN": "अचानक भीड़ के धक्के से फ्रे के हाथ से वह बक्सा गिर गया जिसे उसने अपनी बाहों में पकड़ रखा था।",
       "TalkTime": 0.03
     },
     {
@@ -1967,15 +2147,17 @@
       "StartFxSoundName": "SFX_CUTSCENE_COMMON_MOVEMENT_FOOT_STEP_03.wav",
       "CutsceneClear": "CLEARUNIT",
       "UnitTalk_KOR": "덜컥-",
+      "UnitTalk_ENG": "*Clack*",
       "UnitTalk_JPN": "ポトッ──",
+      "UnitTalk_CHN": "喀哒——",
+      "UnitTalk_TWN": "喀噠——",
       "UnitTalk_FRA": "Gloups-",
       "UnitTalk_DEU": "Plumps-",
       "UnitTalk_ESP": "¡Zas!",
       "UnitTalk_PRT": "Plop—",
       "UnitTalk_THA": "พอ--",
       "UnitTalk_IND": "Plop--",
-      "UnitTalk_VIE": "Cộp-",
-      "UnitTalk_HIN": "सर्रर्र-",
+      "UnitTalk_VIE": "Cạch-",
       "TalkTime": 0.03
     },
     {
@@ -1984,7 +2166,10 @@
       "WaitTime": 0.0,
       "CameraOffset": "TWIN_2",
       "UnitTalk_KOR": "상자가 바닥에 부딪히며 열린 탓에, 틈새로 <color=#F7BE45>불량품</color> 초콜릿이 드러났다.",
+      "UnitTalk_ENG": "The impact knocked the box partly open, revealing the <color=#F7BE45>defective</color> chocolate through the gap.",
       "UnitTalk_JPN": "箱が床に叩きつけられた拍子に、\n隙間から<color=#F7BE45>不良品</color>のチョコレートが見えた。",
+      "UnitTalk_CHN": "盒子撞到地板而打开，从缝隙中露出了<color=#F7BE45>瑕疵品</color>巧克力。",
+      "UnitTalk_TWN": "盒子撞到地板而打開，從縫隙中露出了<color=#F7BE45>瑕疵品</color>巧克力。",
       "UnitTalk_FRA": "La boîte s'est ouverte en heurtant le sol, révélant un chocolat <color=#F7BE45>défectueux</color> par la fente.",
       "UnitTalk_DEU": "Die Kiste schlug auf und sprang auf, wodurch <color=#F7BE45>fehlerhafte</color> Schokolade herausfiel.",
       "UnitTalk_ESP": "La caja se abrió al caer al suelo, revelando un chocolate <color=#F7BE45>defectuoso</color> por la rendija.",
@@ -1992,7 +2177,6 @@
       "UnitTalk_THA": "กล่องกระแทกพื้นและเปิดออก เผยให้เห็น<color=#F7BE45>ช็อกโกแลต</color>ที่ชำรุด",
       "UnitTalk_IND": "Kotak itu terbuka karena terbentur lantai, memperlihatkan cokelat <color=#F7BE45>rusak</color> dari celah.",
       "UnitTalk_VIE": "Chiếc hộp va chạm với sàn và mở ra, để lộ thanh sô cô la <color=#F7BE45>hàng lỗi</color> qua khe hở.",
-      "UnitTalk_HIN": "डिब्बा ज़मीन पर गिरने से खुल गया, और उसमें से <color=#F7BE45>खराब</color> चॉकलेट बाहर आ गई।",
       "TalkTime": 0.03
     },
     {
@@ -2004,7 +2188,10 @@
       "UnitPos": "POS7",
       "EmotionEffect": "STRESS",
       "UnitTalk_KOR": "으으… 제대로 환불받으려면, 최대한 상태 좋게 보관해야 하는데…",
+      "UnitTalk_ENG": "Ugh... I need to keep it in the best condition possible if I want a proper refund...",
       "UnitTalk_JPN": "もう…ちゃんと返金してもらうためには\n良い状態で保管しておかないといけないのに…",
+      "UnitTalk_CHN": "唔唔…为了能顺利拿到退款，必须尽可能保持良好状态才行啊…",
+      "UnitTalk_TWN": "唔唔…為了能順利拿到退款，必須盡可能保持良好狀態才行啊…",
       "UnitTalk_FRA": "Ugh… Si je veux être remboursée, je dois le garder en parfait état…",
       "UnitTalk_DEU": "Uuh… Um eine ordentliche Rückerstattung zu erhalten, sollte ich sie doch in bestem Zustand aufbewahren…",
       "UnitTalk_ESP": "Ugh… Si quiero un reembolso adecuado, tengo que mantenerlo en las mejores condiciones…",
@@ -2012,7 +2199,6 @@
       "UnitTalk_THA": "อู้ว… ถ้าอยากได้เงินคืนแบบเต็มจำนวน ก็ต้องเก็บรักษาให้อยู่ในสภาพดีที่สุดแท้ ๆ…",
       "UnitTalk_IND": "Ugh… Kalau mau dikembalikan, harus disimpan dalam kondisi terbaik…",
       "UnitTalk_VIE": "Ư ư… Để được hoàn tiền tử tế, ta phải bảo quản nó trong tình trạng tốt nhất chứ…",
-      "UnitTalk_HIN": "उह… अगर मुझे ठीक से रिफंड चाहिए, तो मुझे इसे सबसे अच्छी स्थिति में रखना होगा…",
       "TalkTime": 0.03
     },
     {
@@ -2023,7 +2209,10 @@
       "UnitMotion": "USN_UI_REST_START",
       "EmotionEffect": "QMARK",
       "UnitTalk_KOR": "응?",
+      "UnitTalk_ENG": "Huh?",
       "UnitTalk_JPN": "んん？",
+      "UnitTalk_CHN": "嗯？",
+      "UnitTalk_TWN": "嗯？",
       "UnitTalk_FRA": "Hein ?",
       "UnitTalk_DEU": "Hm?",
       "UnitTalk_ESP": "¿Eh?",
@@ -2031,7 +2220,6 @@
       "UnitTalk_THA": "หือ?",
       "UnitTalk_IND": "Hah?",
       "UnitTalk_VIE": "Ơ?",
-      "UnitTalk_HIN": "<color=#F7BE45>हं?</color>",
       "TalkTime": 0.03
     },
     {
@@ -2044,7 +2232,10 @@
       "UnitMotion": "SURPRISE",
       "UnitPos": "POS6",
       "UnitTalk_KOR": "왜 그러세요, 공녀님?",
+      "UnitTalk_ENG": "What's wrong?",
       "UnitTalk_JPN": "どうされましたか、公女様？",
+      "UnitTalk_CHN": "怎么了，公女？",
+      "UnitTalk_TWN": "怎麼了，公女？",
       "UnitTalk_FRA": "Pourquoi ça, Princesse ?",
       "UnitTalk_DEU": "Warum das, Prinzessin?",
       "UnitTalk_ESP": "¿Por qué dice eso, señorita?",
@@ -2052,7 +2243,6 @@
       "UnitTalk_THA": "ทำไมล่ะคะ คุณหญิง?",
       "UnitTalk_IND": "Kenapa begitu, Putri?",
       "UnitTalk_VIE": "Công chúa, người sao vậy ạ?",
-      "UnitTalk_HIN": "राजकुमारी, ऐसा क्यों कह रही हैं?",
       "TalkTime": 0.03
     },
     {
@@ -2062,15 +2252,17 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "…아니, 샤를… 이 불량품 초콜릿 말이야… 어쩐지…",
+      "UnitTalk_ENG": "...Well, it's this chocolate. Something... isn't right.",
       "UnitTalk_JPN": "この不良品のチョコレート…なんだか…",
+      "UnitTalk_CHN": "…等等，夏尔…这个瑕疵品巧克力啊…总觉得…",
+      "UnitTalk_TWN": "…等等，夏爾…這個瑕疵品巧克力啊…總覺得…",
       "UnitTalk_FRA": "…Non, Charles… Ce chocolat défectueux… On dirait que…",
       "UnitTalk_DEU": "…Nein, Charles… Diese fehlerhafte Schokolade… Irgendwie…",
       "UnitTalk_ESP": "…No, Charles… Este chocolate defectuoso… Por alguna razón…",
       "UnitTalk_PRT": "…Não, Charles… Este chocolate defeituoso… Por alguma razão…",
       "UnitTalk_THA": "…ไม่นะ ชาร์ล… ช็อกโกแลตนี่… มันคืออะไรกัน…",
       "UnitTalk_IND": "…Tidak, Charles… Cokelat cacat ini… Entah kenapa…",
-      "UnitTalk_VIE": "...Không, Charles... thanh sô cô la lỗi này... tại sao lại...",
-      "UnitTalk_HIN": "…नहीं, चार्ल्स… यह खराब चॉकलेट की बात है… पता नहीं क्यों…",
+      "UnitTalk_VIE": "…Không, Charlotte… Ý tôi là thanh sô cô la lỗi này… Thảo nào…",
       "TalkTime": 0.03
     },
     {
@@ -2079,7 +2271,10 @@
       "WaitTime": 0.0,
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitTalk_KOR": "노란색으로 변한 칸이… 더 많아진 것 같지 않아?",
+      "UnitTalk_ENG": "It seems like... even more of the squares have gone yellow, doesn't it?",
       "UnitTalk_JPN": "黄色く変色した部分が… 増えたような気がするわね？",
+      "UnitTalk_CHN": "变成黄色的部分…好像变多了？",
+      "UnitTalk_TWN": "變成黃色的部分…好像變多了？",
       "UnitTalk_FRA": "Les cases jaunes… semblent plus nombreuses, n'est-ce pas ?",
       "UnitTalk_DEU": "Sind die gelb gewordenen Felder… nicht mehr geworden?",
       "UnitTalk_ESP": "¿No crees que hay más cuadrados amarillos?",
@@ -2087,7 +2282,6 @@
       "UnitTalk_THA": "ช่องที่เปลี่ยนเป็นสีเหลือง… ดูเหมือนจะเยอะขึ้นไม่ใช่เหรอ?",
       "UnitTalk_IND": "Bukankah kotak yang berubah jadi kuning… semakin banyak?",
       "UnitTalk_VIE": "Những ô màu vàng… hình như nhiều hơn rồi thì phải?",
-      "UnitTalk_HIN": "क्या तुम्हें नहीं लगता कि पीले रंग में बदल गए दाग़… और बढ़ गए हैं?",
       "TalkTime": 0.03
     },
     {
@@ -2097,7 +2291,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_KNIGHT",
       "UnitMotion": "SPECIAL",
       "UnitTalk_KOR": "네? 그럴 리가요!",
+      "UnitTalk_ENG": "What? That can't be!",
       "UnitTalk_JPN": "はい？まさか、そんなはずありませんよ！",
+      "UnitTalk_CHN": "咦？怎么可能！",
+      "UnitTalk_TWN": "咦？怎麼可能！",
       "UnitTalk_FRA": "Non ? C'est impossible !",
       "UnitTalk_DEU": "Was? Das kann doch nicht sein!",
       "UnitTalk_ESP": "¿Qué? ¡Imposible!",
@@ -2105,7 +2302,6 @@
       "UnitTalk_THA": "คะ? ไม่มีทางหรอกค่ะ!",
       "UnitTalk_IND": "Hah? Tidak mungkin!",
       "UnitTalk_VIE": "Hả? Thật sao!",
-      "UnitTalk_HIN": "क्या? ऐसा हो ही नहीं सकता!",
       "TalkTime": 0.03
     },
     {
@@ -2144,7 +2340,10 @@
       "CameraOffset": "ONE_2",
       "CameraOffsetTime": "FA",
       "UnitTalk_KOR": "스윽-",
+      "UnitTalk_ENG": "*Stare...*",
       "UnitTalk_JPN": "スッ──",
+      "UnitTalk_CHN": "唰——",
+      "UnitTalk_TWN": "唰——",
       "UnitTalk_FRA": "Swoosh-",
       "UnitTalk_DEU": "Zisch –",
       "UnitTalk_ESP": "¡Zas!",
@@ -2152,7 +2351,6 @@
       "UnitTalk_THA": "สุ--",
       "UnitTalk_IND": "Sret--",
       "UnitTalk_VIE": "Xoẹt-",
-      "UnitTalk_HIN": "सर्रर्र-",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -2161,7 +2359,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "우리의 시선이 바닥에 떨어진 불량품 초콜릿으로 향했다.",
+      "UnitTalk_ENG": "Our eyes turned to the chocolate lying on the floor.",
       "UnitTalk_JPN": "私たちの視線は、床に落ちた不良品のチョコレートへ向かった。",
+      "UnitTalk_CHN": "我们的视线转向掉在地板上的瑕疵品巧克力。",
+      "UnitTalk_TWN": "我們的視線轉向掉在地板上的瑕疵品巧克力。",
       "UnitTalk_FRA": "Notre regard s'est posé sur le chocolat défectueux tombé au sol.",
       "UnitTalk_DEU": "Unser Blick fiel auf die fehlerhafte Schokolade, die auf dem Boden lag.",
       "UnitTalk_ESP": "Nuestra mirada se dirigió al chocolate defectuoso que había caído al suelo.",
@@ -2169,7 +2370,6 @@
       "UnitTalk_THA": "กลิ่นช็อกโกแลตที่วางอยู่บนพื้น ทำให้เรามาที่นี่",
       "UnitTalk_IND": "Pandangan kami tertuju pada cokelat cacat yang jatuh di lantai.",
       "UnitTalk_VIE": "Ánh mắt của chúng tôi hướng về thanh sô cô la lỗi đã rơi trên sàn.",
-      "UnitTalk_HIN": "हमारी नज़र ज़मीन पर गिरे हुए ख़राब चॉकलेट पर पड़ी।",
       "TalkTime": 0.03
     },
     {
@@ -2177,7 +2377,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "그 초콜릿은 분명, 아까 열어봤을 때보다 더 많은 부분의 색이 변해 있었다.",
+      "UnitTalk_ENG": "There was no mistaking it. A larger portion of the chocolate had clearly changed color since our first look.",
       "UnitTalk_JPN": "そのチョコレートは確かに…さっき確認した時より、変色した部分が増えていた。",
+      "UnitTalk_CHN": "那巧克力确实比刚才打开来看的时候，有更多地方变色了。",
+      "UnitTalk_TWN": "那巧克力確實比剛才打開來看的時候，有更多地方變色了。",
       "UnitTalk_FRA": "Ce chocolat avait clairement plus de parties qui s'étaient colorées que lorsque nous l'avions ouvert tout à l'heure.",
       "UnitTalk_DEU": "Die Schokolade hatte eindeutig an mehr Stellen die Farbe verändert, als wir sie zuvor geöffnet hatten.",
       "UnitTalk_ESP": "Ese chocolate, sin duda, tenía más partes de color cambiado que cuando lo abrimos antes.",
@@ -2185,7 +2388,6 @@
       "UnitTalk_THA": "ช็อกโกแลตนั้นแน่นอนว่ามีสีที่เปลี่ยนไปมากกว่าตอนที่เปิดดูเมื่อครู่เสียอีก",
       "UnitTalk_IND": "Jelas, lebih banyak bagian cokelat itu yang berubah warna daripada saat dibuka tadi.",
       "UnitTalk_VIE": "Rõ ràng là thanh sô cô la đó đã đổi màu nhiều hơn so với lúc ta mở nó ra lúc nãy.",
-      "UnitTalk_HIN": "वह चॉकलेट यकीनन, जब हमने उसे पहले खोला था, उससे ज़्यादा हिस्सों का रंग बदल चुका था।",
       "TalkTime": 0.03
     },
     {
@@ -2193,7 +2395,10 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "UnitTalk_KOR": "다름 아닌 <color=#F7BE45>황금색</color>으로.",
+      "UnitTalk_ENG": "It had turned <color=#F7BE45>golden</color>.",
       "UnitTalk_JPN": "それも他ならぬ、<color=#F7BE45>黄金色</color>へと。",
+      "UnitTalk_CHN": "而且是变成<color=#F7BE45>金色</color>。",
+      "UnitTalk_TWN": "而且是變成<color=#F7BE45>金色</color>。",
       "UnitTalk_FRA": "Et pas n'importe quelle couleur, mais de couleur <color=#F7BE45>or</color>.",
       "UnitTalk_DEU": "Und zwar in <color=#F7BE45>Gold</color>.",
       "UnitTalk_ESP": "Nada menos que a un color <color=#F7BE45>dorado</color>.",
@@ -2201,7 +2406,6 @@
       "UnitTalk_THA": "เป็นสี<color=#F7BE45>ทอง</color>นั่นเอง",
       "UnitTalk_IND": "Tidak lain adalah <color=#F7BE45>warna emas</color>.",
       "UnitTalk_VIE": "Không gì khác ngoài <color=#F7BE45>màu vàng kim</color>.",
-      "UnitTalk_HIN": "और वह कोई और नहीं, बल्कि <color=#F7BE45>सुनहरे रंग</color> में बदल गया था।",
       "TalkTime": 0.03
     },
     {
@@ -2211,7 +2415,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_KNIGHT",
       "UnitMotion": "SPECIAL",
       "UnitTalk_KOR": "아, 아까 봤을 때는 이렇게 반짝거리지도 않았던 것 같은데…",
+      "UnitTalk_ENG": "I-I don't remember it glittering like this before...",
       "UnitTalk_JPN": "さ、さっき見た時は、こんなにキラキラしていなかったような…",
+      "UnitTalk_CHN": "刚、刚才看的时候，好像也没这么闪闪发亮的啊…",
+      "UnitTalk_TWN": "剛、剛才看的時候，好像也沒這麼閃閃發亮的啊…",
       "UnitTalk_FRA": "Ah, je ne crois pas qu'il brillait autant quand je l'ai vu tout à l'heure…",
       "UnitTalk_DEU": "Ah, als ich sie vorhin sah, hat sie nicht so geglänzt…",
       "UnitTalk_ESP": "Ah, cuando lo vi antes, no brillaba tanto…",
@@ -2219,7 +2426,6 @@
       "UnitTalk_THA": "อ๊ะ ตอนที่ดูเมื่อกี้ก็ไม่ได้แวววาวขนาดนี้นี่นา…",
       "UnitTalk_IND": "Ah, tadi saat kulihat, sepertinya tidak berkilau seperti ini…",
       "UnitTalk_VIE": "Aaa, lúc nãy nhìn thì nó đâu có lấp lánh như thế này đâu…",
-      "UnitTalk_HIN": "आह, जब मैंने इसे पहले देखा था, तब यह इतना चमक नहीं रहा था…",
       "TalkTime": 0.03
     },
     {
@@ -2229,7 +2435,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitMotion": "USN_UI_REST_START",
       "UnitTalk_KOR": "이게 어떻게 된 거지…?",
+      "UnitTalk_ENG": "What's going on...?",
       "UnitTalk_JPN": "一体どうなっているの…？",
+      "UnitTalk_CHN": "这到底是怎么回事…？",
+      "UnitTalk_TWN": "這到底是怎麼回事…？",
       "UnitTalk_FRA": "Qu'est-ce qui se passe…?",
       "UnitTalk_DEU": "Was ist hier passiert…?",
       "UnitTalk_ESP": "¿Qué está pasando…?",
@@ -2237,7 +2446,6 @@
       "UnitTalk_THA": "นี่มันเกิดอะไรขึ้นกัน…?",
       "UnitTalk_IND": "Bagaimana ini bisa terjadi…?",
       "UnitTalk_VIE": "Chuyện này là sao vậy…?",
-      "UnitTalk_HIN": "यह कैसे हो गया…?",
       "TalkTime": 0.03
     },
     {
@@ -2252,7 +2460,10 @@
       "UnitMotion": "SERIOUS",
       "UnitPos": "POS9",
       "UnitTalk_KOR": "앞에서는 위선 떨기 급급하면서, 뒤로는 더러운 욕망을 토해내기 바쁜 당신들…!",
+      "UnitTalk_ENG": "All of you, hiding behind hypocrisy in public while indulging your filthy desires behind closed doors...!",
       "UnitTalk_JPN": "表で偽善を繕いながら、裏では醜い欲望を吐き出すのに必死な貴方たち…！",
+      "UnitTalk_CHN": "在人前忙着装伪善，背地里却忙着吐露肮脏的欲望的你们…！",
+      "UnitTalk_TWN": "在人前忙著裝偽善，背地裡卻忙著吐露骯髒的欲望的你們…！",
       "UnitTalk_FRA": "Vous, qui êtes si prompts à l'hypocrisie en public, mais si empressés de déverser vos désirs les plus vils en privé… !",
       "UnitTalk_DEU": "Ihr seid so eifrig dabei, vorne Heuchelei zu spielen, während ihr hinten eure schmutzigen Begierden ausspuckt…!",
       "UnitTalk_ESP": "Ustedes, que se apresuran a mostrar hipocresía por fuera, mientras por dentro vomitan sus sucios deseos…!",
@@ -2260,7 +2471,6 @@
       "UnitTalk_THA": "พวกคุณที่เอาแต่เสแสร้งต่อหน้า แต่กลับพ่นความปรารถนาอันสกปรกออกมาลับหลัง…!",
       "UnitTalk_IND": "Kalian yang sibuk berpura-pura di depan, tapi di belakang sibuk melampiaskan nafsu kotor…!",
       "UnitTalk_VIE": "Phía trước là vẻ ngoài giả tạo, còn sau lưng là những dục vọng dơ bẩn mà người đã bày ra…!",
-      "UnitTalk_HIN": "आप लोग, जो सामने पाखंड करने में व्यस्त रहते हैं, और पीछे गंदी इच्छाओं को उगलने में व्यस्त रहते हैं…!",
       "TalkTime": 0.03
     },
     {
@@ -2287,7 +2497,10 @@
       ],
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "하지만 괜찮아요. 제가 <color=#F7BE45>황금 초콜릿</color>으로 여러분의 그 거짓된 가면을 벗겨 드릴 테니까.",
+      "UnitTalk_ENG": "But that's all right. The <color=#F7BE45>golden chocolate</color> will help me peel away the masks you hide behind.",
       "UnitTalk_JPN": "ですがご安心を。私がこの<color=#F7BE45>ゴールデンチョコレート</color>で\n偽りの仮面を剥ぎ取って差し上げましょう。",
+      "UnitTalk_CHN": "但是没关系，我会用<color=#F7BE45>黄金巧克力</color>撕下你们那虚伪的面具。",
+      "UnitTalk_TWN": "但是沒關係，我會用<color=#F7BE45>黃金巧克力</color>撕下你們那虛偽的面具。",
       "UnitTalk_FRA": "Mais ce n'est pas grave. Je vais vous arracher ce masque de mensonge avec le <color=#F7BE45>chocolat doré</color>.",
       "UnitTalk_DEU": "Aber keine Sorge. Ich werde eure falschen Masken mit der <color=#F7BE45>goldenen Schokolade</color> abreißen.",
       "UnitTalk_ESP": "Pero está bien. Yo les quitaré esa máscara falsa con el <color=#F7BE45>Chocolate Dorado</color>.",
@@ -2295,7 +2508,6 @@
       "UnitTalk_THA": "แต่ไม่เป็นไรค่ะ ฉันจะใช้<color=#F7BE45>ช็อกโกแลตทองคำ</color>นี้ถอดหน้ากากจอมปลอมของพวกคุณออกเอง",
       "UnitTalk_IND": "Tapi tidak apa-apa. Aku akan melepaskan topeng palsu kalian dengan <color=#F7BE45>Cokelat Emas</color> ini.",
       "UnitTalk_VIE": "Nhưng không sao đâu. Tôi sẽ dùng <color=#F7BE45>Sô cô la Vàng</color> để lột bỏ những chiếc mặt nạ giả dối của các bạn.",
-      "UnitTalk_HIN": "लेकिन कोई बात नहीं। मैं आप लोगों के उस झूठे मुखौटे को <color=#F7BE45>सुनहरे चॉकलेट</color> से उतार दूँगा।",
       "TalkTime": 0.03
     },
     {
@@ -2322,7 +2534,10 @@
       ],
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "그러니 이 초콜릿을 황금빛으로 물들이기 위해―",
+      "UnitTalk_ENG": "So, to turn this chocolate golden...",
       "UnitTalk_JPN": "このチョコレートを黄金色に染め上げるために──",
+      "UnitTalk_CHN": "所以，为了将这巧克力染上金黄光泽——",
+      "UnitTalk_TWN": "所以，為了將這巧克力染上金黃光澤——",
       "UnitTalk_FRA": "Alors, pour que ce chocolat se pare d'une teinte dorée—",
       "UnitTalk_DEU": "Also, um diese Schokolade goldfarben zu färben –",
       "UnitTalk_ESP": "Así que, para teñir este chocolate de dorado—",
@@ -2330,7 +2545,6 @@
       "UnitTalk_THA": "ดังนั้น เพื่อที่จะย้อมช็อกโกแลตนี้ให้เป็นสีทอง—",
       "UnitTalk_IND": "Jadi, untuk mewarnai cokelat ini dengan warna emas—",
       "UnitTalk_VIE": "Vậy nên, để nhuộm thanh sô cô la này thành màu vàng kim—",
-      "UnitTalk_HIN": "तो इस चॉकलेट को सुनहरे रंग में रंगने के लिए—",
       "TalkTime": 0.03
     },
     {
@@ -2353,7 +2567,10 @@
       "CameraOffsetTime": "FA",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "더 열심히, 욕망을 발산하란 말입니다!",
+      "UnitTalk_ENG": "Unleash your desires with everything you have!",
       "UnitTalk_JPN": "もっと必死に、欲望を剥き出しにするのです！",
+      "UnitTalk_CHN": "就更努力地，发散你们的欲望吧！",
+      "UnitTalk_TWN": "就更努力地，發散你們的欲望吧！",
       "UnitTalk_FRA": "Libérez vos désirs avec plus d'ardeur !",
       "UnitTalk_DEU": "Lasst eure Begierden noch intensiver raus!",
       "UnitTalk_ESP": "¡Deben liberar sus deseos con más fervor!",
@@ -2361,7 +2578,6 @@
       "UnitTalk_THA": "จงปลดปล่อยความปรารถนาออกมาให้เต็มที่กว่านี้!",
       "UnitTalk_IND": "Lebih giatlah, lampiaskan nafsu kalian!",
       "UnitTalk_VIE": "Hãy phát tán dục vọng của các người một cách nhiệt tình hơn nữa đi!",
-      "UnitTalk_HIN": "और ज़्यादा मेहनत से, अपनी इच्छाओं को प्रकट करो!",
       "TalkTime": 0.03
     },
     {
@@ -2379,7 +2595,10 @@
       "CameraOffsetTime": "FA",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "난 라비스타에서 제일 가는 부자가 될 거야! 전부 내 거라고! 으흐흐…!",
+      "UnitTalk_ENG": "I'll be the richest person in Lavistar! Everything belongs to me! Hehe...!",
       "UnitTalk_JPN": "私はラビスターで一番の大富豪になるのよ！すべて私のもの…！ウフフ…！",
+      "UnitTalk_CHN": "我要成为拉维斯塔最有钱的人！全都是我的！呃呵呵…！",
+      "UnitTalk_TWN": "我要成為拉維斯塔最有錢的人！全都是我的！呃呵呵…！",
       "UnitTalk_FRA": "Je serai le plus riche de Lavistar ! Tout sera à moi ! Hehehe…!",
       "UnitTalk_DEU": "Ich werde die reichste Person in Lavistar sein! Alles gehört mir! Hehehe…!",
       "UnitTalk_ESP": "¡Seré la más rica de Lavista! ¡Todo será mío! ¡Ufufu…!",
@@ -2387,7 +2606,6 @@
       "UnitTalk_THA": "ฉันจะต้องเป็นคนรวยที่สุดในลาวิสต้าให้ได้! ทุกอย่างเป็นของฉัน! อึฮึฮึ…!",
       "UnitTalk_IND": "Aku akan jadi orang terkaya di Lavista! Semuanya milikku! Uhuhuhu…!",
       "UnitTalk_VIE": "Ta sẽ trở thành người giàu nhất Lavista! Tất cả sẽ là của ta! Ưm hứm hứm…!",
-      "UnitTalk_HIN": "मैं लैविस्टा की सबसे अमीर इंसान बनूँगी! यह सब मेरा है! उहुहु…!",
       "TalkTime": 0.03
     },
     {
@@ -2405,7 +2623,10 @@
       "CameraOffsetTime": "FA",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "짐은 최고니라! 모두 내 발 아래 있어야 한다!",
+      "UnitTalk_ENG": "None stand above me! You must all take your place at my feet!",
       "UnitTalk_JPN": "この世で一番尊いのはあたくしでザマス！早くひざまずきなさい！",
+      "UnitTalk_CHN": "朕是最棒的！所有人都要臣服于我的脚下！",
+      "UnitTalk_TWN": "朕是最棒的！所有人都要臣服於我的腳下！",
       "UnitTalk_FRA": "Je suis la meilleure ! Tout le monde doit être à mes pieds !",
       "UnitTalk_DEU": "Ich bin die Beste! Alle müssen mir zu Füßen liegen!",
       "UnitTalk_ESP": "¡Soy la mejor! ¡Todos deben estar bajo mis pies!",
@@ -2413,7 +2634,6 @@
       "UnitTalk_THA": "ฉันคือที่หนึ่ง! ทุกคนต้องอยู่ใต้เท้าฉัน!",
       "UnitTalk_IND": "Aku yang terbaik! Semua harus tunduk padaku!",
       "UnitTalk_VIE": "Ta là người giỏi nhất! Tất cả phải ở dưới chân ta!",
-      "UnitTalk_HIN": "मैं सबसे महान हूँ! सभी को मेरे चरणों में रहना चाहिए!",
       "TalkTime": 0.03
     },
     {
@@ -2431,7 +2651,10 @@
       "CameraOffsetTime": "FA",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "아아, 더 아름답다고 얘기해 줘! 나를 더 우러러봐 줘…!",
+      "UnitTalk_ENG": "Oh, tell me more about how beautiful I am! Look up to me even more...!",
       "UnitTalk_JPN": "あぁ、もっと美しいと言って！もっと私を崇め奉ってちょうだい…！",
+      "UnitTalk_CHN": "啊啊，再对我说我最美！再多仰慕我一点…！",
+      "UnitTalk_TWN": "啊啊，再對我說我最美！再多仰慕我一點…！",
       "UnitTalk_FRA": "Ah, dis-moi que je suis plus belle ! Adore-moi davantage… !",
       "UnitTalk_DEU": "Ah, sag mir, dass ich noch schöner bin! Verehre mich noch mehr…!",
       "UnitTalk_ESP": "¡Ah, dime que soy más hermosa! ¡Adórame más…!",
@@ -2439,7 +2662,6 @@
       "UnitTalk_THA": "อ๊าาา บอกว่าสวยกว่านี้สิ! ชื่นชมฉันให้มากกว่านี้สิ…!",
       "UnitTalk_IND": "Ah, katakan aku lebih cantik! Lebih sanjung aku…!",
       "UnitTalk_VIE": "Aaa, hãy nói ta đẹp hơn nữa đi! Hãy tôn thờ ta hơn nữa đi…!",
-      "UnitTalk_HIN": "आह, मुझे और सुंदर कहो! मुझे और पूजो…!",
       "TalkTime": 0.03
     },
     {
@@ -2455,7 +2677,10 @@
       "CameraOffset": "TRIPLE_1",
       "CameraOffsetTime": "FA",
       "UnitTalk_KOR": "와아아―!!",
+      "UnitTalk_ENG": "Wooooo!!",
       "UnitTalk_JPN": "わぁーーー！！",
+      "UnitTalk_CHN": "哇啊啊——！！",
+      "UnitTalk_TWN": "哇啊啊——！！",
       "UnitTalk_FRA": "Ouaaah――!!",
       "UnitTalk_DEU": "Waaah—!!",
       "UnitTalk_ESP": "¡¡Waaah—!!",
@@ -2463,7 +2688,6 @@
       "UnitTalk_THA": "ว้าวววว—!!",
       "UnitTalk_IND": "Waaah—!!",
       "UnitTalk_VIE": "Oa oa oa—!!",
-      "UnitTalk_HIN": "वाह्ह्ह्ह्ह्ह्ह!!",
       "TalkTime": 0.03,
       "AutoHighlight": "LIGHT"
     },
@@ -2473,7 +2697,10 @@
       "WaitTime": 0.0,
       "CutsceneClear": "CLEARUNIT",
       "UnitTalk_KOR": "사람들의 난동이 거세지자, <color=#F7BE45>불량품</color> 초콜릿의 한 칸이 새롭게 황금색으로 물들어 갔다.",
+      "UnitTalk_ENG": "As the commotion escalated, another square of the <color=#F7BE45>defective</color> chocolate began turning gold.",
       "UnitTalk_JPN": "暴動が激しくなるにつれ、<color=#F7BE45>不良品</color>チョコレートのひと欠片が\n新たに黄金色へと染まっていった。",
+      "UnitTalk_CHN": "随着人群的骚动越演越烈，<color=#F7BE45>瑕疵品</color>巧克力又有一格染上了黄金色。",
+      "UnitTalk_TWN": "隨著人群的騷動越演越烈，<color=#F7BE45>瑕疵品</color>巧克力又有一格染上了黃金色。",
       "UnitTalk_FRA": "Alors que l'agitation de la foule s'intensifie, un morceau du chocolat <color=#F7BE45>défectueux</color> se teinte d'une nouvelle couleur dorée.",
       "UnitTalk_DEU": "Als die Aufregung der Leute zunahm, färbte sich ein Stück der <color=#F7BE45>fehlerhaften</color> Schokolade neu golden.",
       "UnitTalk_ESP": "Mientras el alboroto de la gente aumentaba, un trozo del chocolate <color=#F7BE45>defectuoso</color> se tiñó de un nuevo color dorado.",
@@ -2481,7 +2708,6 @@
       "UnitTalk_THA": "เมื่อผู้คนเริ่มวุ่นวาย ช็อกโกแลต <color=#F7BE45>ชำรุด</color> ชิ้นหนึ่งก็กลายเป็นสีทองขึ้นมาใหม่",
       "UnitTalk_IND": "Saat keributan orang-orang semakin menjadi-jadi, sepotong cokelat <color=#F7BE45>rusak</color> itu kembali berubah menjadi emas.",
       "UnitTalk_VIE": "Khi sự hỗn loạn của mọi người trở nên dữ dội hơn, một miếng sô cô la <color=#F7BE45>hàng lỗi</color> mới biến thành màu vàng.",
-      "UnitTalk_HIN": "जैसे ही लोगों का उपद्रव बढ़ा, <color=#F7BE45>खराब</color> चॉकलेट का एक टुकड़ा नए सिरे से सुनहरा हो गया।",
       "TalkTime": 0.03
     },
     {
@@ -2521,7 +2747,10 @@
       "WaitTime": 0.0,
       "CameraOffset": "TWIN_1",
       "UnitTalk_KOR": "아까와는 확연히 달라진 빛나는 광채가, 조명을 받아 무서울 만큼 예리하게 번쩍인다.",
+      "UnitTalk_ENG": "Its gleam was unmistakably different now, catching the lights with a sharp flash.",
       "UnitTalk_JPN": "さっきとは明らかに違う、眩いばかりの光彩が…\n照明を受けて恐ろしいほど鋭く輝いている。",
+      "UnitTalk_CHN": "与刚才截然不同的闪耀光芒，在灯光的照射下，闪烁着令人恐惧的锐利光芒。",
+      "UnitTalk_TWN": "與剛才截然不同的閃耀光芒，在燈光的照射下，閃爍著令人恐懼的銳利光芒。",
       "UnitTalk_FRA": "Un éclat lumineux, nettement différent de tout à l'heure, brille avec une acuité effrayante sous l'éclairage.",
       "UnitTalk_DEU": "Der strahlende Glanz, der sich deutlich vom vorherigen unterschied, funkelte im Licht furchtbar scharf.",
       "UnitTalk_ESP": "Un brillo radiante, claramente diferente al de antes, destella con una nitidez aterradora bajo la luz.",
@@ -2529,7 +2758,6 @@
       "UnitTalk_THA": "แสงเรืองรองที่แตกต่างจากเมื่อครู่ ส่องประกายแหลมคมน่ากลัวเมื่อต้องแสงไฟ",
       "UnitTalk_IND": "Cahaya berkilauan yang jelas berbeda dari sebelumnya, memantul tajam dari cahaya lampu.",
       "UnitTalk_VIE": "Ánh sáng rực rỡ khác hẳn lúc nãy, phản chiếu ánh đèn sắc bén một cách đáng sợ.",
-      "UnitTalk_HIN": "पहले से कहीं अधिक चमकदार, रोशनी में इतनी तेज़ी से चमक रही है कि डरावना लगता है।",
       "TalkTime": 0.03
     },
     {
@@ -2549,15 +2777,17 @@
       "UnitMotion": "SURPRISE",
       "UnitPos": "POS1",
       "UnitTalk_KOR": "다, 단장님… 공녀님… 이거…",
+      "UnitTalk_ENG": "C-Captain...? Lady Frey...? Are you two seeing this...?",
       "UnitTalk_JPN": "だ、団長殿…公女様…これは…",
+      "UnitTalk_CHN": "团、团长…公女…这个…",
+      "UnitTalk_TWN": "團、團長…公女…這個…",
       "UnitTalk_FRA": "Capitaine… Princesse… Ça…",
       "UnitTalk_DEU": "D-Direktor… Prinzessin… Das…",
       "UnitTalk_ESP": "¡Ah, Capitán… Princesa… Esto…!",
       "UnitTalk_PRT": "C-Capitão… Princesa… Isso é…",
       "UnitTalk_THA": "ท่านหัวหน้า… ท่านหญิง… นี่มัน…",
-      "UnitTalk_IND": "K-Komandan… Putri… Ini…",
+      "UnitTalk_IND": "Ka-, Kapten… Putri… Ini…",
       "UnitTalk_VIE": "Đ-Đội trưởng… Công chúa… Cái này…",
-      "UnitTalk_HIN": "<color=#FF0000>क</color>, कप्तान… राजकुमारी… यह…",
       "TalkTime": 0.03
     },
     {
@@ -2567,7 +2797,10 @@
       "UnitStrId": "NKM_UNIT_NPC_BUNNY_PRAY",
       "UnitMotion": "USN_UI_REST_START",
       "UnitTalk_KOR": "응. 아무래도…",
+      "UnitTalk_ENG": "Yeah. Apparently...",
       "UnitTalk_JPN": "えぇ。どうやら…",
+      "UnitTalk_CHN": "嗯，看来这…",
+      "UnitTalk_TWN": "嗯，看來這…",
       "UnitTalk_FRA": "Oui. On dirait bien…",
       "UnitTalk_DEU": "Ja. Es sieht ganz so aus…",
       "UnitTalk_ESP": "Sí. Parece que…",
@@ -2575,7 +2808,6 @@
       "UnitTalk_THA": "อืม ดูเหมือนว่า…",
       "UnitTalk_IND": "Ya. Sepertinya…",
       "UnitTalk_VIE": "Ừm. Có vẻ như…",
-      "UnitTalk_HIN": "हाँ। शायद…",
       "TalkTime": 0.03
     },
     {
@@ -2586,15 +2818,17 @@
         {
           "Uid": 1,
           "JumpAnchorStringId_KOR": "불량품 같은 게 아니라…",
+          "JumpAnchorStringId_ENG": "There's nothing defective about it.",
           "JumpAnchorStringId_JPN": "不良品なんかじゃなくて…",
+          "JumpAnchorStringId_CHN": "根本不是什么瑕疵品…",
+          "JumpAnchorStringId_TWN": "根本不是什麼瑕疵品…",
           "JumpAnchorStringId_FRA": "Ce n'est pas un produit défectueux…",
           "JumpAnchorStringId_DEU": "Es ist kein fehlerhaftes Produkt…",
           "JumpAnchorStringId_ESP": "No es como si fuera defectuoso…",
           "JumpAnchorStringId_PRT": "Não é um produto defeituoso…",
           "JumpAnchorStringId_THA": "มันไม่ใช่ช็อกโกแลต…",
           "JumpAnchorStringId_IND": "Ini bukan barang rusak…",
-          "JumpAnchorStringId_VIE": "Không phải hàng lỗi…",
-          "JumpAnchorStringId_HIN": "कोई ख़राब चीज़ नहीं…"
+          "JumpAnchorStringId_VIE": "Không phải hàng lỗi…"
         }
       ]
     },
@@ -2674,7 +2908,10 @@
       "CameraOffset": "ONE_6",
       "CameraOffsetTime": "FA",
       "UnitTalk_KOR": "<color=#F7BE45>황금 초콜릿</color>이잖아―!!",
+      "UnitTalk_ENG": "This is the <color=#F7BE45>golden chocolate</color>...!",
       "UnitTalk_JPN": "<color=#F7BE45>ゴールデンチョコレート</color>！！",
+      "UnitTalk_CHN": "这不就是<color=#F7BE45>黄金巧克力</color>吗——！！",
+      "UnitTalk_TWN": "這不就是<color=#F7BE45>黃金巧克力</color>嗎——！！",
       "UnitTalk_FRA": "C'est du <color=#F7BE45>chocolat doré</color>—!!",
       "UnitTalk_DEU": "Es ist <color=#F7BE45>Goldene Schokolade</color>—!!",
       "UnitTalk_ESP": "¡¡Es <color=#F7BE45>chocolate dorado</color>—!!",
@@ -2682,7 +2919,6 @@
       "UnitTalk_THA": "มันคือ <color=#F7BE45>ช็อกโกแลตทองคำ</color>—!!",
       "UnitTalk_IND": "Ini <color=#F7BE45>Cokelat Emas</color>—!!",
       "UnitTalk_VIE": "<color=#F7BE45>Sô cô la vàng</color>...",
-      "UnitTalk_HIN": "<color=#F7BE45>गोल्डन चॉकलेट</color> है यह―!!",
       "TalkTime": 0.03,
       "AutoHighlight": "LIGHT"
     }

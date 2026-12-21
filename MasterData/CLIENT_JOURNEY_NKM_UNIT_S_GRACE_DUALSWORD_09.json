@@ -19,7 +19,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitPos": "POS6",
       "UnitTalk_KOR": "이번이 마지막 시험이네요.",
       "UnitTalk_ENG": "This is the final trial.",
@@ -33,7 +33,6 @@
       "UnitTalk_THA": "นี่คือการทดสอบครั้งสุดท้ายแล้วนะคะ",
       "UnitTalk_IND": "Ini adalah ujian terakhir.",
       "UnitTalk_VIE": "Đây là bài kiểm tra cuối cùng.",
-      "UnitTalk_HIN": "यह अंतिम परीक्षण है।",
       "TalkTime": 0.03
     },
     {
@@ -42,7 +41,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitTalk_KOR": " 그럼 가볼까요?",
       "UnitTalk_ENG": " Shall we go?",
       "UnitTalk_JPN": "では、行きましょうか？",
@@ -55,7 +54,6 @@
       "UnitTalk_THA": "งั้นเราไปกันเลยไหมคะ?",
       "UnitTalk_IND": "Kalau begitu, mari kita pergi?",
       "UnitTalk_VIE": "Vậy chúng ta đi thôi?",
-      "UnitTalk_HIN": " तो चलें?",
       "TalkTime": 0.03
     },
     {
@@ -78,8 +76,7 @@
           "JumpAnchorStringId_PRT": "…",
           "JumpAnchorStringId_THA": "…",
           "JumpAnchorStringId_IND": "…",
-          "JumpAnchorStringId_VIE": "…",
-          "JumpAnchorStringId_HIN": "…"
+          "JumpAnchorStringId_VIE": "…"
         }
       ]
     },
@@ -89,7 +86,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitMotion": "NORMAL",
       "EmotionEffect": "QMARK",
       "UnitTalk_KOR": " …귀하? 뭔가 문제라도?",
@@ -104,7 +101,6 @@
       "UnitTalk_THA": "…ท่านหัวหน้า? มีปัญหาอะไรหรือเปล่าคะ?",
       "UnitTalk_IND": "…Kapten? Apa ada masalah?",
       "UnitTalk_VIE": "…Thưa Chỉ huy? Có vấn đề gì sao?",
-      "UnitTalk_HIN": " …महोदय? क्या कोई समस्या है?",
       "TalkTime": 0.03
     },
     {
@@ -127,8 +123,7 @@
           "JumpAnchorStringId_PRT": "Não podemos nos demorar um pouco mais no momento?",
           "JumpAnchorStringId_THA": "เราอยู่กับความรู้สึกนี้อีกหน่อยไม่ได้เหรอคะ…?",
           "JumpAnchorStringId_IND": "Tidak bisakah kita berlama-lama sedikit lagi dalam momen ini…?",
-          "JumpAnchorStringId_VIE": "Chúng ta không thể nán lại một chút sao…?",
-          "JumpAnchorStringId_HIN": "क्या हम इस पल में थोड़ा और नहीं रह सकते?"
+          "JumpAnchorStringId_VIE": "Chúng ta không thể nán lại một chút sao…?"
         }
       ]
     },
@@ -138,7 +133,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitTalk_KOR": " …",
       "UnitTalk_ENG": " ...",
       "UnitTalk_JPN": "…",
@@ -151,7 +146,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": " …",
       "TalkTime": 0.03
     },
     {
@@ -160,7 +154,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": " …후훗.",
       "UnitTalk_ENG": " ...Fufu.",
@@ -174,7 +168,6 @@
       "UnitTalk_THA": "…ฟุฟุ",
       "UnitTalk_IND": "…Fufu.",
       "UnitTalk_VIE": "…Khà khà.",
-      "UnitTalk_HIN": " …फुफू।",
       "TalkTime": 0.03
     },
     {
@@ -183,7 +176,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "물론 이 시험은 중요하지만, 그렇게까지 큰 의미가 있지는 않답니다.",
       "UnitTalk_ENG": "This trial may be important, but it doesn't carry that much weight.",
@@ -197,7 +190,6 @@
       "UnitTalk_THA": "แน่นอนว่าการทดสอบนี้สำคัญ แต่ก็ไม่ได้มีความหมายอะไรมากมายขนาดนั้นหรอกค่ะ",
       "UnitTalk_IND": "Ujian ini memang penting, tapi tidak terlalu berarti.",
       "UnitTalk_VIE": "Tất nhiên bài kiểm tra này quan trọng, nhưng nó không có ý nghĩa lớn đến vậy.",
-      "UnitTalk_HIN": "निश्चित रूप से यह परीक्षण महत्वपूर्ण हो सकता है, लेकिन इसका इतना अधिक महत्व नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -206,7 +198,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitTalk_KOR": "여정은 제 앞에 놓인 무수히 많은 관문 중 하나일 뿐.",
       "UnitTalk_ENG": "It's just one of many tests I'll have to pass on my path.",
       "UnitTalk_JPN": "旅は、私の前に立ちはだかる関門の一つに過ぎませんから。",
@@ -219,7 +211,6 @@
       "UnitTalk_THA": "การเดินทางนี้เป็นเพียงหนึ่งในด่านนับไม่ถ้วนที่อยู่ตรงหน้าฉันเท่านั้น",
       "UnitTalk_IND": "Perjalanan ini hanyalah salah satu dari banyak rintangan di hadapanku.",
       "UnitTalk_VIE": "Hành trình này chỉ là một trong vô số cửa ải trước mắt tôi.",
-      "UnitTalk_HIN": "यह यात्रा मेरे सामने आने वाली अनगिनत बाधाओं में से एक है।",
       "TalkTime": 0.03
     },
     {
@@ -228,7 +219,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "오를랑의 보라매가 첫 관문조차 넘지 못할 리가 없으니까요.",
       "UnitTalk_ENG": "There's no way the Falconet of Orlan would stumble at the very first.",
@@ -237,12 +228,11 @@
       "UnitTalk_TWN": "奧爾蘭的雛鷹怎麼可能連第一道關卡都無法越過呢？",
       "UnitTalk_FRA": "Il n'y a aucune chance que le Fauconnet d'Orlan ne puisse franchir le premier obstacle.",
       "UnitTalk_DEU": "Es gibt keinen Grund, warum der Falke von Orlan schon an der ersten scheitern sollte.",
-      "UnitTalk_ESP": "El halcón de Orlan no puede fallar.",
+      "UnitTalk_ESP": "El halcón de Orlan no fallará.",
       "UnitTalk_PRT": "Não há como o Falcão de Orlan falhar na primeira barreira.",
       "UnitTalk_THA": "เหยี่ยวแห่งออร์ลองไม่มีทางที่จะผ่านด่านแรกไม่ได้หรอกค่ะ",
       "UnitTalk_IND": "Tidak mungkin Elang Orlan gagal melewati rintangan pertama.",
       "UnitTalk_VIE": "Không đời nào Chim Ưng Orlan lại vấp ngã ngay từ cửa ải đầu tiên.",
-      "UnitTalk_HIN": "ओरलैंड का फाल्कनेट पहली बाधा पर ही लड़खड़ा जाए, ऐसा हो ही नहीं सकता।",
       "TalkTime": 0.03
     },
     {
@@ -251,7 +241,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitTalk_KOR": "그러니 특별하게 생각할 필요도 없어요.",
       "UnitTalk_ENG": "So there's no need to treat it like something extraordinary.",
       "UnitTalk_JPN": "ですから、特別に考える必要もないのです。",
@@ -264,7 +254,6 @@
       "UnitTalk_THA": "ดังนั้นจึงไม่จำเป็นต้องคิดว่ามันพิเศษอะไรเลยค่ะ",
       "UnitTalk_IND": "Jadi, tidak perlu menganggapnya istimewa.",
       "UnitTalk_VIE": "Vậy nên không cần phải coi nó là điều gì đặc biệt.",
-      "UnitTalk_HIN": "इसलिए इसे असाधारण मानने की कोई आवश्यकता नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -273,7 +262,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": " 무엇보다…",
       "UnitTalk_ENG": " More importantly...",
@@ -287,7 +276,6 @@
       "UnitTalk_THA": "ที่สำคัญกว่านั้น…",
       "UnitTalk_IND": "Yang terpenting…",
       "UnitTalk_VIE": "Hơn nữa…",
-      "UnitTalk_HIN": "सबसे महत्वपूर्ण बात…",
       "TalkTime": 0.03
     },
     {
@@ -310,8 +298,7 @@
           "JumpAnchorStringId_PRT": "Mais importante?",
           "JumpAnchorStringId_THA": "ที่สำคัญกว่านั้น?",
           "JumpAnchorStringId_IND": "Yang lebih penting?",
-          "JumpAnchorStringId_VIE": "Hơn nữa?",
-          "JumpAnchorStringId_HIN": "सबसे महत्वपूर्ण बात?"
+          "JumpAnchorStringId_VIE": "Hơn nữa?"
         }
       ]
     },
@@ -321,20 +308,19 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitTalk_KOR": " 귀하와의 승부가 아직 남아 있잖아요?",
       "UnitTalk_ENG": " Our rematch is still on the horizon.",
       "UnitTalk_JPN": "団長との勝負がまだ残っているでしょう？",
       "UnitTalk_CHN": " 我和团长阁下不是还没分出胜负吗？",
       "UnitTalk_TWN": " 我和團長閣下不是還沒分出勝負嗎？",
-      "UnitTalk_FRA": " Notre revanche est encore à venir, n'est-ce pas ?",
+      "UnitTalk_FRA": "Notre duel n'est pas fini ?",
       "UnitTalk_DEU": " Unser Kampf steht doch noch aus, nicht wahr?",
       "UnitTalk_ESP": " Todavía tenemos nuestro duelo pendiente, ¿no?",
       "UnitTalk_PRT": "Ainda temos o nosso desafio, não é?",
       "UnitTalk_THA": "การแข่งขันกับท่านยังเหลืออยู่นี่คะ?",
       "UnitTalk_IND": "Pertandingan ulang kita masih ada, kan?",
-      "UnitTalk_VIE": "Trận đấu với Chỉ huy vẫn còn đó mà?",
-      "UnitTalk_HIN": "महोदय के साथ मेरा मुकाबला अभी बाकी है, है ना?",
+      "UnitTalk_VIE": "Chẳng phải cuộc đọ sức với ngài vẫn chưa kết thúc sao?",
       "TalkTime": 0.03
     },
     {
@@ -343,7 +329,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitMotion": "USN_UI_TOUCH",
       "UnitTalk_KOR": " 저번에는 패했지만, 반드시 제가 꺾어 보일 테니까요.",
       "UnitTalk_ENG": " I lost last time, but I'll be the one to take you down next.",
@@ -357,7 +343,6 @@
       "UnitTalk_THA": "ครั้งที่แล้วฉันแพ้ แต่ครั้งหน้าฉันจะต้องเอาชนะท่านให้ได้แน่นอนค่ะ",
       "UnitTalk_IND": "Aku memang kalah terakhir kali, tapi aku pasti akan mengalahkanmu kali ini.",
       "UnitTalk_VIE": "Lần trước tôi đã thua, nhưng lần này tôi nhất định sẽ đánh bại được người chỉ huy.",
-      "UnitTalk_HIN": "पिछली बार मैं हार गई थी, लेकिन अगली बार मैं निश्चित रूप से आपको हराऊँगी।",
       "TalkTime": 0.03
     },
     {
@@ -366,7 +351,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "그때가 되면… 정말로 밤잠을 못 이룰지도 모르겠네요.",
       "UnitTalk_ENG": "When that day comes... I might actually lose sleep over it.",
@@ -380,7 +365,6 @@
       "UnitTalk_THA": "เมื่อถึงตอนนั้น… ฉันอาจจะนอนไม่หลับเลยก็ได้นะคะ",
       "UnitTalk_IND": "Ketika hari itu tiba… aku mungkin tidak bisa tidur semalaman.",
       "UnitTalk_VIE": "Đến lúc đó… tôi có thể sẽ mất ngủ vì vui sướng mất.",
-      "UnitTalk_HIN": "जब वह दिन आएगा... तो शायद मैं खुशी के मारे सो भी न पाऊँ।",
       "TalkTime": 0.03
     },
     {
@@ -403,8 +387,7 @@
           "JumpAnchorStringId_PRT": "……",
           "JumpAnchorStringId_THA": "……",
           "JumpAnchorStringId_IND": "……",
-          "JumpAnchorStringId_VIE": "……",
-          "JumpAnchorStringId_HIN": "……"
+          "JumpAnchorStringId_VIE": "……"
         }
       ]
     },
@@ -414,7 +397,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "EmotionEffect": "THINK",
       "UnitTalk_KOR": "…",
       "UnitTalk_ENG": "...",
@@ -428,7 +411,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -437,7 +419,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": " …뭔가요. 그 표정은.",
       "UnitTalk_ENG": " ...What's with that face?",
@@ -447,11 +429,10 @@
       "UnitTalk_FRA": "…Quelle expression.",
       "UnitTalk_DEU": " …Was soll das Gesicht?",
       "UnitTalk_ESP": "… ¿Qué pasa con esa cara?",
-      "UnitTalk_PRT": " …Que cara é essa?",
+      "UnitTalk_PRT": "…O que é isso? Aquela expressão.",
       "UnitTalk_THA": "…หน้าตาแบบนั้นมันอะไรกันคะ?",
       "UnitTalk_IND": "…Ada apa dengan wajah itu?",
       "UnitTalk_VIE": "…Cái vẻ mặt đó là sao?",
-      "UnitTalk_HIN": "…क्या हुआ? वह भाव क्यों है?",
       "TalkTime": 0.03
     },
     {
@@ -474,8 +455,7 @@
           "JumpAnchorStringId_PRT": "Não me importo, mas…",
           "JumpAnchorStringId_THA": "ฉันไม่ถือหรอกค่ะ แต่ว่า…",
           "JumpAnchorStringId_IND": "Aku tidak keberatan, tapi…",
-          "JumpAnchorStringId_VIE": "Tôi thì không sao, nhưng…",
-          "JumpAnchorStringId_HIN": "मुझे कोई आपत्ति नहीं है, लेकिन…"
+          "JumpAnchorStringId_VIE": "Tôi thì không sao, nhưng…"
         }
       ]
     },
@@ -499,8 +479,7 @@
           "JumpAnchorStringId_PRT": "Você realmente estava pensando em me desafiar de novo?",
           "JumpAnchorStringId_THA": "คุณคิดจะมาท้าฉันอีกครั้งจริง ๆ เหรอคะ?",
           "JumpAnchorStringId_IND": "Apa kau benar-benar berencana menantangku lagi?",
-          "JumpAnchorStringId_VIE": "Cô thật sự định thách đấu lại tôi sao?",
-          "JumpAnchorStringId_HIN": "क्या तुम सच में मुझे फिर से चुनौती देने की योजना बना रही थी?"
+          "JumpAnchorStringId_VIE": "Cô thật sự định thách đấu lại tôi sao?"
         }
       ]
     },
@@ -511,7 +490,7 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "StartBgmFileName": "EMPTY.mp3",
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "CameraOffset": "POS6_2X",
       "CameraOffsetTime": "FA",
       "EmotionEffect": "THINK2",
@@ -527,7 +506,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -536,7 +514,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "CameraOffset": "TWIN_1",
       "CameraOffsetTime": "FA",
       "UnitMotion": "SAD",
@@ -552,7 +530,6 @@
       "UnitTalk_THA": "…คะ?",
       "UnitTalk_IND": "…Apa?",
       "UnitTalk_VIE": "…Hả?",
-      "UnitTalk_HIN": "…क्या?",
       "TalkTime": 0.03
     },
     {
@@ -575,8 +552,7 @@
           "JumpAnchorStringId_PRT": "Você nunca mais me desafiou desde então.",
           "JumpAnchorStringId_THA": "ตั้งแต่นั้นมา คุณไม่เคยพูดถึงเรื่องนี้เลยสักครั้ง",
           "JumpAnchorStringId_IND": "Kau tidak pernah menantangku lagi sejak saat itu.",
-          "JumpAnchorStringId_VIE": "Từ đó đến giờ cô chưa bao giờ thách đấu lại cả.",
-          "JumpAnchorStringId_HIN": "तुमने तब से एक बार भी इसका जिक्र नहीं किया।"
+          "JumpAnchorStringId_VIE": "Từ đó đến giờ đâu dám bén mảng."
         }
       ]
     },
@@ -600,8 +576,7 @@
           "JumpAnchorStringId_PRT": "Você ficava dizendo “da próxima vez”, mas foi só isso.",
           "JumpAnchorStringId_THA": "เอาแต่พูดว่า 'ครั้งหน้า' 'ครั้งหน้า' อยู่ได้",
           "JumpAnchorStringId_IND": "Kau terus berkata \"lain kali\", tapi tidak pernah terjadi.",
-          "JumpAnchorStringId_VIE": "Cô cứ nói “lần sau”, “lần sau” mãi thôi.",
-          "JumpAnchorStringId_HIN": "तुम हमेशा कहते थे 'अगली बार', पर बस इतना ही।"
+          "JumpAnchorStringId_VIE": "Cô cứ nói “lần sau”, “lần sau” mãi thôi."
         }
       ]
     },
@@ -612,7 +587,7 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "StartBgmFileName": "MUSIC_CUTSCENE_13.mp3",
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": " 아니, 저, 그, 그게, 그러니까…",
       "UnitTalk_ENG": " W-wait, I-I mean, uh...",
@@ -626,7 +601,6 @@
       "UnitTalk_THA": "อ-อ๋อ คือว่า…",
       "UnitTalk_IND": " T-tunggu, m-maksudku, eh…",
       "UnitTalk_VIE": "K-khoan đã, ý tôi là, ừm…",
-      "UnitTalk_HIN": "र-रुको, मेरा मतलब है, उह…",
       "TalkTime": 0.03
     },
     {
@@ -643,14 +617,13 @@
           "JumpAnchorStringId_JPN": "あの時負けてよかっただろ？",
           "JumpAnchorStringId_CHN": "果然那时候让你输掉是对的吧？",
           "JumpAnchorStringId_TWN": "果然那時候讓你輸掉是對的吧？",
-          "JumpAnchorStringId_FRA": "As-tu bien fait de perdre, hein ?",
+          "JumpAnchorStringId_FRA": "Tu as bien fait de gagner à ce moment-là.",
           "JumpAnchorStringId_DEU": "Gut, dass du damals verloren hast, oder?",
           "JumpAnchorStringId_ESP": "¿No te alegras de haber ganado entonces?",
           "JumpAnchorStringId_PRT": "Ainda bem que ganhei então, certo?",
           "JumpAnchorStringId_THA": "ดีแล้วไม่ใช่เหรอที่ตอนนั้นคุณแพ้",
           "JumpAnchorStringId_IND": "Untung saja kau kalah waktu itu, kan?",
-          "JumpAnchorStringId_VIE": "Vậy là lúc đó cô thua cũng tốt, phải không?",
-          "JumpAnchorStringId_HIN": "अच्छा हुआ कि तुम तब हार गई, है ना?"
+          "JumpAnchorStringId_VIE": "Vậy lúc đó cô đã thắng đúng lúc rồi, phải không?"
         }
       ]
     },
@@ -668,14 +641,13 @@
           "JumpAnchorStringId_JPN": "気持ちを打ち明けるいい言い訳が…",
           "JumpAnchorStringId_CHN": "合法地让你敞开心扉的借口…",
           "JumpAnchorStringId_TWN": "合法地讓你敞開心扉的藉口…",
-          "JumpAnchorStringId_FRA": "Ça t'a donné une excuse légitime pour t'ouvrir.",
+          "JumpAnchorStringId_FRA": "Ça t'a donné une excuse légitime pour exprimer ton cœur…",
           "JumpAnchorStringId_DEU": "Es gab dir eine legitime Ausrede, dich zu öffnen.",
           "JumpAnchorStringId_ESP": "Una excusa legítima para sincerarte…",
           "JumpAnchorStringId_PRT": "Deu uma desculpa legítima para você se abrir.",
           "JumpAnchorStringId_THA": "มันเป็นข้ออ้างที่ถูกต้องตามกฎหมายให้คุณได้เปิดใจไงคะ…",
           "JumpAnchorStringId_IND": "Alasan sah untuk terbuka hati",
-          "JumpAnchorStringId_VIE": "Cho cô một cái cớ hợp lý để mở lòng ra.",
-          "JumpAnchorStringId_HIN": "तुम्हें खुलकर बात करने का एक वैध बहाना मिल गया।"
+          "JumpAnchorStringId_VIE": "Cho cô một cái cớ hợp lý để mở lòng ra."
         }
       ]
     },
@@ -685,7 +657,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitMotion": "SPECIAL",
       "UnitTalk_KOR": " …아! 아아아아! 안 들려요! 안 들려! 안 들려!",
       "UnitTalk_ENG": " ...Aah! Aaaaah! I can't hear you! Not listening! Lalala!",
@@ -699,7 +671,6 @@
       "UnitTalk_THA": "…อ๊า! อ๊าาาาา! ไม่ได้ยินค่ะ! ไม่ได้ยิน! ไม่ได้ยิน!",
       "UnitTalk_IND": "…Aah! Aaaaah! Aku tidak dengar! Tidak dengar! Tidak dengar!",
       "UnitTalk_VIE": "…A! Aaaaaa! Tôi không nghe thấy gì hết! Không nghe! Không nghe!",
-      "UnitTalk_HIN": "…आह! आआआआ! मुझे सुनाई नहीं दे रहा! नहीं सुन रही! लालाला!",
       "TalkTime": 0.03
     },
     {
@@ -708,7 +679,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_GRACE_DUALSWORD_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_GRACE_DUALSWORD",
       "UnitTalk_KOR": "귀하는 거기 계세요! 저 혼자 갔다 올 테니까!",
       "UnitTalk_ENG": "You just stay right there! I'll go handle this alone!",
       "UnitTalk_JPN": "団長はそこにいてください！私一人で行ってきますから！",
@@ -721,7 +692,6 @@
       "UnitTalk_THA": "คุณอยู่ตรงนั้นแหละค่ะ! ฉันจะไปจัดการเอง!",
       "UnitTalk_IND": "Kau tetap di sana! Aku akan pergi sendiri!",
       "UnitTalk_VIE": "Cô cứ ở yên đó đi! Tôi sẽ tự mình đi giải quyết!",
-      "UnitTalk_HIN": "आप वहीं रहिए! मैं यह अकेले संभाल लूंगी!",
       "TalkTime": 0.03
     },
     {
@@ -754,8 +724,7 @@
           "JumpAnchorStringId_PRT": "Vamos!",
           "JumpAnchorStringId_THA": "รอสักครู่!",
           "JumpAnchorStringId_IND": "Ayo pergi!",
-          "JumpAnchorStringId_VIE": "Đi cùng!",
-          "JumpAnchorStringId_HIN": "रुको! मेरे साथ चलो!"
+          "JumpAnchorStringId_VIE": "Đi cùng!"
         }
       ]
     },
@@ -781,7 +750,6 @@
       "UnitTalk_THA": "ไปให้พ้นเลยค่ะ!",
       "UnitTalk_IND": "Menjauh!",
       "UnitTalk_VIE": "Tránh ra!",
-      "UnitTalk_HIN": "दूर रहो!",
       "TalkTime": 0.03
     },
     {
@@ -815,14 +783,13 @@
       "UnitTalk_JPN": "…準備はできまし…あっ、エピンデル様！？",
       "UnitTalk_CHN": " …准备好了吗——啊，旅程团员？！",
       "UnitTalk_TWN": " …準備好了嗎——啊，旅程團員？！",
-      "UnitTalk_FRA": "…Êtes-vous prête… Ah, le membre du voyage !",
+      "UnitTalk_FRA": "…Prêt ? Oh, Monsieur le membre du voyage ?!",
       "UnitTalk_DEU": "…Bereit – Huch, Reisekamerad?!",
       "UnitTalk_ESP": "¿Están listos…? ¡Ah, miembro de la Travesía!",
       "UnitTalk_PRT": "…Pronta— Ah, Membro da Jornada?!",
       "UnitTalk_THA": "…พร้อมแล้วใช่ไหมคะ— อ๊ะ! คุณเอพินเดล?!",
       "UnitTalk_IND": "…Siap— Ah, Anggota Perjalanan?!",
       "UnitTalk_VIE": "…Đã sẵn sàng chư— Ối, thành viên Hành trình?!",
-      "UnitTalk_HIN": "…क्या आप तैयार हैं… हं? यात्रा सदस्य!",
       "TalkTime": 0.03
     },
     {
@@ -845,7 +812,6 @@
       "UnitTalk_THA": "คุณต้องฟังคำอธิบายก่อนเข้าไปสิคะ!",
       "UnitTalk_IND": "Anda tidak bisa masuk begitu saja tanpa mendengarkan penjelasan!",
       "UnitTalk_VIE": "Cô phải nghe giải thích rồi mới được vào chứ!",
-      "UnitTalk_HIN": "आप ब्रीफिंग सुने बिना अंदर नहीं जा सकते!",
       "TalkTime": 0.03
     },
     {
@@ -863,12 +829,11 @@
       "UnitTalk_TWN": " 那、那麼現在星之救援者繼承考驗<color=#F7BE45>「旅程」</color>…",
       "UnitTalk_FRA": ", à partir de maintenant, l'épreuve de succession du Sauveur des Étoiles, le <color=#F7BE45>[Voyage]</color>,",
       "UnitTalk_DEU": "Ich, die Nachfolgeprüfung des Sternenretters, <color=#F7BE45>[Reise]</color>...",
-      "UnitTalk_ESP": "Yo, el Juicio de Sucesión del Salvador Estelar <color=#F7BE45>[Viaje]</color>...",
+      "UnitTalk_ESP": "Ahora, comencemos la prueba de sucesión del Salvador Estelar <color=#F7BE45>[Prueba de Sucesión]</color>,",
       "UnitTalk_PRT": " O-o Teste de Sucessão do Salvador Estelar, a <color=#F7BE45>[Jornada]</color>,",
       "UnitTalk_THA": "ก-การทดสอบสืบทอดผู้กอบกู้ดวงดาว <color=#F7BE45>[การเดินทาง]</color>…",
       "UnitTalk_IND": "Mulai sekarang, Ujian Suksesi Penyelamat Bintang <color=#F7BE45>[Perjalanan]</color>,",
       "UnitTalk_VIE": "K-kể từ bây giờ, Thử thách Kế thừa Cứu tinh <color=#F7BE45>[Hành trình]</color>,",
-      "UnitTalk_HIN": "त-अब से तारा रक्षक उत्तराधिकार परीक्षण <color=#F7BE45>[यात्रा]</color>...",
       "TalkTime": 0.03
     },
     {
@@ -891,7 +856,6 @@
       "UnitTalk_THA": "การทดสอบสุดท้ายจะเริ่มขึ้นแล้วค่ะ!",
       "UnitTalk_IND": "Ujian terakhirnya akan segera dimulai!",
       "UnitTalk_VIE": "Thử thách cuối cùng sẽ bắt đầu!",
-      "UnitTalk_HIN": "इसका अंतिम परीक्षण अब शुरू होगा!",
       "TalkTime": 0.03
     },
     {
@@ -913,7 +877,6 @@
       "UnitTalk_THA": "คู่ต่อสู้ของคุณคือ <color=#F7BE45>[กิลเล ผู้พิทักษ์แห่งอัลเดบารัน]</color>!",
       "UnitTalk_IND": "Lawanmu adalah <color=#F7BE45>[Eksekutor Aldebaran, Gille]</color>!",
       "UnitTalk_VIE": "Đối thủ của bạn sẽ là <color=#F7BE45>[Người chấp hành của Aldebaran, Gille]</color>!",
-      "UnitTalk_HIN": "आपका प्रतिद्वंद्वी <color=#F7BE45>[एल्डेबरान का निष्पादक, गिल]</color> होगा!",
       "TalkTime": 0.03
     },
     {
@@ -935,7 +898,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[บ่อน้ำของดิแรก]</color> ได้เริ่มฉายภาพแล้วค่ะ!",
       "UnitTalk_IND": "<color=#F7BE45>[Sumur Dirac]</color> telah memulai proyeksi!",
       "UnitTalk_VIE": "<color=#F7BE45>[Giếng Dirac]</color> bắt đầu chiếu xạ!",
-      "UnitTalk_HIN": "<color=#F7BE45>[डिराक का कुआँ]</color> ने प्रक्षेपण शुरू कर दिया है!",
       "TalkTime": 0.03
     }
   ]

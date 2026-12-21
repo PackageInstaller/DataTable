@@ -18,7 +18,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "안녕하십니까, 단장님!",
       "UnitTalk_ENG": "Greetings, Captain!",
@@ -32,7 +32,6 @@
       "UnitTalk_THA": "สวัสดีค่ะ ท่านหัวหน้า!",
       "UnitTalk_IND": "Salam, Komandan!",
       "UnitTalk_VIE": "Chào Đội trưởng ạ!",
-      "UnitTalk_HIN": "नमस्ते, कमांडर!",
       "TalkTime": 0.03
     },
     {
@@ -41,7 +40,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitMotion": "UNS_UI_TOUCH",
       "UnitTalk_KOR": "모나스티르 공국의 기사단장, 샤를! 여정의 마지막 최종 평가전 준비 완료했습니다!",
       "UnitTalk_ENG": "Charlotte, Grand Master of the Knights of the Duchy of Monastir, reporting in! I'm fully prepared for the final trial of the Journey!",
@@ -55,7 +54,6 @@
       "UnitTalk_THA": "ชาร์ลลอตต์ ผู้บัญชาการแห่งโมนาสเทอร์! การประเมินขั้นสุดท้ายของการเดินทางได้เสร็จสิ้นแล้ว!",
       "UnitTalk_IND": "Charles, Komandan Ksatria Kadipaten Monastir! Persiapan Ujian Evaluasi Akhir Perjalanan telah selesai!",
       "UnitTalk_VIE": "Charlotte, Đội trưởng Hiệp sĩ của Công quốc Monastir, đã sẵn sàng cho bài kiểm tra cuối cùng của Hành trình!",
-      "UnitTalk_HIN": "मोनास्टिर का डची के नाइट कमांडर, शार्लेट! मैं यात्रा के अंतिम मूल्यांकन के लिए पूरी तरह से तैयार हूँ!",
       "TalkTime": 0.03
     },
     {
@@ -78,8 +76,7 @@
           "JumpAnchorStringId_PRT": "A cara parece feliz.",
           "JumpAnchorStringId_THA": "ดูมีชีวิตชีวาดีนี่.",
           "JumpAnchorStringId_IND": "Wajahmu terlihat bersemangat.",
-          "JumpAnchorStringId_VIE": "Trông tràn đầy năng lượng nhỉ.",
-          "JumpAnchorStringId_HIN": "तुम्हारा चेहरा खिला हुआ लग रहा है।"
+          "JumpAnchorStringId_VIE": "Trông tràn đầy năng lượng nhỉ."
         }
       ]
     },
@@ -89,7 +86,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "네! 어제는 잠도 잘 잤고!",
       "UnitTalk_ENG": "Of course! I slept well last night!",
@@ -103,7 +100,6 @@
       "UnitTalk_THA": "ค่ะ! เมื่อคืนก็นอนหลับสบาย!",
       "UnitTalk_IND": "Ya! Saya tidur nyenyak tadi malam!",
       "UnitTalk_VIE": "Vâng! Đêm qua tôi đã ngủ rất ngon!",
-      "UnitTalk_HIN": "बेशक! कल रात मैं अच्छी तरह से सोई थी!",
       "TalkTime": 0.03
     },
     {
@@ -112,7 +108,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitTalk_KOR": "저번에 알려주셨던 식당에서 맛있는 저녁 만찬도 제공해 주셔서…",
       "UnitTalk_ENG": "Not only that, I was treated to a lavish dinner at that restaurant you recommended!",
       "UnitTalk_JPN": "この前に教えて頂いたレストランから、夕食も提供して頂きまして…",
@@ -125,7 +121,6 @@
       "UnitTalk_THA": "และร้านอาหารที่ท่านแนะนำเมื่อคราวก่อน ก็จัดอาหารค่ำแสนอร่อยให้ด้วยค่ะ…",
       "UnitTalk_IND": "Dan saya juga disuguhi makan malam lezat di restoran yang Anda rekomendasikan waktu itu…",
       "UnitTalk_VIE": "Không chỉ vậy, tôi còn được chiêu đãi bữa tối thịnh soạn tại nhà hàng Đội trưởng đã giới thiệu nữa…",
-      "UnitTalk_HIN": "पिछली बार आपने जिस रेस्टोरेंट के बारे में बताया था, वहाँ स्वादिष्ट डिनर भी मिला था…",
       "TalkTime": 0.03
     },
     {
@@ -134,7 +129,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitTalk_KOR": "식사도 든든히 했습니다!",
       "UnitTalk_ENG": "It was one for the ages!",
       "UnitTalk_JPN": "食事もがっつり済ませました！",
@@ -147,7 +142,6 @@
       "UnitTalk_THA": "ทานอาหารก็อิ่มหนำสำราญด้วยค่ะ!",
       "UnitTalk_IND": "Saya makan dengan kenyang!",
       "UnitTalk_VIE": "Bữa ăn thật tuyệt vời!",
-      "UnitTalk_HIN": "मैंने भरपेट खाना भी खाया था!",
       "TalkTime": 0.03
     },
     {
@@ -156,7 +150,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitTalk_KOR": "최종 평가전 전날이라고 하니까 다들 응원의 이야기와 선물을 주셔서…조금 곤란할 정도였습니다만!",
       "UnitTalk_ENG": "Since it's the day before the final trial, everyone's been sending me kind words and gifts—I almost didn't know what to do!",
       "UnitTalk_JPN": "最終試験の前日と申したら、みな応援の言葉とプレゼントをくださいまして…ちょっと困るくらいでしたが！",
@@ -169,7 +163,6 @@
       "UnitTalk_THA": "เพราะเป็นวันก่อนการประเมินขั้นสุดท้าย ทุกคนเลยให้กำลังใจและของขวัญมาเยอะแยะเลยค่ะ...จนเกือบจะลำบากเลยค่ะ!",
       "UnitTalk_IND": "Karena ini sehari sebelum Ujian Akhir, semua orang memberi saya kata-kata penyemangat dan hadiah… sampai saya sedikit kewalahan!",
       "UnitTalk_VIE": "Vì là ngày trước bài kiểm tra cuối cùng, mọi người đã gửi cho tôi những lời động viên và quà tặng… Tôi gần như không biết phải làm gì!",
-      "UnitTalk_HIN": "चूँकि यह अंतिम मूल्यांकन से एक दिन पहले था, सभी ने मुझे शुभकामनाएँ और उपहार दिए… यह थोड़ा असहज था, लेकिन!",
       "TalkTime": 0.03
     },
     {
@@ -178,7 +171,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "덕분에 푹 쉬고 지금은 최고의 컨디션입니다!",
       "UnitTalk_ENG": "Thanks to that, I'm well rested and in peak condition!",
@@ -192,7 +185,6 @@
       "UnitTalk_THA": "ขอบคุณนะคะที่ทำให้ได้พักผ่อนเต็มที่ ตอนนี้สภาพร่างกายสมบูรณ์ที่สุดเลยค่ะ!",
       "UnitTalk_IND": "Berkat itu, saya beristirahat dengan baik dan sekarang dalam kondisi prima!",
       "UnitTalk_VIE": "Nhờ đó, tôi đã nghỉ ngơi đầy đủ và đang ở trạng thái tốt nhất!",
-      "UnitTalk_HIN": "इसकी बदौलत, मैंने अच्छी तरह से आराम किया और अब मैं बेहतरीन स्थिति में हूँ!",
       "TalkTime": 0.03
     },
     {
@@ -215,8 +207,7 @@
           "JumpAnchorStringId_PRT": "Então, você se tornou o líder dos cavaleiros que é admirado pela população.",
           "JumpAnchorStringId_THA": "งั้นก็เป็นอัศวินผู้บัญชาการที่ผู้คนชื่นชมแล้วสินะ",
           "JumpAnchorStringId_IND": "Jadi, kamu sudah menjadi Komandan Ksatria yang dihormati orang-orang.",
-          "JumpAnchorStringId_VIE": "Vậy là cô đã trở thành một Đội trưởng Hiệp sĩ được mọi người ngưỡng mộ rồi.",
-          "JumpAnchorStringId_HIN": "तो, तुम लोगों द्वारा सम्मानित एक नाइट कमांडर बन गई हो।"
+          "JumpAnchorStringId_VIE": "Vậy là cô đã trở thành một Đội trưởng Hiệp sĩ được mọi người ngưỡng mộ rồi."
         }
       ]
     },
@@ -226,7 +217,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "그… 그런 걸까요?",
       "UnitTalk_ENG": "D-do you really think so?",
@@ -240,7 +231,6 @@
       "UnitTalk_THA": "ค-คงจะเป็นอย่างนั้นหรือเปล่าคะ?",
       "UnitTalk_IND": "A-apakah begitu?",
       "UnitTalk_VIE": "V-vậy ư?",
-      "UnitTalk_HIN": "क-क्या आपको सच में ऐसा लगता है?",
       "TalkTime": 0.03
     },
     {
@@ -249,7 +239,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "아직도 제 몸가짐이나 매너, 말투는 더 고쳐나가야 한다고 생각합니다만…",
       "UnitTalk_ENG": "I still think there's much I need to improve, like my posture, manners, how I speak...",
@@ -263,7 +253,6 @@
       "UnitTalk_THA": "ฉันยังคิดว่ากิริยาท่าทาง มารยาท และคำพูดของฉันยังต้องปรับปรุงอีกมากเลยค่ะ…",
       "UnitTalk_IND": "Saya masih berpikir ada banyak hal yang perlu saya perbaiki, seperti sikap, tata krama, dan cara bicara saya…",
       "UnitTalk_VIE": "Tôi vẫn nghĩ mình cần cải thiện nhiều thứ như tư thế, cách cư xử, cách nói chuyện…",
-      "UnitTalk_HIN": "मुझे अब भी लगता है कि मुझे अपनी मुद्रा, शिष्टाचार और बोलने के तरीके में बहुत सुधार करना है…",
       "TalkTime": 0.03
     },
     {
@@ -272,7 +261,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitTalk_KOR": "이전과는 다르게, 앞으로는 더 잘해 나갈 수 있는 자신감이 생겼으니까요.",
       "UnitTalk_ENG": "But unlike before, I feel confident that I can keep improving.",
       "UnitTalk_JPN": "以前とは違って、これからは上手にやっていけそうな自信ができましたので。",
@@ -285,7 +274,6 @@
       "UnitTalk_THA": "แต่ต่างจากเมื่อก่อน ตอนนี้ฉันมีความมั่นใจว่าจะทำได้ดีขึ้นในอนาคตค่ะ",
       "UnitTalk_IND": "Tapi tidak seperti sebelumnya, saya merasa yakin bisa melakukan yang lebih baik di masa depan.",
       "UnitTalk_VIE": "Nhưng không như trước đây, tôi cảm thấy tự tin rằng mình có thể tiếp tục cải thiện.",
-      "UnitTalk_HIN": "लेकिन पहले के विपरीत, मुझे विश्वास है कि मैं आगे भी सुधार कर सकती हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -294,7 +282,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitMotion": "USN_UI_TOUCH",
       "UnitTalk_KOR": "사람들을 지키고, 언제나 굳건히 서서 버틸 수 있는 기사단장이 되도록, 최선을 다하겠습니다!",
       "UnitTalk_ENG": "I'll do my best to become a Grand Master who protects others and stands firm no matter what!",
@@ -308,7 +296,6 @@
       "UnitTalk_THA": "ฉันจะพยายามอย่างเต็มที่เพื่อเป็นหัวหน้าอัศวินที่ปกป้องผู้คน และยืนหยัดอย่างมั่นคงเสมอค่ะ!",
       "UnitTalk_IND": "Saya akan melakukan yang terbaik untuk menjadi Komandan Ksatria yang melindungi orang-orang dan selalu berdiri teguh!",
       "UnitTalk_VIE": "Tôi sẽ cố gắng hết sức để trở thành một Đội trưởng Hiệp sĩ bảo vệ mọi người và đứng vững dù có chuyện gì xảy ra!",
-      "UnitTalk_HIN": "मैं लोगों की रक्षा करने और हमेशा दृढ़ता से खड़े रहने वाली नाइट कमांडर बनने के लिए अपना सर्वश्रेष्ठ प्रदर्शन करूँगी!",
       "TalkTime": 0.03
     },
     {
@@ -317,7 +304,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitTalk_KOR": "그리고… 모나스티르뿐 아니라, 단장님의 옆을 지키는 기사가 될 수 있도록…!",
       "UnitTalk_ENG": "And... not just for Monastir, but to stand by your side as well, Captain...!",
       "UnitTalk_JPN": "そして…モナスティルだけでなく、団長の隣から護る騎士になれるように…！",
@@ -326,11 +313,10 @@
       "UnitTalk_FRA": "Et… pas seulement pour Monastir, mais pour être un chevalier qui se tient à vos côtés, Commandant… !",
       "UnitTalk_DEU": "Und… nicht nur für Monastir, sondern auch, um ein Ritter an Ihrer Seite zu werden…!",
       "UnitTalk_ESP": "Y… no solo por Monastir, sino para ser una caballera a su lado…!",
-      "UnitTalk_PRT": "E… não só por Monastir, mas para ser um cavaleiro ao seu lado também, Senhor…!",
+      "UnitTalk_PRT": "E… para me tornar um cavaleiro que protege o Comandante, não apenas em Monastir…!",
       "UnitTalk_THA": "และ… ไม่ใช่แค่โมนาสทีร์ แต่เพื่อจะได้เป็นอัศวินที่คอยปกป้องท่านผู้บัญชาการ…!",
       "UnitTalk_IND": "Dan… tidak hanya untuk Monastir, tapi juga untuk menjadi ksatria yang menjaga sisi Anda, Komandan…!",
-      "UnitTalk_VIE": "Và… không chỉ cho Monastir, mà còn để trở thành hiệp sĩ bảo vệ đội trưởng nữa…!",
-      "UnitTalk_HIN": "और… न केवल मोनास्टिर के लिए, बल्कि कमांडर, आपके साथ खड़े रहने वाली नाइट बनने के लिए भी…!",
+      "UnitTalk_VIE": "Và… không chỉ vì Monastir, để tôi có thể trở thành một hiệp sĩ luôn ở bên bảo vệ Đội trưởng…!",
       "TalkTime": 0.03
     },
     {
@@ -353,8 +339,7 @@
           "JumpAnchorStringId_PRT": "Hmm?",
           "JumpAnchorStringId_THA": "อืม?",
           "JumpAnchorStringId_IND": "Hm?",
-          "JumpAnchorStringId_VIE": "Hả?",
-          "JumpAnchorStringId_HIN": "हम्म?"
+          "JumpAnchorStringId_VIE": "Hả?"
         }
       ]
     },
@@ -364,7 +349,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "…앗.",
       "UnitTalk_ENG": "...Agh.",
@@ -378,7 +363,6 @@
       "UnitTalk_THA": "…อ๊ะ",
       "UnitTalk_IND": "…Ah.",
       "UnitTalk_VIE": "…Á.",
-      "UnitTalk_HIN": "…आह।",
       "TalkTime": 0.03
     },
     {
@@ -387,7 +371,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "아아아니! 방금 건 아무것도 아니에요! 신경 쓰지 마세요 신경 쓰지 마세요!",
       "UnitTalk_ENG": "N-never mind! Forget that! I didn't say anything!",
@@ -401,7 +385,6 @@
       "UnitTalk_THA": "ม-ไม่นะ! เมื่อกี้ไม่มีอะไรเลยค่ะ! อย่าสนใจเลยค่ะ อย่าสนใจเลยค่ะ!",
       "UnitTalk_IND": "T-tidak, tidak! Yang tadi bukan apa-apa! Jangan dipikirkan, jangan dipikirkan!",
       "UnitTalk_VIE": "Không, không đâu! Quên nó đi! Tôi không nói gì cả!",
-      "UnitTalk_HIN": "न-नहीं! वह कुछ भी नहीं था! ध्यान मत दो, ध्यान मत दो!",
       "TalkTime": 0.03
     },
     {
@@ -410,7 +393,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitMotion": "USN_UI_TOUCH",
       "UnitTalk_KOR": "그, 그냥 각오였습니다! 각오!",
       "UnitTalk_ENG": "Th-that was just my vow! Nothing more!",
@@ -419,12 +402,11 @@
       "UnitTalk_TWN": "就、就只是我的決心而已！決心！",
       "UnitTalk_FRA": "C-c'était juste ma détermination ! Ma détermination !",
       "UnitTalk_DEU": "Das war nur ein Schwur! Ein Schwur!",
-      "UnitTalk_ESP": "¡Era solo una resolución! ¡Una resolución!",
+      "UnitTalk_ESP": "¡Era solo mi determinación! ¡Mi determinación!",
       "UnitTalk_PRT": "I-isso foi apenas o meu juramento! Nada mais!",
       "UnitTalk_THA": "น-นั่นเป็นแค่คำปฏิญาณค่ะ! คำปฏิญาณ!",
       "UnitTalk_IND": "I-itu hanya tekad! Tekad!",
       "UnitTalk_VIE": "Đ-đó chỉ là lời thề của tôi thôi! Lời thề!",
-      "UnitTalk_HIN": "व-वह बस मेरी प्रतिज्ञा थी! प्रतिज्ञा!",
       "TalkTime": 0.03
     },
     {
@@ -446,7 +428,6 @@
       "UnitTalk_THA": "…พร้อมหรือยังคะ ท่านหัวหน้า?",
       "UnitTalk_IND": " …Sudah siap, Kapten?",
       "UnitTalk_VIE": "…Đội trưởng đã sẵn sàng chưa?",
-      "UnitTalk_HIN": "…क्या आप तैयार हैं, कमांडर?",
       "TalkTime": 0.03
     },
     {
@@ -469,8 +450,7 @@
           "JumpAnchorStringId_PRT": "Chegou a hora?",
           "JumpAnchorStringId_THA": "ได้เวลาแล้วหรือคะ?",
           "JumpAnchorStringId_IND": "Sudah waktunya?",
-          "JumpAnchorStringId_VIE": "Đến giờ rồi sao?",
-          "JumpAnchorStringId_HIN": "क्या समय हो गया है?"
+          "JumpAnchorStringId_VIE": "Đến giờ rồi sao?"
         }
       ]
     },
@@ -492,8 +472,7 @@
       "UnitTalk_PRT": "Sim. O Teste de Sucessão do Salvador Estelar, a <color=#F7BE45>[A Jornada]</color>.",
       "UnitTalk_THA": "ค่ะ ตอนนี้คือการทดสอบสืบทอดผู้กอบกู้แห่งดวงดาว <color=#F7BE45>[การเดินทาง]</color> ค่ะ",
       "UnitTalk_IND": " Ya, mulai sekarang, Ujian Suksesi Penyelamat Bintang <color=#F7BE45>Perjalanan</color>.",
-      "UnitTalk_VIE": "Vâng, từ bây giờ, Thử thách Kế thừa Cứu tinh của vì sao <color=#F7BE45>[Hành trình]</color>.",
-      "UnitTalk_HIN": "हाँ, अब से तारा रक्षक उत्तराधिकार परीक्षण <color=#F7BE45>[यात्रा]</color>।",
+      "UnitTalk_VIE": "Vâng, bắt đầu Thử thách Kế thừa Cứu tinh của vì sao <color=#F7BE45>[Hành trình]</color>.",
       "TalkTime": 0.03
     },
     {
@@ -515,7 +494,6 @@
       "UnitTalk_THA": "การทดสอบสุดท้ายจะเริ่มต้นขึ้นแล้วค่ะ",
       "UnitTalk_IND": " Ujian terakhir akan segera dimulai.",
       "UnitTalk_VIE": "Tôi sẽ bắt đầu bài kiểm tra cuối cùng.",
-      "UnitTalk_HIN": "उसका अंतिम परीक्षण अब शुरू होगा।",
       "TalkTime": 0.03
     },
     {
@@ -537,7 +515,6 @@
       "UnitTalk_THA": "คู่ต่อสู้คือ <color=#F7BE45>[กิลเล ผู้บริหารของอัลเดบารัน]</color> ค่ะ",
       "UnitTalk_IND": " Lawan ujiannya adalah <color=#F7BE45>Eksekutor Aldebaran, Gille</color>.",
       "UnitTalk_VIE": "Đối thủ là <color=#F7BE45>[Kẻ thi hành của Aldebaran, Gille]</color>.",
-      "UnitTalk_HIN": "आपका प्रतिद्वंद्वी <color=#F7BE45>[एल्डेबरान का निष्पादक, गिल]</color> होगा।",
       "TalkTime": 0.03
     },
     {
@@ -556,10 +533,9 @@
       "UnitTalk_DEU": " <color=#F7BE45>[Diracs Brunnen]</color> hat die Projektion begonnen.",
       "UnitTalk_ESP": " El <color=#F7BE45>[Pozo de Dirac]</color> ha iniciado la proyección.",
       "UnitTalk_PRT": "O <color=#F7BE45>[Poço de Dirac]</color> iniciará a projeção.",
-      "UnitTalk_THA": "<color=#F7BE45>[บ่อน้ำของดิแรก]</color> กำลังเริ่มฉายภาพค่ะ",
+      "UnitTalk_THA": "<color=#F7BE45>[บ่อน้ำของดิแรก]</color> เริ่มการฉายภาพ",
       "UnitTalk_IND": " <color=#F7BE45>Sumur Dirac</color> memulai proyeksi.",
       "UnitTalk_VIE": "<color=#F7BE45>[Giếng Dirac]</color> bắt đầu chiếu.",
-      "UnitTalk_HIN": "<color=#F7BE45>[डिराक का कुआँ]</color> प्रक्षेपण शुरू करता है।",
       "TalkTime": 0.03
     },
     {
@@ -568,7 +544,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitMotion": "USN_UI_TOUCH",
       "UnitTalk_KOR": "모나스티르 공국의 기사단장 샤를!",
       "UnitTalk_ENG": "Charlotte, Grand Master of the Knights of the Duchy of Monastir!",
@@ -580,9 +556,8 @@
       "UnitTalk_ESP": "¡Charlotte, Capitana de los Caballeros del Ducado de Monastir!",
       "UnitTalk_PRT": "Charlotte, Grã-Mestra dos Cavaleiros do Ducado de Monastir!",
       "UnitTalk_THA": "ชาร์ล ผู้นำกองทัพจักรพรรดิแห่งโมนาสเทียร์!",
-      "UnitTalk_IND": "Charles, Komandan Ksatria Kadipaten Monastir!",
+      "UnitTalk_IND": "Kepala Ksatria Monastir, Charlotte!",
       "UnitTalk_VIE": "Charlotte, Đội trưởng Hiệp sĩ của Công quốc Monastir!",
-      "UnitTalk_HIN": "मोनास्टिर का डची के नाइट कमांडर, शार्लेट!",
       "TalkTime": 0.03
     },
     {
@@ -591,7 +566,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitTalk_KOR": "마지막 최종 평가전! 최선을 다해 임하겠습니다!",
       "UnitTalk_ENG": "I shall give it everything I have in this final trial!",
       "UnitTalk_JPN": "最終試験！全力で参ります！",
@@ -604,7 +579,6 @@
       "UnitTalk_THA": "การประเมินสุดท้าย! ข้าจะทำอย่างเต็มที่ที่สุด!",
       "UnitTalk_IND": "Ujian Evaluasi Akhir! Aku akan melakukan yang terbaik!",
       "UnitTalk_VIE": "Trận đánh giá cuối cùng! Tôi sẽ dốc hết sức mình!",
-      "UnitTalk_HIN": "अंतिम परीक्षण! मैं इसमें अपना सर्वश्रेष्ठ दूँगा!",
       "TalkTime": 0.03
     },
     {
@@ -613,7 +587,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_KNIGHT_09",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitTalk_KOR": "갑니다!",
       "UnitTalk_ENG": "Let's begin!",
       "UnitTalk_JPN": "行きます！",
@@ -626,7 +600,6 @@
       "UnitTalk_THA": "ไปเลย!",
       "UnitTalk_IND": "Ayo!",
       "UnitTalk_VIE": "Đi thôi!",
-      "UnitTalk_HIN": "चलते हैं!",
       "TalkTime": 0.03,
       "DictionaryFinalCut": true
     },
@@ -637,7 +610,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "CutsceneClear": "CLEARTEXT",
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_KNIGHT",
       "UnitMotion": "ANGRY"
     }
   ]

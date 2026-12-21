@@ -1,0 +1,59 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_HOODLUM_CROWBAR_BLACK_GUILDRAID_01",
+            "ChangeAdjustType": "NUAT_MOON",
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_HOODLUM_TORCH_BLACK_GUILDRAID_01",
+            "ChangeAdjustType": "NUAT_MOON",
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_HOODLUM_CROWBAR_BLACK_GUILDRAID_01",
+            "ChangeAdjustType": "NUAT_MOON",
+            "AllSkillAvailable": true
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_ODYSSEY",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_HOODLUM_TORCH_BLACK_GUILDRAID_01",
+            "ChangeAdjustType": "NUAT_MOON",
+            "AllSkillAvailable": true
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_CARBONPUNK_LORD_BLACK_BOSS_GUILDRAID_01",
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "ChangeAdjustType": "NUAT_MOON",
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_TURN_SPEED" : -15
+            }
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_HOODLUM_TORCH_BLACK_GUILDRAID_01",
+            "ChangeAdjustType": "NUAT_MOON",
+            "AllSkillAvailable": true
+          }
+        ]
+      }
+    ]
+  }
+}

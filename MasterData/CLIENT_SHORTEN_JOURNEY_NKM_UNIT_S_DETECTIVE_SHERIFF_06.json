@@ -1,0 +1,35 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DETECTIVE_SHERIFF_06",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_OFFICE_01.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "ANGRY",
+      "EmotionEffect": "UPSET"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "오랜만에 <color=#F7BE45>주홍색 편지</color>를 받은 그웬이 도발에 넘어간 것 같다.",
+      "UnitTalk_ENG": "After receiving her first <color=#F7BE45>scarlet letter</color> in ages, Gwen became blinded by the need to prove herself.",
+      "UnitTalk_JPN": "久しぶりに<color=#F7BE45>「朱色の手紙」</color>を受け取ったグウェンは\n挑発に乗せられてしまったようだ。",
+      "UnitTalk_CHN": "久违收到<color=#F7BE45>朱红色信件</color>的克温，似乎落入了挑衅的陷阱。",
+      "UnitTalk_TWN": "久違收到<color=#F7BE45>朱紅色信件</color>的克溫，似乎落入了挑釁的陷阱。",
+      "UnitTalk_FRA": "Il semble que Gwen soit tombée dans le piège, recevant une <color=#F7BE45>lettre écarlate</color> après si longtemps.",
+      "UnitTalk_DEU": "Gwen scheint auf den <color=#F7BE45>scharlachroten Brief</color> hereingefallen zu sein.",
+      "UnitTalk_ESP": "Parece que Gwen cayó en la provocación al recibir una <color=#F7BE45>carta escarlata</color> después de mucho tiempo.",
+      "UnitTalk_PRT": "Parece que Gwen caiu na provocação ao receber uma <color=#F7BE45>carta escarlate</color> depois de tanto tempo.",
+      "UnitTalk_THA": "ดูเหมือนว่าเกวนจะหลงกลหลังจากได้รับ <color=#F7BE45>จดหมายสีแดง</color> หลังจากที่ไม่ได้รับมานาน",
+      "UnitTalk_IND": "Sepertinya Gwen, yang menerima <color=#F7BE45>surat merah tua</color> setelah sekian lama, terpancing.",
+      "UnitTalk_VIE": "Có vẻ như Gwen đã mắc bẫy khi nhận được <color=#F7BE45>lá thư màu đỏ</color> sau một thời gian dài.",
+      "TalkTime": 0.03
+    }
+  ]
+}

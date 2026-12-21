@@ -1,0 +1,17 @@
+﻿{
+  "$schema": "../../../../../../../DataSchema/UnitScript.jsonc",
+  "_Version": 5,
+  "Data": {
+    "PresetJsonFileName": "JSON_UT_NKM_UNIT_S_WEST_ROD.txt",
+    "UseRespawnFocus": false,
+    "UiStates": [],
+    "BattleStates": [      
+      {
+        "StateName": "USN_ARMOR_BREAK",
+        "BreakEvent": {
+          "BreakAnim": false
+        } 
+      }
+    ]
+  }
+}

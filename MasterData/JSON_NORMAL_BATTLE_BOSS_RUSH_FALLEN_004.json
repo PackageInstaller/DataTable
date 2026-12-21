@@ -1,0 +1,44 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A", 
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_WEAPON_BLADE_BLACK_BOSS_RUSH_03",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -1000,
+              "NST_NV_RATE_HP": 800,
+              "NST_TURN_SPEED" : 5
+            },
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_VOIDER_FALLEN_RED_BOSS_RUSH_03",
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false, 
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 1000,
+              "NST_TURN_SPEED" : 15
+            },
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_WEAPON_BLADE_BLACK_BOSS_RUSH_03",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -1000,
+              "NST_NV_RATE_HP": 800,
+              "NST_TURN_SPEED" : 5
+            },
+          }
+        ]
+      }
+    ]
+  }
+}

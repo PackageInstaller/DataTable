@@ -108,7 +108,6 @@
       "UnitTalk_THA": "อยู่มาวันหนึ่ง ตอนที่กำลังเดินเล่นอยู่ค่ะ",
       "UnitTalk_IND": "Suatu hari, saat aku sedang berjalan-jalan...",
       "UnitTalk_VIE": "Một ngày nọ, khi tôi đang đi dạo...",
-      "UnitTalk_HIN": "एक दिन, मैं टहलने निकली थी।",
       "TalkTime": 0.03
     },
     {
@@ -132,9 +131,7 @@
       "UnitTalk_THA": "เอ๊ะ?",
       "UnitTalk_IND": "Oh?",
       "UnitTalk_VIE": "Ơ?",
-      "UnitTalk_HIN": "अरे?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_1.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 9,
@@ -150,14 +147,12 @@
       "UnitTalk_TWN": "是團長呢。你怎麼會在這裡？",
       "UnitTalk_FRA": "C'est vous, Capitaine. Qu'est-ce qui vous amène ici ?",
       "UnitTalk_DEU": "Sie sind es ja, Kommandant. Was führt Sie hierher?",
-      "UnitTalk_ESP": "Es usted, Capitán. ¿Qué le trae por aquí?",
+      "UnitTalk_ESP": "Es usted el Capitán. ¿Qué ocurre aquí?",
       "UnitTalk_PRT": "É o Comandante! O que o traz aqui?",
       "UnitTalk_THA": "ท่านหัวหน้า! มาทำอะไรที่นี่คะเนี่ย?",
       "UnitTalk_IND": "Kapten? Ada apa Anda di sini?",
       "UnitTalk_VIE": "Đội trưởng! Sao ngài lại ở đây?",
-      "UnitTalk_HIN": "कप्तान! आप यहां कैसे?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_2.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 10,
@@ -179,9 +174,7 @@
       "UnitTalk_THA": "อาฮ่าฮ่า! มาได้จังหวะพอดีเลยค่ะ!",
       "UnitTalk_IND": "Ahahaha! Pas sekali!",
       "UnitTalk_VIE": "À ha ha! Đúng lúc quá!",
-      "UnitTalk_HIN": "अहाहा! क्या सही समय है!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_3.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 11,
@@ -202,9 +195,7 @@
       "UnitTalk_THA": "ถ้าไม่รังเกียจ ไปกับดาน่าไหมคะ?",
       "UnitTalk_IND": "Kalau tidak keberatan, mau ikut aku?",
       "UnitTalk_VIE": "Nếu ngài rảnh, ngài có muốn đi cùng tôi không?",
-      "UnitTalk_HIN": "अगर आप व्यस्त नहीं हैं, तो क्या आप मेरे साथ चलना चाहेंगे?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_4.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 12,
@@ -255,9 +246,7 @@
       "UnitTalk_THA": "ยินดีต้อนรับสู่ฟาร์มส่วนตัวของดาน่าค่ะ!",
       "UnitTalk_IND": "Selamat datang di pertanian pribadi Dana!",
       "UnitTalk_VIE": "Chào mừng ngài đến với nông trại riêng của Dana!",
-      "UnitTalk_HIN": "दाना के निजी खेत में आपका स्वागत है!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_5.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 16,
@@ -282,10 +271,8 @@
       "UnitTalk_THA": "ว้าว~!",
       "UnitTalk_IND": " Yay!",
       "UnitTalk_VIE": "Woa~!",
-      "UnitTalk_HIN": "वाह~!",
       "TalkTime": 0.03,
-      "TalkAppend": true,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_6.ogg"
+      "TalkAppend": true
     },
     {
       "Uid": 17,
@@ -307,9 +294,7 @@
       "UnitTalk_THA": "อาฮ่าฮ่า! เป็นคำที่อยากพูดมานานแล้วค่ะ",
       "UnitTalk_IND": "Ahahaha! Aku selalu ingin mengatakan itu.",
       "UnitTalk_VIE": "À ha ha! Tôi đã luôn muốn nói câu đó!",
-      "UnitTalk_HIN": "अहाहा! मैं हमेशा से यह कहना चाहती थी।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_7.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 18,
@@ -323,16 +308,14 @@
       "UnitTalk_JPN": "ここに、わたし以外の人が入るのは初めてなんですよ？",
       "UnitTalk_CHN": "除了我以外，团长是第一个参观这里的人呢。",
       "UnitTalk_TWN": "除了我以外，團長是第一個參觀這裡的人呢。",
-      "UnitTalk_FRA": "Vous savez, vous êtes la première personne à visiter cet endroit à part moi.",
-      "UnitTalk_DEU": "Sie sind der Erste, der hier außer mir jemanden besucht hat.",
+      "UnitTalk_FRA": "C'est la première fois que quelqu'un d'autre que moi visite cet endroit, Capitaine.",
+      "UnitTalk_DEU": "Sie sind nämlich der Erste außer mir, der diesen Ort besucht, Captain!",
       "UnitTalk_ESP": "Es la primera persona que visita este lugar aparte de mí.",
       "UnitTalk_PRT": "Você é a primeira pessoa além de mim a visitar este lugar, sabia?",
       "UnitTalk_THA": "ที่นี่มีคนมาเยี่ยมเยียนนอกจากฉันเป็นครั้งแรกเลยค่ะ ท่านหัวหน้า",
       "UnitTalk_IND": "Anda adalah orang pertama yang berkunjung ke sini selain saya, lho.",
-      "UnitTalk_VIE": "Ngài là người đầu tiên đến đây ngoài tôi.",
-      "UnitTalk_HIN": "कप्तान, आप मेरे अलावा यहां आने वाले पहले व्यक्ति हैं।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_8.ogg"
+      "UnitTalk_VIE": "Đến đây lần đầu có ngài thôi đấy.",
+      "TalkTime": 0.03
     },
     {
       "Uid": 19,
@@ -354,8 +337,7 @@
           "JumpAnchorStringId_PRT": "Você construiu esta fazenda sozinha?",
           "JumpAnchorStringId_THA": "สร้างฟาร์มนี้ด้วยตัวเองเหรอ?",
           "JumpAnchorStringId_IND": "Kau membangun pertanian ini sendirian?",
-          "JumpAnchorStringId_VIE": "Tự mình xây nông trại sao?",
-          "JumpAnchorStringId_HIN": "क्या आपने यह खेत खुद बनाया?"
+          "JumpAnchorStringId_VIE": "Tự mình xây nông trại sao?"
         }
       ]
     },
@@ -380,9 +362,7 @@
       "UnitTalk_THA": "ใช่ค่ะ! ดาน่าสร้างเองกับมือเลยค่ะ",
       "UnitTalk_IND": "Ya! Aku membuatnya sendiri.",
       "UnitTalk_VIE": "Vâng! Tôi đã tự tay làm đó.",
-      "UnitTalk_HIN": "हाँ! मैंने इसे अपने हाथों से बनाया है।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_9.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 21,
@@ -403,9 +383,7 @@
       "UnitTalk_THA": "พืชผักในเมืองอร่อยก็จริง แต่ก็มีข้อเสียอยู่อย่างหนึ่งค่ะ",
       "UnitTalk_IND": "Tanaman kota memang enak, tapi ada satu hal yang kurang.",
       "UnitTalk_VIE": "Rau củ ở thành phố tuy ngon nhưng có một điều đáng tiếc.",
-      "UnitTalk_HIN": "शहर की फसलें स्वादिष्ट होती हैं, लेकिन उनमें कुछ कमी होती है।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_10.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 22,
@@ -428,9 +406,7 @@
       "UnitTalk_THA": "ผักที่เก็บเกี่ยวด้วยเหงื่อของตัวเองแล้วกินทันทีน่ะ อร่อยที่สุดเลยค่ะ!",
       "UnitTalk_IND": "Sayuran paling enak itu yang dipanen dengan keringat sendiri dan langsung dimakan!",
       "UnitTalk_VIE": "Đó là rau củ ngon nhất khi được thu hoạch bằng mồ hôi và ăn ngay lập tức!",
-      "UnitTalk_HIN": "ताज़ी सब्ज़ियाँ, अपने पसीने से तोड़ी हुई—वे सबसे अच्छी होती हैं!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_11.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 23,
@@ -451,9 +427,7 @@
       "UnitTalk_THA": "หรือไม่ก็ <color=#F7BE45>พัมพัม</color> ก็ดีนะคะ มันสดนานค่ะ",
       "UnitTalk_IND": "Atau <color=#F7BE45>pampam</color> juga bagus. Kesegarannya tahan lama, lho.",
       "UnitTalk_VIE": "Hoặc <color=#F7BE45>Pampam</color> cũng tốt. Nó giữ được độ tươi lâu lắm.",
-      "UnitTalk_HIN": "या <color=#F7BE45>पामपाम</color> भी बहुत अच्छा है। वह लंबे समय तक ताज़ा रहता है!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_12.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 24,
@@ -475,8 +449,7 @@
           "JumpAnchorStringId_PRT": "<color=#F7BE45>Pampam</color>?",
           "JumpAnchorStringId_THA": "<color=#F7BE45>พัมพัม</color>?",
           "JumpAnchorStringId_IND": "<color=#F7BE45>Pampam</color>?",
-          "JumpAnchorStringId_VIE": "<color=#F7BE45>Pampam</color>?",
-          "JumpAnchorStringId_HIN": "<color=#F7BE45>पामपाम</color>?"
+          "JumpAnchorStringId_VIE": "<color=#F7BE45>Pampam</color>?"
         }
       ]
     },
@@ -500,9 +473,7 @@
       "UnitTalk_THA": "โอ๊ะ! ลืมอธิบายไปเลยค่ะว่าเป็นอาหารพื้นเมืองของดรูอิด เดี๋ยวคราวหน้าจะทำให้ทานนะคะ",
       "UnitTalk_IND": "Oh, aku lupa menjelaskan. Itu masakan tradisional Druid. Nanti akan kuhidangkan untukmu!",
       "UnitTalk_VIE": "À, tôi quên mất chưa giải thích. Đó là món ăn truyền thống của Druid. Lần sau tôi sẽ mời ngài nhé.",
-      "UnitTalk_HIN": "ओह, मैं बताना भूल गई! यह एक पारंपरिक ड्र्यूड व्यंजन है। मैं अगली बार आपके लिए कुछ बनाऊंगी।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_13.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 26,
@@ -526,9 +497,7 @@
       "UnitTalk_THA": "เอ๊ะ? แต่ว่าหญ้าขึ้นเยอะเลยค่ะ",
       "UnitTalk_IND": "Oh? Tapi banyak sekali rumput liar di sini.",
       "UnitTalk_VIE": "Ơ? Nhưng mà nhiều cỏ dại quá.",
-      "UnitTalk_HIN": "अरे? यहाँ तो हर जगह खरपतवार है!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_14.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 27,
@@ -551,9 +520,7 @@
       "UnitTalk_THA": "อืม~ สงสัยจะดูแลไม่ทั่วถึงค่ะ",
       "UnitTalk_IND": "Hmm~ Sepertinya aku sedikit lalai dalam merawatnya.",
       "UnitTalk_VIE": "Ưm~ Chắc là tôi đã lơ là việc chăm sóc rồi.",
-      "UnitTalk_HIN": "हम्म... मैंने थोड़ी ढिलाई कर दी होगी।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_15.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 28,
@@ -575,9 +542,7 @@
       "UnitTalk_THA": "รอสักครู่นะคะ เดี๋ยวหนูไปจัดการแป๊บเดียวค่ะ",
       "UnitTalk_IND": "Apa Anda keberatan menunggu sebentar? Saya akan segera menyelesaikannya.",
       "UnitTalk_VIE": "Bạn có thể đợi một lát không? Tôi sẽ làm xong nhanh thôi.",
-      "UnitTalk_HIN": "क्या आप थोड़ी देर इंतज़ार कर सकते हैं? मैं अभी काम करके आती हूँ।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_16.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 29,
@@ -600,9 +565,7 @@
       "UnitTalk_THA": "…ท่านอยากช่วยถอนหญ้าเหรอคะ?",
       "UnitTalk_IND": "…Anda ingin membantu mencabut rumput liar?",
       "UnitTalk_VIE": "…Bạn muốn giúp nhổ cỏ sao?",
-      "UnitTalk_HIN": "…आप खरपतवार निकालने में मदद करना चाहते हैं?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_17.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 30,
@@ -623,9 +586,7 @@
       "UnitTalk_THA": "ไม่ค่ะ ไม่ค่ะ ไม่! ไม่เป็นไรหรอกค่ะ",
       "UnitTalk_IND": "Oh tidak, tidak, tidak! Tidak apa-apa.",
       "UnitTalk_VIE": "Ôi không, không, không! Không sao đâu.",
-      "UnitTalk_HIN": "नहीं, नहीं, नहीं! ठीक है।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_18.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 31,
@@ -646,9 +607,7 @@
       "UnitTalk_THA": "หนูจะให้แขกมาทำงานได้ยังไงกันคะ",
       "UnitTalk_IND": "Saya tidak bisa meminta tamu saya untuk bekerja.",
       "UnitTalk_VIE": "Tôi không thể để khách làm việc được.",
-      "UnitTalk_HIN": "मैं मेहमान से काम नहीं करवा सकती।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_19.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 32,
@@ -670,8 +629,7 @@
           "JumpAnchorStringId_PRT": "Você não disse que os vegetais colhidos com suor são mais saborosos?",
           "JumpAnchorStringId_THA": "ท่านไม่ได้บอกเหรอคะว่าผักที่ได้จากหยาดเหงื่อมันอร่อยกว่า?",
           "JumpAnchorStringId_IND": "Bukankah Anda bilang sayuran terasa lebih enak jika Anda berkeringat untuk mendapatkannya?",
-          "JumpAnchorStringId_VIE": "Không phải bạn nói rau sẽ ngon hơn khi mình đổ mồ hôi để thu hoạch sao?",
-          "JumpAnchorStringId_HIN": "क्या आपने नहीं कहा था कि पसीना बहाने के बाद सब्ज़ियाँ ज़्यादा स्वादिष्ट लगती हैं?"
+          "JumpAnchorStringId_VIE": "Không phải bạn nói rau sẽ ngon hơn khi mình đổ mồ hôi để thu hoạch sao?"
         }
       ]
     },
@@ -696,9 +654,7 @@
       "UnitTalk_THA": "นั่นก็จริงอยู่หรอกค่ะ แต่ว่า…",
       "UnitTalk_IND": "Yah, itu benar, tapi…",
       "UnitTalk_VIE": "Chà, đúng là vậy, nhưng…",
-      "UnitTalk_HIN": "वह, वह तो है, लेकिन…",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_20.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 34,
@@ -720,9 +676,7 @@
       "UnitTalk_THA": "ฮ่าฮ่าฮ่า! ช่วยไม่ได้เลยนะคะ",
       "UnitTalk_IND": "Ahaha! Sepertinya tidak ada yang bisa menghentikan Anda.",
       "UnitTalk_VIE": "À ha ha! Tôi đoán không thể ngăn bạn được rồi.",
-      "UnitTalk_HIN": "अहाहा! लगता है, आपको रोकना मुश्किल है।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_21.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 35,
@@ -737,16 +691,14 @@
       "UnitTalk_JPN": "それなら団長の<color=#F7BE45>ロロカ</color>、ありがたく受け取りますね！",
       "UnitTalk_CHN": "那我就感谢接受团长的<color=#F7BE45>洛洛卡</color>了！",
       "UnitTalk_TWN": "那我就感謝接受團長的<color=#F7BE45>洛洛卡</color>了！",
-      "UnitTalk_FRA": "Dans ce cas, je vous remercie de votre <color=#F7BE45>Loroka</color>, Capitaine !",
+      "UnitTalk_FRA": "Alors, j'accepte votre <color=#F7BE45>Loroca</color>, Commandant !",
       "UnitTalk_DEU": "In diesem Fall nehme ich Ihr <color=#F7BE45>Roroka</color>, Hauptmann, dankend an!",
-      "UnitTalk_ESP": "En ese caso, aceptaré con gratitud su <color=#F7BE45>loroca</color>, Señor.",
+      "UnitTalk_ESP": "Entonces, aceptaré su <color=#F7BE45>Loroca</color>, Capitán.",
       "UnitTalk_PRT": "Nesse caso, aceito com gratidão sua <color=#F7BE45>loroka</color>, Comandante!",
       "UnitTalk_THA": "ถ้าอย่างนั้น หนูขอรับ <color=#F7BE45>โรโรคะ</color> ของท่านหัวหน้าไว้ด้วยความขอบคุณนะคะ!",
       "UnitTalk_IND": "Kalau begitu, saya dengan senang hati menerima <color=#F7BE45>loroka</color> Anda, Komandan!",
       "UnitTalk_VIE": "Vậy thì, tôi xin chân thành đón nhận <color=#F7BE45>Loroka</color> của Đội trưởng!",
-      "UnitTalk_HIN": "तो फिर, मैं कप्तान का <color=#F7BE45>लोरोका</color> सहर्ष स्वीकार करती हूँ!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_22.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 36,
@@ -768,8 +720,7 @@
           "JumpAnchorStringId_PRT": "<color=#F7BE45>Roroka</color>…?",
           "JumpAnchorStringId_THA": "<color=#F7BE45>โรโรคากะ</color> เหรอคะ…?",
           "JumpAnchorStringId_IND": "<color=#F7BE45>Roroka</color>…?",
-          "JumpAnchorStringId_VIE": "<color=#F7BE45>Roroca</color>à…?",
-          "JumpAnchorStringId_HIN": "<color=#F7BE45>लोरोका</color>…?"
+          "JumpAnchorStringId_VIE": "<color=#F7BE45>Roroca</color>à…?"
         }
       ]
     },
@@ -793,9 +744,7 @@
       "UnitTalk_THA": "ใช่ค่ะ! เป็นคำของดรูอิดที่มีความหมายหลากหลาย ทั้ง <color=#F7BE45>ความดี</color>, <color=#F7BE45>ความเมตตา</color> และ <color=#F7BE45>ความสุข</color> ค่ะ",
       "UnitTalk_IND": "Ya! Itu adalah kata Druid yang berarti banyak hal seperti <color=#F7BE45>kebaikan</color>, <color=#F7BE45>rahmat</color>, dan <color=#F7BE45>kebahagiaan</color>.",
       "UnitTalk_VIE": "Vâng! Đó là một từ của Druid mang nhiều ý nghĩa như <color=#F7BE45>thiện hạnh</color>, <color=#F7BE45>ân huệ</color> và <color=#F7BE45>hạnh phúc</color>.",
-      "UnitTalk_HIN": "हाँ! यह ड्रुइड का शब्द है जिसके कई अर्थ हैं जैसे <color=#F7BE45>दया</color>, <color=#F7BE45>कृपा</color>, और <color=#F7BE45>खुशी</color>।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_23.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 38,
@@ -817,9 +766,7 @@
       "UnitTalk_THA": "ฟาร์มแห่งนี้ก็เต็มไปด้วย <color=#F7BE45>โรโรคากะ</color> ค่ะ",
       "UnitTalk_IND": "Pertanian ini penuh dengan <color=#F7BE45>roroka</color>.",
       "UnitTalk_VIE": "Nông trại này cũng tràn ngập <color=#F7BE45>Loroka</color>.",
-      "UnitTalk_HIN": "यह खेत <color=#F7BE45>लोरोका</color> से भरा है।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_24.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 39,
@@ -842,9 +789,7 @@
       "UnitTalk_THA": "ฝนที่ตกลงมาจากฟ้า, ดินที่โอบอุ้มเมล็ดพันธุ์…",
       "UnitTalk_IND": "Hujan yang turun dari langit, benih yang bersarang di bumi...",
       "UnitTalk_VIE": "Mưa từ trời rơi xuống, hạt giống nằm trong lòng đất…",
-      "UnitTalk_HIN": "आसमान से गिरती बारिश, धरती में समाए बीज...",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_25.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 40,
@@ -866,9 +811,7 @@
       "UnitTalk_THA": "พืชผลที่ออกดอกออกผล รวมถึงตัวหนูที่ดูแลฟาร์ม ทั้งหมดล้วนเชื่อมโยงกันด้วย <color=#F7BE45>โรโรคะ</color> ค่ะ",
       "UnitTalk_IND": "Tanaman yang berbuah, bahkan aku yang mengurus ladang ini, semuanya terhubung ke <color=#F7BE45>roroka</color>.",
       "UnitTalk_VIE": "Những cây trồng tôi chăm sóc và cả tôi, người quản lý chúng—tất cả đều được kết nối bởi <color=#F7BE45>Loroka</color>.",
-      "UnitTalk_HIN": "जो फसलें मैं उगाती हूँ और मैं भी, उनकी देखभाल करती हूँ—हम सब <color=#F7BE45>लोरोका</color> से जुड़े हुए हैं।",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_26.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 41,
@@ -890,9 +833,7 @@
       "UnitTalk_THA": "ฮ่าฮ่าฮ่า! ท่านหัวหน้าคะ รบกวนทางนั้นด้วยนะคะ",
       "UnitTalk_IND": "Ahaha! Komandan, bisakah Anda mengurus sisi itu?",
       "UnitTalk_VIE": "À ha ha! Đội trưởng, nhờ bạn lo phía bên đó nhé.",
-      "UnitTalk_HIN": "अहाहा! कप्तान, क्या आप उस तरफ़ का काम संभाल सकते हैं?",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_27.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 42,
@@ -913,9 +854,7 @@
       "UnitTalk_THA": "ถ้าหนูเริ่มจากตรงนี้ เราก็จะมาเจอกันตรงกลางพอดีเลยใช่ไหมคะ!",
       "UnitTalk_IND": "Saya akan mulai dari sini, dan kita akan bertemu di tengah!",
       "UnitTalk_VIE": "Tôi sẽ bắt đầu từ đây, và chúng ta sẽ gặp nhau ở giữa!",
-      "UnitTalk_HIN": "मैं यहाँ से शुरू करती हूँ, और हम बीच में मिलेंगे!",
-      "TalkTime": 0.03,
-      "TalkVoice": "JOURNEY_1021_ARCANA_02_DRUID_28.ogg"
+      "TalkTime": 0.03
     },
     {
       "Uid": 53,
@@ -969,7 +908,6 @@
       "UnitTalk_THA": "หลังจากนั้น ข้าก็ช่วยดาน่าถอนหญ้าในฟาร์ม และได้รับประทานอาหารร่วมกัน",
       "UnitTalk_IND": "Setelah itu, saya membantu Dana mencabut rumput liar dan kami makan bersama.",
       "UnitTalk_VIE": "Sau đó, tôi đã cùng Dana nhổ cỏ và được cô ấy mời dùng bữa.",
-      "UnitTalk_HIN": "उसके बाद, मैंने डाना के साथ खरपतवार निकालने में मदद की और मुझे भोजन परोसा गया।",
       "TalkTime": 0.03
     },
     {
@@ -990,7 +928,6 @@
       "UnitTalk_THA": "ผักดอง <color=#F7BE45>พัมพัม</color> ที่ทำตามวิธีดั้งเดิมของดรูอิด มีเนื้อสัมผัสกรอบอร่อยและรสชาติล้ำลึกเป็นเลิศ",
       "UnitTalk_IND": "Acar sayuran ala Druid, <color=#F7BE45>pampam</color>, memiliki tekstur renyah dan rasa yang aneh namun lezat.",
       "UnitTalk_VIE": "Món rau muối chua <color=#F7BE45>Pampam</color> được làm theo cách truyền thống của Druid có kết cấu giòn tan và hương vị kỳ lạ, tuyệt vời.",
-      "UnitTalk_HIN": "ड्रुइड की पारंपरिक शैली में बनी अचार वाली सब्ज़ियाँ, <color=#F7BE45>पामपाम</color>, कुरकुरी बनावट और एक अनोखे, स्वादिष्ट स्वाद के साथ लाजवाब थीं।",
       "TalkTime": 0.03,
       "DictionaryFinalCut": true
     },
@@ -1099,7 +1036,6 @@
       "UnitTalk_THA": "จู่ ๆ ความทรงจำเก่า ๆ ที่เคยลืมเลือนไปก็ผุดขึ้นมา",
       "UnitTalk_IND": "Tiba-tiba sebuah kenangan lama yang terlupakan kembali terlintas.",
       "UnitTalk_VIE": "Đột nhiên, một ký ức đã bị lãng quên từ lâu ùa về.",
-      "UnitTalk_HIN": "अचानक एक भूली हुई पुरानी याद ताज़ा हो गई।",
       "TalkTime": 0.03
     },
     {
@@ -1120,7 +1056,6 @@
       "UnitTalk_THA": "ความทรงจำนั้นได้กลายเป็นแสงดาวและซึมซับเข้าสู่ <color=#F7BE45>[CHARACTER_NAME]</color> และการเดินทางของฉัน",
       "UnitTalk_IND": "Kenangan itu menjadi cahaya bintang dan meresap ke dalam perjalananku dan <color=#F7BE45>[CHARACTER_NAME]</color>.",
       "UnitTalk_VIE": "Ký ức đó đã trở thành ánh sáng của sao, lặng lẽ hòa vào hành trình của tôi và <color=#F7BE45>[CHARACTER_NAME]</color>.",
-      "UnitTalk_HIN": "वह याद तारों की रोशनी की तरह चमकी और <color=#F7BE45>[CHARACTER_NAME]</color> और मेरी यात्रा का चुपचाप हिस्सा बन गई।",
       "TalkTime": 0.03
     }
   ]

@@ -1,0 +1,26 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_SILVERPLATE_CAPTAIN_WHITE_BOSS_CHALLENGE_04",  // 은빛 갑주 근위대장
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -1500,
+              "NST_NV_RATE_HP": 1000,
+              "NST_TURN_SPEED" : 5,
+              "NST_SUPER_ARMOR" : 3,
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_3_BOSS_A",
+        "UnitIntroSkipType": "DISABLE",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_WEST_FORCE_YELLOW_EVENT_STORY_00",  // 서부 탈환 대원
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_SUN",
+            // "AddStatData": {
+            //   "NST_NV_RATE_ATK": -3000,
+            //   "NST_NV_RATE_HP": 6000
+            // }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_WEST_FORCE_BLACK_EVENT_STORY_00",  // 서부 탈환 대원
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            // "AddStatData": {
+            //   "NST_NV_RATE_HP": 5000
+            // }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_WEST_FORCE_BROWN_EVENT_STORY_00",  // 서부 탈환 대원
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_STAR",
+            // "AddStatData": {
+            //   "NST_NV_RATE_ATK": -3000,
+            //   "NST_NV_RATE_HP": 6000
+            // }
+          }
+          
+        ]
+      }
+    ]
+  }
+}

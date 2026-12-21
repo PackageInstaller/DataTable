@@ -30,8 +30,7 @@
           "JumpAnchorStringId_PRT": "Está tarde, Smile.",
           "JumpAnchorStringId_THA": "สายแล้วนะ สไมล์",
           "JumpAnchorStringId_IND": "Sudah terlambat, Smile.",
-          "JumpAnchorStringId_VIE": "Muộn rồi, Smile.",
-          "JumpAnchorStringId_HIN": "देर हो गई है, स्माइल।"
+          "JumpAnchorStringId_VIE": "Muộn rồi, Smile."
         }
       ]
     },
@@ -53,8 +52,8 @@
       "UnitTalk_THA": "ขอโทษ",
       "UnitTalk_IND": "Maaf.",
       "UnitTalk_VIE": "Xin lỗi.",
-      "UnitTalk_HIN": "माफ़ करना।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 28,
@@ -73,7 +72,6 @@
       "UnitTalk_THA": "ทำการทดลองสุดท้ายอยู่ จึงสูญเสียการรับรู้เวลา",
       "UnitTalk_IND": "Kehilangan indera waktu akibat eksperimen terakhir.",
       "UnitTalk_VIE": "Mất cảm giác về thời gian do làm thí nghiệm cuối cùng.",
-      "UnitTalk_HIN": "एक आखिरी प्रयोग करने में समय का ध्यान ही नहीं रहा।",
       "TalkTime": 0.03
     },
     {
@@ -94,8 +92,7 @@
           "JumpAnchorStringId_PRT": "Último experimento?",
           "JumpAnchorStringId_THA": "การทดลองสุดท้ายเหรอ?",
           "JumpAnchorStringId_IND": "Eksperimen terakhir?",
-          "JumpAnchorStringId_VIE": "Thí nghiệm cuối cùng?",
-          "JumpAnchorStringId_HIN": "आखिरी प्रयोग?"
+          "JumpAnchorStringId_VIE": "Thí nghiệm cuối cùng?"
         }
       ]
     },
@@ -117,7 +114,6 @@
       "UnitTalk_THA": "กำลังพิสูจน์สมมติฐานของกัปตัน",
       "UnitTalk_IND": "Menguji hipotesis komandan.",
       "UnitTalk_VIE": "Kiểm chứng giả thuyết của Đội trưởng.",
-      "UnitTalk_HIN": "तुम्हारे सिद्धांत का परीक्षण कर रही थी।",
       "TalkTime": 0.03
     },
     {
@@ -137,7 +133,6 @@
       "UnitTalk_THA": "ว่าถ้าอยู่กับคนพิเศษ จะเกิดอารมณ์พิเศษขึ้นมา",
       "UnitTalk_IND": "Emosi spesial muncul saat bersama orang spesial.",
       "UnitTalk_VIE": "Nếu ở bên một người đặc biệt, cảm xúc đặc biệt sẽ nảy sinh.",
-      "UnitTalk_HIN": "तुम्हारा सिद्धांत कि किसी खास व्यक्ति के साथ होने से खास भावनाएँ पैदा होती हैं।",
       "TalkTime": 0.03
     },
     {
@@ -158,7 +153,6 @@
       "UnitTalk_THA": "และอารมณ์พิเศษนี่แหละคือต้นกำเนิดของรอยยิ้ม",
       "UnitTalk_IND": "Emosi spesial itulah sumber senyuman.",
       "UnitTalk_VIE": "Cảm xúc đặc biệt chính là nguồn gốc của nụ cười.",
-      "UnitTalk_HIN": "और वो भावनाएँ ही किसी की मुस्कान का स्रोत होती हैं।",
       "TalkTime": 0.03
     },
     {
@@ -178,7 +172,6 @@
       "UnitTalk_THA": "เป็นความจริงที่พิสูจน์แล้วผ่านสไมล์แคทหมายเลข 1 และ 2",
       "UnitTalk_IND": "Fakta terbukti melalui Smile Cat Unit 1 dan 2.",
       "UnitTalk_VIE": "Đây là sự thật đã được chứng minh qua Smile Cat số 1 và số 2.",
-      "UnitTalk_HIN": "यह स्माइल कैट यूनिट 1 और 2 के माध्यम से सिद्ध हुआ था।",
       "TalkTime": 0.03
     },
     {
@@ -198,7 +191,6 @@
       "UnitTalk_THA": "แต่ก็ต้องยืนยันว่าใช้ได้กับตัวฉัน ซึ่งเป็นสิ่งมีชีวิตเทียมในรูปแบบอื่นด้วยหรือไม่",
       "UnitTalk_IND": "Namun perlu konfirmasi apakah ini berlaku juga untukku, bentuk kehidupan buatan yang berbeda.",
       "UnitTalk_VIE": "Nhưng cần xác nhận xem nó có áp dụng cho bản thân tôi, một dạng sống nhân tạo khác hay không.",
-      "UnitTalk_HIN": "लेकिन मुझे यह पुष्टि करने की आवश्यकता थी कि क्या यह मुझ पर भी लागू होता है, जो एक अलग रूप में एक कृत्रिम जीवनरूप हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -219,7 +211,6 @@
       "UnitTalk_THA": "ดังนั้นตั้งแต่เมื่อคืนจนถึงเมื่อครู่ ฉันจึงตั้งใจเฝ้าสังเกตรูปถ่ายของคนพิเศษ",
       "UnitTalk_IND": "Jadi, dari tadi malam hingga sesaat lalu, observasi intensif pada foto orang spesial.",
       "UnitTalk_VIE": "Vì vậy, từ tối qua đến vừa rồi, tôi đã tập trung quan sát ảnh của một người đặc biệt.",
-      "UnitTalk_HIN": "इसलिए मैं कल रात से—अभी तक—किसी खास व्यक्ति की तस्वीर को घूर रही थी।",
       "TalkTime": 0.03
     },
     {
@@ -240,8 +231,7 @@
           "JumpAnchorStringId_PRT": "Você estava olhando uma foto da sua irmã, certo?",
           "JumpAnchorStringId_THA": "หมายความว่าเธอกำลังดูรูปพี่สาวของเธออยู่สินะ",
           "JumpAnchorStringId_IND": "Kamu melihat foto kakakmu, kan?",
-          "JumpAnchorStringId_VIE": "Ý cậu là cậu đã xem ảnh của chị mình sao?",
-          "JumpAnchorStringId_HIN": "तुम अपनी बहन की तस्वीर देख रही थी, है ना?"
+          "JumpAnchorStringId_VIE": "Ý cậu là cậu đã xem ảnh của chị mình sao?"
         }
       ]
     },
@@ -265,7 +255,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -286,8 +275,7 @@
           "JumpAnchorStringId_PRT": "Ajudou?",
           "JumpAnchorStringId_THA": "แล้วมันช่วยได้บ้างไหม?",
           "JumpAnchorStringId_IND": "Apakah ada efeknya?",
-          "JumpAnchorStringId_VIE": "Có hiệu quả không?",
-          "JumpAnchorStringId_HIN": "क्या इससे मदद मिली?"
+          "JumpAnchorStringId_VIE": "Có hiệu quả không?"
         }
       ]
     },
@@ -310,7 +298,6 @@
       "UnitTalk_THA": "…อืม",
       "UnitTalk_IND": "…Positif.",
       "UnitTalk_VIE": "…Có.",
-      "UnitTalk_HIN": "…सकारात्मक।",
       "TalkTime": 0.03
     },
     {
@@ -331,8 +318,8 @@
       "UnitTalk_THA": "ผลการทดลองเป็นบวก ยืนยันความสัมพันธ์ที่มีนัยสำคัญ",
       "UnitTalk_IND": "Hasil eksperimen positif. Korelasi signifikan terkonfirmasi.",
       "UnitTalk_VIE": "Kết quả thí nghiệm tích cực. Xác nhận mối liên hệ có ý nghĩa.",
-      "UnitTalk_HIN": "परिणाम सकारात्मक थे। सहसंबंधी संबंध की पुष्टि हुई।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "TALK_1"
     },
     {
       "Uid": 41,
@@ -352,8 +339,7 @@
           "JumpAnchorStringId_PRT": "Bom. Então, vamos terminar com ânimo.",
           "JumpAnchorStringId_THA": "ดีเลย งั้นก็มาทำให้มันจบลงด้วยดีกันเถอะ",
           "JumpAnchorStringId_IND": "Bagus. Kalau begitu, mari kita selesaikan saja.",
-          "JumpAnchorStringId_VIE": "Tốt. Vậy thì chúng ta hãy kết thúc nó với một tinh thần tốt.",
-          "JumpAnchorStringId_HIN": "अच्छा। तो चलो इसे खत्म करते हैं।"
+          "JumpAnchorStringId_VIE": "Tốt. Vậy thì chúng ta hãy kết thúc nó với một tinh thần tốt."
         }
       ]
     },
@@ -375,8 +361,7 @@
           "JumpAnchorStringId_PRT": "Vamos terminar esta Jornada.",
           "JumpAnchorStringId_THA": "การเดินทางครั้งนี้",
           "JumpAnchorStringId_IND": "Perjalanan ini.",
-          "JumpAnchorStringId_VIE": "Cuộc hành trình này.",
-          "JumpAnchorStringId_HIN": "चलो इस यात्रा को खत्म करते हैं।"
+          "JumpAnchorStringId_VIE": "Cuộc hành trình này."
         }
       ]
     },
@@ -397,7 +382,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -418,7 +402,6 @@
       "UnitTalk_THA": "ยังไม่จบ",
       "UnitTalk_IND": "Ini belum berakhir.",
       "UnitTalk_VIE": "Chưa kết thúc đâu.",
-      "UnitTalk_HIN": "यह ख़त्म नहीं हुआ है।",
       "TalkTime": 0.03
     },
     {
@@ -437,7 +420,6 @@
       "UnitTalk_THA": "แน่นอนว่ายังไม่จบ",
       "UnitTalk_IND": "Tentu saja ini belum berakhir.",
       "UnitTalk_VIE": "Đương nhiên là chưa kết thúc rồi.",
-      "UnitTalk_HIN": "बेशक, यह ख़त्म नहीं हुआ है।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -457,7 +439,6 @@
       "UnitTalk_THA": "เพราะฉันสัญญาว่าจะตามหาคนพิเศษที่จะทำให้สไมล์ยิ้มได้",
       "UnitTalk_IND": "Karena aku berjanji akan menemukan orang spesial yang bisa membuat Smile tersenyum.",
       "UnitTalk_VIE": "Vì tôi đã hứa sẽ tìm được người đặc biệt có thể khiến Smile mỉm cười.",
-      "UnitTalk_HIN": "मैं उस ख़ास व्यक्ति को ढूँढूँगी जो उसकी मुस्कान वापस लाएगा।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -477,7 +458,6 @@
       "UnitTalk_THA": "ด้วยกัน",
       "UnitTalk_IND": "Bersama.",
       "UnitTalk_VIE": "Cùng nhau.",
-      "UnitTalk_HIN": "साथ में।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -499,8 +479,7 @@
           "JumpAnchorStringId_PRT": "Certo. Nem perto de acabar.",
           "JumpAnchorStringId_THA": "ใช่ ยังไม่ใกล้จะจบเลย",
           "JumpAnchorStringId_IND": "Benar. Ini bahkan belum mendekati akhir.",
-          "JumpAnchorStringId_VIE": "Đúng vậy. Vẫn chưa kết thúc đâu.",
-          "JumpAnchorStringId_HIN": "ठीक है। यह ख़त्म होने के क़रीब भी नहीं है।"
+          "JumpAnchorStringId_VIE": "Đúng vậy. Vẫn chưa kết thúc đâu."
         }
       ]
     },
@@ -521,7 +500,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -542,8 +520,8 @@
       "UnitTalk_THA": "กัปตันคะ… ต้องแก้ไขข้อเท็จจริงบางอย่าง",
       "UnitTalk_IND": "Kapten, perlu koreksi beberapa fakta.",
       "UnitTalk_VIE": "Đội trưởng, cần điều chỉnh một số sự thật.",
-      "UnitTalk_HIN": "कप्तान… मामूली सुधार की ज़रूरत है।",
-      "TalkTime": 0.03
+      "TalkTime": 0.03,
+      "EmotionSound": "SAD"
     },
     {
       "Uid": 51,
@@ -562,7 +540,6 @@
       "UnitTalk_THA": "คือว่า… รูปที่ฉันดูมาตั้งแต่เมื่อวานนี้…",
       "UnitTalk_IND": "Itu… yang kulihat sejak kemarin…",
       "UnitTalk_VIE": "Chuyện là… cái tôi đã quan sát từ hôm qua…",
-      "UnitTalk_HIN": "दरअसल… जो तस्वीर मैं देख रही थी, वह थी…",
       "TalkTime": 0.03
     },
     {
@@ -585,7 +562,6 @@
       "UnitTalk_THA": "…พร้อมแล้วใช่ไหมคะ กัปตัน?",
       "UnitTalk_IND": "…Sudah siap, Kapten?",
       "UnitTalk_VIE": "…Đội trưởng đã sẵn sàng chưa?",
-      "UnitTalk_HIN": "…क्या आप तैयार हैं, कप्तान?",
       "TalkTime": 0.03
     },
     {
@@ -600,14 +576,13 @@
           "JumpAnchorStringId_JPN": "スマイル、何て言ったの？",
           "JumpAnchorStringId_CHN": "微笑，你刚才说了什么？",
           "JumpAnchorStringId_TWN": "微笑，你剛才說了什麼？",
-          "JumpAnchorStringId_FRA": "Répète, Smile ?",
+          "JumpAnchorStringId_FRA": "Smile, qu'as-tu dit ?",
           "JumpAnchorStringId_DEU": "Smile, was hast du gesagt?",
           "JumpAnchorStringId_ESP": "¿Cómo dices, Smile?",
           "JumpAnchorStringId_PRT": "Pode repetir, Smile?",
           "JumpAnchorStringId_THA": "ว่าไงนะ สไมล์?",
           "JumpAnchorStringId_IND": "Smile, apa katamu?",
-          "JumpAnchorStringId_VIE": "Smile, em vừa nói gì cơ?",
-          "JumpAnchorStringId_HIN": "फिर से कहो, स्माइल?"
+          "JumpAnchorStringId_VIE": "Smile, em vừa nói gì cơ?"
         }
       ]
     },
@@ -629,7 +604,6 @@
       "UnitTalk_THA": "อ-อ๋อ ไม่มีอะไร",
       "UnitTalk_IND": "O-oh, bukan apa-apa.",
       "UnitTalk_VIE": "Ưm, không có gì đâu.",
-      "UnitTalk_HIN": "ओह-ओह, कुछ नहीं था।",
       "TalkTime": 0.03
     },
     {
@@ -650,7 +624,6 @@
       "UnitTalk_THA": "ฉันพร้อมแล้ว!",
       "UnitTalk_IND": "Aku sudah siap!",
       "UnitTalk_VIE": "Tôi đã sẵn sàng!",
-      "UnitTalk_HIN": "मैं जाने के लिए तैयार हूँ!",
       "TalkTime": 0.03
     },
     {
@@ -672,7 +645,6 @@
       "UnitTalk_THA": "ค่ะ นับจากนี้ การทดสอบสืบทอดผู้กอบกู้ดวงดาว <color=#F7BE45>[การเดินทาง]</color> ค่ะ",
       "UnitTalk_IND": "Ya, mulai sekarang Ujian Suksesi Penyelamat Bintang, <color=#F7BE45>[Perjalanan]</color>.",
       "UnitTalk_VIE": "Vâng, bây giờ là kỳ thi kế thừa Cứu tinh của vì sao <color=#F7BE45>[Hành trình]</color>.",
-      "UnitTalk_HIN": "हाँ। स्टार सेवियर उत्तराधिकार परीक्षा, <color=#F7BE45>[यात्रा]</color>।",
       "TalkTime": 0.03
     },
     {
@@ -694,7 +666,6 @@
       "UnitTalk_THA": "การทดสอบสุดท้ายจะเริ่มขึ้นแล้วค่ะ",
       "UnitTalk_IND": "Ujian terakhirnya akan segera dimulai.",
       "UnitTalk_VIE": "Kỳ thi cuối cùng sẽ bắt đầu.",
-      "UnitTalk_HIN": "इसका अंतिम परीक्षण अब शुरू होगा।",
       "TalkTime": 0.03
     },
     {
@@ -718,7 +689,6 @@
       "UnitTalk_THA": "คู่ต่อสู้คือ <color=#F7BE45>[ผู้บริหารแห่งอัลเดบารัน กิลเล]</color>",
       "UnitTalk_IND": "Lawanmu adalah <color=#F7BE45>[Gille, Pelaksana Aldebaran]</color>",
       "UnitTalk_VIE": "Đối thủ là <color=#F7BE45>[Kẻ Chấp Hành của Aldebaran, Gille]</color>.",
-      "UnitTalk_HIN": "आपका प्रतिद्वंद्वी <color=#F7BE45>[एल्डेबरान का निष्पादक, गिल]</color> होगा।",
       "TalkTime": 0.03
     },
     {
@@ -737,10 +707,9 @@
       "UnitTalk_DEU": "<color=#F7BE45>[Diracs Brunnen]</color> hat die Projektion gestartet.",
       "UnitTalk_ESP": "El <color=#F7BE45>[Pozo de Dirac]</color> ha iniciado la proyección.",
       "UnitTalk_PRT": "O <color=#F7BE45>[Poço de Dirac]</color> iniciou a projeção.",
-      "UnitTalk_THA": "<color=#F7BE45>[บ่อน้ำของดิแรก]</color> เริ่มฉายภาพแล้วค่ะ",
+      "UnitTalk_THA": "<color=#F7BE45>[บ่อน้ำของดิแรก]</color> เริ่มการฉายภาพ",
       "UnitTalk_IND": "<color=#F7BE45>[Sumur Dirac]</color> memulai proyeksi.",
       "UnitTalk_VIE": "<color=#F7BE45>[Giếng Dirac]</color> bắt đầu chiếu.",
-      "UnitTalk_HIN": "<color=#F7BE45>[डिराक का कुआँ]</color> ने प्रक्षेपण शुरू कर दिया है।",
       "TalkTime": 0.03
     }
   ]

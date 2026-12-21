@@ -17,7 +17,7 @@
       "Uid": 4,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "EmotionEffect": "STRESS",
       "UnitTalk_KOR": "끄으으으응…",
@@ -32,7 +32,6 @@
       "UnitTalk_THA": "อืออออ...",
       "UnitTalk_IND": "Nghhh…",
       "UnitTalk_VIE": "Ư ư ư ư ư ư…",
-      "UnitTalk_HIN": "ऊऊऊऊऊ…",
       "TalkTime": 0.03
     },
     {
@@ -53,8 +52,7 @@
           "JumpAnchorStringId_PRT": "Você não parece bem.",
           "JumpAnchorStringId_THA": "ดูท่าทางไม่ค่อยดีเลยนะครับ",
           "JumpAnchorStringId_IND": "Kamu terlihat tidak sehat.",
-          "JumpAnchorStringId_VIE": "Trông ngươi không được khỏe.",
-          "JumpAnchorStringId_HIN": "तुम्हारी दशा ठीक नहीं प्रतीत होती है।"
+          "JumpAnchorStringId_VIE": "Trông ngươi không được khỏe."
         }
       ]
     },
@@ -62,7 +60,7 @@
       "Uid": 6,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "잠을 제대로 이루지 못해서 그러하니라.",
       "UnitTalk_ENG": "I couldn't sleep at all last night.",
       "UnitTalk_JPN": "ろくに眠れなかったのじゃ。",
@@ -75,7 +73,6 @@
       "UnitTalk_THA": "เพราะนอนไม่พอเองล่ะ",
       "UnitTalk_IND": "Aku tidak dapat tidur dengan nyenyak semalam, maka demikianlah.",
       "UnitTalk_VIE": "Vì ta đã không ngủ được chút nào cả đêm qua.",
-      "UnitTalk_HIN": "मैं उचित निद्रा न ले सकी, इसी कारण यह दशा है।",
       "TalkTime": 0.03
     },
     {
@@ -96,8 +93,7 @@
           "JumpAnchorStringId_PRT": "Você está se sentindo mal?",
           "JumpAnchorStringId_THA": "ไม่สบายหรือเปล่าครับ?",
           "JumpAnchorStringId_IND": "Apa kamu merasa tidak enak badan?",
-          "JumpAnchorStringId_VIE": "Ngươi cảm thấy không khỏe sao?",
-          "JumpAnchorStringId_HIN": "क्या आप अस्वस्थ हैं?"
+          "JumpAnchorStringId_VIE": "Ngươi cảm thấy không khỏe sao?"
         }
       ]
     },
@@ -105,7 +101,7 @@
       "Uid": 8,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "그런 게 아니니라.",
       "UnitTalk_ENG": "Nothing of the sort.",
@@ -119,14 +115,13 @@
       "UnitTalk_THA": "ไม่ใช่เช่นนั้นดอก",
       "UnitTalk_IND": "Bukanlah begitu.",
       "UnitTalk_VIE": "Không phải vậy đâu.",
-      "UnitTalk_HIN": "वैसा कुछ नहीं है।",
       "TalkTime": 0.03
     },
     {
       "Uid": 9,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "USN_UI_REST_START",
       "UnitTalk_KOR": "자려고 누웠는데 돌연 괜찮은 소재거리가 떠오르는 게 아니겠느냐?",
       "UnitTalk_ENG": "I lay down to sleep, but then a wonderful idea suddenly came to me.",
@@ -140,14 +135,13 @@
       "UnitTalk_THA": "ยอนอนลงไปแล้ว แต่จู่ ๆ ก็มีเรื่องราวดี ๆ ผุดขึ้นมาดอก",
       "UnitTalk_IND": "Hamba berbaring hendak tidur, tetapi tiba-tiba sebuah ide bagus muncul, bukankah begitu?",
       "UnitTalk_VIE": "Ta nằm xuống để ngủ, nhưng rồi đột nhiên một ý tưởng tuyệt vời hiện ra trong đầu ta, há chẳng phải vậy sao?",
-      "UnitTalk_HIN": "मैं सोने के लिए लेटी थी, लेकिन अचानक एक अद्भुत विचार मेरे मन में आया।",
       "TalkTime": 0.03
     },
     {
       "Uid": 10,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "그래서 간단하게 기록만 해둘 요령으로 글을 쓰기 시작했는데…",
       "UnitTalk_ENG": "So I thought I'd just jot it down quickly... and began writing.",
       "UnitTalk_JPN": "故に、軽くメモしておこうと思ったのじゃ…",
@@ -160,14 +154,13 @@
       "UnitTalk_THA": "ยอก็เลยคิดว่าจะจดบันทึกไว้คร่าว ๆ แล้วก็เริ่มเขียน…",
       "UnitTalk_IND": "Maka dari itu, hamba berniat mencatatnya sebentar saja... dan mulailah hamba menulis.",
       "UnitTalk_VIE": "Thế nên ta nghĩ chỉ cần ghi lại nhanh thôi… rồi bắt đầu viết.",
-      "UnitTalk_HIN": "तो मैंने सोचा कि बस इसे जल्दी से लिख लूँ… और लिखना शुरू कर दिया।",
       "TalkTime": 0.03
     },
     {
       "Uid": 11,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "정신을 차려보니 해가 뜨고 있었느니라.",
       "UnitTalk_ENG": "Before I knew it, the sun had risen.",
@@ -181,7 +174,6 @@
       "UnitTalk_THA": "พอยอได้สติขึ้นมา พระอาทิตย์ก็ขึ้นเสียแล้วหนา",
       "UnitTalk_IND": "Sebelum hamba menyadarinya, matahari sudah terbit.",
       "UnitTalk_VIE": "Chưa kịp nhận ra thì mặt trời đã mọc rồi.",
-      "UnitTalk_HIN": "इससे पहले कि मुझे पता चलता, सूरज उग चुका था।",
       "TalkTime": 0.03
     },
     {
@@ -202,8 +194,7 @@
           "JumpAnchorStringId_PRT": "Você passou a noite em claro…?",
           "JumpAnchorStringId_THA": "คุณเลซี่อดนอนมาเหรอครับ?",
           "JumpAnchorStringId_IND": "Kamu begadang semalaman?",
-          "JumpAnchorStringId_VIE": "Cô thức trắng đêm sao…?",
-          "JumpAnchorStringId_HIN": "क्या तुम पूरी रात जागते रहे?"
+          "JumpAnchorStringId_VIE": "Cô thức trắng đêm sao…?"
         }
       ]
     },
@@ -211,7 +202,7 @@
       "Uid": 13,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "영감이 떠올랐기 때문에 어쩔 수 없었다.",
       "UnitTalk_ENG": "Inspiration struck. There was simply no helping it.",
@@ -225,7 +216,6 @@
       "UnitTalk_THA": "แรงบันดาลใจมันพุ่งพล่าน ยอก็เลยช่วยไม่ได้",
       "UnitTalk_IND": "Inspirasi telah datang. Tiada daya upaya lain.",
       "UnitTalk_VIE": "Cảm hứng ập đến. Đơn giản là không thể cưỡng lại được.",
-      "UnitTalk_HIN": "प्रेरणा मिली। इसमें कुछ नहीं किया जा सकता था।",
       "TalkTime": 0.03
     },
     {
@@ -244,7 +234,6 @@
       "UnitTalk_THA": "ถ้าเป็นแบบนี้ การฝึกคงได้รับผลกระทบแน่…",
       "UnitTalk_IND": "Ini mungkin akan memengaruhi pelatihan kelak...",
       "UnitTalk_VIE": "Thế này có lẽ sẽ ảnh hưởng đến buổi huấn luyện…",
-      "UnitTalk_HIN": "इससे प्रशिक्षण पर असर पड़ सकता है…",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -252,7 +241,7 @@
       "Uid": 15,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "흐암~, 피곤한데… 오늘 훈련은 넘기는 게 어떻겠느냐.",
       "UnitTalk_ENG": "*Yawn* I'm exhausted. How about we skip training today?",
@@ -266,7 +255,6 @@
       "UnitTalk_THA": "หาว~ ยอเหนื่อยจัง… วันนี้จะข้ามการฝึกไปก่อนดีหรือไม่เล่า",
       "UnitTalk_IND": "*Menguap* Hamba lelah sekali. Bagaimana jika kita melewatkan pelatihan hari ini?",
       "UnitTalk_VIE": "Ngáp~, mệt quá… Hay là hôm nay chúng ta bỏ qua buổi huấn luyện nhé?",
-      "UnitTalk_HIN": "उफ़्फ़~, मैं थक गई हूँ… आज प्रशिक्षण छोड़ दें तो कैसा रहेगा?",
       "TalkTime": 0.03
     },
     {
@@ -285,7 +273,6 @@
       "UnitTalk_THA": "พอได้ยินเลซี่พูดแบบนั้น ผมก็รู้สึกปวดหัวขึ้นมาทันที",
       "UnitTalk_IND": "Mendengar Lacy mengatakan itu membuat kepalaku sendiri mulai sakit.",
       "UnitTalk_VIE": "Nghe Lacy nói vậy, đầu ta cũng bắt đầu nhức nhối.",
-      "UnitTalk_HIN": "लेसी की बात सुनकर मेरा भी सिर दर्द करने लगा।",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
     },
@@ -294,7 +281,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "CutsceneClear": "CLEARTEXT",
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "AutoHighlight": "LIGHT"
     }
   ]

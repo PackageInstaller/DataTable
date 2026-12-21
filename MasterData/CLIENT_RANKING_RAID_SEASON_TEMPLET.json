@@ -4,7 +4,6 @@
     "_Version": 0,
     "Data": [
         {
-          "ServiceRegion" : "Korea, Japan",
           "ContentsTag" : "MAIN_OPEN",
           "RankingRaidSeasonId" : 9998,
           "PlayableIntervalId" : "DATE_RANKING_RAID_PRESEASON",
@@ -23,7 +22,6 @@
           ]
         },
         {
-          "ServiceRegion" : "Korea, Japan",
           "ContentsTag" : "MAIN_OPEN",
           "RankingRaidSeasonId" : 9997,
           "PlayableIntervalId" : "DATE_RANKING_RAID_PRESEASON_02",
@@ -42,7 +40,6 @@
           ]
         },
         {
-          "ServiceRegion" : "Korea, Japan",
           "ContentsTag" : "MAIN_OPEN",
           "RankingRaidSeasonId" : 1001,
           "PlayableIntervalId" : "DATE_RANKING_RAID_SEASON_01",
@@ -61,7 +58,6 @@
           ]
         },
         {
-          "ServiceRegion" : "Korea, Japan",
           "ContentsTag" : "MAIN_OPEN",
           "RankingRaidSeasonId" : 1002,
           "PlayableIntervalId" : "DATE_RANKING_RAID_SEASON_02",
@@ -80,7 +76,6 @@
           ]
         },
         {
-          "ServiceRegion" : "Korea, Japan",
           "ContentsTag" : "MAIN_OPEN",
           "RankingRaidSeasonId" : 1003,
           "PlayableIntervalId" : "DATE_RANKING_RAID_SEASON_03",
@@ -99,7 +94,6 @@
           ]
         },
         {
-          "ServiceRegion" : "Korea, Japan",
           "ContentsTag" : "MAIN_OPEN",
           "RankingRaidSeasonId" : 1004,
           "PlayableIntervalId" : "DATE_RANKING_RAID_SEASON_04",
@@ -356,6 +350,182 @@
 
             {
               "RaidGroupId" : 10542
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRaidSeasonId" : 1018,
+          "PlayableIntervalId" : "DATE_RANKING_RAID_SEASON_18",
+          "IntervalId" : "DATE_RANKING_RAID_REWARD_SEASON_18",
+          "PointRewardGroupId" : 9998,
+          "RankingRewardGroupId" : 1018,
+          "RankingRaidGroup" : 
+          [
+            {
+              "RaidGroupId" : 10543
+            },
+
+            {
+              "RaidGroupId" : 10544
+            },
+
+            {
+              "RaidGroupId" : 10545
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRaidSeasonId" : 1019,
+          "PlayableIntervalId" : "DATE_RANKING_RAID_SEASON_19",
+          "IntervalId" : "DATE_RANKING_RAID_REWARD_SEASON_19",
+          "PointRewardGroupId" : 9998,
+          "RankingRewardGroupId" : 1019,
+          "RankingRaidGroup" : 
+          [
+            {
+              "RaidGroupId" : 10546
+            },
+
+            {
+              "RaidGroupId" : 10547
+            },
+
+            {
+              "RaidGroupId" : 10548
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRaidSeasonId" : 1020,
+          "PlayableIntervalId" : "DATE_RANKING_RAID_SEASON_20",
+          "IntervalId" : "DATE_RANKING_RAID_REWARD_SEASON_20",
+          "PointRewardGroupId" : 9998,
+          "RankingRewardGroupId" : 1020,
+          "RankingRaidGroup" : 
+          [
+            {
+              "RaidGroupId" : 10549
+            },
+
+            {
+              "RaidGroupId" : 10550
+            },
+
+            {
+              "RaidGroupId" : 10551
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRaidSeasonId" : 1021,
+          "PlayableIntervalId" : "DATE_RANKING_RAID_SEASON_21",
+          "IntervalId" : "DATE_RANKING_RAID_REWARD_SEASON_21",
+          "PointRewardGroupId" : 9998,
+          "RankingRewardGroupId" : 1021,
+          "RankingRaidGroup" : 
+          [
+            {
+              "RaidGroupId" : 10552
+            },
+
+            {
+              "RaidGroupId" : 10553
+            },
+
+            {
+              "RaidGroupId" : 10554
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRaidSeasonId" : 1022,
+          "PlayableIntervalId" : "DATE_RANKING_RAID_SEASON_22",
+          "IntervalId" : "DATE_RANKING_RAID_REWARD_SEASON_22",
+          "PointRewardGroupId" : 9998,
+          "RankingRewardGroupId" : 1022,
+          "RankingRaidGroup" : 
+          [
+            {
+              "RaidGroupId" : 10555
+            },
+
+            {
+              "RaidGroupId" : 10556
+            },
+
+            {
+              "RaidGroupId" : 10557
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRaidSeasonId" : 1023,
+          "PlayableIntervalId" : "DATE_RANKING_RAID_SEASON_23",
+          "IntervalId" : "DATE_RANKING_RAID_REWARD_SEASON_23",
+          "PointRewardGroupId" : 9998,
+          "RankingRewardGroupId" : 1023,
+          "RankingRaidGroup" : 
+          [
+            {
+              "RaidGroupId" : 10558
+            },
+
+            {
+              "RaidGroupId" : 10559
+            },
+
+            {
+              "RaidGroupId" : 10560
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRaidSeasonId" : 1024,
+          "PlayableIntervalId" : "DATE_RANKING_RAID_SEASON_24",
+          "IntervalId" : "DATE_RANKING_RAID_REWARD_SEASON_24",
+          "PointRewardGroupId" : 9998,
+          "RankingRewardGroupId" : 1024,
+          "RankingRaidGroup" : 
+          [
+            {
+              "RaidGroupId" : 10561
+            },
+
+            {
+              "RaidGroupId" : 10562
+            },
+
+            {
+              "RaidGroupId" : 10563
+            }
+          ]
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "RankingRaidSeasonId" : 1025,
+          "PlayableIntervalId" : "DATE_RANKING_RAID_SEASON_25",
+          "IntervalId" : "DATE_RANKING_RAID_REWARD_SEASON_25",
+          "PointRewardGroupId" : 9998,
+          "RankingRewardGroupId" : 1025,
+          "RankingRaidGroup" : 
+          [
+            {
+              "RaidGroupId" : 10564
+            },
+
+            {
+              "RaidGroupId" : 10565
+            },
+
+            {
+              "RaidGroupId" : 10566
             }
           ]
         }

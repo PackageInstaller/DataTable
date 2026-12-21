@@ -17,7 +17,7 @@
       "Uid": 4,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SPECIAL",
       "UnitTalk_KOR": "아해야, 참으로 좋은 날이로구나!",
       "UnitTalk_ENG": "My, what a wonderful day this is, child!",
@@ -27,11 +27,10 @@
       "UnitTalk_FRA": "Mon enfant, quelle journée merveilleuse !",
       "UnitTalk_DEU": "Mein Kind, welch ein wunderbarer Tag!",
       "UnitTalk_ESP": "¡Ay, qué día tan maravilloso, criatura!",
-      "UnitTalk_PRT": "Ah, criança, que dia maravilhoso!",
+      "UnitTalk_PRT": "Criança, que belo dia!",
       "UnitTalk_THA": "ลูกเอ๋ย วันนี้ช่างเป็นวันอันประเสริฐยิ่งนัก!",
       "UnitTalk_IND": "Anakku, alangkah indahnya hari ini!",
       "UnitTalk_VIE": "Này con, quả là một ngày tuyệt vời!",
-      "UnitTalk_HIN": "बच्चे, कितना अद्भुत दिन है यह!",
       "TalkTime": 0.03
     },
     {
@@ -52,8 +51,7 @@
           "JumpAnchorStringId_PRT": "Parece estar de bom humor.",
           "JumpAnchorStringId_THA": "ดูเหมือนท่านอารมณ์ดีนะ",
           "JumpAnchorStringId_IND": "Kau terlihat sedang dalam suasana hati yang baik.",
-          "JumpAnchorStringId_VIE": "Trông cô có vẻ đang vui.",
-          "JumpAnchorStringId_HIN": "आप अच्छे मूड में लग रही हैं।"
+          "JumpAnchorStringId_VIE": "Trông cô có vẻ đang vui."
         }
       ]
     },
@@ -61,7 +59,7 @@
       "Uid": 6,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "그래 보이느냐?",
       "UnitTalk_ENG": "Do I?",
       "UnitTalk_JPN": "そう見えるか？",
@@ -74,14 +72,13 @@
       "UnitTalk_THA": "ข้าดูเหมือนอย่างนั้นกระนั้นหรือ?",
       "UnitTalk_IND": "Apakah demikian aku terlihat?",
       "UnitTalk_VIE": "Ta trông vậy sao?",
-      "UnitTalk_HIN": "क्या मैं दिखती हूँ?",
       "TalkTime": 0.03
     },
     {
       "Uid": 7,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "여가 이번에 꿈을 하나 꾸었는데, 아마도 그 때문인 것 같구나.",
       "UnitTalk_ENG": "I had a dream last night. Mayhaps that's why I feel this way.",
@@ -90,12 +87,11 @@
       "UnitTalk_TWN": "吾這次做了一個夢，大概是因為那個夢的關係吧。",
       "UnitTalk_FRA": "Moi, j'ai fait un rêve cette nuit, et c'est sans doute pour cela.",
       "UnitTalk_DEU": "Ich hatte neulich einen Traum, und dies mag wohl der Grund dafür sein.",
-      "UnitTalk_ESP": "Tuve un sueño anoche. Quizás sea por ello que me siento de este modo.",
+      "UnitTalk_ESP": "Tuve un sueño esta vez, y me parece que es por eso.",
       "UnitTalk_PRT": "Tive um sonho desta vez, e creio que seja por isso.",
       "UnitTalk_THA": "เมื่อคืนข้าฝันไป อาจจะเป็นเพราะอย่างนั้นกระมัง",
-      "UnitTalk_IND": "Beta bermimpi satu mimpi, mungkin itu sebabnya.",
+      "UnitTalk_IND": "Aku bermimpi kali ini, sepertinya mungkin karena itu.",
       "UnitTalk_VIE": "Ta vừa có một giấc mơ, có lẽ là vì vậy.",
-      "UnitTalk_HIN": "मैंने कल रात एक सपना देखा था। शायद इसी वजह से मैं ऐसा महसूस कर रही हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -116,8 +112,7 @@
           "JumpAnchorStringId_PRT": "Que tipo de sonho?",
           "JumpAnchorStringId_THA": "ฝันแบบไหนหรือ?",
           "JumpAnchorStringId_IND": "Mimpi seperti apa?",
-          "JumpAnchorStringId_VIE": "Giấc mơ gì vậy ạ?",
-          "JumpAnchorStringId_HIN": "किस तरह का सपना?"
+          "JumpAnchorStringId_VIE": "Giấc mơ gì vậy ạ?"
         }
       ]
     },
@@ -125,7 +120,7 @@
       "Uid": 9,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "USN_UI_REST_START",
       "UnitTalk_KOR": "정확하게는 기억나지 않느니라.",
       "UnitTalk_ENG": "I don't quite remember the details.",
@@ -139,14 +134,13 @@
       "UnitTalk_THA": "ข้าจำรายละเอียดไม่ได้ดอก",
       "UnitTalk_IND": "Beta tidak ingat persis detailnya.",
       "UnitTalk_VIE": "Ta không nhớ rõ lắm.",
-      "UnitTalk_HIN": "मुझे ठीक से स्मरण नहीं है।",
       "TalkTime": 0.03
     },
     {
       "Uid": 10,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "오래전 잊고 지내던 친구를 만난 것 같은…",
       "UnitTalk_ENG": "But it felt as though I met an old friend I'd long forgotten.",
       "UnitTalk_JPN": "ずっと忘れていた友に再会したような…",
@@ -159,14 +153,13 @@
       "UnitTalk_THA": "เหมือนได้เจอเพื่อนเก่าที่ลืมไปนานแล้ว…",
       "UnitTalk_IND": "Rasanya seperti bertemu teman lama yang sudah lama kulupakan…",
       "UnitTalk_VIE": "Cứ như là ta đã gặp lại một người bạn cũ đã quên từ lâu…",
-      "UnitTalk_HIN": "पर ऐसा लगा जैसे मैं एक पुराने दोस्त से मिली जिसे मैं बहुत पहले भूल चुकी थी।",
       "TalkTime": 0.03
     },
     {
       "Uid": 11,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "무슨 이야기를 나눴는지까지는 기억이 나지 않지만, 꽤 좋은 꿈이었다.",
       "UnitTalk_ENG": "I can't recall what we talked about, but it was a pleasant dream.",
@@ -180,7 +173,6 @@
       "UnitTalk_THA": "ข้าจำไม่ได้ว่าคุยอะไรกัน แต่ก็เป็นฝันที่ดีทีเดียว",
       "UnitTalk_IND": "Beta tidak ingat apa yang kami bicarakan, tetapi itu mimpi yang cukup indah adanya.",
       "UnitTalk_VIE": "Ta không nhớ chúng ta đã nói chuyện gì, nhưng đó là một giấc mơ khá đẹp.",
-      "UnitTalk_HIN": "मुझे याद नहीं कि हमने क्या बात की, पर यह एक सुखद सपना था।",
       "TalkTime": 0.03
     },
     {
@@ -201,8 +193,7 @@
           "JumpAnchorStringId_PRT": "Um amigo…?",
           "JumpAnchorStringId_THA": "เพื่อน…?",
           "JumpAnchorStringId_IND": "Teman…?",
-          "JumpAnchorStringId_VIE": "Bạn…?",
-          "JumpAnchorStringId_HIN": "एक दोस्त…?"
+          "JumpAnchorStringId_VIE": "Bạn…?"
         }
       ]
     },
@@ -210,7 +201,7 @@
       "Uid": 13,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SURPRISE",
       "EmotionEffect": "EMARK",
       "UnitTalk_KOR": "여에게 친구가 있었다는 게 그렇게 의외인 것이냐?",
@@ -218,41 +209,39 @@
       "UnitTalk_JPN": "余に友がいたことが、そんなに意外なのか？",
       "UnitTalk_CHN": "吾有朋友这事就如此令你感到意外吗？",
       "UnitTalk_TWN": "吾有朋友這事就如此令你感到意外嗎？",
-      "UnitTalk_FRA": "Est-ce si surprenant que moi, j'aie des amis ?",
+      "UnitTalk_FRA": "Est-ce si étonnant que j'aie eu un ami ?",
       "UnitTalk_DEU": "Ist es denn derart verwunderlich, dass ich Freunde hatte?",
       "UnitTalk_ESP": "¿Acaso te es tan sorprendente que tenga amigos?",
       "UnitTalk_PRT": "É tão surpreendente que eu possuísse amigos?",
       "UnitTalk_THA": "การที่ข้ามีเพื่อน มันน่าประหลาดใจขนาดนั้นเลยหรือ?",
       "UnitTalk_IND": "Apakah demikian mengejutkan bahwa Beta punya teman?",
       "UnitTalk_VIE": "Việc ta có bạn lại đáng ngạc nhiên đến vậy sao?",
-      "UnitTalk_HIN": "क्या यह इतना आश्चर्यजनक है कि मेरे मित्र हैं?",
       "TalkTime": 0.03
     },
     {
       "Uid": 14,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "아무리 여라고 해도 친구 정도는 있느니라!",
       "UnitTalk_ENG": "I'll have thee know that even someone like me has a few!",
       "UnitTalk_JPN": "いくら余でも、友くらいおるものよ！",
       "UnitTalk_CHN": "朋友这等事，吾自然也有！",
       "UnitTalk_TWN": "朋友這等事，吾自然也有！",
-      "UnitTalk_FRA": "Sache que même moi, j'en ai quelques-uns !",
+      "UnitTalk_FRA": "Même en tant que femme, j'ai des amis !",
       "UnitTalk_DEU": "Auch ich, die ich bin, habe Freunde, das sei dir gesagt!",
       "UnitTalk_ESP": "¡Te haré saber que incluso alguien como yo tiene algunos!",
-      "UnitTalk_PRT": "Mesmo que eu seja o que for, pelo menos tenho amigos!",
+      "UnitTalk_PRT": "Até mulher tem amigos!",
       "UnitTalk_THA": "ถึงจะเป็นข้า ก็มีเพื่อนบ้างเหมือนกันดอก!",
       "UnitTalk_IND": "Meskipun aku sendirian, aku punya teman!",
-      "UnitTalk_VIE": "Dù là ta, cũng có vài người bạn chứ!",
-      "UnitTalk_HIN": "मैं तुम्हें बता दूँ कि मेरे जैसे के भी कुछ मित्र होते हैं!",
+      "UnitTalk_VIE": "Dù ta là phụ nữ cũng có bạn bè!",
       "TalkTime": 0.03
     },
     {
       "Uid": 15,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD",
       "EmotionEffect": "STRESS",
       "UnitTalk_KOR": "정말이지 무례한 소리를 하기는…",
@@ -267,14 +256,13 @@
       "UnitTalk_THA": "ช่างพูดจาหยาบคายยิ่งนัก...",
       "UnitTalk_IND": "Sungguh, betapa kasarnya dirimu berkata demikian…",
       "UnitTalk_VIE": "Thật là vô lễ mà…",
-      "UnitTalk_HIN": "सच में, तुम कितनी असभ्य हो…",
       "TalkTime": 0.03
     },
     {
       "Uid": 16,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "오늘은 기분이 좋으니 그냥 넘어가 주도록 하마.",
       "UnitTalk_ENG": "Still, I am in a good mood today, so I shall let it slide.",
@@ -288,14 +276,13 @@
       "UnitTalk_THA": "วันนี้ข้าอารมณ์ดี จึงจะปล่อยผ่านไปก่อน",
       "UnitTalk_IND": "Namun, Beta sedang dalam suasana hati yang baik hari ini, jadi Beta akan membiarkannya berlalu.",
       "UnitTalk_VIE": "Hôm nay ta đang vui nên sẽ bỏ qua cho ngươi.",
-      "UnitTalk_HIN": "फिर भी, आज मेरा मन प्रसन्न है, तो मैं इसे जाने दूँगी।",
       "TalkTime": 0.03
     },
     {
       "Uid": 17,
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_INDEPENDENT_DRAGON",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "대신, 훈련은 강도를 조금 올릴 터이니 각오를 다지도록 하거라.",
       "UnitTalk_ENG": "In return, I'll be raising the intensity of today's training, so prepare thyself.",
@@ -309,7 +296,6 @@
       "UnitTalk_THA": "ทว่า การฝึกจะเพิ่มความเข้มข้นขึ้นเล็กน้อย จงเตรียมตัวเตรียมใจให้พร้อมเถิด",
       "UnitTalk_IND": "Sebagai gantinya, Beta akan sedikit meningkatkan intensitas latihan, jadi persiapkan dirimu.",
       "UnitTalk_VIE": "Thay vào đó, ta sẽ tăng cường độ luyện tập lên một chút, nên hãy chuẩn bị tinh thần đi.",
-      "UnitTalk_HIN": "बदले में, मैं आज के प्रशिक्षण की तीव्रता बढ़ा रही हूँ, तो तैयार रहना।",
       "TalkTime": 0.03
     },
     {

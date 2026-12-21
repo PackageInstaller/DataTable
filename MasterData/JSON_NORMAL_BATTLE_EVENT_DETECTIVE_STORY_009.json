@@ -1,0 +1,78 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_3_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_DOLL_KNIFE_BLACK_EVENT_STORY_00",  //니들 헤드
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            // "AddStatData": {
+            //   "NST_NV_RATE_ATK": -3000,
+            //   "NST_NV_RATE_HP": 6000
+            // }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_DOLL_MAGE_BLACK_EVENT_STORY_00",  //녹트라
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            // "AddStatData": {
+            //   "NST_NV_RATE_ATK": -3000,
+            //   "NST_NV_RATE_HP": 6000
+            // }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_DOLL_KNIFE_BLACK_EVENT_STORY_00",  //니들 헤드
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            // "AddStatData": {
+            //   "NST_NV_RATE_ATK": -3000,
+            //   "NST_NV_RATE_HP": 6000
+            // }
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_3_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_DOLL_BOMBER_BLACK_EVENT_STORY_00",  //크로넷
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            // "AddStatData": {
+            //   "NST_NV_RATE_ATK": -3000,
+            //   "NST_NV_RATE_HP": 6000
+            // }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_DOLL_KNIFE_BLACK_EVENT_STORY_00",  //니들 헤드
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            // "AddStatData": {
+            //   "NST_NV_RATE_ATK": -3000,
+            //   "NST_NV_RATE_HP": 6000
+            // }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_DOLL_BOMBER_BLACK_EVENT_STORY_00",  //크로넷
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            // "AddStatData": {
+            //   "NST_NV_RATE_ATK": -3000,
+            //   "NST_NV_RATE_HP": 6000
+            // }
+          }
+        ]
+      }
+    ]
+  }
+}

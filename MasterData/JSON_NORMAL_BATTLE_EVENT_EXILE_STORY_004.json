@@ -1,0 +1,43 @@
+﻿{
+    "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+    "_Version": 6,
+    "Data": {
+        "Waves": [
+            {
+                "MapPosType": "NMPT_BATTLE_SLOT_1_BOSS_A",
+                "TeamBSpawnList": [
+                    {
+                        "SpawnPosIndex": 0,
+                        "UnitStrId": "NKM_UNIT_MON_WATCHER_SHARP_BLACK_EVENT_STORY_00",                        
+                        "AllSkillAvailable": true,
+                        "AddStatData": {
+                           "NST_NV_RATE_ATK": -7500,
+                           "NST_TURN_SPEED": -20
+                        }
+                    },
+                    {
+                        "SpawnPosIndex": 2,
+                        "UnitStrId": "NKM_UNIT_MON_WATCHER_SPLINTER_BLACK_ELITE_EVENT_STORY_00",
+                        "IsBoss": true,
+                        "SpecialSkillAvailable": true,
+                        "HyperSkillAvailable": false,
+                        "AddStatData": {
+                           "NST_NV_RATE_ATK": -7500,
+                           "NST_TURN_SPEED": -20
+                           
+                        }
+                    },
+                    {
+                        "SpawnPosIndex": 4,
+                        "UnitStrId": "NKM_UNIT_MON_WATCHER_SHARP_BLACK_EVENT_STORY_00",                      
+                        "AllSkillAvailable": true,
+                        "AddStatData": {
+                           "NST_NV_RATE_ATK": -7500,
+                           "NST_TURN_SPEED": -20
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}

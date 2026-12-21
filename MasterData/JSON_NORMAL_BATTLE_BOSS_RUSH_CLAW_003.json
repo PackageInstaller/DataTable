@@ -1,0 +1,46 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_SPOTTER_RING_BLACK_BOSS_RUSH_03",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              // "NST_NV_RATE_ATK": -500,
+              "NST_NV_RATE_HP": 1200,
+              "NST_NV_RATE_DEF": 1200,
+            },
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_CLOAKING_CLAW_RED_BOSS_RUSH_03",
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 500,
+              "NST_NV_RATE_HP": 2250,
+              "NST_NV_RATE_DEF": 2250,
+              "NST_TURN_SPEED": 5,
+            },
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_SPOTTER_RING_BLACK_BOSS_RUSH_03",
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              // "NST_NV_RATE_ATK": -500,
+              "NST_NV_RATE_HP": 1200,
+              "NST_NV_RATE_DEF": 1200,
+            },
+          },
+        ],
+      },
+    ],
+  },
+}

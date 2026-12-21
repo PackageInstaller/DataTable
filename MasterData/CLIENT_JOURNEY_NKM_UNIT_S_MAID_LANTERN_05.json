@@ -159,7 +159,7 @@
           "JumpAnchorStringId_PRT": "O que desejas…",
           "JumpAnchorStringId_THA": "ลมพัดมา…",
           "JumpAnchorStringId_IND": "Angin bertiup…",
-          "JumpAnchorStringId_VIE": "Gìó thổi…"
+          "JumpAnchorStringId_VIE": "Có lẽ là…"
         },
         {
           "Uid": 2,
@@ -168,12 +168,12 @@
           "JumpAnchorStringId_JPN": "…ないのだろうか。",
           "JumpAnchorStringId_CHN": "期望的事吗…",
           "JumpAnchorStringId_TWN": "期望的事嗎…",
-          "JumpAnchorStringId_FRA": "...Rien n'existe.",
+          "JumpAnchorStringId_FRA": "...pas là ?",
           "JumpAnchorStringId_DEU": "...nicht da?",
-          "JumpAnchorStringId_ESP": "...Lo que no existe.",
-          "JumpAnchorStringId_PRT": "...será que não tem?",
-          "JumpAnchorStringId_THA": "...ไม่มีอยู่จริงหรือ",
-          "JumpAnchorStringId_IND": "...Tidak ada.",
+          "JumpAnchorStringId_ESP": "...no existe?",
+          "JumpAnchorStringId_PRT": "...não há?",
+          "JumpAnchorStringId_THA": "...ไม่มีอยู่จริง",
+          "JumpAnchorStringId_IND": "...tidak ada.",
           "JumpAnchorStringId_VIE": "...không nhỉ."
         }
       ]
@@ -500,9 +500,9 @@
       "UnitTalk_FRA": "Je ne peux pas avoir mal dormi après avoir ruminé les paroles de Casnelea… c'est impossible.",
       "UnitTalk_DEU": "Ich kann nicht sagen, dass ich Kasnelias Worte immer wieder durchdacht habe und die ganze Nacht wach geblieben bin…",
       "UnitTalk_ESP": "No puedo evitar pensar en las palabras de Canelia… y no pude dormir.",
-      "UnitTalk_PRT": "Não posso simplesmente ignorar as palavras de Casneliá e fingir que dormi bem…",
-      "UnitTalk_THA": "เรื่องที่คาเนลเรียพูดแล้วหลับไปนั้น… บอกไม่ได้",
-      "UnitTalk_IND": "Aku tidak bisa mengatakan bahwa aku memikirkan kembali kata-kata Kanaleria dan tertidur begitu saja…",
+      "UnitTalk_PRT": "Não posso dizer que perdi o sono a remoer as palavras da Canelia…",
+      "UnitTalk_THA": "จะบอกว่านอนไม่หลับเพราะคำพูดของคาเนเลีย… ก็คงไม่ได้",
+      "UnitTalk_IND": "Tak bisa kukatakan aku tak bisa tidur memikirkan kata-kata Carnelia…",
       "UnitTalk_VIE": "Nghe lời Canellia rồi mất ngủ… không thể nói vậy được.",
       "TalkTime": 0.03,
       "AutoHighlight": "DARK"
@@ -618,13 +618,13 @@
       "UnitTalk_JPN": "ですから…いつか団長にもお茶をお勧めしたいと、ずっと思っていました。",
       "UnitTalk_CHN": "所以…我一直想着，总有一天也要请团长喝茶。",
       "UnitTalk_TWN": "所以…我一直想著，總有一天也要請團長喝茶。",
-      "UnitTalk_FRA": "Alors... J'ai toujours pensé que je devrais un jour vous proposer du thé, Commandant.",
+      "UnitTalk_FRA": "Alors... J'ai toujours pensé que je devrais un jour vous proposer un thé, monsieur.",
       "UnitTalk_DEU": "Deshalb... habe ich immer gedacht, dass ich Ihnen auch mal Tee anbieten sollte.",
       "UnitTalk_ESP": "Así que... siempre pensé que debería recomendarle té al Comandante algún día.",
       "UnitTalk_PRT": "Por isso... sempre pensei que deveria oferecer chá ao Comandante em algum momento.",
       "UnitTalk_THA": "ดังนั้น... ฉันเคยคิดว่าควรแนะนำให้ท่านผู้บัญชาการดื่มชาบ้าง",
       "UnitTalk_IND": "Jadi... saya selalu berpikir bahwa saya juga harus menawarkan teh kepada Komandan suatu hari nanti.",
-      "UnitTalk_VIE": "Vì vậy… Tôi luôn nghĩ rằng nên gợi ý cho Đại đội trưởng uống trà.",
+      "UnitTalk_VIE": "Vì vậy… Tôi luôn nghĩ rằng nên mời Đại đội trưởng uống trà.",
       "TalkTime": 0.03
     },
     {
@@ -812,7 +812,7 @@
       "UnitTalk_FRA": "Contredisant sa modestie affichée sur son manque de connaissances en voitures, Camélia en est descendue avec aisance.",
       "UnitTalk_DEU": "Entgegen ihrer bescheidenen Aussage, sich mit Tee nicht sonderlich gut auszukennen, bereitete Kanellia den Tee mit geübter Hand zu.",
       "UnitTalk_ESP": "A pesar de su modesta afirmación de no tener profundos conocimientos sobre coches, Casneuria bajó del vehículo con destreza.",
-      "UnitTalk_PRT": "Apesar de sua modéstia sobre não ter profundo conhecimento de carros, Casmeria desceu do veículo com destreza.",
+      "UnitTalk_PRT": "Apesar da falsa modéstia, Canelia serviu o chá com habilidade.",
       "UnitTalk_THA": "แม้จะพูดว่าตัวเองไม่มีความรู้เรื่องรถมากนัก แต่คาเนเลีย่าก็ขับรถลงมาอย่างชำนาญ",
       "UnitTalk_IND": "Bertentangan dengan kerendahan hatinya yang mengaku tidak terlalu memahami teh, Carnelia menyeduh teh dengan sangat terampil.",
       "UnitTalk_VIE": "Mặc dù tỏ ra khiêm tốn rằng mình không am hiểu về xe cộ, nhưng Canelia đã xuống xe một cách khéo léo.",
@@ -1225,7 +1225,7 @@
       "UnitTalk_JPN": "…キャンドル・スクエアにいた頃は、なおさら。",
       "UnitTalk_CHN": "…尤其是在烛光广场的时候。",
       "UnitTalk_TWN": "…尤其是在燭光廣場的時候。",
-      "UnitTalk_FRA": "...À l'époque où tu étais à Candle Square, c'était encore plus difficile.",
+      "UnitTalk_FRA": "...À l'époque où j'étais à Candle Square, plus encore.",
       "UnitTalk_DEU": "...Damals, als ich in Candle Square war, war es noch viel schlimmer.",
       "UnitTalk_ESP": "...Y más aún en los días cuando estaba en Candle Square.",
       "UnitTalk_PRT": "...Naquela época em Candle Square, era ainda mais assim.",
@@ -1284,13 +1284,13 @@
           "JumpAnchorStringId_JPN": "昔からそうだったんだね。",
           "JumpAnchorStringId_CHN": "原来你以前就是这样啊。",
           "JumpAnchorStringId_TWN": "原來你以前就是這樣啊。",
-          "JumpAnchorStringId_FRA": "C'était comme ça depuis le début.",
-          "JumpAnchorStringId_DEU": "Das war schon immer so.",
-          "JumpAnchorStringId_ESP": "Desde el principio, así era.",
-          "JumpAnchorStringId_PRT": "Era assim antes.",
-          "JumpAnchorStringId_THA": "จากที่เคยเป็นมาแล้ว",
-          "JumpAnchorStringId_IND": "Sejak awal, begitu.",
-          "JumpAnchorStringId_VIE": "Từ giờ trở đi là đồ cũ rồi."
+          "JumpAnchorStringId_FRA": "C'était déjà le cas.",
+          "JumpAnchorStringId_DEU": "Schon immer so.",
+          "JumpAnchorStringId_ESP": "Siempre fue así.",
+          "JumpAnchorStringId_PRT": "Já era assim.",
+          "JumpAnchorStringId_THA": "เป็นมานานแล้วสินะ",
+          "JumpAnchorStringId_IND": "Ternyata dari dulu begitu.",
+          "JumpAnchorStringId_VIE": "Thì ra từ trước đã vậy."
         },
         {
           "Uid": 2,
@@ -1302,10 +1302,10 @@
           "JumpAnchorStringId_FRA": "Depuis l'époque où j'étais gouvernante à Candle Square...",
           "JumpAnchorStringId_DEU": "Von Candle Square... seit meiner Zeit als Obermaid.",
           "JumpAnchorStringId_ESP": "Desde que era la jefa de doncellas de Candle Square...",
-          "JumpAnchorStringId_PRT": "Do Candle Square... desde que era a Mestra das Criadas.",
-          "JumpAnchorStringId_THA": "ของแคนเดิลสแควร์... ตั้งแต่สมัยที่เป็นหัวหน้าเมด",
+          "JumpAnchorStringId_PRT": "Do Candle Square... desde que era a governanta.",
+          "JumpAnchorStringId_THA": "ตั้งแต่เป็น...เมดมาสเตอร์แห่งแคนเดิลสแควร์",
           "JumpAnchorStringId_IND": "Dari Candle Square... sejak menjadi kepala pelayan.",
-          "JumpAnchorStringId_VIE": "Từ thời... khi cô ấy là quản gia của Candle Square."
+          "JumpAnchorStringId_VIE": "Từ khi là hầu gái trưởng... của Candle Square."
         }
       ]
     },
@@ -1554,7 +1554,7 @@
       "UnitTalk_FRA": "Si vous étiez le chef...",
       "UnitTalk_DEU": "Wenn Sie der Meister sind…",
       "UnitTalk_ESP": "Si es el líder…",
-      "UnitTalk_PRT": "Se for o líder…",
+      "UnitTalk_PRT": "Se for o líder?",
       "UnitTalk_THA": "ถ้าคุณเป็นท่านผู้บัญชาการ...",
       "UnitTalk_IND": "Jika Anda adalah Komandan…",
       "UnitTalk_VIE": "Nếu là đơn trưởng…",
@@ -1575,9 +1575,9 @@
       "UnitTalk_DEU": "Wenn Sie der Meister sind, denke ich, dass Sie mich so sehen könnten, wie ich wirklich bin... Das ist ein seltsamer Gedanke.",
       "UnitTalk_ESP": "Si fuera el Director, creo que podría verme tal como soy… Es lo que siento.",
       "UnitTalk_PRT": "Se for o Mestre, acho que poderia me aceitar como sou… Que pensamento interessante.",
-      "UnitTalk_THA": "ถ้าคุณเป็นหัวหน้า ฉันคิดว่าคุณอาจจะสามารถมองเห็นฉันตามที่ฉันเป็นจริง... ฉันรู้สึกเช่นนั้น",
+      "UnitTalk_THA": "ท่านผู้บังคับบัญชาคะ... ฉันรู้สึกเหมือนว่าท่านจะมองฉันทะลุได้เลยค่ะ",
       "UnitTalk_IND": "Jika Anda adalah Tuan, saya pikir Anda bisa melihat saya apa adanya… itulah yang saya pikirkan.",
-      "UnitTalk_VIE": "Nếu là trưởng đoàn, tôi nghĩ trưởng đoàn có thể nhìn tôi như tôi thực sự là… cảm giác đó xuất hiện trong lòng tôi.",
+      "UnitTalk_VIE": "Nếu là Trưởng đoàn, tôi nghĩ người sẽ nhìn tôi như chính bản thân tôi vậy...",
       "TalkTime": 0.03
     },
     {
@@ -1648,7 +1648,7 @@
       "UnitTalk_FRA": "Des traces… de nombreuses <color=#F7BE45>marques</color> sur sa peau pâle.",
       "UnitTalk_DEU": "Auf der blassen Haut schimmern… viele <color=#F7BE45>Narben</color>.",
       "UnitTalk_ESP": "En la piel pálida se reflejan... muchas <color=#F7BE45>cicatrices</color>.",
-      "UnitTalk_PRT": "…restos <color=#F7BE45>de traços</color>.",
+      "UnitTalk_PRT": "…inúmeras <color=#F7BE45>marcas</color> em sua pele pálida.",
       "UnitTalk_THA": "บนผิวซีดจาง มี<color=#F7BE45>ร่องรอย</color>มากมายปรากฏอยู่",
       "UnitTalk_IND": "Terlihat pada kulit pucat… banyak <color=#F7BE45>jejak</color>.",
       "UnitTalk_VIE": "Những dấu vết phản chiếu trên làn da nhợt nhạt… nhiều <color=#F7BE45>dấu vết</color> lâu đời.",
@@ -1926,13 +1926,13 @@
           "JumpAnchorStringId_JPN": "でも、それでもカネリアは…",
           "JumpAnchorStringId_CHN": "可是，即使如此，卡奈莉亚还是…",
           "JumpAnchorStringId_TWN": "可是，即使如此，卡奈莉亞還是…",
-          "JumpAnchorStringId_FRA": "Cependant, malgré cela, Canelia...",
-          "JumpAnchorStringId_DEU": "Aber trotzdem...",
-          "JumpAnchorStringId_ESP": "Sin embargo, incluso Canelia...",
-          "JumpAnchorStringId_PRT": "Mas mesmo assim, Canélia...",
-          "JumpAnchorStringId_THA": "แต่ถึงแม้จะเป็นเช่นนั้น คาสเนเลีย...",
-          "JumpAnchorStringId_IND": "Namun, bahkan Kashnelia...",
-          "JumpAnchorStringId_VIE": "Nhưng dù vậy, Canelia vẫn..."
+          "JumpAnchorStringId_FRA": "Mais, même ainsi, Kaelen...",
+          "JumpAnchorStringId_DEU": "Aber Kaelen ist...",
+          "JumpAnchorStringId_ESP": "Pero, aun así, Canelia...",
+          "JumpAnchorStringId_PRT": "Mas, mesmo assim, a Kaelen...",
+          "JumpAnchorStringId_THA": "แต่ถึงกระนั้น คาเนเลียก็...",
+          "JumpAnchorStringId_IND": "Namun, Kaelen pun...",
+          "JumpAnchorStringId_VIE": "Nhưng, dù sao thì Kaelen cũng..."
         },
         {
           "Uid": 2,
@@ -1941,13 +1941,13 @@
           "JumpAnchorStringId_JPN": "メイド長にまで上り詰めたじゃないか。",
           "JumpAnchorStringId_CHN": "成为女仆长了啊。",
           "JumpAnchorStringId_TWN": "成為女僕長了啊。",
-          "JumpAnchorStringId_FRA": "Tu es devenue chef des femmes de chambre, non?",
-          "JumpAnchorStringId_DEU": "Du bist ja bis zur Obermägd aufgestiegen.",
-          "JumpAnchorStringId_ESP": "Has llegado hasta el puesto de jefa de doncellas.",
-          "JumpAnchorStringId_PRT": "Você subiu até a posição de chefe de criadas.",
-          "JumpAnchorStringId_THA": "เธอขึ้นมาถึงตำแหน่งหัวหน้าแม่บ้านแล้วนี่",
-          "JumpAnchorStringId_IND": "Kamu sudah sampai ke posisi Master Maid.",
-          "JumpAnchorStringId_VIE": "Bạn đã lên đến vị trí Master Maid rồi mà."
+          "JumpAnchorStringId_FRA": "Tu es montée jusqu'à la Maîtresse des Servantes.",
+          "JumpAnchorStringId_DEU": "Du hast es bis zur Master Maid geschafft.",
+          "JumpAnchorStringId_ESP": "Llegaste a ser jefa de sirvientas.",
+          "JumpAnchorStringId_PRT": "Chegou a Master Maid.",
+          "JumpAnchorStringId_THA": "ถึงขั้นหัวหน้าเมดเลยนะ",
+          "JumpAnchorStringId_IND": "Sampai kepala pelayan, kan.",
+          "JumpAnchorStringId_VIE": "Đã lên đến quản gia rồi còn gì."
         }
       ]
     },
@@ -2134,7 +2134,7 @@
       "UnitTalk_DEU": "Mein Gott, Sie haben bereits alle Grundlagen der niederen Künste gemeistert...",
       "UnitTalk_ESP": "¡Vaya! Ya ha dominado completamente todos los libros de magia maldita...",
       "UnitTalk_PRT": "Meu Deus, você já dominou completamente todos os ensinamentos da magia amaldiçoada...",
-      "UnitTalk_THA": "โลกนี้... ทุกสิ่งล้วนถูกลิขิตไว้แล้ว...",
+      "UnitTalk_THA": "โลกนี้... คุณได้ศึกษาตำราคาถาทั้งหมดแล้ว...",
       "UnitTalk_IND": "Dunia, Anda sudah menguasai seluruh buku dasar sihir kutukan...",
       "UnitTalk_VIE": "Trời ơi, anh/chị đã thành thạo hết tất cả các bí mật gia tộc rồi sao...",
       "TalkTime": 0.03
@@ -2255,7 +2255,7 @@
       "UnitTalk_FRA": "Tu as entendu ? Cette fois encore, la succursale NOA a été classée parmi les meilleurs Candle Square de Rabista.",
       "UnitTalk_DEU": "Hast du das gehört? Die NOA-Abteilung wurde dieses Mal wieder als das beste Candela-Quadrat von Lavista ausgewählt.",
       "UnitTalk_ESP": "¿Lo oíste? Esta vez, la sucursal de NOA también fue elegida como la mejor plaza de velas de Rabista.",
-      "UnitTalk_PRT": "Ouviram? Desta vez, a filial da NOA também foi eleita como o melhor Candle Squad de Rabista.",
+      "UnitTalk_PRT": "Ouviste? A filial da NOA foi eleita a melhor Candle Square de Lavistar outra vez.",
       "UnitTalk_THA": "ได้ยินแล้วหรือ? ครั้งนี้ NOA สาขาก็ถูกเลือกให้เป็นจตุรัสแคนเดิลที่ดีที่สุดของลาบิสตา",
       "UnitTalk_IND": "Dengar tidak? Divisi NOA kali ini juga terpilih sebagai Candle Square terbaik di Rabista.",
       "UnitTalk_VIE": "Nghe nói rồi? Lần này, chi nhánh NOA cũng được xếp hạng là Candle Square hàng đầu của Rabista.",
@@ -2420,8 +2420,8 @@
       "UnitTalk_ESP": "Pero sin darme cuenta, ya me había convertido en la jefa de las doncellas.",
       "UnitTalk_PRT": "Mas assim, sem perceber, eu havia assumido a posição de chefe das criadas.",
       "UnitTalk_THA": "แต่แล้ว ฉันก็กลายเป็นหัวหน้าสาวใช้ไปแล้ว",
-      "UnitTalk_IND": "saya ternyata sudah menjadi kepala pelayan",
-      "UnitTalk_VIE": "Thế rồi, tôi đã trở thành quản gia của nơi này.",
+      "UnitTalk_IND": "Tanpa sadar, saya sudah berada di posisi Master Maid.",
+      "UnitTalk_VIE": "Cứ thế, từ lúc nào không hay, tôi đã ở vị trí Trưởng Hầu Gái.",
       "TalkTime": 0.03
     },
     {
@@ -2507,7 +2507,7 @@
       "UnitTalk_JPN": "<color=#F7BE45>第一子の義務</color>として始めたキャンドル・スクエアでしたが、私には一つ期待がありました。",
       "UnitTalk_CHN": "虽然烛光广场是以<color=#F7BE45>长女的义务</color>为起点，但对我来说，还有一份期待。",
       "UnitTalk_TWN": "雖然燭光廣場是以<color=#F7BE45>長女的義務</color>為起點，但對我來說，還有一份期待。",
-      "UnitTalk_FRA": "La place Chandelle a commencé par le <color=#F7BE45>premier devoir</color>, mais j'avais une certaine attente.",
+      "UnitTalk_FRA": "Candle Square a commencé comme <color=#F7BE45>le devoir de l'aîné</color>, mais j'avais un espoir.",
       "UnitTalk_DEU": "<color=#F7BE45>Meine erste Pflicht</color> war der Candela Square, aber ich hatte eine Hoffnung.",
       "UnitTalk_ESP": "<color=#F7BE45>El primer deber</color> fue el comienzo de la Plaza de Velas, pero tenía una esperanza para esto.",
       "UnitTalk_PRT": "A <color=#F7BE45>Primeira Obrigação</color> deu início à Candle Square, mas eu tinha uma expectativa.",
@@ -2549,7 +2549,7 @@
       "UnitTalk_FRA": "Puisque je suis devenu une personne utile pour obtenir des <color=#F7BE45>informations</color>, je ne doutais pas que je trouverais bientôt une solution.",
       "UnitTalk_DEU": "Da ich eine Position erlangt hatte, die es mir leicht machte, an <color=#F7BE45>Informationen</color> zu gelangen, war ich zuversichtlich, dass ich bald einen Weg finden würde.",
       "UnitTalk_ESP": "Me convertí en una persona útil para obtener <color=#F7BE45>información</color>, así que confiaba sin dudas en que pronto encontraría una solución.",
-      "UnitTalk_PRT": "Tornei-me alguém numa posição útil para obter <color=#F7BE45>informações</color>, então não duvidei que em breve encontraria um método para ajudar.",
+      "UnitTalk_PRT": "Como assumi uma posição propícia para obter <color=#F7BE45>Informação</color>, não tinha dúvidas de que em breve encontraria uma forma de desfazer a maldição.",
       "UnitTalk_THA": "ฉันกลายเป็นตัวตนที่มีประโยชน์ในการได้รับ<color=#F7BE45>ข้อมูล</color> ดังนั้นฉันจึงเชื่อมั่นว่าจะหาวิธีแก้ไขได้ในไม่ช้า",
       "UnitTalk_IND": "Saya telah menjadi seseorang yang mudah mendapatkan <color=#F7BE45>informasi</color>, jadi saya yakin tanpa keraguan bahwa saya akan segera menemukan cara untuk menyelamatkannya.",
       "UnitTalk_VIE": "Tôi đã trở thành một người có địa vị thuận lợi để thu thập <color=#F7BE45>thông tin</color>, vì vậy tôi tin chắc rằng sẽ sớm tìm được giải pháp.",
@@ -2606,7 +2606,7 @@
       "UnitTalk_FRA": "Cependant, la graine qui est devenue fleur et s'est épanouie dans le monde-",
       "UnitTalk_DEU": "Aber eine Saat, die zur Blüte wurde und in der Welt erblühte—",
       "UnitTalk_ESP": "Pero, la semilla que floreció en el mundo,",
-      "UnitTalk_PRT": "Mas uma semente que floresceu e se abriu no mundo-",
+      "UnitTalk_PRT": "Mas, as sementes que floresceram no mundo-",
       "UnitTalk_THA": "แต่เมื่อเมล็ดพืชกลายเป็นดอกไม้และบานออกในโลกนี้-",
       "UnitTalk_IND": "Namun, benih yang telah menjadi bunga dan mekar di dunia ini-",
       "UnitTalk_VIE": "Nhưng một hạt giống đã nở hoa và nở rộ trên thế giới-",
@@ -2919,7 +2919,7 @@
       "UnitTalk_TWN": "團長你…在種花，以及看著花朵長大時…",
       "UnitTalk_FRA": "Maître aussi... quand vous plantez des fleurs, et qu'elles grandissent...",
       "UnitTalk_DEU": "Herr... wenn Sie Blumen pflanzen und sie wachsen...",
-      "UnitTalk_ESP": "Señor también... cuando planta flores, y cuando crecen...",
+      "UnitTalk_ESP": "Señor... al plantar flores, y cuando crecen...",
       "UnitTalk_PRT": "O senhor também... quando planta flores e elas crescem...",
       "UnitTalk_THA": "ท่านประธานก็... เมื่อปลูกดอกไม้ และเมื่อมันเติบโต...",
       "UnitTalk_IND": "Tuan juga... saat menanam bunga, dan saat bunga itu tumbuh...",
@@ -3168,7 +3168,7 @@
       "UnitTalk_FRA": "Les joies et les peines des gens qui allaient et venaient à Candle Square.",
       "UnitTalk_DEU": "Die Freuden und Leiden der Menschen, die zum Candle Square kamen.",
       "UnitTalk_ESP": "Las alegrías y tristezas de la gente que iba y venía por la Plaza Candelaria.",
-      "UnitTalk_PRT": "As alegrias e tristezas das pessoas que vão e vêm na Praça Candela.",
+      "UnitTalk_PRT": "Alegrias e tristezas de quem ia e vinha.",
       "UnitTalk_THA": "ความสุขและความเศร้าของคนที่เข้ามาในจตุรัสแคนเดิลส์",
       "UnitTalk_IND": "Kegembiraan, kesedihan, dan berbagai emosi yang dibawa oleh orang-orang yang datang ke Candel Square.",
       "UnitTalk_VIE": "Những cảm xúc vui buồn mà người qua lại Quảng trường Candled từng trải qua.",
@@ -3223,13 +3223,13 @@
           "JumpAnchorStringId_JPN": "あの時のカネリアには…",
           "JumpAnchorStringId_CHN": "那时的卡奈莉亚…",
           "JumpAnchorStringId_TWN": "那時的卡奈莉亞…",
-          "JumpAnchorStringId_FRA": "La Kanneria d'alors...",
+          "JumpAnchorStringId_FRA": "Carnelia d'alors...",
           "JumpAnchorStringId_DEU": "Die damalige Kaelennya...",
           "JumpAnchorStringId_ESP": "Era Kannelia en ese momento...",
-          "JumpAnchorStringId_PRT": "Canela daquela época...",
+          "JumpAnchorStringId_PRT": "A Carnelia daquela época...",
           "JumpAnchorStringId_THA": "คานาเรียในตอนนั้น...",
-          "JumpAnchorStringId_IND": "Kanalia saat itu...",
-          "JumpAnchorStringId_VIE": "Kanelia lúc đó..."
+          "JumpAnchorStringId_IND": "Kanelia saat itu...",
+          "JumpAnchorStringId_VIE": "Lúc đó Canelia..."
         },
         {
           "Uid": 2,
@@ -3238,13 +3238,13 @@
           "JumpAnchorStringId_JPN": "結局、<color=#F7BE45>普通</color>が必要だったんだね。",
           "JumpAnchorStringId_CHN": "需要的就是<color=#F7BE45>平凡</color>吧。",
           "JumpAnchorStringId_TWN": "需要的就是<color=#F7BE45>平凡</color>吧。",
-          "JumpAnchorStringId_FRA": "C'est ce qui nécessitait une <color=#F7BE45>fin banale</color>.",
-          "JumpAnchorStringId_DEU": "Letztendlich war <color=#F7BE45>Normalität</color> notwendig.",
-          "JumpAnchorStringId_ESP": "Al final, <color=#F7BE45>la normalidad</color> era necesaria.",
-          "JumpAnchorStringId_PRT": "Afinal, <color=#F7BE45>a normalidade</color> era necessária.",
-          "JumpAnchorStringId_THA": "ท้ายที่สุดแล้ว <color=#F7BE45>ความธรรมดา</color>คือสิ่งที่ฉันต้องการ",
-          "JumpAnchorStringId_IND": "Pada akhirnya <color=#F7BE45>hal yang biasa</color> yang diperlukan.",
-          "JumpAnchorStringId_VIE": "Cuối cùng thì <color=#F7BE45>bình thường</color> mới là cần thiết."
+          "JumpAnchorStringId_FRA": "Finalement, il fallait de la <color=#F7BE45>normalité</color>.",
+          "JumpAnchorStringId_DEU": "Am Ende brauchte es also <color=#F7BE45>Gewöhnlichkeit</color>.",
+          "JumpAnchorStringId_ESP": "Al final, lo que se necesitaba era la <color=#F7BE45>normalidad</color>.",
+          "JumpAnchorStringId_PRT": "Afinal, era necessária a <color=#F7BE45>normalidade</color>.",
+          "JumpAnchorStringId_THA": "สุดท้ายแล้ว สิ่งที่จำเป็นก็คือ<color=#F7BE45>ความธรรมดา</color>สินะ",
+          "JumpAnchorStringId_IND": "Ternyata, yang dibutuhkan adalah <color=#F7BE45>hal biasa</color>.",
+          "JumpAnchorStringId_VIE": "Rốt cuộc thì <color=#F7BE45>sự bình thường</color> mới là thứ cần thiết."
         }
       ]
     },
@@ -3316,7 +3316,7 @@
       "UnitTalk_JPN": "キャンドル・スクエアを訪れていた方々と、大きくは変わらないのでしょう。",
       "UnitTalk_CHN": "应该和来到烛光广场的人们没有太大不同吧。",
       "UnitTalk_TWN": "應該和來到燭光廣場的人們沒有太大不同吧。",
-      "UnitTalk_FRA": "Je ne serai pas très différent de ceux qui sont venus à la Candel Square.",
+      "UnitTalk_FRA": "Ce ne sera sans doute pas très différent des personnes qui venaient à Candle Square.",
       "UnitTalk_DEU": "Ich werde mich nicht viel von denen unterscheiden, die zum Candel Square gekommen sind.",
       "UnitTalk_ESP": "No será muy diferente de quienes vinieron a Candle Square.",
       "UnitTalk_PRT": "Não será muito diferente das pessoas encontradas na Praça Candela.",
@@ -3357,7 +3357,7 @@
       "UnitTalk_TWN": "…最後化為黑暗，閉上雙眼。",
       "UnitTalk_FRA": "…C'est devenir l'obscurité, c'est fermer les yeux.",
       "UnitTalk_DEU": "…es wird dunkel, und man schließt die Augen.",
-      "UnitTalk_ESP": "Se convierte en oscuridad, es cerrar los ojos.",
+      "UnitTalk_ESP": "Convertirte en la oscuridad, cerrar los ojos.",
       "UnitTalk_PRT": "...torna-se escuridão, fechando os olhos.",
       "UnitTalk_THA": "...กลายเป็นความมืด จึงต้องปิดตา",
       "UnitTalk_IND": "...Menjadi kegelapan, menutup mata.",
@@ -3495,7 +3495,7 @@
           "JumpAnchorStringId_ESP": "Espera, Canelia.",
           "JumpAnchorStringId_PRT": "Espera, Canelia.",
           "JumpAnchorStringId_THA": "รอสักครู่, คาเนเลีย.",
-          "JumpAnchorStringId_IND": "Tunggu, Kanelia.",
+          "JumpAnchorStringId_IND": "Tunggu sebentar, Carnelia.",
           "JumpAnchorStringId_VIE": "Chờ đã, Casneeria."
         }
       ]
@@ -3687,11 +3687,11 @@
       "UnitTalk_TWN": "伴隨著淡淡的茶葉香氣，吹拂在我與卡奈莉亞之間。",
       "UnitTalk_FRA": "Entre moi et Caneleria, avec le léger parfum du thé.",
       "UnitTalk_DEU": "Zwischen mir und Kanerria, mit dem schwachen Duft von Teeblättern.",
-      "UnitTalk_ESP": "Entre Caneleria y yo, con el tenue aroma de hojas de té.",
+      "UnitTalk_ESP": "Entre Canelia y yo, con el aroma del té.",
       "UnitTalk_PRT": "Entre mim e Canelária, com o aroma tênue de folhas de chá.",
       "UnitTalk_THA": "ระหว่างฉันกับคาเนเลีย กลิ่นอ่อนๆ ของใบชาที่ลอยมา",
       "UnitTalk_IND": "Antara aku dan Caneleria, bersama aroma teh yang samar.",
-      "UnitTalk_VIE": "Giữa tôi và Camellia, cùng với mùi hương nhẹ của lá trà.",
+      "UnitTalk_VIE": "Giữa ta và Camellia, cùng hương trà thoang thoảng.",
       "TalkTime": 0.03,
       "DictionaryFinalCut": true
     },
@@ -3701,7 +3701,7 @@
       "WaitTime": 0.0,
       "BgFileName": "ILLUST_BG_STUDY_ROOM.png",
       "CutsceneClear": "CLEARTEXT",
-      "UnitStrId": "NKM_UNIT_NPC_MAID_LANTERN",
+      "UnitStrId": "CURRENT_CHARACTER",
       "CameraOffset": "TWIN_6",
       "UnitMotion": "SPECIAL2",
       "AutoHighlight": "LIGHT"

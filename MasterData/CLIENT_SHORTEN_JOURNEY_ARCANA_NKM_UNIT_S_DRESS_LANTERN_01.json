@@ -1,0 +1,58 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_ARCANA_NKM_UNIT_S_DRESS_LANTERN_01",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_FIELD_PLAIN.png",
+      "UnitStrId": "NKM_UNIT_NPC_INCOGNITA_FLOWER",
+      "UnitMotion": "SPECIAL",
+      "UnitPos": "POS8"
+    },
+    {
+      "Uid": 3,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "UnitStrId": "NKM_UNIT_NPC_DRESS_LANTERN",
+      "UnitMotion": "SPECIAL",
+      "UnitPos": "POS7",
+      "EmotionEffect": "FUN"
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "카넬리아는 에데의 화원에서 순간을 사랑하는 법을 배우기로 한다.",
+      "UnitTalk_ENG": "Carnelia decides to learn how to love the moment in Haydee's garden.",
+      "UnitTalk_JPN": "カネリアは、エデの花園で瞬間を愛するすべを学ぶことにした。",
+      "UnitTalk_CHN": "卡奈莉亚决定在艾黛的花园里，学习如何去爱每一个瞬间。",
+      "UnitTalk_TWN": "卡奈莉亞決定在艾黛的花園裡，學習如何去愛每一個瞬間。",
+      "UnitTalk_FRA": "Carnelia décide d'apprendre à aimer l'instant dans le jardin de Haydee.",
+      "UnitTalk_DEU": "Carnelia beschließt, in Haydees Blumengarten zu lernen, den Augenblick zu lieben.",
+      "UnitTalk_ESP": "Carnelia decide aprender a amar el momento en el jardín de Haydee.",
+      "UnitTalk_PRT": "Carnelia decide aprender a amar o momento no jardim de Haydee.",
+      "UnitTalk_THA": "คาเนเลียตัดสินใจเรียนรู้วิธีรักช่วงเวลาในสวนดอกไม้ของเฮย์ดี",
+      "UnitTalk_IND": "Carnelia memutuskan untuk belajar mencintai momen di taman bunga Haydee.",
+      "UnitTalk_VIE": "Carnelia quyết định học cách trân trọng từng khoảnh khắc tại vườn hoa của Haydee.",
+      "TalkTime": 0.03
+    },
+    {
+      "Uid": 5,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARALL"
+    },
+    {
+      "Uid": 4,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "CutsceneClear": "CLEARTEXT",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "AutoHighlight": "LIGHT"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+﻿{
+  "$schema": "../../../../../../../DataSchema/UnitScript.jsonc",
+  "_Version": 5,
+  "Data": {
+    "PresetJsonFileName": "JSON_UT_NKM_UNIT_BASE_KNIGHT.txt",
+    "UiStates": [],
+    "BattleStates": [
+      {
+        "StateName": "USN_START",
+        "SoundEvents": [
+          {
+            "EventFrame": 2,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_START.wav"
+            ]
+          },
+          {
+            "EventFrame": 12,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_START_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 19,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_START_03.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_ASTAND_FOCUS_INFO_READY",
+        "SoundEvents": [ 
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_FOCUS_INFO_READY.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_ASTAND_ATTACK_READY",
+        // "SoundEvents": [
+        //   {
+        //     "EventFrame": 1,
+        //     "listSoundName": [
+        //       "SFX_BATTLE_COMMON_WHOOSH_SWORD_31.wav"
+        //     ]
+        //   }
+        // ]
+      },
+      {
+        "StateName": "USN_ATTACK",
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 45,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.3,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 15,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 34,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 40,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_ATTACK_VOICE.wav"
+            ]
+          },
+          {
+            "EventFrame": 76,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_ATTACK_04.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_ASTAND_SPECIAL_READY",
+        // "SoundEvents": [
+        //   {
+        //     "EventFrame": 0,
+        //     "listSoundName": [
+        //       "SFX_BATTLE_COMMON_WHOOSH_SWORD_34.wav"
+        //     ]
+        //   },
+        // ]
+      },
+      {
+        "StateName": "USN_SPECIAL",
+        "MoveEvents": [
+          {
+            "UseAnimTime": true,
+            "EventFrame": 36,
+            "EventEndFrame": 45,
+            "EventMoveTarget": "NEMT_TARGET"
+          },
+          {
+            "UseAnimTime": true,
+            "EventFrame": 94,
+            "EventEndFrame": 106,
+            "EventMoveTarget": "NEMT_SELF"
+          }
+        ],
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 25,
+            "ReActType": "NRT_DAMAGE_A",
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.1,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 49,
+            "ReActType": "NRT_DAMAGE_A",
+            "StopTimeAtk": 0.1,
+            "StopTimeDef": 0.1,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.3,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 56,
+            "ReActType": "NRT_DAMAGE_A",
+            "StopTimeAtk": 0.1,
+            "StopTimeDef": 0.1,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.3,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 67,
+            "ReActType": "NRT_DAMAGE_A",
+            "StopTimeDef": 0.1,
+            "CameraCrashGap": 0.3,
+            "CameraCrashTime": 0.5,
+            "EffectData": {
+              "EffectName": "",
+              "EffectHeight": "BVH_BODY"
+            }
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 6,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_SPECIAL_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 14,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_SPECIAL_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 19,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_SPECIAL_ATTACK_VOICE.wav"
+            ]
+          },
+          {
+            "EventFrame": 30,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_SPECIAL_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 48,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_SPECIAL_ATTACK_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 54,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_SPECIAL_ATTACK_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 62,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_SPECIAL_ATTACK_06.wav"
+            ]
+          },
+          {
+            "EventFrame": 88,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_SPECIAL_ATTACK_07.wav"
+            ]
+          },
+          {
+            "EventFrame": 110,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_SPECIAL_ATTACK_08.wav"
+            ]
+          }
+
+        ]
+      },
+      {
+        "StateName": "USN_ASTAND_HYPER_READY",
+        // "VoiceSeries": [
+        //   {
+        //     "DataList": [
+        //       {
+        //         "EventFrame": 6,
+        //         "VoiceName": "SFX_BATTLE_COMMON_VOICE_KNIGHT_05.wav"
+        //       }
+        //     ]
+        //   }
+        // ],
+        // "SoundEvents": [
+        //   {
+        //     "EventFrame": 0,
+        //     "listSoundName": [
+        //       "SFX_BATTLE_COMMON_WHOOSH_180.wav"
+        //     ]
+        //   }
+        // ]
+      },
+      {
+        "StateName": "USN_DYING",
+        "SoundEvents": [
+          {
+            "EventFrame": 1,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_DYING_VOICE.wav"
+            ]
+          },
+          {
+            "EventFrame": 5,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_DYING.wav"
+            ]
+          },
+          {
+            "EventFrame": 29,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_MARTIALIST_SICKLE_DYING_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 40,
+            "listSoundName": [
+              "SFX_BATTLE_COMMON_DYING.wav"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

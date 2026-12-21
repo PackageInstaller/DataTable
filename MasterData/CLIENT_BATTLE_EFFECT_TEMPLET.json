@@ -1434,6 +1434,16 @@
           "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_5101901", "COND_BATTLE_EFFECT_CHARM_5101902"]
         },
         {
+          "BattleEffectId" : 51020,
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51020",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5011020",
+          "AteamEffectTarget" : "ALL",
+          "TargetUnitId" : 1020,
+          "BattleEffectIconImg" : "JOURNEY_ITEM_APOSTLE_GILLE_CHARM.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_5102001", "COND_BATTLE_EFFECT_CHARM_5102002", "COND_BATTLE_EFFECT_CHARM_5102003"]
+        },
+        {
           "BattleEffectId" : 51021,
           "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51021",
           "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5011021",
@@ -1491,7 +1501,7 @@
           "TargetUnitId" : 1027,
           "BattleEffectIconImg" : "JOURNEY_ITEM_STELLA_MASK.png",
           "ShowSELog" : true,
-          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_5102701", "COND_BATTLE_EFFECT_CHARM_5102702", "COND_BATTLE_EFFECT_CHARM_5102703"]
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_5102701", "COND_BATTLE_EFFECT_CHARM_5102702"]
         },
         {
           "BattleEffectId" : 51029,
@@ -1552,6 +1562,26 @@
           "BattleEffectIconImg" : "JOURNEY_ITEM_SUSPICIOUS_VIAL.png",
           "ShowSELog" : true,
           "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_5103401", "COND_BATTLE_EFFECT_CHARM_5103402", "COND_BATTLE_EFFECT_CHARM_5103403", "COND_BATTLE_EFFECT_CHARM_5103404", "COND_BATTLE_EFFECT_CHARM_5103405"]
+        },
+        {
+          "BattleEffectId" : 51039,
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51039",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5011039",
+          "AteamEffectTarget" : "ALL",
+          "TargetUnitId" : 1039,
+          "BattleEffectIconImg" : "JOURNEY_ITEM_DETECTIVE_PROFESSOR_CHARM.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_5103901", "COND_BATTLE_EFFECT_CHARM_5103902", "COND_BATTLE_EFFECT_CHARM_5103903"]
+        },
+        {
+          "BattleEffectId" : 51040,
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51040",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5011040",
+          "AteamEffectTarget" : "ALL",
+          "TargetUnitId" : 1040,
+          "BattleEffectIconImg" : "JOURNEY_ITEM_DETECTIVE_SHERIFF_CHARM.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_5104001", "COND_BATTLE_EFFECT_CHARM_5104002"]
         },
         {
           "BattleEffectId" : 51041,
@@ -1702,6 +1732,56 @@
           "BattleEffectIconImg" : "JOURNEY_ITEM_STRANISEARL_ROSEBLADE.png",
           "ShowSELog" : true,
           "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_5105801", "COND_BATTLE_EFFECT_CHARM_5105802", "COND_BATTLE_EFFECT_CHARM_5105803"]
+        },
+        {
+          "BattleEffectId" : 51059,
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51059",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5011059",
+          "AteamEffectTarget" : "ALL",
+          "TargetUnitId" : 1059,
+          "BattleEffectIconImg" : "JOURNEY_ITEM_HALLOWEEN_BEAMSWORD_CHARM.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_5105901", "COND_BATTLE_EFFECT_CHARM_5105902"]
+        },
+        {
+          "BattleEffectId" : 51060,
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51060",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5011060",
+          "AteamEffectTarget" : "ALL",
+          "TargetUnitId" : 1060,
+          "BattleEffectIconImg" : "JOURNEY_ITEM_HALLOWEEN_ROD_CHARM.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_5106001", "COND_BATTLE_EFFECT_CHARM_5106002", "COND_BATTLE_EFFECT_CHARM_5106003", "COND_BATTLE_EFFECT_CHARM_5106004"]
+        },
+        {
+          "BattleEffectId" : 51061,
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51061",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5011061",
+          "AteamEffectTarget" : "ALL",
+          "TargetUnitId" : 1061,
+          "BattleEffectIconImg" : "JOURNEY_ITEM_DARK_UNKNOWN_CHARM.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_5106101", "COND_BATTLE_EFFECT_CHARM_5106102", "COND_BATTLE_EFFECT_CHARM_5106103"]
+        },
+        {
+          "BattleEffectId" : 51064,
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51064",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5011064",
+          "AteamEffectTarget" : "ALL",
+          "TargetUnitId" : 1064,
+          "BattleEffectIconImg" : "JOURNEY_ITEM_DRESS_DRAGON_CHARM.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_5106401", "COND_BATTLE_EFFECT_CHARM_5106402", "COND_BATTLE_EFFECT_CHARM_5106403", "COND_BATTLE_EFFECT_CHARM_5106404"]
+        },
+        {
+          "BattleEffectId" : 51065,
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_51065",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5011065",
+          "AteamEffectTarget" : "ALL",
+          "TargetUnitId" : 1065,
+          "BattleEffectIconImg" : "JOURNEY_ITEM_DRESS_LANTERN_CHARM.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_5106501", "COND_BATTLE_EFFECT_CHARM_5106502", "COND_BATTLE_EFFECT_CHARM_5106503", "COND_BATTLE_EFFECT_CHARM_5106504"]
         },
         {
           "BattleEffectId" : 51501,
@@ -1972,6 +2052,14 @@
           "AteamEffectTarget" : "ALL",
           "TargetAdjustType" : "NUAT_SUN",
           "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_BOSS_RUSH_SUN_BUFF_04"]
+        },
+        {
+          "BattleEffectId" : 60021,
+          "BattleEffectStrId" : "BATTLE_EFFECT_BOSS_RUSH_ASSASSIN_BUFF_02",
+          "BattleEffectName" : "SI_BOSS_RUSH_ASSASSIN_BUFF_02",
+          "AteamEffectTarget" : "ALL",
+          "TargetRoleType" : "NURT_ASSASSIN",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_BOSS_RUSH_ASSASSIN_BUFF_02"]
         },
         {
           "BattleEffectId" : 70001,
@@ -2462,12 +2550,44 @@
           "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_01"]
         },
         {
+          "BattleEffectId" : 940002,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_01_02",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_01",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EROSION_1.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_01_02"]
+        },
+        {
+          "BattleEffectId" : 940003,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_01_03",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_01",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EROSION_1.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_01_03"]
+        },
+        {
           "BattleEffectId" : 940011,
           "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_02",
           "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_02",
           "BteamEffectTarget" : "MONSTER_BOSS",
           "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_DECLINE.png",
           "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_02"]
+        },
+        {
+          "BattleEffectId" : 940012,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_02_02",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_02",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_DECLINE.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_02_02"]
+        },
+        {
+          "BattleEffectId" : 940013,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_02_03",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_02",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_DECLINE.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_02_03"]
         },
         {
           "BattleEffectId" : 940021,
@@ -2500,6 +2620,336 @@
           "BteamEffectTarget" : "MONSTER_BOSS",
           "BattleEffectIconImg" : "UI_STAR_CHALLENGE_VAIN_1.png",
           "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_06"]
+        },
+        {
+          "BattleEffectId" : 940061,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_07",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_07",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_SCAMPER.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_07"]
+        },
+        {
+          "BattleEffectId" : 940071,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_08",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_08",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_BULWARK.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_08"]
+        },
+        {
+          "BattleEffectId" : 940081,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_09",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_09",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_EXHAUSTION.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_09"]
+        },
+        {
+          "BattleEffectId" : 940082,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_09_02",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_09",
+          "BteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_EXHAUSTION.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_09_02"]
+        },
+        {
+          "BattleEffectId" : 940091,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_10",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_10",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_SCAR.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_10"]
+        },
+        {
+          "BattleEffectId" : 940101,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_11",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_11",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_SHATTER.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_11"]
+        },
+        {
+          "BattleEffectId" : 940102,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_11_02",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_11",
+          "BteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_SHATTER.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_11_02"]
+        },
+        {
+          "BattleEffectId" : 940111,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_12",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_12",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_COMMENCE.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_12"]
+        },
+        {
+          "BattleEffectId" : 940121,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_13",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_13",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_GUARDIAN.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_13"],
+          "BattleEffectStatType" : "NST_RATE_DAMAGE_SHARE",
+          "BattleEffectStatValue" : 3000
+        },
+        {
+          "BattleEffectId" : 940131,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_14",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_14",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_RESISTANCE.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_14"]
+        },
+        {
+          "BattleEffectId" : 940141,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_15",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_15",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_REPRESSION.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_15"]
+        },
+        {
+          "BattleEffectId" : 940151,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_16",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_16",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_SOLID.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_16"]
+        },
+        {
+          "BattleEffectId" : 940161,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_17",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_17",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_WINGY.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_17"]
+        },
+        {
+          "BattleEffectId" : 940171,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_18",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_18",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_OPPRESS.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_18"]
+        },
+        {
+          "BattleEffectId" : 940181,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_19",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_19",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_REGRESS.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_19"]
+        },
+        {
+          "BattleEffectId" : 940191,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_20",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_20",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_BACKFLOW.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_20"]
+        },
+        {
+          "BattleEffectId" : 940201,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_21",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_21",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_EXACERBATION.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_21"]
+        },
+        {
+          "BattleEffectId" : 940211,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_22",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_22",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_TUNING.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_22"]
+        },
+        {
+          "BattleEffectId" : 940221,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_23",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_23",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_CALM.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_23", "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_23_02", "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_23_03"]
+        },
+        {
+          "BattleEffectId" : 940231,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_24",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_24",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_SWIPE.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_24"]
+        },
+        {
+          "BattleEffectId" : 940241,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_25",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_25",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_CHAIN.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_25"]
+        },
+        {
+          "BattleEffectId" : 940251,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_26",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_26",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_FRENZY.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_26"]
+        },
+        {
+          "BattleEffectId" : 940261,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_27",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_27",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_RELEASE.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_27", "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_27_02", "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_27_03", "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_27_04", "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_27_05"]
+        },
+        {
+          "BattleEffectId" : 940271,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_28",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_28",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_ELIMINATION.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_28"]
+        },
+        {
+          "BattleEffectId" : 940281,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_29",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_29",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_SOLID.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_29"]
+        },
+        {
+          "BattleEffectId" : 940291,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_30",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_30",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_THORN.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_30"]
+        },
+        {
+          "BattleEffectId" : 940301,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_31",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_31",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_CHAIN.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_31"]
+        },
+        {
+          "BattleEffectId" : 940311,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_32",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_32",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_ADVANCE.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_32"]
+        },
+        {
+          "BattleEffectId" : 940321,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_33",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_33",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_SOLID.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_33"]
+        },
+        {
+          "BattleEffectId" : 940331,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_34",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_34",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EX_CHAIN.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_34", "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_34_02"]
+        },
+        {
+          "BattleEffectId" : 940341,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_35",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_35",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EXTINCTION_3.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_35"]
+        },
+        {
+          "BattleEffectId" : 940351,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_36",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_EX_COSMOGATE_SET_36",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_TABERNACLE.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_36", "COND_BATTLE_EFFECT_STAR_EX_CHALLENGE_COSMOGATE_SET_36_02"]
+        },
+        {
+          "BattleEffectId" : 95001,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_01",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_FLASHPOINT_SET_01@@1",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EXTINCTION_1.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_01_01"]
+        },
+        {
+          "BattleEffectId" : 95002,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_02",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_FLASHPOINT_SET_01@@2",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EXTINCTION_2.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_02_01"]
+        },
+        {
+          "BattleEffectId" : 95003,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_03",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_FLASHPOINT_SET_01@@3",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EXTINCTION_3.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_03_01"]
+        },
+        {
+          "BattleEffectId" : 95004,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_04",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_FLASHPOINT_SET_01@@4",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EXTINCTION_3.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_04_01"]
+        },
+        {
+          "BattleEffectId" : 95005,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_05",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_FLASHPOINT_SET_01@@1",
+          "BteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EXTINCTION_1.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_01_02"]
+        },
+        {
+          "BattleEffectId" : 95006,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_06",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_FLASHPOINT_SET_01@@2",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EXTINCTION_2.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_02_02"]
+        },
+        {
+          "BattleEffectId" : 95007,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_07",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_FLASHPOINT_SET_01@@3",
+          "BteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EXTINCTION_2.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_03_02"]
+        },
+        {
+          "BattleEffectId" : 95008,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_08",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_FLASHPOINT_SET_01@@4",
+          "BteamEffectTarget" : "MONSTER_BOSS",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EXTINCTION_3.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_04_02"]
+        },
+        {
+          "BattleEffectId" : 95009,
+          "BattleEffectStrId" : "BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_09",
+          "BattleEffectName" : "SI_STAR_CHALLENGE_FLASHPOINT_SET_01@@5",
+          "BteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "UI_STAR_CHALLENGE_EXTINCTION_3.png",
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_STAR_CHALLENGE_OVERLOAD_SET_05_02"]
         },
         {
           "BattleEffectId" : 7001001,
@@ -3916,6 +4366,276 @@
           "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_53700111"]
         },
         {
+          "BattleEffectId" : 5370012,
+          "BattleEffectStrId" : "BATTLE_EFFECT_JOURNEY_CHARM_5370012",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5370012",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "JOURNEY_ITEM_SAVIOR_MASK.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_53700112", "COND_BATTLE_EFFECT_CHARM_53700113"]
+        },
+        {
+          "BattleEffectId" : 5400001,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400001",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400001",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_HIGH_CAPACITY_BATTERY.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000011"]
+        },
+        {
+          "BattleEffectId" : 5400002,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400002",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400002",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_BLACK_MUSHROOM.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000021"]
+        },
+        {
+          "BattleEffectId" : 5400003,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400003",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400003",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_RED_BEAN_BREAD.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000031"]
+        },
+        {
+          "BattleEffectId" : 5400004,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400004",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400004",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_MOON_AND_DOG.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000041"]
+        },
+        {
+          "BattleEffectId" : 5400005,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400005",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400005",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_UNICORN_HORN.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000051"]
+        },
+        {
+          "BattleEffectId" : 5400006,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400006",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400006",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_WENDIGO_MANE.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000061"]
+        },
+        {
+          "BattleEffectId" : 5400007,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400007",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400007",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_ROCK_SALT.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000071"]
+        },
+        {
+          "BattleEffectId" : 5400008,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400008",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400008",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_BEAST_FANG.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000081"]
+        },
+        {
+          "BattleEffectId" : 5400009,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400009",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400009",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_CLOTH_DOLL.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000091"]
+        },
+        {
+          "BattleEffectId" : 5400010,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400010",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400010",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_MONOCULAR.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000101"]
+        },
+        {
+          "BattleEffectId" : 5400011,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400011",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400011",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_SILK_POUCH.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000111"]
+        },
+        {
+          "BattleEffectId" : 5400012,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400012",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400012",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_NOBLEWOMAN_PORTRAIT.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000121", "COND_BATTLE_EFFECT_CHARM_54000122"]
+        },
+        {
+          "BattleEffectId" : 5400013,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400013",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400013",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_OLD_PIPE.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000131"]
+        },
+        {
+          "BattleEffectId" : 5400014,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400014",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400014",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_WHITE_FEATHER.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000141"]
+        },
+        {
+          "BattleEffectId" : 5400015,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400015",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400015",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_MERMAID_TEAR.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000151"]
+        },
+        {
+          "BattleEffectId" : 5400016,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400016",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400016",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_H_SCHEDULER.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000161"]
+        },
+        {
+          "BattleEffectId" : 5400017,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400017",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400017",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_CLOCKWORK_BIRD.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000171"]
+        },
+        {
+          "BattleEffectId" : 5400018,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400018",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400018",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_HIP_FLASK.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000181"]
+        },
+        {
+          "BattleEffectId" : 5400019,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400019",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400019",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_ALCHEMIST_WATER.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000191"]
+        },
+        {
+          "BattleEffectId" : 5400020,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400020",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400020",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "CUBE_ITEM_SLOW_POCKET_WATCH.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000201", "COND_BATTLE_EFFECT_CHARM_54000202"]
+        },
+        {
+          "BattleEffectId" : 5400021,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400021",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400021",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "JOURNEY_ITEM_GLASS_SWORD.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000211"]
+        },
+        {
+          "BattleEffectId" : 5400022,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400022",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400022",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "JOURNEY_ITEM_THORN_CLUB.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000221"]
+        },
+        {
+          "BattleEffectId" : 5400023,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400023",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400023",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "JOURNEY_ITEM_OLD_RIFLE.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000231"]
+        },
+        {
+          "BattleEffectId" : 5400024,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400024",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400024",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "JOURNEY_ITEM_DRUID_HARP.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000241"]
+        },
+        {
+          "BattleEffectId" : 5400025,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400025",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400025",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "JOURNEY_ITEM_AUTOMATIC_DOLL.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000251"]
+        },
+        {
+          "BattleEffectId" : 5400026,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400026",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400026",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "JOURNEY_ITEM_RED_SHOES.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000261"]
+        },
+        {
+          "BattleEffectId" : 5400027,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400027",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400027",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "JOURNEY_ITEM_WIDE_EYED.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000271", "COND_BATTLE_EFFECT_CHARM_54000272"]
+        },
+        {
+          "BattleEffectId" : 5400028,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400028",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400028",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "JOURNEY_ITEM_SHY_PERSON.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000281", "COND_BATTLE_EFFECT_CHARM_54000282"]
+        },
+        {
+          "BattleEffectId" : 5400029,
+          "BattleEffectStrId" : "BATTLE_EFFECT_OVERLOAD_CUBE_CHARM_5400029",
+          "BattleEffectName" : "SI_JOURNEY_ITEM_NAME_5400029",
+          "AteamEffectTarget" : "ALL",
+          "BattleEffectIconImg" : "JOURNEY_ITEM_ROTATING_DEVICE.png",
+          "ShowSELog" : true,
+          "BattleEffectSeStrId" : ["COND_BATTLE_EFFECT_CHARM_54000291"]
+        },
+        {
           "BattleEffectId" : 21101,
           "BattleEffectStrId" : "BATTLE_EFFECT_PVP_UNIT_PENALTY_ATT_LEVEL1_01",
           "AteamEffectTarget" : "ALL",
@@ -4106,6 +4826,30 @@
           "BteamEffectTarget" : "ALL",
           "BattleEffectStatType" : "NST_RATE_EFFECT_EVADE",
           "BattleEffectStatValue" : -4000
+        },
+        {
+          "BattleEffectId" : 21161,
+          "BattleEffectStrId" : "BATTLE_EFFECT_PVP_UNIT_ADVANTAGE_ATT_01",
+          "AteamEffectTarget" : "ALL",
+          "BteamEffectTarget" : "ALL",
+          "BattleEffectStatType" : "NST_NV_RATE_ATK",
+          "BattleEffectStatValue" : 2000
+        },
+        {
+          "BattleEffectId" : 21171,
+          "BattleEffectStrId" : "BATTLE_EFFECT_PVP_UNIT_ADVANTAGE_HP_01",
+          "AteamEffectTarget" : "ALL",
+          "BteamEffectTarget" : "ALL",
+          "BattleEffectStatType" : "NST_NV_RATE_HP",
+          "BattleEffectStatValue" : 2000
+        },
+        {
+          "BattleEffectId" : 21181,
+          "BattleEffectStrId" : "BATTLE_EFFECT_PVP_UNIT_ADVANTAGE_DEF_01",
+          "AteamEffectTarget" : "ALL",
+          "BteamEffectTarget" : "ALL",
+          "BattleEffectStatType" : "NST_NV_RATE_DEF",
+          "BattleEffectStatValue" : 2000
         }
     ]
 }

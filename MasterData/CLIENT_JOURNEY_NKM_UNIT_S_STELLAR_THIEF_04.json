@@ -76,7 +76,7 @@
       "UnitTalk_ESP": "Uff… ¿Sabes que los regaños del Capitán no me cambian, verdad?",
       "UnitTalk_PRT": "Aff… Você sabe que seus sermões não me mudam em nada, né?",
       "UnitTalk_THA": "เฮ้อ… กัปตันบ่นไปก็ไม่เปลี่ยนอะไรหรอกนะ?",
-      "UnitTalk_IND": "Huft… Kamu tahu, kan, ceramahmu itu enggak akan mengubahku?",
+      "UnitTalk_IND": "Phew… Hanya karena Kapten sedikit mengomel, bukan berarti aku bakal berubah, tahu?",
       "UnitTalk_VIE": "Hừm… Đội trưởng có cằn nhằn thì tôi cũng không thay đổi đâu?",
       "UnitTalk_HIN": "हम्म... कप्तान के लेक्चर से मैं बदलने वाली नहीं हूँ, है ना?",
       "TalkTime": 0.03
@@ -263,7 +263,7 @@
           "JumpAnchorStringId_ESP": "Lo que quiero decir es…",
           "JumpAnchorStringId_PRT": "O que eu quero dizer é—",
           "JumpAnchorStringId_THA": "ที่ฉันหมายถึงก็คือ—",
-          "JumpAnchorStringId_IND": "Maksudku—",
+          "JumpAnchorStringId_IND": "Jadi maksudku-",
           "JumpAnchorStringId_VIE": "Vì vậy, điều tôi muốn nói là—",
           "JumpAnchorStringId_HIN": "मेरा मतलब है—"
         }
@@ -327,10 +327,10 @@
       "UnitTalk_JPN": "特別に、団長のための<color=#F7BE45>フルコース</color>を用意するぜ。 ",
       "UnitTalk_CHN": "我特别为团长准备了<color=#F7BE45>全套行程</color>。",
       "UnitTalk_TWN": "我特別為團長準備了<color=#F7BE45>全套行程</color>。 ",
-      "UnitTalk_FRA": "Faisons un <color=#F7BE45>menu complet</color>, spécialement concocté pour toi, Capitaine !",
+      "UnitTalk_FRA": "Allons-y pour un <color=#F7BE45>menu complet</color> spécialement préparé pour toi.",
       "UnitTalk_DEU": "Lass uns einen <color=#F7BE45>Vollkurs</color> für dich, Kommandant, machen.",
-      "UnitTalk_ESP": "Vamos a por un <color=#F7BE45>menú completo</color>, especialmente para el Jefe.",
-      "UnitTalk_PRT": "Vamos experimentar o <color=#F7BE45>menu completo</color>, especialmente para você, Capitão!",
+      "UnitTalk_ESP": "Vamos a por un <color=#F7BE45>menú completo</color> especialmente para el Director.",
+      "UnitTalk_PRT": "Vamos com um <color=#F7BE45>menu completo</color> especialmente para o líder.",
       "UnitTalk_THA": "โดยเฉพาะสำหรับกัปตันแล้ว เรามาลอง <color=#F7BE45>จัดเต็ม</color> กันเลยดีกว่า!",
       "UnitTalk_IND": "Ayo, kita nikmati <color=#F7BE45>hidangan lengkap</color> khusus untuk Kapten!",
       "UnitTalk_VIE": "Đặc biệt, hãy cùng trải nghiệm <color=#F7BE45>khóa toàn diện</color> dành riêng cho đội trưởng nhé.",
@@ -659,7 +659,7 @@
       "UnitTalk_TWN": "先給我一個。團長，尺寸合適嗎？",
       "UnitTalk_FRA": "Donne-m'en un. Capitaine, c'est la bonne taille, n'est-ce pas ?",
       "UnitTalk_DEU": "Nimm das. Kapitän, passt die Größe?",
-      "UnitTalk_ESP": "Dame uno de esos. Capitán, ¿te queda bien?",
+      "UnitTalk_ESP": "Dame eso primero. Capitán, ¿el tamaño es correcto?",
       "UnitTalk_PRT": "Ok, me dá um desses. Capitão, o tamanho serve, certo?",
       "UnitTalk_THA": "เอาอันนั้นมาหนึ่งอัน กัปตัน ไซส์พอดีใช่ไหม?",
       "UnitTalk_IND": "Baiklah, berikan satu itu. Kapten, ukurannya pas, kan?",
@@ -708,7 +708,7 @@
       "UnitTalk_FRA": "Bien sûr. On est là pour toi, Capitaine. Et…",
       "UnitTalk_DEU": "Natürlich. Ich bin wegen dem Kommandanten hier. Und…",
       "UnitTalk_ESP": "Por supuesto. Todo este viaje es por el jefe. Y…",
-      "UnitTalk_PRT": "Claro. Esta viagem toda é por causa do comandante. E…",
+      "UnitTalk_PRT": "É claro. Vim por sua causa, Capitão. E…",
       "UnitTalk_THA": "แน่นอนสิ ก็มาเพื่อกัปตันนี่นา แล้วก็…",
       "UnitTalk_IND": "Tentu saja. Aku datang ke sini karena Kapten. Dan…",
       "UnitTalk_VIE": "Đương nhiên rồi. Đến đây là vì Đội trưởng mà. Và…",
@@ -856,10 +856,10 @@
           "JumpAnchorStringId_FRA": "On n'a ni cheval ni bike hog, alors pourquoi acheter ça… ?",
           "JumpAnchorStringId_DEU": "Wir haben weder ein Pferd noch einen Bike-Hog … ",
           "JumpAnchorStringId_ESP": "Ni siquiera tenemos un caballo o una moto, ¿por qué compramos esto…?",
-          "JumpAnchorStringId_PRT": "Por que comprar isso sem falar ou sem Hog…",
+          "JumpAnchorStringId_PRT": "Por que comprar isso sem dizer nada…",
           "JumpAnchorStringId_THA": "ไม่มีม้า ไม่มีฮอก แล้วจะซื้ออันนี้ไปทำไม…",
-          "JumpAnchorStringId_IND": "Kita bahkan tidak punya uang atau barang…",
-          "JumpAnchorStringId_VIE": "Không có ngựa cũng chẳng có Hog, mua cái này để làm gì…",
+          "JumpAnchorStringId_IND": "Tidak ada kuda maupun hog, kenapa beli ini…",
+          "JumpAnchorStringId_VIE": "Chẳng có xe hay xe máy, mua cái này làm gì…",
           "JumpAnchorStringId_HIN": "हमारे पास घोड़ा या बाइक हॉग भी नहीं है…"
         }
       ]

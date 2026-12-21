@@ -340,6 +340,13 @@
         },
         {
           "ContentsTag" : "MAIN_OPEN",
+          "ContentsTargetType" : "CT_MINI_GAME",
+          "UnlockType" : "NORMAL_BATTLE_CLEAR",
+          "UnlockValue" : 11001005,
+          "UnlockGuideString" : "SI_OPERATION_UNLOCK@@1@@5"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
           "ContentsTargetType" : "CT_BATTLE_OVERLAP",
           "UnlockType" : "NORMAL_BATTLE_CLEAR",
           "UnlockValue" : 11001005,
@@ -568,7 +575,27 @@
           "UnlockValue" : 11020060,
           "UnlockGuideString" : "SI_OPERATION_UNLOCK@@20@@36",
           "UnlockIcon" : "SYSTEM_UNLOCK_ICON_DICTIONARY.png",
-          "UnlockTitle" : "SI_UNLOCK_TITLE_MAIN_STORY@@5@@SI_EVENT_EPISODE_5_TITLE",
+          "UnlockTitle" : "SI_UNLOCK_TITLE_MAIN_STORY@@6@@SI_EVENT_EPISODE_6_TITLE",
+          "UnlockDesc" : "SI_MAIN_STORY_UNLOCK_DESC"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ContentsTargetType" : "CT_MAINSTREAM_MAINSTORY_EP_07",
+          "UnlockType" : "NORMAL_BATTLE_CLEAR",
+          "UnlockValue" : 11024060,
+          "UnlockGuideString" : "SI_OPERATION_UNLOCK@@24@@36",
+          "UnlockIcon" : "SYSTEM_UNLOCK_ICON_DICTIONARY.png",
+          "UnlockTitle" : "SI_UNLOCK_TITLE_MAIN_STORY@@7@@SI_EVENT_EPISODE_7_TITLE",
+          "UnlockDesc" : "SI_MAIN_STORY_UNLOCK_DESC"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "ContentsTargetType" : "CT_MAINSTREAM_MAINSTORY_EP_08",
+          "UnlockType" : "NORMAL_BATTLE_CLEAR",
+          "UnlockValue" : 11028036,
+          "UnlockGuideString" : "SI_OPERATION_UNLOCK@@28@@36",
+          "UnlockIcon" : "SYSTEM_UNLOCK_ICON_DICTIONARY.png",
+          "UnlockTitle" : "SI_UNLOCK_TITLE_MAIN_STORY@@8@@SI_EVENT_EPISODE_8_TITLE",
           "UnlockDesc" : "SI_MAIN_STORY_UNLOCK_DESC"
         }
     ]

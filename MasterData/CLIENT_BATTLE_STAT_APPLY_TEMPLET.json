@@ -130,6 +130,38 @@
           "EquipDescString" : "SI_STAT_APPLY_NORMAL",
           "EtcInfoView" : true,
           "EtcInfoDescString" : "SI_STAT_APPLY_ETC_NOT_DESC"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PopupViewScene" : "EventStoryBattle",
+          "BaseStatView" : true,
+          "BaseStatDescString" : "SI_STAT_APPLY_LEVEL_RAISE_STORY_BATTLE",
+          "ResonanceView" : true,
+          "ResonanceDescString" : "SI_STAT_APPLY_RESONANCE_FIXED@@10",
+          "StellarArchiveView" : true,
+          "StellarArchiveDescString" : "SI_STAT_APPLY_NORMAL",
+          "TacticsView" : true,
+          "TacticsDescString" : "SI_STAT_APPLY_NORMAL",
+          "EquipView" : true,
+          "EquipDescString" : "SI_STAT_APPLY_NORMAL",
+          "EtcInfoView" : true,
+          "EtcInfoDescString" : "SI_STAT_APPLY_ETC_NOT_DESC"
+        },
+        {
+          "ContentsTag" : "MAIN_OPEN",
+          "PopupViewScene" : "MainStoryBattle",
+          "BaseStatView" : true,
+          "BaseStatDescString" : "SI_STAT_APPLY_LEVEL_RAISE_STORY_BATTLE",
+          "ResonanceView" : true,
+          "ResonanceDescString" : "SI_STAT_APPLY_RESONANCE_FIXED@@10",
+          "StellarArchiveView" : true,
+          "StellarArchiveDescString" : "SI_STAT_APPLY_NORMAL",
+          "TacticsView" : true,
+          "TacticsDescString" : "SI_STAT_APPLY_NORMAL",
+          "EquipView" : true,
+          "EquipDescString" : "SI_STAT_APPLY_NORMAL",
+          "EtcInfoView" : true,
+          "EtcInfoDescString" : "SI_STAT_APPLY_ETC_NOT_DESC"
         }
     ]
 }

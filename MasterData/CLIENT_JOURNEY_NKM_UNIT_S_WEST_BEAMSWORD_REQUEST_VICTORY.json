@@ -19,7 +19,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_VICTORY",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "흥, 기뻐할 것도 없다.",
       "UnitTalk_ENG": "Hmph, nothing to celebrate.",
@@ -33,7 +33,6 @@
       "UnitTalk_THA": "หึ ไม่มีอะไรต้องดีใจหรอกค่ะ",
       "UnitTalk_IND": "Hmph, tidak ada yang perlu dirayakan.",
       "UnitTalk_VIE": "Hừ, không có gì đáng để vui mừng cả.",
-      "UnitTalk_HIN": "हूँ, खुश होने की कोई बात नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -42,7 +41,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_VICTORY",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "이런 사소한 성공에 일희일비할 수는 없어.",
       "UnitTalk_ENG": "I can't afford to get emotional over small victories like this.",
       "UnitTalk_JPN": "こんな小さな成功に、一喜一憂してはいられないのだ。",
@@ -55,7 +54,6 @@
       "UnitTalk_THA": "จะมาดีใจกับความสำเร็จเล็ก ๆ น้อย ๆ แบบนี้ไม่ได้หรอกค่ะ",
       "UnitTalk_IND": "Kita tidak bisa terlalu senang dengan kesuksesan kecil seperti ini.",
       "UnitTalk_VIE": "Không thể vui buồn thất thường vì một thành công nhỏ nhặt như thế này.",
-      "UnitTalk_HIN": "ऐसी छोटी सी सफलता पर इतना खुश या दुखी नहीं हो सकते।",
       "TalkTime": 0.03
     },
     {
@@ -64,7 +62,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_VICTORY",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "마음 놓고 웃어도 되는 건 서부를 탈환한 이후니까. ",
       "UnitTalk_ENG": "I'll only smile for real once the West is reclaimed. ",
@@ -78,7 +76,6 @@
       "UnitTalk_THA": "จะหัวเราะได้อย่างสบายใจก็ต่อเมื่อยึดครองดินแดนตะวันตกกลับคืนมาได้แล้วเท่านั้นค่ะ",
       "UnitTalk_IND": "Kita baru bisa tertawa lepas setelah merebut kembali Barat.",
       "UnitTalk_VIE": "Chỉ khi nào giành lại được Miền Tây thì mới có thể cười thoải mái.",
-      "UnitTalk_HIN": "मन खोलकर हंसने का मौका तभी मिलेगा जब हम पश्चिम को वापस जीत लेंगे।",
       "TalkTime": 0.03
     },
     {
@@ -87,7 +84,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_VICTORY",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "USN_UI_TOUCH",
       "UnitTalk_KOR": "돌아가자, 단장! ",
       "UnitTalk_ENG": "Let's head back, Captain! ",
@@ -101,7 +98,6 @@
       "UnitTalk_THA": "กลับกันเถอะค่ะ กัปตัน!",
       "UnitTalk_IND": "Ayo kembali, Komandan!",
       "UnitTalk_VIE": "Chúng ta quay về, Đội trưởng!",
-      "UnitTalk_HIN": "चलो वापस चलते हैं, कप्तान!",
       "TalkTime": 0.03
     },
     {
@@ -110,7 +106,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_WEST_BEAMSWORD_REQUEST_VICTORY",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_BEAMSWORD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitTalk_KOR": "이 정도 몸 상태면 훈련까지 진행해도 되니까!",
       "UnitTalk_ENG": "I'm feeling good enough to jump straight into training!",
       "UnitTalk_JPN": "コンディションもいいことだ、\nこのままトレーニングを頼もうではないか！",
@@ -123,7 +119,6 @@
       "UnitTalk_THA": "สภาพร่างกายแค่นี้ก็ฝึกต่อได้แล้วค่ะ!",
       "UnitTalk_IND": "Dengan kondisi fisik seperti ini, kita bahkan bisa melanjutkan latihan!",
       "UnitTalk_VIE": "Với tình trạng cơ thể này thì có thể tiếp tục tập luyện được rồi!",
-      "UnitTalk_HIN": "इस शरीर की हालत में तो हम ट्रेनिंग भी कर सकते हैं!",
       "TalkTime": 0.03
     }
   ]

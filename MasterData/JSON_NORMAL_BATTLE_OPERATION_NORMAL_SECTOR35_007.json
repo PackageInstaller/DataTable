@@ -1,0 +1,57 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_HOURGLASS_STARDUST_BLACK_OPERATION_08",// 수집자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_VOIDMAID_SHIELD_BLACK_OPERATION_08",// 모방자 : 메이드
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "ChangeAdjustType": "NUAT_MOON" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_HOURGLASS_STARDUST_BLACK_OPERATION_08",// 수집자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON" //메인 속성 타입
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_HOURGLASS_STARDUST_BLACK_OPERATION_08",// 수집자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_CONSIDER_ELITEWORM_BLACK_ELITE_MU_OPERATION_PASSIVE9_08",// 번뇌의 숙고자(철벽의 본능)
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_MOON" //메인 속성 타입
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_HOURGLASS_STARDUST_BLACK_OPERATION_08",// 수집자
+            "AllSkillAvailable": true,
+            "ChangeAdjustType": "NUAT_MOON" //메인 속성 타입
+          }
+        ]
+      }
+    ]
+  }
+}

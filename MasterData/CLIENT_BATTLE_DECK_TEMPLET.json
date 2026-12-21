@@ -1058,7 +1058,9 @@
         },
         {
           "BattleDeckID" : 1001007008,
-          "OrbitalArraySlotType" : "ST_LOCK",
+          "OrbitalArraySlotType" : "ST_NPC",
+          "OrbitalArraySkillId" : 102,
+          "OrbitalArrayLevel" : 1,
           "DeckUnitData" : 
           [
             {
@@ -1105,7 +1107,9 @@
         },
         {
           "BattleDeckID" : 1001007009,
-          "OrbitalArraySlotType" : "ST_LOCK",
+          "OrbitalArraySlotType" : "ST_NPC",
+          "OrbitalArraySkillId" : 102,
+          "OrbitalArrayLevel" : 1,
           "DeckUnitData" : 
           [
             {
@@ -1152,7 +1156,9 @@
         },
         {
           "BattleDeckID" : 1001007010,
-          "OrbitalArraySlotType" : "ST_LOCK",
+          "OrbitalArraySlotType" : "ST_NPC",
+          "OrbitalArraySkillId" : 104,
+          "OrbitalArrayLevel" : 1,
           "DeckUnitData" : 
           [
             {
@@ -1182,6 +1188,245 @@
 
             {
               "DeckSlotType" : "ST_LOCK"
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 1001008002,
+          "OrbitalArraySlotType" : "ST_NPC",
+          "OrbitalArraySkillId" : 102,
+          "OrbitalArrayLevel" : 1,
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1058,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1033,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1001,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 1001008004,
+          "OrbitalArraySlotType" : "ST_NPC",
+          "OrbitalArraySkillId" : 102,
+          "OrbitalArrayLevel" : 1,
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1001,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1003,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1002,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1031,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 1001008006,
+          "OrbitalArraySlotType" : "ST_NPC",
+          "OrbitalArraySkillId" : 102,
+          "OrbitalArrayLevel" : 1,
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1001,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1003,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1002,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1031,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 1001008007,
+          "OrbitalArraySlotType" : "ST_NPC",
+          "OrbitalArraySkillId" : 102,
+          "OrbitalArrayLevel" : 1,
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1001,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1003,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1002,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1031,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 1001008008,
+          "OrbitalArraySlotType" : "ST_NPC",
+          "OrbitalArraySkillId" : 102,
+          "OrbitalArrayLevel" : 1,
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1001,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1003,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1002,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1031,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
             }
           ]
         },
@@ -34857,7 +35102,7 @@
           "DeckUnitData" : 
           [
             {
-              "DeckSlotType" : "ST_GUEST",
+              "DeckSlotType" : "ST_NPC",
               "DeckLeader" : true,
               "SlotUnitLevel" : 10,
               "SlotUnitId" : 1031,
@@ -34868,7 +35113,7 @@
             },
 
             {
-              "DeckSlotType" : "ST_GUEST",
+              "DeckSlotType" : "ST_NPC",
               "SlotUnitLevel" : 10,
               "SlotUnitId" : 1015,
               "LimitBreakValue" : 3,
@@ -34892,7 +35137,7 @@
           "DeckUnitData" : 
           [
             {
-              "DeckSlotType" : "ST_GUEST",
+              "DeckSlotType" : "ST_NPC",
               "DeckLeader" : true,
               "SlotUnitLevel" : 40,
               "SlotUnitId" : 1031,
@@ -34921,7 +35166,7 @@
           "DeckUnitData" : 
           [
             {
-              "DeckSlotType" : "ST_GUEST",
+              "DeckSlotType" : "ST_NPC",
               "DeckLeader" : true,
               "SlotUnitLevel" : 60,
               "SlotUnitId" : 1031,
@@ -34932,7 +35177,7 @@
             },
 
             {
-              "DeckSlotType" : "ST_GUEST",
+              "DeckSlotType" : "ST_NPC",
               "SlotUnitLevel" : 60,
               "SlotUnitId" : 1015,
               "LimitBreakValue" : 3,
@@ -34942,7 +35187,7 @@
             },
 
             {
-              "DeckSlotType" : "ST_GUEST",
+              "DeckSlotType" : "ST_NPC",
               "SlotUnitLevel" : 60,
               "SlotUnitId" : 1023,
               "LimitBreakValue" : 3,
@@ -34952,7 +35197,7 @@
             },
 
             {
-              "DeckSlotType" : "ST_GUEST",
+              "DeckSlotType" : "ST_NPC",
               "SlotUnitLevel" : 60,
               "SlotUnitId" : 1024,
               "LimitBreakValue" : 3,
@@ -37253,6 +37498,164 @@
           ]
         },
         {
+          "BattleDeckID" : 21901006,
+          "OrbitalArraySlotType" : "ST_LOCK",
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1040,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1052,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 21901009,
+          "OrbitalArraySlotType" : "ST_LOCK",
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1040,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1039,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1052,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 21901011,
+          "OrbitalArraySlotType" : "ST_LOCK",
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1040,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1039,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1052,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 21901014,
+          "OrbitalArraySlotType" : "ST_LOCK",
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1040,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1039,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1052,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            }
+          ]
+        },
+        {
           "BattleDeckID" : 21501003,
           "OrbitalArraySlotType" : "ST_NPC",
           "OrbitalArraySkillId" : 102,
@@ -37698,6 +38101,497 @@
 
             {
               "DeckSlotType" : "ST_LOCK"
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 22201006,
+          "OrbitalArraySlotType" : "ST_LOCK",
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1059,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 6000,
+              "BaseSkillLevel" : 1,
+              "SpecialSkillLevel" : 1,
+              "HyperSkillLevel" : 1
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1060,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 22201007,
+          "OrbitalArraySlotType" : "ST_LOCK",
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1059,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 6000,
+              "BaseSkillLevel" : 1,
+              "SpecialSkillLevel" : 1,
+              "HyperSkillLevel" : 1
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1060,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 22201011,
+          "OrbitalArraySlotType" : "ST_LOCK",
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1059,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 6000,
+              "BaseSkillLevel" : 1,
+              "SpecialSkillLevel" : 1,
+              "HyperSkillLevel" : 1
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1060,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 22301004,
+          "OrbitalArraySlotType" : "ST_LOCK",
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1020,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 22401002,
+          "OrbitalArraySlotType" : "ST_NPC",
+          "OrbitalArraySkillId" : 102,
+          "OrbitalArrayLevel" : 1,
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1058,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1033,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1001,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 22401004,
+          "OrbitalArraySlotType" : "ST_NPC",
+          "OrbitalArraySkillId" : 102,
+          "OrbitalArrayLevel" : 1,
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1001,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1003,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1002,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1031,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 22401006,
+          "OrbitalArraySlotType" : "ST_NPC",
+          "OrbitalArraySkillId" : 102,
+          "OrbitalArrayLevel" : 1,
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1001,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1003,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1002,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1031,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 22401007,
+          "OrbitalArraySlotType" : "ST_NPC",
+          "OrbitalArraySkillId" : 102,
+          "OrbitalArrayLevel" : 1,
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1001,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1003,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1002,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1031,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 22401008,
+          "OrbitalArraySlotType" : "ST_NPC",
+          "OrbitalArraySkillId" : 102,
+          "OrbitalArrayLevel" : 1,
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1001,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1003,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1002,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1031,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 22501014,
+          "OrbitalArraySlotType" : "ST_LOCK",
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1005,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 22501016,
+          "OrbitalArraySlotType" : "ST_LOCK",
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 6000,
+              "BaseSkillLevel" : 1,
+              "SpecialSkillLevel" : 1,
+              "HyperSkillLevel" : 1
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1064,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            },
+
+            {
+              "DeckSlotType" : "ST_LOCK"
+            }
+          ]
+        },
+        {
+          "BattleDeckID" : 22501019,
+          "OrbitalArraySlotType" : "ST_LOCK",
+          "DeckUnitData" : 
+          [
+            {
+              "DeckSlotType" : "ST_NPC",
+              "DeckLeader" : true,
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1065,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 6000,
+              "BaseSkillLevel" : 1,
+              "SpecialSkillLevel" : 1,
+              "HyperSkillLevel" : 1
+            },
+
+            {
+              "DeckSlotType" : "ST_NPC",
+              "SlotUnitLevel" : 100,
+              "SlotUnitId" : 1064,
+              "LimitBreakValue" : 3,
+              "BaseSkillLevel" : 10,
+              "SpecialSkillLevel" : 10,
+              "HyperSkillLevel" : 10
             },
 
             {

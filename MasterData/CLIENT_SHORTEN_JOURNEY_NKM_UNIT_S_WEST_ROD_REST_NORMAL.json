@@ -11,7 +11,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_REST",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "NORMAL"
     },
     {
@@ -32,7 +32,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color>ดูเหมือนจะหลับสบายตลอดคืนเลยนะ",
       "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> sepertinya tidur nyenyak semalam.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> dường như đã có một giấc ngủ ngon đêm qua.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> को पिछली रात अच्छी नींद आई लगती है।",
       "TalkTime": 0.03
     }
   ]

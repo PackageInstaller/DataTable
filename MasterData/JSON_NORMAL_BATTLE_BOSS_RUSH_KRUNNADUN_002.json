@@ -1,0 +1,47 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A", 
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_SCAVENGER_CROSSBOW_BLACK_ELITE_BOSS_RUSH_02",
+            "AllSkillAvailable": true,
+            "IsElite": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            "AddStatData": {
+              "NST_ATK": -3200, // -400레벨
+              "NST_HP": -21600, // -300레벨
+            }
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_CRUNNADUN_AXE_BLACK_BOSS_RUSH_02",
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            "AddStatData": {
+              "NST_ATK": -4400, // -400레벨
+              "NST_HP": -37800, // -200레벨
+            },
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_SCAVENGER_WAND_BLACK_ELITE_BOSS_RUSH_02",
+            "AllSkillAvailable": true,
+            "IsElite": true,
+            "ChangeAdjustType": "NUAT_MOON",
+            "AddStatData": {
+              "NST_ATK": -3200, // -400레벨
+              "NST_HP": -21600, // -300레벨
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

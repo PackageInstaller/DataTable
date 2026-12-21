@@ -847,7 +847,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "VOYAGER_STRANIS_SPECIAL_DESC",
-          "SkillLevelSE" : ["COND_VOYAGER_STRANIS_SPECIAL_01_01"]
+          "SkillLevelSE" : ["COND_VOYAGER_STRANIS_SPECIAL_01_01", "COND_VOYAGER_STRANIS_SPECIAL_01_02"]
         },
         {
           "SkillLevelGroupID" : 10012,
@@ -1040,7 +1040,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "VOYAGER_STRANIS_HYPER_DESC",
-          "SkillLevelSE" : ["COND_VOYAGER_STRANIS_HYPER_01_01"]
+          "SkillLevelSE" : ["COND_VOYAGER_STRANIS_HYPER_01_01", "COND_VOYAGER_STRANIS_HYPER_01_02"]
         },
         {
           "SkillLevelGroupID" : 10013,
@@ -1244,9 +1244,9 @@
         {
           "SkillLevelGroupID" : 10014,
           "SkillLevelValue" : 2,
-          "SkillLevelName" : "VOYAGER_STRANIS_UNIQUE_PASSIVE_NAME_01",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "VOYAGER_STRANIS_UNIQUE_PASSIVE_DESC_02",
-          "SkillLevelSE" : ["COND_VOYAGER_STRANIS_UNIQUE_PASSIVE_02_01"],
+          "SkillLevelSE" : ["COND_VOYAGER_STRANIS_UNIQUE_PASSIVE_02_01", "COND_VOYAGER_STRANIS_UNIQUE_PASSIVE_02_02"],
           "SkillLevelStat" : 
           [
             {
@@ -1258,7 +1258,7 @@
         {
           "SkillLevelGroupID" : 10014,
           "SkillLevelValue" : 3,
-          "SkillLevelName" : "VOYAGER_STRANIS_UNIQUE_PASSIVE_NAME_02",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "VOYAGER_STRANIS_UNIQUE_PASSIVE_DESC_03",
           "SkillLevelSE" : ["COND_VOYAGER_STRANIS_UNIQUE_PASSIVE_03_01"],
           "SkillLevelStat" : 
@@ -1272,7 +1272,7 @@
         {
           "SkillLevelGroupID" : 10014,
           "SkillLevelValue" : 4,
-          "SkillLevelName" : "VOYAGER_STRANIS_UNIQUE_PASSIVE_NAME_03",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "VOYAGER_STRANIS_UNIQUE_PASSIVE_DESC_04",
           "SkillLevelSE" : ["COND_VOYAGER_STRANIS_UNIQUE_PASSIVE_04_01"],
           "SkillLevelStat" : 
@@ -2115,7 +2115,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "VOYAGER_ORACLE_SPECIAL_DESC",
-          "SkillLevelSE" : ["COND_VOYAGER_ORACLE_SPECIAL_01_01"]
+          "SkillLevelSE" : ["COND_VOYAGER_ORACLE_SPECIAL_01_01", "COND_VOYAGER_ORACLE_SPECIAL_01_02", "COND_VOYAGER_ORACLE_SPECIAL_01_03", "COND_VOYAGER_ORACLE_SPECIAL_01_04"]
         },
         {
           "SkillLevelGroupID" : 10032,
@@ -2308,7 +2308,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "VOYAGER_ORACLE_HYPER_DESC",
-          "SkillLevelSE" : ["COND_VOYAGER_ORACLE_HYPER_01_01"]
+          "SkillLevelSE" : ["COND_VOYAGER_ORACLE_HYPER_01_01", "COND_VOYAGER_ORACLE_HYPER_01_02"]
         },
         {
           "SkillLevelGroupID" : 10033,
@@ -2512,9 +2512,9 @@
         {
           "SkillLevelGroupID" : 10034,
           "SkillLevelValue" : 2,
-          "SkillLevelName" : "VOYAGER_ORACLE_UNIQUE_PASSIVE_NAME_01",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "VOYAGER_ORACLE_UNIQUE_PASSIVE_DESC_02",
-          "SkillLevelSE" : ["COND_VOYAGER_ORACLE_UNIQUE_PASSIVE_02_01"],
+          "SkillLevelSE" : ["COND_VOYAGER_ORACLE_UNIQUE_PASSIVE_02_01", "COND_VOYAGER_ORACLE_UNIQUE_PASSIVE_02_02", "COND_VOYAGER_ORACLE_UNIQUE_PASSIVE_02_03", "COND_VOYAGER_ORACLE_UNIQUE_PASSIVE_02_04"],
           "SkillLevelStat" : 
           [
             {
@@ -2526,7 +2526,7 @@
         {
           "SkillLevelGroupID" : 10034,
           "SkillLevelValue" : 3,
-          "SkillLevelName" : "VOYAGER_ORACLE_UNIQUE_PASSIVE_NAME_02",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "VOYAGER_ORACLE_UNIQUE_PASSIVE_DESC_03",
           "SkillLevelSE" : ["COND_VOYAGER_ORACLE_UNIQUE_PASSIVE_03_01"],
           "SkillLevelStat" : 
@@ -2540,7 +2540,7 @@
         {
           "SkillLevelGroupID" : 10034,
           "SkillLevelValue" : 4,
-          "SkillLevelName" : "VOYAGER_ORACLE_UNIQUE_PASSIVE_NAME_03",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "VOYAGER_ORACLE_UNIQUE_PASSIVE_DESC_04",
           "SkillLevelSE" : ["COND_VOYAGER_ORACLE_UNIQUE_PASSIVE_04_01"],
           "SkillLevelStat" : 
@@ -4823,7 +4823,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "KINGDOM_KNIGHT_HYPER_DESC",
-          "SkillLevelSE" : ["COND_KINGDOM_KNIGHT_HYPER_01_01", "COND_KINGDOM_KNIGHT_HYPER_01_02"]
+          "SkillLevelSE" : ["COND_KINGDOM_KNIGHT_HYPER_01_01", "COND_KINGDOM_KNIGHT_HYPER_01_02", "COND_KINGDOM_KNIGHT_HYPER_01_03"]
         },
         {
           "SkillLevelGroupID" : 10103,
@@ -5027,9 +5027,9 @@
         {
           "SkillLevelGroupID" : 10104,
           "SkillLevelValue" : 2,
-          "SkillLevelName" : "KINGDOM_KNIGHT_UNIQUE_PASSIVE_NAME_01",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "KINGDOM_KNIGHT_UNIQUE_PASSIVE_DESC_02",
-          "SkillLevelSE" : ["COND_KINGDOM_KNIGHT_UNIQUE_PASSIVE_02_01"],
+          "SkillLevelSE" : ["COND_KINGDOM_KNIGHT_UNIQUE_PASSIVE_02_01", "COND_KINGDOM_KNIGHT_UNIQUE_PASSIVE_02_02", "COND_KINGDOM_KNIGHT_UNIQUE_PASSIVE_02_03", "COND_KINGDOM_KNIGHT_UNIQUE_PASSIVE_02_04", "COND_KINGDOM_KNIGHT_UNIQUE_PASSIVE_02_05", "COND_KINGDOM_KNIGHT_UNIQUE_PASSIVE_02_06"],
           "SkillLevelStat" : 
           [
             {
@@ -5041,7 +5041,7 @@
         {
           "SkillLevelGroupID" : 10104,
           "SkillLevelValue" : 3,
-          "SkillLevelName" : "KINGDOM_KNIGHT_UNIQUE_PASSIVE_NAME_02",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "KINGDOM_KNIGHT_UNIQUE_PASSIVE_DESC_03",
           "SkillLevelSE" : ["COND_KINGDOM_KNIGHT_UNIQUE_PASSIVE_03_01"],
           "SkillLevelStat" : 
@@ -5055,7 +5055,7 @@
         {
           "SkillLevelGroupID" : 10104,
           "SkillLevelValue" : 4,
-          "SkillLevelName" : "KINGDOM_KNIGHT_UNIQUE_PASSIVE_NAME_03",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "KINGDOM_KNIGHT_UNIQUE_PASSIVE_DESC_04",
           "SkillLevelSE" : ["COND_KINGDOM_KNIGHT_UNIQUE_PASSIVE_04_01"],
           "SkillLevelStat" : 
@@ -5898,7 +5898,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "KINGDOM_PRAY_SPECIAL_DESC",
-          "SkillLevelSE" : ["COND_KINGDOM_PRAY_SPECIAL_01_01"]
+          "SkillLevelSE" : ["COND_KINGDOM_PRAY_SPECIAL_01_01", "COND_KINGDOM_PRAY_SPECIAL_01_02", "COND_KINGDOM_PRAY_SPECIAL_01_03"]
         },
         {
           "SkillLevelGroupID" : 10132,
@@ -6091,7 +6091,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "KINGDOM_PRAY_HYPER_DESC",
-          "SkillLevelSE" : ["COND_KINGDOM_PRAY_HYPER_01_01"]
+          "SkillLevelSE" : ["COND_KINGDOM_PRAY_HYPER_01_01", "COND_KINGDOM_PRAY_HYPER_01_02", "COND_KINGDOM_PRAY_HYPER_01_03", "COND_KINGDOM_PRAY_HYPER_01_04"]
         },
         {
           "SkillLevelGroupID" : 10133,
@@ -6295,9 +6295,9 @@
         {
           "SkillLevelGroupID" : 10134,
           "SkillLevelValue" : 2,
-          "SkillLevelName" : "KINGDOM_PRAY_UNIQUE_PASSIVE_NAME_01",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "KINGDOM_PRAY_UNIQUE_PASSIVE_DESC_02",
-          "SkillLevelSE" : ["COND_KINGDOM_PRAY_UNIQUE_PASSIVE_02_01"],
+          "SkillLevelSE" : ["COND_KINGDOM_PRAY_UNIQUE_PASSIVE_02_01", "COND_KINGDOM_PRAY_UNIQUE_PASSIVE_02_02", "COND_KINGDOM_PRAY_UNIQUE_PASSIVE_02_03", "COND_KINGDOM_PRAY_UNIQUE_PASSIVE_02_04", "COND_KINGDOM_PRAY_UNIQUE_PASSIVE_02_05", "COND_KINGDOM_PRAY_UNIQUE_PASSIVE_02_06", "COND_KINGDOM_PRAY_UNIQUE_PASSIVE_02_07"],
           "SkillLevelStat" : 
           [
             {
@@ -6309,7 +6309,7 @@
         {
           "SkillLevelGroupID" : 10134,
           "SkillLevelValue" : 3,
-          "SkillLevelName" : "KINGDOM_PRAY_UNIQUE_PASSIVE_NAME_02",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "KINGDOM_PRAY_UNIQUE_PASSIVE_DESC_03",
           "SkillLevelSE" : ["COND_KINGDOM_PRAY_UNIQUE_PASSIVE_03_01"],
           "SkillLevelStat" : 
@@ -6323,7 +6323,7 @@
         {
           "SkillLevelGroupID" : 10134,
           "SkillLevelValue" : 4,
-          "SkillLevelName" : "KINGDOM_PRAY_UNIQUE_PASSIVE_NAME_03",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "KINGDOM_PRAY_UNIQUE_PASSIVE_DESC_04",
           "SkillLevelSE" : ["COND_KINGDOM_PRAY_UNIQUE_PASSIVE_04_01"],
           "SkillLevelStat" : 
@@ -10074,7 +10074,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "EASTERN_OWL_SPECIAL_DESC",
-          "SkillLevelSE" : ["COND_EASTERN_OWL_SPECIAL_01_01", "COND_EASTERN_OWL_SPECIAL_01_02"]
+          "SkillLevelSE" : ["COND_EASTERN_OWL_SPECIAL_01_01", "COND_EASTERN_OWL_SPECIAL_01_02", "COND_EASTERN_OWL_SPECIAL_01_03", "COND_EASTERN_OWL_SPECIAL_01_04", "COND_EASTERN_OWL_SPECIAL_01_05"]
         },
         {
           "SkillLevelGroupID" : 10192,
@@ -10267,7 +10267,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "EASTERN_OWL_HYPER_DESC",
-          "SkillLevelSE" : ["COND_EASTERN_OWL_HYPER_01_01", "COND_EASTERN_OWL_HYPER_01_02"]
+          "SkillLevelSE" : ["COND_EASTERN_OWL_HYPER_01_01", "COND_EASTERN_OWL_HYPER_01_02", "COND_EASTERN_OWL_HYPER_01_03", "COND_EASTERN_OWL_HYPER_01_04"]
         },
         {
           "SkillLevelGroupID" : 10193,
@@ -10471,9 +10471,9 @@
         {
           "SkillLevelGroupID" : 10194,
           "SkillLevelValue" : 2,
-          "SkillLevelName" : "EASTERN_OWL_UNIQUE_PASSIVE_NAME_01",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "EASTERN_OWL_UNIQUE_PASSIVE_DESC_02",
-          "SkillLevelSE" : ["COND_EASTERN_OWL_UNIQUE_PASSIVE_02_01"],
+          "SkillLevelSE" : ["COND_EASTERN_OWL_UNIQUE_PASSIVE_02_01", "COND_EASTERN_OWL_UNIQUE_PASSIVE_02_02", "COND_EASTERN_OWL_UNIQUE_PASSIVE_02_03", "COND_EASTERN_OWL_UNIQUE_PASSIVE_02_04"],
           "SkillLevelStat" : 
           [
             {
@@ -10485,7 +10485,7 @@
         {
           "SkillLevelGroupID" : 10194,
           "SkillLevelValue" : 3,
-          "SkillLevelName" : "EASTERN_OWL_UNIQUE_PASSIVE_NAME_02",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "EASTERN_OWL_UNIQUE_PASSIVE_DESC_03",
           "SkillLevelSE" : ["COND_EASTERN_OWL_UNIQUE_PASSIVE_03_01"],
           "SkillLevelStat" : 
@@ -10499,13 +10499,640 @@
         {
           "SkillLevelGroupID" : 10194,
           "SkillLevelValue" : 4,
-          "SkillLevelName" : "EASTERN_OWL_UNIQUE_PASSIVE_NAME_03",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "EASTERN_OWL_UNIQUE_PASSIVE_DESC_04",
           "SkillLevelSE" : ["COND_EASTERN_OWL_UNIQUE_PASSIVE_04_01"],
           "SkillLevelStat" : 
           [
             {
               "SkillLevelStatType" : "NST_NV_RATE_HP",
+              "SkillLevelStatRate" : 1500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10201,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "APOSTLE_GILLE_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_ATTACK_01_01", "COND_APOSTLE_GILLE_ATTACK_01_02", "COND_APOSTLE_GILLE_ATTACK_01_03"]
+        },
+        {
+          "SkillLevelGroupID" : 10201,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "APOSTLE_GILLE_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_ATTACK_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10201,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "APOSTLE_GILLE_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_ATTACK_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10201,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "APOSTLE_GILLE_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_ATTACK_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10201,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "APOSTLE_GILLE_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_ATTACK_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10201,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "APOSTLE_GILLE_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_ATTACK_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10201,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "APOSTLE_GILLE_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_ATTACK_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10201,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "APOSTLE_GILLE_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_ATTACK_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10201,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "APOSTLE_GILLE_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_ATTACK_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10201,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "APOSTLE_GILLE_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_ATTACK_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10202,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "APOSTLE_GILLE_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_SPECIAL_01_01", "COND_APOSTLE_GILLE_SPECIAL_01_02", "COND_APOSTLE_GILLE_SPECIAL_01_03", "COND_APOSTLE_GILLE_SPECIAL_01_04", "COND_APOSTLE_GILLE_SPECIAL_01_05", "COND_APOSTLE_GILLE_SPECIAL_01_06"]
+        },
+        {
+          "SkillLevelGroupID" : 10202,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "APOSTLE_GILLE_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_SPECIAL_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10202,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "APOSTLE_GILLE_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_SPECIAL_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10202,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "APOSTLE_GILLE_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_SPECIAL_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10202,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "APOSTLE_GILLE_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_SPECIAL_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10202,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "APOSTLE_GILLE_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_SPECIAL_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10202,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "APOSTLE_GILLE_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_SPECIAL_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10202,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "APOSTLE_GILLE_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_SPECIAL_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10202,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "APOSTLE_GILLE_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_SPECIAL_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10202,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@5",
+          "SkillLevelDesc" : "APOSTLE_GILLE_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_SPECIAL_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10203,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "APOSTLE_GILLE_HYPER_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_HYPER_01_01", "COND_APOSTLE_GILLE_HYPER_01_02", "COND_APOSTLE_GILLE_HYPER_01_03", "COND_APOSTLE_GILLE_HYPER_01_04", "COND_APOSTLE_GILLE_HYPER_01_05"]
+        },
+        {
+          "SkillLevelGroupID" : 10203,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "APOSTLE_GILLE_HYPER_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_HYPER_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10203,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "APOSTLE_GILLE_HYPER_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_HYPER_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10203,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "APOSTLE_GILLE_HYPER_DESC",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10203,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "APOSTLE_GILLE_HYPER_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_HYPER_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 40
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10203,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "APOSTLE_GILLE_HYPER_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_HYPER_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10203,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "APOSTLE_GILLE_HYPER_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_HYPER_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 72
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 102
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10203,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "APOSTLE_GILLE_HYPER_DESC",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 148
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10203,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "APOSTLE_GILLE_HYPER_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_HYPER_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 184
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 12
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10203,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@5",
+          "SkillLevelDesc" : "APOSTLE_GILLE_HYPER_DESC",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_HYPER_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 220
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 18
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10204,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "APOSTLE_GILLE_UNIQUE_PASSIVE_DESC_01",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_UNIQUE_PASSIVE_01_01", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_01_02", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_01_03", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_01_04", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_01_05", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_01_06", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_01_07", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_01_08", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_01_09", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_01_10", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_01_11", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_01_12"]
+        },
+        {
+          "SkillLevelGroupID" : 10204,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "APOSTLE_GILLE_UNIQUE_PASSIVE_DESC_02",
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10204,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "APOSTLE_GILLE_UNIQUE_PASSIVE_DESC_03",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_UNIQUE_PASSIVE_03_01", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_03_02", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_03_03", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_03_04", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_03_05"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 1000
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10204,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "APOSTLE_GILLE_UNIQUE_PASSIVE_DESC_04",
+          "SkillLevelSE" : ["COND_APOSTLE_GILLE_UNIQUE_PASSIVE_04_01", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_04_02", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_04_03", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_04_04", "COND_APOSTLE_GILLE_UNIQUE_PASSIVE_04_05"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
               "SkillLevelStatRate" : 1500
             }
           ]
@@ -10708,7 +11335,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "MAGICIAN_DRUID_SPECIAL_DESC",
-          "SkillLevelSE" : ["COND_MAGICIAN_DRUID_SPECIAL_01_01", "COND_MAGICIAN_DRUID_SPECIAL_01_02"]
+          "SkillLevelSE" : ["COND_MAGICIAN_DRUID_SPECIAL_01_01", "COND_MAGICIAN_DRUID_SPECIAL_01_02", "COND_MAGICIAN_DRUID_SPECIAL_01_03"]
         },
         {
           "SkillLevelGroupID" : 10212,
@@ -10901,7 +11528,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "MAGICIAN_DRUID_HYPER_DESC",
-          "SkillLevelSE" : ["COND_MAGICIAN_DRUID_HYPER_01_01"]
+          "SkillLevelSE" : ["COND_MAGICIAN_DRUID_HYPER_01_01", "COND_MAGICIAN_DRUID_HYPER_01_02", "COND_MAGICIAN_DRUID_HYPER_01_03"]
         },
         {
           "SkillLevelGroupID" : 10213,
@@ -11105,9 +11732,9 @@
         {
           "SkillLevelGroupID" : 10214,
           "SkillLevelValue" : 2,
-          "SkillLevelName" : "MAGICIAN_DRUID_UNIQUE_PASSIVE_NAME_01",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "MAGICIAN_DRUID_UNIQUE_PASSIVE_DESC_02",
-          "SkillLevelSE" : ["COND_MAGICIAN_DRUID_UNIQUE_PASSIVE_02_01"],
+          "SkillLevelSE" : ["COND_MAGICIAN_DRUID_UNIQUE_PASSIVE_02_01", "COND_MAGICIAN_DRUID_UNIQUE_PASSIVE_02_02", "COND_MAGICIAN_DRUID_UNIQUE_PASSIVE_02_03", "COND_MAGICIAN_DRUID_UNIQUE_PASSIVE_02_04"],
           "SkillLevelStat" : 
           [
             {
@@ -11119,7 +11746,7 @@
         {
           "SkillLevelGroupID" : 10214,
           "SkillLevelValue" : 3,
-          "SkillLevelName" : "MAGICIAN_DRUID_UNIQUE_PASSIVE_NAME_02",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "MAGICIAN_DRUID_UNIQUE_PASSIVE_DESC_03",
           "SkillLevelSE" : ["COND_MAGICIAN_DRUID_UNIQUE_PASSIVE_03_01"],
           "SkillLevelStat" : 
@@ -11133,7 +11760,7 @@
         {
           "SkillLevelGroupID" : 10214,
           "SkillLevelValue" : 4,
-          "SkillLevelName" : "MAGICIAN_DRUID_UNIQUE_PASSIVE_NAME_03",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "MAGICIAN_DRUID_UNIQUE_PASSIVE_DESC_04",
           "SkillLevelSE" : ["COND_MAGICIAN_DRUID_UNIQUE_PASSIVE_04_01"],
           "SkillLevelStat" : 
@@ -13723,7 +14350,7 @@
         {
           "SkillLevelGroupID" : 10271,
           "SkillLevelValue" : 5,
-          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
           "SkillLevelDesc" : "RECON_AMULET_ATTACK_DESC",
           "SkillLevelSE" : ["COND_RECON_AMULET_ATTACK_05_01"],
           "SkillReqItem" : 
@@ -13790,7 +14417,7 @@
         {
           "SkillLevelGroupID" : 10271,
           "SkillLevelValue" : 8,
-          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
           "SkillLevelDesc" : "RECON_AMULET_ATTACK_DESC",
           "SkillLevelSE" : ["COND_RECON_AMULET_ATTACK_08_01"],
           "SkillReqItem" : 
@@ -13814,7 +14441,7 @@
         {
           "SkillLevelGroupID" : 10271,
           "SkillLevelValue" : 9,
-          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
           "SkillLevelDesc" : "RECON_AMULET_ATTACK_DESC",
           "SkillLevelSE" : ["COND_RECON_AMULET_ATTACK_09_01"],
           "SkillReqItem" : 
@@ -13838,7 +14465,7 @@
         {
           "SkillLevelGroupID" : 10271,
           "SkillLevelValue" : 10,
-          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelName" : "SI_DAMAGE_UP@@5",
           "SkillLevelDesc" : "RECON_AMULET_ATTACK_DESC",
           "SkillLevelSE" : ["COND_RECON_AMULET_ATTACK_10_01"],
           "SkillReqItem" : 
@@ -13864,7 +14491,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "RECON_AMULET_SPECIAL_DESC",
-          "SkillLevelSE" : ["COND_RECON_AMULET_SPECIAL_01_01", "COND_RECON_AMULET_SPECIAL_01_02"]
+          "SkillLevelSE" : ["COND_RECON_AMULET_SPECIAL_01_01"]
         },
         {
           "SkillLevelGroupID" : 10272,
@@ -13883,7 +14510,7 @@
         {
           "SkillLevelGroupID" : 10272,
           "SkillLevelValue" : 3,
-          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
           "SkillLevelDesc" : "RECON_AMULET_SPECIAL_DESC",
           "SkillLevelSE" : ["COND_RECON_AMULET_SPECIAL_03_01"],
           "SkillReqItem" : 
@@ -13897,7 +14524,7 @@
         {
           "SkillLevelGroupID" : 10272,
           "SkillLevelValue" : 4,
-          "SkillLevelName" : "SI_FREEZING_ACTIVE_RATE_UP@@10",
+          "SkillLevelName" : "SI_RECON_AMULET_1_ACTIVE_RATE_UP@@10",
           "SkillLevelDesc" : "RECON_AMULET_SPECIAL_DESC_01",
           "SkillLevelSE" : ["COND_RECON_AMULET_SPECIAL_04_01"],
           "SkillReqItem" : 
@@ -13916,7 +14543,7 @@
         {
           "SkillLevelGroupID" : 10272,
           "SkillLevelValue" : 5,
-          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
           "SkillLevelDesc" : "RECON_AMULET_SPECIAL_DESC_01",
           "SkillLevelSE" : ["COND_RECON_AMULET_SPECIAL_05_01"],
           "SkillReqItem" : 
@@ -13935,9 +14562,9 @@
         {
           "SkillLevelGroupID" : 10272,
           "SkillLevelValue" : 6,
-          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
           "SkillLevelDesc" : "RECON_AMULET_SPECIAL_DESC_01",
-          "SkillLevelCoolTurnReduce" : 1,
+          "SkillLevelSE" : ["COND_RECON_AMULET_SPECIAL_06_01"],
           "SkillReqItem" : 
           [
             {
@@ -13983,7 +14610,7 @@
         {
           "SkillLevelGroupID" : 10272,
           "SkillLevelValue" : 8,
-          "SkillLevelName" : "SI_FREEZING_ACTIVE_RATE_UP@@15",
+          "SkillLevelName" : "SI_RECON_AMULET_1_ACTIVE_RATE_UP@@15",
           "SkillLevelDesc" : "RECON_AMULET_SPECIAL_DESC_02",
           "SkillLevelSE" : ["COND_RECON_AMULET_SPECIAL_08_01"],
           "SkillReqItem" : 
@@ -14057,7 +14684,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "RECON_AMULET_HYPER_DESC",
-          "SkillLevelSE" : ["COND_RECON_AMULET_HYPER_01_01", "COND_RECON_AMULET_HYPER_01_02"]
+          "SkillLevelSE" : ["COND_RECON_AMULET_HYPER_01_01", "COND_RECON_AMULET_HYPER_01_02", "COND_RECON_AMULET_HYPER_01_03", "COND_RECON_AMULET_HYPER_01_04", "COND_RECON_AMULET_HYPER_01_05"]
         },
         {
           "SkillLevelGroupID" : 10273,
@@ -14076,7 +14703,7 @@
         {
           "SkillLevelGroupID" : 10273,
           "SkillLevelValue" : 3,
-          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
           "SkillLevelDesc" : "RECON_AMULET_HYPER_DESC",
           "SkillLevelSE" : ["COND_RECON_AMULET_HYPER_03_01"],
           "SkillReqItem" : 
@@ -14109,7 +14736,7 @@
         {
           "SkillLevelGroupID" : 10273,
           "SkillLevelValue" : 5,
-          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
           "SkillLevelDesc" : "RECON_AMULET_HYPER_DESC_01",
           "SkillLevelSE" : ["COND_RECON_AMULET_HYPER_05_01"],
           "SkillReqItem" : 
@@ -14128,9 +14755,9 @@
         {
           "SkillLevelGroupID" : 10273,
           "SkillLevelValue" : 6,
-          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
           "SkillLevelDesc" : "RECON_AMULET_HYPER_DESC_01",
-          "SkillLevelCoolTurnReduce" : 1,
+          "SkillLevelSE" : ["COND_RECON_AMULET_HYPER_06_01"],
           "SkillReqItem" : 
           [
             {
@@ -14250,12 +14877,12 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "RECON_AMULET_UNIQUE_PASSIVE_DESC_01",
-          "SkillLevelSE" : ["COND_RECON_AMULET_UNIQUE_PASSIVE_01_01"]
+          "SkillLevelSE" : ["COND_RECON_AMULET_UNIQUE_PASSIVE_01_01", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_02", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_03", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_04", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_05", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_06", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_07", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_08", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_09", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_10", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_11", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_12", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_13", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_14", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_15", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_16", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_17", "COND_RECON_AMULET_UNIQUE_PASSIVE_01_18"]
         },
         {
           "SkillLevelGroupID" : 10274,
           "SkillLevelValue" : 2,
-          "SkillLevelName" : "RECON_AMULET_UNIQUE_PASSIVE_NAME_01",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "RECON_AMULET_UNIQUE_PASSIVE_DESC_02",
           "SkillLevelStat" : 
           [
@@ -14268,9 +14895,9 @@
         {
           "SkillLevelGroupID" : 10274,
           "SkillLevelValue" : 3,
-          "SkillLevelName" : "RECON_AMULET_UNIQUE_PASSIVE_NAME_02",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "RECON_AMULET_UNIQUE_PASSIVE_DESC_03",
-          "SkillLevelSE" : ["COND_RECON_AMULET_UNIQUE_PASSIVE_03_01"],
+          "SkillLevelSE" : ["COND_RECON_AMULET_UNIQUE_PASSIVE_03_01", "COND_RECON_AMULET_UNIQUE_PASSIVE_03_02", "COND_RECON_AMULET_UNIQUE_PASSIVE_03_03"],
           "SkillLevelStat" : 
           [
             {
@@ -14282,14 +14909,207 @@
         {
           "SkillLevelGroupID" : 10274,
           "SkillLevelValue" : 4,
-          "SkillLevelName" : "RECON_AMULET_UNIQUE_PASSIVE_NAME_03",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "RECON_AMULET_UNIQUE_PASSIVE_DESC_04",
-          "SkillLevelSE" : ["COND_RECON_AMULET_UNIQUE_PASSIVE_04_01"],
+          "SkillLevelSE" : ["COND_RECON_AMULET_UNIQUE_PASSIVE_04_01", "COND_RECON_AMULET_UNIQUE_PASSIVE_04_02", "COND_RECON_AMULET_UNIQUE_PASSIVE_04_03"],
           "SkillLevelStat" : 
           [
             {
               "SkillLevelStatType" : "NST_NV_RATE_ATK",
               "SkillLevelStatRate" : 1500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10275,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "RECON_AMULET_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_RECON_AMULET_ATTACK2_01_01", "COND_RECON_AMULET_ATTACK2_01_02", "COND_RECON_AMULET_ATTACK2_01_03", "COND_RECON_AMULET_ATTACK2_01_04", "COND_RECON_AMULET_ATTACK2_01_05", "COND_RECON_AMULET_ATTACK2_01_06", "COND_RECON_AMULET_ATTACK2_01_07", "COND_RECON_AMULET_ATTACK2_01_08", "COND_RECON_AMULET_ATTACK2_01_09"]
+        },
+        {
+          "SkillLevelGroupID" : 10275,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "RECON_AMULET_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_RECON_AMULET_ATTACK2_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10275,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "RECON_AMULET_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_RECON_AMULET_ATTACK2_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10275,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "RECON_AMULET_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_RECON_AMULET_ATTACK2_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10275,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "RECON_AMULET_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_RECON_AMULET_ATTACK2_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10275,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "RECON_AMULET_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_RECON_AMULET_ATTACK2_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10275,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "RECON_AMULET_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_RECON_AMULET_ATTACK2_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10275,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "RECON_AMULET_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_RECON_AMULET_ATTACK2_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10275,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "RECON_AMULET_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_RECON_AMULET_ATTACK2_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10275,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@5",
+          "SkillLevelDesc" : "RECON_AMULET_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_RECON_AMULET_ATTACK2_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
             }
           ]
         },
@@ -16586,7 +17406,7 @@
           "SkillLevelValue" : 3,
           "SkillLevelName" : "SI_DAMAGE_UP@@1",
           "SkillLevelDesc" : "BUNNY_KNIGHT_HYPER_DESC",
-          "SkillLevelSE" : ["COND_BUNNY_KNIGHT_HYPER_02_01"],
+          "SkillLevelSE" : ["COND_BUNNY_KNIGHT_HYPER_03_01"],
           "SkillReqItem" : 
           [
             {
@@ -17626,7 +18446,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "WEST_ROD_SPECIAL_DESC",
-          "SkillLevelSE" : ["COND_WEST_ROD_SPECIAL_01_01"]
+          "SkillLevelSE" : ["COND_WEST_ROD_SPECIAL_01_01", "COND_WEST_ROD_SPECIAL_01_02", "COND_WEST_ROD_SPECIAL_01_03", "COND_WEST_ROD_SPECIAL_01_04"]
         },
         {
           "SkillLevelGroupID" : 10342,
@@ -17819,7 +18639,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "WEST_ROD_HYPER_DESC",
-          "SkillLevelSE" : ["COND_WEST_ROD_HYPER_01_01", "COND_WEST_ROD_HYPER_01_02"]
+          "SkillLevelSE" : ["COND_WEST_ROD_HYPER_01_01", "COND_WEST_ROD_HYPER_01_02", "COND_WEST_ROD_HYPER_01_03", "COND_WEST_ROD_HYPER_01_04"]
         },
         {
           "SkillLevelGroupID" : 10343,
@@ -18012,12 +18832,12 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "WEST_ROD_UNIQUE_PASSIVE_DESC_01",
-          "SkillLevelSE" : ["COND_WEST_ROD_UNIQUE_PASSIVE_01_01", "COND_WEST_ROD_UNIQUE_PASSIVE_01_02"]
+          "SkillLevelSE" : ["COND_WEST_ROD_UNIQUE_PASSIVE_01_01", "COND_WEST_ROD_UNIQUE_PASSIVE_01_02", "COND_WEST_ROD_UNIQUE_PASSIVE_01_03", "COND_WEST_ROD_UNIQUE_PASSIVE_01_04", "COND_WEST_ROD_UNIQUE_PASSIVE_01_05", "COND_WEST_ROD_UNIQUE_PASSIVE_01_06", "COND_WEST_ROD_UNIQUE_PASSIVE_01_07"]
         },
         {
           "SkillLevelGroupID" : 10344,
           "SkillLevelValue" : 2,
-          "SkillLevelName" : "WEST_ROD_UNIQUE_PASSIVE_NAME_01",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "WEST_ROD_UNIQUE_PASSIVE_DESC_02",
           "SkillLevelStat" : 
           [
@@ -18030,7 +18850,7 @@
         {
           "SkillLevelGroupID" : 10344,
           "SkillLevelValue" : 3,
-          "SkillLevelName" : "WEST_ROD_UNIQUE_PASSIVE_NAME_02",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "WEST_ROD_UNIQUE_PASSIVE_DESC_03",
           "SkillLevelSE" : ["COND_WEST_ROD_UNIQUE_PASSIVE_03_01"],
           "SkillLevelStat" : 
@@ -18044,13 +18864,1267 @@
         {
           "SkillLevelGroupID" : 10344,
           "SkillLevelValue" : 4,
-          "SkillLevelName" : "WEST_ROD_UNIQUE_PASSIVE_NAME_03",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "WEST_ROD_UNIQUE_PASSIVE_DESC_04",
           "SkillLevelSE" : ["COND_WEST_ROD_UNIQUE_PASSIVE_04_01"],
           "SkillLevelStat" : 
           [
             {
               "SkillLevelStatType" : "NST_NV_RATE_HP",
+              "SkillLevelStatRate" : 1500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10391,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_ATTACK_01_01"]
+        },
+        {
+          "SkillLevelGroupID" : 10391,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_ATTACK_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10391,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_ATTACK_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10391,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_ATTACK_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10391,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_ATTACK_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10391,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_ATTACK_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10391,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_ATTACK_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10391,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_ATTACK_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10391,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_ATTACK_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10391,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_ATTACK_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10392,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_SPECIAL_01_01", "COND_DETECTIVE_PROFESSOR_SPECIAL_01_02", "COND_DETECTIVE_PROFESSOR_SPECIAL_01_03"]
+        },
+        {
+          "SkillLevelGroupID" : 10392,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_SPECIAL_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10392,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_SPECIAL_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10392,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_SPEED_GAUGE_INCREASE_UP@@5",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_SPECIAL_DESC_01",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_SPECIAL_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10392,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_SPECIAL_DESC_01",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_SPECIAL_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10392,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_SPECIAL_DESC_01",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_SPECIAL_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10392,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_SPECIAL_DESC_01",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_SPECIAL_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10392,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_SPEED_GAUGE_INCREASE_UP@@5",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_SPECIAL_DESC_02",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_SPECIAL_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10392,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_SPECIAL_DESC_02",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_SPECIAL_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10392,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@5",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_SPECIAL_DESC_02",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_SPECIAL_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10393,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_HYPER_01_01", "COND_DETECTIVE_PROFESSOR_HYPER_01_02", "COND_DETECTIVE_PROFESSOR_HYPER_01_03"]
+        },
+        {
+          "SkillLevelGroupID" : 10393,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_HYPER_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10393,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_HYPER_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10393,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DETECTIVE_PROFESSOR_2_ACTIVE_RATE_UP@@10",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_HYPER_DESC_01",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_HYPER_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10393,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_HYPER_DESC_01",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_HYPER_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 40
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10393,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_HYPER_DESC_01",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10393,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_HYPER_DESC_01",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_HYPER_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 72
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 102
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10393,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DETECTIVE_PROFESSOR_2_ACTIVE_RATE_UP@@15",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_HYPER_DESC_02",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_HYPER_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 148
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10393,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_HYPER_DESC_02",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_HYPER_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 184
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 12
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10393,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@5",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_HYPER_DESC_02",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_HYPER_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 220
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 18
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10394,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_UNIQUE_PASSIVE_DESC_01",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_UNIQUE_PASSIVE_01_01", "COND_DETECTIVE_PROFESSOR_UNIQUE_PASSIVE_01_02", "COND_DETECTIVE_PROFESSOR_UNIQUE_PASSIVE_01_03", "COND_DETECTIVE_PROFESSOR_UNIQUE_PASSIVE_01_04", "COND_DETECTIVE_PROFESSOR_UNIQUE_PASSIVE_01_05", "COND_DETECTIVE_PROFESSOR_UNIQUE_PASSIVE_01_06", "COND_DETECTIVE_PROFESSOR_UNIQUE_PASSIVE_01_07", "COND_DETECTIVE_PROFESSOR_UNIQUE_PASSIVE_01_08"]
+        },
+        {
+          "SkillLevelGroupID" : 10394,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_UNIQUE_PASSIVE_DESC_02",
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10394,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_UNIQUE_PASSIVE_DESC_03",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_UNIQUE_PASSIVE_03_01"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 1000
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10394,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DETECTIVE_PROFESSOR_UNIQUE_PASSIVE_DESC_04",
+          "SkillLevelSE" : ["COND_DETECTIVE_PROFESSOR_UNIQUE_PASSIVE_04_01"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 1500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10401,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_ATTACK_01_01"]
+        },
+        {
+          "SkillLevelGroupID" : 10401,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_ATTACK_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10401,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_ATTACK_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10401,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_ATTACK_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10401,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_ATTACK_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10401,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_ATTACK_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10401,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_ATTACK_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10401,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_ATTACK_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10401,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_ATTACK_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10401,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_ATTACK_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10402,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_SPECIAL_01_01", "COND_DETECTIVE_SHERIFF_SPECIAL_01_02"]
+        },
+        {
+          "SkillLevelGroupID" : 10402,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_SPECIAL_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10402,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_SPECIAL_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10402,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_SPECIAL_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10402,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_SPECIAL_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10402,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_SPECIAL_DESC",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10402,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_SPECIAL_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10402,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_SPECIAL_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10402,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_SPECIAL_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10402,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_SPECIAL_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10403,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_HYPER_01_01", "COND_DETECTIVE_SHERIFF_HYPER_01_02", "COND_DETECTIVE_SHERIFF_HYPER_01_03"]
+        },
+        {
+          "SkillLevelGroupID" : 10403,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_HYPER_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10403,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_HYPER_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10403,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_HYPER_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10403,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_HYPER_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 40
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10403,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_HYPER_DESC",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10403,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_HYPER_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 72
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 102
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10403,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_HYPER_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 148
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10403,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_HYPER_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 184
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 12
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10403,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_HYPER_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 220
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 18
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10404,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_UNIQUE_PASSIVE_DESC_01",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_01", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_02", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_03", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_04", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_05", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_06", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_07", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_08", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_09", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_10", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_11", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_12", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_13", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_14", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_13", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_15", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_13", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_01_16"]
+        },
+        {
+          "SkillLevelGroupID" : 10404,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "DETECTIVE_SHERIFF_UNIQUE_PASSIVE_NAME_01",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_UNIQUE_PASSIVE_DESC_02",
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10404,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "DETECTIVE_SHERIFF_UNIQUE_PASSIVE_NAME_02",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_UNIQUE_PASSIVE_DESC_03",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_03_01", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_03_02", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_03_03", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_03_04", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_03_05", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_03_06", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_03_07", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_03_08", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_03_09", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_03_10"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 1000
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10404,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "DETECTIVE_SHERIFF_UNIQUE_PASSIVE_NAME_03",
+          "SkillLevelDesc" : "DETECTIVE_SHERIFF_UNIQUE_PASSIVE_DESC_04",
+          "SkillLevelSE" : ["COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_04_01", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_04_02", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_04_03", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_04_04", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_04_05", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_04_06", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_04_07", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_04_08", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_04_09", "COND_DETECTIVE_SHERIFF_UNIQUE_PASSIVE_04_10"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
               "SkillLevelStatRate" : 1500
             }
           ]
@@ -22029,7 +24103,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "INDEPENDENT_DRAGON_SPECIAL_DESC",
-          "SkillLevelSE" : ["COND_INDEPENDENT_DRAGON_SPECIAL_01_01", "COND_INDEPENDENT_DRAGON_SPECIAL_01_02"]
+          "SkillLevelSE" : ["COND_INDEPENDENT_DRAGON_SPECIAL_01_01", "COND_INDEPENDENT_DRAGON_SPECIAL_01_02", "COND_INDEPENDENT_DRAGON_SPECIAL_01_03"]
         },
         {
           "SkillLevelGroupID" : 10492,
@@ -22222,7 +24296,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "INDEPENDENT_DRAGON_HYPER_DESC",
-          "SkillLevelSE" : ["COND_INDEPENDENT_DRAGON_HYPER_01_01", "COND_INDEPENDENT_DRAGON_HYPER_01_02"]
+          "SkillLevelSE" : ["COND_INDEPENDENT_DRAGON_HYPER_01_01", "COND_INDEPENDENT_DRAGON_HYPER_01_02", "COND_INDEPENDENT_DRAGON_HYPER_01_03"]
         },
         {
           "SkillLevelGroupID" : 10493,
@@ -22415,12 +24489,12 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "INDEPENDENT_DRAGON_UNIQUE_PASSIVE_DESC_01",
-          "SkillLevelSE" : ["COND_INDEPENDENT_DRAGON_UNIQUE_PASSIVE_01_01", "COND_INDEPENDENT_DRAGON_UNIQUE_PASSIVE_01_02"]
+          "SkillLevelSE" : ["COND_INDEPENDENT_DRAGON_UNIQUE_PASSIVE_01_01", "COND_INDEPENDENT_DRAGON_UNIQUE_PASSIVE_01_02", "COND_INDEPENDENT_DRAGON_UNIQUE_PASSIVE_01_03", "COND_INDEPENDENT_DRAGON_UNIQUE_PASSIVE_01_04", "COND_INDEPENDENT_DRAGON_UNIQUE_PASSIVE_01_05", "COND_INDEPENDENT_DRAGON_UNIQUE_PASSIVE_01_06", "COND_INDEPENDENT_DRAGON_UNIQUE_PASSIVE_01_07"]
         },
         {
           "SkillLevelGroupID" : 10494,
           "SkillLevelValue" : 2,
-          "SkillLevelName" : "INDEPENDENT_DRAGON_UNIQUE_PASSIVE_NAME_01",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "INDEPENDENT_DRAGON_UNIQUE_PASSIVE_DESC_02",
           "SkillLevelStat" : 
           [
@@ -22433,7 +24507,7 @@
         {
           "SkillLevelGroupID" : 10494,
           "SkillLevelValue" : 3,
-          "SkillLevelName" : "INDEPENDENT_DRAGON_UNIQUE_PASSIVE_NAME_02",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "INDEPENDENT_DRAGON_UNIQUE_PASSIVE_DESC_03",
           "SkillLevelSE" : ["COND_INDEPENDENT_DRAGON_UNIQUE_PASSIVE_03_01"],
           "SkillLevelStat" : 
@@ -22447,7 +24521,7 @@
         {
           "SkillLevelGroupID" : 10494,
           "SkillLevelValue" : 4,
-          "SkillLevelName" : "INDEPENDENT_DRAGON_UNIQUE_PASSIVE_NAME_03",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "INDEPENDENT_DRAGON_UNIQUE_PASSIVE_DESC_04",
           "SkillLevelSE" : ["COND_INDEPENDENT_DRAGON_UNIQUE_PASSIVE_04_01"],
           "SkillLevelStat" : 
@@ -23290,7 +25364,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "DETECTIVE_WATSON_SPECIAL_DESC",
-          "SkillLevelSE" : ["COND_DETECTIVE_WATSON_SPECIAL_01_01", "COND_DETECTIVE_WATSON_SPECIAL_01_02", "COND_DETECTIVE_WATSON_SPECIAL_01_03"]
+          "SkillLevelSE" : ["COND_DETECTIVE_WATSON_SPECIAL_01_01", "COND_DETECTIVE_WATSON_SPECIAL_01_02", "COND_DETECTIVE_WATSON_SPECIAL_01_03", "COND_DETECTIVE_WATSON_SPECIAL_01_04"]
         },
         {
           "SkillLevelGroupID" : 10522,
@@ -23483,7 +25557,7 @@
           "SkillLevelValue" : 1,
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "DETECTIVE_WATSON_HYPER_DESC",
-          "SkillLevelSE" : ["COND_DETECTIVE_WATSON_HYPER_01_01", "COND_DETECTIVE_WATSON_HYPER_01_02"]
+          "SkillLevelSE" : ["COND_DETECTIVE_WATSON_HYPER_01_01", "COND_DETECTIVE_WATSON_HYPER_01_02", "COND_DETECTIVE_WATSON_HYPER_01_03"]
         },
         {
           "SkillLevelGroupID" : 10523,
@@ -23687,9 +25761,9 @@
         {
           "SkillLevelGroupID" : 10524,
           "SkillLevelValue" : 2,
-          "SkillLevelName" : "DETECTIVE_WATSON_UNIQUE_PASSIVE_NAME_01",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "DETECTIVE_WATSON_UNIQUE_PASSIVE_DESC_02",
-          "SkillLevelSE" : ["COND_DETECTIVE_WATSON_UNIQUE_PASSIVE_02_01"],
+          "SkillLevelSE" : ["COND_DETECTIVE_WATSON_UNIQUE_PASSIVE_02_01", "COND_DETECTIVE_WATSON_UNIQUE_PASSIVE_02_02", "COND_DETECTIVE_WATSON_UNIQUE_PASSIVE_02_03", "COND_DETECTIVE_WATSON_UNIQUE_PASSIVE_02_04"],
           "SkillLevelStat" : 
           [
             {
@@ -23701,7 +25775,7 @@
         {
           "SkillLevelGroupID" : 10524,
           "SkillLevelValue" : 3,
-          "SkillLevelName" : "DETECTIVE_WATSON_UNIQUE_PASSIVE_NAME_02",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "DETECTIVE_WATSON_UNIQUE_PASSIVE_DESC_03",
           "SkillLevelSE" : ["COND_DETECTIVE_WATSON_UNIQUE_PASSIVE_03_01"],
           "SkillLevelStat" : 
@@ -23715,7 +25789,7 @@
         {
           "SkillLevelGroupID" : 10524,
           "SkillLevelValue" : 4,
-          "SkillLevelName" : "DETECTIVE_WATSON_UNIQUE_PASSIVE_NAME_03",
+          "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "DETECTIVE_WATSON_UNIQUE_PASSIVE_DESC_04",
           "SkillLevelSE" : ["COND_DETECTIVE_WATSON_UNIQUE_PASSIVE_04_01"],
           "SkillLevelStat" : 
@@ -27680,6 +29754,3527 @@
           "SkillLevelName" : "SI_BASIC_EFFECT",
           "SkillLevelDesc" : "STRANISEARL_ROSEBLADE_UNIQUE_PASSIVE_DESC_04",
           "SkillLevelSE" : ["COND_STRANISEARL_ROSEBLADE_UNIQUE_PASSIVE_04_01"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 1500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10591,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_ATTACK_01_01"]
+        },
+        {
+          "SkillLevelGroupID" : 10591,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_ATTACK_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10591,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_ATTACK_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10591,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_ATTACK_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10591,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_ATTACK_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10591,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_ATTACK_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10591,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_ATTACK_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10591,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_ATTACK_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10591,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_ATTACK_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10591,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_ATTACK_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10592,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_SPECIAL_01_01", "COND_HALLOWEEN_BEAMSWORD_SPECIAL_01_02", "COND_HALLOWEEN_BEAMSWORD_SPECIAL_01_03", "COND_HALLOWEEN_BEAMSWORD_SPECIAL_01_04", "COND_HALLOWEEN_BEAMSWORD_SPECIAL_01_05"]
+        },
+        {
+          "SkillLevelGroupID" : 10592,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_HEAL_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_SPECIAL_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10592,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_HEAL_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_SPECIAL_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10592,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_HEAL_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_SPECIAL_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10592,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_HEAL_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_SPECIAL_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10592,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_SPECIAL_DESC",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10592,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_HEAL_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_SPECIAL_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10592,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_HEAL_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_SPECIAL_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10592,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_HEAL_UP@@3",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_SPECIAL_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10592,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_HEAL_UP@@3",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_SPECIAL_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10593,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_HYPER_01_01", "COND_HALLOWEEN_BEAMSWORD_HYPER_01_02", "COND_HALLOWEEN_BEAMSWORD_HYPER_01_03", "COND_HALLOWEEN_BEAMSWORD_HYPER_01_04"]
+        },
+        {
+          "SkillLevelGroupID" : 10593,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_HEAL_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_HYPER_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10593,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_HEAL_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_HYPER_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10593,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_HEAL_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_HYPER_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10593,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_HEAL_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_HYPER_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 40
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10593,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_HYPER_DESC",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10593,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_HEAL_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_HYPER_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 72
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 102
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10593,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_HEAL_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_HYPER_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 148
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10593,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_HEAL_UP@@3",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_HYPER_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 184
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 12
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10593,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_HEAL_UP@@3",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_HYPER_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 220
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 18
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10594,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_DESC_01",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_01_01", "COND_HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_01_02", "COND_HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_01_03", "COND_HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_01_04", "COND_HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_01_05", "COND_HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_01_06", "COND_HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_01_07", "COND_HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_01_08", "COND_HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_01_09", "COND_HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_01_10", "COND_HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_01_11"]
+        },
+        {
+          "SkillLevelGroupID" : 10594,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_DESC_02",
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_HP",
+              "SkillLevelStatRate" : 500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10594,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_DESC_03",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_03_01"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_HP",
+              "SkillLevelStatRate" : 1000
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10594,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_DESC_04",
+          "SkillLevelSE" : ["COND_HALLOWEEN_BEAMSWORD_UNIQUE_PASSIVE_04_01"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_HP",
+              "SkillLevelStatRate" : 1500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10601,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_ATTACK_01_01"]
+        },
+        {
+          "SkillLevelGroupID" : 10601,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_ATTACK_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10601,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_ATTACK_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10601,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_ATTACK_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10601,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_ATTACK_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10601,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_ATTACK_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10601,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_ATTACK_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10601,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_ATTACK_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10601,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_ATTACK_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10601,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_ATTACK_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10602,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL_01_01"]
+        },
+        {
+          "SkillLevelGroupID" : 10602,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10602,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10602,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10602,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10602,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10602,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10602,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10602,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10602,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10603,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER_01_01"]
+        },
+        {
+          "SkillLevelGroupID" : 10603,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10603,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10603,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10603,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 40
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10603,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10603,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 72
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 102
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10603,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 148
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10603,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 184
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 12
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10603,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@5",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 220
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 18
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10605,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL2_01_01", "COND_HALLOWEEN_ROD_SPECIAL2_01_02", "COND_HALLOWEEN_ROD_SPECIAL2_01_03"]
+        },
+        {
+          "SkillLevelGroupID" : 10605,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL2_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10605,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL2_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10605,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL2_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10605,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL2_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10605,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL2_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10605,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL2_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10605,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL2_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10605,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL2_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10605,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_SPECIAL2_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10606,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER2_01_01", "COND_HALLOWEEN_ROD_HYPER2_01_02", "COND_HALLOWEEN_ROD_HYPER2_01_03"]
+        },
+        {
+          "SkillLevelGroupID" : 10606,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER2_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10606,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER2_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10606,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10606,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER2_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 40
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10606,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER2_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10606,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER2_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 72
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 102
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10606,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 148
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10606,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER2_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 184
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 12
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10606,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@5",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_HYPER_DESC",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_HYPER2_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 220
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 18
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10604,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_UNIQUE_PASSIVE_DESC_01",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_01", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_02", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_03", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_04", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_05", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_06", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_07", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_08", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_09", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_10", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_11", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_12", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_13", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_14", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_15", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_16", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_17", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_18", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_19", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_20", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_21", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_22", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_23", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_24", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_25", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_26", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_27", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_28", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_29", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_30", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_31", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_32", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_33", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_34", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_35", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_36", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_37", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_38", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_39", "COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_01_40"]
+        },
+        {
+          "SkillLevelGroupID" : 10604,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "HALLOWEEN_ROD_UNIQUE_PASSIVE_NAME_01",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_UNIQUE_PASSIVE_DESC_02",
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10604,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "HALLOWEEN_ROD_UNIQUE_PASSIVE_NAME_02",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_UNIQUE_PASSIVE_DESC_03",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_03_01"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 1000
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10604,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "HALLOWEEN_ROD_UNIQUE_PASSIVE_NAME_03",
+          "SkillLevelDesc" : "HALLOWEEN_ROD_UNIQUE_PASSIVE_DESC_04",
+          "SkillLevelSE" : ["COND_HALLOWEEN_ROD_UNIQUE_PASSIVE_04_01"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 1500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10611,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DARK_UNKNOWN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_ATTACK_01_01"]
+        },
+        {
+          "SkillLevelGroupID" : 10611,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DARK_UNKNOWN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_ATTACK_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10611,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DARK_UNKNOWN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_ATTACK_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10611,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DARK_UNKNOWN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_ATTACK_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10611,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DARK_UNKNOWN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_ATTACK_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10611,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DARK_UNKNOWN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_ATTACK_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10611,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DARK_UNKNOWN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_ATTACK_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10611,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DARK_UNKNOWN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_ATTACK_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10611,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DARK_UNKNOWN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_ATTACK_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10611,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DARK_UNKNOWN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_ATTACK_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10612,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DARK_UNKNOWN_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_SPECIAL_01_01", "COND_DARK_UNKNOWN_SPECIAL_01_02", "COND_DARK_UNKNOWN_SPECIAL_01_03", "COND_DARK_UNKNOWN_SPECIAL_01_04", "COND_DARK_UNKNOWN_SPECIAL_01_05", "COND_DARK_UNKNOWN_SPECIAL_01_06"]
+        },
+        {
+          "SkillLevelGroupID" : 10612,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DARK_UNKNOWN_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_SPECIAL_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10612,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DARK_UNKNOWN_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_SPECIAL_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10612,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_SPEED_GAUGE_INCREASE_UP@@5",
+          "SkillLevelDesc" : "DARK_UNKNOWN_SPECIAL_DESC_1",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_SPECIAL_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10612,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DARK_UNKNOWN_SPECIAL_DESC_1",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_SPECIAL_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10612,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "DARK_UNKNOWN_SPECIAL_DESC_1",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10612,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DARK_UNKNOWN_SPECIAL_DESC_1",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_SPECIAL_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10612,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_SPEED_GAUGE_INCREASE_UP@@5",
+          "SkillLevelDesc" : "DARK_UNKNOWN_SPECIAL_DESC_2",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_SPECIAL_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10612,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DARK_UNKNOWN_SPECIAL_DESC_2",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_SPECIAL_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10612,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@5",
+          "SkillLevelDesc" : "DARK_UNKNOWN_SPECIAL_DESC_2",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_SPECIAL_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10613,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DARK_UNKNOWN_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_HYPER_01_01", "COND_DARK_UNKNOWN_HYPER_01_02", "COND_DARK_UNKNOWN_HYPER_01_03"]
+        },
+        {
+          "SkillLevelGroupID" : 10613,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DARK_UNKNOWN_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_HYPER_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10613,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DARK_UNKNOWN_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_HYPER_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10613,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_SPEED_GAUGE_INCREASE_UP@@5",
+          "SkillLevelDesc" : "DARK_UNKNOWN_HYPER_DESC_1",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_HYPER_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10613,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DARK_UNKNOWN_HYPER_DESC_1",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_HYPER_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 40
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10613,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "DARK_UNKNOWN_HYPER_DESC_1",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10613,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DARK_UNKNOWN_HYPER_DESC_1",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_HYPER_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 72
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 102
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10613,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_SPEED_GAUGE_INCREASE_UP@@5",
+          "SkillLevelDesc" : "DARK_UNKNOWN_HYPER_DESC_2",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_HYPER_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 148
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10613,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DARK_UNKNOWN_HYPER_DESC_2",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_HYPER_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 184
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 12
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10613,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@5",
+          "SkillLevelDesc" : "DARK_UNKNOWN_HYPER_DESC_2",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_HYPER_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 220
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 18
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10614,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DARK_UNKNOWN_UNIQUE_PASSIVE_DESC_01",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_UNIQUE_PASSIVE_01_01", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_01_02", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_01_03", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_01_04", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_01_05", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_01_06", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_01_07", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_01_08", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_01_09", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_01_10", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_01_11", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_01_12"]
+        },
+        {
+          "SkillLevelGroupID" : 10614,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DARK_UNKNOWN_UNIQUE_PASSIVE_DESC_02",
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10614,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DARK_UNKNOWN_UNIQUE_PASSIVE_DESC_03",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_UNIQUE_PASSIVE_03_01", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_03_02", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_03_03", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_03_04"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 1000
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10614,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DARK_UNKNOWN_UNIQUE_PASSIVE_DESC_04",
+          "SkillLevelSE" : ["COND_DARK_UNKNOWN_UNIQUE_PASSIVE_04_01", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_04_02", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_04_03", "COND_DARK_UNKNOWN_UNIQUE_PASSIVE_04_04"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 1500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10641,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DRESS_DRAGON_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_ATTACK_01_01"]
+        },
+        {
+          "SkillLevelGroupID" : 10641,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_DRAGON_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_ATTACK_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10641,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_DRAGON_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_ATTACK_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10641,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_DRAGON_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_ATTACK_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10641,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_DRAGON_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_ATTACK_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10641,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_DRAGON_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_ATTACK_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10641,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_DRAGON_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_ATTACK_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10641,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_DRAGON_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_ATTACK_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10641,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_DRAGON_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_ATTACK_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10641,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DRESS_DRAGON_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_ATTACK_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10642,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DRESS_DRAGON_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_SPECIAL_01_01", "COND_DRESS_DRAGON_SPECIAL_01_02", "COND_DRESS_DRAGON_SPECIAL_01_03", "COND_DRESS_DRAGON_SPECIAL_01_04", "COND_DRESS_DRAGON_SPECIAL_01_05"]
+        },
+        {
+          "SkillLevelGroupID" : 10642,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_SUN_BOOST_BUFF_ACTIVE_RATE_UP@@2",
+          "SkillLevelDesc" : "DRESS_DRAGON_SPECIAL_DESC_01",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_SPECIAL_02_01", "COND_DRESS_DRAGON_SPECIAL_02_02"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10642,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_SUN_BOOST_BUFF_ACTIVE_RATE_UP@@2",
+          "SkillLevelDesc" : "DRESS_DRAGON_SPECIAL_DESC_02",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_SPECIAL_03_01", "COND_DRESS_DRAGON_SPECIAL_03_02"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10642,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_SUN_BOOST_BUFF_ACTIVE_RATE_UP@@2",
+          "SkillLevelDesc" : "DRESS_DRAGON_SPECIAL_DESC_03",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_SPECIAL_04_01", "COND_DRESS_DRAGON_SPECIAL_04_02"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10642,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_SUN_BOOST_BUFF_ACTIVE_RATE_UP@@3",
+          "SkillLevelDesc" : "DRESS_DRAGON_SPECIAL_DESC_04",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_SPECIAL_05_01", "COND_DRESS_DRAGON_SPECIAL_05_02"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10642,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "DRESS_DRAGON_SPECIAL_DESC_04",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10642,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_SUN_BOOST_BUFF_ACTIVE_RATE_UP@@3",
+          "SkillLevelDesc" : "DRESS_DRAGON_SPECIAL_DESC_05",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_SPECIAL_07_01", "COND_DRESS_DRAGON_SPECIAL_07_02"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10642,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_SUN_BOOST_BUFF_ACTIVE_RATE_UP@@3",
+          "SkillLevelDesc" : "DRESS_DRAGON_SPECIAL_DESC_06",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_SPECIAL_08_01", "COND_DRESS_DRAGON_SPECIAL_08_02"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10642,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_SUN_BOOST_BUFF_ACTIVE_RATE_UP@@5",
+          "SkillLevelDesc" : "DRESS_DRAGON_SPECIAL_DESC_07",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_SPECIAL_09_01", "COND_DRESS_DRAGON_SPECIAL_09_02"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10642,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_SUN_BOOST_BUFF_ACTIVE_RATE_UP@@5",
+          "SkillLevelDesc" : "DRESS_DRAGON_SPECIAL_DESC_08",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_SPECIAL_10_01", "COND_DRESS_DRAGON_SPECIAL_10_02"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10643,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DRESS_DRAGON_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_HYPER_01_01", "COND_DRESS_DRAGON_HYPER_01_02", "COND_DRESS_DRAGON_HYPER_01_03", "COND_DRESS_DRAGON_HYPER_01_04"]
+        },
+        {
+          "SkillLevelGroupID" : 10643,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_DRAGON_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_HYPER_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10643,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_DRAGON_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_HYPER_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10643,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_DRAGON_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_HYPER_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10643,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_DRAGON_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_HYPER_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 40
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10643,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "DRESS_DRAGON_HYPER_DESC",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10643,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_DRAGON_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_HYPER_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 72
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 102
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10643,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_DRAGON_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_HYPER_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 148
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10643,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DRESS_DRAGON_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_HYPER_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 184
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 12
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10643,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DRESS_DRAGON_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_HYPER_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 220
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 18
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10644,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DRESS_DRAGON_UNIQUE_PASSIVE_DESC_01",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_UNIQUE_PASSIVE_01_01", "COND_DRESS_DRAGON_UNIQUE_PASSIVE_01_02", "COND_DRESS_DRAGON_UNIQUE_PASSIVE_01_03", "COND_DRESS_DRAGON_UNIQUE_PASSIVE_01_04", "COND_DRESS_DRAGON_UNIQUE_PASSIVE_01_05", "COND_DRESS_DRAGON_UNIQUE_PASSIVE_01_06", "COND_DRESS_DRAGON_UNIQUE_PASSIVE_01_07", "COND_DRESS_DRAGON_UNIQUE_PASSIVE_01_08", "COND_DRESS_DRAGON_UNIQUE_PASSIVE_01_09", "COND_DRESS_DRAGON_UNIQUE_PASSIVE_01_10", "COND_DRESS_DRAGON_UNIQUE_PASSIVE_01_11", "COND_DRESS_DRAGON_UNIQUE_PASSIVE_01_12", "COND_DRESS_DRAGON_UNIQUE_PASSIVE_01_13", "COND_DRESS_DRAGON_UNIQUE_PASSIVE_01_14"]
+        },
+        {
+          "SkillLevelGroupID" : 10644,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DRESS_DRAGON_UNIQUE_PASSIVE_DESC_02",
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10644,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DRESS_DRAGON_UNIQUE_PASSIVE_DESC_03",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_UNIQUE_PASSIVE_03_01"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 1000
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10644,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DRESS_DRAGON_UNIQUE_PASSIVE_DESC_04",
+          "SkillLevelSE" : ["COND_DRESS_DRAGON_UNIQUE_PASSIVE_04_01"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 1500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10651,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DRESS_LANTERN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_ATTACK_01_01"]
+        },
+        {
+          "SkillLevelGroupID" : 10651,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_LANTERN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_ATTACK_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10651,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_LANTERN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_ATTACK_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10651,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_LANTERN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_ATTACK_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10651,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_LANTERN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_ATTACK_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10651,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_LANTERN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_ATTACK_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10651,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_LANTERN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_ATTACK_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10651,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_LANTERN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_ATTACK_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10651,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_LANTERN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_ATTACK_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10651,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DRESS_LANTERN_ATTACK_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_ATTACK_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10652,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DRESS_LANTERN_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_SPECIAL_01_01", "COND_DRESS_LANTERN_SPECIAL_01_02"]
+        },
+        {
+          "SkillLevelGroupID" : 10652,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_LANTERN_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_SPECIAL_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 4
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10652,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_LANTERN_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_SPECIAL_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10652,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_LANTERN_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_SPECIAL_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 14
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10652,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_LANTERN_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_SPECIAL_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 20
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 20
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10652,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_COOL_TURN_DOWN@@1",
+          "SkillLevelDesc" : "DRESS_LANTERN_SPECIAL_DESC",
+          "SkillLevelCoolTurnReduce" : 1,
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 38
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10652,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_LANTERN_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_SPECIAL_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 36
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10652,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_LANTERN_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_SPECIAL_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 74
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 3
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10652,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DRESS_LANTERN_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_SPECIAL_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 92
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10652,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DRESS_LANTERN_SPECIAL_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_SPECIAL_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 205,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 9
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10653,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DRESS_LANTERN_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_HYPER_01_01", "COND_DRESS_LANTERN_HYPER_01_02"]
+        },
+        {
+          "SkillLevelGroupID" : 10653,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_LANTERN_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_HYPER_02_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 8
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10653,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_LANTERN_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_HYPER_03_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10653,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_LANTERN_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_HYPER_04_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 28
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 16
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10653,
+          "SkillLevelValue" : 5,
+          "SkillLevelName" : "SI_DAMAGE_UP@@1",
+          "SkillLevelDesc" : "DRESS_LANTERN_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_HYPER_05_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 40
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 40
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10653,
+          "SkillLevelValue" : 6,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_LANTERN_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_HYPER_06_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 56
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 10
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10653,
+          "SkillLevelValue" : 7,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_LANTERN_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_HYPER_07_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 200,
+              "ReqItemCount" : 72
+            },
+
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 102
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 26
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10653,
+          "SkillLevelValue" : 8,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_LANTERN_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_HYPER_08_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 148
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 48
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 6
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10653,
+          "SkillLevelValue" : 9,
+          "SkillLevelName" : "SI_DAMAGE_UP@@2",
+          "SkillLevelDesc" : "DRESS_LANTERN_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_HYPER_09_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 184
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 76
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 12
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10653,
+          "SkillLevelValue" : 10,
+          "SkillLevelName" : "SI_DAMAGE_UP@@3",
+          "SkillLevelDesc" : "DRESS_LANTERN_HYPER_DESC",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_HYPER_10_01"],
+          "SkillReqItem" : 
+          [
+            {
+              "ReqItemID" : 204,
+              "ReqItemCount" : 220
+            },
+
+            {
+              "ReqItemID" : 206,
+              "ReqItemCount" : 110
+            },
+
+            {
+              "ReqItemID" : 207,
+              "ReqItemCount" : 18
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10654,
+          "SkillLevelValue" : 1,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DRESS_LANTERN_UNIQUE_PASSIVE_DESC_01",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_UNIQUE_PASSIVE_01_01", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_01_02", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_01_03", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_01_04", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_01_05", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_01_06", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_01_07", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_01_08", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_01_09", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_01_10"]
+        },
+        {
+          "SkillLevelGroupID" : 10654,
+          "SkillLevelValue" : 2,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DRESS_LANTERN_UNIQUE_PASSIVE_DESC_02",
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 500
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10654,
+          "SkillLevelValue" : 3,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DRESS_LANTERN_UNIQUE_PASSIVE_DESC_03",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_UNIQUE_PASSIVE_03_01", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_03_02", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_03_03", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_03_04", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_03_05"],
+          "SkillLevelStat" : 
+          [
+            {
+              "SkillLevelStatType" : "NST_NV_RATE_ATK",
+              "SkillLevelStatRate" : 1000
+            }
+          ]
+        },
+        {
+          "SkillLevelGroupID" : 10654,
+          "SkillLevelValue" : 4,
+          "SkillLevelName" : "SI_BASIC_EFFECT",
+          "SkillLevelDesc" : "DRESS_LANTERN_UNIQUE_PASSIVE_DESC_04",
+          "SkillLevelSE" : ["COND_DRESS_LANTERN_UNIQUE_PASSIVE_04_01", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_04_02", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_04_03", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_04_04", "COND_DRESS_LANTERN_UNIQUE_PASSIVE_04_05"],
           "SkillLevelStat" : 
           [
             {

@@ -148,7 +148,7 @@
       "UnitTalk_FRA": "Avec cette pensée en tête, elle décida de se promener autour de Candle Square.",
       "UnitTalk_DEU": "Mit diesem Gedanken beschloss sie, den Kerzenplatz zu erkunden.",
       "UnitTalk_ESP": "Pensando así, decidí dar una vuelta por la Plaza de las Velas.",
-      "UnitTalk_PRT": "Praça das Velas",
+      "UnitTalk_PRT": "Pensando assim, decidi andar pela Candle Square.",
       "UnitTalk_THA": "เธอคิดอย่างนั้น และตัดสินใจที่จะเดินไปรอบๆ แคนเดิล สแควร์",
       "UnitTalk_IND": "Dengan pemikiran seperti itu, aku memutuskan untuk berkeliling di Candle Square.",
       "UnitTalk_VIE": "Với suy nghĩ đó, tôi quyết định đi quanh Candle Square để xem xét.",
@@ -689,8 +689,8 @@
       "UnitTalk_TWN": "而那邊盛開的花是——",
       "UnitTalk_FRA": "Et les fleurs qui ont fleuri là-bas-",
       "UnitTalk_DEU": "Und die Blüten dort drüben-",
-      "UnitTalk_ESP": "Y la flor que floreció allá-",
-      "UnitTalk_PRT": "E as flores que floresceram lá-",
+      "UnitTalk_ESP": "Y esa flor de allí-",
+      "UnitTalk_PRT": "E as flores ali-",
       "UnitTalk_THA": "และดอกไม้ที่ปลายด้านซ้ายคือ-",
       "UnitTalk_IND": "Dan bunga yang mekar di sana-",
       "UnitTalk_VIE": "Và những bông hoa ở bên kia-",
@@ -727,7 +727,7 @@
       "UnitTalk_TWN": "最後，她的目光停在某個地方。",
       "UnitTalk_FRA": "Et son regard s'était fixé quelque part.",
       "UnitTalk_DEU": "Und ihre Pupillen blieben an einer Stelle stehen.",
-      "UnitTalk_ESP": "Y sus ojos se fijaron en un lugar.",
+      "UnitTalk_ESP": "Y sus ojos se quedaron fijos.",
       "UnitTalk_PRT": "E os olhos dela ficaram presos em um lugar.",
       "UnitTalk_THA": "และตาของหญิงสาวนั้นติดอยู่ที่ไหนสักแห่ง",
       "UnitTalk_IND": "Dan pupil matanya terhenti di suatu tempat.",
@@ -1401,7 +1401,7 @@
           "JumpAnchorStringId_FRA": "Alors… pourquoi ai-je quitté Cadel Square…?",
           "JumpAnchorStringId_DEU": "Also… der Grund, warum ich Candle Square verlassen musste…?",
           "JumpAnchorStringId_ESP": "Entonces… ¿cuál es la razón por la que dejaste la Plaza de Candela…?",
-          "JumpAnchorStringId_PRT": "Então… a razão pela qual saí do Candel Square…?",
+          "JumpAnchorStringId_PRT": "Então… por que saiu da Candle Square…?",
           "JumpAnchorStringId_THA": "แล้ว…เหตุผลที่ฉันออกจากจตุรัสแคดเดิลคือ…?",
           "JumpAnchorStringId_IND": "Lalu… alasan aku pergi dari Cadel Square adalah…?",
           "JumpAnchorStringId_VIE": "Vậy…lý do tôi rời khỏi Candle Square là…?"
@@ -1413,13 +1413,13 @@
           "JumpAnchorStringId_JPN": "これも困る質問かな？",
           "JumpAnchorStringId_CHN": "这也是不太方便回答的问题吗？",
           "JumpAnchorStringId_TWN": "這也是不太方便回答的問題嗎？",
-          "JumpAnchorStringId_FRA": "C'est aussi une question plutôt étrange?",
-          "JumpAnchorStringId_DEU": "Ist das auch eine schwierige Frage?",
-          "JumpAnchorStringId_ESP": "¿Es también una pregunta bastante difícil?",
-          "JumpAnchorStringId_PRT": "Isso também é uma pergunta difícil?",
-          "JumpAnchorStringId_THA": "นี่ก็เป็นคำถามที่ค่อนข้างยากใช่ไหม?",
-          "JumpAnchorStringId_IND": "Apakah ini juga pertanyaan yang agak merepotkan/sulit?",
-          "JumpAnchorStringId_VIE": "Đây cũng là một câu hỏi khó trả lời sao?"
+          "JumpAnchorStringId_FRA": "C'est aussi une question difficile ?",
+          "JumpAnchorStringId_DEU": "Ist das auch eine heikle Frage?",
+          "JumpAnchorStringId_ESP": "¿Esta también es una pregunta difícil?",
+          "JumpAnchorStringId_PRT": "Essa também é uma pergunta difícil?",
+          "JumpAnchorStringId_THA": "คำถามนี้ก็ตอบยากเหมือนกันเหรอ?",
+          "JumpAnchorStringId_IND": "Ini juga pertanyaan yang sulit?",
+          "JumpAnchorStringId_VIE": "Câu này cũng khó trả lời à?"
         }
       ]
     },
@@ -1647,7 +1647,7 @@
       "JumpAnchorData": [
         {
           "Uid": 1,
-          "JumpAnchorStringId_KOR": "응. 캔들 스퀘어로 돌아가는거야?",
+          "JumpAnchorStringId_KOR": "응. 캔들 스퀘어로 돌아가는 거야?",
           "JumpAnchorStringId_ENG": "Yeah. Are you going back to Candle Square?",
           "JumpAnchorStringId_JPN": "うん。キャンドル・スクエアに戻るの？",
           "JumpAnchorStringId_CHN": "嗯。你会回烛光广场吗？",
@@ -1884,7 +1884,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "CutsceneClear": "CLEARTEXT",
-      "UnitStrId": "NKM_UNIT_NPC_MAID_LANTERN",
+      "UnitStrId": "CURRENT_CHARACTER",
       "CameraOffset": "TWIN_6",
       "AutoHighlight": "LIGHT"
     }

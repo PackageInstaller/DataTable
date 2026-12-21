@@ -199,6 +199,18 @@
           "AtkFactor" : 5500
         },
         {
+          "DTStrID" : "DT_NKM_UNIT_S_APOSTLE_GILLE_ATTACK",
+          "AtkFactor" : 5000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_APOSTLE_GILLE_SPECIAL",
+          "AtkFactor" : 9000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_APOSTLE_GILLE_HYPER",
+          "AtkFactor" : 26500
+        },
+        {
           "DTStrID" : "DT_NKM_UNIT_S_MAGICIAN_DRUID_ATTACK",
           "AtkFactor" : 6500
         },
@@ -268,11 +280,11 @@
         },
         {
           "DTStrID" : "DT_NKM_UNIT_S_RECON_AMULET_SPECIAL",
-          "AtkFactor" : 9000
+          "AtkFactor" : 5500
         },
         {
           "DTStrID" : "DT_NKM_UNIT_S_RECON_AMULET_HYPER",
-          "AtkFactor" : 11500
+          "AtkFactor" : 7000
         },
         {
           "DTStrID" : "DT_NKM_UNIT_S_INDEPENDENT_VAGABOND_ATTACK",
@@ -336,6 +348,30 @@
         },
         {
           "DTStrID" : "DT_NKM_UNIT_S_WEST_ROD_HYPER",
+          "AtkFactor" : 11500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_DETECTIVE_PROFESSOR_ATTACK",
+          "AtkFactor" : 6500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_DETECTIVE_PROFESSOR_SPECIAL",
+          "AtkFactor" : 7000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_DETECTIVE_PROFESSOR_HYPER",
+          "AtkFactor" : 11500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_DETECTIVE_SHERIFF_ATTACK",
+          "AtkFactor" : 6500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_DETECTIVE_SHERIFF_SPECIAL",
+          "AtkFactor" : 7000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_DETECTIVE_SHERIFF_HYPER",
           "AtkFactor" : 11500
         },
         {
@@ -478,6 +514,62 @@
         {
           "DTStrID" : "DT_NKM_UNIT_S_STRANISEARL_ROSEBLADE_HYPER",
           "AtkFactor" : 26500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_HALLOWEEN_BEAMSWORD_ATTACK",
+          "AtkFactor" : 4000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_HALLOWEEN_ROD_ATTACK",
+          "AtkFactor" : 4000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_HALLOWEEN_ROD_SPECIAL",
+          "AtkFactor" : 7000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_HALLOWEEN_ROD_SPECIAL2",
+          "AtkFactor" : 20000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_HALLOWEEN_ROD_HYPER",
+          "AtkFactor" : 9000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_HALLOWEEN_ROD_HYPER2",
+          "AtkFactor" : 26500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_DARK_UNKNOWN_ATTACK",
+          "AtkFactor" : 5000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_DARK_UNKNOWN_SPECIAL",
+          "AtkFactor" : 16000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_DARK_UNKNOWN_HYPER",
+          "AtkFactor" : 26500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_DRESS_DRAGON_ATTACK",
+          "AtkFactor" : 6500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_DRESS_DRAGON_HYPER",
+          "AtkFactor" : 11500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_DRESS_LANTERN_ATTACK",
+          "AtkFactor" : 6500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_DRESS_LANTERN_SPECIAL",
+          "AtkFactor" : 7000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_S_DRESS_LANTERN_HYPER",
+          "AtkFactor" : 19000
         },
         {
           "DTStrID" : "DT_NKM_UNIT_S_WEST_LANCER_ATTACK",
@@ -1657,6 +1749,42 @@
           "AtkFactor" : 32000
         },
         {
+          "DTStrID" : "DT_NKM_UNIT_MON_ARCHIVE_INFORMER_RED_ATTACK",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_ARCHIVE_INFORMER_RED_SPECIAL",
+          "AtkFactor" : 9500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_ARCHIVE_INFORMER_RED_HYPER",
+          "AtkFactor" : 32000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_ARCHIVE_INFORMER_BLUE_ATTACK",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_ARCHIVE_INFORMER_BLUE_SPECIAL",
+          "AtkFactor" : 9500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_ARCHIVE_INFORMER_BLUE_HYPER",
+          "AtkFactor" : 32000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_ARCHIVE_INFORMER_GREEN_ATTACK",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_ARCHIVE_INFORMER_GREEN_SPECIAL",
+          "AtkFactor" : 9500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_ARCHIVE_INFORMER_GREEN_HYPER",
+          "AtkFactor" : 32000
+        },
+        {
           "DTStrID" : "DT_NKM_UNIT_MON_ARCHON_SPEAR_MAINSTORY_04_ATTACK",
           "AtkFactor" : 8000
         },
@@ -2186,6 +2314,18 @@
         },
         {
           "DTStrID" : "DT_NKM_UNIT_MON_DARK_UNKNOWN_BOSS_MAINSTORY_07_HYPER",
+          "AtkFactor" : 32000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_MAINSTORY_08_ATTACK",
+          "AtkFactor" : 16000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_MAINSTORY_08_SPECIAL",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_MAINSTORY_08_HYPER",
           "AtkFactor" : 32000
         },
         {
@@ -3301,16 +3441,233 @@
           "AtkFactor" : 20000
         },
         {
+          "DTStrID" : "DT_NKM_UNIT_MON_DOOMSDAY_BEAST_BLACK_BOSS_ATTACK",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_DOOMSDAY_BEAST_BLACK_BOSS_SPECIAL2",
+          "AtkFactor" : 9500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_DOOMSDAY_BEAST_BLACK_BOSS_HYPER",
+          "AtkFactor" : 32000
+        },
+        {
           "DTStrID" : "DT_NKM_UNIT_MON_DARK_UNKNOWN_BLACK_BOSS_COSMO_ATTACK",
           "AtkFactor" : 8000
         },
         {
           "DTStrID" : "DT_NKM_UNIT_MON_DARK_UNKNOWN_BLACK_BOSS_COSMO_SPECIAL",
-          "AtkFactor" : 24000
+          "AtkFactor" : 18000
         },
         {
           "DTStrID" : "DT_NKM_UNIT_MON_DARK_UNKNOWN_BLACK_BOSS_COSMO_HYPER",
+          "AtkFactor" : 26000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_ATTACK",
+          "AtkFactor" : 9500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_SPECIAL",
+          "AtkFactor" : 18000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_MOTIVATOR_HANDS_GOLD_BOSS_EQUIP1_HYPER",
+          "AtkFactor" : 26000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_ATTACK",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_SPECIAL",
+          "AtkFactor" : 9500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_WENDIGO_ARMOR_BLACK_BOSS_EQUIP2_HYPER",
+          "AtkFactor" : 26000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_ATTACK",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_PERSES_SWORD_VIOLET_BOSS_EQUIP3_HYPER",
           "AtkFactor" : 32000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_ATTACK",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_ARCHON_SPEAR_VIOLET_EQUIP3_SPECIAL",
+          "AtkFactor" : 9500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_MAID_LANTERN_BOSS_COSMO_ATTACK",
+          "AtkFactor" : 6500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_MAID_LANTERN_BOSS_COSMO_SPECIAL",
+          "AtkFactor" : 6500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_MAID_LANTERN_BOSS_COSMO_HYPER",
+          "AtkFactor" : 20000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_DEMORAIGIS_CORE_BLACK_BOSS_COSMO_ATTACK",
+          "AtkFactor" : 6500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_DEMORAIGIS_CORE_BLACK_BOSS_COSMO_SPECIAL",
+          "AtkFactor" : 18000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_DEMORAIGIS_CORE_BLACK_BOSS_COSMO_HYPER",
+          "AtkFactor" : 26000,
+          "HpFactor" : 2104
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_PUNISHER_ARMOR_RED_BOSS_ATTACK",
+          "AtkFactor" : 5000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_PUNISHER_ARMOR_RED_BOSS_SPECIAL",
+          "AtkFactor" : 12000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_PUNISHER_ARMOR_RED_BOSS_HYPER",
+          "AtkFactor" : 20000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_USURPER_CHAIR_RED_BOSS_ATTACK",
+          "AtkFactor" : 5000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_USURPER_CHAIR_RED_BOSS_SPECIAL",
+          "AtkFactor" : 12000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_USURPER_CHAIR_RED_BOSS_HYPER",
+          "AtkFactor" : 32000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_TUNER_CROWN_RED_BOSS_ATTACK",
+          "AtkFactor" : 5000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_TUNER_CROWN_RED_BOSS_SPECIAL",
+          "AtkFactor" : 18000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_TUNER_CROWN_RED_BOSS_HYPER",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_CORRUPTED_TREE_BOSS_COSMO_ATTACK",
+          "AtkFactor" : 16000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_CORRUPTED_TREE_BOSS_COSMO_HYPER",
+          "AtkFactor" : 26000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_TOMB_CROSS_COSMO_ATTACK",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_TUNER_CROWN_PURPLE_BOSS_ATTACK",
+          "AtkFactor" : 5000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_TUNER_CROWN_PURPLE_BOSS_SPECIAL",
+          "AtkFactor" : 9000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_TUNER_CROWN_PURPLE_BOSS_HYPER",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_EXCEED_UNSEAL_BOSS_REMAKE_ATTACK",
+          "AtkFactor" : 5000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_EXCEED_UNSEAL_BOSS_REMAKE_SPECIAL",
+          "AtkFactor" : 6500
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_EXCEED_UNSEAL_BOSS_REMAKE_HYPER",
+          "AtkFactor" : 20000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_WEST_FORCE_ATTACK",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_BELLWETHER_HORN_RED_BOSS_ATTACK",
+          "AtkFactor" : 5000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_BELLWETHER_HORN_RED_BOSS_SPECIAL",
+          "AtkFactor" : 12000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_BELLWETHER_HORN_RED_BOSS_HYPER",
+          "AtkFactor" : 20000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_COHESION_FUSION_RED_BOSS_ATTACK",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_COHESION_FUSION_RED_BOSS_SPECIAL",
+          "AtkFactor" : 24000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_COHESION_FUSION_RED_BOSS_HYPER",
+          "AtkFactor" : 11000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_VOYAGER_STRANIS_BLACK_BOSS_ATTACK",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_VOYAGER_STRANIS_BLACK_BOSS_SPECIAL",
+          "AtkFactor" : 24000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_VOYAGER_STRANIS_BLACK_BOSS_HYPER",
+          "AtkFactor" : 32000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_VOIDREAPER_SCYTHE_RED_BOSS_EVENT_ATTACK",
+          "AtkFactor" : 8000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_VOIDREAPER_SCYTHE_RED_BOSS_EVENT_SPECIAL",
+          "AtkFactor" : 24000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_VOIDREAPER_SCYTHE_RED_BOSS_EVENT_HYPER",
+          "AtkFactor" : 32000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_NIGHT_DESPAIR_WHITE_BOSS_COSMO_01_ATTACK",
+          "AtkFactor" : 22000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_COSMO_01_ATTACK",
+          "AtkFactor" : 22000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_COSMO_01_SPECIAL",
+          "AtkFactor" : 30000
+        },
+        {
+          "DTStrID" : "DT_NKM_UNIT_MON_NIGHT_DESPAIR_BLACK_BOSS_COSMO_01_HYPER",
+          "AtkFactor" : 38000
         },
         {
           "DTStrID" : "DT_BUFF_BURN",
@@ -3343,6 +3700,10 @@
           "AtkFactor" : 3000
         },
         {
+          "DTStrID" : "DT_BUFF_CORRUPTED_TREE_BOSS_1",
+          "AtkFactor" : 1000
+        },
+        {
           "DTStrID" : "DT_ORBITAL_ARRAY_GUNBLADE_TUTORIAL",
           "AllyAllAtkFactor" : 7000,
           "AllyAllHpFactor" : 4000
@@ -3367,18 +3728,6 @@
         {
           "DTStrID" : "DT_ORBITAL_ARRAY_GLEIPNIRE",
           "AllyAllAtkFactor" : 5000
-        },
-        {
-          "DTStrID" : "DT_NKM_UNIT_MON_DEMORAIGIS_CORE_BLACK_BOSS_COSMO_ATTACK",
-          "AtkFactor" : 6500
-        },
-        {
-          "DTStrID" : "DT_NKM_UNIT_MON_DEMORAIGIS_CORE_BLACK_BOSS_COSMO_SPECIAL",
-          "AtkFactor" : 18000
-        },
-        {
-          "DTStrID" : "DT_NKM_UNIT_MON_DEMORAIGIS_CORE_BLACK_BOSS_COSMO_HYPER",
-          "AtkFactor" : 26000
         }
     ]
 }

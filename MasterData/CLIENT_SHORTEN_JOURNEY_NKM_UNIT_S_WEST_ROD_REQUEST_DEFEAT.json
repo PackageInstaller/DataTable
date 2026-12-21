@@ -10,7 +10,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "CURRENT_TOWN_CANDLE",
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SERIOUS"
     },
     {
@@ -31,7 +31,6 @@
       "UnitTalk_THA": "ผู้ที่ทำภารกิจล้มเหลว <color=#F7BE45>[CHARACTER_NAME]</color> บอกว่ามันเป็นภารกิจที่ไม่เหมาะกับเธอค่ะ",
       "UnitTalk_IND": "Setelah gagal dalam misi, <color=#F7BE45>[CHARACTER_NAME]</color> berkomentar bahwa misi itu tidak cocok untuknya.",
       "UnitTalk_VIE": "Sau khi thất bại nhiệm vụ, <color=#F7BE45>[CHARACTER_NAME]</color> nói rằng nhiệm vụ này không hợp với cô ấy.",
-      "UnitTalk_HIN": "क्वेस्ट में असफल होने के बाद, <color=#F7BE45>[CHARACTER_NAME]</color> ने कहा कि यह उसके लिए सही नहीं था।",
       "TalkTime": 0.03
     },
     {
@@ -48,14 +47,13 @@
           "JumpAnchorStringId_JPN": "次は上手くいくよ。",
           "JumpAnchorStringId_CHN": "下次一定会成功的。",
           "JumpAnchorStringId_TWN": "下次一定會成功的。",
-          "JumpAnchorStringId_FRA": "La prochaine fois, tu réussiras.",
-          "JumpAnchorStringId_DEU": "Als Nächstes werde ich erfolgreich sein.",
-          "JumpAnchorStringId_ESP": "El éxito vendrá después.",
-          "JumpAnchorStringId_PRT": "A próxima vez, você terá sucesso.",
-          "JumpAnchorStringId_THA": "ครั้งต่อไปต้องสำเร็จ",
-          "JumpAnchorStringId_IND": "Selanjutnya pasti akan berhasil.",
-          "JumpAnchorStringId_VIE": "Lần này sẽ thành công.",
-          "JumpAnchorStringId_HIN": "अगली बार हम सफल होंगे।",
+          "JumpAnchorStringId_FRA": "La prochaine fois, ça marchera.",
+          "JumpAnchorStringId_DEU": "Nächstes Mal schaffst du das.",
+          "JumpAnchorStringId_ESP": "La próxima vez lo lograré.",
+          "JumpAnchorStringId_PRT": "Da próxima vez, vou conseguir.",
+          "JumpAnchorStringId_THA": "คราวหน้าจะสำเร็จ",
+          "JumpAnchorStringId_IND": "Lain kali berhasil.",
+          "JumpAnchorStringId_VIE": "Lần tới sẽ thành công.",
           "JumpAnchorId": "REWARD_ANCHOR_1"
         },
         {
@@ -68,11 +66,10 @@
           "JumpAnchorStringId_FRA": "Tiens. Bois ça et reprends du poil de la bête.",
           "JumpAnchorStringId_DEU": "Hier. Trink das und muntere dich auf.",
           "JumpAnchorStringId_ESP": "Toma. Bebe esto y recupera fuerzas.",
-          "JumpAnchorStringId_PRT": "Tome isso e se anime.",
+          "JumpAnchorStringId_PRT": "Beba isto e recupere energias.",
           "JumpAnchorStringId_THA": "นี่ค่ะ ดื่มนี่แล้วค่อยมีกำลังใจขึ้นนะคะ",
           "JumpAnchorStringId_IND": "Minumlah ini dan bersemangatlah.",
           "JumpAnchorStringId_VIE": "Đây. Uống cái này vào cho lấy lại tinh thần.",
-          "JumpAnchorStringId_HIN": "इसे पियो और खुश हो जाओ।",
           "JumpAnchorId": "REWARD_ANCHOR_2"
         }
       ]
@@ -84,7 +81,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_SUCCESS",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE"
     },
     {
@@ -105,7 +102,6 @@
       "UnitTalk_THA": "แม้จะล้มเหลว แต่ <color=#F7BE45>[CHARACTER_NAME]</color> ก็ยังดูไม่สิ้นหวัง",
       "UnitTalk_IND": "Meskipun gagal, suasana hati <color=#F7BE45>[CHARACTER_NAME]</color> tampaknya tidak terlalu buruk.",
       "UnitTalk_VIE": "Thất bại cũng chẳng sao, vận mệnh của <color=#F7BE45>[CHARACTER_NAME]</color> vẫn chưa hề thay đổi.",
-      "UnitTalk_HIN": "असफलता के बावजूद, <color=#F7BE45>[CHARACTER_NAME]</color> ज़्यादा परेशान नहीं लग रही थी।",
       "TalkTime": 0.03
     },
     {
@@ -115,7 +111,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_1_FAIL",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "ANGRY"
     },
     {
@@ -136,7 +132,6 @@
       "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ดูเหมือนว่าความล้มเหลวในภารกิจจะยังคงค้างคาใจเธออยู่ค่ะ",
       "UnitTalk_IND": "Tampaknya <color=#F7BE45>[CHARACTER_NAME]</color> merasa terganggu oleh kegagalan misi.",
       "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> có vẻ vẫn còn bận tâm về việc nhiệm vụ thất bại.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> को अपनी असफलता से परेशानी हो रही थी।",
       "TalkTime": 0.03
     },
     {
@@ -146,7 +141,7 @@
       "JumpAnchorInfo": "JUMPANCHOR_2",
       "WaitClick": false,
       "WaitTime": 0.0,
-      "UnitStrId": "NKM_UNIT_NPC_WEST_ROD",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SMILE"
     },
     {
@@ -160,14 +155,13 @@
       "UnitTalk_JPN": "<color=#F7BE45>[CHARACTER_NAME]</color>は、ポーションを受け取ると感謝の気持ちを表した。",
       "UnitTalk_CHN": "<color=#F7BE45>[CHARACTER_NAME]</color>收到药水后表示了感谢。",
       "UnitTalk_TWN": "<color=#F7BE45>[CHARACTER_NAME]</color>收到藥水後表示了感謝。",
-      "UnitTalk_FRA": "<color=#F7BE45>[CHARACTER_NAME]</color> a reçu un philtre et a exprimé sa gratitude.",
-      "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color> bedankte sich für den Trank.",
-      "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> recibió el elixir y mostró gratitud.",
-      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> recebeu uma poção e demonstrou gratidão.",
-      "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> ได้รับพิษและแสดงความขอบคุณ",
-      "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> menerima ramuan itu dan mengucapkan terima kasih.",
-      "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> đã nhận lấy phần thưởng và thể hiện lòng biết ơn.",
-      "UnitTalk_HIN": "<color=#F7BE45>[CHARACTER_NAME]</color> ने कृतज्ञतापूर्वक पोशन स्वीकार किया।",
+      "UnitTalk_FRA": "<color=#F7BE45>[CHARACTER_NAME]</color> a remercié pour la potion.",
+      "UnitTalk_DEU": "<color=#F7BE45>[CHARACTER_NAME]</color> nahm den Trank dankbar an.",
+      "UnitTalk_ESP": "<color=#F7BE45>[CHARACTER_NAME]</color> aceptó la poción y le dio las gracias.",
+      "UnitTalk_PRT": "<color=#F7BE45>[CHARACTER_NAME]</color> agradeceu ao receber a poção.",
+      "UnitTalk_THA": "<color=#F7BE45>[CHARACTER_NAME]</color> รับยามาและแสดงความขอบคุณ",
+      "UnitTalk_IND": "<color=#F7BE45>[CHARACTER_NAME]</color> menerima potion dan mengucapkan terima kasih.",
+      "UnitTalk_VIE": "<color=#F7BE45>[CHARACTER_NAME]</color> nhận được bình thuốc và bày tỏ lòng biết ơn.",
       "TalkTime": 0.03
     }
   ]

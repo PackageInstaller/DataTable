@@ -1,0 +1,40 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_09",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_WELL_DIRAC.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "NORMAL",
+      "UnitTalk_FRA": "À la fin du [Journey], elle a fait face à son passé.",
+      "UnitTalk_DEU": "Am Ende der Reise traf sie ihr vergangenes Ich.",
+      "UnitTalk_ESP": "Al final del [Journey], se encontró con su yo pasado.",
+      "UnitTalk_PRT": "No fim da [Journey], ela confrontou seu passado.",
+      "UnitTalk_THA": "ณ จุดสุดท้ายของ [Journey] เธอได้เผชิญหน้ากับอดีตของตนเอง",
+      "UnitTalk_IND": "Di akhir [Journey], ia berhadapan dengan dirinya di masa lalu.",
+      "UnitTalk_VIE": "Cuối hành trình, cô ấy đã đối mặt với chính mình trong quá khứ."
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "여정의 마지막, 그녀는 과거의 자신을 마주했다.",
+      "UnitTalk_ENG": "At the end of the Journey, she faces her past self.",
+      "UnitTalk_JPN": "旅の終わりに、彼女は過去の自分自身と向き合った。",
+      "UnitTalk_CHN": "在旅程的最后，她面对了过去的自己。",
+      "UnitTalk_TWN": "在旅程的最後，她面對了過去的自己。",
+      "UnitTalk_FRA": "À la fin du voyage, elle a fait face à son passé.",
+      "UnitTalk_DEU": "Am Ende der Reise traf sie ihr früheres Ich.",
+      "UnitTalk_ESP": "Al final del viaje, se enfrentó a su yo pasado.",
+      "UnitTalk_PRT": "No fim da jornada, ela encarou seu passado.",
+      "UnitTalk_THA": "จุดสุดท้ายของการเดินทาง เธอได้เผชิญหน้ากับอดีตของตนเอง",
+      "UnitTalk_IND": "Di akhir perjalanan, ia bertemu dirinya di masa lalu.",
+      "UnitTalk_VIE": "Cuối hành trình, cô đối mặt quá khứ.",
+      "TalkTime": 0.03
+    }
+  ]
+}

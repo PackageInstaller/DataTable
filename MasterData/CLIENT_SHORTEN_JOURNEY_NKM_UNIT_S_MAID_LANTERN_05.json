@@ -9,7 +9,7 @@
       "WaitClick": false,
       "WaitTime": 0.0,
       "BgFileName": "ILLUST_BG_STUDY_ROOM.png",
-      "UnitStrId": "NKM_UNIT_NPC_MAID_LANTERN",
+      "UnitStrId": "CURRENT_CHARACTER",
       "UnitMotion": "SAD"
     },
     {
@@ -21,14 +21,14 @@
       "UnitTalk_JPN": "カネリアの過去と、彼女が望むものについて聞くことができた。",
       "UnitTalk_CHN": "得知了卡奈莉亚的过去，以及她真正渴望的事物。",
       "UnitTalk_TWN": "得知了卡奈莉亞的過去，以及她真正渴望的事物。",
-      "TalkTime": 0.03,
       "UnitTalk_FRA": "On a pu entendre parler du passé de Canelia et de ses désirs.",
       "UnitTalk_DEU": "Ich konnte von Kanelias Vergangenheit und ihren Wünschen erfahren.",
       "UnitTalk_ESP": "Pudimos escuchar sobre el pasado de Canelia y lo que ella deseaba.",
       "UnitTalk_PRT": "Pude ouvir sobre o passado de Canélia e seus desejos.",
       "UnitTalk_THA": "ได้ยินเรื่องอดีตของคาเนเลีย และสิ่งที่เธอปรารถนา",
       "UnitTalk_IND": "Kami bisa mendengar tentang masa lalu Kanelia dan apa yang dia inginkan.",
-      "UnitTalk_VIE": "Tôi có thể nghe về quá khứ của Canelia và những gì cô ấy mong muốn."
+      "UnitTalk_VIE": "Tôi có thể nghe về quá khứ của Canelia và những gì cô ấy mong muốn.",
+      "TalkTime": 0.03
     }
   ]
 }

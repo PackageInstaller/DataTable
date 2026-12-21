@@ -1,0 +1,41 @@
+﻿{
+  "$schema": "../../../../../DataSchema/Exported.jsonc",
+  "$comment": "name: JOURNEY_NKM_UNIT_S_DARK_UNKNOWN_02",
+  "_Version": 4,
+  "Data": [
+    {
+      "Uid": 1,
+      "RewardAnchor": "REWARD_ANCHOR_1",
+      "WaitClick": false,
+      "WaitTime": 0.0,
+      "BgFileName": "ILLUST_BG_CANDLE_GROUND.png",
+      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitMotion": "SERIOUS",
+      "UnitTalk_FRA": "Elle réalisa peu à peu que ce monde était étrange.",
+      "UnitTalk_DEU": "Sie erkannte langsam, dass dies eine seltsame Welt war.",
+      "UnitTalk_ESP": "Mientras entrenaba, ella poco a poco se dio cuenta de que este era un mundo extraño.",
+      "UnitTalk_PRT": "Ela percebeu que este era um mundo estranho.",
+      "UnitTalk_THA": "เธอฝึกฝนจนเริ่มรู้ว่าที่นี่คือโลกประหลาด",
+      "UnitTalk_IND": "Dia mulai menyadari dunia ini aneh.",
+      "UnitTalk_VIE": "Sau khi luyện tập, cô dần nhận ra nơi này là một thế giới kỳ lạ."
+    },
+    {
+      "Uid": 2,
+      "WaitClick": true,
+      "WaitTime": 0.0,
+      "UnitTalk_KOR": "훈련을 진행한 그녀는 이곳이 이상한 세계임을 조금씩 깨닫게 됐다.",
+      "UnitTalk_ENG": "As she undergoes training, it dawns on her that this world is different from the ones she's known...",
+      "UnitTalk_JPN": "トレーニングを終えた彼女は、ここがおかしな世界だと少しずつ気づいていった。",
+      "UnitTalk_CHN": "在进行训练的过程中，她逐渐察觉到这是一个奇异的世界。",
+      "UnitTalk_TWN": "在進行訓練的過程中，她逐漸察覺到這是一個奇異的世界。",
+      "UnitTalk_FRA": "Elle réalisa peu à peu que ce monde était étrange.",
+      "UnitTalk_DEU": "Sie erkannte langsam, dass dies eine seltsame Welt war.",
+      "UnitTalk_ESP": "Al entrenar, ella se dio cuenta poco a poco de que este era un mundo extraño.",
+      "UnitTalk_PRT": "Ao treinar, percebeu aos poucos que este mundo era estranho.",
+      "UnitTalk_THA": "เธอฝึกฝนไปเรื่อยๆ และเริ่มตระหนักว่าที่นี่คือโลกที่แปลกประหลาด",
+      "UnitTalk_IND": "Dia perlahan sadar dunia ini aneh.",
+      "UnitTalk_VIE": "Cô ấy dần nhận ra nơi này là một thế giới kỳ lạ.",
+      "TalkTime": 0.03
+    }
+  ]
+}

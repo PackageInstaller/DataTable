@@ -19,7 +19,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitMotion": "SPECIAL",
       "UnitTalk_KOR": "후후. 드디어 끝인가요.",
       "UnitTalk_ENG": "Hehe. It's finally over.",
@@ -33,7 +33,6 @@
       "UnitTalk_THA": "ฮึฮึ ในที่สุดก็จบลงแล้วสินะคะ",
       "UnitTalk_IND": "Hehe. Akhirnya selesai juga?",
       "UnitTalk_VIE": "Hì hì. Cuối cùng cũng xong rồi sao.",
-      "UnitTalk_HIN": "हँ हँ। आखिरकार खत्म हो गया!",
       "TalkTime": 0.03
     },
     {
@@ -42,7 +41,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitTalk_KOR": "벌써 보이는 것만 같습니다…",
       "UnitTalk_ENG": "I can already see it now...",
       "UnitTalk_JPN": "もう目に浮かんでいます…",
@@ -55,7 +54,6 @@
       "UnitTalk_THA": "ฉันเห็นมันอยู่ตรงหน้าแล้วค่ะ…",
       "UnitTalk_IND": "Aku sudah bisa membayangkannya...",
       "UnitTalk_VIE": "Tôi đã thấy trước được rồi…",
-      "UnitTalk_HIN": "मुझे पहले से ही दिख रहा है…",
       "TalkTime": 0.03
     },
     {
@@ -64,7 +62,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "앞으로 펼쳐질 화려한 미래가!",
       "UnitTalk_ENG": "A dazzling future, waiting just ahead!",
@@ -78,7 +76,6 @@
       "UnitTalk_THA": "อนาคตอันรุ่งโรจน์ที่กำลังจะเผยออกมา!",
       "UnitTalk_IND": "Masa depan gemilang yang akan terbentang di depanku!",
       "UnitTalk_VIE": "Một tương lai rực rỡ đang chờ đợi phía trước!",
-      "UnitTalk_HIN": "आगे एक शानदार भविष्य है!",
       "TalkTime": 0.03
     },
     {
@@ -87,20 +84,19 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitTalk_KOR": "<color=#F7BE45>[여정]</color>을 완수한 유명한 구원자인 제게, 모두가 달려와 러브콜을 보내겠죠.",
       "UnitTalk_ENG": "As a famous Savior who's completed the <color=#F7BE45>[Journey]</color>, people will be lining up to make me offers.",
       "UnitTalk_JPN": "<color=#F7BE45>「救援の旅」</color>を突破して有名な救援者になったわたくしに、皆が走り寄ってラブコールを送ることでしょう。",
       "UnitTalk_CHN": "完成<color=#F7BE45>「旅程」</color>的知名救援者，肯定会收到各方邀约。",
       "UnitTalk_TWN": "完成<color=#F7BE45>「旅程」</color>的知名救援者，肯定會收到各方邀約。",
-      "UnitTalk_FRA": "En tant que Sauveuse célèbre ayant accompli <color=#F7BE45>[Le Périple]</color>, tout le monde viendra me faire des avances d'amour.",
+      "UnitTalk_FRA": "En tant que sauveuse célèbre ayant accompli <color=#F7BE45>[Le Périple]</color>, tout le monde viendra me faire des signes d'intérêt amoureux.",
       "UnitTalk_DEU": "<color=#F7BE45>[Reise]</color> vollendet, ein berühmter Retter wie ich, und alle werden zu mir rennen und mir Liebesbriefe schicken.",
       "UnitTalk_ESP": "Como una Salvadora famosa que ha completado <color=#F7BE45>[La Travesía]</color>, todos vendrán a buscarme.",
       "UnitTalk_PRT": "Como uma famosa Salvador que completou a <color=#F7BE45>[Jornada]</color>, todos virão me fazer elogios e demonstrações de afeto.",
       "UnitTalk_THA": "ในฐานะผู้กอบกู้ชื่อดังที่ทำ <color=#F7BE45>[การเดินทาง]</color> สำเร็จ ทุกคนจะต้องวิ่งมาหาฉันและแสดงความสนใจแน่นอน",
       "UnitTalk_IND": "Sebagai Penyelamat terkenal yang telah menyelesaikan <color=#F7BE45>[Perjalanan]</color>, semua orang pasti akan mendatangiku dan memberikan banyak tawaran.",
       "UnitTalk_VIE": "Là một Cứu tinh nổi tiếng đã hoàn thành <color=#F7BE45>[Hành Trình]</color>, mọi người sẽ đổ xô đến và đưa ra lời đề nghị cho tôi.",
-      "UnitTalk_HIN": "<color=#F7BE45>[यात्रा]</color> पूरी करने वाले एक प्रसिद्ध उद्धारकर्ता के रूप में, हर कोई मेरे पास आएगा और मुझे प्रस्ताव देगा।",
       "TalkTime": 0.03
     },
     {
@@ -109,7 +105,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "이 명성을 이용해 사업의 몸집을 불려야겠습니다.",
       "UnitTalk_ENG": "I'll use that fame to scale my business even further.",
@@ -123,7 +119,6 @@
       "UnitTalk_THA": "ฉันจะใช้ชื่อเสียงนี้ขยายธุรกิจให้ใหญ่ขึ้นไปอีกค่ะ",
       "UnitTalk_IND": "Aku akan menggunakan ketenaran ini untuk mengembangkan bisnisku lebih jauh.",
       "UnitTalk_VIE": "Tôi sẽ dùng danh tiếng này để mở rộng quy mô kinh doanh của mình.",
-      "UnitTalk_HIN": "मैं इस प्रसिद्धि का उपयोग अपने व्यवसाय को और बढ़ाने के लिए करूँगा।",
       "TalkTime": 0.03
     },
     {
@@ -132,7 +127,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitTalk_KOR": "물이 들어올 때 노를 젓지 않는 건 바보나 할 짓이죠…",
       "UnitTalk_ENG": "Only a fool misses the chance to row when the tide is high...",
       "UnitTalk_JPN": "追い風が吹いているのに帆を上げないなんて、馬鹿のすることですから…",
@@ -145,7 +140,6 @@
       "UnitTalk_THA": "การไม่พายเรือตอนน้ำขึ้นก็เหมือนคนโง่เท่านั้นแหละค่ะ…",
       "UnitTalk_IND": "Tidak mendayung saat air pasang itu hanya dilakukan oleh orang bodoh…",
       "UnitTalk_VIE": "Khi nước lên mà không chèo thuyền thì đúng là đồ ngốc…",
-      "UnitTalk_HIN": "जब ज्वार ऊँचा हो तो नाव न चलाना मूर्खों का काम है…",
       "TalkTime": 0.03
     },
     {
@@ -154,7 +148,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitMotion": "SMILE",
       "UnitTalk_KOR": "에잇, 기분이다! ",
       "UnitTalk_ENG": "You know what? I'm in a good mood! ",
@@ -168,7 +162,6 @@
       "UnitTalk_THA": "เอ๊ะ! อารมณ์ดีจังเลย!",
       "UnitTalk_IND": "Baiklah, aku sedang dalam suasana hati yang baik!",
       "UnitTalk_VIE": "Thôi được, đang vui mà!",
-      "UnitTalk_HIN": "एह, मैं अच्छे मूड में हूँ!",
       "TalkTime": 0.03
     },
     {
@@ -177,7 +170,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitTalk_KOR": "기념으로 제가 맛있는 저녁 식사라도 대접하도록 하죠. ",
       "UnitTalk_ENG": "Allow me to treat you to a nice dinner to celebrate. ",
       "UnitTalk_JPN": "記念に、わたくしが美味しい夕食でもごちそうしましょう。 ",
@@ -190,7 +183,6 @@
       "UnitTalk_THA": "เพื่อเป็นการฉลอง ฉันจะเลี้ยงอาหารค่ำอร่อย ๆ ให้เองค่ะ",
       "UnitTalk_IND": "Sebagai perayaan, aku akan mentraktir kalian makan malam yang lezat.",
       "UnitTalk_VIE": "Để kỷ niệm, tôi sẽ đãi mọi người một bữa tối thịnh soạn nhé.",
-      "UnitTalk_HIN": "उत्सव के लिए मैं आपको एक स्वादिष्ट रात के खाने पर आमंत्रित करता हूँ।",
       "TalkTime": 0.03
     },
     {
@@ -199,7 +191,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitMotion": "SPECIAL",
       "UnitTalk_KOR": "후후. 겸사겸사 새 사업 아이템에 대해 소개도 해드리겠습니다. ",
       "UnitTalk_ENG": "Hehe. And I'll take the chance to pitch my next business idea, too. ",
@@ -213,7 +205,6 @@
       "UnitTalk_THA": "ฮึฮึ ถือโอกาสนี้แนะนำไอเท็มธุรกิจใหม่ให้ด้วยเลยนะคะ",
       "UnitTalk_IND": "Hehe. Sekalian, aku akan memperkenalkan ide bisnis baruku.",
       "UnitTalk_VIE": "Hì hì. Tiện thể, tôi cũng sẽ giới thiệu về ý tưởng kinh doanh mới của mình.",
-      "UnitTalk_HIN": "हँ हँ। और मैं अपने अगले व्यावसायिक विचार को भी प्रस्तुत करने का अवसर लूँगा।",
       "TalkTime": 0.03
     },
     {
@@ -222,7 +213,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitTalk_KOR": "어때요, 벌써부터 기대가 되시나요?",
       "UnitTalk_ENG": "Well? Aren't you excited already?",
       "UnitTalk_JPN": "どうですか？もう楽しみでしょう？",
@@ -235,7 +226,6 @@
       "UnitTalk_THA": "เป็นไงคะ ตื่นเต้นแล้วใช่ไหมล่ะ?",
       "UnitTalk_IND": "Bagaimana? Sudah tidak sabar, kan?",
       "UnitTalk_VIE": "Thế nào, mọi người đã thấy háo hức chưa?",
-      "UnitTalk_HIN": "तो? क्या आप पहले से ही उत्साहित नहीं हैं?",
       "TalkTime": 0.03
     },
     {
@@ -256,7 +246,6 @@
       "UnitTalk_THA": "ฉันมองใบหน้าอันสดใสของเธออยู่ครู่หนึ่ง",
       "UnitTalk_IND": "Aku menatap wajah cerianya sejenak.",
       "UnitTalk_VIE": "Tôi lặng lẽ nhìn khuôn mặt rạng rỡ của cô ấy.",
-      "UnitTalk_HIN": "मैंने कुछ देर उसके चमकते चेहरे को देखा।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -278,7 +267,6 @@
       "UnitTalk_THA": "ผู้ที่ก้าวข้ามความยากลำบากและบาดแผลนับไม่ถ้วน จนมาถึงจุดสิ้นสุดของ <color=#F7BE45>[การเดินทาง]</color> ในที่สุด",
       "UnitTalk_IND": "Dia yang telah mencapai akhir dari <color=#F7BE45>[Perjalanan]</color>, setelah melewati banyak cobaan dan luka.",
       "UnitTalk_VIE": "Người đã vượt qua vô vàn thử thách và vết thương, cuối cùng cũng đến được đích của <color=#F7BE45>[Hành Trình]</color>.",
-      "UnitTalk_HIN": "वह जिसने अनगिनत कठिनाइयों और पीड़ाओं को सहते हुए <color=#F7BE45>[यात्रा]</color> के अंत तक पहुँच हासिल की है।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -300,7 +288,6 @@
       "UnitTalk_THA": "ข้างหน้าของเธอนั้น คงจะมีความยากลำบากและอุปสรรคอีกมากมายรออยู่",
       "UnitTalk_IND": "Di depannya, akan ada lebih banyak kesulitan dan rintangan yang menanti.",
       "UnitTalk_VIE": "Phía trước cô ấy sẽ còn nhiều gian nan và khó khăn hơn nữa.",
-      "UnitTalk_HIN": "उसके आगे और भी कठिनाइयाँ होंगी।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -322,7 +309,6 @@
       "UnitTalk_THA": "แต่ฉันเชื่อมั่น",
       "UnitTalk_IND": "Namun, aku percaya.",
       "UnitTalk_VIE": "Nhưng tôi tin.",
-      "UnitTalk_HIN": "लेकिन मुझे उस पर विश्वास है।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -344,7 +330,6 @@
       "UnitTalk_THA": "ว่าเธอจะต้องก้าวข้ามฉันไปได้อย่างแน่นอน…",
       "UnitTalk_IND": "Dia pasti akan melampauiku…",
       "UnitTalk_VIE": "Cô ấy chắc chắn sẽ vượt qua tôi…",
-      "UnitTalk_HIN": "वह निश्चित रूप से एक दिन मुझे पार कर जाएगी…",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -361,12 +346,11 @@
       "UnitTalk_TWN": "成為最出色的<color=#F7BE45>「救援者」</color>。",
       "UnitTalk_FRA": "la plus grande des <color=#F7BE45>Sauveurs</color>.",
       "UnitTalk_DEU": "Und die größte <color=#F7BE45>[Retterin]</color> von allen werden.",
-      "UnitTalk_ESP": "Y se convertirá en la mejor <color=#F7BE45>[Salvadora]</color>.",
+      "UnitTalk_ESP": "Serás la mejor <color=#F7BE45>[Salvador]</color>.",
       "UnitTalk_PRT": "E se tornará a maior <color=#F7BE45>[Salvador]</color> de todas.",
       "UnitTalk_THA": "และจะเป็น <color=#F7BE45>[ผู้กอบกู้]</color> ที่ยอดเยี่ยมที่สุด",
       "UnitTalk_IND": "Dan menjadi <color=#F7BE45>[Penyelamat]</color> terbaik.",
       "UnitTalk_VIE": "Và trở thành <color=#F7BE45>[Cứu tinh]</color> vĩ đại nhất.",
-      "UnitTalk_HIN": "और उन सभी में सबसे महान <color=#F7BE45>[उद्धारकर्ता]</color> बन जाएगी।",
       "TalkTime": 0.03,
       "AutoHighlight": "OFF"
     },
@@ -409,7 +393,6 @@
       "UnitTalk_THA": "ในภาพลักษณ์ที่เปล่งประกายนั้น… ฉันหลับตาลงชั่วครู่",
       "UnitTalk_IND": "Melihat sosoknya yang bersinar… aku memejamkan mata sejenak.",
       "UnitTalk_VIE": "Trước hình ảnh rực rỡ đó… tôi khẽ nhắm mắt lại.",
-      "UnitTalk_HIN": "उसकी रोशनी इतनी तेज थी… मैंने अपनी आँखें बंद कर लीं।",
       "TalkTime": 0.03
     },
     {
@@ -426,7 +409,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": false,
       "WaitTime": -1.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitPos": "POS7"
     },
     {
@@ -464,14 +447,13 @@
       "UnitTalk_JPN": "…おめでとうございます。救援者様。",
       "UnitTalk_CHN": "…恭喜你，救援者。",
       "UnitTalk_TWN": "…恭喜你，救援者。",
-      "UnitTalk_FRA": "…Félicitations, Sauveuse.",
+      "UnitTalk_FRA": "…Félicitations, Sauveur.",
       "UnitTalk_DEU": "…Herzlichen Glückwunsch, Retter.",
       "UnitTalk_ESP": "…Felicidades, Señor Salvador.",
-      "UnitTalk_PRT": "…Parabéns, Salvador.",
+      "UnitTalk_PRT": "…Parabéns, Senhor Salvador.",
       "UnitTalk_THA": "…ขอแสดงความยินดีด้วยค่ะ ท่านผู้กอบกู้",
       "UnitTalk_IND": "…Selamat, Penyelamat.",
       "UnitTalk_VIE": "…Chúc mừng, Cứu tinh.",
-      "UnitTalk_HIN": "…बधाई हो, उद्धारकर्ता।",
       "TalkTime": 0.03
     },
     {
@@ -492,8 +474,7 @@
       "UnitTalk_PRT": "Com isso, você passou no teste final da <color=#F7BE45>[Jornada]</color>.",
       "UnitTalk_THA": "ด้วยสิ่งนี้ ท่านผู้กอบกู้ก็ได้ผ่านการทดสอบสุดท้ายของ <color=#F7BE45>[การเดินทาง]</color> แล้วค่ะ",
       "UnitTalk_IND": "Dengan ini, Anda telah melewati ujian terakhir <color=#F7BE45>[Perjalanan]</color>.",
-      "UnitTalk_VIE": "Với điều này, Cứu tinh đã vượt qua bài kiểm tra cuối cùng của <color=#F7BE45>[Hành Trình]</color>.",
-      "UnitTalk_HIN": "इससे, आपने <color=#F7BE45>[यात्रा]</color> की अंतिम परीक्षा पास कर ली है।",
+      "UnitTalk_VIE": "Với điều này, Cứu Chúa đã vượt qua bài kiểm tra cuối cùng của <color=#F7BE45>Hành Trình</color>.",
       "TalkTime": 0.03
     },
     {
@@ -516,7 +497,6 @@
       "UnitTalk_THA": "ถ้าอย่างนั้น เรากลับกันเลยไหมคะ?",
       "UnitTalk_IND": "Kalau begitu, mari kita kembali sekarang?",
       "UnitTalk_VIE": "Vậy giờ chúng ta quay về nhé?",
-      "UnitTalk_HIN": "तो, क्या अब हम वापस चलें?",
       "TalkTime": 0.03
     },
     {
@@ -538,7 +518,6 @@
       "UnitTalk_THA": "เพราะมีงานเลี้ยงใหญ่เตรียมไว้เพื่อฉลอง <color=#F7BE45>[การเดินทางสำเร็จ]</color> ของท่านผู้กอบกู้ค่ะ",
       "UnitTalk_IND": "Ada pesta besar yang disiapkan untuk merayakan <color=#F7BE45>[penyelesaian Perjalanan]</color> Anda.",
       "UnitTalk_VIE": "Một bữa tiệc lớn đang được chuẩn bị để chúc mừng Cứu tinh <color=#F7BE45>[hoàn thành Hành Trình]</color> đấy.",
-      "UnitTalk_HIN": "आपके <color=#F7BE45>[यात्रा पूरी करने]</color> के उपलक्ष्य में एक बड़ी पार्टी तैयार है।",
       "TalkTime": 0.03
     },
     {
@@ -548,7 +527,7 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "EndBgmFileName": "MUSIC_CUTSCENE_08.mp3",
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitTalk_KOR": "…",
       "UnitTalk_ENG": "...",
       "UnitTalk_JPN": "…",
@@ -561,7 +540,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -570,7 +548,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "어?",
       "UnitTalk_ENG": "Huh?",
@@ -584,7 +562,6 @@
       "UnitTalk_THA": "เอ๊ะ?",
       "UnitTalk_IND": "Hah?",
       "UnitTalk_VIE": "Hả?",
-      "UnitTalk_HIN": "क्या?",
       "TalkTime": 0.03
     },
     {
@@ -601,12 +578,11 @@
       "UnitTalk_TWN": "救援者…？",
       "UnitTalk_FRA": "Sauveur… ?",
       "UnitTalk_DEU": "Retter…?",
-      "UnitTalk_ESP": "¿Salvadora…?",
+      "UnitTalk_ESP": "¿Salvador…?",
       "UnitTalk_PRT": "Salvador-sama…?",
       "UnitTalk_THA": "ท่านผู้กอบกู้…?",
       "UnitTalk_IND": "Penyelamat…?",
       "UnitTalk_VIE": "Cứu tinh…?",
-      "UnitTalk_HIN": "उद्धारकर्ता…?",
       "TalkTime": 0.03
     },
     {
@@ -616,7 +592,7 @@
       "WaitClick": true,
       "WaitTime": 0.0,
       "StartBgmFileName": "MUSIC_CUTSCENE_08.mp3",
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitMotion": "SURPRISE",
       "UnitTalk_KOR": "어라?",
       "UnitTalk_ENG": "Huh?",
@@ -630,7 +606,6 @@
       "UnitTalk_THA": "อ้าว?",
       "UnitTalk_IND": "Oh, ya?",
       "UnitTalk_VIE": "Ơ kìa?",
-      "UnitTalk_HIN": "अरे?",
       "TalkTime": 0.03
     },
     {
@@ -653,7 +628,6 @@
       "UnitTalk_THA": "จู่ๆ เป็นอะไรไปคะ?",
       "UnitTalk_IND": "Ada apa tiba-tiba?",
       "UnitTalk_VIE": "Sao tự nhiên Người lại như vậy ạ?",
-      "UnitTalk_HIN": "अचानक क्या हुआ?",
       "TalkTime": 0.03
     },
     {
@@ -662,7 +636,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "방금 분명… 누군가 옆에 있지 않았습니까?",
       "UnitTalk_ENG": "Just now... wasn't someone standing next to me?",
@@ -676,7 +650,6 @@
       "UnitTalk_THA": "เมื่อกี้… ไม่ใช่ว่ามีใครบางคนอยู่ข้าง ๆ หรอกหรือครับ?",
       "UnitTalk_IND": "Barusan… bukankah ada seseorang di sebelah saya?",
       "UnitTalk_VIE": "Vừa nãy rõ ràng… không phải có ai đó đứng cạnh tôi sao?",
-      "UnitTalk_HIN": "अभी-अभी… क्या मेरे बगल में कोई नहीं था?",
       "TalkTime": 0.03
     },
     {
@@ -699,7 +672,6 @@
       "UnitTalk_THA": "ไม่น่าจะเป็นไปได้นะครับ",
       "UnitTalk_IND": "Tidak mungkin.",
       "UnitTalk_VIE": "Không thể nào.",
-      "UnitTalk_HIN": "मुझे नहीं लगता।",
       "TalkTime": 0.03
     },
     {
@@ -721,7 +693,6 @@
       "UnitTalk_THA": "ที่นี่ไม่เคยมีใครนอกจากพวกเรามาตั้งแต่แรกแล้วนะครับ",
       "UnitTalk_IND": "Sejak awal, tidak ada siapa-siapa di sini selain kita.",
       "UnitTalk_VIE": "Ở đây ngay từ đầu chỉ có chúng ta thôi mà.",
-      "UnitTalk_HIN": "शुरू से ही हमारे अलावा यहाँ कोई नहीं था।",
       "TalkTime": 0.03
     },
     {
@@ -730,7 +701,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitTalk_KOR": "…",
       "UnitTalk_ENG": "...",
       "UnitTalk_JPN": "…",
@@ -743,7 +714,6 @@
       "UnitTalk_THA": "…",
       "UnitTalk_IND": "…",
       "UnitTalk_VIE": "…",
-      "UnitTalk_HIN": "…",
       "TalkTime": 0.03
     },
     {
@@ -752,7 +722,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitMotion": "SERIOUS",
       "UnitTalk_KOR": "맘에 안 들어.",
       "UnitTalk_ENG": "This isn't right.",
@@ -766,7 +736,6 @@
       "UnitTalk_THA": "ไม่ชอบเลย",
       "UnitTalk_IND": "Saya tidak suka ini.",
       "UnitTalk_VIE": "Không ổn rồi.",
-      "UnitTalk_HIN": "यह ठीक नहीं है।",
       "TalkTime": 0.03
     },
     {
@@ -775,7 +744,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitTalk_KOR": "분명 옆에 있었단 말입니다. 누군가.",
       "UnitTalk_ENG": "I'm sure of it. There was someone there. Right beside me.",
       "UnitTalk_JPN": "確かに、傍に誰かがいたと言っているのです。誰かが。",
@@ -788,7 +757,6 @@
       "UnitTalk_THA": "เมื่อกี้มีคนอยู่ข้าง ๆ ผมจริง ๆ นะครับ ใครบางคน",
       "UnitTalk_IND": "Pasti ada seseorang di sebelah saya. Seseorang.",
       "UnitTalk_VIE": "Rõ ràng là có ai đó đứng cạnh tôi mà. Ai đó.",
-      "UnitTalk_HIN": "मुझे यकीन है। कोई था। मेरे ठीक बगल में।",
       "TalkTime": 0.03
     },
     {
@@ -807,11 +775,10 @@
       "UnitTalk_FRA": "Sauveur, je ne suis pas sûre de ce dont vous parlez…",
       "UnitTalk_DEU": "Retter, ich bin mir nicht sicher, wovon Sie sprechen…",
       "UnitTalk_ESP": "Salvador, no estoy segura de qué está hablando…",
-      "UnitTalk_PRT": "Salvador, não tenho certeza do que você está falando…",
+      "UnitTalk_PRT": "Salvador, o que está dizendo agora…",
       "UnitTalk_THA": "ท่านผู้กอบกู้ครับ ตอนนี้ท่านกำลังพูดเรื่องอะไรอยู่ครับ…",
       "UnitTalk_IND": "Penyelamat, apa yang Anda bicarakan…",
       "UnitTalk_VIE": "Cứu tinh, Ngươi đang nói gì vậy ạ…?",
-      "UnitTalk_HIN": "उद्धारकर्ता, मुझे नहीं पता आप क्या कह रहे हैं…",
       "TalkTime": 0.03
     },
     {
@@ -820,7 +787,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitMotion": "ANGRY",
       "UnitTalk_KOR": "파티는 중단입니다!",
       "UnitTalk_ENG": "Call off the celebration!",
@@ -834,7 +801,6 @@
       "UnitTalk_THA": "งานเลี้ยงยกเลิกครับ!",
       "UnitTalk_IND": "Pesta dibatalkan!",
       "UnitTalk_VIE": "Bữa tiệc hủy bỏ!",
-      "UnitTalk_HIN": "पार्टी रद्द है!",
       "TalkTime": 0.03
     },
     {
@@ -843,7 +809,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitTalk_KOR": "영입해야 할 인재가 있거든요. ",
       "UnitTalk_ENG": "There's someone I need to recruit. ",
       "UnitTalk_JPN": "迎え入れなければならない人材がいるのです。 ",
@@ -856,7 +822,6 @@
       "UnitTalk_THA": "เพราะมีคนที่มีพรสวรรค์ที่ผมต้องชวนมาร่วมทีมครับ",
       "UnitTalk_IND": "Ada seseorang yang harus saya rekrut.",
       "UnitTalk_VIE": "Vì tôi có một nhân tài cần chiêu mộ. ",
-      "UnitTalk_HIN": "मुझे किसी को भर्ती करना है।",
       "TalkTime": 0.03
     },
     {
@@ -865,7 +830,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "공국의 미래를 위해…",
       "UnitTalk_ENG": "For the future of the Duchy...",
@@ -879,7 +844,6 @@
       "UnitTalk_THA": "เพื่ออนาคตของราชรัฐ…",
       "UnitTalk_IND": "Untuk masa depan Kerajaan…",
       "UnitTalk_VIE": "Vì tương lai của Công quốc…",
-      "UnitTalk_HIN": "डची के भविष्य के लिए…",
       "TalkTime": 0.03
     },
     {
@@ -888,7 +852,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitMotion": "SAD",
       "UnitTalk_KOR": "아니, 그냥 제게 필요한 사람이.",
       "UnitTalk_ENG": "No. For me. It's someone I need.",
@@ -902,7 +866,6 @@
       "UnitTalk_THA": "ไม่สิครับ แค่คนคนเดียวที่ผมต้องการ",
       "UnitTalk_IND": "Tidak, hanya seseorang yang kubutuhkan.",
       "UnitTalk_VIE": "Không, chỉ là người tôi cần thôi.",
-      "UnitTalk_HIN": "नहीं, बस मुझे एक ऐसे व्यक्ति की ज़रूरत है।",
       "TalkTime": 0.03
     },
     {
@@ -911,7 +874,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitMotion": "NORMAL",
       "UnitTalk_KOR": "게다가 제 이름으로 갚아야 할 빚도 있다구요!",
       "UnitTalk_ENG": "And besides, I still have a debt to repay in my name!",
@@ -925,7 +888,6 @@
       "UnitTalk_THA": "แถมยังมีหนี้ที่ต้องชดใช้ในนามของผมอีกด้วยนะครับ!",
       "UnitTalk_IND": "Lagipula, aku punya utang yang harus kubayar atas namaku!",
       "UnitTalk_VIE": "Hơn nữa, tôi còn có một món nợ phải trả dưới danh nghĩa của mình nữa!",
-      "UnitTalk_HIN": "और इसके अलावा, मेरे नाम पर चुकाने के लिए एक कर्ज भी है!",
       "TalkTime": 0.03
     },
     {
@@ -934,7 +896,7 @@
       "CutsceneStrId": "JOURNEY_NKM_UNIT_S_KINGDOM_PRAY_10",
       "WaitClick": true,
       "WaitTime": 0.0,
-      "UnitStrId": "CURRENT_CHARACTER",
+      "UnitStrId": "NKM_UNIT_NPC_KINGDOM_PRAY",
       "UnitTalk_KOR": "대 모나스티르 공국 공녀의 명예를 더럽힐 수는 없죠!",
       "UnitTalk_ENG": "I can't bring disgrace to the honor of the Great Duchy of Monastir's princess!",
       "UnitTalk_JPN": "大・モナスティル公国の、公女の名を汚す訳にはいきませんの！",
@@ -947,7 +909,6 @@
       "UnitTalk_THA": "จะให้เกียรติของเจ้าหญิงแห่งดัชชีโมนาสติร์อันยิ่งใหญ่ต้องแปดเปื้อนไม่ได้เด็ดขาดครับ!",
       "UnitTalk_IND": "Aku tidak bisa mencoreng kehormatan putri Kadipaten Monastir Agung!",
       "UnitTalk_VIE": "Tôi không thể làm ô danh danh dự của Công chúa Công quốc Monastir được!",
-      "UnitTalk_HIN": "मैं महान मोनास्टिर के डची की राजकुमारी के सम्मान को कलंकित नहीं कर सकती!",
       "TalkTime": 0.03
     },
     {
@@ -1002,7 +963,6 @@
       "UnitTalk_THA": "ในขณะนั้น แสงดาวดวงใหม่ก็ส่องประกายขึ้นอีกครั้ง",
       "UnitTalk_IND": "Pada saat ini, cahaya bintang baru lainnya menyala.",
       "UnitTalk_VIE": "Khoảnh khắc này, một ánh sao mới lại bừng sáng.",
-      "UnitTalk_HIN": "और इस प्रकार, एक और नई तारकीय रोशनी प्रज्वलित हुई।",
       "TalkTime": 0.03
     },
     {
@@ -1023,7 +983,6 @@
       "UnitTalk_THA": "เปลวเพลิงอันเจิดจรัสของมันถูกจารึกไว้ในหอจดหมายเหตุ เพื่อส่องสว่างความมืดมิดของจักรวาล",
       "UnitTalk_IND": "Nyala api yang bersinar itu terukir dalam Arsip, menerangi kegelapan alam semesta.",
       "UnitTalk_VIE": "Ngọn lửa rực rỡ ấy sẽ được ghi vào Kho Lưu Trữ, soi sáng bóng tối vũ trụ.",
-      "UnitTalk_HIN": "उसकी चमकीली लौ को अभिलेखागार में अंकित किया गया—ब्रह्मांड के अंतहीन अंधकार को भेदने के लिए एक प्रकाशस्तंभ।",
       "TalkTime": 0.03
     },
     {
@@ -1044,7 +1003,6 @@
       "UnitTalk_THA": "สิ้นสุดการสังเกตการณ์",
       "UnitTalk_IND": "Pengamatan selesai.",
       "UnitTalk_VIE": "Quan sát hoàn tất.",
-      "UnitTalk_HIN": "अवलोकन पूर्ण।",
       "TalkTime": 0.03
     }
   ]

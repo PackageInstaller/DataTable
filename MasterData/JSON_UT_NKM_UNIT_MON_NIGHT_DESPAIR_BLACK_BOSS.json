@@ -1,0 +1,781 @@
+﻿{
+  "$schema": "../../../../../../../DataSchema/UnitScript.jsonc",
+  "_Version": 5,
+  "Data": {
+    "PresetJsonFileName": "JSON_UT_NKM_UNIT_BASE_SAVIOR.txt",
+    "UiStates": [],
+    "UnitHudHeight": 7.0,
+    "BuffEffectPosition": {
+      "HEAD": 6.5,
+      "BODY": 3.5
+    },
+    "UnitRadius" : 2.5,
+    "TargetBinderOffsetZ" : -1.5,
+    "UnitBuffEffectScale": 2.0,
+    "UnitBuffIndicatorOffsetY": -1.2,
+    "BattleStates": [
+      {
+        "StateName": "USN_START_FOCUS",
+        "StartOffsetZ": -2.5,
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_START_FOCUS.wav"
+            ]
+          },
+          {
+            "EventFrame": 53,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_START_FOCUS_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 109,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_START_FOCUS_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 154,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_START_FOCUS_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 202,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_START_FOCUS_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 250,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_START_FOCUS_06.wav"
+            ]
+          },
+          {
+            "EventFrame": 283,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_START_FOCUS_07.wav"
+            ]
+          },
+          {
+            "EventFrame": 303,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_START_FOCUS_08.wav"
+            ]
+          },
+          {
+            "EventFrame": 350,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_START_FOCUS_09.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_ASTAND_FOCUS_INFO_READY",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_LANIAKEA_RULER_BLACK_SPELL_DARK_15.wav"
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_ATTACK",
+        "UseInternalCamera": true,
+        //"InternalCameraTrackingTime": 0,
+          "StartUnitShow": {
+            "ShowOffMyTeam": true
+          },
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 110,
+            "ReActType": "NRT_DAMAGE_A",
+            "StopTimeAtk": 0.1,
+            "StopTimeDef": 0.1,
+            "CameraCrashGap": 0.1,
+            "CameraCrashTime": 0.3
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 57,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 92,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_ATTACK_03.wav"
+            ]
+          }
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL1_START_1.wav"
+              }
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL1_START_1.wav"
+              }
+            ]
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL1_START_2.wav"
+              }
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL1_START_2.wav"
+              }
+            ]
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL1_START_1.wav"
+              }
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL1_START_1.wav"
+              }
+            ]
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL1_START_2.wav"
+              }
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL1_START_2.wav"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_SPECIAL",
+         "StartUnitShow": {
+           "ShowOffMyTeam": true,          
+           "ShowOffEnemy": true,
+           "ShowOnTarget": true,
+           "FormationEnemy": "SFT_CENTER_TARGET_ONLY"
+        },
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 220,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": ""
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 225,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": ""
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 230,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": ""
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 235,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": ""
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 240,
+            "ReActType": "NRT_DAMAGE_A",
+            // "StopTimeAtk": 0.1,
+            // "StopTimeDef": 0.1,
+            // "CameraCrashGap": 0.1,
+            // "CameraCrashTime": 0.3,
+            "EffectData": {
+              "EffectName": ""
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 245,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": ""
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 250,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": ""
+            }
+          },
+          {
+            "AnimTime": true,
+            "EventFrame": 255,
+            "ReActType": "NRT_DAMAGE_A",
+            "EffectData": {
+              "EffectName": ""
+            }
+          },
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_SPECIAL_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 32,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_SPECIAL_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 67,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_SPECIAL_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 91,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_SPECIAL_ATTACK_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 115,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_SPECIAL_ATTACK_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 144,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_SPECIAL_ATTACK_06.wav"
+            ]
+          },
+          {
+            "EventFrame": 161,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_SPECIAL_ATTACK_07.wav"
+            ]
+          },
+          {
+            "EventFrame": 187,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_SPECIAL_ATTACK_08.wav"
+            ]
+          },
+          {
+            "EventFrame": 208,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_SPECIAL_ATTACK_09.wav"
+            ]
+          },
+          {
+            "EventFrame": 233,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_SPECIAL_ATTACK_10.wav"
+            ]
+          }
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL2_START_1.wav"
+              }
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL2_START_1.wav"
+              }
+            ]
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL2_START_2.wav"
+              }
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL2_START_2.wav"
+              }
+            ]
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL2_START_1.wav"
+              }
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL2_START_1.wav"
+              }
+            ]
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL2_START_2.wav"
+              }
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_SKILL2_START_2.wav"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_HYPER",
+        "PlaySkillCutIn": false,
+        "StartUnitShow": {
+          "ShowOffMyTeam": true,
+          "ShowOffEnemy": true,
+          "FormationMyTeam": ""
+        },
+        "AttackEvents": [
+          {
+            "AnimTime": true,
+            "EventFrame": 450,
+            "ReActType": "NRT_DAMAGE_A",
+            // "StopTimeAtk" : 0.2,
+            // "StopTimeDef" : 0.2,
+            // "CameraCrashGap" : 0.3,
+            // "CameraCrashTime" : 0.3,
+            "EffectData": {
+              "EffectName": ""
+            },
+          }
+        ],
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_HYPER_ATTACK.wav"
+            ]
+          },
+          {
+            "EventFrame": 34,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_HYPER_ATTACK_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 79,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_HYPER_ATTACK_03.wav"
+            ]
+          },
+          {
+            "EventFrame": 115,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_HYPER_ATTACK_04.wav"
+            ]
+          },
+          {
+            "EventFrame": 145,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_HYPER_ATTACK_05.wav"
+            ]
+          },
+          {
+            "EventFrame": 190,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_HYPER_ATTACK_06.wav"
+            ]
+          },
+          {
+            "EventFrame": 229,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_HYPER_ATTACK_07.wav"
+            ]
+          },
+          {
+            "EventFrame": 286,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_HYPER_ATTACK_08.wav"
+            ]
+          },
+          {
+            "EventFrame": 309,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_HYPER_ATTACK_09.wav"
+            ]
+          },
+          {
+            "EventFrame": 333,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_HYPER_ATTACK_10.wav"
+            ]
+          },
+          {
+            "EventFrame": 352,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_HYPER_ATTACK_11.wav"
+            ]
+          },
+          {
+            "EventFrame": 395,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_HYPER_ATTACK_12.wav"
+            ]
+          },
+          {
+            "EventFrame": 406,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_HYPER_ATTACK_13.wav"
+            ]
+          },
+          {
+            "EventFrame": 446,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_HYPER_ATTACK_14.wav"
+            ]
+          }
+        ],
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 234,
+                "VoiceName": "UNIT_10001_BT_SKILL3_START_1.wav"
+              }
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 232,
+                "VoiceName": "UNIT_10001_BT_SKILL3_START_1.wav"
+              }
+            ]
+          },
+          {
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 234,
+                "VoiceName": "UNIT_10001_BT_SKILL3_START_2.wav"
+              }
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 232,
+                "VoiceName": "UNIT_10001_BT_SKILL3_START_2.wav"
+              }
+            ]
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 229,
+                "VoiceName": "UNIT_10001_BT_SKILL3_START_1.wav"
+              }
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 232,
+                "VoiceName": "UNIT_10001_BT_SKILL3_START_1.wav"
+              }
+            ]
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_JPN": [
+              {
+                "EventFrame": 229,
+                "VoiceName": "UNIT_10001_BT_SKILL3_START_2.wav"
+              }
+            ],
+            "DataList_KOR": [
+              {
+                "EventFrame": 232,
+                "VoiceName": "UNIT_10001_BT_SKILL3_START_2.wav"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "StateName": "USN_DYING",
+        "AnimLoop": false,
+        "SeeTarget": false,
+        "DyingDissolveStartTime": 0,
+        "DyingStateTimeChangeStateTime": 8,
+        "DyingStateTimeChangeState": "USN_DIE",
+        "SoundEvents": [
+          {
+            "EventFrame": 0,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_DYING.wav"
+            ]
+          },
+          {
+            "EventFrame": 46,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_DYING_02.wav"
+            ]
+          },
+          {
+            "EventFrame": 97,
+            "listSoundName": [
+              "SFX_BT_UNIT_MON_NIGHT_DESPAIR_DYING_03.wav"
+            ]
+          }
+        ],
+         "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DIE_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DIE_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DIE_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DIE_2.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DIE_1.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DIE_1.wav",
+              },
+            ],
+          },
+          {
+            "Speed2x": true,
+            "Repeatable": false,
+            "DataList_KOR": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DIE_2.wav",
+              },
+            ],
+            "DataList_JPN": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DIE_2.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_DAMAGE_A",
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DAMAGE_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DAMAGE_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DAMAGE_3.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DAMAGE_4.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DAMAGE_5.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DAMAGE_6.wav",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        "StateName": "USN_DAMAGE_B",
+        "VoiceSeries": [
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DAMAGE_1.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DAMAGE_2.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DAMAGE_3.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DAMAGE_4.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DAMAGE_5.wav",
+              },
+            ],
+          },
+          {
+            "Repeatable": false,
+            "DataList": [
+              {
+                "EventFrame": 0,
+                "VoiceName": "UNIT_10001_BT_DAMAGE_6.wav",
+              },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+}

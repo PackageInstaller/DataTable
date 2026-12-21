@@ -1,0 +1,37 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_3_BOSS_A",
+        "TeamBSpawnList": [ 
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_KNIGHT_SWORD_RED_EVENT_STORY_00", // 강격의 기사
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_SERGEANT_SABER_BLUE_EVENT_STORY_00", // 강격의 기사단장
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": -4000,
+              "NST_TURN_SPEED" : 30
+            }
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_KNIGHT_SWORD_YELLOW_EVENT_STORY_00", // 원한맹 문주
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+          }
+        ]
+      }
+    ]
+  }
+}

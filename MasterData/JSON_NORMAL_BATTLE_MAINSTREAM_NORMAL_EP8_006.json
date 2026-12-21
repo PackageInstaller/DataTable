@@ -1,0 +1,28 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "UnitIntroSkipType" : "DISABLE",
+        "MapCameraType": "NMCT_NORMAL_BATTLE",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_APOSTLE_GILLE_BOSS_MAINSTORY_08", // 길레
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "IsBoss": true,
+            "ChangeAdjustType": "NUAT_CHAOS",
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 2000,
+              "NST_NV_RATE_HP": 5000,
+              "NST_TURN_SPEED" : 10, // "NST_TURN_SPEED" : 10, 
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

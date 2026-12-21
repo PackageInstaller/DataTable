@@ -1,0 +1,78 @@
+﻿{
+  "$schema": "../../../../../../DataSchema/BattleScript.jsonc",
+  "_Version": 6,
+  "Data": {
+    "Waves": [
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 1,
+            "UnitStrId": "NKM_UNIT_MON_CASINO_PISTOL_RED_GUILDRAID_02",  // 픽서
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_HP": 1000,
+            },
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_CASINO_FIGHTER_RED_GUILDRAID_02",  // 바운서
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_HP": 1000,
+            },
+          },
+          {
+            "SpawnPosIndex": 3,
+            "UnitStrId": "NKM_UNIT_MON_CASINO_PISTOL_RED_GUILDRAID_02",  // 픽서
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_HP": 1000,
+            },
+          }
+        ]
+      },
+      {
+        "MapPosType": "NMPT_BATTLE_SLOT_4_BOSS_A",
+        "TeamBSpawnList": [
+          {
+            "SpawnPosIndex": 0,
+            "UnitStrId": "NKM_UNIT_MON_CASINO_PISTOL_RED_GUILDRAID_02",  // 픽서
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 2000,
+              "NST_NV_RATE_HP": 8000,
+              "NST_NV_RATE_DEF": 1500,
+              "NST_TURN_SPEED" : 10
+            },
+          },
+          {
+            "SpawnPosIndex": 2,
+            "UnitStrId": "NKM_UNIT_MON_BODYGUARD_HANDS_BLACK_BOSS_GUILDRAID_02",  // 시니어 매니저
+            "SpecialSkillAvailable": true,
+            "HyperSkillAvailable": false,
+            "ChangeAdjustType": "NUAT_SUN",
+            "IsBoss": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 2000,
+              "NST_NV_RATE_HP": 2000,
+              "NST_NV_RATE_DEF": 1500,
+              "NST_SUPER_ARMOR" : 2
+            },
+          },
+          {
+            "SpawnPosIndex": 4,
+            "UnitStrId": "NKM_UNIT_MON_CASINO_PISTOL_RED_GUILDRAID_02",  // 픽서
+            "AllSkillAvailable": true,
+            "AddStatData": {
+              "NST_NV_RATE_ATK": 2000,
+              "NST_NV_RATE_HP": 8000,
+              "NST_NV_RATE_DEF": 1500,
+              "NST_TURN_SPEED" : 10
+            },
+          }
+        ]
+      }
+    ]
+  }
+}
