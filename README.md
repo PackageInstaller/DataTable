@@ -101,7 +101,7 @@ git clone -b game/xxxxx --single-branch --depth 1 https://github.com/PackageInst
 | `game/TrickcalRevive`            | TrickcalRevive            | 坨坨可爱捏                                            |
 | `game/TrinityGearsPeriMeter`     | TrinityGearsPeriMeter     | 湮灭：边境线                                          |
 | `game/TwinkleStarKnights`        | TwinkleStarKnights        | 闪耀星骑士                                            |
-| `game/VirtualCircle` | VirtualCircle |
+| `game/VirtualCircle`             | VirtualCircle             | 虚环                                                  |
 | `game/WarshipGirlsR`             | WarshipGirlsR             | 战舰少女R                                             |
 | `game/WitchSpring`               | WitchSpring               | 第五部啥时候出？                                      |
 | `game/WorldDaiStar`              | WorldDaiStar              | 梦想星座盘                                            |
