@@ -1,0 +1,546 @@
+{
+  "id": 1010213,
+  "desc": "W1D1气泡-折原露露",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "734baa33-ca26-40d0-81c3-6ea79a5e8f6d",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.LoadSceneNode",
+                "_UID": "2ca518c7-c054-4717-b604-ee9392305a03",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "res": null,
+                "sceneType": 0,
+                "sceneID": 0,
+                "sceneGroupId": 0,
+                "nodeIndex": 2,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.SceneControlNode",
+                "_UID": "07f4f807-5e07-45f9-a123-3e67b17e7ba1",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "nodeIndex": 3
+              },
+              {
+                "$type": "VGame.ModelView.DialogueNode",
+                "_UID": "f817a4d1-19ed-4b5d-8592-dd51f8ae4e3c",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "res": "Dialogues/1010213/1010213_DialogueNode-8.prefab",
+                "choiceNams": [
+                  "为什么加入我的队伍",
+                  "你想在这里获得什么",
+                  "请介绍你的V-Type",
+                  "没什么想了解的"
+                ],
+                "sceneID": 0,
+                "characterSceneID": [
+                  {
+                    "characterIP": 0,
+                    "sceneID": 0,
+                    "sceneStateId": 0
+                  }
+                ],
+                "characterSlots": [
+                  {
+                    "CharacterEnum": 16,
+                    "AvatarType": 0,
+                    "SpeakerPosition": 1,
+                    "NpcCharacterEnum": 0,
+                    "LightTemplateID": 0
+                  }
+                ],
+                "choiceIds": [
+                  "Opt-101021301[0]",
+                  "Opt-101021301[1]",
+                  "Opt-101021301[2]",
+                  "Opt-101021301[3]"
+                ],
+                "canSkip": true,
+                "hideSkipBtn": false,
+                "canTimeout": false,
+                "LoadingID": 0,
+                "stopType": 2,
+                "canRepeat": false,
+                "repeatChoice": true,
+                "repeatChoiceHide": false,
+                "CharacterConfigs": {},
+                "sceneGroupId": 0,
+                "branchNames": [],
+                "branchIDs": [],
+                "nodeIndex": 12,
+                "GraphIndex": 8,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.DialogueNode",
+                "_UID": "64be2c1e-184c-4099-820a-f6587a2181e2",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 4,
+                "_inputPortValues": null,
+                "res": "Dialogues/1010213/1010213_DialogueNode-9.prefab",
+                "choiceNams": [
+                  "那是全队的伙食……",
+                  "你吃的完吗……"
+                ],
+                "sceneID": 0,
+                "characterSceneID": [],
+                "characterSlots": [
+                  {
+                    "CharacterEnum": 16,
+                    "AvatarType": 0,
+                    "SpeakerPosition": 1,
+                    "NpcCharacterEnum": 0,
+                    "LightTemplateID": 0
+                  }
+                ],
+                "choiceIds": [
+                  "Opt-101021304[0]",
+                  "Opt-101021304[1]"
+                ],
+                "canSkip": true,
+                "hideSkipBtn": false,
+                "canTimeout": false,
+                "LoadingID": 0,
+                "stopType": 2,
+                "canRepeat": false,
+                "repeatChoice": false,
+                "repeatChoiceHide": false,
+                "CharacterConfigs": {},
+                "sceneGroupId": 0,
+                "branchNames": [],
+                "branchIDs": [],
+                "nodeIndex": 13,
+                "GraphIndex": 9,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "b6d04a51-f4ef-4841-abe4-da6437752f8d",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 5,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "409a9016-c540-460e-9eb1-1c1f5de43feb"
+                },
+                "nodeIndex": 18
+              },
+              {
+                "$type": "VGame.ModelView.DialogueNode",
+                "_UID": "cf2ae5d1-1ece-412d-b0a3-6f0f1c586af5",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 6,
+                "_inputPortValues": null,
+                "res": "Dialogues/1010213/1010213_DialogueNode-10.prefab",
+                "choiceNams": [
+                  "一起努力！",
+                  "我多夸你！"
+                ],
+                "sceneID": 0,
+                "characterSceneID": [],
+                "characterSlots": [
+                  {
+                    "CharacterEnum": 16,
+                    "AvatarType": 0,
+                    "SpeakerPosition": 1,
+                    "NpcCharacterEnum": 0,
+                    "LightTemplateID": 0
+                  }
+                ],
+                "choiceIds": [
+                  "Opt-101021306[0]",
+                  "Opt-101021306[1]"
+                ],
+                "canSkip": true,
+                "hideSkipBtn": false,
+                "canTimeout": false,
+                "LoadingID": 0,
+                "stopType": 2,
+                "canRepeat": false,
+                "repeatChoice": false,
+                "repeatChoiceHide": false,
+                "CharacterConfigs": {},
+                "sceneGroupId": 0,
+                "branchNames": [],
+                "branchIDs": [],
+                "nodeIndex": 14,
+                "GraphIndex": 10,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.DialogueNode",
+                "_UID": "df2c2ae4-c608-49fb-8aec-675478cf90a4",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 7,
+                "_inputPortValues": null,
+                "res": "Dialogues/1010213/1010213_DialogueNode-11.prefab",
+                "choiceNams": [
+                  "胃扛得住吗……"
+                ],
+                "sceneID": 0,
+                "characterSceneID": [],
+                "characterSlots": [
+                  {
+                    "CharacterEnum": 16,
+                    "AvatarType": 0,
+                    "SpeakerPosition": 1,
+                    "NpcCharacterEnum": 0,
+                    "LightTemplateID": 0
+                  }
+                ],
+                "choiceIds": [
+                  "Opt-101021310[0]"
+                ],
+                "canSkip": true,
+                "hideSkipBtn": false,
+                "canTimeout": false,
+                "LoadingID": 0,
+                "stopType": 2,
+                "canRepeat": false,
+                "repeatChoice": false,
+                "repeatChoiceHide": false,
+                "CharacterConfigs": {},
+                "sceneGroupId": 0,
+                "branchNames": [],
+                "branchIDs": [],
+                "nodeIndex": 15,
+                "GraphIndex": 11,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.DialogueNode",
+                "_UID": "63ce6617-5fb2-458b-aebf-412454949a32",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 8,
+                "_inputPortValues": null,
+                "res": "Dialogues/1010213/1010213_DialogueNode-12.prefab",
+                "choiceNams": [
+                  "呃……",
+                  "这个……",
+                  "其实……"
+                ],
+                "sceneID": 0,
+                "characterSceneID": [],
+                "characterSlots": [
+                  {
+                    "CharacterEnum": 16,
+                    "AvatarType": 0,
+                    "SpeakerPosition": 1,
+                    "NpcCharacterEnum": 0,
+                    "LightTemplateID": 0
+                  }
+                ],
+                "choiceIds": [
+                  "Opt-101021311[0]",
+                  "Opt-101021311[1]",
+                  "Opt-101021311[2]"
+                ],
+                "canSkip": true,
+                "hideSkipBtn": false,
+                "canTimeout": false,
+                "LoadingID": 0,
+                "stopType": 2,
+                "canRepeat": false,
+                "repeatChoice": false,
+                "repeatChoiceHide": false,
+                "CharacterConfigs": {},
+                "sceneGroupId": 0,
+                "branchNames": [],
+                "branchIDs": [],
+                "nodeIndex": 16,
+                "GraphIndex": 12,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.DialogueNode",
+                "_UID": "d0d78dd5-7544-44a5-8d97-26adf37bc149",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 9,
+                "_inputPortValues": null,
+                "res": "Dialogues/1010213/1010213_DialogueNode-13.prefab",
+                "choiceNams": [],
+                "sceneID": 0,
+                "characterSceneID": [],
+                "characterSlots": [
+                  {
+                    "CharacterEnum": 16,
+                    "AvatarType": 0,
+                    "SpeakerPosition": 1,
+                    "NpcCharacterEnum": 0,
+                    "LightTemplateID": 0
+                  }
+                ],
+                "choiceIds": [],
+                "canSkip": true,
+                "hideSkipBtn": false,
+                "canTimeout": false,
+                "LoadingID": 0,
+                "stopType": 2,
+                "canRepeat": false,
+                "repeatChoice": false,
+                "repeatChoiceHide": false,
+                "CharacterConfigs": {},
+                "sceneGroupId": 0,
+                "branchNames": [],
+                "branchIDs": [],
+                "nodeIndex": 17,
+                "GraphIndex": 13,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "c36b8d42-ef96-4dcf-9de8-d32f2f9c382a",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 10,
+                "_inputPortValues": null,
+                "nodeIndex": 5
+              },
+              {
+                "$type": "VGame.ModelView.CultivationSceneIdNode",
+                "_UID": "1c84dbfb-023f-4200-adcd-bda4562556a1",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 11,
+                "_inputPortValues": null,
+                "nodeIndex": 6
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "409a9016-c540-460e-9eb1-1c1f5de43feb",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 12,
+                "_inputPortValues": null,
+                "identifier": "返回重选",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.CommonSkipEvent",
+                "_UID": "ee30a231-592c-4ed6-ab2c-3d288f3be013",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 13,
+                "_inputPortValues": null,
+                "textID": 0
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<UnityEngine.GameObject>",
+                "sourceNodeID": 1,
+                "_sourcePortID": "outScene",
+                "_targetPortID": "Value",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 3,
+                "_sourcePortID": "Opt-101021301[0]",
+                "_targetPortID": "In",
+                "targetNodeID": 4
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 3,
+                "_sourcePortID": "Opt-101021301[1]",
+                "_targetPortID": "In",
+                "targetNodeID": 6
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 3,
+                "_sourcePortID": "Opt-101021301[2]",
+                "_targetPortID": "In",
+                "targetNodeID": 7
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 3,
+                "_sourcePortID": "Opt-101021301[3]",
+                "_targetPortID": "In",
+                "targetNodeID": 8
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 4,
+                "_sourcePortID": "Opt-101021304[0]",
+                "_targetPortID": " ",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 4,
+                "_sourcePortID": "Opt-101021304[1]",
+                "_targetPortID": " ",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 6,
+                "_sourcePortID": "Opt-101021306[0]",
+                "_targetPortID": " ",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 6,
+                "_sourcePortID": "Opt-101021306[1]",
+                "_targetPortID": " ",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 7,
+                "_sourcePortID": "Opt-101021310[0]",
+                "_targetPortID": " ",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 8,
+                "_sourcePortID": "Opt-101021311[0]",
+                "_targetPortID": "In",
+                "targetNodeID": 9
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 8,
+                "_sourcePortID": "Opt-101021311[1]",
+                "_targetPortID": "In",
+                "targetNodeID": 9
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 8,
+                "_sourcePortID": "Opt-101021311[2]",
+                "_targetPortID": "In",
+                "targetNodeID": 9
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 9,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 10
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+                "sourceNodeID": 11,
+                "_sourcePortID": "SceneId",
+                "_targetPortID": "InitSceneID",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+                "sourceNodeID": 11,
+                "_sourcePortID": "SceneStateId",
+                "_targetPortID": "InitSceneStateID",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+                "sourceNodeID": 11,
+                "_sourcePortID": "WeatherId",
+                "_targetPortID": "InitWeatherID",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 12,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 13,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 10
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {}
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 13,
+          "_nodeCurIndex": 18
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {}
+  },
+  "storytype": 2
+}

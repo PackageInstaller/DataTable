@@ -1,0 +1,356 @@
+{
+  "name": "角色技能-普通装备-暴击-吸血",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "VGame.Battle.Model.TG_PSkillInitEvt",
+        "_UID": "c495b1ce-fc27-4441-b33b-db7d16bdaa06",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_ModifyNumeric",
+        "_UID": "c4317b40-d8c5-49da-ad52-3ba53bfea3ef",
+        "_name": "(Attribute)\nSelf.CrushProb.Add+=0.1",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": {
+          "nid": 96,
+          "part": 2
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_ModifyNumeric",
+        "_UID": "77121e4d-7579-417a-aefb-af9afd404c81",
+        "_name": "(Attribute)\nSelf.LifeSteal.Add+=25",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": {
+          "nid": 28,
+          "part": 2
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable<TrueSync.FP>",
+        "_UID": "e2dbcdd0-2c94-44ec-b7a7-56904c640c89",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": null,
+        "value": {
+          "_name": "CrushAdd",
+          "_targetVariableID": "CrushAdd",
+          "_value": 0
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable<TrueSync.FP>",
+        "_UID": "8a3fdf3a-d5ff-4ca5-a06b-d8acf73289fc",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "_inputPortValues": null,
+        "value": {
+          "_name": "HpSteal",
+          "_targetVariableID": "HpSteal",
+          "_value": 0
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.GS_OnTokenUsed",
+        "_UID": "b05b397b-94c3-46db-b7b1-9ae5bad2c635",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 5,
+        "_inputPortValues": {
+          "Type": 2
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "bf684a65-eca5-4fe1-8595-3c34932d931f",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 6,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_ModifyNumeric",
+        "_UID": "893cab69-2bd8-4e79-bff8-f33d7a7b50ce",
+        "_name": "(Attribute)\nSelf.LifeSteal.Add+=0",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 7,
+        "_inputPortValues": {
+          "nid": 28,
+          "part": 2
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "9b8aac97-83ee-4231-8ea2-3ba67eaf2037",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 8,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.GS_PlaySkillEffect",
+        "_UID": "3fe3b312-db08-466b-b14d-eea97a8a2299",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 9,
+        "_inputPortValues": {
+          "BattleSkillType": 2
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper<Game.Base.UniScript.FlowCanvas.Nodes.IntegerGreaterThan>",
+        "_UID": "03f4094d-de81-448d-8fdf-7101f27ca69f",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 10,
+        "_inputPortValues": null,
+        "_simplexNode": {
+          "name": null,
+          "description": null,
+          "parameters": null
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnBool<TrueSync.FP>",
+        "_UID": "dd1496c3-c762-4b84-b3e9-05087009584a",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 11,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.GS_IsGraphOwner",
+        "_UID": "566ecc95-f752-4e81-b4fa-5f24ab77b23a",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 12,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable<TrueSync.FP>",
+        "_UID": "caaeca46-d9e2-4c00-9c48-938560087a05",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 13,
+        "_inputPortValues": null,
+        "value": {
+          "_name": "CrushHpSteal",
+          "_targetVariableID": "CrushHpSteal",
+          "_value": 0
+        },
+        "nodeIndex": -1
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Exec",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+        "sourceNodeID": 3,
+        "_sourcePortID": "Value",
+        "_targetPortID": "delta",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+        "sourceNodeID": 4,
+        "_sourcePortID": "Value",
+        "_targetPortID": "delta",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 5,
+        "_sourcePortID": "Enable",
+        "_targetPortID": "In",
+        "targetNodeID": 6
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+        "sourceNodeID": 5,
+        "_sourcePortID": "Num",
+        "_targetPortID": "a",
+        "targetNodeID": 10
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 5,
+        "_sourcePortID": "Disable",
+        "_targetPortID": "In",
+        "targetNodeID": 6
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<VGame.Battle.Model.Unit>",
+        "sourceNodeID": 5,
+        "_sourcePortID": "Owner",
+        "_targetPortID": "Owner",
+        "targetNodeID": 12
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 6,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 7
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 7,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 8
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 8,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 9
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 10,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 11
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 10,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 8
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+        "sourceNodeID": 11,
+        "_sourcePortID": "Value",
+        "_targetPortID": "delta",
+        "targetNodeID": 7
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 12,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 6
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+        "sourceNodeID": 13,
+        "_sourcePortID": "Value",
+        "_targetPortID": "True",
+        "targetNodeID": 11
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {
+        "CrushHpSteal": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+          "_name": "CrushHpSteal",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": 2147483648,
+          "_propertyPath": null
+        },
+        "HpSteal": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+          "_name": "HpSteal",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": 1073741824,
+          "_propertyPath": null
+        },
+        "CrushAdd": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+          "_name": "CrushAdd",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": 429496729,
+          "_propertyPath": null
+        },
+        "v_SelfValue": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Int32>",
+          "_name": "v_SelfValue",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": 0,
+          "_propertyPath": null
+        },
+        "v_RelSkill": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Collections.Generic.List<System.Int32>>",
+          "_name": "v_RelSkill",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": [],
+          "_propertyPath": null
+        },
+        "v_RelChr": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Collections.Generic.List<System.Int32>>",
+          "_name": "v_RelChr",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": [],
+          "_propertyPath": null
+        }
+      }
+    },
+    "_derivedData": null
+  },
+  "_graphId": 90015,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

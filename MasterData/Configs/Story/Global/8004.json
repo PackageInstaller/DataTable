@@ -1,0 +1,1767 @@
+{
+  "id": 8004,
+  "desc": "养成剧情",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "058af2c2-3d54-4f6b-8692-7a3c9fb1aede",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.LoadSceneNode",
+                "_UID": "67fe83fe-f56c-43b8-813f-1179af3f0103",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "res": null,
+                "sceneType": 0,
+                "sceneID": 10103,
+                "sceneGroupId": 1,
+                "nodeIndex": 2,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayInitNode",
+                "_UID": "b4c50f47-8930-44fd-862c-9f605c80e28b",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "nodeIndex": 3
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Split",
+                "_UID": "025605d8-ad56-4687-917f-734fd59b3d21",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "_portCount": 3,
+                "nodeIndex": 4
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayEventNode",
+                "_UID": "d053e26f-a86d-4695-a66f-9a5d54a854fb",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 4,
+                "_inputPortValues": null,
+                "nodeIndex": 5
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayGlobalNode",
+                "_UID": "5bc0ed79-2f9a-4ab9-8919-3527269d3e21",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 5,
+                "_inputPortValues": null,
+                "res": null,
+                "nodeIndex": 6,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayEntrySwitchNode",
+                "_UID": "de03e096-08ff-4440-9a80-07c7012af0c4",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 6,
+                "_inputPortValues": null,
+                "characterNum": 4,
+                "nodeIndex": 7
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Split",
+                "_UID": "c8b4561f-fdd2-4c10-9ff3-836cf3cbf130",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 7,
+                "_inputPortValues": null,
+                "_portCount": 4,
+                "nodeIndex": 8
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "237fac19-90a2-485f-9792-90136135989e",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 8,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "04d26968-086d-4eac-9a35-7416968591b5"
+                },
+                "nodeIndex": 9
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "6c5dd40b-5eee-44f3-9e32-92ae77a60185",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 9,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "07a1ecb7-417a-470d-9685-8d320b66659b"
+                },
+                "nodeIndex": 10
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "1e6a5dc0-acf2-4e46-9abf-cc6696d28c5e",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 10,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "57651a37-0cf7-4478-85a8-801d9718c710"
+                },
+                "nodeIndex": 11
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "ababf01f-989f-4360-9f18-945594d710a9",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 11,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "dce01b9d-047d-4c4b-9f57-881631610b0a"
+                },
+                "nodeIndex": 12
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "816cec85-f905-49c9-b35c-aa87fc2469b3",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 12,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 3,
+                "animState": 3,
+                "isMainCutscene": false,
+                "showCutsceneEndOutput": true,
+                "showInteractOutput": true,
+                "showScheduleOutput": false,
+                "showMainIdleOutput": true,
+                "nodeIndex": 13,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "6af33a21-a657-47ec-b49b-0bc2d1dd02bf",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 13,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "862fd3b4-f81f-4488-a2fb-98eb2af3535f"
+                },
+                "nodeIndex": 14
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "6f8d3db4-649f-469e-bfe7-c44f6683833b",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 14,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 3,
+                "animState": 0,
+                "isMainCutscene": false,
+                "showCutsceneEndOutput": false,
+                "showInteractOutput": true,
+                "showScheduleOutput": false,
+                "showMainIdleOutput": false,
+                "nodeIndex": 15,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "a1c3e5f7-0004-4a2b-8c3d-5e6f70819204",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 15,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "0e932f44-b5d2-4cbb-b2ab-bbf1404bd74b"
+                },
+                "nodeIndex": 81
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "9473a1bd-1f3d-4052-bf89-d1ddd9fe745c",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 16,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 2,
+                "animState": 3,
+                "isMainCutscene": false,
+                "showCutsceneEndOutput": true,
+                "showInteractOutput": true,
+                "showScheduleOutput": false,
+                "showMainIdleOutput": true,
+                "nodeIndex": 16,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "dc5287be-0cd5-4910-9dfb-2dff89e3714e",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 17,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "07e12111-8a68-415d-83d0-ce94fc013094"
+                },
+                "nodeIndex": 17
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "65af69af-be68-4c92-b140-795059fac319",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 18,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 2,
+                "animState": 0,
+                "isMainCutscene": false,
+                "showCutsceneEndOutput": false,
+                "showInteractOutput": true,
+                "showScheduleOutput": false,
+                "showMainIdleOutput": false,
+                "nodeIndex": 18,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "a1c3e5f7-0003-4a2b-8c3d-5e6f70819203",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 19,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "d7e3afbb-188f-4c2c-9139-1f703d8e2f9b"
+                },
+                "nodeIndex": 80
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "19d77ca2-c80a-4a93-868f-65889620587b",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 20,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 1,
+                "animState": 3,
+                "isMainCutscene": false,
+                "showCutsceneEndOutput": true,
+                "showInteractOutput": true,
+                "showScheduleOutput": false,
+                "showMainIdleOutput": true,
+                "nodeIndex": 19,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "132f1416-66ef-4388-be05-b99b79fb9a18",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 21,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "1f0a9eb5-0bf8-4eb7-9b45-1440e9144810"
+                },
+                "nodeIndex": 20
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "290f625e-24ac-4289-a082-6dc3920a4c77",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 22,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 1,
+                "animState": 0,
+                "isMainCutscene": false,
+                "showCutsceneEndOutput": false,
+                "showInteractOutput": true,
+                "showScheduleOutput": false,
+                "showMainIdleOutput": false,
+                "nodeIndex": 21,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "a1c3e5f7-0002-4a2b-8c3d-5e6f70819202",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 23,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "b02101c3-fd41-452c-8040-a13687318286"
+                },
+                "nodeIndex": 79
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "434a621a-d46c-4d1d-a48b-a4537c34714a",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 24,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 0,
+                "animState": 3,
+                "isMainCutscene": false,
+                "showCutsceneEndOutput": true,
+                "showInteractOutput": true,
+                "showScheduleOutput": false,
+                "showMainIdleOutput": true,
+                "nodeIndex": 22,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "e4445d25-c4f2-4231-bdff-c05630a29cc4",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 25,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "375960f5-1afe-4008-b9d0-f42f60ed5e9d"
+                },
+                "nodeIndex": 23
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "909b9037-ce46-45ac-bebc-3e091c1c97cf",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 26,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 0,
+                "animState": 0,
+                "isMainCutscene": false,
+                "showCutsceneEndOutput": false,
+                "showInteractOutput": true,
+                "showScheduleOutput": false,
+                "showMainIdleOutput": false,
+                "nodeIndex": 24,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "a1c3e5f7-0001-4a2b-8c3d-5e6f70819201",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 27,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "765a0946-2f9e-4615-8a80-116d7a856c87"
+                },
+                "nodeIndex": 78
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "dfecd236-fa27-4b78-8c30-7a06933fb7c7",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 28,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 3,
+                "animState": 1,
+                "isMainCutscene": true,
+                "showCutsceneEndOutput": true,
+                "showInteractOutput": true,
+                "showScheduleOutput": true,
+                "showMainIdleOutput": false,
+                "nodeIndex": 25,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "7e324d92-3770-4603-ae2e-509df808668d",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 29,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "e7929453-b764-4ba7-bd21-d32c3427607c"
+                },
+                "nodeIndex": 26
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "9fb8c9ff-fcba-4d21-aa02-ab98ae958566",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 30,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "0e932f44-b5d2-4cbb-b2ab-bbf1404bd74b"
+                },
+                "nodeIndex": 27
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "5df04a31-e2dc-4376-8404-cc74f91f98f9",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 31,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "6cfcadf8-c8e2-4409-abc9-f37b710b8b34"
+                },
+                "nodeIndex": 28
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "a40de50e-6f3a-43f0-8592-fffeed91681c",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 32,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 3,
+                "animState": 0,
+                "isMainCutscene": true,
+                "showCutsceneEndOutput": false,
+                "showInteractOutput": true,
+                "showScheduleOutput": true,
+                "showMainIdleOutput": false,
+                "nodeIndex": 29,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "5ce1e3dd-acd9-4f3d-b2a2-e882e5e866c0",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 33,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "e7929453-b764-4ba7-bd21-d32c3427607c"
+                },
+                "nodeIndex": 30
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "69ac5b4c-3418-4244-9332-3d9fcc1abb47",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 34,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "6cfcadf8-c8e2-4409-abc9-f37b710b8b34"
+                },
+                "nodeIndex": 31
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "fc36292b-c2b5-4290-a661-4bf713437767",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 35,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 2,
+                "animState": 1,
+                "isMainCutscene": true,
+                "showCutsceneEndOutput": true,
+                "showInteractOutput": true,
+                "showScheduleOutput": true,
+                "showMainIdleOutput": false,
+                "nodeIndex": 32,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "6c49d914-47d5-46ab-92b2-da4a54d216a1",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 36,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "1bd0bc71-22a8-4838-ae04-277b52eacd93"
+                },
+                "nodeIndex": 33
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "cb8d438e-22b9-47e7-9f52-07ecb5e902e1",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 37,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "d7e3afbb-188f-4c2c-9139-1f703d8e2f9b"
+                },
+                "nodeIndex": 34
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "1f176227-2ea1-4e11-8c22-33b3f8f6c1b1",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 38,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "0a21d6ac-8f87-4fbc-806a-759cba798c70"
+                },
+                "nodeIndex": 35
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "f8309478-2dd9-42c4-a0ac-20fcaaef6b78",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 39,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 2,
+                "animState": 0,
+                "isMainCutscene": true,
+                "showCutsceneEndOutput": false,
+                "showInteractOutput": true,
+                "showScheduleOutput": true,
+                "showMainIdleOutput": false,
+                "nodeIndex": 36,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "f492c5ce-f9b7-4736-b3fc-24f84fdf12a5",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 40,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "1bd0bc71-22a8-4838-ae04-277b52eacd93"
+                },
+                "nodeIndex": 37
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "589fb78c-105e-4c83-8d6f-e85641ba47c8",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 41,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "0a21d6ac-8f87-4fbc-806a-759cba798c70"
+                },
+                "nodeIndex": 38
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "ff5fa411-9b8a-420f-bd20-aa69d5920a23",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 42,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 0,
+                "animState": 1,
+                "isMainCutscene": true,
+                "showCutsceneEndOutput": true,
+                "showInteractOutput": true,
+                "showScheduleOutput": true,
+                "showMainIdleOutput": false,
+                "nodeIndex": 39,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "0b392b6d-54b4-4db3-bd73-43b95a88ad4a",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 43,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "0232fdcf-4381-41da-874e-8ef80a9e801b"
+                },
+                "nodeIndex": 40
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "25cb8bd5-ac7e-4c50-b99c-5e0fa6e52c2e",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 44,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "1cf6ecd0-5a33-477b-bcb7-d647542cf1c1"
+                },
+                "nodeIndex": 41
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "290581ab-48d2-4604-80a7-c56a96a8fc3d",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 45,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "765a0946-2f9e-4615-8a80-116d7a856c87"
+                },
+                "nodeIndex": 42
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "c71ac59e-09ce-4fe3-ab6a-ba763f12cdeb",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 46,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 0,
+                "animState": 0,
+                "isMainCutscene": true,
+                "showCutsceneEndOutput": false,
+                "showInteractOutput": true,
+                "showScheduleOutput": true,
+                "showMainIdleOutput": false,
+                "nodeIndex": 43,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "b8480555-dbeb-4909-b593-b0d29315ed10",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 47,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "0232fdcf-4381-41da-874e-8ef80a9e801b"
+                },
+                "nodeIndex": 44
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "376d7da1-bf75-488b-b100-e519ffad1c27",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 48,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "1cf6ecd0-5a33-477b-bcb7-d647542cf1c1"
+                },
+                "nodeIndex": 45
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "5f499142-870e-4c90-af1b-a06baa7b2424",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 49,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 1,
+                "animState": 1,
+                "isMainCutscene": true,
+                "showCutsceneEndOutput": true,
+                "showInteractOutput": true,
+                "showScheduleOutput": true,
+                "showMainIdleOutput": false,
+                "nodeIndex": 46,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "ed922371-b8e3-432e-992f-5e2056ce278e",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 50,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "4b2fcbff-0e60-41d4-95be-41eadedbfc1c"
+                },
+                "nodeIndex": 47
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "e1dd764b-a710-43d6-9ee8-4606b2710a0c",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 51,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "b02101c3-fd41-452c-8040-a13687318286"
+                },
+                "nodeIndex": 48
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "b87debca-d2c2-4eb7-8fc5-cb83f81bf391",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 52,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "fb77b695-b246-42d3-ae28-b57d12ee33e5"
+                },
+                "nodeIndex": 49
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "25410d43-be97-41db-af22-fb531b1f82e9",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 53,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 1,
+                "animState": 0,
+                "isMainCutscene": true,
+                "showCutsceneEndOutput": false,
+                "showInteractOutput": true,
+                "showScheduleOutput": true,
+                "showMainIdleOutput": false,
+                "nodeIndex": 50,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "7320f8e2-06fa-45a3-a8ea-bdf5dc310965",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 54,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "4b2fcbff-0e60-41d4-95be-41eadedbfc1c"
+                },
+                "nodeIndex": 51
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToStatement",
+                "_UID": "7da47cc4-9d80-4c3c-aac3-92e8af43ab94",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 55,
+                "_inputPortValues": null,
+                "_targetLabel": {
+                  "_targetNodeUID": "fb77b695-b246-42d3-ae28-b57d12ee33e5"
+                },
+                "nodeIndex": 52
+              },
+              {
+                "$type": "VGame.ModelView.CultivationSceneIdNode",
+                "_UID": "4bfa24e3-1c68-43ac-9f68-92bb510aa0ae",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 56,
+                "_inputPortValues": null,
+                "nodeIndex": 53
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "6afec4ad-0972-40f2-85ad-435a6f876356",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 57,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 0,
+                "animState": 2,
+                "isMainCutscene": true,
+                "showCutsceneEndOutput": true,
+                "showInteractOutput": true,
+                "showScheduleOutput": false,
+                "showMainIdleOutput": false,
+                "nodeIndex": 54,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "04205236-daaa-4bfa-8ffb-4a831b40133e",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 58,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 1,
+                "animState": 2,
+                "isMainCutscene": true,
+                "showCutsceneEndOutput": true,
+                "showInteractOutput": true,
+                "showScheduleOutput": false,
+                "showMainIdleOutput": false,
+                "nodeIndex": 55,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "675d6eb1-911f-461c-abc2-90dbffef382f",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 59,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 2,
+                "animState": 2,
+                "isMainCutscene": true,
+                "showCutsceneEndOutput": true,
+                "showInteractOutput": true,
+                "showScheduleOutput": false,
+                "showMainIdleOutput": false,
+                "nodeIndex": 56,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.CultivationDisplayNode",
+                "_UID": "e804ba47-6bcf-4763-afb4-3a531b6456da",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 60,
+                "_inputPortValues": null,
+                "res": null,
+                "characterPosition": 3,
+                "animState": 2,
+                "isMainCutscene": true,
+                "showCutsceneEndOutput": true,
+                "showInteractOutput": true,
+                "showScheduleOutput": false,
+                "showMainIdleOutput": false,
+                "nodeIndex": 57,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "1f0a9eb5-0bf8-4eb7-9b45-1440e9144810",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 61,
+                "_inputPortValues": null,
+                "identifier": "COMMON_SHOW_1",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "07e12111-8a68-415d-83d0-ce94fc013094",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 62,
+                "_inputPortValues": null,
+                "identifier": "COMMON_SHOW_2",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "862fd3b4-f81f-4488-a2fb-98eb2af3535f",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 63,
+                "_inputPortValues": null,
+                "identifier": "COMMON_SHOW_3",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "375960f5-1afe-4008-b9d0-f42f60ed5e9d",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 64,
+                "_inputPortValues": null,
+                "identifier": "COMMON_SHOW_0",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "0232fdcf-4381-41da-874e-8ef80a9e801b",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 65,
+                "_inputPortValues": null,
+                "identifier": "IDLE_0",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "4b2fcbff-0e60-41d4-95be-41eadedbfc1c",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 66,
+                "_inputPortValues": null,
+                "identifier": "IDLE_1",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "1bd0bc71-22a8-4838-ae04-277b52eacd93",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 67,
+                "_inputPortValues": null,
+                "identifier": "IDLE_2",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "e7929453-b764-4ba7-bd21-d32c3427607c",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 68,
+                "_inputPortValues": null,
+                "identifier": "IDLE_3",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "1cf6ecd0-5a33-477b-bcb7-d647542cf1c1",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 69,
+                "_inputPortValues": null,
+                "identifier": "SCHEDULE_0",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "fb77b695-b246-42d3-ae28-b57d12ee33e5",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 70,
+                "_inputPortValues": null,
+                "identifier": "SCHEDULE_1",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "0a21d6ac-8f87-4fbc-806a-759cba798c70",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 71,
+                "_inputPortValues": null,
+                "identifier": "SCHEDULE_2",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "6cfcadf8-c8e2-4409-abc9-f37b710b8b34",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 72,
+                "_inputPortValues": null,
+                "identifier": "SCHEDULE_3",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "765a0946-2f9e-4615-8a80-116d7a856c87",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 73,
+                "_inputPortValues": null,
+                "identifier": "MAIN_IDLE_0",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "b02101c3-fd41-452c-8040-a13687318286",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 74,
+                "_inputPortValues": null,
+                "identifier": "MAIN_IDLE_1",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "d7e3afbb-188f-4c2c-9139-1f703d8e2f9b",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 75,
+                "_inputPortValues": null,
+                "identifier": "MAIN_IDLE_2",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "0e932f44-b5d2-4cbb-b2ab-bbf1404bd74b",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 76,
+                "_inputPortValues": null,
+                "identifier": "MAIN_IDLE_3",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "04d26968-086d-4eac-9a35-7416968591b5",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 77,
+                "_inputPortValues": null,
+                "identifier": "INIT_SHOW_0",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "07a1ecb7-417a-470d-9685-8d320b66659b",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 78,
+                "_inputPortValues": null,
+                "identifier": "INIT_SHOW_1",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "57651a37-0cf7-4478-85a8-801d9718c710",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 79,
+                "_inputPortValues": null,
+                "identifier": "INIT_SHOW_2",
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GoToLabel",
+                "_UID": "dce01b9d-047d-4c4b-9f57-881631610b0a",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 80,
+                "_inputPortValues": null,
+                "identifier": "INIT_SHOW_3",
+                "nodeIndex": -1
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 2,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 3,
+                "_sourcePortID": "0",
+                "_targetPortID": "In",
+                "targetNodeID": 4
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 3,
+                "_sourcePortID": "1",
+                "_targetPortID": "In",
+                "targetNodeID": 6
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 3,
+                "_sourcePortID": "2",
+                "_targetPortID": "In",
+                "targetNodeID": 7
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 4,
+                "_sourcePortID": "GlobalInteractOut",
+                "_targetPortID": "In",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 6,
+                "_sourcePortID": "GlobalCamOut",
+                "_targetPortID": "In",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 7,
+                "_sourcePortID": "0",
+                "_targetPortID": " ",
+                "targetNodeID": 8
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 7,
+                "_sourcePortID": "1",
+                "_targetPortID": " ",
+                "targetNodeID": 9
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 7,
+                "_sourcePortID": "2",
+                "_targetPortID": " ",
+                "targetNodeID": 10
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 7,
+                "_sourcePortID": "3",
+                "_targetPortID": " ",
+                "targetNodeID": 11
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 12,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 13
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 12,
+                "_sourcePortID": "CutsceneEndOut",
+                "_targetPortID": "In",
+                "targetNodeID": 14
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 12,
+                "_sourcePortID": "MainIdleOut",
+                "_targetPortID": " ",
+                "targetNodeID": 15
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 14,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 13
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 16,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 17
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 16,
+                "_sourcePortID": "CutsceneEndOut",
+                "_targetPortID": "In",
+                "targetNodeID": 18
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 16,
+                "_sourcePortID": "MainIdleOut",
+                "_targetPortID": " ",
+                "targetNodeID": 19
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 18,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 17
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 20,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 21
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 20,
+                "_sourcePortID": "CutsceneEndOut",
+                "_targetPortID": "In",
+                "targetNodeID": 22
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 20,
+                "_sourcePortID": "MainIdleOut",
+                "_targetPortID": " ",
+                "targetNodeID": 23
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 22,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 21
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 24,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 25
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 24,
+                "_sourcePortID": "CutsceneEndOut",
+                "_targetPortID": "In",
+                "targetNodeID": 26
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 24,
+                "_sourcePortID": "MainIdleOut",
+                "_targetPortID": " ",
+                "targetNodeID": 27
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 26,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 25
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 28,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 29
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 28,
+                "_sourcePortID": "CutsceneEndOut",
+                "_targetPortID": " ",
+                "targetNodeID": 30
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 28,
+                "_sourcePortID": "ScheduleOut",
+                "_targetPortID": " ",
+                "targetNodeID": 31
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 32,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 33
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 32,
+                "_sourcePortID": "ScheduleOut",
+                "_targetPortID": " ",
+                "targetNodeID": 34
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 35,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 36
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 35,
+                "_sourcePortID": "CutsceneEndOut",
+                "_targetPortID": " ",
+                "targetNodeID": 37
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 35,
+                "_sourcePortID": "ScheduleOut",
+                "_targetPortID": " ",
+                "targetNodeID": 38
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 39,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 40
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 39,
+                "_sourcePortID": "ScheduleOut",
+                "_targetPortID": " ",
+                "targetNodeID": 41
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 42,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 43
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 42,
+                "_sourcePortID": "ScheduleOut",
+                "_targetPortID": " ",
+                "targetNodeID": 44
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 42,
+                "_sourcePortID": "CutsceneEndOut",
+                "_targetPortID": " ",
+                "targetNodeID": 45
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 46,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 47
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 46,
+                "_sourcePortID": "ScheduleOut",
+                "_targetPortID": " ",
+                "targetNodeID": 48
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 49,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 50
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 49,
+                "_sourcePortID": "CutsceneEndOut",
+                "_targetPortID": " ",
+                "targetNodeID": 51
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 49,
+                "_sourcePortID": "ScheduleOut",
+                "_targetPortID": " ",
+                "targetNodeID": 52
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 53,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 54
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 53,
+                "_sourcePortID": "ScheduleOut",
+                "_targetPortID": " ",
+                "targetNodeID": 55
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+                "sourceNodeID": 56,
+                "_sourcePortID": "SceneId",
+                "_targetPortID": "InitSceneID",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+                "sourceNodeID": 56,
+                "_sourcePortID": "SceneStateId",
+                "_targetPortID": "InitSceneStateID",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+                "sourceNodeID": 56,
+                "_sourcePortID": "WeatherId",
+                "_targetPortID": "InitWeatherID",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 57,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 43
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 57,
+                "_sourcePortID": "CutsceneEndOut",
+                "_targetPortID": " ",
+                "targetNodeID": 45
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 58,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 50
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 58,
+                "_sourcePortID": "CutsceneEndOut",
+                "_targetPortID": " ",
+                "targetNodeID": 51
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 59,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 36
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 59,
+                "_sourcePortID": "CutsceneEndOut",
+                "_targetPortID": " ",
+                "targetNodeID": 37
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 60,
+                "_sourcePortID": "InteractOut",
+                "_targetPortID": " ",
+                "targetNodeID": 29
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 60,
+                "_sourcePortID": "CutsceneEndOut",
+                "_targetPortID": " ",
+                "targetNodeID": 30
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 61,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 49
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 62,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 35
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 63,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 28
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 64,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 42
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 65,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 26
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 66,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 22
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 67,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 18
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 68,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 14
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 69,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 57
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 70,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 58
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 71,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 59
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 72,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 60
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 73,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 46
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 74,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 53
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 75,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 39
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 76,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 32
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 77,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 24
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 78,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 20
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 79,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 16
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 80,
+                "_sourcePortID": " ",
+                "_targetPortID": "In",
+                "targetNodeID": 12
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {
+                "DELAY_FINISH_IN_SECONDS": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Int32>",
+                  "_name": "DELAY_FINISH_IN_SECONDS",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 0,
+                  "_propertyPath": null
+                }
+              }
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 0,
+          "_nodeCurIndex": 81
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {
+      "DELAY_FINISH_IN_SECONDS": {
+        "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Int32>",
+        "_name": "DELAY_FINISH_IN_SECONDS",
+        "_isPublic": false,
+        "isReadonly": false,
+        "isSkillID": false,
+        "_value": 0,
+        "_propertyPath": null
+      }
+    }
+  },
+  "storytype": 0
+}

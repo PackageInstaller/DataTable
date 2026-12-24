@@ -1,0 +1,5166 @@
+{
+ "AK.Wwise.Unity.API": {
+  "assembly": "AK.Wwise.Unity.API",
+  "source": "base",
+  "input_entry": "AK.Wwise.Unity.API.dll.bytes",
+  "input_sha256": "3a34307623ec6cab0ae1209a46dfc2f96a80614ca86fae067266adae7858238c",
+  "input_size": 343704,
+  "base_sha256": "3a34307623ec6cab0ae1209a46dfc2f96a80614ca86fae067266adae7858238c",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/AK.Wwise.Unity.API.dll",
+  "rebuilt_sha256": "275e20d95d646c70f6eb4804493b5fd72f58d32ca98457a5476be02d6e506ed2",
+  "rebuilt_size": 343776,
+  "rebuild_sec": 0.55,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 343696,
+   "pe_size": 343776,
+   "metadata_rva": 68048,
+   "metadata_size": 275644,
+   "cli_rva": 343696,
+   "us_strings": 105,
+   "typedef_rows": 189,
+   "method_rows": 3423,
+   "methods_decrypted": 2043,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 68156,
+     "size": 141216
+    },
+    "#Strings": {
+     "off": 209372,
+     "size": 97124
+    },
+    "#US": {
+     "off": 306496,
+     "size": 8680
+    },
+    "#GUID": {
+     "off": 315176,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 315192,
+     "size": 28500
+    }
+   }
+  }
+ },
+ "Cinemachine": {
+  "assembly": "Cinemachine",
+  "source": "base",
+  "input_entry": "Cinemachine.dll.bytes",
+  "input_sha256": "450c98677144456e01a264b2549a1ca391d731482e37e0d1e7ac1f01f8205338",
+  "input_size": 306496,
+  "base_sha256": "450c98677144456e01a264b2549a1ca391d731482e37e0d1e7ac1f01f8205338",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Cinemachine.dll",
+  "rebuilt_sha256": "6d237f9c1db7c07408934d4e67d24aadf6c6fbdda42db2ba3dc10788cb2ff5f9",
+  "rebuilt_size": 306560,
+  "rebuild_sec": 0.65,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 306488,
+   "pe_size": 306560,
+   "metadata_rva": 150956,
+   "metadata_size": 155532,
+   "cli_rva": 306488,
+   "us_strings": 47,
+   "typedef_rows": 245,
+   "method_rows": 1392,
+   "methods_decrypted": 1199,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 151064,
+     "size": 59096
+    },
+    "#Strings": {
+     "off": 210160,
+     "size": 37716
+    },
+    "#US": {
+     "off": 247876,
+     "size": 1604
+    },
+    "#GUID": {
+     "off": 249480,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 249496,
+     "size": 56992
+    }
+   }
+  }
+ },
+ "CriMw.CriWare.Runtime": {
+  "assembly": "CriMw.CriWare.Runtime",
+  "source": "base",
+  "input_entry": "CriMw.CriWare.Runtime.dll.bytes",
+  "input_sha256": "4b82b0cab1960f20acf8329b6b7b36309c7b041c975c5e8645b7f065e0f1bb59",
+  "input_size": 294576,
+  "base_sha256": "4b82b0cab1960f20acf8329b6b7b36309c7b041c975c5e8645b7f065e0f1bb59",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/CriMw.CriWare.Runtime.dll",
+  "rebuilt_sha256": "3645440546874019616c8618a2fe332b47b449facda9499e0194427fb5ae3a03",
+  "rebuilt_size": 294640,
+  "rebuild_sec": 0.63,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 294568,
+   "pe_size": 294640,
+   "metadata_rva": 102372,
+   "metadata_size": 192192,
+   "cli_rva": 294568,
+   "us_strings": 226,
+   "typedef_rows": 344,
+   "method_rows": 2632,
+   "methods_decrypted": 1677,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 102480,
+     "size": 94020
+    },
+    "#Strings": {
+     "off": 196500,
+     "size": 63744
+    },
+    "#US": {
+     "off": 260244,
+     "size": 17376
+    },
+    "#GUID": {
+     "off": 277620,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 277636,
+     "size": 16928
+    }
+   }
+  }
+ },
+ "DOTween": {
+  "assembly": "DOTween",
+  "source": "base",
+  "input_entry": "DOTween.dll.bytes",
+  "input_sha256": "30e379a36a3e781ffe265fd9cc7a839241f43a4338d1a2f407854e5dafcb5d3a",
+  "input_size": 173688,
+  "base_sha256": "30e379a36a3e781ffe265fd9cc7a839241f43a4338d1a2f407854e5dafcb5d3a",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/DOTween.dll",
+  "rebuilt_sha256": "364bf521ddbd70628ca00c22382fd29faac05d293c75a5dbf08b5ec0cb04c121",
+  "rebuilt_size": 173760,
+  "rebuild_sec": 0.39,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 173680,
+   "pe_size": 173760,
+   "metadata_rva": 79240,
+   "metadata_size": 94440,
+   "cli_rva": 173680,
+   "us_strings": 87,
+   "typedef_rows": 202,
+   "method_rows": 1188,
+   "methods_decrypted": 972,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 79348,
+     "size": 49820
+    },
+    "#Strings": {
+     "off": 129168,
+     "size": 22596
+    },
+    "#US": {
+     "off": 151764,
+     "size": 8924
+    },
+    "#GUID": {
+     "off": 160688,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 160704,
+     "size": 12976
+    }
+   }
+  }
+ },
+ "DOTween.Modules": {
+  "assembly": "DOTween.Modules",
+  "source": "base",
+  "input_entry": "DOTween.Modules.dll.bytes",
+  "input_sha256": "e2cb30ee8ffba1cc33b825bdba03e0a0d18dcffb8fce947c8c590ede23301ee5",
+  "input_size": 32936,
+  "base_sha256": "e2cb30ee8ffba1cc33b825bdba03e0a0d18dcffb8fce947c8c590ede23301ee5",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/DOTween.Modules.dll",
+  "rebuilt_sha256": "5effa5084ca66f1fb9ddab000c45d8f1be9851c369d81bfc688bf89e927904d9",
+  "rebuilt_size": 33008,
+  "rebuild_sec": 0.05,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 32928,
+   "pe_size": 33008,
+   "metadata_rva": 11804,
+   "metadata_size": 21120,
+   "cli_rva": 32928,
+   "us_strings": 4,
+   "typedef_rows": 71,
+   "method_rows": 237,
+   "methods_decrypted": 188,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 11912,
+     "size": 10332
+    },
+    "#Strings": {
+     "off": 22244,
+     "size": 7164
+    },
+    "#US": {
+     "off": 29408,
+     "size": 208
+    },
+    "#GUID": {
+     "off": 29616,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 29632,
+     "size": 3292
+    }
+   }
+  }
+ },
+ "DebugView.Runtime": {
+  "assembly": "DebugView.Runtime",
+  "source": "base",
+  "input_entry": "DebugView.Runtime.dll.bytes",
+  "input_sha256": "3eadf9c7cc97bdf97dc4fa5225725ed00de340ca1c2bd5972c05260e35597826",
+  "input_size": 24240,
+  "base_sha256": "3eadf9c7cc97bdf97dc4fa5225725ed00de340ca1c2bd5972c05260e35597826",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/DebugView.Runtime.dll",
+  "rebuilt_sha256": "3c3e71fa93067b72b0f09f1480d57fd9f2798d93f056b9be337cca2b2cc188a3",
+  "rebuilt_size": 24304,
+  "rebuild_sec": 0.06,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 24232,
+   "pe_size": 24304,
+   "metadata_rva": 12840,
+   "metadata_size": 11392,
+   "cli_rva": 24232,
+   "us_strings": 66,
+   "typedef_rows": 19,
+   "method_rows": 40,
+   "methods_decrypted": 36,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 12948,
+     "size": 3528
+    },
+    "#Strings": {
+     "off": 16476,
+     "size": 4724
+    },
+    "#US": {
+     "off": 21200,
+     "size": 1888
+    },
+    "#GUID": {
+     "off": 23088,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 23104,
+     "size": 1128
+    }
+   }
+  }
+ },
+ "Debuger": {
+  "assembly": "Debuger",
+  "source": "base",
+  "input_entry": "Debuger.dll.bytes",
+  "input_sha256": "eaef5cc10a6e92511f433695ca5d4af9ed0549f05f25d0f41e06679c9a145836",
+  "input_size": 39264,
+  "base_sha256": "eaef5cc10a6e92511f433695ca5d4af9ed0549f05f25d0f41e06679c9a145836",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Debuger.dll",
+  "rebuilt_sha256": "94f41475dd273710884c65a9fe9f360a17caac6060cde11bb2253cfd9501866b",
+  "rebuilt_size": 39328,
+  "rebuild_sec": 0.09,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 39256,
+   "pe_size": 39328,
+   "metadata_rva": 16800,
+   "metadata_size": 22456,
+   "cli_rva": 39256,
+   "us_strings": 135,
+   "typedef_rows": 30,
+   "method_rows": 200,
+   "methods_decrypted": 180,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 16908,
+     "size": 8884
+    },
+    "#Strings": {
+     "off": 25792,
+     "size": 5512
+    },
+    "#US": {
+     "off": 31304,
+     "size": 5388
+    },
+    "#GUID": {
+     "off": 36692,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 36708,
+     "size": 2548
+    }
+   }
+  }
+ },
+ "DeviceBattery": {
+  "assembly": "DeviceBattery",
+  "source": "base",
+  "input_entry": "DeviceBattery.dll.bytes",
+  "input_sha256": "0bf582a0242f0d925b464de3a9b103bc35aa6b1e31bfe613d54cad44a2c7da96",
+  "input_size": 11376,
+  "base_sha256": "0bf582a0242f0d925b464de3a9b103bc35aa6b1e31bfe613d54cad44a2c7da96",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/DeviceBattery.dll",
+  "rebuilt_sha256": "d9a3574dc1719cc1f7720837dfd0bfec05801cb33bb09b1580cb7cfc31d42fe5",
+  "rebuilt_size": 11440,
+  "rebuild_sec": 0.02,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 11368,
+   "pe_size": 11440,
+   "metadata_rva": 4280,
+   "metadata_size": 7084,
+   "cli_rva": 11368,
+   "us_strings": 25,
+   "typedef_rows": 16,
+   "method_rows": 57,
+   "methods_decrypted": 40,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 4388,
+     "size": 2524
+    },
+    "#Strings": {
+     "off": 6912,
+     "size": 2728
+    },
+    "#US": {
+     "off": 9640,
+     "size": 1088
+    },
+    "#GUID": {
+     "off": 10728,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 10744,
+     "size": 620
+    }
+   }
+  }
+ },
+ "FC": {
+  "assembly": "FC",
+  "source": "base",
+  "input_entry": "FC.dll.bytes",
+  "input_sha256": "603c69285a7188a17e086b77ae531a191256dc16b35104ef7671e36a437cf78a",
+  "input_size": 113672,
+  "base_sha256": "603c69285a7188a17e086b77ae531a191256dc16b35104ef7671e36a437cf78a",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/FC.dll",
+  "rebuilt_sha256": "1b8d19c9798ffedf9d3d6f6a7b9323b086fe54f530313b5b31ee16fc27b45dd6",
+  "rebuilt_size": 113744,
+  "rebuild_sec": 0.21,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 113664,
+   "pe_size": 113744,
+   "metadata_rva": 53680,
+   "metadata_size": 59980,
+   "cli_rva": 113664,
+   "us_strings": 72,
+   "typedef_rows": 55,
+   "method_rows": 466,
+   "methods_decrypted": 439,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 53788,
+     "size": 21940
+    },
+    "#Strings": {
+     "off": 75728,
+     "size": 20764
+    },
+    "#US": {
+     "off": 96492,
+     "size": 1796
+    },
+    "#GUID": {
+     "off": 98288,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 98304,
+     "size": 15356
+    }
+   }
+  }
+ },
+ "FrameSyncNetCore": {
+  "assembly": "FrameSyncNetCore",
+  "source": "base",
+  "input_entry": "FrameSyncNetCore.dll.bytes",
+  "input_sha256": "806c091e0b5a8ca590462aa12b04a7fd8114b8bd01a5e65393eeb548d2d37cc1",
+  "input_size": 219360,
+  "base_sha256": "806c091e0b5a8ca590462aa12b04a7fd8114b8bd01a5e65393eeb548d2d37cc1",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/FrameSyncNetCore.dll",
+  "rebuilt_sha256": "9c4f5180f796a9e2270e6ced13b2ff35b737ef54ae5bfebbb47542ac7447d3c9",
+  "rebuilt_size": 219424,
+  "rebuild_sec": 0.51,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 219352,
+   "pe_size": 219424,
+   "metadata_rva": 112560,
+   "metadata_size": 106788,
+   "cli_rva": 219352,
+   "us_strings": 402,
+   "typedef_rows": 149,
+   "method_rows": 1507,
+   "methods_decrypted": 1347,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 112668,
+     "size": 52660
+    },
+    "#Strings": {
+     "off": 165328,
+     "size": 23832
+    },
+    "#US": {
+     "off": 189160,
+     "size": 16172
+    },
+    "#GUID": {
+     "off": 205332,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 205348,
+     "size": 14000
+    }
+   }
+  }
+ },
+ "Game.Base": {
+  "assembly": "Game.Base",
+  "source": "patch",
+  "input_entry": "Game.Base.dll.bytes",
+  "input_sha256": "760b5da620986daa3e43c4e5c9dbb3a7f872d02ef1dae6345ce95658123e1105",
+  "input_size": 2137624,
+  "base_sha256": "65aaff0d8e1a5993049cadfcf803d232dcdf7642843f8e932a479603607d78e8",
+  "patch_sha256": "760b5da620986daa3e43c4e5c9dbb3a7f872d02ef1dae6345ce95658123e1105",
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.Base.dll",
+  "rebuilt_sha256": "a1005a293d7ac0af9be3acb29fe87fd552504efcfb3bed07bdd4c04140db128c",
+  "rebuilt_size": 2137696,
+  "rebuild_sec": 5.68,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 2137616,
+   "pe_size": 2137696,
+   "metadata_rva": 1353944,
+   "metadata_size": 783672,
+   "cli_rva": 2137616,
+   "us_strings": 599,
+   "typedef_rows": 1357,
+   "method_rows": 8049,
+   "methods_decrypted": 6502,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 1354052,
+     "size": 472100
+    },
+    "#Strings": {
+     "off": 1826152,
+     "size": 130784
+    },
+    "#US": {
+     "off": 1956936,
+     "size": 59532
+    },
+    "#GUID": {
+     "off": 2016468,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 2016484,
+     "size": 121132
+    }
+   }
+  }
+ },
+ "Game.BaseExt": {
+  "assembly": "Game.BaseExt",
+  "source": "patch",
+  "input_entry": "Game.BaseExt.dll.bytes",
+  "input_sha256": "9e8cf73c7d98801f26cd730d91344e93f2eefdccc65da5f307bd22b97fa44b3f",
+  "input_size": 77896,
+  "base_sha256": "3941ac548db08f1c9c50f10a7b4f91fda497804f45ffdeef99d7bc7e500d1bb2",
+  "patch_sha256": "9e8cf73c7d98801f26cd730d91344e93f2eefdccc65da5f307bd22b97fa44b3f",
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.BaseExt.dll",
+  "rebuilt_sha256": "3452a622403ed4a4970d106dac36d00544bf51a592e38996cbf4d0aaf3506e37",
+  "rebuilt_size": 77968,
+  "rebuild_sec": 0.17,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 77888,
+   "pe_size": 77968,
+   "metadata_rva": 45608,
+   "metadata_size": 32276,
+   "cli_rva": 77888,
+   "us_strings": 60,
+   "typedef_rows": 44,
+   "method_rows": 278,
+   "methods_decrypted": 253,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 45716,
+     "size": 11716
+    },
+    "#Strings": {
+     "off": 57432,
+     "size": 11600
+    },
+    "#US": {
+     "off": 69032,
+     "size": 3264
+    },
+    "#GUID": {
+     "off": 72296,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 72312,
+     "size": 5572
+    }
+   }
+  }
+ },
+ "Game.Battle.Function": {
+  "assembly": "Game.Battle.Function",
+  "source": "patch",
+  "input_entry": "Game.Battle.Function.dll.bytes",
+  "input_sha256": "323852a0f968784ff5c4fe13b45636cae1e686ce179a199ad8bed30ff5ed2ce3",
+  "input_size": 2660696,
+  "base_sha256": "bc5f0a54f3205c791ad25953c7f5f3e8cb9119abe4b81e1ac4df294b5a836e64",
+  "patch_sha256": "323852a0f968784ff5c4fe13b45636cae1e686ce179a199ad8bed30ff5ed2ce3",
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.Battle.Function.dll",
+  "rebuilt_sha256": "7fec97737fb644bb0ed7c0aa2de73c3a329275eb4b081e706e28b64d672d8108",
+  "rebuilt_size": 2660768,
+  "rebuild_sec": 7.94,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 2660688,
+   "pe_size": 2660768,
+   "metadata_rva": 1902252,
+   "metadata_size": 758432,
+   "cli_rva": 2660688,
+   "us_strings": 974,
+   "typedef_rows": 1024,
+   "method_rows": 6378,
+   "methods_decrypted": 6100,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 1902360,
+     "size": 394004
+    },
+    "#Strings": {
+     "off": 2296364,
+     "size": 205772
+    },
+    "#US": {
+     "off": 2502136,
+     "size": 30372
+    },
+    "#GUID": {
+     "off": 2532508,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 2532524,
+     "size": 128160
+    }
+   }
+  }
+ },
+ "Game.Battle.Model": {
+  "assembly": "Game.Battle.Model",
+  "source": "patch",
+  "input_entry": "Game.Battle.Model.dll.bytes",
+  "input_sha256": "828dc313a429d2e5f004240bc373b18683af00fc894a1be899c167e24e9ca44c",
+  "input_size": 13720376,
+  "base_sha256": "ce551b866b75dbf4d3b933f08dba5221e738254cc51689d10dd535ff264429b5",
+  "patch_sha256": "828dc313a429d2e5f004240bc373b18683af00fc894a1be899c167e24e9ca44c",
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.Battle.Model.dll",
+  "rebuilt_sha256": "a99b86838f1b8e13ca123481d95ff01ca38a848a418bc1c22b91dbdbe423b869",
+  "rebuilt_size": 13720448,
+  "rebuild_sec": 43.34,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 13720368,
+   "pe_size": 13720448,
+   "metadata_rva": 8201656,
+   "metadata_size": 5518708,
+   "cli_rva": 13720368,
+   "us_strings": 11285,
+   "typedef_rows": 6462,
+   "method_rows": 58943,
+   "methods_decrypted": 49950,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 8201764,
+     "size": 3212476
+    },
+    "#Strings": {
+     "off": 11414240,
+     "size": 613012
+    },
+    "#US": {
+     "off": 12027252,
+     "size": 910132
+    },
+    "#GUID": {
+     "off": 12937384,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 12937400,
+     "size": 782964
+    }
+   }
+  }
+ },
+ "Game.BattleAPI": {
+  "assembly": "Game.BattleAPI",
+  "source": "patch",
+  "input_entry": "Game.BattleAPI.dll.bytes",
+  "input_sha256": "3f4b8c670a475981d2f8a874e025985335b1ee9299a47a28deba46628d3eb3d9",
+  "input_size": 791760,
+  "base_sha256": "8ddf7608b98e9ffe9d43de98dc6c7c42119d37d71f0deb51d47fe0291b2beb4d",
+  "patch_sha256": "3f4b8c670a475981d2f8a874e025985335b1ee9299a47a28deba46628d3eb3d9",
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.BattleAPI.dll",
+  "rebuilt_sha256": "9c067fc5f9acbf7d211e27b913926f75f7da8129961349921d5fd626bf7079a2",
+  "rebuilt_size": 791824,
+  "rebuild_sec": 2.21,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 791752,
+   "pe_size": 791824,
+   "metadata_rva": 495548,
+   "metadata_size": 296204,
+   "cli_rva": 791752,
+   "us_strings": 320,
+   "typedef_rows": 269,
+   "method_rows": 3023,
+   "methods_decrypted": 2844,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 495656,
+     "size": 133432
+    },
+    "#Strings": {
+     "off": 629088,
+     "size": 98656
+    },
+    "#US": {
+     "off": 727744,
+     "size": 20112
+    },
+    "#GUID": {
+     "off": 747856,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 747872,
+     "size": 43880
+    }
+   }
+  }
+ },
+ "Game.Core": {
+  "assembly": "Game.Core",
+  "source": "base",
+  "input_entry": "Game.Core.dll.bytes",
+  "input_sha256": "53312e181bb55eab00edae7f88da74743ff179fa4693c294a25a6df385104f63",
+  "input_size": 348248,
+  "base_sha256": "53312e181bb55eab00edae7f88da74743ff179fa4693c294a25a6df385104f63",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.Core.dll",
+  "rebuilt_sha256": "985f8d443e73457b85efa13a89ffde5052acf945cc30cd68c62f2ab524fca244",
+  "rebuilt_size": 348320,
+  "rebuild_sec": 0.73,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 348240,
+   "pe_size": 348320,
+   "metadata_rva": 145204,
+   "metadata_size": 203036,
+   "cli_rva": 348240,
+   "us_strings": 350,
+   "typedef_rows": 367,
+   "method_rows": 2306,
+   "methods_decrypted": 1949,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 145312,
+     "size": 106740
+    },
+    "#Strings": {
+     "off": 252052,
+     "size": 48944
+    },
+    "#US": {
+     "off": 300996,
+     "size": 14616
+    },
+    "#GUID": {
+     "off": 315612,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 315628,
+     "size": 32612
+    }
+   }
+  }
+ },
+ "Game.Foundation": {
+  "assembly": "Game.Foundation",
+  "source": "base",
+  "input_entry": "Game.Foundation.dll.bytes",
+  "input_sha256": "d2b89e64d0499ffd8aaac9e0ae6f26955e965a169b5c1960a2c1ac381e6604ee",
+  "input_size": 16512,
+  "base_sha256": "d2b89e64d0499ffd8aaac9e0ae6f26955e965a169b5c1960a2c1ac381e6604ee",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.Foundation.dll",
+  "rebuilt_sha256": "85b5e514ef826c63619881e29d1491cbaa02b94ae67df13915391a9a01b9988e",
+  "rebuilt_size": 16576,
+  "rebuild_sec": 0.03,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 16504,
+   "pe_size": 16576,
+   "metadata_rva": 8376,
+   "metadata_size": 8128,
+   "cli_rva": 16504,
+   "us_strings": 53,
+   "typedef_rows": 12,
+   "method_rows": 60,
+   "methods_decrypted": 60,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 8484,
+     "size": 2704
+    },
+    "#Strings": {
+     "off": 11188,
+     "size": 3156
+    },
+    "#US": {
+     "off": 14344,
+     "size": 1012
+    },
+    "#GUID": {
+     "off": 15356,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 15372,
+     "size": 1132
+    }
+   }
+  }
+ },
+ "Game.Function": {
+  "assembly": "Game.Function",
+  "source": "patch",
+  "input_entry": "Game.Function.dll.bytes",
+  "input_sha256": "a4bc1c3a10569ff330af9c66e6fa49378e17ce5e0c39b0d56113fbfb9e193da4",
+  "input_size": 2380648,
+  "base_sha256": "286d2793255280fe0b5ffd63203b1812ae002635db66bb02d427777a660e8b20",
+  "patch_sha256": "a4bc1c3a10569ff330af9c66e6fa49378e17ce5e0c39b0d56113fbfb9e193da4",
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.Function.dll",
+  "rebuilt_sha256": "40ee82de263116c93a34879043cf2c36a8e810e1492d0758ec722245937db07b",
+  "rebuilt_size": 2380720,
+  "rebuild_sec": 6.48,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 2380640,
+   "pe_size": 2380720,
+   "metadata_rva": 1378592,
+   "metadata_size": 1002048,
+   "cli_rva": 2380640,
+   "us_strings": 1119,
+   "typedef_rows": 958,
+   "method_rows": 7672,
+   "methods_decrypted": 7171,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 1378700,
+     "size": 454072
+    },
+    "#Strings": {
+     "off": 1832772,
+     "size": 285888
+    },
+    "#US": {
+     "off": 2118660,
+     "size": 77100
+    },
+    "#GUID": {
+     "off": 2195760,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 2195776,
+     "size": 184864
+    }
+   }
+  }
+ },
+ "Game.FunctionView": {
+  "assembly": "Game.FunctionView",
+  "source": "patch",
+  "input_entry": "Game.FunctionView.dll.bytes",
+  "input_sha256": "f07480c671acf0c14ab20d10e531e0c99d74172799789c408a1b325029e99242",
+  "input_size": 2934848,
+  "base_sha256": "e28252e62a4f0bfde546838ab5008006be5981f3d083727e36fe56cc2b1e1fb8",
+  "patch_sha256": "f07480c671acf0c14ab20d10e531e0c99d74172799789c408a1b325029e99242",
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.FunctionView.dll",
+  "rebuilt_sha256": "d6456646ee972d1136f8a27e206785e218d14f55c88d9155c2ab028b1b0bbd6f",
+  "rebuilt_size": 2934912,
+  "rebuild_sec": 8.69,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 2934840,
+   "pe_size": 2934912,
+   "metadata_rva": 1846324,
+   "metadata_size": 1088512,
+   "cli_rva": 2934840,
+   "us_strings": 1681,
+   "typedef_rows": 1486,
+   "method_rows": 8490,
+   "methods_decrypted": 8010,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 1846432,
+     "size": 527840
+    },
+    "#Strings": {
+     "off": 2374272,
+     "size": 291356
+    },
+    "#US": {
+     "off": 2665628,
+     "size": 90100
+    },
+    "#GUID": {
+     "off": 2755728,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 2755744,
+     "size": 179092
+    }
+   }
+  }
+ },
+ "Game.Index": {
+  "assembly": "Game.Index",
+  "source": "base",
+  "input_entry": "Game.Index.dll.bytes",
+  "input_sha256": "34fee6c29fc7cca88f94648954610afc3ce95953da498e60dc4bb7957ffc8597",
+  "input_size": 76760,
+  "base_sha256": "34fee6c29fc7cca88f94648954610afc3ce95953da498e60dc4bb7957ffc8597",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.Index.dll",
+  "rebuilt_sha256": "cb0774a5d4941e524acef0c149137b683af062ff588a021e774d3887b6633185",
+  "rebuilt_size": 76832,
+  "rebuild_sec": 0.21,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 76752,
+   "pe_size": 76832,
+   "metadata_rva": 27828,
+   "metadata_size": 48920,
+   "cli_rva": 76752,
+   "us_strings": 219,
+   "typedef_rows": 51,
+   "method_rows": 249,
+   "methods_decrypted": 215,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 27936,
+     "size": 14400
+    },
+    "#Strings": {
+     "off": 42336,
+     "size": 17556
+    },
+    "#US": {
+     "off": 59892,
+     "size": 10496
+    },
+    "#GUID": {
+     "off": 70388,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 70404,
+     "size": 6344
+    }
+   }
+  }
+ },
+ "Game.Model": {
+  "assembly": "Game.Model",
+  "source": "patch",
+  "input_entry": "Game.Model.dll.bytes",
+  "input_sha256": "0cf905c48d600457cd8ca97a3f314249d3a299f6fc08cc048fce66f81f0e1a42",
+  "input_size": 4808536,
+  "base_sha256": "8e243ac73538eb87a18f6c2b1f339035e9112dde000cce34ea7c7118287ee323",
+  "patch_sha256": "0cf905c48d600457cd8ca97a3f314249d3a299f6fc08cc048fce66f81f0e1a42",
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.Model.dll",
+  "rebuilt_sha256": "c05e2c7785633e4786a9d57474affe8af90b663d30220139d8364d3dfe2d3142",
+  "rebuilt_size": 4808608,
+  "rebuild_sec": 14.02,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 4808528,
+   "pe_size": 4808608,
+   "metadata_rva": 2727552,
+   "metadata_size": 2080972,
+   "cli_rva": 4808528,
+   "us_strings": 4910,
+   "typedef_rows": 2426,
+   "method_rows": 23795,
+   "methods_decrypted": 19978,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 2727660,
+     "size": 1155680
+    },
+    "#Strings": {
+     "off": 3883340,
+     "size": 304288
+    },
+    "#US": {
+     "off": 4187628,
+     "size": 443508
+    },
+    "#GUID": {
+     "off": 4631136,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 4631152,
+     "size": 177372
+    }
+   }
+  }
+ },
+ "Game.ModelView": {
+  "assembly": "Game.ModelView",
+  "source": "patch",
+  "input_entry": "Game.ModelView.dll.bytes",
+  "input_sha256": "b870ad050a37a279fec650b40fdb9e6c90f5f55ee5540d3af2204609bf268fbb",
+  "input_size": 4971976,
+  "base_sha256": "95ccef9cb0a30760a519c94583d58c54b44214853576f929bdba818c68cb35f0",
+  "patch_sha256": "b870ad050a37a279fec650b40fdb9e6c90f5f55ee5540d3af2204609bf268fbb",
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.ModelView.dll",
+  "rebuilt_sha256": "417775e15c48f1ad89475c3bc0438c7636bcbc96f2600dbe391eb74cd0d6e7ac",
+  "rebuilt_size": 4972048,
+  "rebuild_sec": 12.58,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 4971968,
+   "pe_size": 4972048,
+   "metadata_rva": 3125088,
+   "metadata_size": 1846876,
+   "cli_rva": 4971968,
+   "us_strings": 2192,
+   "typedef_rows": 2677,
+   "method_rows": 17634,
+   "methods_decrypted": 15537,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 3125196,
+     "size": 997304
+    },
+    "#Strings": {
+     "off": 4122500,
+     "size": 418908
+    },
+    "#US": {
+     "off": 4541408,
+     "size": 108476
+    },
+    "#GUID": {
+     "off": 4649884,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 4649900,
+     "size": 322064
+    }
+   }
+  }
+ },
+ "Game.Mono": {
+  "assembly": "Game.Mono",
+  "source": "patch",
+  "input_entry": "Game.Mono.dll.bytes",
+  "input_sha256": "3a7afe355a3164162287cf2f45cdd7e293a75ca270d5fbe8a2e75434946801d1",
+  "input_size": 1900000,
+  "base_sha256": "174c1b3949294d6117b0eab9a15433d008c587231792f4949c6fba9d806ba4c1",
+  "patch_sha256": "3a7afe355a3164162287cf2f45cdd7e293a75ca270d5fbe8a2e75434946801d1",
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.Mono.dll",
+  "rebuilt_sha256": "de760834a2c0b698b9705e8c99b5a7f00284d7e2ca18120f7044cf5762952f05",
+  "rebuilt_size": 1900064,
+  "rebuild_sec": 4.79,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 1899992,
+   "pe_size": 1900064,
+   "metadata_rva": 1164336,
+   "metadata_size": 735652,
+   "cli_rva": 1899992,
+   "us_strings": 1118,
+   "typedef_rows": 798,
+   "method_rows": 6476,
+   "methods_decrypted": 5978,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 1164444,
+     "size": 353668
+    },
+    "#Strings": {
+     "off": 1518112,
+     "size": 227600
+    },
+    "#US": {
+     "off": 1745712,
+     "size": 43308
+    },
+    "#GUID": {
+     "off": 1789020,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 1789036,
+     "size": 110952
+    }
+   }
+  }
+ },
+ "Game.RenderCore.Extends": {
+  "assembly": "Game.RenderCore.Extends",
+  "source": "patch",
+  "input_entry": "Game.RenderCore.Extends.dll.bytes",
+  "input_sha256": "5f91c2da4ec3e8409bbb7c30c66c8b7406ca988f0eec0ad26c59146e3d0edb23",
+  "input_size": 506080,
+  "base_sha256": "6e356edb827f396c63bb66635735f5686291939a15814de9f29159761d66124c",
+  "patch_sha256": "5f91c2da4ec3e8409bbb7c30c66c8b7406ca988f0eec0ad26c59146e3d0edb23",
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.RenderCore.Extends.dll",
+  "rebuilt_sha256": "81c10b21a1784e740e8a3a9703685c2ffb9efdae7ef5a0bdc2d1e98fddb17d43",
+  "rebuilt_size": 506144,
+  "rebuild_sec": 1.26,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 506072,
+   "pe_size": 506144,
+   "metadata_rva": 287688,
+   "metadata_size": 218384,
+   "cli_rva": 506072,
+   "us_strings": 583,
+   "typedef_rows": 259,
+   "method_rows": 1406,
+   "methods_decrypted": 1357,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 287796,
+     "size": 79528
+    },
+    "#Strings": {
+     "off": 367324,
+     "size": 75228
+    },
+    "#US": {
+     "off": 442552,
+     "size": 23024
+    },
+    "#GUID": {
+     "off": 465576,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 465592,
+     "size": 40480
+    }
+   }
+  }
+ },
+ "Game.RenderCore.Extends.Event": {
+  "assembly": "Game.RenderCore.Extends.Event",
+  "source": "base",
+  "input_entry": "Game.RenderCore.Extends.Event.dll.bytes",
+  "input_sha256": "011572c5eb4bad67065b9f8150e4658629b3f4cca097c3a44b868febc8b5f33f",
+  "input_size": 11872,
+  "base_sha256": "011572c5eb4bad67065b9f8150e4658629b3f4cca097c3a44b868febc8b5f33f",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.RenderCore.Extends.Event.dll",
+  "rebuilt_sha256": "3934c39fa63b10d95158dd8f73fb81f4feea971c05ea7b66e865b8a66dc035e0",
+  "rebuilt_size": 11936,
+  "rebuild_sec": 0.01,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 11864,
+   "pe_size": 11936,
+   "metadata_rva": 5616,
+   "metadata_size": 6248,
+   "cli_rva": 11864,
+   "us_strings": 1,
+   "typedef_rows": 16,
+   "method_rows": 29,
+   "methods_decrypted": 25,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 5724,
+     "size": 1996
+    },
+    "#Strings": {
+     "off": 7720,
+     "size": 2704
+    },
+    "#US": {
+     "off": 10424,
+     "size": 40
+    },
+    "#GUID": {
+     "off": 10464,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 10480,
+     "size": 1384
+    }
+   }
+  }
+ },
+ "Game.RenderCore.Runtime": {
+  "assembly": "Game.RenderCore.Runtime",
+  "source": "patch",
+  "input_entry": "Game.RenderCore.Runtime.dll.bytes",
+  "input_sha256": "123dc679b3191b62e74348a1f6dec434e4f4e3b3bfddfeb5aefb4fe503afbc0d",
+  "input_size": 404856,
+  "base_sha256": "f3d48a2488c4469e35bf75e7ff408ae0af275af8f3820436f585132457e750f5",
+  "patch_sha256": "123dc679b3191b62e74348a1f6dec434e4f4e3b3bfddfeb5aefb4fe503afbc0d",
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.RenderCore.Runtime.dll",
+  "rebuilt_sha256": "ae79a759227190048c28679d321a1fa875a6203b5163acc48f7ede6695466f78",
+  "rebuilt_size": 404928,
+  "rebuild_sec": 1.1,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 404848,
+   "pe_size": 404928,
+   "metadata_rva": 246304,
+   "metadata_size": 158544,
+   "cli_rva": 404848,
+   "us_strings": 370,
+   "typedef_rows": 180,
+   "method_rows": 1536,
+   "methods_decrypted": 1443,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 246412,
+     "size": 58344
+    },
+    "#Strings": {
+     "off": 304756,
+     "size": 61660
+    },
+    "#US": {
+     "off": 366416,
+     "size": 13888
+    },
+    "#GUID": {
+     "off": 380304,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 380320,
+     "size": 24528
+    }
+   }
+  }
+ },
+ "Game.SDK": {
+  "assembly": "Game.SDK",
+  "source": "base",
+  "input_entry": "Game.SDK.dll.bytes",
+  "input_sha256": "3d0894c2091a6ef223c5fad13ca512ebb0ff106a79bedbe5f512eaf50f9bd52b",
+  "input_size": 968400,
+  "base_sha256": "3d0894c2091a6ef223c5fad13ca512ebb0ff106a79bedbe5f512eaf50f9bd52b",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.SDK.dll",
+  "rebuilt_sha256": "c11289adc225f49845453455e5ead38670eac60fa8c915ed50e80a1df6e9ef3b",
+  "rebuilt_size": 968464,
+  "rebuild_sec": 2.18,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 968392,
+   "pe_size": 968464,
+   "metadata_rva": 351272,
+   "metadata_size": 617120,
+   "cli_rva": 968392,
+   "us_strings": 2204,
+   "typedef_rows": 1167,
+   "method_rows": 7479,
+   "methods_decrypted": 4738,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 351380,
+     "size": 315660
+    },
+    "#Strings": {
+     "off": 667040,
+     "size": 131392
+    },
+    "#US": {
+     "off": 798432,
+     "size": 119792
+    },
+    "#GUID": {
+     "off": 918224,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 918240,
+     "size": 50152
+    }
+   }
+  }
+ },
+ "Game.ShaderKit2.Runtime": {
+  "assembly": "Game.ShaderKit2.Runtime",
+  "source": "base",
+  "input_entry": "Game.ShaderKit2.Runtime.dll.bytes",
+  "input_sha256": "38eb731f3542155ccf68dc28bd6fa7afa1764cb8c2833357edcb05f251547880",
+  "input_size": 96328,
+  "base_sha256": "38eb731f3542155ccf68dc28bd6fa7afa1764cb8c2833357edcb05f251547880",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.ShaderKit2.Runtime.dll",
+  "rebuilt_sha256": "31f2ef1c809408119f04c94220704581ceaa60f117574f9a7365128ea7b3d38f",
+  "rebuilt_size": 96400,
+  "rebuild_sec": 0.21,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 96320,
+   "pe_size": 96400,
+   "metadata_rva": 38512,
+   "metadata_size": 57804,
+   "cli_rva": 96320,
+   "us_strings": 139,
+   "typedef_rows": 61,
+   "method_rows": 463,
+   "methods_decrypted": 433,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 38620,
+     "size": 23112
+    },
+    "#Strings": {
+     "off": 61732,
+     "size": 20300
+    },
+    "#US": {
+     "off": 82032,
+     "size": 6432
+    },
+    "#GUID": {
+     "off": 88464,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 88480,
+     "size": 7836
+    }
+   }
+  }
+ },
+ "Game.ThirdParty": {
+  "assembly": "Game.ThirdParty",
+  "source": "base",
+  "input_entry": "Game.ThirdParty.dll.bytes",
+  "input_sha256": "5a17d75fb85bc95eb7d992150eea186c45ba44c272c3fe3762df7defae395b8b",
+  "input_size": 5550856,
+  "base_sha256": "5a17d75fb85bc95eb7d992150eea186c45ba44c272c3fe3762df7defae395b8b",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.ThirdParty.dll",
+  "rebuilt_sha256": "ffe9a98ed3bf6c673c030f90b59b731383246053e26fc39dbf80dab3e7f8892a",
+  "rebuilt_size": 5550928,
+  "rebuild_sec": 1.86,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 5550848,
+   "pe_size": 5550928,
+   "metadata_rva": 5227228,
+   "metadata_size": 323620,
+   "cli_rva": 5550848,
+   "us_strings": 945,
+   "typedef_rows": 432,
+   "method_rows": 3730,
+   "methods_decrypted": 3375,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 5227336,
+     "size": 171436
+    },
+    "#Strings": {
+     "off": 5398772,
+     "size": 68024
+    },
+    "#US": {
+     "off": 5466796,
+     "size": 38524
+    },
+    "#GUID": {
+     "off": 5505320,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 5505336,
+     "size": 45512
+    }
+   }
+  }
+ },
+ "Game.TranslucentImage": {
+  "assembly": "Game.TranslucentImage",
+  "source": "base",
+  "input_entry": "Game.TranslucentImage.dll.bytes",
+  "input_sha256": "c692d15b974c356b547010f3f8193acf9be4f15e12b5da13e1e941665e626afc",
+  "input_size": 31768,
+  "base_sha256": "c692d15b974c356b547010f3f8193acf9be4f15e12b5da13e1e941665e626afc",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.TranslucentImage.dll",
+  "rebuilt_sha256": "ad4841f1384aefa1a6634b2fe9a55c7bc71e7a44f791ee7ed3169c46394607c0",
+  "rebuilt_size": 31840,
+  "rebuild_sec": 0.07,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 31760,
+   "pe_size": 31840,
+   "metadata_rva": 12096,
+   "metadata_size": 19660,
+   "cli_rva": 31760,
+   "us_strings": 22,
+   "typedef_rows": 29,
+   "method_rows": 161,
+   "methods_decrypted": 152,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 12204,
+     "size": 7644
+    },
+    "#Strings": {
+     "off": 19848,
+     "size": 7236
+    },
+    "#US": {
+     "off": 27084,
+     "size": 944
+    },
+    "#GUID": {
+     "off": 28028,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 28044,
+     "size": 3712
+    }
+   }
+  }
+ },
+ "Game.UI.Function": {
+  "assembly": "Game.UI.Function",
+  "source": "patch",
+  "input_entry": "Game.UI.Function.dll.bytes",
+  "input_sha256": "c9ac71240b15d09e4adb1cdcbdfc635159c328bc14277f8c0e33e633018e08c3",
+  "input_size": 12904560,
+  "base_sha256": "d75558d5debcd55e41127bf3d32d03965bd6086b894902b2a5e08f4b5cd79eaa",
+  "patch_sha256": "c9ac71240b15d09e4adb1cdcbdfc635159c328bc14277f8c0e33e633018e08c3",
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.UI.Function.dll",
+  "rebuilt_sha256": "7ae1baab704959113c1caa2710680118aa28a2bc00305e7089e751b4bf5eaa41",
+  "rebuilt_size": 12904624,
+  "rebuild_sec": 39.79,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 12904552,
+   "pe_size": 12904624,
+   "metadata_rva": 7360600,
+   "metadata_size": 5543952,
+   "cli_rva": 12904552,
+   "us_strings": 10503,
+   "typedef_rows": 6267,
+   "method_rows": 53586,
+   "methods_decrypted": 45633,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 7360708,
+     "size": 2795224
+    },
+    "#Strings": {
+     "off": 10155932,
+     "size": 1332860
+    },
+    "#US": {
+     "off": 11488792,
+     "size": 629736
+    },
+    "#GUID": {
+     "off": 12118528,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 12118544,
+     "size": 786008
+    }
+   }
+  }
+ },
+ "Game.UI.Model": {
+  "assembly": "Game.UI.Model",
+  "source": "patch",
+  "input_entry": "Game.UI.Model.dll.bytes",
+  "input_sha256": "7e713abbbf90287b31ba51eb4549f84b90a382733806eb17c1dbfc24f088fbdf",
+  "input_size": 218000,
+  "base_sha256": "bea8189870ae83ffd44ac2e1af5e442c8a6712162f7cc42604787b5f030af58d",
+  "patch_sha256": "7e713abbbf90287b31ba51eb4549f84b90a382733806eb17c1dbfc24f088fbdf",
+  "rebuilt_dll": "MasterData/HotfixDLLs/Game.UI.Model.dll",
+  "rebuilt_sha256": "67bfdb3a77ccc1482cf0dc68beda424b48324575a15fba9976f6568a291d9a2c",
+  "rebuilt_size": 218064,
+  "rebuild_sec": 0.49,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 217992,
+   "pe_size": 218064,
+   "metadata_rva": 125440,
+   "metadata_size": 92552,
+   "cli_rva": 217992,
+   "us_strings": 111,
+   "typedef_rows": 338,
+   "method_rows": 812,
+   "methods_decrypted": 602,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 125548,
+     "size": 35576
+    },
+    "#Strings": {
+     "off": 161124,
+     "size": 41108
+    },
+    "#US": {
+     "off": 202232,
+     "size": 7512
+    },
+    "#GUID": {
+     "off": 209744,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 209760,
+     "size": 8232
+    }
+   }
+  }
+ },
+ "Google.Protobuf": {
+  "assembly": "Google.Protobuf",
+  "source": "base",
+  "input_entry": "Google.Protobuf.dll.bytes",
+  "input_sha256": "c10311ff203806216af9bcc0ceefd15d07fb7fd34ebe44d1f187c86bdb41b79d",
+  "input_size": 378600,
+  "base_sha256": "c10311ff203806216af9bcc0ceefd15d07fb7fd34ebe44d1f187c86bdb41b79d",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Google.Protobuf.dll",
+  "rebuilt_sha256": "213691b497e166d86820187eb625f9cd38cfb857afb38902243333f68964b2ab",
+  "rebuilt_size": 378672,
+  "rebuild_sec": 1.01,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 378592,
+   "pe_size": 378672,
+   "metadata_rva": 142160,
+   "metadata_size": 236432,
+   "cli_rva": 378592,
+   "us_strings": 722,
+   "typedef_rows": 316,
+   "method_rows": 3199,
+   "methods_decrypted": 2785,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 142268,
+     "size": 113780
+    },
+    "#Strings": {
+     "off": 256048,
+     "size": 40304
+    },
+    "#US": {
+     "off": 296352,
+     "size": 52028
+    },
+    "#GUID": {
+     "off": 348380,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 348396,
+     "size": 30196
+    }
+   }
+  }
+ },
+ "HybridCLR.Runtime": {
+  "assembly": "HybridCLR.Runtime",
+  "source": "base",
+  "input_entry": "HybridCLR.Runtime.dll.bytes",
+  "input_sha256": "a540d39d25db0c57063309971784f1b15e1893cd0260a988e235fd6e720e79ad",
+  "input_size": 15192,
+  "base_sha256": "a540d39d25db0c57063309971784f1b15e1893cd0260a988e235fd6e720e79ad",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/HybridCLR.Runtime.dll",
+  "rebuilt_sha256": "432ccd83e11a3a5f45c602a1e0f7f129577c8be70b276bad8b64efdcd1958109",
+  "rebuilt_size": 15264,
+  "rebuild_sec": 0.03,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 15184,
+   "pe_size": 15264,
+   "metadata_rva": 5224,
+   "metadata_size": 9960,
+   "cli_rva": 15184,
+   "us_strings": 30,
+   "typedef_rows": 22,
+   "method_rows": 44,
+   "methods_decrypted": 28,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 5332,
+     "size": 3200
+    },
+    "#Strings": {
+     "off": 8532,
+     "size": 3940
+    },
+    "#US": {
+     "off": 12472,
+     "size": 1356
+    },
+    "#GUID": {
+     "off": 13828,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 13844,
+     "size": 1340
+    }
+   }
+  }
+ },
+ "ICSharpCode.SharpZipLib": {
+  "assembly": "ICSharpCode.SharpZipLib",
+  "source": "base",
+  "input_entry": "ICSharpCode.SharpZipLib.dll.bytes",
+  "input_sha256": "120c56349d441d36a83cc97d8788a96797995eab06eadd48cfdb629da13c3c46",
+  "input_size": 180160,
+  "base_sha256": "120c56349d441d36a83cc97d8788a96797995eab06eadd48cfdb629da13c3c46",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/ICSharpCode.SharpZipLib.dll",
+  "rebuilt_sha256": "35f9649fb57d91a28e21e762ef3a18477862e724c97d2b360834dd39afbaf249",
+  "rebuilt_size": 180224,
+  "rebuild_sec": 0.52,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 180152,
+   "pe_size": 180224,
+   "metadata_rva": 91812,
+   "metadata_size": 88340,
+   "cli_rva": 180152,
+   "us_strings": 316,
+   "typedef_rows": 136,
+   "method_rows": 1256,
+   "methods_decrypted": 1102,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 91920,
+     "size": 40868
+    },
+    "#Strings": {
+     "off": 132788,
+     "size": 23120
+    },
+    "#US": {
+     "off": 155908,
+     "size": 17760
+    },
+    "#GUID": {
+     "off": 173668,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 173684,
+     "size": 6468
+    }
+   }
+  }
+ },
+ "Kybernetik.Animancer": {
+  "assembly": "Kybernetik.Animancer",
+  "source": "base",
+  "input_entry": "Kybernetik.Animancer.dll.bytes",
+  "input_sha256": "09f34b62760ca4e4b092b5b3fa7c8b8fbc6779d35554d4e7282d21facba64e97",
+  "input_size": 280432,
+  "base_sha256": "09f34b62760ca4e4b092b5b3fa7c8b8fbc6779d35554d4e7282d21facba64e97",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Kybernetik.Animancer.dll",
+  "rebuilt_sha256": "e429b4f6d44b42933facbd27197d550617774e7b658282eecf59993ec00025be",
+  "rebuilt_size": 280496,
+  "rebuild_sec": 0.56,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 280424,
+   "pe_size": 280496,
+   "metadata_rva": 119472,
+   "metadata_size": 160952,
+   "cli_rva": 280424,
+   "us_strings": 239,
+   "typedef_rows": 232,
+   "method_rows": 2527,
+   "methods_decrypted": 2282,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 119580,
+     "size": 86608
+    },
+    "#Strings": {
+     "off": 206188,
+     "size": 37504
+    },
+    "#US": {
+     "off": 243692,
+     "size": 8164
+    },
+    "#GUID": {
+     "off": 251856,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 251872,
+     "size": 28552
+    }
+   }
+  }
+ },
+ "Kybernetik.Animancer.FSM": {
+  "assembly": "Kybernetik.Animancer.FSM",
+  "source": "base",
+  "input_entry": "Kybernetik.Animancer.FSM.dll.bytes",
+  "input_sha256": "f5c6bae350ab1bf3f7c625488bc120a0d4e70bb803423a661b3d45d89a8f3537",
+  "input_size": 19760,
+  "base_sha256": "f5c6bae350ab1bf3f7c625488bc120a0d4e70bb803423a661b3d45d89a8f3537",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Kybernetik.Animancer.FSM.dll",
+  "rebuilt_sha256": "485a934fe96c6b5474dc5b8b42745cff10fd44f7aac9c383f5e79958e7dffefe",
+  "rebuilt_size": 19824,
+  "rebuild_sec": 0.03,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 19752,
+   "pe_size": 19824,
+   "metadata_rva": 6992,
+   "metadata_size": 12756,
+   "cli_rva": 19752,
+   "us_strings": 14,
+   "typedef_rows": 26,
+   "method_rows": 175,
+   "methods_decrypted": 141,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 7100,
+     "size": 6656
+    },
+    "#Strings": {
+     "off": 13756,
+     "size": 3772
+    },
+    "#US": {
+     "off": 17528,
+     "size": 344
+    },
+    "#GUID": {
+     "off": 17872,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 17888,
+     "size": 1860
+    }
+   }
+  }
+ },
+ "MLMExtensions": {
+  "assembly": "MLMExtensions",
+  "source": "base",
+  "input_entry": "MLMExtensions.dll.bytes",
+  "input_sha256": "e9cb90187b9ea2303b9643d47914e14ac57124f0d461d52e9632d80289d1b39e",
+  "input_size": 10928,
+  "base_sha256": "e9cb90187b9ea2303b9643d47914e14ac57124f0d461d52e9632d80289d1b39e",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/MLMExtensions.dll",
+  "rebuilt_sha256": "92a4e49237a2acb737475b6277a9299f9984276e80d205846ede44851d6bbd2f",
+  "rebuilt_size": 10992,
+  "rebuild_sec": 0.02,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 10920,
+   "pe_size": 10992,
+   "metadata_rva": 3876,
+   "metadata_size": 7040,
+   "cli_rva": 10920,
+   "us_strings": 18,
+   "typedef_rows": 15,
+   "method_rows": 17,
+   "methods_decrypted": 16,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 3984,
+     "size": 2168
+    },
+    "#Strings": {
+     "off": 6152,
+     "size": 2868
+    },
+    "#US": {
+     "off": 9020,
+     "size": 1084
+    },
+    "#GUID": {
+     "off": 10104,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 10120,
+     "size": 796
+    }
+   }
+  }
+ },
+ "MagicaClothV2": {
+  "assembly": "MagicaClothV2",
+  "source": "base",
+  "input_entry": "MagicaClothV2.dll.bytes",
+  "input_sha256": "a50958504c1552e8ba8e307ab97483234553f21218f185003946a4d679524737",
+  "input_size": 512904,
+  "base_sha256": "a50958504c1552e8ba8e307ab97483234553f21218f185003946a4d679524737",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/MagicaClothV2.dll",
+  "rebuilt_sha256": "1db3e23de0b955eba03c52fa410953a8d0a49c6a8ce5b18d7fdd541dddcfe66b",
+  "rebuilt_size": 512976,
+  "rebuild_sec": 1.28,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 512896,
+   "pe_size": 512976,
+   "metadata_rva": 296016,
+   "metadata_size": 216880,
+   "cli_rva": 512896,
+   "us_strings": 416,
+   "typedef_rows": 374,
+   "method_rows": 1825,
+   "methods_decrypted": 1709,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 296124,
+     "size": 104212
+    },
+    "#Strings": {
+     "off": 400336,
+     "size": 58776
+    },
+    "#US": {
+     "off": 459112,
+     "size": 19708
+    },
+    "#GUID": {
+     "off": 478820,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 478836,
+     "size": 34060
+    }
+   }
+  }
+ },
+ "MemoryPack.Core": {
+  "assembly": "MemoryPack.Core",
+  "source": "base",
+  "input_entry": "MemoryPack.Core.dll.bytes",
+  "input_sha256": "1a0fb8cb68cbb52cd710d2999fb84aba658a123a1b7b68a574703629a9168e8d",
+  "input_size": 173224,
+  "base_sha256": "1a0fb8cb68cbb52cd710d2999fb84aba658a123a1b7b68a574703629a9168e8d",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/MemoryPack.Core.dll",
+  "rebuilt_sha256": "249df4f4f8f2fafd6613b5130b140af116c2b253b52b492342945def820f6538",
+  "rebuilt_size": 173296,
+  "rebuild_sec": 0.34,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 173216,
+   "pe_size": 173296,
+   "metadata_rva": 63628,
+   "metadata_size": 109584,
+   "cli_rva": 173216,
+   "us_strings": 48,
+   "typedef_rows": 194,
+   "method_rows": 855,
+   "methods_decrypted": 734,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 63736,
+     "size": 69236
+    },
+    "#Strings": {
+     "off": 132972,
+     "size": 16084
+    },
+    "#US": {
+     "off": 149056,
+     "size": 4160
+    },
+    "#GUID": {
+     "off": 153216,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 153232,
+     "size": 19980
+    }
+   }
+  }
+ },
+ "Microsoft.Extensions.Logging": {
+  "assembly": "Microsoft.Extensions.Logging",
+  "source": "base",
+  "input_entry": "Microsoft.Extensions.Logging.dll.bytes",
+  "input_sha256": "a6d6a80a5d40540504f52bb46dea57bd594d42d344d07478929b6d483379a9b6",
+  "input_size": 18896,
+  "base_sha256": "a6d6a80a5d40540504f52bb46dea57bd594d42d344d07478929b6d483379a9b6",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Microsoft.Extensions.Logging.dll",
+  "rebuilt_sha256": "64faf794af67e151a7e1df21ff3ac883a8d38ea341903684793d35f27405ae0e",
+  "rebuilt_size": 18960,
+  "rebuild_sec": 0.03,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 18888,
+   "pe_size": 18960,
+   "metadata_rva": 5104,
+   "metadata_size": 13784,
+   "cli_rva": 18888,
+   "us_strings": 10,
+   "typedef_rows": 27,
+   "method_rows": 91,
+   "methods_decrypted": 87,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 5212,
+     "size": 5316
+    },
+    "#Strings": {
+     "off": 10528,
+     "size": 5160
+    },
+    "#US": {
+     "off": 15688,
+     "size": 464
+    },
+    "#GUID": {
+     "off": 16152,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 16168,
+     "size": 2720
+    }
+   }
+  }
+ },
+ "Microsoft.Extensions.Logging.Abstractions": {
+  "assembly": "Microsoft.Extensions.Logging.Abstractions",
+  "source": "base",
+  "input_entry": "Microsoft.Extensions.Logging.Abstractions.dll.bytes",
+  "input_sha256": "7bb2094009f5bfc0c912b6e70becba4817eb38c7681a4d6b84e08b74e0b95a5e",
+  "input_size": 17544,
+  "base_sha256": "7bb2094009f5bfc0c912b6e70becba4817eb38c7681a4d6b84e08b74e0b95a5e",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Microsoft.Extensions.Logging.Abstractions.dll",
+  "rebuilt_sha256": "488bf8e626aa850c7d9c71d29d7fdae4e577f17e7ba9a16183155eda180ffd09",
+  "rebuilt_size": 17616,
+  "rebuild_sec": 0.03,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 17536,
+   "pe_size": 17616,
+   "metadata_rva": 4660,
+   "metadata_size": 12872,
+   "cli_rva": 17536,
+   "us_strings": 24,
+   "typedef_rows": 25,
+   "method_rows": 80,
+   "methods_decrypted": 70,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 4768,
+     "size": 4908
+    },
+    "#Strings": {
+     "off": 9676,
+     "size": 4484
+    },
+    "#US": {
+     "off": 14160,
+     "size": 316
+    },
+    "#GUID": {
+     "off": 14476,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 14492,
+     "size": 3040
+    }
+   }
+  }
+ },
+ "NativeGallery.Runtime": {
+  "assembly": "NativeGallery.Runtime",
+  "source": "base",
+  "input_entry": "NativeGallery.Runtime.dll.bytes",
+  "input_sha256": "1c462ad1bab4f607bfebc106e3864083989dd3b2bd35362297d77038417e744c",
+  "input_size": 23784,
+  "base_sha256": "1c462ad1bab4f607bfebc106e3864083989dd3b2bd35362297d77038417e744c",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/NativeGallery.Runtime.dll",
+  "rebuilt_sha256": "cac33e35de10ed896bbc11e0d5465eb5c35c17450d6ae5a76fef73bc032724d2",
+  "rebuilt_size": 23856,
+  "rebuild_sec": 0.05,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 23776,
+   "pe_size": 23856,
+   "metadata_rva": 8404,
+   "metadata_size": 15372,
+   "cli_rva": 23776,
+   "us_strings": 46,
+   "typedef_rows": 34,
+   "method_rows": 101,
+   "methods_decrypted": 74,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 8512,
+     "size": 6008
+    },
+    "#Strings": {
+     "off": 14520,
+     "size": 5216
+    },
+    "#US": {
+     "off": 19736,
+     "size": 2136
+    },
+    "#GUID": {
+     "off": 21872,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 21888,
+     "size": 1888
+    }
+   }
+  }
+ },
+ "Newtonsoft.Json": {
+  "assembly": "Newtonsoft.Json",
+  "source": "base",
+  "input_entry": "Newtonsoft.Json.dll.bytes",
+  "input_sha256": "9ab3c4b9a173d314eea11cf0bf5d1a6459998d8e60bf1b564ba4a93293b9d589",
+  "input_size": 684880,
+  "base_sha256": "9ab3c4b9a173d314eea11cf0bf5d1a6459998d8e60bf1b564ba4a93293b9d589",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Newtonsoft.Json.dll",
+  "rebuilt_sha256": "351e4f313644efc694ba71dcc635c647e6095fd35115b5a7f1c4798b6e81264a",
+  "rebuilt_size": 684944,
+  "rebuild_sec": 1.67,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 684872,
+   "pe_size": 684944,
+   "metadata_rva": 282148,
+   "metadata_size": 402720,
+   "cli_rva": 684872,
+   "us_strings": 773,
+   "typedef_rows": 496,
+   "method_rows": 4181,
+   "methods_decrypted": 3740,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 282256,
+     "size": 213056
+    },
+    "#Strings": {
+     "off": 495312,
+     "size": 76412
+    },
+    "#US": {
+     "off": 571724,
+     "size": 56900
+    },
+    "#GUID": {
+     "off": 628624,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 628640,
+     "size": 56228
+    }
+   }
+  }
+ },
+ "Obfuz.Runtime": {
+  "assembly": "Obfuz.Runtime",
+  "source": "base",
+  "input_entry": "Obfuz.Runtime.dll.bytes",
+  "input_sha256": "955781fd8095f079f716d78903c3b5c649e39be26618a6fb4667fbc4abe734dd",
+  "input_size": 41360,
+  "base_sha256": "955781fd8095f079f716d78903c3b5c649e39be26618a6fb4667fbc4abe734dd",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Obfuz.Runtime.dll",
+  "rebuilt_sha256": "23ed81108dcc28aef6ef39390c88c74221f5b748495b8ad8919ee8f1ad26bdcb",
+  "rebuilt_size": 41424,
+  "rebuild_sec": 0.14,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 41352,
+   "pe_size": 41424,
+   "metadata_rva": 28440,
+   "metadata_size": 12908,
+   "cli_rva": 41352,
+   "us_strings": 13,
+   "typedef_rows": 24,
+   "method_rows": 164,
+   "methods_decrypted": 109,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 28548,
+     "size": 6664
+    },
+    "#Strings": {
+     "off": 35212,
+     "size": 3256
+    },
+    "#US": {
+     "off": 38468,
+     "size": 1048
+    },
+    "#GUID": {
+     "off": 39516,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 39532,
+     "size": 1816
+    }
+   }
+  }
+ },
+ "Patch": {
+  "assembly": "Patch",
+  "source": "base",
+  "input_entry": "Patch.dll.bytes",
+  "input_sha256": "1c1be4125c0d108872b77937c859272d3a24de9e2ae64212732ee44a62a5871b",
+  "input_size": 358440,
+  "base_sha256": "1c1be4125c0d108872b77937c859272d3a24de9e2ae64212732ee44a62a5871b",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Patch.dll",
+  "rebuilt_sha256": "ba84a17c580866f203575e4d3ef8d6646a713c1e3d0d25a6c0b9284d8fb28131",
+  "rebuilt_size": 358512,
+  "rebuild_sec": 0.94,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 358432,
+   "pe_size": 358512,
+   "metadata_rva": 137692,
+   "metadata_size": 220736,
+   "cli_rva": 358432,
+   "us_strings": 1221,
+   "typedef_rows": 131,
+   "method_rows": 1211,
+   "methods_decrypted": 1077,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 137800,
+     "size": 65960
+    },
+    "#Strings": {
+     "off": 203760,
+     "size": 66788
+    },
+    "#US": {
+     "off": 270548,
+     "size": 65736
+    },
+    "#GUID": {
+     "off": 336284,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 336300,
+     "size": 22128
+    }
+   }
+  }
+ },
+ "PathCreator": {
+  "assembly": "PathCreator",
+  "source": "base",
+  "input_entry": "PathCreator.dll.bytes",
+  "input_sha256": "43daae1e2d04d655e03d93beb30482bc982241f01c6ab48abe0b49b0d5d0ca2c",
+  "input_size": 32264,
+  "base_sha256": "43daae1e2d04d655e03d93beb30482bc982241f01c6ab48abe0b49b0d5d0ca2c",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/PathCreator.dll",
+  "rebuilt_sha256": "e40d61f90b3c8ddb85157cc177c3a84aa4383887c1d7759d5095c176dec6edf7",
+  "rebuilt_size": 32336,
+  "rebuild_sec": 0.07,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 32256,
+   "pe_size": 32336,
+   "metadata_rva": 17160,
+   "metadata_size": 15096,
+   "cli_rva": 32256,
+   "us_strings": 3,
+   "typedef_rows": 23,
+   "method_rows": 145,
+   "methods_decrypted": 140,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 17268,
+     "size": 6736
+    },
+    "#Strings": {
+     "off": 24004,
+     "size": 5628
+    },
+    "#US": {
+     "off": 29632,
+     "size": 388
+    },
+    "#GUID": {
+     "off": 30020,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 30036,
+     "size": 2220
+    }
+   }
+  }
+ },
+ "ProceduralUIImage": {
+  "assembly": "ProceduralUIImage",
+  "source": "base",
+  "input_entry": "ProceduralUIImage.dll.bytes",
+  "input_sha256": "7cef14bcb5f9eb0afed5652feaa5bb813bbf7191a0ca68dc014952ffc9ebe054",
+  "input_size": 27120,
+  "base_sha256": "7cef14bcb5f9eb0afed5652feaa5bb813bbf7191a0ca68dc014952ffc9ebe054",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/ProceduralUIImage.dll",
+  "rebuilt_sha256": "6b68f4326552960e6b1b7e108df02f8445db7f7aa29045b4772efe2b0586eae0",
+  "rebuilt_size": 27184,
+  "rebuild_sec": 0.05,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 27112,
+   "pe_size": 27184,
+   "metadata_rva": 12392,
+   "metadata_size": 14720,
+   "cli_rva": 27112,
+   "us_strings": 5,
+   "typedef_rows": 21,
+   "method_rows": 111,
+   "methods_decrypted": 107,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 12500,
+     "size": 5492
+    },
+    "#Strings": {
+     "off": 17992,
+     "size": 7000
+    },
+    "#US": {
+     "off": 24992,
+     "size": 232
+    },
+    "#GUID": {
+     "off": 25224,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 25240,
+     "size": 1872
+    }
+   }
+  }
+ },
+ "RuntimeInspector.Runtime": {
+  "assembly": "RuntimeInspector.Runtime",
+  "source": "base",
+  "input_entry": "RuntimeInspector.Runtime.dll.bytes",
+  "input_sha256": "2cee7c93c8abcfd3477b15a49a6bf038bf8c81c11a9b1d27e4d04b3977d0331b",
+  "input_size": 155232,
+  "base_sha256": "2cee7c93c8abcfd3477b15a49a6bf038bf8c81c11a9b1d27e4d04b3977d0331b",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/RuntimeInspector.Runtime.dll",
+  "rebuilt_sha256": "b38902f7df8d712542aed97f0417d8dcf48b607122605fa0cf658d3fc806f9d8",
+  "rebuilt_size": 155296,
+  "rebuild_sec": 0.38,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 155224,
+   "pe_size": 155296,
+   "metadata_rva": 78572,
+   "metadata_size": 76652,
+   "cli_rva": 155224,
+   "us_strings": 72,
+   "typedef_rows": 122,
+   "method_rows": 1047,
+   "methods_decrypted": 865,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 78680,
+     "size": 37988
+    },
+    "#Strings": {
+     "off": 116668,
+     "size": 27788
+    },
+    "#US": {
+     "off": 144456,
+     "size": 2032
+    },
+    "#GUID": {
+     "off": 146488,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 146504,
+     "size": 8720
+    }
+   }
+  }
+ },
+ "SerializableDictionary": {
+  "assembly": "SerializableDictionary",
+  "source": "base",
+  "input_entry": "SerializableDictionary.dll.bytes",
+  "input_sha256": "d03bbc360c59bb46eb2786ddd4fe40776db26b3ceb1d0d032d7179142349abca",
+  "input_size": 11648,
+  "base_sha256": "d03bbc360c59bb46eb2786ddd4fe40776db26b3ceb1d0d032d7179142349abca",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/SerializableDictionary.dll",
+  "rebuilt_sha256": "37960fdd3fcd8f3d59f4bc610d470d78649b7c990661a817982f07a381a238b9",
+  "rebuilt_size": 11712,
+  "rebuild_sec": 0.02,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 11640,
+   "pe_size": 11712,
+   "metadata_rva": 3892,
+   "metadata_size": 7748,
+   "cli_rva": 11640,
+   "us_strings": 5,
+   "typedef_rows": 21,
+   "method_rows": 98,
+   "methods_decrypted": 88,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 4000,
+     "size": 4104
+    },
+    "#Strings": {
+     "off": 8104,
+     "size": 2408
+    },
+    "#US": {
+     "off": 10512,
+     "size": 32
+    },
+    "#GUID": {
+     "off": 10544,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 10560,
+     "size": 1080
+    }
+   }
+  }
+ },
+ "Sirenix.OdinInspector.Attributes": {
+  "assembly": "Sirenix.OdinInspector.Attributes",
+  "source": "base",
+  "input_entry": "Sirenix.OdinInspector.Attributes.dll.bytes",
+  "input_sha256": "06b022d0785d2d86027715823ef6f2229df8aa10fed35d1fc1078498702245a2",
+  "input_size": 106144,
+  "base_sha256": "06b022d0785d2d86027715823ef6f2229df8aa10fed35d1fc1078498702245a2",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Sirenix.OdinInspector.Attributes.dll",
+  "rebuilt_sha256": "f74c986a5b925aae60404f21ce77d959f81c815da4e16b8775d26e59d9d96236",
+  "rebuilt_size": 106208,
+  "rebuild_sec": 0.14,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 106136,
+   "pe_size": 106208,
+   "metadata_rva": 12176,
+   "metadata_size": 93960,
+   "cli_rva": 106136,
+   "us_strings": 20,
+   "typedef_rows": 171,
+   "method_rows": 500,
+   "methods_decrypted": 428,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 12284,
+     "size": 45416
+    },
+    "#Strings": {
+     "off": 57700,
+     "size": 34820
+    },
+    "#US": {
+     "off": 92520,
+     "size": 596
+    },
+    "#GUID": {
+     "off": 93116,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 93132,
+     "size": 13004
+    }
+   }
+  }
+ },
+ "Sirenix.Serialization": {
+  "assembly": "Sirenix.Serialization",
+  "source": "base",
+  "input_entry": "Sirenix.Serialization.dll.bytes",
+  "input_sha256": "6fd8cacbc71b72801d32a84447dd56c6605a98ee5f1c5c6dbcfdef0fb45897e4",
+  "input_size": 342416,
+  "base_sha256": "6fd8cacbc71b72801d32a84447dd56c6605a98ee5f1c5c6dbcfdef0fb45897e4",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Sirenix.Serialization.dll",
+  "rebuilt_sha256": "dae2fb7a2e6d6a3b99837bda4ceb9448564b45796c7401fdd4246ccafe47bcd0",
+  "rebuilt_size": 342480,
+  "rebuild_sec": 0.92,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 342408,
+   "pe_size": 342480,
+   "metadata_rva": 163116,
+   "metadata_size": 179292,
+   "cli_rva": 342408,
+   "us_strings": 679,
+   "typedef_rows": 305,
+   "method_rows": 1882,
+   "methods_decrypted": 1385,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 163224,
+     "size": 72388
+    },
+    "#Strings": {
+     "off": 235612,
+     "size": 36684
+    },
+    "#US": {
+     "off": 272296,
+     "size": 43836
+    },
+    "#GUID": {
+     "off": 316132,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 316148,
+     "size": 26260
+    }
+   }
+  }
+ },
+ "Sirenix.Utilities": {
+  "assembly": "Sirenix.Utilities",
+  "source": "base",
+  "input_entry": "Sirenix.Utilities.dll.bytes",
+  "input_sha256": "5001b333239f1d04ff33a2710ac6c96d1846066d058079156e4f05ca894d83e0",
+  "input_size": 149504,
+  "base_sha256": "5001b333239f1d04ff33a2710ac6c96d1846066d058079156e4f05ca894d83e0",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Sirenix.Utilities.dll",
+  "rebuilt_sha256": "bb13084f8946025e1866d883bad69c74795172dd1dca6313a05b593528405ee9",
+  "rebuilt_size": 149568,
+  "rebuild_sec": 0.35,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 149496,
+   "pe_size": 149568,
+   "metadata_rva": 59664,
+   "metadata_size": 89832,
+   "cli_rva": 149496,
+   "us_strings": 297,
+   "typedef_rows": 138,
+   "method_rows": 985,
+   "methods_decrypted": 813,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 59772,
+     "size": 44548
+    },
+    "#Strings": {
+     "off": 104320,
+     "size": 21676
+    },
+    "#US": {
+     "off": 125996,
+     "size": 10576
+    },
+    "#GUID": {
+     "off": 136572,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 136588,
+     "size": 12908
+    }
+   }
+  }
+ },
+ "StompyRobot.SRF": {
+  "assembly": "StompyRobot.SRF",
+  "source": "base",
+  "input_entry": "StompyRobot.SRF.dll.bytes",
+  "input_sha256": "e2ca49f68993afeab9f2a60f9f33c85b457044a4dbf73d7ddd810fbc88f8c23e",
+  "input_size": 84432,
+  "base_sha256": "e2ca49f68993afeab9f2a60f9f33c85b457044a4dbf73d7ddd810fbc88f8c23e",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/StompyRobot.SRF.dll",
+  "rebuilt_sha256": "35c24d7fc10b7d6146b6316843d7cd4c49f30fc0a9d96bb9642453c159551424",
+  "rebuilt_size": 84496,
+  "rebuild_sec": 0.17,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 84424,
+   "pe_size": 84496,
+   "metadata_rva": 33660,
+   "metadata_size": 50764,
+   "cli_rva": 84424,
+   "us_strings": 72,
+   "typedef_rows": 96,
+   "method_rows": 526,
+   "methods_decrypted": 452,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 33768,
+     "size": 22780
+    },
+    "#Strings": {
+     "off": 56548,
+     "size": 15144
+    },
+    "#US": {
+     "off": 71692,
+     "size": 3824
+    },
+    "#GUID": {
+     "off": 75516,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 75532,
+     "size": 8892
+    }
+   }
+  }
+ },
+ "StoryFlowSys": {
+  "assembly": "StoryFlowSys",
+  "source": "patch",
+  "input_entry": "StoryFlowSys.dll.bytes",
+  "input_sha256": "b12df673124b82e3326dcb38a92bea907975c0e3f08eafbdc6464a0fb5d50533",
+  "input_size": 609608,
+  "base_sha256": "4296f855ab44d820bc5506a9b134304bdd33a81198de5dc7b362e7e44fc188ba",
+  "patch_sha256": "b12df673124b82e3326dcb38a92bea907975c0e3f08eafbdc6464a0fb5d50533",
+  "rebuilt_dll": "MasterData/HotfixDLLs/StoryFlowSys.dll",
+  "rebuilt_sha256": "f7d82fc59d5c63fc4acec3e7515afdd5aff012be74da27ffa9e43b00853c9345",
+  "rebuilt_size": 609680,
+  "rebuild_sec": 1.62,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 609600,
+   "pe_size": 609680,
+   "metadata_rva": 367724,
+   "metadata_size": 241872,
+   "cli_rva": 609600,
+   "us_strings": 377,
+   "typedef_rows": 262,
+   "method_rows": 2313,
+   "methods_decrypted": 2121,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 367832,
+     "size": 106404
+    },
+    "#Strings": {
+     "off": 474236,
+     "size": 86764
+    },
+    "#US": {
+     "off": 561000,
+     "size": 15548
+    },
+    "#GUID": {
+     "off": 576548,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 576564,
+     "size": 33032
+    }
+   }
+  }
+ },
+ "System": {
+  "assembly": "System",
+  "source": "base",
+  "input_entry": "System.dll.bytes",
+  "input_sha256": "026ce2c27021c054c543320438051b9dd08c2c7a0e495cfcdfb816d220611d91",
+  "input_size": 1084912,
+  "base_sha256": "026ce2c27021c054c543320438051b9dd08c2c7a0e495cfcdfb816d220611d91",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/System.dll",
+  "rebuilt_sha256": "0ab8cec0327484b0b2610df224a0705f8585ae01c112e408fef04fc90c5bc6df",
+  "rebuilt_size": 1084976,
+  "rebuild_sec": 2.96,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 1084904,
+   "pe_size": 1084976,
+   "metadata_rva": 448120,
+   "metadata_size": 636784,
+   "cli_rva": 1084904,
+   "us_strings": 2571,
+   "typedef_rows": 978,
+   "method_rows": 6637,
+   "methods_decrypted": 5486,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 448228,
+     "size": 334180
+    },
+    "#Strings": {
+     "off": 782408,
+     "size": 130100
+    },
+    "#US": {
+     "off": 912508,
+     "size": 99776
+    },
+    "#GUID": {
+     "off": 1012284,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 1012300,
+     "size": 72604
+    }
+   }
+  }
+ },
+ "System.Core": {
+  "assembly": "System.Core",
+  "source": "base",
+  "input_entry": "System.Core.dll.bytes",
+  "input_sha256": "8bbd8e62164f6b762fd9da5dade0c9a894583c1a6b9acb7587a8ac1c307c99af",
+  "input_size": 508800,
+  "base_sha256": "8bbd8e62164f6b762fd9da5dade0c9a894583c1a6b9acb7587a8ac1c307c99af",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/System.Core.dll",
+  "rebuilt_sha256": "989624548e9fc8c4c3c6a7fcfc82c91f4ad81ab1f3cf45aa3383c306e8bcb7a1",
+  "rebuilt_size": 508864,
+  "rebuild_sec": 1.27,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 508792,
+   "pe_size": 508864,
+   "metadata_rva": 223292,
+   "metadata_size": 285500,
+   "cli_rva": 508792,
+   "us_strings": 673,
+   "typedef_rows": 721,
+   "method_rows": 4368,
+   "methods_decrypted": 3642,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 223400,
+     "size": 160164
+    },
+    "#Strings": {
+     "off": 383564,
+     "size": 55628
+    },
+    "#US": {
+     "off": 439192,
+     "size": 32556
+    },
+    "#GUID": {
+     "off": 471748,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 471764,
+     "size": 37028
+    }
+   }
+  }
+ },
+ "System.IO.Compression": {
+  "assembly": "System.IO.Compression",
+  "source": "base",
+  "input_entry": "System.IO.Compression.dll.bytes",
+  "input_sha256": "85cbc7f4952919b734b8110b6e62ea721d03393704cfe0401904c0461c3c6922",
+  "input_size": 82912,
+  "base_sha256": "85cbc7f4952919b734b8110b6e62ea721d03393704cfe0401904c0461c3c6922",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/System.IO.Compression.dll",
+  "rebuilt_sha256": "30e959760fd598c1eb0f8647193c0d3617798309c39eccbc9c7e939d589bc418",
+  "rebuilt_size": 82976,
+  "rebuild_sec": 0.2,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 82904,
+   "pe_size": 82976,
+   "metadata_rva": 40264,
+   "metadata_size": 42640,
+   "cli_rva": 82904,
+   "us_strings": 79,
+   "typedef_rows": 69,
+   "method_rows": 412,
+   "methods_decrypted": 365,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 40372,
+     "size": 16452
+    },
+    "#Strings": {
+     "off": 56824,
+     "size": 14860
+    },
+    "#US": {
+     "off": 71684,
+     "size": 7196
+    },
+    "#GUID": {
+     "off": 78880,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 78896,
+     "size": 4008
+    }
+   }
+  }
+ },
+ "System.Numerics": {
+  "assembly": "System.Numerics",
+  "source": "base",
+  "input_entry": "System.Numerics.dll.bytes",
+  "input_sha256": "986d398fe47173e13dfba025b72ab180a807e1825ce38b90a62697523b48ee28",
+  "input_size": 47968,
+  "base_sha256": "986d398fe47173e13dfba025b72ab180a807e1825ce38b90a62697523b48ee28",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/System.Numerics.dll",
+  "rebuilt_sha256": "79320cf410dc8b4e065cf4de60eda8c62127d23bfa74ac3bec64c58e2fffba89",
+  "rebuilt_size": 48032,
+  "rebuild_sec": 0.14,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 47960,
+   "pe_size": 48032,
+   "metadata_rva": 28208,
+   "metadata_size": 19748,
+   "cli_rva": 47960,
+   "us_strings": 69,
+   "typedef_rows": 23,
+   "method_rows": 235,
+   "methods_decrypted": 223,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 28316,
+     "size": 8996
+    },
+    "#Strings": {
+     "off": 37312,
+     "size": 4932
+    },
+    "#US": {
+     "off": 42244,
+     "size": 2580
+    },
+    "#GUID": {
+     "off": 44824,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 44840,
+     "size": 3116
+    }
+   }
+  }
+ },
+ "System.Runtime.CompilerServices.Unsafe": {
+  "assembly": "System.Runtime.CompilerServices.Unsafe",
+  "source": "base",
+  "input_entry": "System.Runtime.CompilerServices.Unsafe.dll.bytes",
+  "input_sha256": "d3ae6d46be53c703bdbd1b057d3712cf8f7fbc3ceb3f8180fed3ec44dc4b4585",
+  "input_size": 5752,
+  "base_sha256": "d3ae6d46be53c703bdbd1b057d3712cf8f7fbc3ceb3f8180fed3ec44dc4b4585",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/System.Runtime.CompilerServices.Unsafe.dll",
+  "rebuilt_sha256": "42f4a0fd8f0ee33b06167c2366db838908c3204691951c419a836e9f982f9551",
+  "rebuilt_size": 5824,
+  "rebuild_sec": 0.01,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 5744,
+   "pe_size": 5824,
+   "metadata_rva": 1424,
+   "metadata_size": 4316,
+   "cli_rva": 5744,
+   "us_strings": 0,
+   "typedef_rows": 6,
+   "method_rows": 46,
+   "methods_decrypted": 29,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 1520,
+     "size": 2228
+    },
+    "#Strings": {
+     "off": 3748,
+     "size": 1124
+    },
+    "#GUID": {
+     "off": 4872,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 4888,
+     "size": 852
+    }
+   }
+  }
+ },
+ "Unity.Addressables": {
+  "assembly": "Unity.Addressables",
+  "source": "base",
+  "input_entry": "Unity.Addressables.dll.bytes",
+  "input_sha256": "cb8aaf5aeb4abd6d0499ead8bbf3efde7247abca46b7219e9d51fdeb06ec62a3",
+  "input_size": 109152,
+  "base_sha256": "cb8aaf5aeb4abd6d0499ead8bbf3efde7247abca46b7219e9d51fdeb06ec62a3",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Unity.Addressables.dll",
+  "rebuilt_sha256": "17a05fbdbf98ec43b1e2d07adfcf217924c345c3d226705ad65c234ab361da3c",
+  "rebuilt_size": 109216,
+  "rebuild_sec": 0.22,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 109144,
+   "pe_size": 109216,
+   "metadata_rva": 40084,
+   "metadata_size": 69060,
+   "cli_rva": 109144,
+   "us_strings": 113,
+   "typedef_rows": 94,
+   "method_rows": 656,
+   "methods_decrypted": 581,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 40192,
+     "size": 28504
+    },
+    "#Strings": {
+     "off": 68696,
+     "size": 19240
+    },
+    "#US": {
+     "off": 87936,
+     "size": 9372
+    },
+    "#GUID": {
+     "off": 97308,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 97324,
+     "size": 11820
+    }
+   }
+  }
+ },
+ "Unity.Animation.Rigging": {
+  "assembly": "Unity.Animation.Rigging",
+  "source": "base",
+  "input_entry": "Unity.Animation.Rigging.dll.bytes",
+  "input_sha256": "22d3579c28e1296a68bfc2b83041a76961a2622b1a695aefbf193b71d8e9401f",
+  "input_size": 138536,
+  "base_sha256": "22d3579c28e1296a68bfc2b83041a76961a2622b1a695aefbf193b71d8e9401f",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Unity.Animation.Rigging.dll",
+  "rebuilt_sha256": "f348972e6dd7158eb20f7502a06baf01a1fcafa9d3e4cde2bc0a8ce48e8a5abc",
+  "rebuilt_size": 138608,
+  "rebuild_sec": 0.3,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 138528,
+   "pe_size": 138608,
+   "metadata_rva": 63576,
+   "metadata_size": 74952,
+   "cli_rva": 138528,
+   "us_strings": 55,
+   "typedef_rows": 167,
+   "method_rows": 972,
+   "methods_decrypted": 766,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 63684,
+     "size": 37836
+    },
+    "#Strings": {
+     "off": 101520,
+     "size": 23852
+    },
+    "#US": {
+     "off": 125372,
+     "size": 2244
+    },
+    "#GUID": {
+     "off": 127616,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 127632,
+     "size": 10896
+    }
+   }
+  }
+ },
+ "Unity.Burst": {
+  "assembly": "Unity.Burst",
+  "source": "base",
+  "input_entry": "Unity.Burst.dll.bytes",
+  "input_sha256": "b609a899a3112448795bed32b8be204f14a72707fbe7210ea68f3218a1239c77",
+  "input_size": 302816,
+  "base_sha256": "b609a899a3112448795bed32b8be204f14a72707fbe7210ea68f3218a1239c77",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Unity.Burst.dll",
+  "rebuilt_sha256": "52db1736ba41fc5c7c24e73737cf9314feac8353d435a6dcb3006684330b8f73",
+  "rebuilt_size": 302880,
+  "rebuild_sec": 0.47,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 302808,
+   "pe_size": 302880,
+   "metadata_rva": 83108,
+   "metadata_size": 219696,
+   "cli_rva": 302808,
+   "us_strings": 82,
+   "typedef_rows": 100,
+   "method_rows": 3677,
+   "methods_decrypted": 1368,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 83216,
+     "size": 140008
+    },
+    "#Strings": {
+     "off": 223224,
+     "size": 59424
+    },
+    "#US": {
+     "off": 282648,
+     "size": 5040
+    },
+    "#GUID": {
+     "off": 287688,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 287704,
+     "size": 15100
+    }
+   }
+  }
+ },
+ "Unity.Collections": {
+  "assembly": "Unity.Collections",
+  "source": "base",
+  "input_entry": "Unity.Collections.dll.bytes",
+  "input_sha256": "a7806b103fa9ad110d554f81c410ab7b5bf08ed0929e53eac2f9daa37c665dee",
+  "input_size": 387496,
+  "base_sha256": "a7806b103fa9ad110d554f81c410ab7b5bf08ed0929e53eac2f9daa37c665dee",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Unity.Collections.dll",
+  "rebuilt_sha256": "cd099a6e2073b87bfc71fbd1ecc535958b48721d9de79fbc4e964f1280985434",
+  "rebuilt_size": 387568,
+  "rebuild_sec": 0.76,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 387488,
+   "pe_size": 387568,
+   "metadata_rva": 162600,
+   "metadata_size": 224888,
+   "cli_rva": 387488,
+   "us_strings": 118,
+   "typedef_rows": 351,
+   "method_rows": 3115,
+   "methods_decrypted": 2874,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 162708,
+     "size": 144632
+    },
+    "#Strings": {
+     "off": 307340,
+     "size": 24844
+    },
+    "#US": {
+     "off": 332184,
+     "size": 12640
+    },
+    "#GUID": {
+     "off": 344824,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 344840,
+     "size": 42648
+    }
+   }
+  }
+ },
+ "Unity.InputSystem": {
+  "assembly": "Unity.InputSystem",
+  "source": "base",
+  "input_entry": "Unity.InputSystem.dll.bytes",
+  "input_sha256": "22e890c1afd2856621180cf71fc28683251138fa6bc2e6e16191cb7f3d559fc5",
+  "input_size": 1032344,
+  "base_sha256": "22e890c1afd2856621180cf71fc28683251138fa6bc2e6e16191cb7f3d559fc5",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Unity.InputSystem.dll",
+  "rebuilt_sha256": "dc1bb16112da09986607fac0066346228c9e5abf76558634b381ed1bd73ff87b",
+  "rebuilt_size": 1032416,
+  "rebuild_sec": 2.39,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 1032336,
+   "pe_size": 1032416,
+   "metadata_rva": 441848,
+   "metadata_size": 590484,
+   "cli_rva": 1032336,
+   "us_strings": 1295,
+   "typedef_rows": 592,
+   "method_rows": 5222,
+   "methods_decrypted": 4864,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 441956,
+     "size": 266428
+    },
+    "#Strings": {
+     "off": 708384,
+     "size": 118828
+    },
+    "#US": {
+     "off": 827212,
+     "size": 123940
+    },
+    "#GUID": {
+     "off": 951152,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 951168,
+     "size": 81164
+    }
+   }
+  }
+ },
+ "Unity.Mathematics": {
+  "assembly": "Unity.Mathematics",
+  "source": "base",
+  "input_entry": "Unity.Mathematics.dll.bytes",
+  "input_sha256": "1e736e98e2d8116ad2fac68052ca7dd20548a50041035371f4ca2962e21e2c04",
+  "input_size": 734016,
+  "base_sha256": "1e736e98e2d8116ad2fac68052ca7dd20548a50041035371f4ca2962e21e2c04",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Unity.Mathematics.dll",
+  "rebuilt_sha256": "96847f2bf22b0ea3cdf637e568f91bb80f5035c32abc1e191ac96bd68171e336",
+  "rebuilt_size": 734080,
+  "rebuild_sec": 1.94,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 734008,
+   "pe_size": 734080,
+   "metadata_rva": 424392,
+   "metadata_size": 309616,
+   "cli_rva": 734008,
+   "us_strings": 70,
+   "typedef_rows": 103,
+   "method_rows": 9338,
+   "methods_decrypted": 8744,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 424500,
+     "size": 269504
+    },
+    "#Strings": {
+     "off": 694004,
+     "size": 8824
+    },
+    "#US": {
+     "off": 702828,
+     "size": 6660
+    },
+    "#GUID": {
+     "off": 709488,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 709504,
+     "size": 24504
+    }
+   }
+  }
+ },
+ "Unity.RemoteFileExplorer": {
+  "assembly": "Unity.RemoteFileExplorer",
+  "source": "base",
+  "input_entry": "Unity.RemoteFileExplorer.dll.bytes",
+  "input_sha256": "d605f2bbb88edf21f1fefa8aaac9efe28c0e8c61325197a3cdba411fe1ed5afa",
+  "input_size": 88888,
+  "base_sha256": "d605f2bbb88edf21f1fefa8aaac9efe28c0e8c61325197a3cdba411fe1ed5afa",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Unity.RemoteFileExplorer.dll",
+  "rebuilt_sha256": "43e31d3c4b463721a81e598f0402a211c0c7228505953f4df2e27b32dfd8b05f",
+  "rebuilt_size": 88960,
+  "rebuild_sec": 0.21,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 88880,
+   "pe_size": 88960,
+   "metadata_rva": 40968,
+   "metadata_size": 47912,
+   "cli_rva": 88880,
+   "us_strings": 283,
+   "typedef_rows": 103,
+   "method_rows": 505,
+   "methods_decrypted": 429,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 41076,
+     "size": 20592
+    },
+    "#Strings": {
+     "off": 61668,
+     "size": 13092
+    },
+    "#US": {
+     "off": 74760,
+     "size": 8056
+    },
+    "#GUID": {
+     "off": 82816,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 82832,
+     "size": 6048
+    }
+   }
+  }
+ },
+ "Unity.RenderPipelines.Core.Runtime": {
+  "assembly": "Unity.RenderPipelines.Core.Runtime",
+  "source": "base",
+  "input_entry": "Unity.RenderPipelines.Core.Runtime.dll.bytes",
+  "input_sha256": "d88e0c4103c30516e0e13d750ae420f8f730eeb1a4a5bb6fc3130ca502db6ff8",
+  "input_size": 852176,
+  "base_sha256": "d88e0c4103c30516e0e13d750ae420f8f730eeb1a4a5bb6fc3130ca502db6ff8",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Unity.RenderPipelines.Core.Runtime.dll",
+  "rebuilt_sha256": "3230a6b7b0e571a915adcc201b876ec42ffa82f673a46e5a98d8296b1800749f",
+  "rebuilt_size": 852240,
+  "rebuild_sec": 1.66,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 852168,
+   "pe_size": 852240,
+   "metadata_rva": 369840,
+   "metadata_size": 482328,
+   "cli_rva": 852168,
+   "us_strings": 479,
+   "typedef_rows": 517,
+   "method_rows": 3899,
+   "methods_decrypted": 3457,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 369948,
+     "size": 207284
+    },
+    "#Strings": {
+     "off": 577232,
+     "size": 195092
+    },
+    "#US": {
+     "off": 772324,
+     "size": 24620
+    },
+    "#GUID": {
+     "off": 796944,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 796960,
+     "size": 55208
+    }
+   }
+  }
+ },
+ "Unity.RenderPipelines.Universal.Runtime": {
+  "assembly": "Unity.RenderPipelines.Universal.Runtime",
+  "source": "base",
+  "input_entry": "Unity.RenderPipelines.Universal.Runtime.dll.bytes",
+  "input_sha256": "e91c29aa3a7f444c0d53ab05a668a47864502561b13507e643730cc75cab34ed",
+  "input_size": 1469400,
+  "base_sha256": "e91c29aa3a7f444c0d53ab05a668a47864502561b13507e643730cc75cab34ed",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Unity.RenderPipelines.Universal.Runtime.dll",
+  "rebuilt_sha256": "709b9b508b169cd9861ef5775a8bb4029007aba2dbacb6b3f7aa9e61e1ecf83b",
+  "rebuilt_size": 1469472,
+  "rebuild_sec": 2.83,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 1469392,
+   "pe_size": 1469472,
+   "metadata_rva": 621184,
+   "metadata_size": 848204,
+   "cli_rva": 1469392,
+   "us_strings": 1231,
+   "typedef_rows": 685,
+   "method_rows": 4878,
+   "methods_decrypted": 4403,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 621292,
+     "size": 335164
+    },
+    "#Strings": {
+     "off": 956456,
+     "size": 343464
+    },
+    "#US": {
+     "off": 1299920,
+     "size": 61284
+    },
+    "#GUID": {
+     "off": 1361204,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 1361220,
+     "size": 108168
+    }
+   }
+  }
+ },
+ "Unity.ResourceManager": {
+  "assembly": "Unity.ResourceManager",
+  "source": "base",
+  "input_entry": "Unity.ResourceManager.dll.bytes",
+  "input_sha256": "0369aa70316d1afb05c2b7549ec298ec37890e2ca54232796e1b8cef18cf2ba9",
+  "input_size": 128944,
+  "base_sha256": "0369aa70316d1afb05c2b7549ec298ec37890e2ca54232796e1b8cef18cf2ba9",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Unity.ResourceManager.dll",
+  "rebuilt_sha256": "0b47ae374ad6de6876e02c4b08fe9fb1a8231c8875628ca54ec952143195c6cd",
+  "rebuilt_size": 129008,
+  "rebuild_sec": 0.29,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 128936,
+   "pe_size": 129008,
+   "metadata_rva": 53120,
+   "metadata_size": 75816,
+   "cli_rva": 128936,
+   "us_strings": 120,
+   "typedef_rows": 127,
+   "method_rows": 880,
+   "methods_decrypted": 754,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 53228,
+     "size": 33988
+    },
+    "#Strings": {
+     "off": 87216,
+     "size": 23328
+    },
+    "#US": {
+     "off": 110544,
+     "size": 8248
+    },
+    "#GUID": {
+     "off": 118792,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 118808,
+     "size": 10128
+    }
+   }
+  }
+ },
+ "Unity.TextMeshPro": {
+  "assembly": "Unity.TextMeshPro",
+  "source": "base",
+  "input_entry": "Unity.TextMeshPro.dll.bytes",
+  "input_sha256": "642ff024a880d84eac4940e36f5bec1836458ddfb3b3cae1a7f2cbdb52b80495",
+  "input_size": 375880,
+  "base_sha256": "642ff024a880d84eac4940e36f5bec1836458ddfb3b3cae1a7f2cbdb52b80495",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Unity.TextMeshPro.dll",
+  "rebuilt_sha256": "c6f7c048b5d8ef98da8b138da803baeb01553d9ab5f19be84a5f12832bef1afc",
+  "rebuilt_size": 375952,
+  "rebuild_sec": 1.03,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 375872,
+   "pe_size": 375952,
+   "metadata_rva": 232912,
+   "metadata_size": 142960,
+   "cli_rva": 375872,
+   "us_strings": 228,
+   "typedef_rows": 177,
+   "method_rows": 1622,
+   "methods_decrypted": 1461,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 233020,
+     "size": 63576
+    },
+    "#Strings": {
+     "off": 296596,
+     "size": 50832
+    },
+    "#US": {
+     "off": 347428,
+     "size": 11908
+    },
+    "#GUID": {
+     "off": 359336,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 359352,
+     "size": 16520
+    }
+   }
+  }
+ },
+ "Unity.Timeline": {
+  "assembly": "Unity.Timeline",
+  "source": "base",
+  "input_entry": "Unity.Timeline.dll.bytes",
+  "input_sha256": "9ac70eb9053228a400a65e7314152810698658996561238c7a13d36af28bb321",
+  "input_size": 125624,
+  "base_sha256": "9ac70eb9053228a400a65e7314152810698658996561238c7a13d36af28bb321",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Unity.Timeline.dll",
+  "rebuilt_sha256": "25c7db0428e8c9cee8f767b196d194e3c0221fa6495cbad96da60addf7adc425",
+  "rebuilt_size": 125696,
+  "rebuild_sec": 0.22,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 125616,
+   "pe_size": 125696,
+   "metadata_rva": 50900,
+   "metadata_size": 74712,
+   "cli_rva": 125616,
+   "us_strings": 74,
+   "typedef_rows": 126,
+   "method_rows": 891,
+   "methods_decrypted": 777,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 51008,
+     "size": 34184
+    },
+    "#Strings": {
+     "off": 85192,
+     "size": 23460
+    },
+    "#US": {
+     "off": 108652,
+     "size": 4844
+    },
+    "#GUID": {
+     "off": 113496,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 113512,
+     "size": 12100
+    }
+   }
+  }
+ },
+ "UnityEngine.AIModule": {
+  "assembly": "UnityEngine.AIModule",
+  "source": "base",
+  "input_entry": "UnityEngine.AIModule.dll.bytes",
+  "input_sha256": "c028551eb4a5b6fe38300dfeb32574d4e5ad9f7642148d1fde4283b6845e53d9",
+  "input_size": 25832,
+  "base_sha256": "c028551eb4a5b6fe38300dfeb32574d4e5ad9f7642148d1fde4283b6845e53d9",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.AIModule.dll",
+  "rebuilt_sha256": "1f1fc9e73be39e4cea50ec4b9afdd7a09c600d999a05ad123a90b28483bf5d67",
+  "rebuilt_size": 25904,
+  "rebuild_sec": 0.02,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 25824,
+   "pe_size": 25904,
+   "metadata_rva": 2924,
+   "metadata_size": 22896,
+   "cli_rva": 25824,
+   "us_strings": 1,
+   "typedef_rows": 20,
+   "method_rows": 223,
+   "methods_decrypted": 82,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 3032,
+     "size": 8552
+    },
+    "#Strings": {
+     "off": 11584,
+     "size": 5836
+    },
+    "#US": {
+     "off": 17420,
+     "size": 28
+    },
+    "#GUID": {
+     "off": 17448,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 17464,
+     "size": 8356
+    }
+   }
+  }
+ },
+ "UnityEngine.AndroidJNIModule": {
+  "assembly": "UnityEngine.AndroidJNIModule",
+  "source": "base",
+  "input_entry": "UnityEngine.AndroidJNIModule.dll.bytes",
+  "input_sha256": "d922a1c52a46a10013918818cce613c0ea44217d30957011bb71cdd4aa789221",
+  "input_size": 75856,
+  "base_sha256": "d922a1c52a46a10013918818cce613c0ea44217d30957011bb71cdd4aa789221",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.AndroidJNIModule.dll",
+  "rebuilt_sha256": "94d5d1e4463975e037c5521514a2e89a74e84e3a0fb164827e5286924f09ce96",
+  "rebuilt_size": 75920,
+  "rebuild_sec": 0.17,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 75848,
+   "pe_size": 75920,
+   "metadata_rva": 31044,
+   "metadata_size": 44800,
+   "cli_rva": 75848,
+   "us_strings": 159,
+   "typedef_rows": 26,
+   "method_rows": 523,
+   "methods_decrypted": 353,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 31152,
+     "size": 19084
+    },
+    "#Strings": {
+     "off": 50236,
+     "size": 8600
+    },
+    "#US": {
+     "off": 58836,
+     "size": 7000
+    },
+    "#GUID": {
+     "off": 65836,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 65852,
+     "size": 9992
+    }
+   }
+  }
+ },
+ "UnityEngine.AnimationModule": {
+  "assembly": "UnityEngine.AnimationModule",
+  "source": "base",
+  "input_entry": "UnityEngine.AnimationModule.dll.bytes",
+  "input_sha256": "44e3e55092b33ea374307a911f44893d396ab8eb9f731ffef21212bfd9aa011e",
+  "input_size": 112528,
+  "base_sha256": "44e3e55092b33ea374307a911f44893d396ab8eb9f731ffef21212bfd9aa011e",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.AnimationModule.dll",
+  "rebuilt_sha256": "e5d7e5e636c7bf3f68f6ad2c51fdd343c675909d420cb1efb37cc92d94ac5c38",
+  "rebuilt_size": 112592,
+  "rebuild_sec": 0.16,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 112520,
+   "pe_size": 112592,
+   "metadata_rva": 19476,
+   "metadata_size": 93044,
+   "cli_rva": 112520,
+   "us_strings": 48,
+   "typedef_rows": 82,
+   "method_rows": 1122,
+   "methods_decrypted": 618,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 19584,
+     "size": 37960
+    },
+    "#Strings": {
+     "off": 57544,
+     "size": 22484
+    },
+    "#US": {
+     "off": 80028,
+     "size": 4772
+    },
+    "#GUID": {
+     "off": 84800,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 84816,
+     "size": 27704
+    }
+   }
+  }
+ },
+ "UnityEngine.AssetBundleModule": {
+  "assembly": "UnityEngine.AssetBundleModule",
+  "source": "base",
+  "input_entry": "UnityEngine.AssetBundleModule.dll.bytes",
+  "input_sha256": "7a73e23678e570d401c2b9748bdbd0e2f587f03795ed1b920a20a16abf4a930e",
+  "input_size": 12312,
+  "base_sha256": "7a73e23678e570d401c2b9748bdbd0e2f587f03795ed1b920a20a16abf4a930e",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.AssetBundleModule.dll",
+  "rebuilt_sha256": "6096e2088c9d43891ca75df009be9438e8550b4d70a0ca3fa6bf6da4aa08660a",
+  "rebuilt_size": 12384,
+  "rebuild_sec": 0.02,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 12304,
+   "pe_size": 12384,
+   "metadata_rva": 1736,
+   "metadata_size": 10568,
+   "cli_rva": 12304,
+   "us_strings": 7,
+   "typedef_rows": 6,
+   "method_rows": 27,
+   "methods_decrypted": 14,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 1844,
+     "size": 2232
+    },
+    "#Strings": {
+     "off": 4076,
+     "size": 1388
+    },
+    "#US": {
+     "off": 5464,
+     "size": 444
+    },
+    "#GUID": {
+     "off": 5908,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 5924,
+     "size": 6380
+    }
+   }
+  }
+ },
+ "UnityEngine.AudioModule": {
+  "assembly": "UnityEngine.AudioModule",
+  "source": "base",
+  "input_entry": "UnityEngine.AudioModule.dll.bytes",
+  "input_sha256": "27526e61231ff448ce4c4de3374f8fff0a9f0cce625bfa3d55e2bfcf431e6087",
+  "input_size": 32896,
+  "base_sha256": "27526e61231ff448ce4c4de3374f8fff0a9f0cce625bfa3d55e2bfcf431e6087",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.AudioModule.dll",
+  "rebuilt_sha256": "08f8ac691215b5529dc2073f83fdb737bf45a73d89a82581d44cebe3c6e6ee23",
+  "rebuilt_size": 32960,
+  "rebuild_sec": 0.04,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 32888,
+   "pe_size": 32960,
+   "metadata_rva": 5040,
+   "metadata_size": 27848,
+   "cli_rva": 32888,
+   "us_strings": 29,
+   "typedef_rows": 28,
+   "method_rows": 232,
+   "methods_decrypted": 92,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 5148,
+     "size": 9668
+    },
+    "#Strings": {
+     "off": 14816,
+     "size": 5748
+    },
+    "#US": {
+     "off": 20564,
+     "size": 2900
+    },
+    "#GUID": {
+     "off": 23464,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 23480,
+     "size": 9408
+    }
+   }
+  }
+ },
+ "UnityEngine.CoreModule": {
+  "assembly": "UnityEngine.CoreModule",
+  "source": "base",
+  "input_entry": "UnityEngine.CoreModule.dll.bytes",
+  "input_sha256": "0d952d336e7bbd8f29138e7ac7c8bd09e296be4efdb91be0da00d20dbeb75169",
+  "input_size": 1087880,
+  "base_sha256": "0d952d336e7bbd8f29138e7ac7c8bd09e296be4efdb91be0da00d20dbeb75169",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.CoreModule.dll",
+  "rebuilt_sha256": "e8ddf5c56e18a8dea1da210721228a6c1119985e8c97159d21a82d09d9fc595a",
+  "rebuilt_size": 1087952,
+  "rebuild_sec": 1.47,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 1087872,
+   "pe_size": 1087952,
+   "metadata_rva": 241476,
+   "metadata_size": 846392,
+   "cli_rva": 1087872,
+   "us_strings": 602,
+   "typedef_rows": 969,
+   "method_rows": 8760,
+   "methods_decrypted": 5594,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 241584,
+     "size": 459728
+    },
+    "#Strings": {
+     "off": 701312,
+     "size": 162216
+    },
+    "#US": {
+     "off": 863528,
+     "size": 50920
+    },
+    "#GUID": {
+     "off": 914448,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 914464,
+     "size": 173404
+    }
+   }
+  }
+ },
+ "UnityEngine.DirectorModule": {
+  "assembly": "UnityEngine.DirectorModule",
+  "source": "base",
+  "input_entry": "UnityEngine.DirectorModule.dll.bytes",
+  "input_sha256": "39701ea56f59e02b0c71d435abb9fb019dc2d9b69b1172f25912d40fece97783",
+  "input_size": 12504,
+  "base_sha256": "39701ea56f59e02b0c71d435abb9fb019dc2d9b69b1172f25912d40fece97783",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.DirectorModule.dll",
+  "rebuilt_sha256": "505dcfa3098cb2a518f1f66f7d859f1ebd137bb8ee344b1ac1e78bd83520c605",
+  "rebuilt_size": 12576,
+  "rebuild_sec": 0.01,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 12496,
+   "pe_size": 12576,
+   "metadata_rva": 2004,
+   "metadata_size": 10488,
+   "cli_rva": 12496,
+   "us_strings": 1,
+   "typedef_rows": 2,
+   "method_rows": 61,
+   "methods_decrypted": 28,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 2112,
+     "size": 2924
+    },
+    "#Strings": {
+     "off": 5036,
+     "size": 1876
+    },
+    "#US": {
+     "off": 6912,
+     "size": 16
+    },
+    "#GUID": {
+     "off": 6928,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 6944,
+     "size": 5548
+    }
+   }
+  }
+ },
+ "UnityEngine.IMGUIModule": {
+  "assembly": "UnityEngine.IMGUIModule",
+  "source": "base",
+  "input_entry": "UnityEngine.IMGUIModule.dll.bytes",
+  "input_sha256": "1018fd67892c90d0c1d66d121191ad982a766081ddfaa9a4ef81398615cf243c",
+  "input_size": 162040,
+  "base_sha256": "1018fd67892c90d0c1d66d121191ad982a766081ddfaa9a4ef81398615cf243c",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.IMGUIModule.dll",
+  "rebuilt_sha256": "4f08f38e58eb8d12f4487995ef5c332d082caceef3de58c9ed8f36df4cfd7361",
+  "rebuilt_size": 162112,
+  "rebuild_sec": 0.32,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 162032,
+   "pe_size": 162112,
+   "metadata_rva": 76932,
+   "metadata_size": 85100,
+   "cli_rva": 162032,
+   "us_strings": 202,
+   "typedef_rows": 53,
+   "method_rows": 1127,
+   "methods_decrypted": 906,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 77040,
+     "size": 39908
+    },
+    "#Strings": {
+     "off": 116948,
+     "size": 21184
+    },
+    "#US": {
+     "off": 138132,
+     "size": 4920
+    },
+    "#GUID": {
+     "off": 143052,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 143068,
+     "size": 18964
+    }
+   }
+  }
+ },
+ "UnityEngine.ImageConversionModule": {
+  "assembly": "UnityEngine.ImageConversionModule",
+  "source": "base",
+  "input_entry": "UnityEngine.ImageConversionModule.dll.bytes",
+  "input_sha256": "ecae0f8f2ad02192a7777e37fcd696217f5a3fe9ac88eb0a867de6a3afe3ec95",
+  "input_size": 11960,
+  "base_sha256": "ecae0f8f2ad02192a7777e37fcd696217f5a3fe9ac88eb0a867de6a3afe3ec95",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.ImageConversionModule.dll",
+  "rebuilt_sha256": "77a5cca6db8d5c6a01278963fdf61520274c11c685300910929157b785931df0",
+  "rebuilt_size": 12032,
+  "rebuild_sec": 0.01,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 11952,
+   "pe_size": 12032,
+   "metadata_rva": 1544,
+   "metadata_size": 10408,
+   "cli_rva": 11952,
+   "us_strings": 0,
+   "typedef_rows": 2,
+   "method_rows": 24,
+   "methods_decrypted": 9,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 1640,
+     "size": 2528
+    },
+    "#Strings": {
+     "off": 4168,
+     "size": 1312
+    },
+    "#GUID": {
+     "off": 5480,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 5496,
+     "size": 6456
+    }
+   }
+  }
+ },
+ "UnityEngine.InputLegacyModule": {
+  "assembly": "UnityEngine.InputLegacyModule",
+  "source": "base",
+  "input_entry": "UnityEngine.InputLegacyModule.dll.bytes",
+  "input_sha256": "428a4641acf387d0d2873d4e05ae78e084b8aa87108334de6f1749ad5ecaf3d3",
+  "input_size": 21352,
+  "base_sha256": "428a4641acf387d0d2873d4e05ae78e084b8aa87108334de6f1749ad5ecaf3d3",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.InputLegacyModule.dll",
+  "rebuilt_sha256": "21370a5b640c787007a513aba578b39c22a020acc36a45d2522a42d5531cdb2c",
+  "rebuilt_size": 21424,
+  "rebuild_sec": 0.02,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 21344,
+   "pe_size": 21424,
+   "metadata_rva": 3976,
+   "metadata_size": 17368,
+   "cli_rva": 21344,
+   "us_strings": 7,
+   "typedef_rows": 18,
+   "method_rows": 135,
+   "methods_decrypted": 67,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 4084,
+     "size": 6064
+    },
+    "#Strings": {
+     "off": 10148,
+     "size": 4340
+    },
+    "#US": {
+     "off": 14488,
+     "size": 180
+    },
+    "#GUID": {
+     "off": 14668,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 14684,
+     "size": 6660
+    }
+   }
+  }
+ },
+ "UnityEngine.JSONSerializeModule": {
+  "assembly": "UnityEngine.JSONSerializeModule",
+  "source": "base",
+  "input_entry": "UnityEngine.JSONSerializeModule.dll.bytes",
+  "input_sha256": "02deb0e9331bade9a2b8e0b45625b4a728cdba0cabecdee8c8598719a82d9c5d",
+  "input_size": 9720,
+  "base_sha256": "02deb0e9331bade9a2b8e0b45625b4a728cdba0cabecdee8c8598719a82d9c5d",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.JSONSerializeModule.dll",
+  "rebuilt_sha256": "a19183e092437657a1068f4b187cc3571d8f6f21214f1b66d3eb8883f23302e2",
+  "rebuilt_size": 9792,
+  "rebuild_sec": 0.01,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 9712,
+   "pe_size": 9792,
+   "metadata_rva": 1556,
+   "metadata_size": 8152,
+   "cli_rva": 9712,
+   "us_strings": 7,
+   "typedef_rows": 2,
+   "method_rows": 7,
+   "methods_decrypted": 5,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 1664,
+     "size": 1552
+    },
+    "#Strings": {
+     "off": 3216,
+     "size": 820
+    },
+    "#US": {
+     "off": 4036,
+     "size": 396
+    },
+    "#GUID": {
+     "off": 4432,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 4448,
+     "size": 5260
+    }
+   }
+  }
+ },
+ "UnityEngine.ParticleSystemModule": {
+  "assembly": "UnityEngine.ParticleSystemModule",
+  "source": "base",
+  "input_entry": "UnityEngine.ParticleSystemModule.dll.bytes",
+  "input_sha256": "c9364135947e2a697ee88ed2a82e5868eed0a36dddf8a3498d95ef8d1042a270",
+  "input_size": 128992,
+  "base_sha256": "c9364135947e2a697ee88ed2a82e5868eed0a36dddf8a3498d95ef8d1042a270",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.ParticleSystemModule.dll",
+  "rebuilt_sha256": "8adcb7f11394a9b7044edb9483326d89d01c560d8383dc1b1a2ad50163fd2e9e",
+  "rebuilt_size": 129056,
+  "rebuild_sec": 0.13,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 128984,
+   "pe_size": 129056,
+   "metadata_rva": 16444,
+   "metadata_size": 112540,
+   "cli_rva": 128984,
+   "us_strings": 7,
+   "typedef_rows": 91,
+   "method_rows": 1741,
+   "methods_decrypted": 925,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 16552,
+     "size": 54496
+    },
+    "#Strings": {
+     "off": 71048,
+     "size": 35456
+    },
+    "#US": {
+     "off": 106504,
+     "size": 460
+    },
+    "#GUID": {
+     "off": 106964,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 106980,
+     "size": 22004
+    }
+   }
+  }
+ },
+ "UnityEngine.Physics2DModule": {
+  "assembly": "UnityEngine.Physics2DModule",
+  "source": "base",
+  "input_entry": "UnityEngine.Physics2DModule.dll.bytes",
+  "input_sha256": "05ee5a273e27bcf8972283f14e0625d20e317bca487f1fadb9828b4a12820b0d",
+  "input_size": 77064,
+  "base_sha256": "05ee5a273e27bcf8972283f14e0625d20e317bca487f1fadb9828b4a12820b0d",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.Physics2DModule.dll",
+  "rebuilt_sha256": "a9973a360dbcf1ca8a315f8a89da4579ed27ae3730f2a12e381983408ac76312",
+  "rebuilt_size": 77136,
+  "rebuild_sec": 0.09,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 77056,
+   "pe_size": 77136,
+   "metadata_rva": 17232,
+   "metadata_size": 59824,
+   "cli_rva": 77056,
+   "us_strings": 15,
+   "typedef_rows": 27,
+   "method_rows": 637,
+   "methods_decrypted": 427,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 17340,
+     "size": 29432
+    },
+    "#Strings": {
+     "off": 46772,
+     "size": 11784
+    },
+    "#US": {
+     "off": 58556,
+     "size": 1120
+    },
+    "#GUID": {
+     "off": 59676,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 59692,
+     "size": 17364
+    }
+   }
+  }
+ },
+ "UnityEngine.PhysicsModule": {
+  "assembly": "UnityEngine.PhysicsModule",
+  "source": "base",
+  "input_entry": "UnityEngine.PhysicsModule.dll.bytes",
+  "input_sha256": "60bbae17d0f12401a2feb4540c9d2f53d9eccc8bb2261f3a38eea955e8f4012a",
+  "input_size": 69368,
+  "base_sha256": "60bbae17d0f12401a2feb4540c9d2f53d9eccc8bb2261f3a38eea955e8f4012a",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.PhysicsModule.dll",
+  "rebuilt_sha256": "d80cdcff615b8791f81bf3b418e51fdcd23b82ffe3194c1d88c749dce61f4700",
+  "rebuilt_size": 69440,
+  "rebuild_sec": 0.08,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 69360,
+   "pe_size": 69440,
+   "metadata_rva": 13148,
+   "metadata_size": 56208,
+   "cli_rva": 69360,
+   "us_strings": 8,
+   "typedef_rows": 34,
+   "method_rows": 627,
+   "methods_decrypted": 359,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 13256,
+     "size": 27236
+    },
+    "#Strings": {
+     "off": 40492,
+     "size": 13072
+    },
+    "#US": {
+     "off": 53564,
+     "size": 1328
+    },
+    "#GUID": {
+     "off": 54892,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 54908,
+     "size": 14448
+    }
+   }
+  }
+ },
+ "UnityEngine.ScreenCaptureModule": {
+  "assembly": "UnityEngine.ScreenCaptureModule",
+  "source": "base",
+  "input_entry": "UnityEngine.ScreenCaptureModule.dll.bytes",
+  "input_sha256": "e3f7d1ed98be0f34f0b11f3b61ea40d20fa90fd9695cf314fefcdee60ef44897",
+  "input_size": 8736,
+  "base_sha256": "e3f7d1ed98be0f34f0b11f3b61ea40d20fa90fd9695cf314fefcdee60ef44897",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.ScreenCaptureModule.dll",
+  "rebuilt_sha256": "4d2a827466ec1594979bfbee83380a492f470c7475a86229c3403497018fa9ec",
+  "rebuilt_size": 8800,
+  "rebuild_sec": 0.01,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 8728,
+   "pe_size": 8800,
+   "metadata_rva": 1288,
+   "metadata_size": 7440,
+   "cli_rva": 8728,
+   "us_strings": 0,
+   "typedef_rows": 3,
+   "method_rows": 9,
+   "methods_decrypted": 6,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 1384,
+     "size": 1488
+    },
+    "#Strings": {
+     "off": 2872,
+     "size": 708
+    },
+    "#GUID": {
+     "off": 3580,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 3596,
+     "size": 5132
+    }
+   }
+  }
+ },
+ "UnityEngine.TerrainModule": {
+  "assembly": "UnityEngine.TerrainModule",
+  "source": "base",
+  "input_entry": "UnityEngine.TerrainModule.dll.bytes",
+  "input_sha256": "6551fa4577daefdb0f9e380bcb8e497779fde3869efa5d03dd7139e0c7350520",
+  "input_size": 54184,
+  "base_sha256": "6551fa4577daefdb0f9e380bcb8e497779fde3869efa5d03dd7139e0c7350520",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.TerrainModule.dll",
+  "rebuilt_sha256": "161a7e94b4afba259acef1e4dc0776f459f7818de34f5b0d829bbc5842cc270f",
+  "rebuilt_size": 54256,
+  "rebuild_sec": 0.07,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 54176,
+   "pe_size": 54256,
+   "metadata_rva": 10624,
+   "metadata_size": 43548,
+   "cli_rva": 54176,
+   "us_strings": 40,
+   "typedef_rows": 26,
+   "method_rows": 358,
+   "methods_decrypted": 130,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 10732,
+     "size": 14040
+    },
+    "#Strings": {
+     "off": 24772,
+     "size": 11836
+    },
+    "#US": {
+     "off": 36608,
+     "size": 2432
+    },
+    "#GUID": {
+     "off": 39040,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 39056,
+     "size": 15116
+    }
+   }
+  }
+ },
+ "UnityEngine.TextCoreFontEngineModule": {
+  "assembly": "UnityEngine.TextCoreFontEngineModule",
+  "source": "base",
+  "input_entry": "UnityEngine.TextCoreFontEngineModule.dll.bytes",
+  "input_sha256": "565a769bbf7b3edc3fc7dccb444b23c8b9e3f7f55e5dfc24cbb50e04ff2028fe",
+  "input_size": 29024,
+  "base_sha256": "565a769bbf7b3edc3fc7dccb444b23c8b9e3f7f55e5dfc24cbb50e04ff2028fe",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.TextCoreFontEngineModule.dll",
+  "rebuilt_sha256": "da642fe820ec09f77b09f573860632f339545e006eea4b2e03260eaf3e659e8a",
+  "rebuilt_size": 29088,
+  "rebuild_sec": 0.03,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 29016,
+   "pe_size": 29088,
+   "metadata_rva": 6316,
+   "metadata_size": 22696,
+   "cli_rva": 29016,
+   "us_strings": 0,
+   "typedef_rows": 24,
+   "method_rows": 145,
+   "methods_decrypted": 129,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 6412,
+     "size": 8056
+    },
+    "#Strings": {
+     "off": 14468,
+     "size": 5840
+    },
+    "#GUID": {
+     "off": 20308,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 20324,
+     "size": 8688
+    }
+   }
+  }
+ },
+ "UnityEngine.TextRenderingModule": {
+  "assembly": "UnityEngine.TextRenderingModule",
+  "source": "base",
+  "input_entry": "UnityEngine.TextRenderingModule.dll.bytes",
+  "input_sha256": "de6539c58269c0adb5856dadff7aa87ca81229b11c042521843eadfccab6de33",
+  "input_size": 20312,
+  "base_sha256": "de6539c58269c0adb5856dadff7aa87ca81229b11c042521843eadfccab6de33",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.TextRenderingModule.dll",
+  "rebuilt_sha256": "4659c0d6b3e7c68479c1bea41a2c1246615fd9b03851f424c245ddbcfe8dec7e",
+  "rebuilt_size": 20384,
+  "rebuild_sec": 0.02,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 20304,
+   "pe_size": 20384,
+   "metadata_rva": 3840,
+   "metadata_size": 16460,
+   "cli_rva": 20304,
+   "us_strings": 4,
+   "typedef_rows": 15,
+   "method_rows": 79,
+   "methods_decrypted": 44,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 3948,
+     "size": 5188
+    },
+    "#Strings": {
+     "off": 9136,
+     "size": 3580
+    },
+    "#US": {
+     "off": 12716,
+     "size": 608
+    },
+    "#GUID": {
+     "off": 13324,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 13340,
+     "size": 6960
+    }
+   }
+  }
+ },
+ "UnityEngine.UI": {
+  "assembly": "UnityEngine.UI",
+  "source": "base",
+  "input_entry": "UnityEngine.UI.dll.bytes",
+  "input_sha256": "9faa0d5384b69f2d677cb1a5bdbdd0835c22b019b05343713773a257c8cb3068",
+  "input_size": 262920,
+  "base_sha256": "9faa0d5384b69f2d677cb1a5bdbdd0835c22b019b05343713773a257c8cb3068",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.UI.dll",
+  "rebuilt_sha256": "9d530140c380bd4dc57560e65ba71098c40ce6c0d9c4bfbb55a38562117c31b0",
+  "rebuilt_size": 262992,
+  "rebuild_sec": 0.51,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 262912,
+   "pe_size": 262992,
+   "metadata_rva": 123160,
+   "metadata_size": 139748,
+   "cli_rva": 262912,
+   "us_strings": 163,
+   "typedef_rows": 207,
+   "method_rows": 1906,
+   "methods_decrypted": 1653,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 123268,
+     "size": 66500
+    },
+    "#Strings": {
+     "off": 189768,
+     "size": 44740
+    },
+    "#US": {
+     "off": 234508,
+     "size": 8236
+    },
+    "#GUID": {
+     "off": 242744,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 242760,
+     "size": 20148
+    }
+   }
+  }
+ },
+ "UnityEngine.UIModule": {
+  "assembly": "UnityEngine.UIModule",
+  "source": "base",
+  "input_entry": "UnityEngine.UIModule.dll.bytes",
+  "input_sha256": "19d658142706127be6e0e88c2ba6e45b61a662c4438ca0482cb849ce972edbff",
+  "input_size": 24120,
+  "base_sha256": "19d658142706127be6e0e88c2ba6e45b61a662c4438ca0482cb849ce972edbff",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.UIModule.dll",
+  "rebuilt_sha256": "de31afa76e8ba74f309f06f50728635d0f51bb60d57099020dc3b8f3f3ba90d0",
+  "rebuilt_size": 24192,
+  "rebuild_sec": 0.02,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 24112,
+   "pe_size": 24192,
+   "metadata_rva": 3968,
+   "metadata_size": 20140,
+   "cli_rva": 24112,
+   "us_strings": 0,
+   "typedef_rows": 12,
+   "method_rows": 155,
+   "methods_decrypted": 57,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 4064,
+     "size": 7076
+    },
+    "#Strings": {
+     "off": 11140,
+     "size": 5316
+    },
+    "#GUID": {
+     "off": 16456,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 16472,
+     "size": 7636
+    }
+   }
+  }
+ },
+ "UnityEngine.UnityWebRequestModule": {
+  "assembly": "UnityEngine.UnityWebRequestModule",
+  "source": "base",
+  "input_entry": "UnityEngine.UnityWebRequestModule.dll.bytes",
+  "input_sha256": "dca3a66ceede7c00b6f7be44cbbcf98fc8fb1c24c5568cd16d67862d9089c234",
+  "input_size": 42424,
+  "base_sha256": "dca3a66ceede7c00b6f7be44cbbcf98fc8fb1c24c5568cd16d67862d9089c234",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.UnityWebRequestModule.dll",
+  "rebuilt_sha256": "54e36135b2e7dc16079922fb82f62691f7bcff4ff82c2285bf2f100353afcfc8",
+  "rebuilt_size": 42496,
+  "rebuild_sec": 0.07,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 42416,
+   "pe_size": 42496,
+   "metadata_rva": 12964,
+   "metadata_size": 29448,
+   "cli_rva": 42416,
+   "us_strings": 68,
+   "typedef_rows": 17,
+   "method_rows": 247,
+   "methods_decrypted": 183,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 13072,
+     "size": 9768
+    },
+    "#Strings": {
+     "off": 22840,
+     "size": 6552
+    },
+    "#US": {
+     "off": 29392,
+     "size": 3604
+    },
+    "#GUID": {
+     "off": 32996,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 33012,
+     "size": 9400
+    }
+   }
+  }
+ },
+ "UnityEngine.UnityWebRequestTextureModule": {
+  "assembly": "UnityEngine.UnityWebRequestTextureModule",
+  "source": "base",
+  "input_entry": "UnityEngine.UnityWebRequestTextureModule.dll.bytes",
+  "input_sha256": "c13e835a11afcf44a0f83cde64ee9ca39ce615ab42f0e38e7006cc4fe5559329",
+  "input_size": 9376,
+  "base_sha256": "c13e835a11afcf44a0f83cde64ee9ca39ce615ab42f0e38e7006cc4fe5559329",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.UnityWebRequestTextureModule.dll",
+  "rebuilt_sha256": "5a32bb871168759b332b5971f7feb360246130140b66429dcd7a53f51fe7eeb4",
+  "rebuilt_size": 9440,
+  "rebuild_sec": 0.01,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 9368,
+   "pe_size": 9440,
+   "metadata_rva": 1476,
+   "metadata_size": 7888,
+   "cli_rva": 9368,
+   "us_strings": 1,
+   "typedef_rows": 3,
+   "method_rows": 13,
+   "methods_decrypted": 11,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 1584,
+     "size": 1632
+    },
+    "#Strings": {
+     "off": 3216,
+     "size": 896
+    },
+    "#US": {
+     "off": 4112,
+     "size": 12
+    },
+    "#GUID": {
+     "off": 4124,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 4140,
+     "size": 5224
+    }
+   }
+  }
+ },
+ "UnityEngine.VideoModule": {
+  "assembly": "UnityEngine.VideoModule",
+  "source": "base",
+  "input_entry": "UnityEngine.VideoModule.dll.bytes",
+  "input_sha256": "0cdd20ad1302a6b6ba0f0a75db978e8fdd718ce464f684afc91641464b9e5fd3",
+  "input_size": 20176,
+  "base_sha256": "0cdd20ad1302a6b6ba0f0a75db978e8fdd718ce464f684afc91641464b9e5fd3",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/UnityEngine.VideoModule.dll",
+  "rebuilt_sha256": "2cb9aba6250eb73196bcc5e92dfbbedbfe3cd9f6cac47056035a1c47b515ed0a",
+  "rebuilt_size": 20240,
+  "rebuild_sec": 0.02,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 20168,
+   "pe_size": 20240,
+   "metadata_rva": 2564,
+   "metadata_size": 17600,
+   "cli_rva": 20168,
+   "us_strings": 2,
+   "typedef_rows": 16,
+   "method_rows": 142,
+   "methods_decrypted": 30,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 2672,
+     "size": 6296
+    },
+    "#Strings": {
+     "off": 8968,
+     "size": 3896
+    },
+    "#US": {
+     "off": 12864,
+     "size": 88
+    },
+    "#GUID": {
+     "off": 12952,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 12968,
+     "size": 7196
+    }
+   }
+  }
+ },
+ "VGame.SGSR2.Runtime": {
+  "assembly": "VGame.SGSR2.Runtime",
+  "source": "base",
+  "input_entry": "VGame.SGSR2.Runtime.dll.bytes",
+  "input_sha256": "3452bc63b2b1f75241d3fc5c544f79bc943584295132e6ab9f80b75a034e5909",
+  "input_size": 25936,
+  "base_sha256": "3452bc63b2b1f75241d3fc5c544f79bc943584295132e6ab9f80b75a034e5909",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/VGame.SGSR2.Runtime.dll",
+  "rebuilt_sha256": "0600072919082c0cd4118149d65192797ccd8853383e275d3a2274e1145ee480",
+  "rebuilt_size": 26000,
+  "rebuild_sec": 0.05,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 25928,
+   "pe_size": 26000,
+   "metadata_rva": 11108,
+   "metadata_size": 14820,
+   "cli_rva": 25928,
+   "us_strings": 63,
+   "typedef_rows": 22,
+   "method_rows": 66,
+   "methods_decrypted": 61,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 11216,
+     "size": 4512
+    },
+    "#Strings": {
+     "off": 15728,
+     "size": 4752
+    },
+    "#US": {
+     "off": 20480,
+     "size": 2840
+    },
+    "#GUID": {
+     "off": 23320,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 23336,
+     "size": 2592
+    }
+   }
+  }
+ },
+ "VivoGameSDK.Runtime": {
+  "assembly": "VivoGameSDK.Runtime",
+  "source": "base",
+  "input_entry": "VivoGameSDK.Runtime.dll.bytes",
+  "input_sha256": "857562ac288062157139aa37039b760d333bd82184048a228cdc81e4dd21568d",
+  "input_size": 61112,
+  "base_sha256": "857562ac288062157139aa37039b760d333bd82184048a228cdc81e4dd21568d",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/VivoGameSDK.Runtime.dll",
+  "rebuilt_sha256": "4b3673947dd23f0a77766c586cb2ea3112b6bc5a22fe8de58897b60575fb2605",
+  "rebuilt_size": 61184,
+  "rebuild_sec": 0.13,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 61104,
+   "pe_size": 61184,
+   "metadata_rva": 19236,
+   "metadata_size": 41864,
+   "cli_rva": 61104,
+   "us_strings": 170,
+   "typedef_rows": 34,
+   "method_rows": 316,
+   "methods_decrypted": 214,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 19344,
+     "size": 12736
+    },
+    "#Strings": {
+     "off": 32080,
+     "size": 11748
+    },
+    "#US": {
+     "off": 43828,
+     "size": 13936
+    },
+    "#GUID": {
+     "off": 57764,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 57780,
+     "size": 3320
+    }
+   }
+  }
+ },
+ "XLua.Runtime": {
+  "assembly": "XLua.Runtime",
+  "source": "base",
+  "input_entry": "XLua.Runtime.dll.bytes",
+  "input_sha256": "21358ff7e0e619518b8aa2ca0191b08cef5c4b409e1a7ae4dfc884ea12666b36",
+  "input_size": 136528,
+  "base_sha256": "21358ff7e0e619518b8aa2ca0191b08cef5c4b409e1a7ae4dfc884ea12666b36",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/XLua.Runtime.dll",
+  "rebuilt_sha256": "c0c97abad6f71f24af23d744aab2e70f599bd9e23b756131110230e4dd291160",
+  "rebuilt_size": 136592,
+  "rebuild_sec": 0.31,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 136520,
+   "pe_size": 136592,
+   "metadata_rva": 54524,
+   "metadata_size": 81996,
+   "cli_rva": 136520,
+   "us_strings": 318,
+   "typedef_rows": 116,
+   "method_rows": 723,
+   "methods_decrypted": 495,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 54632,
+     "size": 30456
+    },
+    "#Strings": {
+     "off": 85088,
+     "size": 17704
+    },
+    "#US": {
+     "off": 102792,
+     "size": 23808
+    },
+    "#GUID": {
+     "off": 126600,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 126616,
+     "size": 9904
+    }
+   }
+  }
+ },
+ "YIUIFramework": {
+  "assembly": "YIUIFramework",
+  "source": "base",
+  "input_entry": "YIUIFramework.dll.bytes",
+  "input_sha256": "b529cc18d7791a78e3a20c3d65d13e0e6b76273fb965119e1f29abc1ff84e78f",
+  "input_size": 1189720,
+  "base_sha256": "b529cc18d7791a78e3a20c3d65d13e0e6b76273fb965119e1f29abc1ff84e78f",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/YIUIFramework.dll",
+  "rebuilt_sha256": "39c46b044e9dde27c038bc1df211b5fe283a69a2dc2a6d1456e26c0cd70781bd",
+  "rebuilt_size": 1189792,
+  "rebuild_sec": 2.15,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 1189712,
+   "pe_size": 1189792,
+   "metadata_rva": 521968,
+   "metadata_size": 667744,
+   "cli_rva": 1189712,
+   "us_strings": 454,
+   "typedef_rows": 884,
+   "method_rows": 5551,
+   "methods_decrypted": 4750,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 522076,
+     "size": 354152
+    },
+    "#Strings": {
+     "off": 876228,
+     "size": 195164
+    },
+    "#US": {
+     "off": 1071392,
+     "size": 20976
+    },
+    "#GUID": {
+     "off": 1092368,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 1092384,
+     "size": 97328
+    }
+   }
+  }
+ },
+ "ZString": {
+  "assembly": "ZString",
+  "source": "base",
+  "input_entry": "ZString.dll.bytes",
+  "input_sha256": "a4921ba7781657b8bd8172ef9ee7f9d629261ef134a8b2e57009dcf9c065e0c3",
+  "input_size": 264712,
+  "base_sha256": "a4921ba7781657b8bd8172ef9ee7f9d629261ef134a8b2e57009dcf9c065e0c3",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/ZString.dll",
+  "rebuilt_sha256": "989446768ac64bb713ed7f80dbf664acd0d9531ed36a84a67b55633ebf0aac41",
+  "rebuilt_size": 264784,
+  "rebuild_sec": 0.6,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 264704,
+   "pe_size": 264784,
+   "metadata_rva": 161832,
+   "metadata_size": 102868,
+   "cli_rva": 264704,
+   "us_strings": 128,
+   "typedef_rows": 115,
+   "method_rows": 1129,
+   "methods_decrypted": 1086,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 161940,
+     "size": 65916
+    },
+    "#Strings": {
+     "off": 227856,
+     "size": 16040
+    },
+    "#US": {
+     "off": 243896,
+     "size": 2552
+    },
+    "#GUID": {
+     "off": 246448,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 246464,
+     "size": 18236
+    }
+   }
+  }
+ },
+ "Zlogger": {
+  "assembly": "Zlogger",
+  "source": "base",
+  "input_entry": "Zlogger.dll.bytes",
+  "input_sha256": "cf6a27dbd1da88cf8a66a82fa139ac1c66eda5e294746cb384e23c1fbee283cf",
+  "input_size": 328200,
+  "base_sha256": "cf6a27dbd1da88cf8a66a82fa139ac1c66eda5e294746cb384e23c1fbee283cf",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/Zlogger.dll",
+  "rebuilt_sha256": "dee2f908f686bc370711d71fb696911f1472bad8a1f5bd69c0d6bfabab915f98",
+  "rebuilt_size": 328272,
+  "rebuild_sec": 0.44,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 328192,
+   "pe_size": 328272,
+   "metadata_rva": 85308,
+   "metadata_size": 242880,
+   "cli_rva": 328192,
+   "us_strings": 55,
+   "typedef_rows": 218,
+   "method_rows": 1739,
+   "methods_decrypted": 1560,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 85416,
+     "size": 184956
+    },
+    "#Strings": {
+     "off": 270372,
+     "size": 16288
+    },
+    "#US": {
+     "off": 286660,
+     "size": 2164
+    },
+    "#GUID": {
+     "off": 288824,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 288840,
+     "size": 39348
+    }
+   }
+  }
+ },
+ "com.vgame.autotest.Runtime": {
+  "assembly": "com.vgame.autotest.Runtime",
+  "source": "base",
+  "input_entry": "com.vgame.autotest.Runtime.dll.bytes",
+  "input_sha256": "6f16b2305d68dffd8cb2981be9c69bf56a1bbc8b9ffc6b872ac5709e131bc455",
+  "input_size": 193248,
+  "base_sha256": "6f16b2305d68dffd8cb2981be9c69bf56a1bbc8b9ffc6b872ac5709e131bc455",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/com.vgame.autotest.Runtime.dll",
+  "rebuilt_sha256": "3263e33f4be1cdbb094663e62b9f41b0470b745a5016f167512fee7a69ddc8e1",
+  "rebuilt_size": 193312,
+  "rebuild_sec": 0.46,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 193240,
+   "pe_size": 193312,
+   "metadata_rva": 84420,
+   "metadata_size": 108820,
+   "cli_rva": 193240,
+   "us_strings": 775,
+   "typedef_rows": 86,
+   "method_rows": 734,
+   "methods_decrypted": 663,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 84528,
+     "size": 29740
+    },
+    "#Strings": {
+     "off": 114268,
+     "size": 26968
+    },
+    "#US": {
+     "off": 141236,
+     "size": 39732
+    },
+    "#GUID": {
+     "off": 180968,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 180984,
+     "size": 12256
+    }
+   }
+  }
+ },
+ "com.vgame.blendshapeopt.Runtime": {
+  "assembly": "com.vgame.blendshapeopt.Runtime",
+  "source": "base",
+  "input_entry": "com.vgame.blendshapeopt.Runtime.dll.bytes",
+  "input_sha256": "66dbadc47a613f46b8ed68c73c74d9ddcacb6e20db6194944b5248ce97702eb9",
+  "input_size": 39240,
+  "base_sha256": "66dbadc47a613f46b8ed68c73c74d9ddcacb6e20db6194944b5248ce97702eb9",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/com.vgame.blendshapeopt.Runtime.dll",
+  "rebuilt_sha256": "ac70c6d63193d02710af7f1a52f8ddaa8bee6be28b142f26f6e177b181f05818",
+  "rebuilt_size": 39312,
+  "rebuild_sec": 0.07,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 39232,
+   "pe_size": 39312,
+   "metadata_rva": 16172,
+   "metadata_size": 23060,
+   "cli_rva": 39232,
+   "us_strings": 51,
+   "typedef_rows": 36,
+   "method_rows": 163,
+   "methods_decrypted": 137,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 16280,
+     "size": 8300
+    },
+    "#Strings": {
+     "off": 24580,
+     "size": 6500
+    },
+    "#US": {
+     "off": 31080,
+     "size": 2940
+    },
+    "#GUID": {
+     "off": 34020,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 34036,
+     "size": 5196
+    }
+   }
+  }
+ },
+ "mscorlib": {
+  "assembly": "mscorlib",
+  "source": "base",
+  "input_entry": "mscorlib.dll.bytes",
+  "input_sha256": "311bde304043a404b2af57b0a2371b88e71877709b32decced72defb381ead3c",
+  "input_size": 2456088,
+  "base_sha256": "311bde304043a404b2af57b0a2371b88e71877709b32decced72defb381ead3c",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/mscorlib.dll",
+  "rebuilt_sha256": "2ae0870470f20ff2bcf7773bcf3bad95d424088c7cd611474ec407f11796fbed",
+  "rebuilt_size": 2456160,
+  "rebuild_sec": 5.36,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 2456080,
+   "pe_size": 2456160,
+   "metadata_rva": 1103740,
+   "metadata_size": 1352336,
+   "cli_rva": 2456080,
+   "us_strings": 3741,
+   "typedef_rows": 2006,
+   "method_rows": 17392,
+   "methods_decrypted": 13811,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 1103848,
+     "size": 794272
+    },
+    "#Strings": {
+     "off": 1898120,
+     "size": 238944
+    },
+    "#US": {
+     "off": 2137064,
+     "size": 192000
+    },
+    "#GUID": {
+     "off": 2329064,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 2329080,
+     "size": 126996
+    }
+   }
+  }
+ },
+ "spine-csharp": {
+  "assembly": "spine-csharp",
+  "source": "base",
+  "input_entry": "spine-csharp.dll.bytes",
+  "input_sha256": "9d62c754f921d6d5725ea7feec8f07a0e17b5672e543b85c4da732c55e74da12",
+  "input_size": 229240,
+  "base_sha256": "9d62c754f921d6d5725ea7feec8f07a0e17b5672e543b85c4da732c55e74da12",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/spine-csharp.dll",
+  "rebuilt_sha256": "2aa6e4ee09c02455defaa5ecfabea44cc0108f26d1229b21c0a9a99070b40e24",
+  "rebuilt_size": 229312,
+  "rebuild_sec": 0.56,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 229232,
+   "pe_size": 229312,
+   "metadata_rva": 133692,
+   "metadata_size": 95540,
+   "cli_rva": 229232,
+   "us_strings": 304,
+   "typedef_rows": 209,
+   "method_rows": 1412,
+   "methods_decrypted": 1288,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 133800,
+     "size": 52776
+    },
+    "#Strings": {
+     "off": 186576,
+     "size": 21012
+    },
+    "#US": {
+     "off": 207588,
+     "size": 9020
+    },
+    "#GUID": {
+     "off": 216608,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 216624,
+     "size": 12608
+    }
+   }
+  }
+ },
+ "spine-unity": {
+  "assembly": "spine-unity",
+  "source": "base",
+  "input_entry": "spine-unity.dll.bytes",
+  "input_sha256": "ad35560234fd57d43189ba2bc92db0766197ebd31395a77feb684ce42fed850d",
+  "input_size": 236072,
+  "base_sha256": "ad35560234fd57d43189ba2bc92db0766197ebd31395a77feb684ce42fed850d",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/spine-unity.dll",
+  "rebuilt_sha256": "f244f3c3bc2e663fab62d81b5ebb452bc1039f4a110af3976792a5425e9bed8d",
+  "rebuilt_size": 236144,
+  "rebuild_sec": 0.47,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 236064,
+   "pe_size": 236144,
+   "metadata_rva": 111576,
+   "metadata_size": 124484,
+   "cli_rva": 236064,
+   "us_strings": 112,
+   "typedef_rows": 162,
+   "method_rows": 1387,
+   "methods_decrypted": 1158,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 111684,
+     "size": 55360
+    },
+    "#Strings": {
+     "off": 167044,
+     "size": 38032
+    },
+    "#US": {
+     "off": 205076,
+     "size": 10656
+    },
+    "#GUID": {
+     "off": 215732,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 215748,
+     "size": 20312
+    }
+   }
+  }
+ },
+ "uLipSync.Runtime": {
+  "assembly": "uLipSync.Runtime",
+  "source": "base",
+  "input_entry": "uLipSync.Runtime.dll.bytes",
+  "input_sha256": "fa6287d71fd7665cb717952129a92b93d5b0d027a71e8d9345020e806b1140cc",
+  "input_size": 66304,
+  "base_sha256": "fa6287d71fd7665cb717952129a92b93d5b0d027a71e8d9345020e806b1140cc",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/uLipSync.Runtime.dll",
+  "rebuilt_sha256": "f60fcb4ba3ac817f00567ba4649dbcc1dd2f03ff0faacd1315c0c5c361e8604a",
+  "rebuilt_size": 66368,
+  "rebuild_sec": 0.12,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 66296,
+   "pe_size": 66368,
+   "metadata_rva": 27796,
+   "metadata_size": 38500,
+   "cli_rva": 66296,
+   "us_strings": 28,
+   "typedef_rows": 84,
+   "method_rows": 490,
+   "methods_decrypted": 396,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 27904,
+     "size": 18512
+    },
+    "#Strings": {
+     "off": 46416,
+     "size": 12340
+    },
+    "#US": {
+     "off": 58756,
+     "size": 956
+    },
+    "#GUID": {
+     "off": 59712,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 59728,
+     "size": 6568
+    }
+   }
+  }
+ },
+ "youhu.unity_uwa_sdk": {
+  "assembly": "youhu.unity_uwa_sdk",
+  "source": "base",
+  "input_entry": "youhu.unity_uwa_sdk.dll.bytes",
+  "input_sha256": "6ad82fe598fa5a55333a0d039a2e5eb75c06d18c2c7e5ca26a0f058514bf298e",
+  "input_size": 8528,
+  "base_sha256": "6ad82fe598fa5a55333a0d039a2e5eb75c06d18c2c7e5ca26a0f058514bf298e",
+  "patch_sha256": null,
+  "rebuilt_dll": "MasterData/HotfixDLLs/youhu.unity_uwa_sdk.dll",
+  "rebuilt_sha256": "d68fef1bf82115ff757e8c818ef6de61f2e1d6affcfb9c88381dcbeac6c5b542",
+  "rebuilt_size": 8592,
+  "rebuild_sec": 0.01,
+  "rebuild_error": null,
+  "rebuild_info": {
+   "cdph_size": 8520,
+   "pe_size": 8592,
+   "metadata_rva": 2004,
+   "metadata_size": 6516,
+   "cli_rva": 8520,
+   "us_strings": 7,
+   "typedef_rows": 13,
+   "method_rows": 43,
+   "methods_decrypted": 12,
+   "bad_methods": [],
+   "streams": {
+    "#~": {
+     "off": 2112,
+     "size": 2236
+    },
+    "#Strings": {
+     "off": 4348,
+     "size": 2212
+    },
+    "#US": {
+     "off": 6560,
+     "size": 1432
+    },
+    "#GUID": {
+     "off": 7992,
+     "size": 16
+    },
+    "#Blob": {
+     "off": 8008,
+     "size": 512
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+  "id": 2013200,
+  "desc": "【A】赛后危机",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "d6f606a5-7721-4a1c-8c89-bd82f14407b1",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.VideoUINode",
+                "_UID": "76ebc926-046a-4e41-9c10-1512f444af91",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "videoSource": 1,
+                "Video": null,
+                "videoUrl": "Video/Cutscene/OfflineStory/1010_neardeath_0322.mp4",
+                "DelayClose": true,
+                "canSkip": true,
+                "fadeIn": 0.0,
+                "fadeOut": 0.0,
+                "fadeMode": 1,
+                "triggerOutOnFadeOutStart": true,
+                "nodeIndex": 6
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "0cfbb424-4099-48b8-bf25-7c94b9f9169e",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "nodeIndex": 5
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {}
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 0,
+          "_nodeCurIndex": 6
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {}
+  },
+  "storytype": 0
+}

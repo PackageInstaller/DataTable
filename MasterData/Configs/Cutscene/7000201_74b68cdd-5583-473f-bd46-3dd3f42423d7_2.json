@@ -1,0 +1,49 @@
+{
+  "groups": [
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 5.433333396911621,
+          "addressablePath": "Effects/Eff_common_TV_Anjiao_01.prefab",
+          "effectPosMode": 0,
+          "joint": "Self",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 1252,
+          "effectOwnerType": 2
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      }
+    }
+  ]
+}

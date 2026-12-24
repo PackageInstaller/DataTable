@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "desc": "测试",
+    "cmds": [
+      "VtuberReset"
+    ],
+    "names": [
+      "角色重置"
+    ]
+  },
+  {
+    "id": 2,
+    "desc": "养成",
+    "cmds": [
+      "CultivateReset",
+      "CultivateSetFans 1000",
+      "CultivateSetPoints 10000"
+    ],
+    "names": [
+      "养成重置",
+      "设置粉丝数 1000个",
+      "设置余额 10000"
+    ]
+  },
+  {
+    "id": 3,
+    "desc": "局内数值",
+    "cmds": [],
+    "names": []
+  },
+  {
+    "id": 4,
+    "desc": "角色",
+    "cmds": [],
+    "names": []
+  },
+  {
+    "id": 5,
+    "desc": "战斗",
+    "cmds": [],
+    "names": []
+  },
+  {
+    "id": 12,
+    "desc": "战斗轮播",
+    "cmds": [],
+    "names": []
+  },
+  {
+    "id": 6,
+    "desc": "账号",
+    "cmds": [],
+    "names": []
+  },
+  {
+    "id": 7,
+    "desc": "加道具",
+    "cmds": [],
+    "names": []
+  },
+  {
+    "id": 8,
+    "desc": "系统开关",
+    "cmds": [],
+    "names": []
+  },
+  {
+    "id": 9,
+    "desc": "PvP",
+    "cmds": [],
+    "names": []
+  },
+  {
+    "id": 10,
+    "desc": "音频",
+    "cmds": [],
+    "names": []
+  },
+  {
+    "id": 11,
+    "desc": "本地GM",
+    "cmds": [],
+    "names": []
+  }
+]

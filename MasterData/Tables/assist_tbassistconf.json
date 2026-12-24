@@ -1,0 +1,2585 @@
+[
+  {
+    "CardId": 1204000001,
+    "name": "天师Master",
+    "CardArtwork": "天师master",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "同时参与直播人数上限+1，15级起提升至+2",
+    "effectDesc": "同时直播人数提升",
+    "shouldPush": 0,
+    "Exchange": 1205000001,
+    "AssistEffectId": 10001,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000001,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10091,
+          10071,
+          10081
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000001,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10079
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000001,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000001,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10097
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000001,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "天师master_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000002,
+    "name": "大发明家",
+    "CardArtwork": "大发明家",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "开局获得特殊心得卡：大发明家",
+    "effectDesc": "获得特殊心得卡",
+    "shouldPush": 0,
+    "Exchange": 1205000002,
+    "AssistEffectId": 10019,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000002,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10097,
+          10071,
+          10093
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000002,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10067
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000002,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000002,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10085
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000002,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "大发明家_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000003,
+    "name": "讨口子王",
+    "CardArtwork": "讨口子王",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "开局获得特殊心得卡：讨口子王",
+    "effectDesc": "获得特殊心得卡",
+    "shouldPush": 0,
+    "Exchange": 1205000003,
+    "AssistEffectId": 10006,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000003,
+        "Count": 1,
+        "EquipCostEnergy": 8,
+        "AssistEffectIdList": [
+          10062,
+          10070,
+          10066
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000003,
+        "Count": 1,
+        "EquipCostEnergy": 8,
+        "AssistEffectIdList": [
+          10088
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000003,
+        "Count": 1,
+        "EquipCostEnergy": 7,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000003,
+        "Count": 1,
+        "EquipCostEnergy": 7,
+        "AssistEffectIdList": [
+          10097
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000003,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "讨口子王_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000004,
+    "name": "特饮配方",
+    "CardArtwork": "特饮配方",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "开局获得特殊芯盒：聚光灯",
+    "effectDesc": "获得特殊芯盒",
+    "shouldPush": 0,
+    "Exchange": 1205000004,
+    "AssistEffectId": 10007,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000004,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10065,
+          10081,
+          10091
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000004,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10070
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000004,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000004,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10061
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000004,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "特饮配方_Big",
+    "CardArtworkState": 4
+  },
+  {
+    "CardId": 1204000005,
+    "name": "神之一手",
+    "CardArtwork": "神之一手",
+    "Rarity": 3,
+    "MaxLevel": 20,
+    "Desc": "获得更多比赛情报",
+    "effectDesc": "",
+    "shouldPush": 0,
+    "Exchange": 1205000005,
+    "AssistEffectId": 10002,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000005,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10070,
+          10065,
+          10060
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000005,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10096
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000005,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000005,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          10094
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000005,
+        "Count": 1,
+        "EquipCostEnergy": 2,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "神之一手_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000006,
+    "name": "反方向的钟",
+    "CardArtwork": "反方向的钟",
+    "Rarity": 3,
+    "MaxLevel": 20,
+    "Desc": "比赛失败后可获得回溯机会，回到比赛开始之前",
+    "effectDesc": "失败回溯次数增加",
+    "shouldPush": 0,
+    "Exchange": 1205000006,
+    "AssistEffectId": 10005,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000006,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10081,
+          10071,
+          10079
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000006,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10088
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000006,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000006,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10064
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000006,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "反方向的钟_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000007,
+    "name": "白手起家",
+    "CardArtwork": "白手起家",
+    "Rarity": 3,
+    "MaxLevel": 20,
+    "Desc": "开局时获得初始PT资金",
+    "effectDesc": "随机一次性心得卡\n现在的配置效果是初始PT资金",
+    "shouldPush": 0,
+    "Exchange": 1205000007,
+    "AssistEffectId": 10004,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000007,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10084,
+          10089,
+          10067
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000007,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10097
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000007,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000007,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10082
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000007,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "白手起家_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000008,
+    "name": "你不准说话",
+    "CardArtwork": "你不准说话",
+    "Rarity": 3,
+    "MaxLevel": 20,
+    "Desc": "开局随机获得1张稀有心得卡",
+    "effectDesc": "开局随机获得1张稀有心得卡",
+    "shouldPush": 0,
+    "Exchange": 1205000008,
+    "AssistEffectId": 10010,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000008,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10071,
+          10078,
+          10097
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000008,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10094
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000008,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000008,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10082
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000008,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "你不准说话_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000010,
+    "name": "黑幕",
+    "CardArtwork": "黑幕",
+    "Rarity": 2,
+    "MaxLevel": 10,
+    "Desc": "比赛日额外获得刷新商店的机会",
+    "effectDesc": "刷新商店功能",
+    "shouldPush": 0,
+    "Exchange": 1205000010,
+    "AssistEffectId": 10003,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000010,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10098,
+          10063,
+          10094
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000010,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10082
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000010,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000010,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          10061
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000010,
+        "Count": 1,
+        "EquipCostEnergy": 2,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "黑幕_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000011,
+    "name": "妙手回春",
+    "CardArtwork": "妙手回春",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "情绪管理有概率消除负面状态",
+    "effectDesc": "情绪管理有概率消除负面状态",
+    "shouldPush": 0,
+    "Exchange": 1205000011,
+    "AssistEffectId": 10012,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000011,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10079,
+          10092,
+          10069
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000011,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10088
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000011,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000011,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10100
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000011,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "妙手回春_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000012,
+    "name": "好好吃饭",
+    "CardArtwork": "好好吃饭",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "日程开始时降低指定队员的压力",
+    "effectDesc": "日程开始时降低指定角色压力",
+    "shouldPush": 0,
+    "Exchange": 1205000012,
+    "AssistEffectId": 10013,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000012,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10067,
+          10069,
+          10098
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000012,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10085
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000012,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000012,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10091
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000012,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "好好吃饭_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000013,
+    "name": "“约会”邀请",
+    "CardArtwork": "“约会”邀请",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "有概率可安排队员进行额外日程“约会”，降低压力",
+    "effectDesc": "有概率可安排队员进行额外日程“约会”，降低压力",
+    "shouldPush": 0,
+    "Exchange": 1205000013,
+    "AssistEffectId": 10017,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000013,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10061,
+          10092,
+          10078
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000013,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10070
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000013,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000013,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10067
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000013,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "“约会”邀请_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000014,
+    "name": "悟道",
+    "CardArtwork": "悟道",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "队员触发心力交瘁时有较低概率恢复压力，清除心力交瘁状态，并获得增益效果",
+    "effectDesc": "让爆压获得debuff的行为变成降压+正面BUFF",
+    "shouldPush": 0,
+    "Exchange": 1205000014,
+    "AssistEffectId": 10016,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000014,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10093,
+          10089,
+          10070
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000014,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10067
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000014,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000014,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10064
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000014,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "悟道_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000016,
+    "name": "雇佣兵",
+    "CardArtwork": "雇佣兵",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "可选择雇佣兵选手出战，但雇佣兵无论是否上场都会在比赛后离开",
+    "effectDesc": "可选择雇佣兵选手出战，但雇佣兵无论是否上场都会在比赛后离开",
+    "shouldPush": 0,
+    "Exchange": 1205000016,
+    "AssistEffectId": 10011,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000016,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10080,
+          10066,
+          10082
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000016,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10088
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000016,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000016,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10091
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000016,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "雇佣兵_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000017,
+    "name": "管不到我",
+    "CardArtwork": "管不到我",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "队员有概率不听安排，自主选择日程，但其获取的收益增加",
+    "effectDesc": "当日会自主选择日程，且收益增加",
+    "shouldPush": 0,
+    "Exchange": 1205000017,
+    "AssistEffectId": 10015,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000017,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10060,
+          10088,
+          10068
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000017,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10094
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000017,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000017,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10085
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000017,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "管不到我_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000018,
+    "name": "睡过头了对不起",
+    "CardArtwork": "睡过头了对不起",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "队员压力较高时，有概率睡过头，恢复大量压力，但错过日程安排",
+    "effectDesc": "队员压力较高时，有概率睡过头，恢复大量压力，但是错过日程安排",
+    "shouldPush": 0,
+    "Exchange": 1205000018,
+    "AssistEffectId": 10028,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000018,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10071,
+          10078,
+          10094
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000018,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10082
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000018,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000018,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          10097
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000018,
+        "Count": 1,
+        "EquipCostEnergy": 2,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "睡过头了对不起_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000019,
+    "name": "露出狍形",
+    "CardArtwork": "露出狍形",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "比赛日可以选择一名队员进行打气，提升战斗力",
+    "effectDesc": "比赛日可以选择一名队员进行打气，提升战斗力",
+    "shouldPush": 0,
+    "Exchange": 1205000019,
+    "AssistEffectId": 10029,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000019,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10060,
+          10085,
+          10071
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000019,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10088
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000019,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000019,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10091
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000019,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "露出狍形_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000020,
+    "name": "命运转盘",
+    "CardArtwork": "命运转盘",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "队员训练时，如果与上一次种类不同，减少压力；如果相同，则增加压力",
+    "effectDesc": "队员训练时，如果与上一次种类不同，减少压力；如果相同，则增加压力",
+    "shouldPush": 0,
+    "Exchange": 1205000020,
+    "AssistEffectId": 10030,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000020,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10094,
+          10069,
+          10083
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000020,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10100
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000020,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000020,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10064
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000020,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "命运转盘_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000021,
+    "name": "宏观调整",
+    "CardArtwork": "宏观调整",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "晚上可让队长开启夜聊大会，减少全员压力",
+    "effectDesc": "晚上可安排队长组织夜聊大会，减少全员压力",
+    "shouldPush": 0,
+    "Exchange": 1205000021,
+    "AssistEffectId": 10031,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000021,
+        "Count": 1,
+        "EquipCostEnergy": 8,
+        "AssistEffectIdList": [
+          10061,
+          10090,
+          10068
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000021,
+        "Count": 1,
+        "EquipCostEnergy": 8,
+        "AssistEffectIdList": [
+          10082
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000021,
+        "Count": 1,
+        "EquipCostEnergy": 7,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000021,
+        "Count": 1,
+        "EquipCostEnergy": 7,
+        "AssistEffectIdList": [
+          10088
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000021,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "宏观调整_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000022,
+    "name": "拜把子",
+    "CardArtwork": "拜把子",
+    "Rarity": 3,
+    "MaxLevel": 30,
+    "Desc": "有概率出现直播外援，协助队伍完成直播",
+    "effectDesc": "有概率出现直播外援，协助队伍完成直播",
+    "shouldPush": 0,
+    "Exchange": 1205000022,
+    "AssistEffectId": 10032,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000022,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10071,
+          10064,
+          10087
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000022,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10085
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000022,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000022,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10097
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000022,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "拜把子_Big",
+    "CardArtworkState": 3
+  },
+  {
+    "CardId": 1204000023,
+    "name": "奇迹杯",
+    "CardArtwork": "奇迹杯",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "解锁夜晚可参与的“奇迹杯”赛事",
+    "effectDesc": "解锁夜晚可参与的“奇迹杯”赛事",
+    "shouldPush": 0,
+    "Exchange": 1205000023,
+    "AssistEffectId": 10033,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000023,
+        "Count": 1,
+        "EquipCostEnergy": 10,
+        "AssistEffectIdList": [
+          10062,
+          10079,
+          10069
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000023,
+        "Count": 1,
+        "EquipCostEnergy": 10,
+        "AssistEffectIdList": [
+          10085
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000023,
+        "Count": 1,
+        "EquipCostEnergy": 8,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000023,
+        "Count": 1,
+        "EquipCostEnergy": 8,
+        "AssistEffectIdList": [
+          10100
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000023,
+        "Count": 1,
+        "EquipCostEnergy": 7,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "奇迹杯_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000024,
+    "name": "准点下班",
+    "CardArtwork": "准点下班",
+    "Rarity": 2,
+    "MaxLevel": 10,
+    "Desc": "多人一起安排休息时，角色有概率获得随机属性提升",
+    "effectDesc": "多人一起安排休息时，角色有概率获得随机属性提升",
+    "shouldPush": 0,
+    "Exchange": 1205000024,
+    "AssistEffectId": 10034,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000024,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10100,
+          10064,
+          10068
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000024,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10070
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000024,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000024,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10096
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000024,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "准点下班_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000025,
+    "name": "一次买够",
+    "CardArtwork": "一次买够",
+    "Rarity": 3,
+    "MaxLevel": 20,
+    "Desc": "在商店中单次结算购买的心得卡越多，折扣越高",
+    "effectDesc": "在商店中单次结算购买的心得卡越多，折扣越高",
+    "shouldPush": 0,
+    "Exchange": 1205000025,
+    "AssistEffectId": 10035,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000025,
+        "Count": 1,
+        "EquipCostEnergy": 7,
+        "AssistEffectIdList": [
+          10067,
+          10063,
+          10086
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000025,
+        "Count": 1,
+        "EquipCostEnergy": 7,
+        "AssistEffectIdList": [
+          10079
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000025,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000025,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10088
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000025,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "一次买够_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000026,
+    "name": "平地摔",
+    "CardArtwork": "平地摔",
+    "Rarity": 3,
+    "MaxLevel": 20,
+    "Desc": "与选手同行时，有概率降低其直播和训练压力消耗",
+    "effectDesc": "与选手同行时，有概率降低其直播和训练压力消耗",
+    "shouldPush": 0,
+    "Exchange": 1205000026,
+    "AssistEffectId": 10036,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000026,
+        "Count": 1,
+        "EquipCostEnergy": 7,
+        "AssistEffectIdList": [
+          10091,
+          10064,
+          10080
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000026,
+        "Count": 1,
+        "EquipCostEnergy": 7,
+        "AssistEffectIdList": [
+          10096
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000026,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000026,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10085
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000026,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "平地摔_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000027,
+    "name": "小保底",
+    "CardArtwork": "小保底",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "战斗失败会获得一定积分、粉丝量和全队压力恢复",
+    "effectDesc": "战斗失败会获得一定积分、粉丝量和全队压力恢复",
+    "shouldPush": 0,
+    "Exchange": 1205000027,
+    "AssistEffectId": 10037,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000027,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10060,
+          10094,
+          10101
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000027,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10070
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000027,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000027,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10064
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000027,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "小保底_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000028,
+    "name": "黑暗决斗",
+    "CardArtwork": "黑暗决斗",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "战斗胜利获得额外收益但失败会减少",
+    "effectDesc": "战斗胜利获得额外收益但失败会减少",
+    "shouldPush": 0,
+    "Exchange": 1205000028,
+    "AssistEffectId": 10038,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000028,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10088,
+          10101,
+          10060
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000028,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10070
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000028,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000028,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10067
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000028,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "黑暗决斗_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000029,
+    "name": "难忘假日",
+    "CardArtwork": "难忘假日",
+    "Rarity": 2,
+    "MaxLevel": 10,
+    "Desc": "心得卡可升级次数增加",
+    "effectDesc": "心得卡可升级次数增加",
+    "shouldPush": 0,
+    "Exchange": 1205000029,
+    "AssistEffectId": 10040,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000029,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10083,
+          10070,
+          10066
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000029,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10079
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000029,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000029,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10097
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000029,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "难忘假日_Big",
+    "CardArtworkState": 2
+  },
+  {
+    "CardId": 1204000030,
+    "name": "史低促销",
+    "CardArtwork": "史低促销",
+    "Rarity": 3,
+    "MaxLevel": 20,
+    "Desc": "比赛胜利后，下个比赛日前指定次数的心得卡升级费用降低",
+    "effectDesc": "比赛胜利后，下个比赛日前指定次数的心得卡升级费用降低",
+    "shouldPush": 0,
+    "Exchange": 1205000030,
+    "AssistEffectId": 10041,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000030,
+        "Count": 1,
+        "EquipCostEnergy": 7,
+        "AssistEffectIdList": [
+          10070,
+          10095,
+          10066
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000030,
+        "Count": 1,
+        "EquipCostEnergy": 7,
+        "AssistEffectIdList": [
+          10099
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000030,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000030,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10082
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000030,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "史低促销_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000031,
+    "name": "专注模式",
+    "CardArtwork": "专注模式",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "训练效果提升，但消耗更多压力",
+    "effectDesc": "训练效果提升，但消耗更多压力",
+    "shouldPush": 0,
+    "Exchange": 1205000031,
+    "AssistEffectId": 10042,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000031,
+        "Count": 1,
+        "EquipCostEnergy": 7,
+        "AssistEffectIdList": [
+          10088,
+          10081,
+          10092
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000031,
+        "Count": 1,
+        "EquipCostEnergy": 7,
+        "AssistEffectIdList": [
+          10064
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000031,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000031,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10067
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000031,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "专注模式_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000032,
+    "name": "懒人懒福",
+    "CardArtwork": "懒人懒福",
+    "Rarity": 2,
+    "MaxLevel": 10,
+    "Desc": "前3次心得卡升级费用降低",
+    "effectDesc": "前3次心得卡升级费用降低",
+    "shouldPush": 0,
+    "Exchange": 1205000032,
+    "AssistEffectId": 10043,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000032,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10067,
+          10069,
+          10080
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000032,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10082
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000032,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000032,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          10091
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000032,
+        "Count": 1,
+        "EquipCostEnergy": 2,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "懒人懒福_Big",
+    "CardArtworkState": 2
+  },
+  {
+    "CardId": 1204000033,
+    "name": "摸鱼技巧",
+    "CardArtwork": "摸鱼技巧",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "训练消耗更少压力，但收益也适当降低",
+    "effectDesc": "训练消耗更少压力，但收益也适当降低",
+    "shouldPush": 0,
+    "Exchange": 1205000033,
+    "AssistEffectId": 10044,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000033,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10087,
+          10064,
+          10070
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000033,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10085
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000033,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000033,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10098
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000033,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "摸鱼技巧_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000034,
+    "name": "合宿集训",
+    "CardArtwork": "合宿集训",
+    "Rarity": 3,
+    "MaxLevel": 20,
+    "Desc": "多人参加同一种训练时，有概率触发收益提升，同行队员越多概率越高",
+    "effectDesc": "多人参加同一种训练时，有概率触发收益提升，同行队员越多概率越高",
+    "shouldPush": 0,
+    "Exchange": 1205000034,
+    "AssistEffectId": 10045,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000034,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10086,
+          10094,
+          10066
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000034,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10064
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000034,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000034,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10100
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000034,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "合宿集训_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000035,
+    "name": "轮值队长模式",
+    "CardArtwork": "轮值队长模式",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "每场比赛结束后都可以自由更换队长",
+    "effectDesc": "每场比赛结束后都可以自由更换队长",
+    "shouldPush": 0,
+    "Exchange": 1205000035,
+    "AssistEffectId": 10046,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000035,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10086,
+          10099,
+          10082
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000035,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10079
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000035,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000035,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10061
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000035,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "轮值队长模式_Big",
+    "CardArtworkState": 4
+  },
+  {
+    "CardId": 1204000036,
+    "name": "感情漩涡",
+    "CardArtwork": "感情漩涡",
+    "Rarity": 3,
+    "MaxLevel": 20,
+    "Desc": "选手压力达到较高阈值时，有概率和本轮对手“爆了”，并获得心力交瘁",
+    "effectDesc": "选手压力达到较高阈值时，有概率和本轮对手“爆了”，并获得心力交瘁",
+    "shouldPush": 0,
+    "Exchange": 1205000036,
+    "AssistEffectId": 10047,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000036,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10070,
+          10083,
+          10099
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000036,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10088
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000036,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000036,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          10079
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000036,
+        "Count": 1,
+        "EquipCostEnergy": 2,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "感情漩涡_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000037,
+    "name": "小众服饰店",
+    "CardArtwork": "小众服饰店",
+    "Rarity": 2,
+    "MaxLevel": 10,
+    "Desc": "提升商店初始等级",
+    "effectDesc": "提升商店初始等级",
+    "shouldPush": 0,
+    "Exchange": 1205000037,
+    "AssistEffectId": 10048,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000037,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10085,
+          10062,
+          10069
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000037,
+        "Count": 1,
+        "EquipCostEnergy": 6,
+        "AssistEffectIdList": [
+          10079
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000037,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000037,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10088
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000037,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "小众服饰店_Big",
+    "CardArtworkState": 2
+  },
+  {
+    "CardId": 1204000038,
+    "name": "当场逮捕",
+    "CardArtwork": "当场逮捕",
+    "Rarity": 4,
+    "MaxLevel": 30,
+    "Desc": "比赛胜利时额外获得心得卡",
+    "effectDesc": "比赛胜利时额外获得心得卡",
+    "shouldPush": 0,
+    "Exchange": 1205000038,
+    "AssistEffectId": 10049,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000038,
+        "Count": 1,
+        "EquipCostEnergy": 10,
+        "AssistEffectIdList": [
+          10095,
+          10099,
+          10070
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000038,
+        "Count": 1,
+        "EquipCostEnergy": 10,
+        "AssistEffectIdList": [
+          10096
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000038,
+        "Count": 1,
+        "EquipCostEnergy": 8,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000038,
+        "Count": 1,
+        "EquipCostEnergy": 8,
+        "AssistEffectIdList": [
+          10080
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000038,
+        "Count": 1,
+        "EquipCostEnergy": 7,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "当场逮捕_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000039,
+    "name": "处处D",
+    "CardArtwork": "处处D",
+    "Rarity": 2,
+    "MaxLevel": 10,
+    "Desc": "每轮联赛结算时，角色的默契度额外增加",
+    "effectDesc": "每轮联赛结算时，角色的默契度额外增加",
+    "shouldPush": 0,
+    "Exchange": 1205000039,
+    "AssistEffectId": 10050,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000039,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10090,
+          10064,
+          10062
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000039,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10097
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000039,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000039,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          10079
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000039,
+        "Count": 1,
+        "EquipCostEnergy": 2,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "处处D_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000040,
+    "name": "星想事成",
+    "CardArtwork": "星想事成",
+    "Rarity": 2,
+    "MaxLevel": 10,
+    "Desc": "多人参加同一直播或同一训练时，有概率提升收益",
+    "effectDesc": "多人参加同一直播或同一训练时，有概率提升收益",
+    "shouldPush": 0,
+    "Exchange": 1205000040,
+    "AssistEffectId": 10051,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000040,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10071,
+          10061,
+          10096
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000040,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10094
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000040,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000040,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10067
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000040,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "星想事成_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000041,
+    "name": "耻辱下播",
+    "CardArtwork": "耻辱下播",
+    "Rarity": 2,
+    "MaxLevel": 10,
+    "Desc": "单人参加直播或训练时，有概率提升收益",
+    "effectDesc": "单人参加直播或训练时，有概率提升收益",
+    "shouldPush": 0,
+    "Exchange": 1205000041,
+    "AssistEffectId": 10052,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000041,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10095,
+          10090,
+          10064
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000041,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10070
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000041,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000041,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10085
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000041,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "耻辱下播_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000042,
+    "name": "状态绝佳",
+    "CardArtwork": "状态绝佳",
+    "Rarity": 3,
+    "MaxLevel": 20,
+    "Desc": "疗愈对象有概率获得【干劲十足】状态，后续训练效果提升",
+    "effectDesc": "疗愈对象有概率获得【干劲十足】状态，后续训练效果提升",
+    "shouldPush": 0,
+    "Exchange": 1205000042,
+    "AssistEffectId": 10053,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000042,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10083,
+          10100,
+          10069
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000042,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10097
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000042,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000042,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10067
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000042,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "状态绝佳_Big",
+    "CardArtworkState": 0
+  },
+  {
+    "CardId": 1204000043,
+    "name": "灵感爆发",
+    "CardArtwork": "灵感爆发",
+    "Rarity": 2,
+    "MaxLevel": 10,
+    "Desc": "队员在每轮养成开始时获得一次随机单项训练收益提升",
+    "effectDesc": "每轮养成获得随机单项训练收益提升",
+    "shouldPush": 0,
+    "Exchange": 1205000043,
+    "AssistEffectId": 10054,
+    "AssistStarList": [
+      {
+        "Star": 1,
+        "ItemId": 1205000043,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10101,
+          10070,
+          10090
+        ]
+      },
+      {
+        "Star": 2,
+        "ItemId": 1205000043,
+        "Count": 1,
+        "EquipCostEnergy": 5,
+        "AssistEffectIdList": [
+          10085
+        ]
+      },
+      {
+        "Star": 3,
+        "ItemId": 1205000043,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          0
+        ]
+      },
+      {
+        "Star": 4,
+        "ItemId": 1205000043,
+        "Count": 1,
+        "EquipCostEnergy": 4,
+        "AssistEffectIdList": [
+          10079
+        ]
+      },
+      {
+        "Star": 5,
+        "ItemId": 1205000043,
+        "Count": 1,
+        "EquipCostEnergy": 3,
+        "AssistEffectIdList": [
+          0
+        ]
+      }
+    ],
+    "CardArtworkBig": "灵感爆发_Big",
+    "CardArtworkState": 2
+  }
+]

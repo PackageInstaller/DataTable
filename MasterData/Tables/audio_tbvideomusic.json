@@ -1,0 +1,1320 @@
+[
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/Chapter0Start_0105_B",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_200",
+        "EventName": "",
+        "StateGroupName": "music_200",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_200",
+        "EventName": "",
+        "StateGroupName": "music_200",
+        "StateName": "music_200_story_offvideo1003_full",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_200"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/geziyao_0131",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_200",
+        "EventName": "",
+        "StateGroupName": "music_200",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_200",
+        "EventName": "",
+        "StateGroupName": "music_200",
+        "StateName": "music_200_story_offvideo1001_full",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_200"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1031_A_0127",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_200",
+        "EventName": "",
+        "StateGroupName": "music_200",
+        "StateName": "music_200_story_cutscene1030_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_200"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1031_B_0127",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_200",
+        "EventName": "",
+        "StateGroupName": "music_200",
+        "StateName": "music_200_story_cutscene1031_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_200"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1020_V003_0127",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_200",
+        "EventName": "",
+        "StateGroupName": "music_200",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1041_0127",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_200",
+        "EventName": "",
+        "StateGroupName": "music_200",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/timeback_0127",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_101",
+        "EventName": "",
+        "StateGroupName": "music_101",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_200",
+        "EventName": "",
+        "StateGroupName": "music_200",
+        "StateName": "music_200_story_offvideo1002_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_200"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1011_argue_0322",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_201",
+        "EventName": "",
+        "StateGroupName": "music_201",
+        "StateName": "music_201_story_cutscene1011_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_201"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1002",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_201",
+        "EventName": "",
+        "StateGroupName": "music_201",
+        "StateName": "music_201_story_cutscene1002_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_201"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1004",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_201",
+        "EventName": "",
+        "StateGroupName": "music_201",
+        "StateName": "music_201_story_cutscene1004_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_201"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1024_Elf_0322",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_201",
+        "EventName": "",
+        "StateGroupName": "music_201",
+        "StateName": "music_201_story_cutscene1024_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_201"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1022_scandal_0322",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_201",
+        "EventName": "",
+        "StateGroupName": "music_201",
+        "StateName": "music_201_story_cutscene1022_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_201"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1013_afterword_xingtong_0322",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_201",
+        "EventName": "",
+        "StateGroupName": "music_201",
+        "StateName": "music_201_story_cutscene1013_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_201"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1014_afterword_nanami_0322",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_201",
+        "EventName": "",
+        "StateGroupName": "music_201",
+        "StateName": "music_201_story_cutscene1014_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_201"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1015_afterword_lulu_0322",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_201",
+        "EventName": "",
+        "StateGroupName": "music_201",
+        "StateName": "music_201_story_cutscene1015_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_201"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1016_afterword_taffy_0322",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_201",
+        "EventName": "",
+        "StateGroupName": "music_201",
+        "StateName": "music_201_story_cutscene1016_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_201"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1044",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1044_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1045",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1045_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1046",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1046_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1047",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1048",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1048_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1049",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1049_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1050",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1050_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1051",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1051_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1053",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1053_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1054",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1054_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1055",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1055_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1056",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1056_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1057",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1057_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1058",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1058_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1059",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1059_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1060",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1060_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1061",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1061_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1063",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1063_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1064",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1064_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1065",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1065_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1066",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1066_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1068",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1068_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1069",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1069_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1070",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1070_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1071",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1071_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1025_kitchen_0322",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_30101",
+        "EventName": "",
+        "StateGroupName": "music_30101",
+        "StateName": "music_30101_story_cutscene1025_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_30101"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1026_meetingroom_0322",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_30101",
+        "EventName": "",
+        "StateGroupName": "music_30101",
+        "StateName": "music_30101_story_cutscene1026_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_30101"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1027_jealousy_A1_0322",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_30101",
+        "EventName": "",
+        "StateGroupName": "music_30101",
+        "StateName": "music_30101_story_cutscene1027_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_30101"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1072",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_102",
+        "EventName": "",
+        "StateGroupName": "music_102",
+        "StateName": "music_102_story_cutscene1072_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_102"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1073",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_102",
+        "EventName": "",
+        "StateGroupName": "music_102",
+        "StateName": "music_102_story_cutscene1073_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_102"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/xingtong_unlock_0127",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "music_common_charunlock_cutscene1032_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_common_charunlock"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/nanami_unlock_0127",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "music_common_charunlock_cutscene1033_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_common_charunlock"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/lulu_unlock_0127",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "music_common_charunlock_cutscene1036_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_common_charunlock"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/haruka_unlock_0127",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "music_common_charunlock_cutscene1035_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_common_charunlock"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/tiandou_unlock_0127",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "music_common_charunlock_cutscene1034_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_common_charunlock"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/taffy_unlock_0127",
+    "State": 1,
+    "AudioList": [
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/lovely_unlock_0127",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "music_common_charunlock_cutscene1038_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_common_charunlock"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/Pre-war(temp)",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/Pre-war(temp)_15s",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1010_neardeath_0322",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_201",
+        "EventName": "",
+        "StateGroupName": "music_201",
+        "StateName": "music_201_story_cutscene1010_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_201"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1021_0127",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_200",
+        "EventName": "",
+        "StateGroupName": "music_200",
+        "StateName": "music_200_story_cutscene1021_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_200"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1075",
+    "State": 1,
+    "AudioList": [
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1076",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "music_common_charunlock_cutscene1076_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_common_charunlock"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1077",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "music_common_charunlock_cutscene1077_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_common_charunlock"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1078",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "music_common_charunlock_cutscene1078_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_common_charunlock"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1079",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "music_common_charunlock_cutscene1079_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_common_charunlock"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1067",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_202",
+        "EventName": "",
+        "StateGroupName": "music_202",
+        "StateName": "music_202_story_cutscene1067_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_202"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/lulu02",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_30106",
+        "EventName": "",
+        "StateGroupName": "music_30106",
+        "StateName": "music_30106_story_cutscene1093_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_30106"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/lulu04",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_30106",
+        "EventName": "",
+        "StateGroupName": "music_30106",
+        "StateName": "music_30106_story_cutscene1094_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_30106"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/tf04",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_30105",
+        "EventName": "",
+        "StateGroupName": "music_30105",
+        "StateName": "music_30105_story_cutscene1099_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_30105"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/tf02",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_30105",
+        "EventName": "",
+        "StateGroupName": "music_30105",
+        "StateName": "music_30105_story_cutscene1098_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_30105"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/qh04",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_30102",
+        "EventName": "",
+        "StateGroupName": "music_30102",
+        "StateName": "music_30102_story_cutscene1090_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_30102"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/qh01",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_30102",
+        "EventName": "",
+        "StateGroupName": "music_30102",
+        "StateName": "music_30102_story_cutscene1088_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_30102"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/qh03",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_30102",
+        "EventName": "",
+        "StateGroupName": "music_30102",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": "play_music_30102"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/xingtong_unlock_0127",
+    "State": 1,
+    "AudioList": [
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/nanami_unlock_0127",
+    "State": 1,
+    "AudioList": [
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/tiandou_unlock_0127",
+    "State": 1,
+    "AudioList": [
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/haruka_unlock_0127",
+    "State": 1,
+    "AudioList": [
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/lulu_unlock_0127",
+    "State": 1,
+    "AudioList": [
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/taffy_unlock_0127",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "music_common_charunlock_cutscene1037_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_common_charunlock"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/lovely_unlock_0127",
+    "State": 1,
+    "AudioList": [
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1075",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      },
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "music_common_charunlock_cutscene1075_1time",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_common_charunlock"
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1076",
+    "State": 1,
+    "AudioList": [
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1077",
+    "State": 1,
+    "AudioList": [
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1078",
+    "State": 1,
+    "AudioList": [
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/1079",
+    "State": 1,
+    "AudioList": [
+      {
+        "BankName": "music_common_charunlock",
+        "EventName": "",
+        "StateGroupName": "music_common_charunlock",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/timeback_B",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/timeback_C",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "VideoURL": "Video/Cutscene/OfflineStory/Pre-war_15s_B",
+    "State": 0,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  }
+]

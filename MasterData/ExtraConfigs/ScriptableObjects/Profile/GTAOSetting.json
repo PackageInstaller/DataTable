@@ -1,0 +1,65 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6961572104530817548
+  },
+  "m_Name": "GTAOSetting",
+  "_platformOverrides": [],
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "enable": 1,
+        "viewRadius": 0.009999999776482582,
+        "useTemporalFilter": 1,
+        "downsample": 0,
+        "qualityLevel": 3
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "enable": 1,
+        "viewRadius": 0.009999999776482582,
+        "useTemporalFilter": 1,
+        "downsample": 0,
+        "qualityLevel": 2
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "enable": 1,
+        "viewRadius": 0.009999999776482582,
+        "useTemporalFilter": 0,
+        "downsample": 1,
+        "qualityLevel": 2
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "enable": 1,
+        "viewRadius": 0.009999999776482582,
+        "useTemporalFilter": 0,
+        "downsample": 1,
+        "qualityLevel": 1
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "enable": 0,
+        "viewRadius": 0.009999999776482582,
+        "useTemporalFilter": 0,
+        "downsample": 1,
+        "qualityLevel": 0
+      }
+    }
+  ]
+}

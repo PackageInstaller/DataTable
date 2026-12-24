@@ -1,0 +1,141 @@
+{
+  "id": 1020108,
+  "desc": "养成本2-章节界面",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "15bef549-81a0-4cb7-ba9b-e3ea33d544fa",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.CutToNode",
+                "_UID": "cc820afc-1edc-4950-b186-5282b09edccc",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "cutToType": 1,
+                "fadeDuration": 1.0,
+                "closeImmediately": false,
+                "openHackEffect": false,
+                "nodeIndex": 6
+              },
+              {
+                "$type": "VGame.ModelView.DialogueNode",
+                "_UID": "d1807d3b-ed83-4c97-b3b1-bfc2e4d1d838",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "res": "Dialogues/1020108/1020108_DialogueNode-1.prefab",
+                "choiceNams": [],
+                "sceneID": 0,
+                "characterSceneID": [],
+                "characterSlots": [],
+                "choiceIds": [],
+                "canSkip": false,
+                "hideSkipBtn": false,
+                "canTimeout": false,
+                "LoadingID": 0,
+                "stopType": 0,
+                "canRepeat": false,
+                "repeatChoice": false,
+                "repeatChoiceHide": false,
+                "CharacterConfigs": {},
+                "sceneGroupId": 0,
+                "branchNames": [],
+                "branchIDs": [],
+                "nodeIndex": 3,
+                "GraphIndex": 1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.CutToNode",
+                "_UID": "493f387b-5389-446d-98b8-c9a3fc81b70f",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "cutToType": 6,
+                "fadeDuration": 1.0,
+                "closeImmediately": false,
+                "openHackEffect": false,
+                "nodeIndex": 7
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "c36b8d42-ef96-4dcf-9de8-d32f2f9c382a",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 4,
+                "_inputPortValues": null,
+                "nodeIndex": 2
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 2,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 3,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 4
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {}
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 1,
+          "_nodeCurIndex": 7
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {}
+  },
+  "storytype": 0
+}

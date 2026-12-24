@@ -1,0 +1,211 @@
+{
+  "name": "角色技能-雫露露-武牙-Lv20【策略：多动症】",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "VGame.Battle.Model.TG_IvokeAllPSkillFinish",
+        "_UID": "6a7eb4ce-8a17-4454-92fa-9327b35cd96e",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.Battle.Model.TS_SetPSkillBlackboard",
+        "_UID": "09bd1248-6531-4778-bf40-f0b9b6419bb8",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": {
+          "bbVal": 4294967296
+        },
+        "pSkillId": 990007025,
+        "bbKey": "fpQTEAoyi",
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.Battle.Model.TG_BattleEvent",
+        "_UID": "df4dedc2-18e2-4484-ae40-88ffb6f27629",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": {
+          "tags": [
+            1041
+          ]
+        },
+        "asStartNode": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.Battle.Model.TG_BattleEvent",
+        "_UID": "27dee6a6-adc7-4c58-9c73-572fde726a8f",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": {
+          "tags": [
+            15
+          ],
+          "limitTime": 1
+        },
+        "asStartNode": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "efb31b06-4126-4831-ba7a-ef3943f7eba1",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.GS_ShowStrategySkillTips",
+        "_UID": "4b830b89-92fa-4553-a7a4-1f0bd88c4a1a",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 5,
+        "_inputPortValues": {
+          "CloseTime": 12884901888
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_CheckAgainstTag",
+        "_UID": "be3c4f1d-51a5-401e-849f-5a3b1f502e32",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 6,
+        "_inputPortValues": {
+          "againstTag": 3
+        },
+        "nodeIndex": -1
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Exec",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Out",
+        "_targetPortID": "Start",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "Exec",
+        "_targetPortID": "ReStart",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 3,
+        "_sourcePortID": "Exec",
+        "_targetPortID": "In",
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 4,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 5
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 6,
+        "_sourcePortID": "结果",
+        "_targetPortID": "Condition",
+        "targetNodeID": 4
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {
+        "fpNormSoulGainCnt": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+          "_name": "fpNormSoulGainCnt",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": 4294967296,
+          "_propertyPath": null
+        },
+        "fpQteSoulGainCnt": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+          "_name": "fpQteSoulGainCnt",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": 8589934592,
+          "_propertyPath": null
+        },
+        "fpQteWinState": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+          "_name": "fpQteWinState",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": 0,
+          "_propertyPath": null
+        },
+        "Counter": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Boolean>",
+          "_name": "Counter",
+          "_isPublic": false,
+          "isReadonly": false,
+          "isSkillID": false,
+          "_value": false,
+          "_propertyPath": null
+        },
+        "v_SelfValue": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Int32>",
+          "_name": "v_SelfValue",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": 0,
+          "_propertyPath": null
+        },
+        "v_RelSkill": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Collections.Generic.List<System.Int32>>",
+          "_name": "v_RelSkill",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": [],
+          "_propertyPath": null
+        },
+        "v_RelChr": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Collections.Generic.List<System.Int32>>",
+          "_name": "v_RelChr",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": [],
+          "_propertyPath": null
+        }
+      }
+    },
+    "_derivedData": null
+  },
+  "_graphId": 990007040,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

@@ -1,0 +1,154 @@
+{
+  "id": 8002,
+  "desc": "养成站位复刻剧情",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "9f4c2bb8-c527-419c-ac2d-98e5a3e2b55e",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 2
+              },
+              {
+                "$type": "VGame.ModelView.LoadSceneNode",
+                "_UID": "0a06f5b3-3598-44b1-a086-65bff9939d77",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "res": null,
+                "sceneType": 0,
+                "sceneID": 0,
+                "sceneGroupId": 0,
+                "nodeIndex": 3,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Split",
+                "_UID": "a1966ea4-3bb5-44f9-b11c-5fb7e7baa164",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "_portCount": 2,
+                "nodeIndex": 4
+              },
+              {
+                "$type": "VGame.ModelView.DisplayNode",
+                "_UID": "3907150b-8804-49ce-80b0-5947020c254b",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "res": null,
+                "slotIndices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "animState": 100,
+                "wrapMode": 1,
+                "trigger": false,
+                "autoInactive": false,
+                "enableMagicCloth": true,
+                "touchable": false,
+                "nodeIndex": 5,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "6ca6e666-9ecf-4420-ac08-a77a400d3887",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 4,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.DisplayCameraBrainNode",
+                "_UID": "07e10470-7104-4dd5-ade6-25f535be93ce",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 5,
+                "_inputPortValues": null,
+                "blendStyle": 0,
+                "nodeIndex": 6
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 2,
+                "_sourcePortID": "0",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 2,
+                "_sourcePortID": "1",
+                "_targetPortID": "In",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 3,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 4
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {}
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 5,
+          "_nodeCurIndex": 6
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {}
+  },
+  "storytype": 0
+}

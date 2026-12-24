@@ -1,0 +1,214 @@
+{
+  "name": "通用 - 使用Token时",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "VGame.Battle.Model.TG_TokenCommonEvent",
+        "_UID": "3684b8e9-49fd-4385-a19f-166a699bf521",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "642eb310-f702-4beb-9270-62f45fc1edb5",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "a3a88268-68ea-4603-a4b2-88a83e443a09",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroOutputNode",
+        "_UID": "5d4ecd82-5e09-4e4d-bf0f-44214c78f87a",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": null,
+        "outputDefinitions": [
+          {
+            "_ID": "4766bf2c-978d-46b1-8da7-3ada1a3f0ca7",
+            "_name": "Enable",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "4e3f3e64-0b55-4bb8-afa1-7f6e4abad78b",
+            "_name": "Disable",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "ac5e1cd5-90b6-4486-bcac-c1fb753c4fa1",
+            "_name": "Owner",
+            "_type": {
+              "_baseInfo": "VGame.Unit",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "c567eaa9-89e0-40ff-bfea-a87aad3e109d",
+            "_name": "Num",
+            "_type": {
+              "_baseInfo": "System.Int32",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.EnumEqual",
+        "_UID": "2209bc40-7daf-4843-af61-91353b349306",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "_inputPortValues": null,
+        "_type": {
+          "_baseInfo": "cfg.token.ETokenType",
+          "_baseInfoId": 0
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper<Game.Base.UniScript.FlowCanvas.Nodes.IntegerGreaterThan>",
+        "_UID": "25f38e0b-ab07-4d55-8b41-db4d0af33086",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 5,
+        "_inputPortValues": null,
+        "_simplexNode": {
+          "name": null,
+          "description": null,
+          "parameters": null
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroInputNode",
+        "_UID": "28675e75-00dc-4431-b366-95ef8d33fc47",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 6,
+        "_inputPortValues": null,
+        "inputDefinitions": [
+          {
+            "_ID": "834c0920-6546-4787-a00f-e11ac8b82e70",
+            "_name": "Type",
+            "_type": {
+              "_baseInfo": "cfg.token.ETokenType",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Exec",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<VGame.Battle.Model.Unit>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Owner",
+        "_targetPortID": "ac5e1cd5-90b6-4486-bcac-c1fb753c4fa1",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<cfg.token.ETokenType>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Type",
+        "_targetPortID": "Enum",
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Num",
+        "_targetPortID": "a",
+        "targetNodeID": 5
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Num",
+        "_targetPortID": "c567eaa9-89e0-40ff-bfea-a87aad3e109d",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "True",
+        "_targetPortID": "4766bf2c-978d-46b1-8da7-3ada1a3f0ca7",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "False",
+        "_targetPortID": "4e3f3e64-0b55-4bb8-afa1-7f6e4abad78b",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 4,
+        "_sourcePortID": "Equal",
+        "_targetPortID": "Condition",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 5,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<cfg.token.ETokenType>",
+        "sourceNodeID": 6,
+        "_sourcePortID": "834c0920-6546-4787-a00f-e11ac8b82e70",
+        "_targetPortID": "Value",
+        "targetNodeID": 4
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 10002011,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

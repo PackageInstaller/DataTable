@@ -1,0 +1,188 @@
+{
+  "name": "通用 - 消耗连携值（耗蓝）",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroInputNode",
+        "_UID": "9cec5eee-ea4c-4f0f-9326-9bd8828d140f",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "inputDefinitions": [
+          {
+            "_ID": "4bbdf2e5-bef0-4c3e-830d-27138093b95d",
+            "_name": "In",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "19d9817a-75dd-4f45-bc0c-767572c625cf",
+            "_name": "消耗目标",
+            "_type": {
+              "_baseInfo": "UniScript.IUniAgent",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "c5f7a563-1254-4649-9991-049dca54ee00",
+            "_name": "消耗数值",
+            "_type": {
+              "_baseInfo": "TrueSync.FP",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_ModifyNumeric",
+        "_UID": "4357ea43-71bc-44c8-8cd1-2350d34f6575",
+        "_name": "(Dynamic)\nSelf.Mana.Base+=0",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": {
+          "nid": 100
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroOutputNode",
+        "_UID": "46b2bfe3-813d-4a0e-ae14-e2a98247e9b1",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "outputDefinitions": [
+          {
+            "_ID": "8bf61cd9-b00e-47a8-b02f-569fbcff143d",
+            "_name": "Out",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnBool<Game.Base.UniScript.IUniAgent>",
+        "_UID": "976efb51-fb90-441b-bc1b-d23231969ad4",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": null,
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper<Game.Base.UniScript.FlowCanvas.Nodes.AnyEqual>",
+        "_UID": "d95fb958-6f67-4f0e-9eeb-c566831ab1d7",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "_inputPortValues": null,
+        "_simplexNode": {
+          "name": null,
+          "description": null,
+          "parameters": null
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.NullObject",
+        "_UID": "072e7bdd-a841-4041-8be6-cdcf0f6bb38a",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 5,
+        "_inputPortValues": null
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.OwnerVariable",
+        "_UID": "0df8c3fd-4acd-4ba7-b640-2297952ace9d",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 6,
+        "_inputPortValues": null
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "4bbdf2e5-bef0-4c3e-830d-27138093b95d",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "c5f7a563-1254-4649-9991-049dca54ee00",
+        "_targetPortID": "delta",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<Game.Base.UniScript.IUniAgent>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "19d9817a-75dd-4f45-bc0c-767572c625cf",
+        "_targetPortID": "False",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Object>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "19d9817a-75dd-4f45-bc0c-767572c625cf",
+        "_targetPortID": "a",
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Out",
+        "_targetPortID": "8bf61cd9-b00e-47a8-b02f-569fbcff143d",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<Game.Base.UniScript.IUniAgent>",
+        "sourceNodeID": 3,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Owner",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 4,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Object>",
+        "sourceNodeID": 5,
+        "_sourcePortID": "Value",
+        "_targetPortID": "b",
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<Game.Base.UniScript.IUniAgent>",
+        "sourceNodeID": 6,
+        "_sourcePortID": "Value",
+        "_targetPortID": "True",
+        "targetNodeID": 3
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 10002020,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

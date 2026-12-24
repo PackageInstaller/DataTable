@@ -1,0 +1,1040 @@
+[
+  {
+    "ID": 10000,
+    "FileName": "StationPlacementPresets/PlacementPreset_Single.asset",
+    "Detail": "单人站位",
+    "Type": "Single"
+  },
+  {
+    "ID": 9990000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TenPerson-BStoryDefault-Tags.asset",
+    "Detail": "B类自动生成剧情默认站位模板",
+    "Type": "TenPerson"
+  },
+  {
+    "ID": 20000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-0.46_Tags.asset",
+    "Detail": "双人站位，间距0.46m 初始旋转：角色A15° 角色B-15°",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 30000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-0.6_Tags.asset",
+    "Detail": "双人站位，间距0.6m 初始旋转：角色A15° 角色B-15°",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 40000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-0.8_Tags.asset",
+    "Detail": "双人站位，间距0.8m 初始旋转：角色A15° 角色B-15°",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 50000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-Line_Tags.asset",
+    "Detail": "三人站位，三人间距0.6m 初始旋转：角色A10° B角色0° C角色 -10°",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 60000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-Arc_Tags.asset",
+    "Detail": "三人弧形站位，三人间距0.5m 初始旋转：角色A15° B角色0° C角色 -15°",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 70000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-ArcR_Tags.asset",
+    "Detail": "三人反弧形站位，三人间距0.5m 初始旋转：角色A15° B角色0° C角色 -15°",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 80000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-TraR_Tags.asset",
+    "Detail": "三人三角站位站位，三人间距0.8m 初始旋转：角色A15° B角色0° C角色 -15°",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 90000,
+    "FileName": "StationPlacementPresets/PlacementPreset_SingleSit.asset",
+    "Detail": "单人坐姿站位",
+    "Type": "SingleSit"
+  },
+  {
+    "ID": 100000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPersonSit-0.46_Tags.asset",
+    "Detail": "双人坐姿站位，间距0.46m 初始旋转：角色A15° 角色B-15°",
+    "Type": "TwoPersonSit"
+  },
+  {
+    "ID": 110000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPersonSit-0.6_Tags.asset",
+    "Detail": "双人坐姿站位，间距0.6m 初始旋转：角色A15° 角色B-15°",
+    "Type": "TwoPersonSit"
+  },
+  {
+    "ID": 120000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-TraR-2_Tags.asset",
+    "Detail": "三人三角站位站位，三人间距2m 初始旋转：角色A15° B角色 0°C角色-15°",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 130000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePersonSit-Line_Tags.asset",
+    "Detail": "三人坐姿站位，三人间距0.6m 初始旋转：角色A10° B角色0° C角色 -10°",
+    "Type": "ThreePersonSit"
+  },
+  {
+    "ID": 140000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-BasesRoom_Tags.asset",
+    "Detail": "四人站位，1003定制位置，初始旋转均为0°",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 160000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-roomtop_Tags.asset",
+    "Detail": "单人站位，天台和星瞳说话",
+    "Type": "Single"
+  },
+  {
+    "ID": 150000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-RestArea_Tags.asset",
+    "Detail": "四人站位,休息区定制场景",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 170000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-RoomTop_Tags.asset",
+    "Detail": "双人站位，天台和塔菲星瞳说话",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 190000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-RestRoom1L_Tags.asset",
+    "Detail": "单人站位，一楼训练区-星瞳打拳",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 200000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-QihaiRoom_Tags.asset",
+    "Detail": "双人站位，七海房间-星瞳出柜",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 220000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-StreetQiHai_Tags.asset",
+    "Detail": "单人站位，夜晚接自闭七海",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 230000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-StreetDongAili_Tags.asset",
+    "Detail": "单人站位，白天东爱璃",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 240000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-RoomTopTafeiXingTong_Tags.asset",
+    "Detail": "双人站位，塔菲星瞳天台彩蛋",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 250000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-StreetDayRun_Tags.asset",
+    "Detail": "三人站位，三人在街道跑步",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 260000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-GroupLivingRoomLive_Tags.asset",
+    "Detail": "双人站位，塔菲lulu团播",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 270000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-RoomTopSingShow_Tags.asset",
+    "Detail": "三人站位，天台歌唱秀",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 180000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-RestRoom2L_Tags.asset",
+    "Detail": "单人站位，二楼休息区-星瞳单人",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 210000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-RestRoom2L_Tags.asset",
+    "Detail": "三人站位，七海失踪时的休息区",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 280000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-PhotoWall_Tags.asset",
+    "Detail": "单人站位，照片墙（记得后续去改）",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 290000,
+    "FileName": "StationPlacementPresets/PlacementPreset_Nobody-BasesRoom_Tags.asset",
+    "Detail": "无人站位Demo",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 300000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-QiHai-XingTong-window_Tags.asset",
+    "Detail": "双人站位，录音室，录音室窗口",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 310000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-BeiZhanshi_Tags.asset",
+    "Detail": "四人站位，2011701 采访之后",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 311000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-2011701-2_Tags.asset",
+    "Detail": "四人站位，2011701 采访之后-2",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 312000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-2011701_1_Tags.asset",
+    "Detail": "四人站位，2011701采访之后-1",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 313000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-2011004_Tags.asset",
+    "Detail": "双人站位，2011004七海星瞳共同行动",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 314000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-2011005_Tags.asset",
+    "Detail": "双人站位，2011005七海星瞳共同行动",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 315000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-ShowLetter.asset",
+    "Detail": "单人站位，W4D1查看信封",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 320000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-XingTong-playphone_Tags.asset",
+    "Detail": "单人站位，休息室（坐沙发）",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 330000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-zoulan-yunyingA_Tags.asset",
+    "Detail": "单人站位，运营A走在走廊",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 340000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-Lulu-jidi-sofa_Tags.asset",
+    "Detail": "三人站位，基地，沙发区",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 350000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Lulu-room_Tags.asset",
+    "Detail": "双人站位，七海房间-lulu",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 360000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Xingtong-jidi-sofaqu_Tags.asset",
+    "Detail": "双人站位，基地，沙发正面",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 370000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Beizhan-sofa_Tags.asset",
+    "Detail": "双人站位，备战室，沙发",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 380000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-jidi-sad_Tags.asset",
+    "Detail": "四人站位，基地，沙发丧气",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 390000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Xingtong-roomtop_Tags.asset",
+    "Detail": "双人站位，天台，星瞳聊天",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 400000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-3010401_Tags.asset",
+    "Detail": "单人站位，3010401星瞳夜聊",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 410000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-PointMatch_Tags.asset",
+    "Detail": "单人站位，2011301积分比赛",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 411000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-2011301-2_Tags.asset",
+    "Detail": "单人站位，2011301积分比赛2",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 420000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-MatchOver_Tags.asset",
+    "Detail": "四人站位，2011601赛后采访",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 430000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-MatchOver2_Tags.asset",
+    "Detail": "四人站位，2011603塔菲归队赛后采访",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 440000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-MatchOver3_Tags.asset",
+    "Detail": "四人站位，2011603塔菲归队赛后采访-塔菲单人",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 441000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-MatchOver4_Tags.asset",
+    "Detail": "四人站位，2011603塔菲归队赛后采访-星瞳走掉",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 442000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FivePerson-2011601-3_Tags.asset",
+    "Detail": "五人站位，2011603塔菲归队赛后采访-总体",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 443000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FivePerson-2011601-4_Tags.asset",
+    "Detail": "五人站位，2011601赛后采访",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 444000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-3010801_Tags.asset",
+    "Detail": "单人站位，3010801星瞳出舱互动",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 445000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-7010402_Tags.asset",
+    "Detail": "单人站位，7010402调查任务遇到菜菜子",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 450000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-TaFei3-1_Tags.asset",
+    "Detail": "四人站位，2012501塔菲三剪一",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 455000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-3010601_Tags.asset",
+    "Detail": "双人站位，3010601星瞳梁文吵架",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 460000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-3010602_Tags.asset",
+    "Detail": "单人站位，3010602星瞳梁文吵架后续",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 470000,
+    "FileName": "StationPlacementPresets/PlacementPreset_Nobody-3010501_Tags.asset",
+    "Detail": "无人站位，3010501领队看论坛评论",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 480000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-2010601_Tags.asset",
+    "Detail": "单人站位，2010601催lulu",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 481000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-2011601-YunYingA_Tags.asset",
+    "Detail": "单人站位，2011601赛后采访-运营A",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 500000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-SignNote_Tags.asset",
+    "Detail": "三人站位，3010101签保密协议",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 510000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-Pick_Tags.asset",
+    "Detail": "三人站位，3010201星瞳捡笔",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 520000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-2010101Only_Tags.asset",
+    "Detail": "双人站位，2010101拆穿吵架（新捕）",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 521000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-2011101Only_Tags.asset",
+    "Detail": "双人站位，2011101星瞳夜聊（新捕，适配塔菲位置）",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 600000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Caicaizi-soulroom_Tags.asset",
+    "Detail": "双人站位，心理咨询室，菜菜子登场",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 610000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Street-lulu_Tags.asset",
+    "Detail": "双人站位，街道，露露丧气",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 620000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-Qihai-Xingtong-Beizhanshi_Tags.asset",
+    "Detail": "三人站位，运营介绍选手",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 630000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Roomtop-lightshow_Tags.asset",
+    "Detail": "双人站位，天台，灯光秀",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 640000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Jidi-chuanyue_Tags.asset",
+    "Detail": "双人站位，基地，穿越过来",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 650000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Tianxilou-Tafei_Tags.asset",
+    "Detail": "双人站位，天台（禧运楼），座位",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 660000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-QiHai-tiantai1_Tags.asset",
+    "Detail": "双人站位，天台七海",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 700000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-XT_BasesPiano3_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地钢琴坐姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 750000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-QH-BasesStairs_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地楼梯七海坐姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 800000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-Qihai_BasesStairs2_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地楼梯坐姿2",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 850000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-Qihai_WallSofa_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地照片墙沙发坐姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 710000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-DalBasesCabinet_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地柜子东爱璃站姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 720000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-TD_WallTV_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地照片墙电视站姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 730000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-BSY_WallSofa_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地照片墙沙发坐姿-白神遥",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 740000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-Naruru_BasesEntrance_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地玄关站姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 900000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-LULU_Tags.asset",
+    "Detail": "lulu天台",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 910000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-tiandou_Tags.asset",
+    "Detail": "恬豆待机",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 760000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-XT-BasesCabinet_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地柜子星瞳站姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 770000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-BSY-BasesCabinet_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地柜子白神遥站姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 780000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-TD-Run_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地楼梯恬豆路过",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 790000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-NRR-BasesPiano_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地lulu钢琴坐姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 810000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-test-NRR-sofa_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地沙发lulu坐姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 820000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-BasesPC_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地电脑坐姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 830000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-DAL-BasesSofa_Tags.asset",
+    "Detail": "单人站位，主界面待机，基地沙发东爱璃坐姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 840000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-TF-Room_Tags.asset",
+    "Detail": "单人站位，宿舍待机，塔菲",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2100000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-Qihai-Sit-Sofa_Tags.asset",
+    "Detail": "（临时）单人站位，2010401七海初疗",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2110000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-Xingtong_Tags.asset",
+    "Detail": "（临时）四人站位，3010201星瞳捡笔",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 680000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-jidi-TaFei3-1_Tags.asset",
+    "Detail": "四人站位，基地，3-1",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 690000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-QiHai-beach_Tags.asset",
+    "Detail": "双人站位，海滩，七海内心",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 860000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-XingTong-chugui_Tags.asset",
+    "Detail": "单人站位，星瞳出柜",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 870000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-QiHairoom-chugui_Tags.asset",
+    "Detail": "双人站位，七海房间，星瞳出柜-七海",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 880000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-Lulu-lastlight_Tags.asset",
+    "Detail": "单人站位，休息室，灯光秀后续",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 890000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-Lulu-sofa_Tags.asset",
+    "Detail": "单人站位，基地，沙发lulu",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 960000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Roomtop-Tafeilight_Tags.asset",
+    "Detail": "双人站位，天台，塔菲灯光秀",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 970000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Roomtop-lightQiHai_Tags.asset",
+    "Detail": "双人站位，天台，七海灯光秀",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 8600000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-2000201A_Tags.asset",
+    "Detail": "2000201推站位",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 8700000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-2000201B_Tags.asset",
+    "Detail": "2000201展示屏幕",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 8800000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-2000201C_Tags.asset",
+    "Detail": "2000201更衣室",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 8900000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-2000201D_Tags.asset",
+    "Detail": "2000201更衣室门口",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 9000000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-2000201E_Tags.asset",
+    "Detail": "2000201座舱前",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 9100000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-2000201F_Tags.asset",
+    "Detail": "2000201启动座舱",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 9200000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-2000201FAGU_Tags.asset",
+    "Detail": "2000201发箍动画",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9300000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-2000301A_Tags.asset",
+    "Detail": "单人站位，2000301菜菜子正面",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 9400000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-2000301B_Tags.asset",
+    "Detail": "单人站位，2000301菜菜子反面",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 9500000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-2000401_Tags.asset",
+    "Detail": "2000201穿越基地——运营敲门",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 9600000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FivePerson-2000201-all.asset",
+    "Detail": "2000201-all",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 980000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-Library-baopingan_Tags.asset",
+    "Detail": "单人站位，图书馆报平安",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 990000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-Room-lulu_Tags.asset",
+    "Detail": "单人站位，房间，lulu的梦想",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 920000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Lib_XTQH_Tags.asset",
+    "Detail": "双人，图书馆星瞳七海",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 930000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-Work-qihai_Tags.asset",
+    "Detail": "单人站位，办公区，七海请战",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 940000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-RoomTop_BSYDAL_Tags.asset",
+    "Detail": "双人，天台，白神遥东爱璃",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 950000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Live_XTLL_Tags.asset",
+    "Detail": "双人，团播，星瞳lulu",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1000000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Live_QHTD_Tags.asset",
+    "Detail": "双人，团播，七海恬豆",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 9140000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-5000914_Tags.asset",
+    "Detail": "四人站位，录音棚，表演训练",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9240000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-5000924_Tags.asset",
+    "Detail": "四人站位，图书馆，策略训练",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9340000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-5000934_Tags.asset",
+    "Detail": "四人站位，图书馆，策略训练2",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9440000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-5000944_Tags.asset",
+    "Detail": "四人站位，团播区，游戏回",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9540000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-5000954_Tags.asset",
+    "Detail": "四人站位，团播区，杂谈回",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9640000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-5000964_Tags.asset",
+    "Detail": "四人站位，街景，体能训练1",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1010000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Rec_TFXT_Tags.asset",
+    "Detail": "双人，录音，塔菲星瞳",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1020000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-street-lulu_Tags.asset",
+    "Detail": "单人站位，街道，找lulu",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1030000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-Waitingroom-yunyingA_Tags.asset",
+    "Detail": "单人站位，备战室，运营A",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1040000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-Fail_Tags.asset",
+    "Detail": "四人站位，基地，失败结算",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1050000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FivePerson-Win_Tags.asset",
+    "Detail": "五人站位，采访间，胜利结算",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 1060000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FivePerson-newWin_Tags.asset",
+    "Detail": "五人站位，采访间，胜利结算新",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 1070000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-newFail_Tags.asset",
+    "Detail": "四人站位，基地，失败结算新",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1080000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Dongaili-Computer_Tags.asset",
+    "Detail": "双人站位，东爱璃玩电脑",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1090000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Waitingroom-suxing_Tags.asset",
+    "Detail": "双人站位，备战室，七海苏醒",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1100000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-QiHairoom-guizi_Tags.asset",
+    "Detail": "双人站位，七海房间柜子",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 9040000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-5000904_Tags.asset",
+    "Detail": "四人站位，天台，直播才艺回",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9740000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-5000974_Tags.asset",
+    "Detail": "四人站位，基地，体能训练2",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9810000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-5000981_Tags.asset",
+    "Detail": "四人站位，禧运楼，白天休息",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1110000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-Roomtop-wanou_Tags.asset",
+    "Detail": "双人站位，天台星瞳送玩偶",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1120000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-Roomtop-cameralulu_Tags.asset",
+    "Detail": "单人站位，天台，lulu拿相机",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 9820000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-Psy_CCZ_Tags.asset",
+    "Detail": "单人站位，心理咨询室，菜菜子",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 9920000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-5000992_Tags.asset",
+    "Detail": "四人站位，街边，路边一条",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 59820000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-5000982_Tags.asset",
+    "Detail": "单人站位，房间，夜间疗愈",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 8500000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-12.29_Tags.asset",
+    "Detail": "单人站位，2000301修正",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 1130000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-ConferenceRoom_Sit_Tags.asset",
+    "Detail": "单人站位，会议室，坐在会议桌前的椅子上",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 12397000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-1012397_Tags.asset",
+    "Detail": "三人站位，房间，通用爆压",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 1140000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-victoryphoto_Tags.asset",
+    "Detail": "四人站位，采访间，胜利结算拍照",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1150000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-XingTong-gife_Tags.asset",
+    "Detail": "单人站位，备战室，星瞳（御姐体型）送礼物",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1160000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-failurePhoto_Tags.asset",
+    "Detail": "四人站位，基地门口，失败结算拍照",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1170000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-top-QiHai_Tags.asset",
+    "Detail": "单人站位，天台，近七海",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1180000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-10119_Tags.asset",
+    "Detail": "四人站位，二楼休息室，10119",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1190000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-10119-2_Tags.asset",
+    "Detail": "四人站位，二楼休息室，10119-2",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1200000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-1012398-yizi_Tags.asset",
+    "Detail": "单人站位，房间，通用爆压-椅子",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1210000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-1012397-chuang_Tags.asset",
+    "Detail": "单人站位，房间，通用爆压-床",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1220000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-1012399-guizi_Tags.asset",
+    "Detail": "单人站位，房间，通用爆压-柜子",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1230000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-XT_Room_Tags.asset",
+    "Detail": "单人站位，星瞳宿舍",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1240000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-waitingroom-victory.asset",
+    "Detail": "四人站位，备战室，w4胜利战后",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1250000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FivePerson-2021100_Tags.asset",
+    "Detail": "五人站位，基地沙发，救命工商",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 1260000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-2021104_Tags.asset",
+    "Detail": "单人站位，二楼休息区，雪糕离队-扇宝",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1270000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-2021302_Tags.asset",
+    "Detail": "四人站位，基地门口，运营上门",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1280000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-2021501_Tags.asset",
+    "Detail": "四人站位，基地沙发，战前讲话",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1290000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-Venue-LaoTan_Tags.asset",
+    "Detail": "单人站位，熔炉中心，老谭的比赛点评",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1300000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FivePerson-lifesavingbusiness_Tags.asset",
+    "Detail": "五人站位，沙发，救命工商2",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 1310000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-2021007_Tags.asset",
+    "Detail": "单人站位，有人上门",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1320000,
+    "FileName": "StationPlacementPresets/PlacementPreset_FourPerson-2020504_Tags.asset",
+    "Detail": "四人站位，二楼休息区，投票（下）",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1330000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-2020413_Tags.asset",
+    "Detail": "单人站位，卧室，宝宝肚肚打雷了",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1340000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-xuegao-qinpei_Tags.asset",
+    "Detail": "单人站位，基地二楼，雪糕的钦佩",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1350000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-2020501_Tags.asset",
+    "Detail": "三人站位，基地厨房，换人吧",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 1360000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-xuegao-zaodaoji-waitingroom_Tags.asset",
+    "Detail": "双人站位，战斗室，雪糕和早稻叽",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1370000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-zaodaojishanbao_Rooftop.asset",
+    "Detail": "双人站位，天台，早稻叽和扇宝交涉",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1380000,
+    "FileName": "StationPlacementPresets/PlacementPreset_TwoPerson-2021000_Tags.asset",
+    "Detail": "双人站位，基地门口，早稻叽归队",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1390000,
+    "FileName": "StationPlacementPresets/PlacementPreset_OnePerson-3010504_Tags.asset",
+    "Detail": "单人站位，禧运楼，塔菲个人本",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1400000,
+    "FileName": "StationPlacementPresets/PlacementPreset_ThreePerson-taffygerenben_Tags.asset",
+    "Detail": "四人站位，基地沙发塔菲个人本",
+    "Type": "FourPerson"
+  }
+]

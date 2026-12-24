@@ -1,0 +1,203 @@
+{
+  "id": 2012603,
+  "desc": "w3d2不安气泡-塔菲",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "90fdf2f7-2b09-4b16-8447-ee0d3d63d5ea",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.LoadSceneNode",
+                "_UID": "80bdb572-80a1-416f-bfd5-7e150f3f7de7",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "res": null,
+                "sceneType": 0,
+                "sceneID": 0,
+                "sceneGroupId": 0,
+                "nodeIndex": 2,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.SceneControlNode",
+                "_UID": "53ee61f9-461c-48af-8cff-827a3b1aabe5",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "nodeIndex": 3
+              },
+              {
+                "$type": "VGame.ModelView.DialogueNode",
+                "_UID": "beaecd3c-9506-4702-8f98-d130eeed78fb",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "res": "Dialogues/2012603/2012603_DialogueNode-1.prefab",
+                "choiceNams": [],
+                "sceneID": 0,
+                "characterSceneID": [],
+                "characterSlots": [
+                  {
+                    "CharacterEnum": 5,
+                    "AvatarType": 0,
+                    "SpeakerPosition": 1,
+                    "NpcCharacterEnum": 0,
+                    "LightTemplateID": 0
+                  },
+                  {
+                    "CharacterEnum": 0,
+                    "AvatarType": 0,
+                    "SpeakerPosition": 1,
+                    "NpcCharacterEnum": 0,
+                    "LightTemplateID": 0
+                  }
+                ],
+                "choiceIds": [],
+                "canSkip": true,
+                "hideSkipBtn": false,
+                "canTimeout": false,
+                "LoadingID": 0,
+                "stopType": 2,
+                "canRepeat": false,
+                "repeatChoice": false,
+                "repeatChoiceHide": false,
+                "CharacterConfigs": {},
+                "sceneGroupId": 0,
+                "branchNames": [],
+                "branchIDs": [],
+                "nodeIndex": 4,
+                "GraphIndex": 1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "517cb255-9bd6-44ba-a2ea-81d77b3ec06f",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 4,
+                "_inputPortValues": null,
+                "nodeIndex": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.CommonSkipEvent",
+                "_UID": "383ea7d6-b17b-46e1-925f-cf2f00751461",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 5,
+                "_inputPortValues": null,
+                "textID": 0
+              },
+              {
+                "$type": "VGame.ModelView.CultivationSceneIdNode",
+                "_UID": "a58299b0-a062-4ba3-b91d-a7be637e4fe4",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 6,
+                "_inputPortValues": null,
+                "nodeIndex": 7
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<UnityEngine.GameObject>",
+                "sourceNodeID": 1,
+                "_sourcePortID": "outScene",
+                "_targetPortID": "Value",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 3,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 4
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 5,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 4
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+                "sourceNodeID": 6,
+                "_sourcePortID": "SceneId",
+                "_targetPortID": "InitSceneID",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+                "sourceNodeID": 6,
+                "_sourcePortID": "SceneStateId",
+                "_targetPortID": "InitSceneStateID",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+                "sourceNodeID": 6,
+                "_sourcePortID": "WeatherId",
+                "_targetPortID": "InitWeatherID",
+                "targetNodeID": 1
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {}
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 1,
+          "_nodeCurIndex": 7
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {}
+  },
+  "storytype": 2
+}

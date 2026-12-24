@@ -1,0 +1,198 @@
+[
+  {
+    "id": 200101,
+    "scene_reskey": "Scenes/Story/Qihai_Room",
+    "additive_scene_reskeys": [],
+    "isDestoryImmediately": false,
+    "comment": "宿舍临时"
+  },
+  {
+    "id": 200102,
+    "scene_reskey": "Scenes/Story/123_GeneralRoom/123_GeneralRoom_Variant.prefab",
+    "additive_scene_reskeys": [
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "宿舍通用"
+  },
+  {
+    "id": 200103,
+    "scene_reskey": "Scenes/InBattle/101_Bases_Demo/101_baseroom_interface_bundle.prefab",
+    "additive_scene_reskeys": [
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "完整基地一楼"
+  },
+  {
+    "id": 200104,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Dongaili_bundle.prefab",
+    "additive_scene_reskeys": [
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "宿舍-东爱璃"
+  },
+  {
+    "id": 200105,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Tiandou_bundle.prefab",
+    "additive_scene_reskeys": [
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "宿舍-恬豆"
+  },
+  {
+    "id": 200106,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Xingtong_bundle.prefab",
+    "additive_scene_reskeys": [
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "宿舍-星瞳"
+  },
+  {
+    "id": 200107,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Qihai_bundle.prefab",
+    "additive_scene_reskeys": [
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "宿舍-七海"
+  },
+  {
+    "id": 200108,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Nalulu_bundle.prefab",
+    "additive_scene_reskeys": [
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "宿舍-lulu"
+  },
+  {
+    "id": 200109,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Tafei_bundle.prefab",
+    "additive_scene_reskeys": [
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "宿舍-塔菲"
+  },
+  {
+    "id": 200110,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Baishenyao_bundle.prefab",
+    "additive_scene_reskeys": [
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "宿舍-白神遥"
+  },
+  {
+    "id": 200200,
+    "scene_reskey": "Scenes/Story/301_Interface/301_Interface_pack_Variant.prefab",
+    "additive_scene_reskeys": [],
+    "isDestoryImmediately": false,
+    "comment": "角色详情场景"
+  },
+  {
+    "id": 200111,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Shanbao_night_bundle.prefab",
+    "additive_scene_reskeys": [],
+    "isDestoryImmediately": false,
+    "comment": "夜晚扇宝房间(废弃，请使用房间 夜间状态)"
+  },
+  {
+    "id": 200112,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Xingtong_night_bundle.prefab",
+    "additive_scene_reskeys": [],
+    "isDestoryImmediately": false,
+    "comment": "夜晚星瞳房间(废弃，请使用房间 夜间状态)"
+  },
+  {
+    "id": 200113,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Qihai_night_bundle.prefab",
+    "additive_scene_reskeys": [],
+    "isDestoryImmediately": false,
+    "comment": "夜晚七海房间(废弃，请使用房间 夜间状态)"
+  },
+  {
+    "id": 200114,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Dongaili_night_bundle.prefab",
+    "additive_scene_reskeys": [],
+    "isDestoryImmediately": false,
+    "comment": "夜晚东爱璃房间(废弃，请使用房间 夜间状态)"
+  },
+  {
+    "id": 200115,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Baishenyao_night_bundle.prefab",
+    "additive_scene_reskeys": [],
+    "isDestoryImmediately": false,
+    "comment": "夜晚白神遥房间(废弃，请使用房间 夜间状态)"
+  },
+  {
+    "id": 200116,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Tafei_night_bundle.prefab",
+    "additive_scene_reskeys": [],
+    "isDestoryImmediately": false,
+    "comment": "夜晚塔菲房间(废弃，请使用房间 夜间状态)"
+  },
+  {
+    "id": 200117,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Tiandou_night_bundle.prefab",
+    "additive_scene_reskeys": [],
+    "isDestoryImmediately": false,
+    "comment": "夜晚恬豆房间(废弃，请使用房间 夜间状态)"
+  },
+  {
+    "id": 200118,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Nalulu_night_bundle.prefab",
+    "additive_scene_reskeys": [],
+    "isDestoryImmediately": false,
+    "comment": "夜晚lulu房间(废弃，请使用房间 夜间状态)"
+  },
+  {
+    "id": 200119,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Shanbao_bundle.prefab",
+    "additive_scene_reskeys": [
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "宿舍-扇宝"
+  },
+  {
+    "id": 200120,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_XuanXiaoZhi_bundle.prefab",
+    "additive_scene_reskeys": [
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "宿舍-宣小纸"
+  },
+  {
+    "id": 200121,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_XueGao_bundle.prefab",
+    "additive_scene_reskeys": [
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "宿舍-雪糕"
+  },
+  {
+    "id": 200122,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_ZaoDaoJi_bundle.prefab",
+    "additive_scene_reskeys": [
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "宿舍-早稻叽"
+  },
+  {
+    "id": 200123,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_ZheYuanLuLu_bundle.prefab",
+    "additive_scene_reskeys": [
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "宿舍-折原露露"
+  }
+]

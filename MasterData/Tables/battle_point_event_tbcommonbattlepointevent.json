@@ -1,0 +1,330 @@
+[
+  {
+    "evt_id": 1,
+    "name": "格挡-轻",
+    "condition_list": [],
+    "action_list": [
+      {
+        "$type": "cfg.script.AT_AttackDamage",
+        "DmgType": 10
+      }
+    ]
+  },
+  {
+    "evt_id": 2,
+    "name": "格挡-中",
+    "condition_list": [],
+    "action_list": [
+      {
+        "$type": "cfg.script.AT_AttackDamage",
+        "DmgType": 10
+      }
+    ]
+  },
+  {
+    "evt_id": 3,
+    "name": "格挡-重",
+    "condition_list": [],
+    "action_list": [
+      {
+        "$type": "cfg.script.AT_AttackDamage",
+        "DmgType": 10
+      }
+    ]
+  },
+  {
+    "evt_id": 4,
+    "name": "格挡-推击",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 5,
+    "name": "受击",
+    "condition_list": [],
+    "action_list": [
+      {
+        "$type": "cfg.script.AT_AttackDamage",
+        "DmgType": 4
+      }
+    ]
+  },
+  {
+    "evt_id": 6,
+    "name": "浮空受击",
+    "condition_list": [],
+    "action_list": [
+      {
+        "$type": "cfg.script.AT_AttackDamage",
+        "DmgType": 4
+      }
+    ]
+  },
+  {
+    "evt_id": 7,
+    "name": "常规拼刀",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 8,
+    "name": "空中拼刀",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 9,
+    "name": "开场拼刀",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 10,
+    "name": "远程拼刀",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 11,
+    "name": "破防",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 12,
+    "name": "闪避",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 13,
+    "name": "QTE胜利",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 14,
+    "name": "QTE失败",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckBattleEnd",
+        "Invert": false
+      }
+    ],
+    "action_list": [
+      {
+        "$type": "cfg.script.AT_AttackDamage",
+        "DmgType": 21
+      }
+    ]
+  },
+  {
+    "evt_id": 15,
+    "name": "QTE平局",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 16,
+    "name": "切人格挡",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 17,
+    "name": "切人攻击",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 18,
+    "name": "援助攻击",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 19,
+    "name": "常规攻击",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 20,
+    "name": "奥义攻击",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 21,
+    "name": "远程攻击",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 22,
+    "name": "闪避反击",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 23,
+    "name": "技能攻击",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 24,
+    "name": "压制攻击",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 25,
+    "name": "大回合开始",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 26,
+    "name": "大回合结束",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 27,
+    "name": "数值升高-耐力",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 28,
+    "name": "数值升高-生命",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 29,
+    "name": "数值降低-耐力",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 30,
+    "name": "数值降低-生命",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 31,
+    "name": "开场QTE胜利",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 32,
+    "name": "开场QTE失败",
+    "condition_list": [],
+    "action_list": [
+      {
+        "$type": "cfg.script.AT_AttackDamage",
+        "DmgType": 4
+      }
+    ]
+  },
+  {
+    "evt_id": 33,
+    "name": "开场QTE平局",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 34,
+    "name": "QTE开始",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 35,
+    "name": "冲刺攻击",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 36,
+    "name": "常规位移",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 44,
+    "name": "触发回血",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 47,
+    "name": "触发回耐",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 48,
+    "name": "破防连击开始",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 60,
+    "name": "星瞳星损力攻击",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 30001,
+    "name": "技能UI显示开始",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 30002,
+    "name": "技能UI切换状态",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 30003,
+    "name": "技能UI效果触发",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 30004,
+    "name": "技能UI显示结束",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 30005,
+    "name": "技能开始特效",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 30006,
+    "name": "技能触发特效",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 1026,
+    "name": "奥义结束",
+    "condition_list": [],
+    "action_list": []
+  },
+  {
+    "evt_id": 1027,
+    "name": "视觉回合开启",
+    "condition_list": [],
+    "action_list": []
+  }
+]

@@ -1,0 +1,37 @@
+namespace cfg.Board
+{
+	public enum EChessNumericType
+	{
+		None,
+		Dodge,
+		Block,
+		Focus,
+		Crush,
+		Atk,
+		Def,
+		Hp,
+		AtkPct,
+		DefPct,
+		HpPct,
+		Heal,
+		Penetration,
+		Positive,
+		ManaGet,
+		MainAtk,
+		SupportAtk,
+		AdvantageModify,
+		DisAdvantageModify,
+		SupportDamageReduce,
+		DamageReduce,
+		DodgePct,
+		BlockPct,
+		FocusPct,
+		CrushPct,
+		AtkMulti,
+		FixedDmgAdd,
+		FixedDmgReduce,
+		ManaGetRatio,
+		PressurePenetration,
+		HpDamageReduction
+	}
+}

@@ -1,0 +1,6706 @@
+[
+  {
+    "id": 10001,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_hit_push_big",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10002,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_hit_push_mid",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10003,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_hit_push_small",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10004,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_hit_slice_big",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10005,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_hit_slice_mid",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10006,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_hit_slice_small",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10007,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_parry_push_big",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10008,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_parry_push_mid",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10009,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_parry_push_small",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10010,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_parry_slice_big",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10011,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_parry_slice_mid",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10012,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_parry_slice_small",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10013,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_swordplay_push_big",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10014,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_swordplay_push_mid",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10015,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_swordplay_push_small",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10016,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_swordplay_slice_big",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10017,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_swordplay_slice_mid",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10018,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_swordplay_slice_small",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 10019,
+    "Sounds": [
+      {
+        "event": "Play_object_battle_round_1",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10020,
+    "Sounds": [
+      {
+        "event": "Play_object_battle_round_2",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10021,
+    "Sounds": [
+      {
+        "event": "Play_object_battle_round_3",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10022,
+    "Sounds": [
+      {
+        "event": "Play_object_battle_round_4",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10023,
+    "Sounds": [
+      {
+        "event": "Play_object_battle_round_5",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10024,
+    "Sounds": [
+      {
+        "event": "Play_object_battle_round_1",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10025,
+    "Sounds": [
+      {
+        "event": "Play_object_battle_round_2",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10026,
+    "Sounds": [
+      {
+        "event": "Play_object_battle_round_3",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10028,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_in",
+        "bank": "ui_battle_former.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10029,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_out",
+        "bank": "ui_battle_former.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10030,
+    "Sounds": [
+      {
+        "event": "Play_amb_scene_preparation_room",
+        "bank": "amb_scene_room.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10031,
+    "Sounds": [
+      {
+        "event": "Play_amb_scene_basesdemo_day",
+        "bank": "amb_scene_room.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10032,
+    "Sounds": [
+      {
+        "event": "Play_amb_scene_generalroom_common_day",
+        "bank": "amb_scene_room.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10033,
+    "Sounds": [
+      {
+        "event": "Play_amb_scene_generalroom_common_night",
+        "bank": "amb_scene_room.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10034,
+    "Sounds": [
+      {
+        "event": "Play_amb_scene_waitingroom",
+        "bank": "amb_scene_room.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10035,
+    "Sounds": [
+      {
+        "event": "Play_amb_scene_restarea",
+        "bank": "amb_scene_room.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10036,
+    "Sounds": [
+      {
+        "event": "Play_amb_scene_rooftop_day",
+        "bank": "amb_scene_room.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 10037,
+    "Sounds": [
+      {
+        "event": "Play_amb_scene_rooftop_night",
+        "bank": "amb_scene_room.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 9999,
+    "Sounds": [
+      {
+        "event": "Play_ui_common_click",
+        "bank": "ui_common.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 30001,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_hit_push_big",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 4,
+        "play_cd": 100
+      }
+    ]
+  },
+  {
+    "id": 30002,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_malfunction_intostudio",
+        "bank": "ui_system_object.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30003,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_doorbell_hint",
+        "bank": "ui_system_object.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30004,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_chronos_into",
+        "bank": "ui_system_object.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30006,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_chronos_successful",
+        "bank": "ui_system_object.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30007,
+    "Sounds": [
+      {
+        "event": "Play_ui_narrative_common_camera_shutter",
+        "bank": "ui_narrative_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30008,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_confirm",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30009,
+    "Sounds": [
+      {
+        "event": "Play_ui_common_cancel",
+        "bank": "ui_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30010,
+    "Sounds": [
+      {
+        "event": "Play_ui_common_close",
+        "bank": "ui_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30011,
+    "Sounds": [
+      {
+        "event": "Play_ui_login_common_entrance_tiny",
+        "bank": "ui_login_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30012,
+    "Sounds": [
+      {
+        "event": "Play_ui_login_common_tab_switch",
+        "bank": "ui_login_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30013,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_entrance_large",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30014,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_entrance_middle",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30015,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_entrance_tiny",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30016,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_shop_enter",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30017,
+    "Sounds": [
+      {
+        "event": "Play_ui_common_guide_pop",
+        "bank": "ui_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30018,
+    "Sounds": [
+      {
+        "event": "Play_ui_common_guide_next",
+        "bank": "ui_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30019,
+    "Sounds": [
+      {
+        "event": "Play_ui_common_guide_end",
+        "bank": "ui_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30020,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_popup",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30021,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_char_square",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30022,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_char_circle",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30023,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_bubble",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30024,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_detail_pop",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30025,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_schedule_top",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30026,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_schedule_second",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30027,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_schedule_cancel",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30028,
+    "Sounds": [
+      {
+        "event": "Play_ui_common_back",
+        "bank": "ui_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30029,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_list_expansion",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30030,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_list_hide",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30031,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_pop_large_expansion",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30032,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_pop_large_detail",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30033,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_charmain_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30034,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_charmain_loop",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30035,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_charmain_out",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30036,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_get_pop_expansion",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30037,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_get_pop_fade",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30038,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_lucency_pop_expansion",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30039,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_lucency_pop_fade",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30040,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_select_small",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30041,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_select_middle",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30042,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_select_large",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30043,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_tab_switch",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30044,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_collect_pop",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30045,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_achievement_pop",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30046,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_leader_interface_pop",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30047,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_interface_expansion",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30048,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_agreement_card_expansion",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30049,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_agreement_card_check",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30050,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_shortage",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30051,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_power_roll",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30052,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_click",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30053,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_tab_switch_tiny",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30054,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_tab_switch_midle",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30055,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_tab_switch_large",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30056,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_entrance_tiny",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30057,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_entrance_middle",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30058,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_entrance_large",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30059,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_select_large",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30060,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_select_middle",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30061,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_select_small",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30062,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_close",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30063,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_confirm",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30064,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_account_interface_single",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30065,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_account_interface_overall",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30066,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_move_avatar_drag",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30067,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_move_avatar_put",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30068,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_move_card_drag",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30069,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_move_card_put",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30070,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_twinkle_single",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30071,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_twinkle_twice",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30072,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_twinkle_all",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30073,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_move_member_drag",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30074,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_move_member_put",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30075,
+    "Sounds": [
+      {
+        "event": "Play_ui_battlepre_checking_pop",
+        "bank": "ui_battlepre.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30076,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_tapping_large",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30077,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_tapping_middle",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30078,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_tapping_small",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30079,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_game_over",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30080,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_corebox_open",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30081,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_loading_schedule_enter",
+        "bank": "ui_system_loading.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30082,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_loading_schedule_enter_transition",
+        "bank": "ui_system_loading.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30083,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_loading_schedule_perform_transition",
+        "bank": "ui_system_loading.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30084,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_loading_schedule_entrance",
+        "bank": "ui_system_loading.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30085,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_loading_schedule_switch_daynight",
+        "bank": "ui_system_loading.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30086,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_loading_schedule_exit",
+        "bank": "ui_system_loading.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30087,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_loading_schedule_account_charsheet",
+        "bank": "ui_system_loading.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30088,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_loading_schedule_account_attribute_up",
+        "bank": "ui_system_loading.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30089,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_loading_schedule_account_teamdata",
+        "bank": "ui_system_loading.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30090,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_object_malfunction_small",
+        "bank": "ui_system_object.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30091,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_object_malfunction_middle",
+        "bank": "ui_system_object.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30092,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_object_malfunction_large",
+        "bank": "ui_system_object.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30093,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_object_error_alarm",
+        "bank": "ui_system_object.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30094,
+    "Sounds": [
+      {
+        "event": "Play_ui_battlepre_transition_enter",
+        "bank": "ui_battlepre.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30095,
+    "Sounds": [
+      {
+        "event": "Play_ui_battlepre_char_showing",
+        "bank": "ui_battlepre.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30096,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_emotion_finish",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30097,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_purchase_succeed",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30098,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_purchase_fail",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30099,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_refresh",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30100,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_break",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30101,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_assist",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30102,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_counter",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30103,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_chance",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30104,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_combo",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30105,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_strike",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30106,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_critical",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30107,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_block",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30108,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_miss",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30109,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_surehit",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30110,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_ap",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30111,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_damage_shield",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30112,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_damage_health",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30113,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_crp",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30114,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_hp",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30115,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_revive",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30116,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_words_buff",
+        "bank": "ui_battle_words.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30117,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_shop_select",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30118,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_phone_message_receive_outside",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30119,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_phone_message_receive_inside",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30120,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_phone_message_send_inside",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30121,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_phone_message_select_inside",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30122,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_account_interface_defeat",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30123,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_starlevel_upgrade",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30124,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_item_chess_up",
+        "bank": "ui_system_item.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30125,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_item_chess_down",
+        "bank": "ui_system_item.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30126,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_loading",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30127,
+    "Sounds": [
+      {
+        "event": "Play_ui_narrative_common_phonering_lp",
+        "bank": "ui_narrative_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30128,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_coach_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30129,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_favorite_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30130,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_gamerecord_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30131,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_glorycard_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30132,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_glorycard_teamdetail_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30133,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_glorycard_teamswitch",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30134,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_gloryjourney_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30135,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_growth_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30136,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_midspace_slide",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30137,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_myidol_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30138,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_myidol_exit",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30139,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_pvp_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30140,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_upgrade_card_done",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30141,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_upgrade_card_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30142,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_upgrade_card_preview",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30143,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_upgrade_fate_done",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30144,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_upgrade_fate_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30145,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_upgrade_level_done",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30146,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_upgrade_star_done",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30147,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_virtualroad_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30148,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_activity_7dayssignin_enter",
+        "bank": "ui_system_activity.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30149,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_activity_guidemanual_enter",
+        "bank": "ui_system_activity.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30150,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_activity_leadersignin_enter",
+        "bank": "ui_system_activity.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30151,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_activity_letter_enter",
+        "bank": "ui_system_activity.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30152,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_activity_moonshow_enter",
+        "bank": "ui_system_activity.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30153,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_activity_questionnaire_enter",
+        "bank": "ui_system_activity.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30154,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_activity_weeklytask_enter",
+        "bank": "ui_system_activity.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30155,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_charmain_zoom_in",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30156,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_charmain_zoom_out",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30157,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_adjust_enter",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30158,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_chardetail_enter",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30159,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_chardetail_exit",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30160,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_back",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30161,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_explopoint_detail",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30162,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_pre_enter",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30163,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_pre_exit",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30164,
+    "Sounds": [
+      {
+        "event": "Play_ui_battlepost_getpt",
+        "bank": "ui_battlepost.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30165,
+    "Sounds": [
+      {
+        "event": "Play_ui_battlepost_over_transition",
+        "bank": "ui_battlepost.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30166,
+    "Sounds": [
+      {
+        "event": "Play_ui_battlepost_score_enter",
+        "bank": "ui_battlepost.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30167,
+    "Sounds": [
+      {
+        "event": "Play_ui_battlepost_skilldetail_enter",
+        "bank": "ui_battlepost.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30168,
+    "Sounds": [
+      {
+        "event": "Play_ui_battlepost_winlose_transition",
+        "bank": "ui_battlepost.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30169,
+    "Sounds": [
+      {
+        "event": "Play_ui_common_guide_lucency",
+        "bank": "ui_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30170,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_achievement_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30171,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_card_record_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30172,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_char_pop_expansion",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30173,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_char_pop_fade",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30174,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_chronos_exit_night",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30175,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_chronos_into_night",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30176,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_chronos_successful_night",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30177,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_chronos_welcome",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30178,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_move_card_drag",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30179,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_move_card_put",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30180,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_chapter_unlock",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30181,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_unlock",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30182,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_remaindate_number",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30183,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_glorymemory_teamsave_drag",
+        "bank": "ui_system_script.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30184,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_restraint_state",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30185,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_glorymemory_teamsave_put",
+        "bank": "ui_system_script.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30186,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_glorymemory_teamsave_put_fail",
+        "bank": "ui_system_script.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30187,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_glorymemory_teamsave_put_success",
+        "bank": "ui_system_script.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30188,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_script_common_end_card_exp",
+        "bank": "ui_system_script.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30189,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_script_common_end_charrapport",
+        "bank": "ui_system_script.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30190,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_script_common_end_charsheet",
+        "bank": "ui_system_script.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30191,
+    "Sounds": [
+      {
+        "event": "Play_ui_common_guide_lucency_fade",
+        "bank": "ui_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30192,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_myidol_affection_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30193,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_activity_moonshow_challenge_char_switch",
+        "bank": "ui_system_activity.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30194,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_activity_moonshow_challenge_enter",
+        "bank": "ui_system_activity.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30195,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_activity_moonshow_finaltrial_enter",
+        "bank": "ui_system_activity.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30196,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_script_common_into_transition",
+        "bank": "ui_system_script.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30197,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_chosenmoment_popup_hide",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30198,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_chosenmoment_popup_show",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30199,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_virtualregistration",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30200,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_script_common_heal_end",
+        "bank": "ui_system_script.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30201,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_badge_drag",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30202,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_badge_put",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30203,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_char_put",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30204,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_char_unlock",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30205,
+    "Sounds": [
+      {
+        "event": "Play_object_battle_fightready_appear",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30206,
+    "Sounds": [
+      {
+        "event": "Play_object_battle_fightready_loading",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30207,
+    "Sounds": [
+      {
+        "event": "Play_object_battle_round_appear",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30208,
+    "Sounds": [
+      {
+        "event": "Play_object_battle_round_end",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30209,
+    "Sounds": [
+      {
+        "event": "Play_object_battle_round_start",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30210,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_match_success",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30211,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_popup",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30212,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_common_readytostart",
+        "bank": "ui_battle_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30213,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_corebox_confirm",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30214,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_corebox_detail",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30215,
+    "Sounds": [
+      {
+        "event": "Play_ui_battle_corebox_popup",
+        "bank": "ui_battle_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30216,
+    "Sounds": [
+      {
+        "event": "Play_ui_battlepost_promotion_result",
+        "bank": "ui_battlepost.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30217,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_balancetournament_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30218,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_balancetournament_exit",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30219,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_balancetournament_loading",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30220,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_balancetournament_vtypelist",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30221,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_charselect_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30222,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_coach_upgrade",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30223,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_common_arrangeachievement_pop",
+        "bank": "ui_system_common.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30224,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_gamerecord_switch",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30225,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_midspace_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30226,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_script_common_end_result",
+        "bank": "ui_system_script.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30227,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_startinject",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30228,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_team_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30229,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_team_switch",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30230,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_virtualleague_enter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30231,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_virtualregistration_error",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30232,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_virtualregistration_loading",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30233,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_pad_pickup",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30234,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_pad_putdown",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30235,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_photograph_ready",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30236,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_photograph_focusing",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30237,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_photograph_click",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30238,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_photograph_recognition_success",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30239,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_photograph_skip",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30240,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_photograph_shutter",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30241,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_chronos_loops",
+        "bank": "ui_system_object.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30242,
+    "Sounds": [
+      {
+        "event": "Play_ui_system_chronos_exit_successful_nigh",
+        "bank": "ui_system_components.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 30243,
+    "Sounds": [
+      {
+        "event": "Stop_ui_system_chronos_loops",
+        "bank": "ui_system_object.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 40001,
+    "Sounds": [
+      {
+        "event": "pause_all_audio_global",
+        "bank": "global.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 40002,
+    "Sounds": [
+      {
+        "event": "resume_all_audio_global",
+        "bank": "global.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 40003,
+    "Sounds": [
+      {
+        "event": "pause_music_global",
+        "bank": "music_common_event.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 40004,
+    "Sounds": [
+      {
+        "event": "resume_music_global",
+        "bank": "music_common_event.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50001,
+    "Sounds": [
+      {
+        "event": "Play_char_common_hurt_hit_push_big",
+        "bank": "char_common_hurt.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_object_battle_round_1",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_object_battle_round_2",
+        "bank": "object_battle_round.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50002,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_10103_CS_1020",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_10103_CS_1020",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50003,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_10104_CS_1030",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_10104_CS_1030",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50004,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_10105_CS_1031",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_10105_CS_1031",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50005,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_10106_CS_1023",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_10106_CS_1023",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50006,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_10501_CS_1021",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_10501_CS_1021",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50007,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_23401_CS_1024",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_23401_CS_1024",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50008,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_25701_CS_1022",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_25701_CS_1022",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50009,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_10101_CS_1019_a",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_10101_CS_1019_a",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50010,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_10102_CS_pv1pv2",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50011,
+    "Sounds": [
+      {
+        "event": "Play_sfx_jiesuo_CH_XINGTONG_1032",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_jiesuo_CH_XINGTONG_1032",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50012,
+    "Sounds": [
+      {
+        "event": "Play_sfx_jiesuo_CH_QIHAI_1033",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_jiesuo_CH_QIHAI_1033",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50013,
+    "Sounds": [
+      {
+        "event": "Play_sfx_jiesuo_CH_NARURU_1036",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_jiesuo_CH_NARURU_1036",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50014,
+    "Sounds": [
+      {
+        "event": "Play_sfx_jiesuo_CH_TAFEI_1037",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_jiesuo_CH_TAFEI_1037",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50015,
+    "Sounds": [
+      {
+        "event": "Play_sfx_jiesuo_CH_TIANDOU_1034",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_jiesuo_CH_TIANDOU_1034",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50016,
+    "Sounds": [
+      {
+        "event": "Play_sfx_jiesuo_CH_DONGAILI_1038",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_jiesuo_CH_DONGAILI_1038",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50017,
+    "Sounds": [
+      {
+        "event": "Play_sfx_jiesuo_CH_HARUKA_1035",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_jiesuo_CH_HARUKA_1035",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50018,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_10101_CS_1019_b",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50020,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_10601_CS_timeback",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50021,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_pv2_CS_1002",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_pv2_CS_1002",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50022,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_warningloading_CS_1010",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50023,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_25701_CS_1022_b",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50025,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_70103_CS_waitingroom",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50026,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_charmain_CS_unlock",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50027,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_pv2_CS_prewar",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50028,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_sidestory1_goclovers",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_sidestory1_goclovers",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50029,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_sidestory1_goodbye",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50030,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_sidestory1_lastday",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50031,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_26501_CS_1013",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_26501_CS_1013",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50032,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_26601_CS_1014",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_26601_CS_1014",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50033,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_26701_CS_1015",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_26701_CS_1015",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50034,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_26801_CS_1016",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_26801_CS_1016",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50035,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_30201_CS_1025",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_30201_CS_1025",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50036,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_30301_CS_1026",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_30301_CS_1026",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50037,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_30401_CS_1027",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_30401_CS_1027",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50038,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_30402_CS_1028",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50039,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_30403_CS_1029",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_30403_CS_1029",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50040,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_pv2_CS_1004",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_pv2_CS_1004",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50041,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_pv2_CS_prewar_15s",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50042,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_20101_CS_1011",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_20101_CS_1011",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50043,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_24101_CS_1010",
+        "bank": "sfx_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_24101_CS_1010",
+        "bank": "vo_video_online.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50044,
+    "Sounds": [
+      {
+        "event": "Play_vo_battle_tafei_90009001_pv2_huhe_06",
+        "bank": "vo_battle_tafei_90009001.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_char_tafei_90009001_assist_pv2_6012",
+        "bank": "char_tafei_90009001.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50085,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_dongaili_01",
+        "bank": "video_myidol_dongaili.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50086,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_dongaili_02",
+        "bank": "video_myidol_dongaili.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50087,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_dongaili_03",
+        "bank": "video_myidol_dongaili.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50088,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_nalulu_01",
+        "bank": "video_myidol_nalulu.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50089,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_nalulu_02",
+        "bank": "video_myidol_nalulu.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50090,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_nalulu_03",
+        "bank": "video_myidol_nalulu.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50091,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_qihai_01",
+        "bank": "video_myidol_qihai.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50092,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_qihai_02",
+        "bank": "video_myidol_qihai.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50093,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_qihai_03",
+        "bank": "video_myidol_qihai.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50094,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_shanbao_01",
+        "bank": "video_myidol_shanbao.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50095,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_shanbao_02",
+        "bank": "video_myidol_shanbao.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50096,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_shanbao_03",
+        "bank": "video_myidol_shanbao.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50097,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_tafei_01",
+        "bank": "video_myidol_tafei.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50098,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_tafei_02",
+        "bank": "video_myidol_tafei.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50099,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_tafei_03",
+        "bank": "video_myidol_tafei.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50100,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_tiandou_01",
+        "bank": "video_myidol_tiandou.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50101,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_tiandou_02",
+        "bank": "video_myidol_tiandou.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50102,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_tiandou_03",
+        "bank": "video_myidol_tiandou.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50103,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_xuegao_01",
+        "bank": "video_myidol_xuegao.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50104,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_xuegao_02",
+        "bank": "video_myidol_xuegao.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50105,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_xuegao_03",
+        "bank": "video_myidol_xuegao.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50106,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_zaodaoji_01",
+        "bank": "video_myidol_zaodaoji.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50107,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_zaodaoji_02",
+        "bank": "video_myidol_zaodaoji.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50108,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_zaodaoji_03",
+        "bank": "video_myidol_zaodaoji.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50109,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_xuanxiaozhi_01",
+        "bank": "video_myidol_xuanxiaozhi.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50110,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_xuanxiaozhi_02",
+        "bank": "video_myidol_xuanxiaozhi.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50111,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_xuanxiaozhi_03",
+        "bank": "video_myidol_xuanxiaozhi.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50112,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_zheyuanlulu_01",
+        "bank": "video_myidol_zheyuanlulu.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50113,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_zheyuanlulu_02",
+        "bank": "video_myidol_zheyuanlulu.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50114,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_zheyuanlulu_03",
+        "bank": "video_myidol_zheyuanlulu.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50115,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_xingtong_01",
+        "bank": "video_myidol_xingtong.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50116,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_xingtong_02",
+        "bank": "video_myidol_xingtong.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50117,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_xingtong_03",
+        "bank": "video_myidol_xingtong.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50118,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_baishenyao_01",
+        "bank": "video_myidol_baishenyao.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50119,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_baishenyao_02",
+        "bank": "video_myidol_baishenyao.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50121,
+    "Sounds": [
+      {
+        "event": "Play_video_myidol_yiwan_01",
+        "bank": "video_myidol_yiwan.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50200,
+    "Sounds": [
+      {
+        "event": "Play_stage_XT_001_main",
+        "bank": "stage_XT_001.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50201,
+    "Sounds": [
+      {
+        "event": "Play_stage_QH_001_main",
+        "bank": "stage_QH_001.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50202,
+    "Sounds": [
+      {
+        "event": "Play_stage_DAL_001_main",
+        "bank": "stage_DAL_001.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50060,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1060",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1060",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50061,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1061",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1061",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50062,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1063",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1063",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50063,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1064",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1064",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50064,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1065",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1065",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50065,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1066",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1066",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50066,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1067",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1067",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50067,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1068",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1068",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50068,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1069",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1069",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50069,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1070",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1070",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50070,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1071",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1071",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50071,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1072",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1072",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50072,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1073",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1073",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50073,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1075",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1075",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50074,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1076",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1076",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50075,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1077",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1077",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50076,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1078",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1078",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50077,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1079",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1079",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50045,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1044",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1044",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50046,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1045",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1045",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50047,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1046",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1046",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50048,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1047",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1047",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50049,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1048",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1048",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50050,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1049",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1049",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50051,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1050",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1050",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50052,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1051",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1051",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50053,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1053",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1053",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50054,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1054",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1054",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50055,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1055",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1055",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50056,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1056",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1056",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50057,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1057",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1057",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50058,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1058",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1058",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50059,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1059",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1059",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50122,
+    "Sounds": [
+      {
+        "event": "Play_char_nalulu_90007001_assist_animation_200009",
+        "bank": "combatstory.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50123,
+    "Sounds": [
+      {
+        "event": "Play_char_qihai_90004001_assist_animation_200009",
+        "bank": "combatstory.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50124,
+    "Sounds": [
+      {
+        "event": "Play_char_tafei_90009001_assist_animation_200009",
+        "bank": "combatstory.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50125,
+    "Sounds": [
+      {
+        "event": "Play_char_xingtong_90003001_assist_animation_200009",
+        "bank": "combatstory.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50078,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_tafei_02",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_tafei_02",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50079,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_tafei_04",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_tafei_04",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50080,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_qihai_01",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_qihai_01",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50081,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_qihai_02",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_qihai_02",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50082,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_qihai_04",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_qihai_04",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50083,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_lulu_02",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_lulu_02",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50084,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_lulu_04",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_lulu_04",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50126,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1072_xingtong",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1072_xingtong",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50127,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1072_taffy",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1072_taffy",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50128,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1072_nanami",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1072_nanami",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50129,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_1072_lulu",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_1072_lulu",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50130,
+    "Sounds": [
+      {
+        "event": "Play_vo_system_newyearletter_baishenyao",
+        "bank": "vo_system_newyearletter.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50131,
+    "Sounds": [
+      {
+        "event": "Play_vo_system_newyearletter_dongaili",
+        "bank": "vo_system_newyearletter.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50132,
+    "Sounds": [
+      {
+        "event": "Play_vo_system_newyearletter_lulu",
+        "bank": "vo_system_newyearletter.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50133,
+    "Sounds": [
+      {
+        "event": "Play_vo_system_newyearletter_qihai",
+        "bank": "vo_system_newyearletter.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50134,
+    "Sounds": [
+      {
+        "event": "Play_vo_system_newyearletter_shanbao",
+        "bank": "vo_system_newyearletter.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50135,
+    "Sounds": [
+      {
+        "event": "Play_vo_system_newyearletter_taffy",
+        "bank": "vo_system_newyearletter.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50136,
+    "Sounds": [
+      {
+        "event": "Play_vo_system_newyearletter_tiandou",
+        "bank": "vo_system_newyearletter.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50137,
+    "Sounds": [
+      {
+        "event": "Play_vo_system_newyearletter_xingtong",
+        "bank": "vo_system_newyearletter.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50138,
+    "Sounds": [
+      {
+        "event": "Play_vo_system_newyearletter_xuanxiaozhi",
+        "bank": "vo_system_newyearletter.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50139,
+    "Sounds": [
+      {
+        "event": "Play_vo_system_newyearletter_xuegao",
+        "bank": "vo_system_newyearletter.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50140,
+    "Sounds": [
+      {
+        "event": "Play_vo_system_newyearletter_yiwan",
+        "bank": "vo_system_newyearletter.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50141,
+    "Sounds": [
+      {
+        "event": "Play_vo_system_newyearletter_zaodoaji",
+        "bank": "vo_system_newyearletter.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50142,
+    "Sounds": [
+      {
+        "event": "Play_vo_system_newyearletter_zheyuanlulu",
+        "bank": "vo_system_newyearletter.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50143,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_timeback_B",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50144,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_timeback_C",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50145,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_prewar_15s_B",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50146,
+    "Sounds": [
+      {
+        "event": "Play_char_qihai_90004001_assist_animation_200007",
+        "bank": "combatstory.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 50147,
+    "Sounds": [
+      {
+        "event": "Play_sfx_A_CS_zhuangche",
+        "bank": "sfx_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      },
+      {
+        "event": "Play_vo_A_CS_zhuangche",
+        "bank": "vo_video_offline.bnk",
+        "event_type": 0,
+        "follow_type": 0,
+        "stop_fade_time": 0,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  }
+]

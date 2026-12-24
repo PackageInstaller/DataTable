@@ -1,0 +1,66 @@
+{
+  "name": null,
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+        "_UID": "139b3cb0-6135-4ce7-bcd9-af25bc4c638f",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideUnlockPanelNode",
+        "_UID": "b5f13228-5955-4b0a-92b7-8ba6b33be3de",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "Icon": "芯盒",
+        "UnlockTextID": 1400005,
+        "TitleTextID": 1420016,
+        "ContentTextID": 1420017,
+        "CheckpointStepId": 1,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+        "_UID": "8e3ecd85-8e61-42a7-8666-fd2ddf43d405",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Once",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 0,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

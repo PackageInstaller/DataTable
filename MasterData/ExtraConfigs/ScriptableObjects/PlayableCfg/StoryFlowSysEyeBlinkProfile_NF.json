@@ -1,0 +1,112 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2200357600602811905
+  },
+  "m_Name": "StoryFlowSysEyeBlinkProfile_NF",
+  "eyeClosureCoefficients": [
+    {
+      "bsName": "BaseLeftInTopEyelidMoveUp",
+      "leftCoefficient": 0.0845591202378273,
+      "rightCoefficient": 0.0
+    },
+    {
+      "bsName": "BaseRightInTopEyelidMoveUp",
+      "leftCoefficient": 0.0,
+      "rightCoefficient": 0.08456499874591827
+    },
+    {
+      "bsName": "BaseLeftInTopEyelidMoveDown",
+      "leftCoefficient": 0.03865627571940422,
+      "rightCoefficient": 0.0
+    },
+    {
+      "bsName": "BaseRightInTopEyelidMoveDown",
+      "leftCoefficient": 0.0,
+      "rightCoefficient": 0.03866466134786606
+    },
+    {
+      "bsName": "BaseLeftTopEyelidMoveUp",
+      "leftCoefficient": 0.09563490003347397,
+      "rightCoefficient": 0.0
+    },
+    {
+      "bsName": "BaseRightTopEyelidMoveUp",
+      "leftCoefficient": 0.0,
+      "rightCoefficient": 0.0956476479768753
+    },
+    {
+      "bsName": "BaseLeftTopEyelidMoveDown",
+      "leftCoefficient": 0.2650597393512726,
+      "rightCoefficient": 0.0
+    },
+    {
+      "bsName": "BaseRightTopEyelidMoveDown",
+      "leftCoefficient": 0.0,
+      "rightCoefficient": 0.26510465145111084
+    },
+    {
+      "bsName": "BaseLeftOutTopEyelidMoveUp",
+      "leftCoefficient": -0.11345154047012329,
+      "rightCoefficient": 0.0
+    },
+    {
+      "bsName": "BaseRightOutTopEyelidMoveUp",
+      "leftCoefficient": 0.0,
+      "rightCoefficient": -0.11346189677715302
+    },
+    {
+      "bsName": "BaseLeftOutTopEyelidMoveDown",
+      "leftCoefficient": 0.017966242507100105,
+      "rightCoefficient": 0.0
+    },
+    {
+      "bsName": "BaseRightOutTopEyelidMoveDown",
+      "leftCoefficient": 0.0,
+      "rightCoefficient": 0.017967568710446358
+    },
+    {
+      "bsName": "ExprLeftSmileEyeClose",
+      "leftCoefficient": 0.40181633830070496,
+      "rightCoefficient": 0.0
+    },
+    {
+      "bsName": "ExprRightSmileEyeClose",
+      "leftCoefficient": 0.0,
+      "rightCoefficient": 0.40173956751823425
+    },
+    {
+      "bsName": "ExprAnthomaniacEye",
+      "leftCoefficient": 0.5836131572723389,
+      "rightCoefficient": 0.5843957662582397
+    },
+    {
+      "bsName": "ExprEmptyEye",
+      "leftCoefficient": 0.08681253343820572,
+      "rightCoefficient": 0.08682017773389816
+    },
+    {
+      "bsName": "ExprEyelidUpFlatten",
+      "leftCoefficient": 0.16924725472927094,
+      "rightCoefficient": 0.16930118203163147
+    },
+    {
+      "bsName": "ExprEyeClose",
+      "leftCoefficient": 0.7325283288955688,
+      "rightCoefficient": 0.7325139045715332
+    }
+  ],
+  "minCloseEyeJudgeValue": 40.0,
+  "eventBlinkSpeed": 0.800000011920929,
+  "eventBlinkSpeedRandomStrength": 0.20000000298023224,
+  "eventBlinkCloseDuration": 0.0,
+  "eventBlinkCloseDurationRandomStrength": 0.10000000149011612,
+  "closureReferenceShapeName": "ExprEyeClose",
+  "closureLeftProbeShapeName": "BaseLeftTopEyelidMoveDown",
+  "closureRightProbeShapeName": "BaseRightTopEyelidMoveDown"
+}

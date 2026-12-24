@@ -1,0 +1,439 @@
+[
+  {
+    "ID": 10000000,
+    "name": "领队",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/2.png",
+    "profile": "我自己",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10005000,
+    "name": "星瞳",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_xingtong.png",
+    "profile": "总有一天，观众席都会是喜欢我的人",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10105000,
+    "name": "七海Nana7mi",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_qihai.png",
+    "profile": "一个喜欢鲨鱼的女高中生",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10200000,
+    "name": "AAA专业代练（工作号）",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_default.png",
+    "profile": "先赚他一个小目标！",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10305000,
+    "name": "恬豆发芽了",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_tiandou.png",
+    "profile": "禧运楼的老板娘",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10605000,
+    "name": "永雏塔菲",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_tafei.png",
+    "profile": "塔菲最喜欢雏草姬了",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10405000,
+    "name": "雫るる",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_naruru.png",
+    "profile": "对不起我是天才",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10505000,
+    "name": "东爱璃Lovely",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_dongaili.png",
+    "profile": "秧歌星我今天穿什么啊",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10805000,
+    "name": "白神遥Haruka",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_baishenyao.png",
+    "profile": "是一只努力的小海豹",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10705000,
+    "name": "菜菜子Nanako",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_caicaizi.png",
+    "profile": "？？？",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10905000,
+    "name": "虚环联赛官方运营",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_yunying.png",
+    "profile": "企业号",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10005001,
+    "name": "房产咨询小T",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_xingtong.png",
+    "profile": "总有一天，观众席都会是喜欢我的人",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 20000004,
+    "name": "霍华德",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/Tx_huohuade.png",
+    "profile": "摩莫斯战队诚邀您的加入",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 20000005,
+    "name": "时光塔罗",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_tarot.png",
+    "profile": "一对一专属塔罗解读",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 90000010,
+    "name": "虚环战队交流沟通",
+    "type": 1,
+    "icon": "",
+    "profile": "",
+    "parameter": [
+      10000000,
+      90000008,
+      20000004
+    ],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10006000,
+    "name": "Ybug",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_Ybug.png",
+    "profile": "正在后台摸鱼，请勿打扰",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 20000001,
+    "name": "AAA汇文社记者",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_huiwenshejizhe.png",
+    "profile": "长期征集素材，价格可谈",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 20000002,
+    "name": "靡音社",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_miyinshe.png",
+    "profile": "这个人很懒，没有留下任何签名",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 20000003,
+    "name": "Aaron记者",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_Aaronjizhe.png",
+    "profile": "这个人很懒，没有留下任何签名",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 90000000,
+    "name": "相亲相爱[无<size=24><sprite name=\"ic_star\"></size>]",
+    "type": 1,
+    "icon": "",
+    "profile": "",
+    "parameter": [
+      10405000,
+      10605000,
+      10105000,
+      10000000
+    ],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 90000001,
+    "name": "守望者[无<size=24><sprite name=\"ic_shark\"></size>]",
+    "type": 1,
+    "icon": "",
+    "profile": "",
+    "parameter": [
+      10405000,
+      10605000,
+      10005000,
+      10000000
+    ],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 90000002,
+    "name": "创始团队[无<size=24><sprite name=\"ic_clothes\"></size>]",
+    "type": 1,
+    "icon": "",
+    "profile": "",
+    "parameter": [
+      10005000,
+      10105000,
+      10000000
+    ],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 90000003,
+    "name": "星瞳、七海Nana7mi、雫る……",
+    "type": 1,
+    "icon": "",
+    "profile": "",
+    "parameter": [
+      10405000,
+      10605000,
+      10105000,
+      10000000,
+      10005000,
+      20000001,
+      20000002,
+      20000003
+    ],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 90000004,
+    "name": "Clovers!",
+    "type": 1,
+    "icon": "",
+    "profile": "",
+    "parameter": [
+      10405000,
+      10105000,
+      10005000,
+      10000000,
+      10605000
+    ],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 90000005,
+    "name": "没有**的小屋",
+    "type": 1,
+    "icon": "",
+    "profile": "",
+    "parameter": [
+      10105000,
+      10405000,
+      10000000
+    ],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10118010,
+    "name": "？？？",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_default.png",
+    "profile": "这个人很懒，没有留下任何签名",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10119010,
+    "name": "未知号码",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_default.png",
+    "profile": "这个人很懒，没有留下任何签名",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 90000006,
+    "name": "Clovers！",
+    "type": 1,
+    "icon": "",
+    "profile": "",
+    "parameter": [
+      10405000,
+      10105000,
+      10005000,
+      10000000
+    ],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 90000007,
+    "name": "星瞳 背调",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_xingtong.png",
+    "profile": "",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10105101,
+    "name": "UNKNOWN",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_default.png",
+    "profile": "有意思",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 90000008,
+    "name": "潘妮",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_panni.png",
+    "profile": "专业战队运营，工商合作请联系本人",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 90000009,
+    "name": "陌生男子",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_mystery.png",
+    "profile": "这个人很懒，没有留下任何签名",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10205000,
+    "name": "扇宝",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_shanbao.png",
+    "profile": "是扇宝不是SB！",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10905001,
+    "name": "早稻叽",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_zaodaoji.png",
+    "profile": "立志给人类带来幸福的恶魔",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10705001,
+    "name": "折原露露",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_zheyuanlulu.png",
+    "profile": "不许叫大哥",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 10805001,
+    "name": "雪糕cheese",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_xuegao.png",
+    "profile": "我智力没问题",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 11505000,
+    "name": "宣小纸不怕火",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_xuanxiaozhi.png",
+    "profile": "我真是服了",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 11505001,
+    "name": "唱诗班大家庭",
+    "type": 1,
+    "icon": "",
+    "profile": "",
+    "parameter": [
+      10000000,
+      10205000,
+      10705001,
+      10905001,
+      10805001
+    ],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 80000001,
+    "name": "养成队伍测试",
+    "type": 2,
+    "icon": "",
+    "profile": "",
+    "parameter": [
+      10200000
+    ],
+    "DynamicParameter": [
+      1,
+      2
+    ]
+  },
+  {
+    "ID": 80000002,
+    "name": "我们的战队！",
+    "type": 2,
+    "icon": "",
+    "profile": "",
+    "parameter": [
+      10000000
+    ],
+    "DynamicParameter": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "ID": 10906000,
+    "name": "老谭",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_renwu02.png",
+    "profile": "平平无奇的战队教练",
+    "parameter": [],
+    "DynamicParameter": []
+  },
+  {
+    "ID": 11605000,
+    "name": "伊万酱哒油",
+    "type": 0,
+    "icon": "Textures/PhoneAvatar/TX_yiwan.png",
+    "profile": "一个想给大家带来快乐的搞笑艺人",
+    "parameter": [],
+    "DynamicParameter": []
+  }
+]

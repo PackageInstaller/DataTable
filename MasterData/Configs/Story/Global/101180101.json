@@ -1,0 +1,410 @@
+{
+  "id": 101180101,
+  "desc": "第五周养成流程前消息",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "0906111c-56bb-4f61-89af-b923d3e87b69",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.OpenPhoneUINode",
+                "_UID": "b036157d-24fa-4516-9a0a-fe59ac5f3b85",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "panelName": "PhonePanel",
+                "reOpend": true,
+                "waitOpen": false,
+                "panelParam": [],
+                "senderID": 10105101,
+                "openCallPhone": false,
+                "enterCallDuring": false,
+                "showSkip": true,
+                "openPhoneMode": 0,
+                "playScanOpenAnim": true,
+                "nodeIndex": 2
+              },
+              {
+                "$type": "VGame.ModelView.SendTextNode",
+                "_UID": "c03afa47-581e-4147-b5a0-6e30d501f2a6",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "choiceIds": [
+                  101180102
+                ],
+                "choiceNames": [
+                  "怎么这周这么早？"
+                ],
+                "senderID": 10105101,
+                "reject": false,
+                "phoneTextID": 101180101,
+                "useMessageGroup": false,
+                "nodeIndex": 3,
+                "noticeRejectDelay": 3000,
+                "msgRead": false,
+                "msgDelayMS": 500,
+                "friendID": 10105101,
+                "toID": 10000000,
+                "skipAsDefault": false,
+                "msgOptionsDelayMS": 0,
+                "sendChoices": [
+                  true
+                ],
+                "isDynamicFriend": false,
+                "msgInputDelayMS": 1000
+              },
+              {
+                "$type": "VGame.ModelView.SendTextNode",
+                "_UID": "14c17fd4-230e-4aaf-a1b8-af4331d6367c",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "choiceIds": [],
+                "choiceNames": [],
+                "senderID": 10105101,
+                "reject": false,
+                "phoneTextID": 10118003,
+                "useMessageGroup": false,
+                "nodeIndex": 4,
+                "noticeRejectDelay": -1,
+                "msgRead": false,
+                "msgDelayMS": 500,
+                "friendID": 10105101,
+                "toID": 10000000,
+                "skipAsDefault": false,
+                "msgOptionsDelayMS": 0,
+                "sendChoices": [],
+                "isDynamicFriend": false,
+                "msgInputDelayMS": 800
+              },
+              {
+                "$type": "VGame.ModelView.SendTextNode",
+                "_UID": "1b4fcfa9-83d2-4391-b729-fb9c58f4de5d",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 4,
+                "_inputPortValues": null,
+                "choiceIds": [
+                  10118005
+                ],
+                "choiceNames": [
+                  "有点眼熟……"
+                ],
+                "senderID": 10105101,
+                "reject": false,
+                "phoneTextID": 10118004,
+                "useMessageGroup": false,
+                "nodeIndex": 6,
+                "noticeRejectDelay": -1,
+                "msgRead": false,
+                "msgDelayMS": 500,
+                "friendID": 10105101,
+                "toID": 10000000,
+                "skipAsDefault": false,
+                "msgOptionsDelayMS": 0,
+                "sendChoices": [
+                  true
+                ],
+                "isDynamicFriend": false,
+                "msgInputDelayMS": 800
+              },
+              {
+                "$type": "VGame.ModelView.SendTextNode",
+                "_UID": "a8865fdc-6c19-4db7-adbf-6f1c513104e0",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 5,
+                "_inputPortValues": null,
+                "choiceIds": [],
+                "choiceNames": [],
+                "senderID": 10105101,
+                "reject": false,
+                "phoneTextID": 10118006,
+                "useMessageGroup": false,
+                "nodeIndex": 7,
+                "noticeRejectDelay": -1,
+                "msgRead": false,
+                "msgDelayMS": 500,
+                "friendID": 10105101,
+                "toID": 10000000,
+                "skipAsDefault": false,
+                "msgOptionsDelayMS": 0,
+                "sendChoices": [],
+                "isDynamicFriend": false,
+                "msgInputDelayMS": 800
+              },
+              {
+                "$type": "VGame.ModelView.SendTextNode",
+                "_UID": "eb230dda-a2fa-4a43-9c50-0b9fdabdffe3",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 6,
+                "_inputPortValues": null,
+                "choiceIds": [],
+                "choiceNames": [],
+                "senderID": 10105101,
+                "reject": false,
+                "phoneTextID": 10118007,
+                "useMessageGroup": false,
+                "nodeIndex": 8,
+                "noticeRejectDelay": -1,
+                "msgRead": false,
+                "msgDelayMS": 500,
+                "friendID": 10105101,
+                "toID": 10000000,
+                "skipAsDefault": false,
+                "msgOptionsDelayMS": 0,
+                "sendChoices": [],
+                "isDynamicFriend": false,
+                "msgInputDelayMS": 1000
+              },
+              {
+                "$type": "VGame.ModelView.SendTextNode",
+                "_UID": "3900c332-84e7-43b0-a8f0-49dc12249158",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 7,
+                "_inputPortValues": null,
+                "choiceIds": [
+                  10118009
+                ],
+                "choiceNames": [
+                  "那我该怎么办？"
+                ],
+                "senderID": 10105101,
+                "reject": false,
+                "phoneTextID": 10118008,
+                "useMessageGroup": false,
+                "nodeIndex": 9,
+                "noticeRejectDelay": -1,
+                "msgRead": false,
+                "msgDelayMS": 500,
+                "friendID": 10105101,
+                "toID": 10000000,
+                "skipAsDefault": false,
+                "msgOptionsDelayMS": 0,
+                "sendChoices": [
+                  true
+                ],
+                "isDynamicFriend": false,
+                "msgInputDelayMS": 900
+              },
+              {
+                "$type": "VGame.ModelView.SendTextNode",
+                "_UID": "16e84b78-e18c-4de6-a962-d7910c87dc18",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 8,
+                "_inputPortValues": null,
+                "choiceIds": [],
+                "choiceNames": [],
+                "senderID": 10105101,
+                "reject": false,
+                "phoneTextID": 10118010,
+                "useMessageGroup": false,
+                "nodeIndex": 10,
+                "noticeRejectDelay": -1,
+                "msgRead": false,
+                "msgDelayMS": 500,
+                "friendID": 10105101,
+                "toID": 10000000,
+                "skipAsDefault": false,
+                "msgOptionsDelayMS": 0,
+                "sendChoices": [],
+                "isDynamicFriend": false,
+                "msgInputDelayMS": 1000
+              },
+              {
+                "$type": "VGame.ModelView.SendWithdrawNode",
+                "_UID": "641b202c-f8ce-43a7-b3d7-736201d93c29",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 9,
+                "_inputPortValues": null,
+                "choiceIds": [],
+                "choiceNames": [],
+                "senderID": 10105101,
+                "reject": false,
+                "withdrawIDstrs": [
+                  "5613421977359895416"
+                ],
+                "nodeIndex": 11,
+                "noticeRejectDelay": -1,
+                "msgRead": false,
+                "msgDelayMS": 0,
+                "friendID": 10105101,
+                "toID": 10000000,
+                "skipAsDefault": false,
+                "msgOptionsDelayMS": 0,
+                "sendChoices": [],
+                "isDynamicFriend": false,
+                "msgInputDelayMS": 600
+              },
+              {
+                "$type": "VGame.ModelView.SendTextNode",
+                "_UID": "040b63e1-ee83-41d2-9a8a-14147dac226e",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 10,
+                "_inputPortValues": null,
+                "choiceIds": [
+                  10118013
+                ],
+                "choiceNames": [
+                  "好的，谢谢提醒！"
+                ],
+                "senderID": 10105101,
+                "reject": false,
+                "phoneTextID": 10118012,
+                "useMessageGroup": false,
+                "nodeIndex": 12,
+                "noticeRejectDelay": -1,
+                "msgRead": false,
+                "msgDelayMS": 500,
+                "friendID": 10105101,
+                "toID": 10000000,
+                "skipAsDefault": false,
+                "msgOptionsDelayMS": 0,
+                "sendChoices": [
+                  true
+                ],
+                "isDynamicFriend": false,
+                "msgInputDelayMS": 1000
+              },
+              {
+                "$type": "VGame.ModelView.PhoneFinishNode",
+                "_UID": "3d0d196e-94c0-45bb-a8ba-e1625f9c38f9",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 11,
+                "_inputPortValues": null,
+                "nodeIndex": 5
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 2,
+                "_sourcePortID": "101180102",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 3,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 4
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 4,
+                "_sourcePortID": "10118005",
+                "_targetPortID": "In",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 5,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 6
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 6,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 7
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 7,
+                "_sourcePortID": "10118009",
+                "_targetPortID": "In",
+                "targetNodeID": 8
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 8,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 9
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 9,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 10
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 10,
+                "_sourcePortID": "10118013",
+                "_targetPortID": "In",
+                "targetNodeID": 11
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {}
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 0,
+          "_nodeCurIndex": 12
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {}
+  },
+  "storytype": 1
+}

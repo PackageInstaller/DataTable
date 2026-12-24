@@ -1,0 +1,22 @@
+namespace System.Diagnostics
+{
+	public class CorrelationManager
+	{
+		public Stack LogicalOperationStack => GetLogicalOperationStack();
+
+		internal CorrelationManager()
+		{
+		}
+
+		private Stack GetLogicalOperationStack()
+		{
+			Stack stack = CallContext.LogicalGetData("System.Diagnostics.Trace.CorrelationManagerSlot") as Stack;
+			if (stack == null)
+			{
+				stack = new Stack();
+				CallContext.LogicalSetData("System.Diagnostics.Trace.CorrelationManagerSlot", stack);
+			}
+			return stack;
+		}
+	}
+}

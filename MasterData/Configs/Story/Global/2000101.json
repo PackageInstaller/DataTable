@@ -1,0 +1,607 @@
+{
+  "id": 2000101,
+  "desc": "序章（注册前）",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "f7d9a05b-5296-4fc3-be28-5c796b8ae119",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.OpenUINode",
+                "_UID": "a10d5532-f2d1-4a03-bb77-2dcd660e74a7",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "panelName": "BottomBackgroundPanel",
+                "reOpend": false,
+                "waitOpen": false,
+                "panelParam": [],
+                "nodeIndex": 2
+              },
+              {
+                "$type": "VGame.ModelView.CloseUINode",
+                "_UID": "e85f1a0a-ae2b-43f6-b501-68d2ca423c4a",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "UIName": "LoginPanel",
+                "Delay": 0.5,
+                "nodeIndex": 3
+              },
+              {
+                "$type": "VGame.ModelView.SetDelayFinishNode",
+                "_UID": "9ff23912-69b9-4538-9157-b8c1a52a339d",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "Delay": 0,
+                "nodeIndex": 4
+              },
+              {
+                "$type": "VGame.ModelView.VideoUINode",
+                "_UID": "f4391559-3336-402a-aa26-41a5f3704887",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 4,
+                "_inputPortValues": null,
+                "videoSource": 1,
+                "Video": null,
+                "videoUrl": "Video/Cutscene/OfflineStory/Chapter0Start_0105_A.mp4",
+                "DelayClose": false,
+                "canSkip": false,
+                "fadeIn": 0.0,
+                "fadeOut": 0.0,
+                "fadeMode": 0,
+                "triggerOutOnFadeOutStart": false,
+                "nodeIndex": 5
+              },
+              {
+                "$type": "VGame.ModelView.ShortVideoNode",
+                "_UID": "99a138b7-3f17-4458-9175-1b00bd965067",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 5,
+                "_inputPortValues": null,
+                "ShortVideoList": [
+                  {
+                    "Name": "星瞳_official",
+                    "FansNum": 1084000,
+                    "soundID": 50009,
+                    "videoSource": 1,
+                    "Video": null,
+                    "videoUrl": "Video/Cutscene/OfflineStory/Chapter0Start_0105_B.mp4",
+                    "Image": "Textures/PhoneAvatar/TX_xingtong.png",
+                    "Desc": "歌会压轴曲目，星瞳最新舞台回归作《禁忌朱丽叶》！",
+                    "ViewCount": 2568,
+                    "Tag": true,
+                    "LikeCount": 1309,
+                    "CoinCount": 327,
+                    "CollectCount": 519,
+                    "BulletID": 0
+                  },
+                  {
+                    "Name": "东爱璃Lovely",
+                    "FansNum": 289000,
+                    "soundID": 0,
+                    "videoSource": 1,
+                    "Video": "Textures/video/Test/cgmovie3.mp4",
+                    "videoUrl": "Video/Cutscene/OfflineStory/geziyao_0131.mp4",
+                    "Image": "Textures/PhoneAvatar/TX_dongaili.png",
+                    "Desc": "鸽子摇教程来啦！和我一起拉布拉布拉布里吧！",
+                    "ViewCount": 430000,
+                    "Tag": true,
+                    "LikeCount": 28000,
+                    "CoinCount": 3389,
+                    "CollectCount": 1295,
+                    "BulletID": 99992
+                  },
+                  {
+                    "Name": "七海Nana7mi",
+                    "FansNum": 1091000,
+                    "soundID": 0,
+                    "videoSource": 1,
+                    "Video": "Textures/video/Test/cgmovie2.mp4",
+                    "videoUrl": "Video/Cutscene/OfflineStory/1020_V003_0127.mp4",
+                    "Image": "Textures/PhoneAvatar/TX_qihai.png",
+                    "Desc": "饮料没翻纯享版 #虚拟偶像# #美食# #Anime girl# #纯享版# #街舞#",
+                    "ViewCount": 773000,
+                    "Tag": false,
+                    "LikeCount": 15000,
+                    "CoinCount": 7366,
+                    "CollectCount": 3870,
+                    "BulletID": 99999
+                  },
+                  {
+                    "Name": "虚环工具人",
+                    "FansNum": 2800000,
+                    "soundID": 50010,
+                    "videoSource": 1,
+                    "Video": null,
+                    "videoUrl": "Video/Cutscene/OfflineStory/PV1PV2cut.mp4",
+                    "Image": "Textures/PhoneAvatar/TX_yunying.png",
+                    "Desc": "虚环比赛精彩集锦，看见你喜欢的选手了吗？",
+                    "ViewCount": 920000,
+                    "Tag": false,
+                    "LikeCount": 14389,
+                    "CoinCount": 3122,
+                    "CollectCount": 8978,
+                    "BulletID": 99997
+                  }
+                ],
+                "nodeIndex": 6
+              },
+              {
+                "$type": "VGame.ModelView.CutToNode",
+                "_UID": "9fda397f-888c-4ce2-a1bb-9afe9609d104",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 6,
+                "_inputPortValues": null,
+                "cutToType": 3,
+                "fadeDuration": 1.0,
+                "closeImmediately": true,
+                "openHackEffect": true,
+                "nodeIndex": 7
+              },
+              {
+                "$type": "VGame.ModelView.BulletScreenCommentNode",
+                "_UID": "70cc60f6-7005-4f20-aef0-e41251f97c69",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 7,
+                "_inputPortValues": null,
+                "BulletID": 99998,
+                "Open": true,
+                "TopOffsetY": 0,
+                "ShowBottom": true,
+                "ShowGiftBtn": false,
+                "nodeIndex": 8
+              },
+              {
+                "$type": "VGame.ModelView.EnterLiveRoomNode",
+                "_UID": "aa544fc3-43fb-4db7-b83c-1c5eb7b22581",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 8,
+                "_inputPortValues": null,
+                "NameID": 900044,
+                "ImgBg": "Textures/PhoneAvatar/TX_yunying.png",
+                "nodeIndex": 9
+              },
+              {
+                "$type": "VGame.ModelView.BulletScreenCommentNode",
+                "_UID": "e8465ba7-7426-4139-868c-c406bc99bfd1",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 9,
+                "_inputPortValues": null,
+                "BulletID": 99996,
+                "Open": true,
+                "TopOffsetY": -140,
+                "ShowBottom": true,
+                "ShowGiftBtn": true,
+                "nodeIndex": 10
+              },
+              {
+                "$type": "VGame.ModelView.LiveRoomNode",
+                "_UID": "7308933a-415d-4f95-bdd1-01a763ef9891",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 10,
+                "_inputPortValues": null,
+                "Data": {
+                  "Name": "虚环联赛官方频道",
+                  "FansNum": 18923000,
+                  "videoSource": 1,
+                  "Video": "Textures/video/Test/cgmovie2.mp4",
+                  "videoUrl": "Video/Cutscene/OfflineStory/1031_A_0127.mp4",
+                  "Image": "Textures/PhoneAvatar/TX_yunying.png",
+                  "ViewCount": 802329,
+                  "CaptainCount": 13891,
+                  "Image0": "Textures/PhoneAvatar/TX_dongwu02.png",
+                  "Image1": "Textures/PhoneAvatar/TX_renwu01.png",
+                  "Image2": "Textures/PhoneAvatar/TX_dongwu04.png",
+                  "Image3": "Textures/PhoneAvatar/TX_renwu02.png",
+                  "ImageBlocker": "Textures/LiveRoom/LiveRoomALast.png",
+                  "Loop": false
+                },
+                "WithTinyLuckyMoment": false,
+                "TinyLuckyMomentCountdownOffset": 0,
+                "nodeIndex": 11
+              },
+              {
+                "$type": "VGame.ModelView.BulletScreenCommentNode",
+                "_UID": "6f4d95db-e7f3-4376-a3d9-d429b83e3aaa",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 11,
+                "_inputPortValues": null,
+                "BulletID": 99995,
+                "Open": true,
+                "TopOffsetY": -140,
+                "ShowBottom": true,
+                "ShowGiftBtn": true,
+                "nodeIndex": 12
+              },
+              {
+                "$type": "VGame.ModelView.LuckyMomentNode",
+                "_UID": "40b8875b-6283-4f7f-9ab2-b65db3413369",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 12,
+                "_inputPortValues": null,
+                "Stage": 0,
+                "Content": 900055,
+                "Option1": 900056,
+                "Option2": 900057,
+                "Option3": 0,
+                "Data": {
+                  "Name": "虚环联赛官方频道",
+                  "FansNum": 18923000,
+                  "videoSource": 1,
+                  "Video": "Textures/video/Test/cgmovie2.mp4",
+                  "videoUrl": "Video/Cutscene/OfflineStory/1031_C_1027.mp4",
+                  "Image": "Textures/PhoneAvatar/TX_yunying.png",
+                  "ViewCount": 802329,
+                  "CaptainCount": 13891,
+                  "Image0": "Textures/PhoneAvatar/TX_dongwu02.png",
+                  "Image1": "Textures/PhoneAvatar/TX_renwu01.png",
+                  "Image2": "Textures/PhoneAvatar/TX_dongwu04.png",
+                  "Image3": "Textures/PhoneAvatar/TX_renwu02.png",
+                  "ImageBlocker": "Textures/LiveRoom/LiveRoomBFirst.png",
+                  "Loop": true
+                },
+                "LastNode": false,
+                "nodeIndex": 13
+              },
+              {
+                "$type": "VGame.ModelView.BulletScreenCommentNode",
+                "_UID": "ab3c20f2-2653-4ac7-8f91-446878a63b89",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 13,
+                "_inputPortValues": null,
+                "BulletID": 99994,
+                "Open": true,
+                "TopOffsetY": -140,
+                "ShowBottom": true,
+                "ShowGiftBtn": true,
+                "nodeIndex": 14
+              },
+              {
+                "$type": "VGame.ModelView.LiveRoomNode",
+                "_UID": "58e5ecfe-e899-4566-af6f-21819a691f95",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 14,
+                "_inputPortValues": null,
+                "Data": {
+                  "Name": "虚环联赛官方频道",
+                  "FansNum": 18923000,
+                  "videoSource": 1,
+                  "Video": "Textures/video/Test/cgmovie2.mp4",
+                  "videoUrl": "Video/Cutscene/OfflineStory/1031_B_0127.mp4",
+                  "Image": "Textures/PhoneAvatar/TX_yunying.png",
+                  "ViewCount": 802329,
+                  "CaptainCount": 13891,
+                  "Image0": "Textures/PhoneAvatar/TX_dongwu02.png",
+                  "Image1": "Textures/PhoneAvatar/TX_renwu01.png",
+                  "Image2": "Textures/PhoneAvatar/TX_dongwu04.png",
+                  "Image3": "Textures/PhoneAvatar/TX_renwu02.png",
+                  "ImageBlocker": "Textures/LiveRoom/LiveRoomBLast.png",
+                  "Loop": false
+                },
+                "WithTinyLuckyMoment": true,
+                "TinyLuckyMomentCountdownOffset": -3,
+                "nodeIndex": 15
+              },
+              {
+                "$type": "VGame.ModelView.BulletScreenCommentNode",
+                "_UID": "886ce5a3-3445-4ddf-976c-ddd3fd4bfdca",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 15,
+                "_inputPortValues": null,
+                "BulletID": 99993,
+                "Open": true,
+                "TopOffsetY": -140,
+                "ShowBottom": true,
+                "ShowGiftBtn": true,
+                "nodeIndex": 16
+              },
+              {
+                "$type": "VGame.ModelView.LuckyMomentNode",
+                "_UID": "c17ef55f-09b3-43b9-b2cf-71ce8d6d1836",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 16,
+                "_inputPortValues": null,
+                "Stage": 1,
+                "Content": 900058,
+                "Option1": 0,
+                "Option2": 0,
+                "Option3": 900059,
+                "Data": {
+                  "Name": "虚环联赛官方频道",
+                  "FansNum": 18923000,
+                  "videoSource": 1,
+                  "Video": "Textures/video/Test/cgmovie2.mp4",
+                  "videoUrl": "Video/Cutscene/OfflineStory/1031_C_1027.mp4",
+                  "Image": "Textures/PhoneAvatar/TX_yunying.png",
+                  "ViewCount": 802329,
+                  "CaptainCount": 13891,
+                  "Image0": "Textures/PhoneAvatar/TX_dongwu02.png",
+                  "Image1": "Textures/PhoneAvatar/TX_renwu01.png",
+                  "Image2": "Textures/PhoneAvatar/TX_dongwu04.png",
+                  "Image3": "Textures/PhoneAvatar/TX_renwu02.png",
+                  "ImageBlocker": "LiveRoom/LiveRoomBLast",
+                  "Loop": true
+                },
+                "LastNode": true,
+                "nodeIndex": 17
+              },
+              {
+                "$type": "VGame.ModelView.BulletScreenCommentNode",
+                "_UID": "f3ae4952-292a-41f4-a139-f4f48fa31830",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 17,
+                "_inputPortValues": null,
+                "BulletID": 99999,
+                "Open": false,
+                "TopOffsetY": -140,
+                "ShowBottom": true,
+                "ShowGiftBtn": true,
+                "nodeIndex": 18
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "807f9fab-77d5-4f28-807a-336bf866998b",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 18,
+                "_inputPortValues": null,
+                "nodeIndex": 19
+              },
+              {
+                "$type": "VGame.ModelView.CutToNode",
+                "_UID": "9a68fccc-df27-4a3b-9874-ab55f87cfb60",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 19,
+                "_inputPortValues": null,
+                "cutToType": 1,
+                "fadeDuration": 1.0,
+                "closeImmediately": false,
+                "openHackEffect": false,
+                "nodeIndex": 20
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 2,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 3,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 4
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 4,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 5,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 6
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 6,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 7
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+                "sourceNodeID": 6,
+                "_sourcePortID": "valueOut",
+                "_targetPortID": "volumnId",
+                "targetNodeID": 8
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 7,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 8
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 8,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 9
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 9,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 10
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 10,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 11
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 11,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 12
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 12,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 13
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 13,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 14
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 14,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 15
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 15,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 16
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 16,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 17
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 17,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 18
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {
+                "DELAY_FINISH_IN_SECONDS": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Int32>",
+                  "_name": "DELAY_FINISH_IN_SECONDS",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 0,
+                  "_propertyPath": null
+                },
+                "IsSubLiveRoom": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Boolean>",
+                  "_name": "IsSubLiveRoom",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": false,
+                  "_propertyPath": null
+                }
+              }
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 0,
+          "_nodeCurIndex": 20
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {
+      "DELAY_FINISH_IN_SECONDS": {
+        "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Int32>",
+        "_name": "DELAY_FINISH_IN_SECONDS",
+        "_isPublic": false,
+        "isReadonly": false,
+        "isSkillID": false,
+        "_value": 0,
+        "_propertyPath": null
+      },
+      "IsSubLiveRoom": {
+        "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Boolean>",
+        "_name": "IsSubLiveRoom",
+        "_isPublic": false,
+        "isReadonly": false,
+        "isSkillID": false,
+        "_value": false,
+        "_propertyPath": null
+      }
+    }
+  },
+  "storytype": 0
+}

@@ -1,0 +1,1086 @@
+{
+  "generated_at": "2026-12-24 15:33:37",
+  "tool": "VirtualCircleExtraConfigs",
+  "description": "GameCfg 之外的 TextAsset / ScriptableObject / 散落 JSON 配置导出",
+  "counts": {
+    "loose_json": 7,
+    "bin_data_textassets": 58,
+    "bundle_textassets": 5,
+    "scriptable_objects": 54,
+    "skipped_lua": 4,
+    "errors": 0
+  },
+  "entries": [
+    {
+      "kind": "loose_json",
+      "source": "VideoConfig/VideoBackgroundConfig.json",
+      "name": "VideoBackgroundConfig.json",
+      "output": "ExtraConfigs/VideoConfig/VideoBackgroundConfig.json",
+      "bytes": 1237
+    },
+    {
+      "kind": "loose_json",
+      "source": "aa/settings.json",
+      "name": "settings.json",
+      "output": "ExtraConfigs/Addressables/settings.json",
+      "bytes": 9992
+    },
+    {
+      "kind": "loose_json",
+      "source": "bin/Data/RuntimeInitializeOnLoads.json",
+      "name": "RuntimeInitializeOnLoads.json",
+      "output": "ExtraConfigs/bin_Data_loose/RuntimeInitializeOnLoads.json",
+      "bytes": 17245
+    },
+    {
+      "kind": "loose_json",
+      "source": "bin/Data/ScriptingAssemblies.json",
+      "name": "ScriptingAssemblies.json",
+      "output": "ExtraConfigs/bin_Data_loose/ScriptingAssemblies.json",
+      "bytes": 9485
+    },
+    {
+      "kind": "loose_json",
+      "source": "AutoTestCases/auto_battle3.json",
+      "name": "auto_battle3.json",
+      "output": "ExtraConfigs/AutoTestCases/auto_battle3.json",
+      "bytes": 6156
+    },
+    {
+      "kind": "loose_json",
+      "source": "AutoTestCases/auto_test_init.json",
+      "name": "auto_test_init.json",
+      "output": "ExtraConfigs/AutoTestCases/auto_test_init.json",
+      "bytes": 221
+    },
+    {
+      "kind": "loose_json",
+      "source": "AutoTestCases/manifest.json",
+      "name": "manifest.json",
+      "output": "ExtraConfigs/AutoTestCases/manifest.json",
+      "bytes": 66
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "06ab9b3757978674abf660d3d0e9bd57",
+      "name": "Preset_Jacket",
+      "output": "ExtraConfigs/bin_Data/Preset_Jacket.json",
+      "bytes": 10070,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "0c2e575262869524396a8f2b8b4ea8f4",
+      "name": "Preset_LongHair",
+      "output": "ExtraConfigs/bin_Data/Preset_LongHair.json",
+      "bytes": 10089,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "1373378cb17b29e438f84900a2121480",
+      "name": "Preset_InnerSkirt",
+      "output": "ExtraConfigs/bin_Data/Preset_InnerSkirt.json",
+      "bytes": 10069,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "13c2879e0815b4444b0c50a9ba980b1c",
+      "name": "Preset_Collar",
+      "output": "ExtraConfigs/bin_Data/Preset_Collar.json",
+      "bytes": 10049,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "14f4993efb6c3af4b86693fdbcb5dd03",
+      "name": "BillingMode",
+      "output": "ExtraConfigs/bin_Data/BillingMode.json",
+      "bytes": 35,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "160a90def911dbe4a9766a8c79275ad8",
+      "name": "Face",
+      "output": "ExtraConfigs/bin_Data/Face.json",
+      "bytes": 3513177,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "1a28d64722d3dfe439a47e880f4e3f35",
+      "name": "Preset_Hood",
+      "output": "ExtraConfigs/bin_Data/Preset_Hood.json",
+      "bytes": 10061,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "1c30c543ffdd31e4384245eb0b7eac82",
+      "name": "Preset_FrontSkirt",
+      "output": "ExtraConfigs/bin_Data/Preset_FrontSkirt.json",
+      "bytes": 10072,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "1e64b9d9e93a27a4c8e6d0f2047e961c",
+      "name": "Preset_Cloak",
+      "output": "ExtraConfigs/bin_Data/Preset_Cloak.json",
+      "bytes": 10075,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "1ecec7c97769ebc4b96292ef33b794de",
+      "name": "Preset_Wing",
+      "output": "ExtraConfigs/bin_Data/Preset_Wing.json",
+      "bytes": 10029,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset_raw",
+      "source": "2203a5fd5b905044bbf94119330dbac4",
+      "name": "Chinese7000",
+      "output": "ExtraConfigs/bin_Data/raw/Chinese7000.bytes",
+      "bytes": 20462,
+      "format": "raw"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "2400b1fb463856440985a12ab158eec3",
+      "name": "Preset_BackSkirt",
+      "output": "ExtraConfigs/bin_Data/Preset_BackSkirt.json",
+      "bytes": 10071,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "2edd1dc8e99afc74c88727a6351928b0",
+      "name": "Preset_Bow",
+      "output": "ExtraConfigs/bin_Data/Preset_Bow.json",
+      "bytes": 10058,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "319b6b58926dd4144808c0ed79dfa091",
+      "name": "Preset_Tie",
+      "output": "ExtraConfigs/bin_Data/Preset_Tie.json",
+      "bytes": 10079,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "32fdc3ca895533f4382f68d7f01bc4ca",
+      "name": "Preset_Pendant",
+      "output": "ExtraConfigs/bin_Data/Preset_Pendant.json",
+      "bytes": 10037,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "3487d70c578912945bbde36fcdef4c9b",
+      "name": "Preset_ShortHair",
+      "output": "ExtraConfigs/bin_Data/Preset_ShortHair.json",
+      "bytes": 10054,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "4766cc7802665df4aaafec117883ecc0",
+      "name": "Preset_HairBand",
+      "output": "ExtraConfigs/bin_Data/Preset_HairBand.json",
+      "bytes": 10073,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "52d4dd6354d7ea240a9d8aa1a4bab3c0",
+      "name": "Preset_Antenna",
+      "output": "ExtraConfigs/bin_Data/Preset_Antenna.json",
+      "bytes": 10030,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "5b1a6e69becc4824988e8dc6719b2b69",
+      "name": "Preset_SideHair",
+      "output": "ExtraConfigs/bin_Data/Preset_SideHair.json",
+      "bytes": 10074,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset_raw",
+      "source": "64109d784d6e95d43819a5f48b6a77e2",
+      "name": "Keyboard",
+      "output": "ExtraConfigs/bin_Data/raw/Keyboard.html",
+      "bytes": 10243,
+      "format": "raw"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "6cc987215f8186748b46a942f37df9c0",
+      "name": "Preset_Default",
+      "output": "ExtraConfigs/bin_Data/Preset_Default.json",
+      "bytes": 10069,
+      "format": "json"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "6ce86699b69c68a40b55466aa4aa7285",
+      "name": "VLBConfigOverride",
+      "output": "ExtraConfigs/ScriptableObjects/bin_Data/VLBConfigOverride.json",
+      "bytes": 174,
+      "bundle": "bin/Data",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "bin_data_textasset_raw",
+      "source": "746641f48355d1549b268c0eccbf1ecf",
+      "name": "defaultDynamicSecretKey",
+      "output": "ExtraConfigs/bin_Data/raw/defaultDynamicSecretKey.bytes",
+      "bytes": 1024,
+      "format": "raw"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "781b26ada73fe834d92811dd388c04f4",
+      "name": "WindowTitleConfig",
+      "output": "ExtraConfigs/bin_Data/WindowTitleConfig.json",
+      "bytes": 273,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "8cdedb77df43d5042aee157d7af5efe1",
+      "name": "Preset_Ear",
+      "output": "ExtraConfigs/bin_Data/Preset_Ear.json",
+      "bytes": 10037,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "8e58bd19ac9783a459705e62dbc632d7",
+      "name": "uwasdksettings",
+      "output": "ExtraConfigs/bin_Data/uwasdksettings.json",
+      "bytes": 56,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "8e6abda96a55ab84d8a8a5ca4d6b384f",
+      "name": "Preset_Skirt",
+      "output": "ExtraConfigs/bin_Data/Preset_Skirt.json",
+      "bytes": 10083,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "93ab9028f3f51414fb1f759bad680f8d",
+      "name": "Preset_ShortSkirt",
+      "output": "ExtraConfigs/bin_Data/Preset_ShortSkirt.json",
+      "bytes": 10071,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "94c8e293c4bbd5a408b90573b7ec4f45",
+      "name": "Preset_Ahoge",
+      "output": "ExtraConfigs/bin_Data/Preset_Ahoge.json",
+      "bytes": 10050,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset_raw",
+      "source": "965e2139be8d83a49bc8b6ebcfb064e9",
+      "name": "defaultStaticSecretKey",
+      "output": "ExtraConfigs/bin_Data/raw/defaultStaticSecretKey.bytes",
+      "bytes": 1024,
+      "format": "raw"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "969a92db61738b24db5cc9d2ebcd6a64",
+      "name": "Preset_Belt",
+      "output": "ExtraConfigs/bin_Data/Preset_Belt.json",
+      "bytes": 10062,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "9871a28e557e4d64298502f05d641391",
+      "name": "Preset_Strap",
+      "output": "ExtraConfigs/bin_Data/Preset_Strap.json",
+      "bytes": 10072,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "9d656bf18932e3d4abba5a6741af286b",
+      "name": "Preset_Shawl",
+      "output": "ExtraConfigs/bin_Data/Preset_Shawl.json",
+      "bytes": 10067,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset_raw",
+      "source": "9dbf00c8493cc1a478372f76765198da",
+      "name": "Errors",
+      "output": "ExtraConfigs/bin_Data/raw/Errors.html",
+      "bytes": 969,
+      "format": "raw"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "9ee42b9997850404bb436a7b4c9acf57",
+      "name": "Preset_Feather",
+      "output": "ExtraConfigs/bin_Data/Preset_Feather.json",
+      "bytes": 10049,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "a1ee2bdc37968d54dae81eacf308b72a",
+      "name": "Preset_LongSkirt",
+      "output": "ExtraConfigs/bin_Data/Preset_LongSkirt.json",
+      "bytes": 10071,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset_raw",
+      "source": "a7080b03440cae74ea787cb270f760d8",
+      "name": "LuaDeepProfilerSettings",
+      "output": "ExtraConfigs/bin_Data/raw/LuaDeepProfilerSettings.bytes",
+      "bytes": 39,
+      "format": "raw"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "a7084760c34809b4cb3ac2da10c47de8",
+      "name": "Common_Colliders",
+      "output": "ExtraConfigs/bin_Data/Common_Colliders.json",
+      "bytes": 13271,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "b4a0cd004c1afb94d929fb009e3f12d1",
+      "name": "Preset_Cloth",
+      "output": "ExtraConfigs/bin_Data/Preset_Cloth.json",
+      "bytes": 10078,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset_raw",
+      "source": "b673377217912a646b2212be6379b884",
+      "name": "UPRToolSettings",
+      "output": "ExtraConfigs/bin_Data/raw/UPRToolSettings.bytes",
+      "bytes": 47,
+      "format": "raw"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "b6fcaec9f464d294e8c6fc33193c2833",
+      "name": "Preset_Coat",
+      "output": "ExtraConfigs/bin_Data/Preset_Coat.json",
+      "bytes": 10074,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset_raw",
+      "source": "c2d9c7581d8e2a941a46e7e28e0e9063",
+      "name": "Cursors",
+      "output": "ExtraConfigs/bin_Data/raw/Cursors.txt",
+      "bytes": 858,
+      "format": "raw"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "c3d0985735833ac45beeb4d3d1d806ea",
+      "name": "Preset_Cape",
+      "output": "ExtraConfigs/bin_Data/Preset_Cape.json",
+      "bytes": 10089,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "c6314a94ffebd1b4c84886eb013b913d",
+      "name": "Preset_Braid",
+      "output": "ExtraConfigs/bin_Data/Preset_Braid.json",
+      "bytes": 10075,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "cc4cfcc55b9cc2b4bac699747c4298fc",
+      "name": "Preset_Tail",
+      "output": "ExtraConfigs/bin_Data/Preset_Tail.json",
+      "bytes": 10099,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "d3b25129e490d1a429f8dec7cdb8d677",
+      "name": "Preset_Hair",
+      "output": "ExtraConfigs/bin_Data/Preset_Hair.json",
+      "bytes": 10088,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "d44e14980adf8c040a9b615373588a70",
+      "name": "Preset_SideSkirt",
+      "output": "ExtraConfigs/bin_Data/Preset_SideSkirt.json",
+      "bytes": 10078,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "d78baa676f4da1b48829d953030429a9",
+      "name": "Preset_Chain",
+      "output": "ExtraConfigs/bin_Data/Preset_Chain.json",
+      "bytes": 10038,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "d81e6a8b2530e6e4484159cbfcfe3cde",
+      "name": "Preset_Tentacle",
+      "output": "ExtraConfigs/bin_Data/Preset_Tentacle.json",
+      "bytes": 10095,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset_raw",
+      "source": "d82c1b31c7e74239bff1220585707d2b",
+      "name": "LineBreaking Leading Characters",
+      "output": "ExtraConfigs/bin_Data/raw/LineBreaking Leading Characters.txt",
+      "bytes": 95,
+      "format": "raw"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "e82e31571e000a5448701f5e37084297",
+      "name": "Preset_FrontHair",
+      "output": "ExtraConfigs/bin_Data/Preset_FrontHair.json",
+      "bytes": 10050,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "e95794250475b3a4ea231f27d3d3381d",
+      "name": "Preset_BackHair",
+      "output": "ExtraConfigs/bin_Data/Preset_BackHair.json",
+      "bytes": 10098,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "eae3e7cff277432419fe300754625b97",
+      "name": "Preset_Ponytail",
+      "output": "ExtraConfigs/bin_Data/Preset_Ponytail.json",
+      "bytes": 10068,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "f3a9358dacccece4fbbeb17930792d4d",
+      "name": "Preset_Bag",
+      "output": "ExtraConfigs/bin_Data/Preset_Bag.json",
+      "bytes": 10036,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "f67746cf3ba336e4ba1e4d591bb8102d",
+      "name": "Preset_Scarf",
+      "output": "ExtraConfigs/bin_Data/Preset_Scarf.json",
+      "bytes": 10075,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset_raw",
+      "source": "fa9f3584ca5d4ed47a168acc4b3ca98d",
+      "name": "Dialogs",
+      "output": "ExtraConfigs/bin_Data/raw/Dialogs.html",
+      "bytes": 8200,
+      "format": "raw"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "fac2d4d9ecfae7e48b6ec29c34a00fbd",
+      "name": "Preset_Ribbon",
+      "output": "ExtraConfigs/bin_Data/Preset_Ribbon.json",
+      "bytes": 10077,
+      "format": "json"
+    },
+    {
+      "kind": "bin_data_textasset_raw",
+      "source": "fade42e8bc714b018fac513c043d323b",
+      "name": "LineBreaking Following Characters",
+      "output": "ExtraConfigs/bin_Data/raw/LineBreaking Following Characters.txt",
+      "bytes": 266,
+      "format": "raw"
+    },
+    {
+      "kind": "bin_data_textasset",
+      "source": "ff80c7d4fea0aac4abc6fe93ed1e7030",
+      "name": "Preset_Sleeve",
+      "output": "ExtraConfigs/bin_Data/Preset_Sleeve.json",
+      "bytes": 10080,
+      "format": "json"
+    },
+    {
+      "kind": "bundle_textasset",
+      "source": "aa/Android/textures_assets_textures/txtemoji_65eba42e79ebaf0f770630b55c048e95.bundle",
+      "name": "Emoji",
+      "output": "ExtraConfigs/Bundles/TextAssets/Textures/TxtEmoji/Emoji.json",
+      "bytes": 8248,
+      "group": "Textures/TxtEmoji",
+      "format": "json"
+    },
+    {
+      "kind": "bundle_textasset",
+      "source": "aa/Android/textures_assets_textures/battlejumptext_881486042a63fee494a6e1c6ba0c70f1.bundle",
+      "name": "jumptext",
+      "output": "ExtraConfigs/Bundles/TextAssets/Textures/BattleJumpText/jumptext.json",
+      "bytes": 144305,
+      "group": "Textures/BattleJumpText",
+      "format": "json"
+    },
+    {
+      "kind": "bundle_textasset",
+      "source": "aa/Android/shader_assets_shader_skillshowcasepso_74d37472c9af0671c64ae7a9ce784ac4.bundle",
+      "name": "Units",
+      "output": "ExtraConfigs/Bundles/TextAssets/ShaderCollection/SkillShowcasePSO/Units.json",
+      "bytes": 478685,
+      "group": "ShaderCollection/SkillShowcasePSO",
+      "format": "json"
+    },
+    {
+      "kind": "bundle_textasset",
+      "source": "aa/Android/shader_assets_shader_skillshowcasepso_74d37472c9af0671c64ae7a9ce784ac4.bundle",
+      "name": "Draws",
+      "output": "ExtraConfigs/Bundles/TextAssets/ShaderCollection/SkillShowcasePSO/Draws.json",
+      "bytes": 8300081,
+      "group": "ShaderCollection/SkillShowcasePSO",
+      "format": "json"
+    },
+    {
+      "kind": "bundle_textasset",
+      "source": "aa/Android/shader_assets_shader_65dc211e0ba7aa7553abfe5e543da8a3.bundle",
+      "name": "ProloguePso",
+      "output": "ExtraConfigs/Bundles/TextAssets/ShaderCollection/ProloguePso.json",
+      "bytes": 2889740,
+      "group": "ShaderCollection",
+      "format": "json"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "StoryFlowFaceBlendShapeMaskProfile",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/StoryFlowFaceBlendShapeMaskProfile.json",
+      "bytes": 550,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "StoryFlowSysEyeBlinkProfile_NF",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/StoryFlowSysEyeBlinkProfile_NF.json",
+      "bytes": 3077,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "StoryFlowSysEyeBlinkProfile",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/StoryFlowSysEyeBlinkProfile.json",
+      "bytes": 2372,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "StoryFlowProceduralEyesAssetProfile_NF",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/StoryFlowProceduralEyesAssetProfile_NF.json",
+      "bytes": 3113,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "StoryFlowProceduralEyesAssetProfile",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/StoryFlowProceduralEyesAssetProfile.json",
+      "bytes": 2397,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "StoryFlowBlendShapeCompositionConfig",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/StoryFlowBlendShapeCompositionConfig.json",
+      "bytes": 106818,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "Common_AnimTransPlayableConfig",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/Common_AnimTransPlayableConfig.json",
+      "bytes": 1656,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "StoryFlowFaceBlendShapeMaskProfile_NF",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/StoryFlowFaceBlendShapeMaskProfile_NF.json",
+      "bytes": 553,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "Common_AnimTransFaceProfile",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/Common_AnimTransFaceProfile.json",
+      "bytes": 1063,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "StoryFlowProceduralEyesResidentConfig",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/StoryFlowProceduralEyesResidentConfig.json",
+      "bytes": 457,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "StoryFlowCharacterPerformConfig",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/StoryFlowCharacterPerformConfig.json",
+      "bytes": 1161,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "StoryFlowMirrorTable",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/StoryFlowMirrorTable.json",
+      "bytes": 15781,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "BlendShapeCompositionConfig",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/BlendShapeCompositionConfig.json",
+      "bytes": 106810,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "Common_AnimTransFaceProfile_NF",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/Common_AnimTransFaceProfile_NF.json",
+      "bytes": 1066,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/playablecfg_assets_all_72fb1d7f4ff649f5cd4a587ba60b6caa.bundle",
+      "name": "AnimMirrorTable",
+      "output": "ExtraConfigs/ScriptableObjects/PlayableCfg/AnimMirrorTable.json",
+      "bytes": 15775,
+      "group": "PlayableCfg",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "VolumetricFogFeatureSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/VolumetricFogFeatureSetting.json",
+      "bytes": 1666,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "ShaderLODSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/ShaderLODSetting.json",
+      "bytes": 833,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "FPSSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/FPSSetting.json",
+      "bytes": 3957,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "UpSamplingLevelSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/UpSamplingLevelSetting.json",
+      "bytes": 626,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "AdditionalLightSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/AdditionalLightSetting.json",
+      "bytes": 828,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "CharFaceLodSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/CharFaceLodSetting.json",
+      "bytes": 397,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "MirrorRenderSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/MirrorRenderSetting.json",
+      "bytes": 12922,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "URPLevelSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/URPLevelSetting.json",
+      "bytes": 786,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "SuperResolutionSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/SuperResolutionSetting.json",
+      "bytes": 53863,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "PerObjectShadowFeatureSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/PerObjectShadowFeatureSetting.json",
+      "bytes": 2273,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "CustomSettingMetaConfig",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/CustomSettingMetaConfig.json",
+      "bytes": 57014,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "HighQualityBloomSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/HighQualityBloomSetting.json",
+      "bytes": 1043,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "CSMSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/CSMSetting.json",
+      "bytes": 3230,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "AdaptiveLod_PC",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/AdaptiveLod_PC.json",
+      "bytes": 621,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "GTAOSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/GTAOSetting.json",
+      "bytes": 1254,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "VRSSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/VRSSetting.json",
+      "bytes": 426,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "ResolutionSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/ResolutionSetting.json",
+      "bytes": 2209,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "VolumetricLightFeatureSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/VolumetricLightFeatureSetting.json",
+      "bytes": 1683,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "DynamicSmearSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/DynamicSmearSetting.json",
+      "bytes": 388,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "AOFusionFeatureSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/AOFusionFeatureSetting.json",
+      "bytes": 4313,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "PerformancePlatformConfig",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/PerformancePlatformConfig.json",
+      "bytes": 29484,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "LightShaftSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/LightShaftSetting.json",
+      "bytes": 760,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "EffectOffTheScreenFeatureSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/EffectOffTheScreenFeatureSetting.json",
+      "bytes": 1780,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "CapsuleAORenderFeatureSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/CapsuleAORenderFeatureSetting.json",
+      "bytes": 1031,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "SSRRSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/SSRRSetting.json",
+      "bytes": 781,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "MagicClothSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/MagicClothSetting.json",
+      "bytes": 4163,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "RenderScaleSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/RenderScaleSetting.json",
+      "bytes": 3201,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "AdaptiveLod_IOS",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/AdaptiveLod_IOS.json",
+      "bytes": 622,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "DOFSetting",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/DOFSetting.json",
+      "bytes": 1078,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/profile_assets_all_db4efb1b84763faf89122c3b30b631ab.bundle",
+      "name": "AdaptiveLod_Android",
+      "output": "ExtraConfigs/ScriptableObjects/Profile/AdaptiveLod_Android.json",
+      "bytes": 15501,
+      "group": "Profile",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/effecttimeline_assets_effect_ea0c931999764511bccb4d087f70d9e0.bundle",
+      "name": "VGameGhostEffectConfigs",
+      "output": "ExtraConfigs/ScriptableObjects/EffectTimeline/VGameGhostEffectConfigs.json",
+      "bytes": 2147,
+      "group": "EffectTimeline",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/camerashakeprofile_assets_all_fbcc07f8f1701368bafa786baec8a1da.bundle",
+      "name": "StShake_Story_01",
+      "output": "ExtraConfigs/ScriptableObjects/CameraShake/StShake_Story_01.json",
+      "bytes": 1270,
+      "group": "CameraShake",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/camerashakeprofile_assets_all_fbcc07f8f1701368bafa786baec8a1da.bundle",
+      "name": "StShakeQuick",
+      "output": "ExtraConfigs/ScriptableObjects/CameraShake/StShakeQuick.json",
+      "bytes": 1542,
+      "group": "CameraShake",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/camerashakeprofile_assets_all_fbcc07f8f1701368bafa786baec8a1da.bundle",
+      "name": "StShakeSpell",
+      "output": "ExtraConfigs/ScriptableObjects/CameraShake/StShakeSpell.json",
+      "bytes": 1538,
+      "group": "CameraShake",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/camerashakeprofile_assets_all_fbcc07f8f1701368bafa786baec8a1da.bundle",
+      "name": "StShakeBlock",
+      "output": "ExtraConfigs/ScriptableObjects/CameraShake/StShakeBlock.json",
+      "bytes": 1538,
+      "group": "CameraShake",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/camerashakeprofile_assets_all_fbcc07f8f1701368bafa786baec8a1da.bundle",
+      "name": "StShake_Story_03",
+      "output": "ExtraConfigs/ScriptableObjects/CameraShake/StShake_Story_03.json",
+      "bytes": 1238,
+      "group": "CameraShake",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/camerashakeprofile_assets_all_fbcc07f8f1701368bafa786baec8a1da.bundle",
+      "name": "StShake",
+      "output": "ExtraConfigs/ScriptableObjects/CameraShake/StShake.json",
+      "bytes": 1531,
+      "group": "CameraShake",
+      "object_type": "MonoBehaviour"
+    },
+    {
+      "kind": "scriptable_object",
+      "source": "aa/Android/camerashakeprofile_assets_all_fbcc07f8f1701368bafa786baec8a1da.bundle",
+      "name": "StShake_Story_02",
+      "output": "ExtraConfigs/ScriptableObjects/CameraShake/StShake_Story_02.json",
+      "bytes": 1235,
+      "group": "CameraShake",
+      "object_type": "MonoBehaviour"
+    }
+  ],
+  "skipped": [
+    {
+      "kind": "bin_data_lua",
+      "source": "4397ec772c2d41e46a9766cf46b8bec6",
+      "name": "util.lua",
+      "reason": "Lua 已由 VirtualCircleLua 导出到 MasterData/Lua"
+    },
+    {
+      "kind": "bin_data_lua",
+      "source": "4841b87b13a684649aab9de0e72132b7",
+      "name": "profiler.lua",
+      "reason": "Lua 已由 VirtualCircleLua 导出到 MasterData/Lua"
+    },
+    {
+      "kind": "bin_data_lua",
+      "source": "6a5cba5df35473342b614686c15f8a4c",
+      "name": "memory.lua",
+      "reason": "Lua 已由 VirtualCircleLua 导出到 MasterData/Lua"
+    },
+    {
+      "kind": "bin_data_lua",
+      "source": "9e05f05f4a331bc45a04832062650a9e",
+      "name": "tdr.lua",
+      "reason": "Lua 已由 VirtualCircleLua 导出到 MasterData/Lua"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,484 @@
+{
+  "groups": [
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": null,
+        "timelineName": null,
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "enterTime": 4.183300018310547,
+          "enterFrame": 251,
+          "duration": 7.2333664894104,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Background_05.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": true,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 2.8499999046325684,
+          "enterFrame": 171,
+          "duration": 2.1000003814697266,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Background_04.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": true,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 3.5999999046325684,
+          "enterFrame": 216,
+          "duration": 1.350000262260437,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Smoke_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Head",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 3.183300018310547,
+          "enterFrame": 191,
+          "duration": 1.766700267791748,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Camera_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": true,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.3167000114917755,
+          "enterFrame": 19,
+          "duration": 3.183300018310547,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Camera_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": true,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.11670000106096268,
+          "enterFrame": 7,
+          "duration": 4.8333001136779785,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Circle_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 2.049999952316284,
+          "enterFrame": 123,
+          "duration": 0.916700005531311,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Lightning_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Prop1",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.96670001745224,
+          "enterFrame": 58,
+          "duration": 3.98330020904541,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Ground_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.20000000298023224,
+          "enterFrame": 12,
+          "duration": 0.766700029373169,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Smoke_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Head",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 1.0499999523162842,
+          "enterFrame": 63,
+          "duration": 3.1333000659942627,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Background_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": true,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.949999988079071,
+          "enterFrame": 57,
+          "duration": 2.0833332538604736,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Scene_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 2.9667000770568848,
+          "enterFrame": 178,
+          "duration": 1.9833003282546997,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Scene_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.699999988079071,
+          "enterFrame": 42,
+          "duration": 4.250000476837158,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Background_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": true,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.983299970626831,
+          "enterFrame": 59,
+          "duration": 1.1333999633789062,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Fire_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 2.1333000659942627,
+          "enterFrame": 128,
+          "duration": 0.8334000110626221,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Background_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": true,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 4.950000286102295,
+          "addressablePath": "Effects/Eff_XingTong_10000000_Cutscene_3001_Cam01_Volume_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10000000,
+          "effectOwnerType": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": null
+      }
+    }
+  ]
+}

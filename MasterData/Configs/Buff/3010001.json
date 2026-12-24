@@ -1,0 +1,1067 @@
+{
+  "name": "主播挑战赛-01-小柯围棋",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "VGame.Battle.Model.TG_AttackHitPost",
+        "_UID": "c11a2d35-587d-5d2f-bb88-cd19291de0bb",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchEnum",
+        "_UID": "e5c1ea10-6c01-59d3-ad86-d3c74e29245a",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "_type": {
+          "_baseInfo": "cfg.skill.EAttackResult",
+          "_baseInfoId": 202
+        },
+        "enumCases": [
+          "Block"
+        ],
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "f4e1cd24-980f-57d1-a37d-3f84fab582e8",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SetVariable<System.Boolean>",
+        "_UID": "f1776d96-d280-5687-87e9-7160144ff59c",
+        "_name": "置一份待用强化",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": {
+          "Value": true
+        },
+        "targetVariable": {
+          "_name": "bNextMoveReady",
+          "_targetVariableID": "bNextMoveReady",
+          "_value": false
+        },
+        "operation": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.GS_IsGraphOwner",
+        "_UID": "3df56681-37ee-5619-ba19-bfa6d45617b2",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.Battle.Model.TG_BattleEvent",
+        "_UID": "e0f11a89-61a9-501e-8ba8-c8fa633a101e",
+        "_name": "己方出手确认",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 5,
+        "_inputPortValues": {
+          "tags": [
+            1009
+          ],
+          "bTriggerInBackUp": true
+        },
+        "asStartNode": true,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Split",
+        "_UID": "2edf96b4-059b-5e1a-8309-d3e11d4b9a48",
+        "_name": "先撤上一招残留，再核对本招",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 6,
+        "_inputPortValues": null,
+        "_portCount": 2,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_ModifyNumeric",
+        "_UID": "5a75cfea-122a-5b88-ac8d-1ec9542eba2d",
+        "_name": "本次招式伤害加算",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 7,
+        "_inputPortValues": {
+          "nid": 27,
+          "part": 2
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "86548269-0a02-5d3b-8656-03690e8b4cae",
+        "_name": "强化由雪糕本人消耗",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 8,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_ConditionTaskEx",
+        "_UID": "33a28dd4-39cb-584c-bedc-8261c1726bc5",
+        "_name": "核对合资格的角色招式",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 9,
+        "_inputPortValues": null,
+        "conditionTask": {
+          "$type": "cfg.script.CT_CheckPerform",
+          "_isUserDisabled": false,
+          "Invert": false,
+          "PerformIDs": [
+            13,
+            15,
+            16,
+            17,
+            18,
+            25,
+            27,
+            58,
+            59
+          ]
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "d0b0d813-aff8-5456-8ddc-1f47585b12d9",
+        "_name": "存在待用强化才消耗",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 10,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SetVariable<System.Boolean>",
+        "_UID": "30540154-9403-523e-8f29-1a65942eae2e",
+        "_name": "消耗待用强化",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 11,
+        "_inputPortValues": null,
+        "targetVariable": {
+          "_name": "bNextMoveReady",
+          "_targetVariableID": "bNextMoveReady",
+          "_value": false
+        },
+        "operation": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper<Game.Base.UniScript.FlowCanvas.Nodes.AnyEqual>",
+        "_UID": "d6534fbc-2dd6-5400-9a6f-ce1ae36c2a86",
+        "_name": "核对实际出击者",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 12,
+        "_inputPortValues": null,
+        "_simplexNode": {
+          "name": null,
+          "description": null,
+          "parameters": null
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.Battle.Model.TG_BattleEvent",
+        "_UID": "8619d637-aa91-50a8-9a8f-d894a995c163",
+        "_name": "己方攻击结束时撤销",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 13,
+        "_inputPortValues": {
+          "tags": [
+            1010
+          ],
+          "bTriggerInBackUp": true
+        },
+        "asStartNode": true,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.Battle.Model.TG_BattleEvent",
+        "_UID": "6727d065-de4a-522d-a122-6a4d50b5fddc",
+        "_name": "回合结束时撤销残留",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 14,
+        "_inputPortValues": {
+          "tags": [
+            1004
+          ],
+          "bTriggerInBackUp": true
+        },
+        "asStartNode": true,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.Battle.Model.TG_BattleEvent",
+        "_UID": "5d66281d-54e3-54d8-b093-d764753635b9",
+        "_name": "本人援护已起播",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 15,
+        "_inputPortValues": {
+          "tags": [
+            43
+          ],
+          "bTriggerInBackUp": true
+        },
+        "asStartNode": true,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.SwitchChangeSkillID",
+        "_UID": "c94a8857-467c-5bca-9c01-f73c308bd513",
+        "_name": "只认布局与布局加强的援护编号",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 16,
+        "_inputPortValues": null,
+        "comparisonOutputs": [
+          9001101
+        ],
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SetVariable<System.Boolean>",
+        "_UID": "9b9b3deb-f6c0-5b22-9bcd-d7137c8ba7d2",
+        "_name": "防御援护已使用待用强化",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 17,
+        "_inputPortValues": null,
+        "targetVariable": {
+          "_name": "bNextMoveReady",
+          "_targetVariableID": "bNextMoveReady",
+          "_value": false
+        },
+        "operation": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.Battle.Model.TG_TokenCommonEvent",
+        "_UID": "cf209cff-0772-52c0-93cd-32b59a2a55ab",
+        "_name": "棋子实际修改通知",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 18,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "12c869f6-ab80-52fd-863f-bb1771249577",
+        "_name": "只接收雪糕本人的资源变更",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 19,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "e2366b0e-ebd7-599a-a7f0-6ff69ab8f0f0",
+        "_name": "只接收有角色被动来源的变化",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 20,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "3ff8312d-20e7-5c16-b7f2-d1080b65d071",
+        "_name": "是否扣除白子·策",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 21,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "636363dd-bbd7-56f5-9179-43c6a8ec3f9e",
+        "_name": "只保留已发生的扣白子",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 22,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_ConditionTask",
+        "_UID": "6fd370ac-27ad-5f6a-9da1-38ee763ba949",
+        "_name": "本人装有倒反天罡且当前不是屠龙",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 23,
+        "_inputPortValues": null,
+        "conditionList": {
+          "_isUserDisabled": false,
+          "Invert": false,
+          "checkMode": 0,
+          "conditions": [
+            {
+              "$type": "VGame.UniScript.Impl.CT_HasPSkill",
+              "_isUserDisabled": false,
+              "Invert": false,
+              "pSkillId": 990011040
+            },
+            {
+              "$type": "cfg.script.CT_CheckPerform",
+              "_isUserDisabled": false,
+              "Invert": true,
+              "PerformIDs": [
+                27
+              ]
+            }
+          ]
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Split",
+        "_UID": "5dba12c5-67d0-5b6a-b5ea-d2a2c3fea4d3",
+        "_name": "打开一次帧边界并记本人扣白",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 24,
+        "_inputPortValues": null,
+        "_portCount": 2,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.Battle.Model.TG_BattleEvent",
+        "_UID": "6e420ac5-f2a5-58a9-9db1-5f932db091db",
+        "_name": "按需监听下个原生 BP0",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 25,
+        "_inputPortValues": {
+          "tags": [
+            0
+          ],
+          "bTriggerInBackUp": true
+        },
+        "asStartNode": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Split",
+        "_UID": "04bf1153-4299-51ea-a44c-34a51bbd854d",
+        "_name": "关监听并清空本帧信号",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 26,
+        "_inputPortValues": null,
+        "_portCount": 2,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SetVariable<System.Boolean>",
+        "_UID": "f8f57725-8a45-5661-ae51-cc042537b181",
+        "_name": "清空本帧对抗标志",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 27,
+        "_inputPortValues": null,
+        "targetVariable": {
+          "_name": "bSawStrategyWinThisTick",
+          "_targetVariableID": "bSawStrategyWinThisTick",
+          "_value": false
+        },
+        "operation": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SetVariable<System.Boolean>",
+        "_UID": "0c26a733-afb4-5652-8b5d-8ac6651b8264",
+        "_name": "清空本帧扣白标志",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 28,
+        "_inputPortValues": null,
+        "targetVariable": {
+          "_name": "bSawWhiteSpendThisTick",
+          "_targetVariableID": "bSawWhiteSpendThisTick",
+          "_value": false
+        },
+        "operation": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SetVariable<System.Boolean>",
+        "_UID": "2d5fe5c1-5250-57b2-aad8-5e4ca6eca93f",
+        "_name": "记本帧雪糕扣除白子",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 29,
+        "_inputPortValues": {
+          "Value": true
+        },
+        "targetVariable": {
+          "_name": "bSawWhiteSpendThisTick",
+          "_targetVariableID": "bSawWhiteSpendThisTick",
+          "_value": false
+        },
+        "operation": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "8b078862-8a85-538e-88b3-b60082f53241",
+        "_name": "扣白发生在对抗同一帧",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 30,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Split",
+        "_UID": "1e4375fc-a658-5d2c-a29f-cc3bfe038742",
+        "_name": "消费一次并清空本次匹配",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 31,
+        "_inputPortValues": null,
+        "_portCount": 2,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper<Game.Base.UniScript.FlowCanvas.Nodes.AnyEqual>",
+        "_UID": "0f2d24f3-1daf-5d68-981d-26c13bb868be",
+        "_name": "资源变更者等于作为词条宿主的雪糕",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 32,
+        "_inputPortValues": null,
+        "_simplexNode": {
+          "name": null,
+          "description": null,
+          "parameters": null
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper<Game.Base.UniScript.FlowCanvas.Nodes.AnyEqual>",
+        "_UID": "28403056-7818-54d3-b5a3-28fdc8dc25a1",
+        "_name": "来源是否为空",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 33,
+        "_inputPortValues": null,
+        "_simplexNode": {
+          "name": null,
+          "description": null,
+          "parameters": null
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper<Game.Base.UniScript.FlowCanvas.Nodes.AnyEqual>",
+        "_UID": "eed8b9bc-94ae-59e0-8a23-64d2e4d190a2",
+        "_name": "棋子类型为白子·策",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 34,
+        "_inputPortValues": {
+          "b": 11004
+        },
+        "_simplexNode": {
+          "name": null,
+          "description": null,
+          "parameters": null
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper<Game.Base.UniScript.FlowCanvas.Nodes.IntegerLessThan>",
+        "_UID": "a461f707-dc34-512b-8b53-c33820c6e46c",
+        "_name": "白子·策实际变动小于零",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 35,
+        "_inputPortValues": null,
+        "_simplexNode": {
+          "name": null,
+          "description": null,
+          "parameters": null
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.Battle.Model.TG_BattleEvent",
+        "_UID": "ceddf41f-4cc3-5f80-ac2d-4ad95207b22c",
+        "_name": "己方真实对抗胜利",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 36,
+        "_inputPortValues": {
+          "tags": [
+            15
+          ],
+          "bTriggerInBackUp": true,
+          "bListenOtherMember": true
+        },
+        "asStartNode": true,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Split",
+        "_UID": "bad53518-2264-5c40-9585-2339e1227f09",
+        "_name": "打开一次帧边界并记胜利",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 37,
+        "_inputPortValues": null,
+        "_portCount": 2,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SetVariable<System.Boolean>",
+        "_UID": "568c9fe1-7dde-523f-b4f7-f8a6385c3eab",
+        "_name": "记本帧己方对抗胜利",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 38,
+        "_inputPortValues": {
+          "Value": true
+        },
+        "targetVariable": {
+          "_name": "bSawStrategyWinThisTick",
+          "_targetVariableID": "bSawStrategyWinThisTick",
+          "_value": false
+        },
+        "operation": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "3f9258df-8bf2-5692-9958-38936dd1bfa5",
+        "_name": "对抗发生在扣白同一帧",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 39,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.OwnerUnit",
+        "_UID": "2b401d73-7ae7-50bf-811d-86ce9c0d6281",
+        "_name": "词条持有者",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 40,
+        "_inputPortValues": null
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable<System.Boolean>",
+        "_UID": "1328f498-f990-5a29-b77a-b4836d3e00fe",
+        "_name": "读取待用强化",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 41,
+        "_inputPortValues": null,
+        "value": {
+          "_name": "bNextMoveReady",
+          "_targetVariableID": "bNextMoveReady",
+          "_value": false
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable<TrueSync.FP>",
+        "_UID": "e72a75a6-a8a0-5790-b401-6c41346d0aed",
+        "_name": "读取增伤倍率",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 42,
+        "_inputPortValues": null,
+        "value": {
+          "_name": "fNextMoveAtkPct",
+          "_targetVariableID": "fNextMoveAtkPct",
+          "_value": 0
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable<System.Boolean>",
+        "_UID": "352700d3-fcf8-56e2-9f53-277cc4710062",
+        "_name": "读取本帧对抗胜利",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 43,
+        "_inputPortValues": null,
+        "value": {
+          "_name": "bSawStrategyWinThisTick",
+          "_targetVariableID": "bSawStrategyWinThisTick",
+          "_value": false
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable<System.Boolean>",
+        "_UID": "b73f9ef2-bc1d-53d6-8535-acc562b2304c",
+        "_name": "读取本帧本人扣白",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 44,
+        "_inputPortValues": null,
+        "value": {
+          "_name": "bSawWhiteSpendThisTick",
+          "_targetVariableID": "bSawWhiteSpendThisTick",
+          "_value": false
+        },
+        "nodeIndex": -1
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Exec",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<cfg.skill.EAttackResult>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "AttackResult",
+        "_targetPortID": "Enum",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<VGame.Battle.Model.Unit>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Defender",
+        "_targetPortID": "Owner",
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Block",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 4,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 5,
+        "_sourcePortID": "Exec",
+        "_targetPortID": "In",
+        "targetNodeID": 6
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Object>",
+        "sourceNodeID": 5,
+        "_sourcePortID": "EventOwner",
+        "_targetPortID": "a",
+        "targetNodeID": 12
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 6,
+        "_sourcePortID": "0",
+        "_targetPortID": "Reset",
+        "targetNodeID": 7
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 6,
+        "_sourcePortID": "1",
+        "_targetPortID": "In",
+        "targetNodeID": 8
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 8,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 9
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 9,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 10
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 10,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 11
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 11,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 7
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 12,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 8
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 13,
+        "_sourcePortID": "Exec",
+        "_targetPortID": "Reset",
+        "targetNodeID": 7
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 14,
+        "_sourcePortID": "Exec",
+        "_targetPortID": "Reset",
+        "targetNodeID": 7
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 15,
+        "_sourcePortID": "Exec",
+        "_targetPortID": "In",
+        "targetNodeID": 16
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 16,
+        "_sourcePortID": "9001101",
+        "_targetPortID": "In",
+        "targetNodeID": 17
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 18,
+        "_sourcePortID": "Exec",
+        "_targetPortID": "In",
+        "targetNodeID": 19
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Object>",
+        "sourceNodeID": 18,
+        "_sourcePortID": "Owner",
+        "_targetPortID": "a",
+        "targetNodeID": 32
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Object>",
+        "sourceNodeID": 18,
+        "_sourcePortID": "pSkill",
+        "_targetPortID": "a",
+        "targetNodeID": 33
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Object>",
+        "sourceNodeID": 18,
+        "_sourcePortID": "Type",
+        "_targetPortID": "a",
+        "targetNodeID": 34
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+        "sourceNodeID": 18,
+        "_sourcePortID": "Num",
+        "_targetPortID": "a",
+        "targetNodeID": 35
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 19,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 20
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 20,
+        "_sourcePortID": "False",
+        "_targetPortID": "In",
+        "targetNodeID": 21
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 21,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 22
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 22,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 23
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 23,
+        "_sourcePortID": "OnSuccess",
+        "_targetPortID": "In",
+        "targetNodeID": 24
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 24,
+        "_sourcePortID": "0",
+        "_targetPortID": "Start",
+        "targetNodeID": 25
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 24,
+        "_sourcePortID": "1",
+        "_targetPortID": "In",
+        "targetNodeID": 29
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 25,
+        "_sourcePortID": "Exec",
+        "_targetPortID": "In",
+        "targetNodeID": 26
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 26,
+        "_sourcePortID": "0",
+        "_targetPortID": "Stop",
+        "targetNodeID": 25
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 26,
+        "_sourcePortID": "1",
+        "_targetPortID": "In",
+        "targetNodeID": 27
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 27,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 28
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 29,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 30
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 30,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 31
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 31,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 17
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 31,
+        "_sourcePortID": "1",
+        "_targetPortID": "In",
+        "targetNodeID": 26
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 32,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 19
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 33,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 20
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 34,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 21
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 35,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 22
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 36,
+        "_sourcePortID": "Exec",
+        "_targetPortID": "In",
+        "targetNodeID": 37
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 37,
+        "_sourcePortID": "0",
+        "_targetPortID": "Start",
+        "targetNodeID": 25
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 37,
+        "_sourcePortID": "1",
+        "_targetPortID": "In",
+        "targetNodeID": 38
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 38,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 39
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 39,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 31
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Object>",
+        "sourceNodeID": 40,
+        "_sourcePortID": "Value",
+        "_targetPortID": "b",
+        "targetNodeID": 12
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Object>",
+        "sourceNodeID": 40,
+        "_sourcePortID": "Value",
+        "_targetPortID": "b",
+        "targetNodeID": 32
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 41,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 10
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+        "sourceNodeID": 42,
+        "_sourcePortID": "Value",
+        "_targetPortID": "delta",
+        "targetNodeID": 7
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 43,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 30
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 44,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 39
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {
+        "bNextMoveReady": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Boolean>",
+          "_name": "bNextMoveReady",
+          "_isPublic": false,
+          "isReadonly": false,
+          "isSkillID": false,
+          "_value": false,
+          "_propertyPath": null
+        },
+        "fNextMoveAtkPct": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+          "_name": "fNextMoveAtkPct",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": 0,
+          "_propertyPath": null
+        },
+        "bSawStrategyWinThisTick": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Boolean>",
+          "_name": "bSawStrategyWinThisTick",
+          "_isPublic": false,
+          "isReadonly": false,
+          "isSkillID": false,
+          "_value": false,
+          "_propertyPath": null
+        },
+        "bSawWhiteSpendThisTick": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Boolean>",
+          "_name": "bSawWhiteSpendThisTick",
+          "_isPublic": false,
+          "isReadonly": false,
+          "isSkillID": false,
+          "_value": false,
+          "_propertyPath": null
+        }
+      }
+    },
+    "_derivedData": null
+  },
+  "_graphId": 3010001,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

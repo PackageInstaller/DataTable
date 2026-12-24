@@ -1,0 +1,280 @@
+{
+  "name": "策略卡 - 触发失败",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroInputNode",
+        "_UID": "c394ddc6-0e31-4b89-b760-37a75fbcd0ab",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "inputDefinitions": [
+          {
+            "_ID": "84991210-6f89-4388-a055-4b14975e7d1b",
+            "_name": "In",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "90f38d20-2afb-49f4-b34c-0ab78a27f343",
+            "_name": "maxNum",
+            "_type": {
+              "_baseInfo": "System.Int32",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "c1a7e2cc-7613-41fd-84b3-82444d04d53c",
+            "_name": "curNum",
+            "_type": {
+              "_baseInfo": "System.Int32",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_SimpleTaskEx",
+        "_UID": "52405c3f-8415-42f9-a633-9a976166fcf6",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": {
+          "anim": "FailFlash"
+        },
+        "actionTask": {
+          "$type": "VGame.UniScript.Impl.AT_UpdateTacticUI",
+          "_isUserDisabled": false,
+          "maxNum": 3,
+          "curNum": 0,
+          "anim": "FailFlash"
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_SimpleTaskEx",
+        "_UID": "33fed9ed-3133-42ca-bc05-9a7980a45ed6",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": {
+          "Event": 1002
+        },
+        "actionTask": {
+          "$type": "VGame.Battle.Model.AT_DispatchPSkillEvent",
+          "_isUserDisabled": false,
+          "Event": 1002
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "VGame.UniScript.Impl.GS_TurnCD",
+        "_UID": "e5d05fc1-ff24-49c6-84bd-4059c286433c",
+        "_name": "Turn CD 1",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": null,
+        "nodeIndex": 0
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_SimpleTaskEx",
+        "_UID": "21899dc9-0232-4490-843e-41ba96b51526",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "_inputPortValues": {
+          "res": "Effects/Eff_common_inbattle_strategy_fail_02.prefab",
+          "mode": 1,
+          "pointID": 1,
+          "follow": true
+        },
+        "actionTask": {
+          "$type": "VGame.UniScript.Impl.AT_PlayEffect",
+          "_isUserDisabled": false,
+          "res": "Effects/Eff_common_inbattle_strategy_fail_02.prefab",
+          "mode": 1,
+          "pointID": 1,
+          "pos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "follow": true,
+          "effectKey": null,
+          "scale": {
+            "x": 4294967296,
+            "y": 4294967296,
+            "z": 4294967296
+          },
+          "lockYPos": false,
+          "lockRot": false,
+          "needPause": false,
+          "effectId": 0,
+          "useEffectId": false,
+          "treatTargetYAsGround": false
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_SimpleTaskEx",
+        "_UID": "da965844-b905-4958-b999-037943999a40",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 5,
+        "_inputPortValues": {
+          "res": "Effects/Eff_common_inbattle_strategy_fail_02.prefab",
+          "mode": 3,
+          "pointID": 2,
+          "follow": true
+        },
+        "actionTask": {
+          "$type": "VGame.UniScript.Impl.AT_PlayEffect",
+          "_isUserDisabled": false,
+          "res": "Effects/Eff_common_inbattle_strategy_fail_02.prefab",
+          "mode": 3,
+          "pointID": 2,
+          "pos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "follow": true,
+          "effectKey": null,
+          "scale": {
+            "x": 4294967296,
+            "y": 4294967296,
+            "z": 4294967296
+          },
+          "lockYPos": false,
+          "lockRot": false,
+          "needPause": false,
+          "effectId": 0,
+          "useEffectId": false,
+          "treatTargetYAsGround": false
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Split",
+        "_UID": "39e0e16b-8046-46d0-9579-b7252f2943f9",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 6,
+        "_inputPortValues": null,
+        "_portCount": 2,
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroOutputNode",
+        "_UID": "3a515d8a-2d57-4caa-b040-67cdbf5a5b4a",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 7,
+        "_inputPortValues": null,
+        "outputDefinitions": [
+          {
+            "_ID": "c8c669fe-1732-48a4-83db-28077e22e511",
+            "_name": "Out",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "90f38d20-2afb-49f4-b34c-0ab78a27f343",
+        "_targetPortID": "maxNum",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "c1a7e2cc-7613-41fd-84b3-82444d04d53c",
+        "_targetPortID": "curNum",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "84991210-6f89-4388-a055-4b14975e7d1b",
+        "_targetPortID": "In",
+        "targetNodeID": 6
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 3,
+        "_sourcePortID": "Trigger",
+        "_targetPortID": "In",
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 4,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 5
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 6,
+        "_sourcePortID": "1",
+        "_targetPortID": "c8c669fe-1732-48a4-83db-28077e22e511",
+        "targetNodeID": 7
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 6,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 10001003,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

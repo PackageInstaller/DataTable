@@ -1,0 +1,596 @@
+[
+  {
+    "ownerID": 90003001,
+    "type": 23,
+    "TypePriority": 999,
+    "bMustContinue": false,
+    "Priority": 9999,
+    "bCounter": false,
+    "AbortPerformList": [
+      23,
+      25
+    ],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 90003001,
+    "type": 25,
+    "TypePriority": 120,
+    "bMustContinue": false,
+    "Priority": 3001,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 90003001,
+    "type": 26,
+    "TypePriority": 110,
+    "bMustContinue": true,
+    "Priority": 9999,
+    "bCounter": false,
+    "AbortPerformList": [
+      23,
+      25
+    ],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 90003001,
+    "type": 5,
+    "TypePriority": 9999,
+    "bMustContinue": true,
+    "Priority": 99999,
+    "bCounter": false,
+    "AbortPerformList": [
+      23,
+      25
+    ],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 90004001,
+    "type": 45,
+    "TypePriority": 10,
+    "bMustContinue": false,
+    "Priority": 300,
+    "bCounter": true,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 90004001,
+    "type": 46,
+    "TypePriority": 10,
+    "bMustContinue": false,
+    "Priority": 300,
+    "bCounter": true,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 54,
+    "TypePriority": 120,
+    "bMustContinue": false,
+    "Priority": 3000,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 68,
+    "TypePriority": 120,
+    "bMustContinue": false,
+    "Priority": 3000,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 55,
+    "TypePriority": 100,
+    "bMustContinue": false,
+    "Priority": 2000,
+    "bCounter": true,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 69,
+    "TypePriority": 100,
+    "bMustContinue": false,
+    "Priority": 2000,
+    "bCounter": true,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 56,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 1000,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 90006001,
+    "type": 56,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 1000,
+    "bCounter": true,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 25,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 999,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 26,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 999,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 27,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 999,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 28,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 999,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 43,
+    "TypePriority": 0,
+    "bMustContinue": true,
+    "Priority": 300,
+    "bCounter": true,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 44,
+    "TypePriority": 0,
+    "bMustContinue": true,
+    "Priority": 300,
+    "bCounter": true,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 45,
+    "TypePriority": 0,
+    "bMustContinue": true,
+    "Priority": 300,
+    "bCounter": true,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 46,
+    "TypePriority": 0,
+    "bMustContinue": true,
+    "Priority": 300,
+    "bCounter": true,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 47,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": true,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 48,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": true,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 49,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": true,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 57,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 200,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 58,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 200,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 59,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 200,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 60,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 200,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 61,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 200,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 62,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 200,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 63,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 200,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 64,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 200,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 65,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 200,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 66,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 200,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 67,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 200,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 30,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 200,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 13,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 14,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 15,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 16,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 17,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 18,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 19,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 20,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 11,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 22,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 52,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 53,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 10,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 21,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 8,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 100,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 0,
+    "type": 9,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 0,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 100,
+        "CmpType": 3,
+        "Value": 1.0,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "ownerID": 90009001,
+    "type": 14,
+    "TypePriority": 0,
+    "bMustContinue": true,
+    "Priority": 300,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 90011001,
+    "type": 47,
+    "TypePriority": 0,
+    "bMustContinue": true,
+    "Priority": 100,
+    "bCounter": true,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 90011001,
+    "type": 48,
+    "TypePriority": 0,
+    "bMustContinue": true,
+    "Priority": 100,
+    "bCounter": true,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 90019001,
+    "type": 25,
+    "TypePriority": 0,
+    "bMustContinue": true,
+    "Priority": 9999,
+    "bCounter": false,
+    "AbortPerformList": [
+      23,
+      25
+    ],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 90019001,
+    "type": 27,
+    "TypePriority": 0,
+    "bMustContinue": true,
+    "Priority": 9999,
+    "bCounter": false,
+    "AbortPerformList": [],
+    "VaildConditions": []
+  },
+  {
+    "ownerID": 90010001,
+    "type": 5,
+    "TypePriority": 0,
+    "bMustContinue": false,
+    "Priority": 0,
+    "bCounter": false,
+    "AbortPerformList": [
+      25
+    ],
+    "VaildConditions": []
+  }
+]

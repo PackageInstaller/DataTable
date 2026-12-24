@@ -1,0 +1,281 @@
+{
+  "groups": [
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": null,
+        "timelineName": null,
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "enterTime": 0.6330000162124634,
+          "enterFrame": 38,
+          "duration": 4.367000579833984,
+          "addressablePath": "Effects/Eff_NaLuLu_10400000_cutscene6019_Daoguang_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10400000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.7799999713897705,
+          "enterFrame": 47,
+          "duration": 4.220000267028809,
+          "addressablePath": "Effects/Eff_NaLuLu_10400000_cutscene6019_Camera_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": true,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10400000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.7799999713897705,
+          "enterFrame": 47,
+          "duration": 4.220000267028809,
+          "addressablePath": "Effects/Eff_NaLuLu_10400000_cutscene6019_Camera_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": true,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10400000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.833299994468689,
+          "enterFrame": 50,
+          "duration": 4.16670036315918,
+          "addressablePath": "Effects/Eff_NaLuLu_10400000_cutscene6019_Smoke_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10400000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.949999988079071,
+          "enterFrame": 57,
+          "duration": 4.0500006675720215,
+          "addressablePath": "Effects/Eff_NaLuLu_10400000_cutscene6019_Daoguang_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10400000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 4.099999904632568,
+          "enterFrame": 246,
+          "duration": 0.9000004529953003,
+          "addressablePath": "Effects/Eff_NaLuLu_10400000_cutscene6019_Smoke_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10400000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 4.099999904632568,
+          "enterFrame": 246,
+          "duration": 0.9000004529953003,
+          "addressablePath": "Effects/Eff_NaLuLu_10400000_cutscene6019_Daoguang_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10400000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 5.000000476837158,
+          "addressablePath": "Effects/Eff_NaLuLu_10400000_cutscene6019_Volume.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10400000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 4.7833333015441895,
+          "enterFrame": 287,
+          "duration": 6.583333492279053,
+          "addressablePath": "Effects/Eff_NaLuLu_10400000_cutscene6019_Camera_White.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10400000,
+          "effectOwnerType": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": null
+      }
+    }
+  ]
+}

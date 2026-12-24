@@ -1,0 +1,336 @@
+{
+  "id": 2021103,
+  "desc": "雪糕跑路",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "15bef549-81a0-4cb7-ba9b-e3ea33d544fa",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.StoryVarChangeNode",
+                "_UID": "9d95fcb5-f417-41b4-970a-2400e1d825d8",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": "2021103｜无选项疗愈 （无对话选项，进剧情即结算）",
+                "_ID": 1,
+                "_inputPortValues": null,
+                "CmdNodeID": 1,
+                "ExclusionGroup": 0,
+                "VarChangeID": 202110321,
+                "nodeIndex": 9
+              },
+              {
+                "$type": "VGame.ModelView.DialogueNode",
+                "_UID": "222dbd20-6664-431b-8814-e9b10043aceb",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "res": "Dialogues/2021103/2021103_DialogueNode-1.prefab",
+                "choiceNams": [],
+                "sceneID": 10159,
+                "characterSceneID": [],
+                "characterSlots": [
+                  {
+                    "CharacterEnum": 13,
+                    "AvatarType": 0,
+                    "SpeakerPosition": 1,
+                    "NpcCharacterEnum": 0,
+                    "LightTemplateID": 0
+                  }
+                ],
+                "choiceIds": [],
+                "canSkip": true,
+                "hideSkipBtn": false,
+                "canTimeout": false,
+                "LoadingID": 0,
+                "stopType": 2,
+                "canRepeat": false,
+                "repeatChoice": false,
+                "repeatChoiceHide": false,
+                "CharacterConfigs": {},
+                "sceneGroupId": 1,
+                "branchNames": [],
+                "branchIDs": [],
+                "nodeIndex": 7,
+                "GraphIndex": 1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.LongSubtitleNode",
+                "_UID": "232f7e70-e1d2-44ac-bd36-23f9f2d98f60",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "TxtStyle": 0,
+                "AlignmentH": 1,
+                "AlignmentV": 1,
+                "TxtAlignmentH": 1,
+                "TxtAlignmentV": 1,
+                "TxtOffset": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "FontSize": 38,
+                "TxtWidth": 500,
+                "Txt": "雪糕暂离",
+                "TxtAppearStyle": 0,
+                "TxtFadeIn": 1.0,
+                "TxtFadeOut": 1.0,
+                "TxtFadeInNextDelay": 0.20000000298023224,
+                "TxtAppearDelay": 1.0,
+                "TxtDisAppearDelay": 0.5,
+                "TxtColor": {
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0,
+                  "a": 1.0
+                },
+                "BgStyle": 0,
+                "EqualRatio": false,
+                "ImgBg": null,
+                "ImgBgFadeIn": 1.0,
+                "ImgBgFadeOut": 1.0,
+                "ImgBgDisappearDelay": 0.5,
+                "ShowSkipButton": true,
+                "AsCutToNode": true,
+                "ImgBgColor": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "ChangeTxtColor": false,
+                "nodeIndex": 3
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SetVariable<VGame.Battle.Model.StoryVariable>",
+                "_UID": "e7f034c5-f004-49b9-b218-1246a2992990",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 4,
+                "_inputPortValues": {
+                  "Value": {
+                    "$type": "VGame.Battle.Model.StoryVariable",
+                    "VariableType": 1,
+                    "Value": 1
+                  }
+                },
+                "targetVariable": {
+                  "_name": "LC_NT2_W4D2_XUEGAO",
+                  "_targetVariableID": "LC_NT2_W4D2_XUEGAO",
+                  "_value": null
+                },
+                "operation": 0,
+                "nodeIndex": 4
+              },
+              {
+                "$type": "VGame.ModelView.AchievementNode",
+                "_UID": "59dff6e1-bc07-4837-a0df-120aedc4094f",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 5,
+                "_inputPortValues": null,
+                "CmdNodeID": 0,
+                "ExclusionGroup": 0,
+                "AchievementID": 150041,
+                "nodeIndex": 8
+              },
+              {
+                "$type": "VGame.ModelView.ReportDiaryIdNode",
+                "_UID": "8ae43fab-afe6-476b-a76c-e18a4d3abc6c",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 6,
+                "_inputPortValues": null,
+                "DiaryId": 202110301,
+                "nodeIndex": 12
+              },
+              {
+                "$type": "VGame.ModelView.StoryVarChangeNode",
+                "_UID": "7ecbfe12-aaf7-4e4e-a3e1-a542a7ebc477",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 7,
+                "_inputPortValues": null,
+                "CmdNodeID": 2,
+                "ExclusionGroup": 0,
+                "VarChangeID": 202110301,
+                "nodeIndex": 10
+              },
+              {
+                "$type": "VGame.ModelView.OpenUINode",
+                "_UID": "74d00b2f-ffa1-40cb-886b-f373f59c7779",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 8,
+                "_inputPortValues": null,
+                "panelName": "CultivationNightHealingPanel",
+                "reOpend": true,
+                "waitOpen": true,
+                "panelParam": [
+                  "2"
+                ],
+                "nodeIndex": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "c36b8d42-ef96-4dcf-9de8-d32f2f9c382a",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 9,
+                "_inputPortValues": null,
+                "nodeIndex": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.CommonSkipEvent",
+                "_UID": "9c839e7b-b9b3-43b6-8ca7-4eca44052b42",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 10,
+                "_inputPortValues": null,
+                "textID": 202110302
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 2,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 3,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 4
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 4,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 5,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 6
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 6,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 7
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 7,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 8
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 8,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 9
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 10,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 4
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {
+                "LC_NT2_W4D2_XUEGAO": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.StoryVariable>",
+                  "_name": "LC_NT2_W4D2_XUEGAO",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": {
+                    "VariableType": 1,
+                    "Value": 0
+                  },
+                  "_propertyPath": null
+                }
+              }
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 1,
+          "_nodeCurIndex": 12
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {
+      "LC_NT2_W4D2_XUEGAO": {
+        "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.StoryVariable>",
+        "_name": "LC_NT2_W4D2_XUEGAO",
+        "_isPublic": false,
+        "isReadonly": false,
+        "isSkillID": false,
+        "_value": {
+          "VariableType": 1,
+          "Value": 0
+        },
+        "_propertyPath": null
+      }
+    }
+  },
+  "storytype": 0
+}

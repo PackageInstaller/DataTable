@@ -1,0 +1,211 @@
+{
+  "info": {
+    "teamName": "",
+    "selectBoardIdx": 0,
+    "boardList": [
+      {
+        "boardID": 13001,
+        "ChessData": [
+          {
+            "pos": {
+              "x": 4,
+              "y": 1
+            },
+            "info": {
+              "id": 90013001,
+              "level": 1,
+              "instanceID": 1001,
+              "bCommodity": false
+            },
+            "idx": 3
+          },
+          {
+            "pos": {
+              "x": 0,
+              "y": 1
+            },
+            "info": {
+              "id": 90018001,
+              "level": 1,
+              "instanceID": 1002,
+              "bCommodity": false
+            },
+            "idx": 2
+          },
+          {
+            "pos": {
+              "x": 2,
+              "y": 3
+            },
+            "info": {
+              "id": 90009001,
+              "level": 1,
+              "instanceID": 1003,
+              "bCommodity": false
+            },
+            "idx": 1
+          }
+        ],
+        "ReleaseList": [
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 2
+          },
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 2
+          },
+          {
+            "x": 2,
+            "y": 4
+          },
+          {
+            "x": 3,
+            "y": 4
+          },
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 4,
+            "y": 2
+          },
+          {
+            "x": 5,
+            "y": 1
+          },
+          {
+            "x": 5,
+            "y": 2
+          }
+        ],
+        "characterBuildData": {
+          "5": {
+            "vTypeList": {
+              "90009001": {
+                "curStyleID": 2
+              }
+            },
+            "curVTypeID": [
+              90009001
+            ]
+          },
+          "14": {
+            "vTypeList": {
+              "90018001": {
+                "curStyleID": 1
+              }
+            },
+            "curVTypeID": [
+              90018001
+            ]
+          },
+          "10": {
+            "vTypeList": {
+              "90013001": {
+                "curStyleID": 1
+              }
+            },
+            "curVTypeID": [
+              90013001
+            ]
+          }
+        },
+        "FeatureList": [],
+        "TacticList": []
+      }
+    ],
+    "allChess": [
+      {
+        "id": 90009001,
+        "level": 1,
+        "instanceID": 1003,
+        "bCommodity": false
+      },
+      {
+        "id": 90018001,
+        "level": 1,
+        "instanceID": 1002,
+        "bCommodity": false
+      },
+      {
+        "id": 90013001,
+        "level": 1,
+        "instanceID": 1001,
+        "bCommodity": false
+      }
+    ],
+    "characterVTypeList": {
+      "5": [
+        90009001
+      ],
+      "14": [
+        90018001
+      ],
+      "10": [
+        90013001
+      ]
+    },
+    "labels": []
+  },
+  "data": {
+    "data": {
+      "5": {
+        "ipid": 5,
+        "Attributes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {},
+        "ExtraNumeric": []
+      },
+      "14": {
+        "ipid": 14,
+        "Attributes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {},
+        "ExtraNumeric": []
+      },
+      "10": {
+        "ipid": 10,
+        "Attributes": {
+          "0": 0,
+          "1": 0,
+          "2": 0
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {},
+        "ExtraNumeric": []
+      }
+    },
+    "fans": 0,
+    "teamName": "OldDaysTestTeam",
+    "teamIcon": "四叶草",
+    "rankNameTextID": 0,
+    "rankLevel": 0,
+    "score": 0,
+    "CellsData": {},
+    "ExtraFeatures": []
+  }
+}

@@ -1,0 +1,8 @@
+[assembly: CompilationRelaxations(8)]
+[assembly: RuntimeCompatibility(WrapNonExceptionThrows = true)]
+[assembly: Debuggable(DebuggableAttribute.DebuggingModes.IgnoreSymbolStoreSequencePoints)]
+[assembly: InternalsVisibleTo("Game.BattleAPI")]
+[assembly: AssemblyMetadata("BattleTrace", "inject")]
+[assembly: AssemblyMetadata("BattleTraceMapSha256", "f7ca47168c55d025bbc39d02d497f131224a8a67f6434bffa53bacacd3f8a091")]
+[assembly: AssemblyMetadata("BattleTraceSymbolsSha256", "f6f47f83b7e99302873f3d6ba749764124b014386f910805849431e42edad630")]
+[assembly: AssemblyVersion("0.0.0.0")]

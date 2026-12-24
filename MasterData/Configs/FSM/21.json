@@ -1,0 +1,1100 @@
+{
+  "name": "傀儡状态机",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "VGame.UniScript.Impl.FlowScriptState",
+        "_UID": "ff51de90-95e0-43c7-8cdc-a4006f6df5be",
+        "_name": "Idle",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "tag": 1,
+        "_variablesMap": null,
+        "_flowScript": {
+          "name": null,
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "db0366ed-1be4-44c1-9a7c-8b48c2c46aea",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "VGame.UniScript.Impl.GS_TryUseSkill",
+                "_UID": "ebfce547-5184-4a54-a031-f6620a098e73",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "VariableDic": {},
+                "InFSM": true,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "VGame.UniScript.Impl.TS_SetTargetVelocity",
+                "_UID": "58483412-d5f3-4cea-bb8f-840d1b3cfac1",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "VGame.UniScript.Impl.TS_GetCurrentVelocity",
+                "_UID": "f53479f0-cbf6-43dd-a731-95f4ed5048fd",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper<Game.Base.UniScript.FlowCanvas.Nodes.TSVectorMagnitude>",
+                "_UID": "cc35e6e7-c569-4304-aa15-92cabc21bbb2",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 4,
+                "_inputPortValues": null,
+                "_simplexNode": {
+                  "name": null,
+                  "description": null,
+                  "parameters": null
+                },
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper<Game.Base.UniScript.FlowCanvas.Nodes.FPLessEqualThan>",
+                "_UID": "59eb0262-3c29-4d2e-8f9d-21562bc421ce",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 5,
+                "_inputPortValues": null,
+                "_simplexNode": {
+                  "name": null,
+                  "description": null,
+                  "parameters": null
+                },
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnBool<TrueSync.FP>",
+                "_UID": "7f220958-3964-4a6b-b3be-0b31b7c823ef",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 6,
+                "_inputPortValues": null,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper<Game.Base.UniScript.FlowCanvas.Nodes.FPLessEqualThan>",
+                "_UID": "01893957-6e11-4524-af64-81f79cb5c1bf",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 7,
+                "_inputPortValues": null,
+                "_simplexNode": {
+                  "name": null,
+                  "description": null,
+                  "parameters": null
+                },
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnBool<TrueSync.FP>",
+                "_UID": "d41af5c7-7295-4202-a19c-4993fcf9315c",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 8,
+                "_inputPortValues": null,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper<Game.Base.UniScript.FlowCanvas.Nodes.FPLessEqualThan>",
+                "_UID": "0a40efc3-1ca9-4735-9d0c-2e57ac09edda",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 9,
+                "_inputPortValues": null,
+                "_simplexNode": {
+                  "name": null,
+                  "description": null,
+                  "parameters": null
+                },
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnBool<TrueSync.FP>",
+                "_UID": "d7d74dfa-a584-405c-a43a-f00d93b1cc17",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 10,
+                "_inputPortValues": null,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable<TrueSync.FP>",
+                "_UID": "7610ae24-f66e-4662-8532-b66c81168c14",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 11,
+                "_inputPortValues": null,
+                "value": {
+                  "_name": "走路速度",
+                  "_targetVariableID": "走路速度",
+                  "_value": 0
+                },
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable<TrueSync.FP>",
+                "_UID": "8b65b5db-844b-461a-8fc6-cd11d3e0ec58",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 12,
+                "_inputPortValues": null,
+                "value": {
+                  "_name": "跑步速度",
+                  "_targetVariableID": "跑步速度",
+                  "_value": 0
+                },
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable<TrueSync.FP>",
+                "_UID": "a5175ef2-fdda-49b3-93db-73042991ecf3",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 13,
+                "_inputPortValues": null,
+                "value": {
+                  "_name": "冲刺速度",
+                  "_targetVariableID": "冲刺速度",
+                  "_value": 0
+                },
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable<TrueSync.FP>",
+                "_UID": "597a155d-3df4-4671-be9e-052115b45747",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 14,
+                "_inputPortValues": null,
+                "value": {
+                  "_name": "走路加速度",
+                  "_targetVariableID": "走路加速度",
+                  "_value": 0
+                },
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable<TrueSync.FP>",
+                "_UID": "a8f48a13-c1cd-4c52-9667-f4e0a6d04e28",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 15,
+                "_inputPortValues": null,
+                "value": {
+                  "_name": "跑步加速度",
+                  "_targetVariableID": "跑步加速度",
+                  "_value": 0
+                },
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable<TrueSync.FP>",
+                "_UID": "363b6642-9b98-44b4-b0c5-9c5a3cee0dfe",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 16,
+                "_inputPortValues": null,
+                "value": {
+                  "_name": "冲刺加速度",
+                  "_targetVariableID": "冲刺加速度",
+                  "_value": 0
+                },
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable<System.Boolean>",
+                "_UID": "8fd6cd3e-3ec0-48eb-8be9-6d9a2d169305",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 17,
+                "_inputPortValues": null,
+                "value": {
+                  "_name": null,
+                  "_targetVariableID": null,
+                  "_value": false
+                },
+                "nodeIndex": -1
+              },
+              {
+                "$type": "VGame.UniScript.Impl.TS_GetSkillIDByVKey",
+                "_UID": "855ea1b0-a612-425a-9077-4708d766ef7f",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 18,
+                "_inputPortValues": null,
+                "inputKey": 1,
+                "nodeIndex": -1
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "se",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.TSVector>",
+                "sourceNodeID": 3,
+                "_sourcePortID": "Velocity",
+                "_targetPortID": "a",
+                "targetNodeID": 4
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+                "sourceNodeID": 4,
+                "_sourcePortID": "Value",
+                "_targetPortID": "a",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+                "sourceNodeID": 4,
+                "_sourcePortID": "Value",
+                "_targetPortID": "a",
+                "targetNodeID": 7
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+                "sourceNodeID": 4,
+                "_sourcePortID": "Value",
+                "_targetPortID": "a",
+                "targetNodeID": 9
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+                "sourceNodeID": 5,
+                "_sourcePortID": "Value",
+                "_targetPortID": "Condition",
+                "targetNodeID": 6
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+                "sourceNodeID": 6,
+                "_sourcePortID": "Value",
+                "_targetPortID": "a",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+                "sourceNodeID": 7,
+                "_sourcePortID": "Value",
+                "_targetPortID": "Condition",
+                "targetNodeID": 8
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+                "sourceNodeID": 8,
+                "_sourcePortID": "Value",
+                "_targetPortID": "False",
+                "targetNodeID": 6
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+                "sourceNodeID": 9,
+                "_sourcePortID": "Value",
+                "_targetPortID": "Condition",
+                "targetNodeID": 10
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+                "sourceNodeID": 10,
+                "_sourcePortID": "Value",
+                "_targetPortID": "False",
+                "targetNodeID": 8
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+                "sourceNodeID": 11,
+                "_sourcePortID": "Value",
+                "_targetPortID": "b",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+                "sourceNodeID": 12,
+                "_sourcePortID": "Value",
+                "_targetPortID": "b",
+                "targetNodeID": 7
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+                "sourceNodeID": 13,
+                "_sourcePortID": "Value",
+                "_targetPortID": "b",
+                "targetNodeID": 9
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+                "sourceNodeID": 14,
+                "_sourcePortID": "Value",
+                "_targetPortID": "True",
+                "targetNodeID": 6
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+                "sourceNodeID": 15,
+                "_sourcePortID": "Value",
+                "_targetPortID": "True",
+                "targetNodeID": 8
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+                "sourceNodeID": 16,
+                "_sourcePortID": "Value",
+                "_targetPortID": "True",
+                "targetNodeID": 10
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+                "sourceNodeID": 16,
+                "_sourcePortID": "Value",
+                "_targetPortID": "False",
+                "targetNodeID": 10
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+                "sourceNodeID": 17,
+                "_sourcePortID": "Value",
+                "_targetPortID": "i",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+                "sourceNodeID": 18,
+                "_sourcePortID": "技能ID",
+                "_targetPortID": "skill",
+                "targetNodeID": 1
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {
+                "走路加速度": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+                  "_name": "走路加速度",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 77309411328,
+                  "_propertyPath": null
+                },
+                "跑步加速度": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+                  "_name": "跑步加速度",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 96636764160,
+                  "_propertyPath": null
+                },
+                "冲刺加速度": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+                  "_name": "冲刺加速度",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 60129542144,
+                  "_propertyPath": null
+                },
+                "静止到冲刺加速度": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+                  "_name": "静止到冲刺加速度",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 85899345920,
+                  "_propertyPath": null
+                },
+                "走路速度": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+                  "_name": "走路速度",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 8589934592,
+                  "_propertyPath": null
+                },
+                "跑步速度": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+                  "_name": "跑步速度",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 25769803776,
+                  "_propertyPath": null
+                },
+                "冲刺速度": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+                  "_name": "冲刺速度",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 34359738368,
+                  "_propertyPath": null
+                },
+                "旋转角速度平滑时间": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+                  "_name": "旋转角速度平滑时间",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 300647712,
+                  "_propertyPath": null
+                },
+                "跑步状态生效时间阈值": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+                  "_name": "跑步状态生效时间阈值",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 141733920,
+                  "_propertyPath": null
+                },
+                "走跑临界值": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+                  "_name": "走跑临界值",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 2147483648,
+                  "_propertyPath": null
+                },
+                "JumpHeight": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+                  "_name": "JumpHeight",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 5153960960,
+                  "_propertyPath": null
+                },
+                "Target": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+                  "_name": "Target",
+                  "_isPublic": false,
+                  "isReadonly": true,
+                  "isSkillID": false,
+                  "_value": {
+                    "InstanceId": 0,
+                    "IsDisposed": false,
+                    "Parent": null,
+                    "Domain": null,
+                    "RootScene": null,
+                    "Children": null,
+                    "Components": null,
+                    "localScale": null,
+                    "editorPause": false,
+                    "_bHost": false,
+                    "LogicId": 0,
+                    "bLogicActive": false,
+                    "bSetLogicActive": false,
+                    "ConfigId": 0,
+                    "AgainstWinPriority": false,
+                    "EffectSuppressed": false,
+                    "Config": null,
+                    "Id": 0,
+                    "Identifier": null,
+                    "Type": 0,
+                    "TeamCode": 0,
+                    "Style": 0,
+                    "RootUnit": null,
+                    "FollowUnit": null,
+                    "Position_NoCheck": null,
+                    "lastDistance": 0,
+                    "Position": null,
+                    "LockX": false,
+                    "LockZ": false,
+                    "Forward": null,
+                    "Rotation": null,
+                    "LocalScale": null,
+                    "Group": 0,
+                    "EditorPause": false,
+                    "BattlePause": false,
+                    "Pause": false,
+                    "Freeze": false,
+                    "PauseOrFreeze": false,
+                    "WillFreeze": false,
+                    "WillFreezeFrames": 0,
+                    "InForceTick": false,
+                    "bHost": false,
+                    "FreezeFrames": 0
+                  },
+                  "_propertyPath": null
+                },
+                "快速移动距离阈值": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+                  "_name": "快速移动距离阈值",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 858993472,
+                  "_propertyPath": null
+                },
+                "快速移动提速时长": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+                  "_name": "快速移动提速时长",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 858993472,
+                  "_propertyPath": null
+                },
+                "冲刺耐力最低值": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<TrueSync.FP>",
+                  "_name": "冲刺耐力最低值",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 42949672960,
+                  "_propertyPath": null
+                },
+                "self": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+                  "_name": "self",
+                  "_isPublic": false,
+                  "isReadonly": true,
+                  "isSkillID": false,
+                  "_value": {
+                    "InstanceId": 0,
+                    "IsDisposed": false,
+                    "Parent": null,
+                    "Domain": null,
+                    "RootScene": null,
+                    "Children": null,
+                    "Components": null,
+                    "localScale": null,
+                    "editorPause": false,
+                    "_bHost": false,
+                    "LogicId": 0,
+                    "bLogicActive": false,
+                    "bSetLogicActive": false,
+                    "ConfigId": 0,
+                    "AgainstWinPriority": false,
+                    "EffectSuppressed": false,
+                    "Config": null,
+                    "Id": 0,
+                    "Identifier": null,
+                    "Type": 0,
+                    "TeamCode": 0,
+                    "Style": 0,
+                    "RootUnit": null,
+                    "FollowUnit": null,
+                    "Position_NoCheck": null,
+                    "lastDistance": 0,
+                    "Position": null,
+                    "LockX": false,
+                    "LockZ": false,
+                    "Forward": null,
+                    "Rotation": null,
+                    "LocalScale": null,
+                    "Group": 0,
+                    "EditorPause": false,
+                    "BattlePause": false,
+                    "Pause": false,
+                    "Freeze": false,
+                    "PauseOrFreeze": false,
+                    "WillFreeze": false,
+                    "WillFreezeFrames": 0,
+                    "InForceTick": false,
+                    "bHost": false,
+                    "FreezeFrames": 0
+                  },
+                  "_propertyPath": null
+                }
+              }
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 0,
+          "_nodeCurIndex": 0
+        }
+      },
+      {
+        "$type": "VGame.UniScript.Impl.FlowScriptState",
+        "_UID": "243a1f31-5ba8-4f45-a990-c05a8ceee733",
+        "_name": "移动",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "tag": 2,
+        "_variablesMap": null,
+        "_flowScript": {
+          "name": null,
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "0f4fa635-5277-4f59-adf0-7225da9e430c",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "VGame.UniScript.Impl.GS_TryUseSkill",
+                "_UID": "b129eb7a-6717-4c15-a5ec-a8267816ff4f",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "VariableDic": {},
+                "InFSM": true,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "f2d06e16-0f72-4f9c-8227-660837a589e3",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "VGame.UniScript.Impl.TS_GetSkillIDByVKey",
+                "_UID": "c399c899-b666-4bd5-ae55-a214ae0c25be",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "inputKey": 18,
+                "nodeIndex": -1
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "sc",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+                "sourceNodeID": 3,
+                "_sourcePortID": "技能ID",
+                "_targetPortID": "skill",
+                "targetNodeID": 1
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {
+                "Target": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+                  "_name": "Target",
+                  "_isPublic": false,
+                  "isReadonly": true,
+                  "isSkillID": false,
+                  "_value": {
+                    "InstanceId": 0,
+                    "IsDisposed": false,
+                    "Parent": null,
+                    "Domain": null,
+                    "RootScene": null,
+                    "Children": null,
+                    "Components": null,
+                    "localScale": null,
+                    "editorPause": false,
+                    "_bHost": false,
+                    "LogicId": 0,
+                    "bLogicActive": false,
+                    "bSetLogicActive": false,
+                    "ConfigId": 0,
+                    "AgainstWinPriority": false,
+                    "EffectSuppressed": false,
+                    "Config": null,
+                    "Id": 0,
+                    "Identifier": null,
+                    "Type": 0,
+                    "TeamCode": 0,
+                    "Style": 0,
+                    "RootUnit": null,
+                    "FollowUnit": null,
+                    "Position_NoCheck": null,
+                    "lastDistance": 0,
+                    "Position": null,
+                    "LockX": false,
+                    "LockZ": false,
+                    "Forward": null,
+                    "Rotation": null,
+                    "LocalScale": null,
+                    "Group": 0,
+                    "EditorPause": false,
+                    "BattlePause": false,
+                    "Pause": false,
+                    "Freeze": false,
+                    "PauseOrFreeze": false,
+                    "WillFreeze": false,
+                    "WillFreezeFrames": 0,
+                    "InForceTick": false,
+                    "bHost": false,
+                    "FreezeFrames": 0
+                  },
+                  "_propertyPath": null
+                },
+                "self": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+                  "_name": "self",
+                  "_isPublic": false,
+                  "isReadonly": true,
+                  "isSkillID": false,
+                  "_value": {
+                    "InstanceId": 0,
+                    "IsDisposed": false,
+                    "Parent": null,
+                    "Domain": null,
+                    "RootScene": null,
+                    "Children": null,
+                    "Components": null,
+                    "localScale": null,
+                    "editorPause": false,
+                    "_bHost": false,
+                    "LogicId": 0,
+                    "bLogicActive": false,
+                    "bSetLogicActive": false,
+                    "ConfigId": 0,
+                    "AgainstWinPriority": false,
+                    "EffectSuppressed": false,
+                    "Config": null,
+                    "Id": 0,
+                    "Identifier": null,
+                    "Type": 0,
+                    "TeamCode": 0,
+                    "Style": 0,
+                    "RootUnit": null,
+                    "FollowUnit": null,
+                    "Position_NoCheck": null,
+                    "lastDistance": 0,
+                    "Position": null,
+                    "LockX": false,
+                    "LockZ": false,
+                    "Forward": null,
+                    "Rotation": null,
+                    "LocalScale": null,
+                    "Group": 0,
+                    "EditorPause": false,
+                    "BattlePause": false,
+                    "Pause": false,
+                    "Freeze": false,
+                    "PauseOrFreeze": false,
+                    "WillFreeze": false,
+                    "WillFreezeFrames": 0,
+                    "InForceTick": false,
+                    "bHost": false,
+                    "FreezeFrames": 0
+                  },
+                  "_propertyPath": null
+                }
+              }
+            },
+            "_derivedData": null
+          },
+          "_graphId": 1,
+          "_graphCurIndex": 0,
+          "_nodeCurIndex": 0
+        }
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.AnyState",
+        "_UID": "dc65ec8f-75cd-484a-b3f5-ebc6d3598cc0",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "tag": 0,
+        "dontRetriggerStates": false,
+        "ExclusionStatus": []
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.ActionState",
+        "_UID": "414eea5b-a52a-4dc6-a5f8-281b0635f5b5",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "tag": 3,
+        "_actionList": {
+          "_isUserDisabled": false,
+          "executionMode": 1,
+          "actions": [
+            {
+              "$type": "VGame.Battle.Model.PuppetAttackStateAction",
+              "_isUserDisabled": false,
+              "templateID": 1
+            }
+          ]
+        },
+        "_repeatStateActions": false
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.FSMConnection",
+        "sourceNodeID": 0,
+        "_transitionEvaluation": 0,
+        "_transitionCallMode": 0,
+        "_condition": {
+          "$type": "VGame.UniScript.Impl.CT_CheckVirtualInput",
+          "_isUserDisabled": false,
+          "Invert": false,
+          "InputKey": [
+            {
+              "key": 18,
+              "tap": true,
+              "hold": true
+            }
+          ],
+          "checkMode": 0
+        },
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.FSMConnection",
+        "sourceNodeID": 1,
+        "_transitionEvaluation": 0,
+        "_transitionCallMode": 0,
+        "_condition": null,
+        "targetNodeID": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.FSMConnection",
+        "sourceNodeID": 2,
+        "_transitionEvaluation": 0,
+        "_transitionCallMode": 0,
+        "_condition": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.ConditionList",
+          "_isUserDisabled": false,
+          "Invert": false,
+          "checkMode": 1,
+          "conditions": [
+            {
+              "$type": "VGame.UniScript.Impl.CT_ConditionList",
+              "_isUserDisabled": false,
+              "Invert": false,
+              "checkMode": 0,
+              "conditions": [
+                {
+                  "$type": "VGame.UniScript.Impl.CT_CheckFSMEventTemplate",
+                  "_isUserDisabled": false,
+                  "Invert": false,
+                  "templateID": 1
+                },
+                {
+                  "$type": "VGame.UniScript.Impl.CT_ExcludeFSMState",
+                  "_isUserDisabled": false,
+                  "Invert": false,
+                  "isEnemy": false,
+                  "excludeStates": [
+                    14
+                  ]
+                }
+              ]
+            },
+            {
+              "$type": "VGame.UniScript.Impl.CT_ConditionList",
+              "_isUserDisabled": false,
+              "Invert": false,
+              "checkMode": 0,
+              "conditions": [
+                {
+                  "$type": "VGame.UniScript.Impl.CT_CheckVKeyTemplate",
+                  "_isUserDisabled": false,
+                  "Invert": false,
+                  "templateID": 1
+                },
+                {
+                  "$type": "VGame.UniScript.Impl.CT_SkillBreakLevel",
+                  "_isUserDisabled": false,
+                  "Invert": false,
+                  "checkActionType": 3
+                }
+              ]
+            }
+          ]
+        },
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.FSMConnection",
+        "sourceNodeID": 3,
+        "_transitionEvaluation": 0,
+        "_transitionCallMode": 0,
+        "_condition": null,
+        "targetNodeID": 0
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {
+        "self": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+          "_name": "self",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": {
+            "InstanceId": 0,
+            "IsDisposed": false,
+            "Parent": null,
+            "Domain": null,
+            "RootScene": null,
+            "Children": null,
+            "Components": null,
+            "localScale": null,
+            "editorPause": false,
+            "_bHost": false,
+            "LogicId": 0,
+            "bLogicActive": false,
+            "bSetLogicActive": false,
+            "ConfigId": 0,
+            "AgainstWinPriority": false,
+            "EffectSuppressed": false,
+            "Config": null,
+            "Id": 0,
+            "Identifier": null,
+            "Type": 0,
+            "TeamCode": 0,
+            "Style": 0,
+            "RootUnit": null,
+            "FollowUnit": null,
+            "Position_NoCheck": null,
+            "lastDistance": 0,
+            "Position": null,
+            "LockX": false,
+            "LockZ": false,
+            "Forward": null,
+            "Rotation": null,
+            "LocalScale": null,
+            "Group": 0,
+            "EditorPause": false,
+            "BattlePause": false,
+            "Pause": false,
+            "Freeze": false,
+            "PauseOrFreeze": false,
+            "WillFreeze": false,
+            "WillFreezeFrames": 0,
+            "InForceTick": false,
+            "bHost": false,
+            "FreezeFrames": 0
+          },
+          "_propertyPath": null
+        },
+        "Target": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+          "_name": "Target",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": {
+            "InstanceId": 0,
+            "IsDisposed": false,
+            "Parent": null,
+            "Domain": null,
+            "RootScene": null,
+            "Children": null,
+            "Components": null,
+            "localScale": null,
+            "editorPause": false,
+            "_bHost": false,
+            "LogicId": 0,
+            "bLogicActive": false,
+            "bSetLogicActive": false,
+            "ConfigId": 0,
+            "AgainstWinPriority": false,
+            "EffectSuppressed": false,
+            "Config": null,
+            "Id": 0,
+            "Identifier": null,
+            "Type": 0,
+            "TeamCode": 0,
+            "Style": 0,
+            "RootUnit": null,
+            "FollowUnit": null,
+            "Position_NoCheck": null,
+            "lastDistance": 0,
+            "Position": null,
+            "LockX": false,
+            "LockZ": false,
+            "Forward": null,
+            "Rotation": null,
+            "LocalScale": null,
+            "Group": 0,
+            "EditorPause": false,
+            "BattlePause": false,
+            "Pause": false,
+            "Freeze": false,
+            "PauseOrFreeze": false,
+            "WillFreeze": false,
+            "WillFreezeFrames": 0,
+            "InForceTick": false,
+            "bHost": false,
+            "FreezeFrames": 0
+          },
+          "_propertyPath": null
+        }
+      }
+    },
+    "_derivedData": null
+  },
+  "_graphId": 21,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

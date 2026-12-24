@@ -1,0 +1,644 @@
+[
+  {
+    "id": 1,
+    "ChipName": "lahaina",
+    "MaxCpuFreq": 2.200000047683716,
+    "CPUName": "SM4450"
+  },
+  {
+    "id": 2,
+    "ChipName": "kirin_710a",
+    "MaxCpuFreq": 2.0,
+    "CPUName": "Kirin710A"
+  },
+  {
+    "id": 3,
+    "ChipName": "kirin_710f",
+    "MaxCpuFreq": 2.200000047683716,
+    "CPUName": "Kirin710F"
+  },
+  {
+    "id": 4,
+    "ChipName": "kirin_970",
+    "MaxCpuFreq": 2.359999895095825,
+    "CPUName": "Kirin970"
+  },
+  {
+    "id": 5,
+    "ChipName": "lito",
+    "MaxCpuFreq": 1.7999999523162842,
+    "CPUName": "SM4250-AA"
+  },
+  {
+    "id": 6,
+    "ChipName": "atoll",
+    "MaxCpuFreq": 2.0,
+    "CPUName": "SM6115"
+  },
+  {
+    "id": 7,
+    "ChipName": "atoll",
+    "MaxCpuFreq": 2.0,
+    "CPUName": "SM6125"
+  },
+  {
+    "id": 8,
+    "ChipName": "holi",
+    "MaxCpuFreq": 1.899999976158142,
+    "CPUName": "SM6225"
+  },
+  {
+    "id": 9,
+    "ChipName": "exynos_880",
+    "MaxCpuFreq": 2.0,
+    "CPUName": "Exynos880"
+  },
+  {
+    "id": 10,
+    "ChipName": "exynos_980",
+    "MaxCpuFreq": 2.200000047683716,
+    "CPUName": "Exynos980"
+  },
+  {
+    "id": 11,
+    "ChipName": "helio_g85",
+    "MaxCpuFreq": 2.0,
+    "CPUName": "HelioG85"
+  },
+  {
+    "id": 12,
+    "ChipName": "helio_g99",
+    "MaxCpuFreq": 2.200000047683716,
+    "CPUName": "HelioG99"
+  },
+  {
+    "id": 13,
+    "ChipName": "kirin_810",
+    "MaxCpuFreq": 2.2699999809265137,
+    "CPUName": "Kirin810"
+  },
+  {
+    "id": 14,
+    "ChipName": "mt6833v_za",
+    "MaxCpuFreq": 2.200000047683716,
+    "CPUName": "MT6833V/ZA"
+  },
+  {
+    "id": 15,
+    "ChipName": "sdm765",
+    "MaxCpuFreq": 2.4000000953674316,
+    "CPUName": "SDM765G"
+  },
+  {
+    "id": 16,
+    "ChipName": "holi",
+    "MaxCpuFreq": 2.0,
+    "CPUName": "SM4350"
+  },
+  {
+    "id": 17,
+    "ChipName": "holi",
+    "MaxCpuFreq": 2.200000047683716,
+    "CPUName": "SM4375"
+  },
+  {
+    "id": 18,
+    "ChipName": "holi",
+    "MaxCpuFreq": 2.299999952316284,
+    "CPUName": "SM6375"
+  },
+  {
+    "id": 19,
+    "ChipName": "trinket",
+    "MaxCpuFreq": 2.299999952316284,
+    "CPUName": "SM7150AB"
+  },
+  {
+    "id": 20,
+    "ChipName": "lagoon",
+    "MaxCpuFreq": 2.200000047683716,
+    "CPUName": "SM7225"
+  },
+  {
+    "id": 21,
+    "ChipName": "lito",
+    "MaxCpuFreq": 2.299999952316284,
+    "CPUName": "SM7250-AA"
+  },
+  {
+    "id": 22,
+    "ChipName": "lito",
+    "MaxCpuFreq": 2.4000000953674316,
+    "CPUName": "SM7250-AB"
+  },
+  {
+    "id": 23,
+    "ChipName": "lito",
+    "MaxCpuFreq": 2.4000000953674316,
+    "CPUName": "SM7250-AC"
+  },
+  {
+    "id": 24,
+    "ChipName": "dimensity_8200",
+    "MaxCpuFreq": 3.0999999046325684,
+    "CPUName": "dimensity8200"
+  },
+  {
+    "id": 25,
+    "ChipName": "dimensity_8200_ultra",
+    "MaxCpuFreq": 3.0999999046325684,
+    "CPUName": "dimensity8200-Ultra"
+  },
+  {
+    "id": 26,
+    "ChipName": "kirin_820",
+    "MaxCpuFreq": 2.359999895095825,
+    "CPUName": "Kirin820"
+  },
+  {
+    "id": 27,
+    "ChipName": "kirin_820_5g",
+    "MaxCpuFreq": 2.359999895095825,
+    "CPUName": "Kirin8205G"
+  },
+  {
+    "id": 28,
+    "ChipName": "kirin_9000e",
+    "MaxCpuFreq": 3.130000114440918,
+    "CPUName": "Kirin9000E"
+  },
+  {
+    "id": 29,
+    "ChipName": "kirin_980",
+    "MaxCpuFreq": 2.5999999046325684,
+    "CPUName": "Kirin980"
+  },
+  {
+    "id": 30,
+    "ChipName": "kirin_985",
+    "MaxCpuFreq": 2.5799999237060547,
+    "CPUName": "kirin985"
+  },
+  {
+    "id": 31,
+    "ChipName": "kirin_985_5g",
+    "MaxCpuFreq": 2.5799999237060547,
+    "CPUName": "Kirin9855G"
+  },
+  {
+    "id": 32,
+    "ChipName": "kirin_990",
+    "MaxCpuFreq": 2.859999895095825,
+    "CPUName": "Kirin990"
+  },
+  {
+    "id": 33,
+    "ChipName": "kirin_990_5g",
+    "MaxCpuFreq": 2.859999895095825,
+    "CPUName": "Kirin9905G"
+  },
+  {
+    "id": 34,
+    "ChipName": "cape",
+    "MaxCpuFreq": 2.700000047683716,
+    "CPUName": "SM6450"
+  },
+  {
+    "id": 35,
+    "ChipName": "lagoon",
+    "MaxCpuFreq": 2.5,
+    "CPUName": "SM7325"
+  },
+  {
+    "id": 36,
+    "ChipName": "lagoon",
+    "MaxCpuFreq": 2.4000000953674316,
+    "CPUName": "SM7325-AE"
+  },
+  {
+    "id": 37,
+    "ChipName": "lagoon",
+    "MaxCpuFreq": 2.5,
+    "CPUName": "SM7325-AF"
+  },
+  {
+    "id": 38,
+    "ChipName": "lagoon",
+    "MaxCpuFreq": 2.5,
+    "CPUName": "SM7350-AB"
+  },
+  {
+    "id": 39,
+    "ChipName": "blair",
+    "MaxCpuFreq": 2.299999952316284,
+    "CPUName": "SM7435-AB"
+  },
+  {
+    "id": 40,
+    "ChipName": "blair",
+    "MaxCpuFreq": 2.7100000381469727,
+    "CPUName": "SM7450-AB"
+  },
+  {
+    "id": 41,
+    "ChipName": "msmsteppe",
+    "MaxCpuFreq": 2.8399999141693115,
+    "CPUName": "SM8150"
+  },
+  {
+    "id": 42,
+    "ChipName": "msmsteppe",
+    "MaxCpuFreq": 2.9600000381469727,
+    "CPUName": "SM8150-AC"
+  },
+  {
+    "id": 43,
+    "ChipName": "msmsteppe",
+    "MaxCpuFreq": 2.9600000381469727,
+    "CPUName": "SM8150-AD"
+  },
+  {
+    "id": 44,
+    "ChipName": "kona",
+    "MaxCpuFreq": 2.8399999141693115,
+    "CPUName": "SM8250"
+  },
+  {
+    "id": 45,
+    "ChipName": "tek_kompanio_1300t",
+    "MaxCpuFreq": 2.5999999046325684,
+    "CPUName": "TekKompanio1300T"
+  },
+  {
+    "id": 46,
+    "ChipName": "dimensity_900",
+    "MaxCpuFreq": 2.4000000953674316,
+    "CPUName": "Dimensity900"
+  },
+  {
+    "id": 47,
+    "ChipName": "dimensity_7025_ultra",
+    "MaxCpuFreq": 2.5,
+    "CPUName": "Dimensity7025Ultra"
+  },
+  {
+    "id": 48,
+    "ChipName": "dimensity_7025",
+    "MaxCpuFreq": 2.5,
+    "CPUName": "Dimensity7025"
+  },
+  {
+    "id": 49,
+    "ChipName": "kirin_8000",
+    "MaxCpuFreq": 2.4000000953674316,
+    "CPUName": "Kirin8000"
+  },
+  {
+    "id": 50,
+    "ChipName": "dimensity_920",
+    "MaxCpuFreq": 2.5,
+    "CPUName": "Dimensity920"
+  },
+  {
+    "id": 51,
+    "ChipName": "kirin_9000",
+    "MaxCpuFreq": 3.130000114440918,
+    "CPUName": "Kirin9000"
+  },
+  {
+    "id": 52,
+    "ChipName": "kirin_9000s",
+    "MaxCpuFreq": 2.619999885559082,
+    "CPUName": "Kirin9000S"
+  },
+  {
+    "id": 53,
+    "ChipName": "mt6983w_cza",
+    "MaxCpuFreq": 3.049999952316284,
+    "CPUName": "MT6983W/CZA"
+  },
+  {
+    "id": 54,
+    "ChipName": "blair",
+    "MaxCpuFreq": 2.4000000953674316,
+    "CPUName": "SM7475-AB"
+  },
+  {
+    "id": 55,
+    "ChipName": "blair",
+    "MaxCpuFreq": 2.5,
+    "CPUName": "SM7675"
+  },
+  {
+    "id": 56,
+    "ChipName": "kona",
+    "MaxCpuFreq": 3.200000047683716,
+    "CPUName": "SM8250-AC"
+  },
+  {
+    "id": 57,
+    "ChipName": "lahaina",
+    "MaxCpuFreq": 2.8399999141693115,
+    "CPUName": "SM8350"
+  },
+  {
+    "id": 58,
+    "ChipName": "tarsonis",
+    "MaxCpuFreq": 3.0,
+    "CPUName": "SM8450"
+  },
+  {
+    "id": 59,
+    "ChipName": "tarsonis",
+    "MaxCpuFreq": 3.200000047683716,
+    "CPUName": "SM8475"
+  },
+  {
+    "id": 60,
+    "ChipName": "exynos_9825",
+    "MaxCpuFreq": 2.7300000190734863,
+    "CPUName": "Exynos9825"
+  },
+  {
+    "id": 61,
+    "ChipName": "kalama",
+    "MaxCpuFreq": 3.200000047683716,
+    "CPUName": "SM8550-AB"
+  },
+  {
+    "id": 62,
+    "ChipName": "kalama",
+    "MaxCpuFreq": 3.359999895095825,
+    "CPUName": "SM8550-AC"
+  },
+  {
+    "id": 63,
+    "ChipName": "lemans",
+    "MaxCpuFreq": 3.299999952316284,
+    "CPUName": "SM8650-AB"
+  },
+  {
+    "id": 64,
+    "ChipName": "dimensity_9500",
+    "MaxCpuFreq": 4.210000038146973,
+    "CPUName": "Dimensity9500"
+  },
+  {
+    "id": 65,
+    "ChipName": "cliffs",
+    "MaxCpuFreq": 4.599999904632568,
+    "CPUName": "SM8850-AC"
+  },
+  {
+    "id": 66,
+    "ChipName": "cliffs",
+    "MaxCpuFreq": 4.46999979019165,
+    "CPUName": "SM8750-AC"
+  },
+  {
+    "id": 67,
+    "ChipName": "cliffs",
+    "MaxCpuFreq": 4.320000171661377,
+    "CPUName": "SM8750-AB"
+  },
+  {
+    "id": 68,
+    "ChipName": "dimensity_9300_plus",
+    "MaxCpuFreq": 3.4000000953674316,
+    "CPUName": "Dimensity9300+"
+  },
+  {
+    "id": 69,
+    "ChipName": "lemans",
+    "MaxCpuFreq": 3.4000000953674316,
+    "CPUName": "SM8650-AC"
+  },
+  {
+    "id": 70,
+    "ChipName": "palawan",
+    "MaxCpuFreq": 3.0,
+    "CPUName": "SM8635"
+  },
+  {
+    "id": 71,
+    "ChipName": "cliffs",
+    "MaxCpuFreq": 3.0,
+    "CPUName": "SM8635"
+  },
+  {
+    "id": 72,
+    "ChipName": "crow",
+    "MaxCpuFreq": 2.630000114440918,
+    "CPUName": "SM7550-AB"
+  },
+  {
+    "id": 73,
+    "ChipName": "volcano",
+    "MaxCpuFreq": 2.5,
+    "CPUName": "SM7635"
+  },
+  {
+    "id": 74,
+    "ChipName": "volcano",
+    "MaxCpuFreq": 2.700000047683716,
+    "CPUName": "SM7635-AC"
+  },
+  {
+    "id": 75,
+    "ChipName": "milos",
+    "MaxCpuFreq": 2.5,
+    "CPUName": "SM7635"
+  },
+  {
+    "id": 76,
+    "ChipName": "eliza",
+    "MaxCpuFreq": 2.799999952316284,
+    "CPUName": "SM7750-AB"
+  },
+  {
+    "id": 77,
+    "ChipName": "cliffs7",
+    "MaxCpuFreq": 2.799999952316284,
+    "CPUName": "SM7675"
+  },
+  {
+    "id": 78,
+    "ChipName": "lamma",
+    "MaxCpuFreq": 2.799999952316284,
+    "CPUName": "SM7675"
+  },
+  {
+    "id": 79,
+    "ChipName": "bonito",
+    "MaxCpuFreq": 3.2100000381469727,
+    "CPUName": "SM8735"
+  },
+  {
+    "id": 80,
+    "ChipName": "sm6650",
+    "MaxCpuFreq": 2.299999952316284,
+    "CPUName": "SM6650"
+  },
+  {
+    "id": 81,
+    "ChipName": "kirin_9010",
+    "MaxCpuFreq": 2.299999952316284,
+    "CPUName": "Kirin9010"
+  },
+  {
+    "id": 82,
+    "ChipName": "kirin_9020",
+    "MaxCpuFreq": 2.5,
+    "CPUName": "Kirin9020"
+  },
+  {
+    "id": 83,
+    "ChipName": "kirin_9000s1",
+    "MaxCpuFreq": 2.619999885559082,
+    "CPUName": "Kirin9000S1"
+  },
+  {
+    "id": 84,
+    "ChipName": "kirin_9000wl",
+    "MaxCpuFreq": 2.619999885559082,
+    "CPUName": "Kirin9000WL"
+  },
+  {
+    "id": 85,
+    "ChipName": "kirin_8000a",
+    "MaxCpuFreq": 2.4000000953674316,
+    "CPUName": "Kirin8000A"
+  },
+  {
+    "id": 86,
+    "ChipName": "dimensity_8300_ultra",
+    "MaxCpuFreq": 3.3499999046325684,
+    "CPUName": "Dimensity8300Ultra"
+  },
+  {
+    "id": 87,
+    "ChipName": "dimensity_8350",
+    "MaxCpuFreq": 3.3499999046325684,
+    "CPUName": "Dimensity8350"
+  },
+  {
+    "id": 88,
+    "ChipName": "dimensity_8400_ultra",
+    "MaxCpuFreq": 3.25,
+    "CPUName": "Dimensity8400Ultra"
+  },
+  {
+    "id": 89,
+    "ChipName": "dimensity_8450",
+    "MaxCpuFreq": 3.25,
+    "CPUName": "Dimensity8450"
+  },
+  {
+    "id": 90,
+    "ChipName": "dimensity_9000",
+    "MaxCpuFreq": 3.049999952316284,
+    "CPUName": "Dimensity9000"
+  },
+  {
+    "id": 91,
+    "ChipName": "dimensity_9000_plus",
+    "MaxCpuFreq": 3.200000047683716,
+    "CPUName": "Dimensity9000+"
+  },
+  {
+    "id": 92,
+    "ChipName": "dimensity_9200",
+    "MaxCpuFreq": 3.049999952316284,
+    "CPUName": "MT6985"
+  },
+  {
+    "id": 93,
+    "ChipName": "dimensity_9200_plus",
+    "MaxCpuFreq": 3.3499999046325684,
+    "CPUName": "Dimensity9200+"
+  },
+  {
+    "id": 94,
+    "ChipName": "dimensity_9300",
+    "MaxCpuFreq": 3.25,
+    "CPUName": "Dimensity9300"
+  },
+  {
+    "id": 95,
+    "ChipName": "dimensity_9400",
+    "MaxCpuFreq": 3.619999885559082,
+    "CPUName": "Dimensity9400"
+  },
+  {
+    "id": 96,
+    "ChipName": "dimensity_9400_plus",
+    "MaxCpuFreq": 3.619999885559082,
+    "CPUName": "Dimensity9400+"
+  },
+  {
+    "id": 97,
+    "ChipName": "mt6985",
+    "MaxCpuFreq": 3.049999952316284,
+    "CPUName": "MT6985"
+  },
+  {
+    "id": 98,
+    "ChipName": "mt6991",
+    "MaxCpuFreq": 3.619999885559082,
+    "CPUName": "Dimensity9400"
+  },
+  {
+    "id": 99,
+    "ChipName": "dimensity_7300",
+    "MaxCpuFreq": 2.5,
+    "CPUName": "Dimensity7300"
+  },
+  {
+    "id": 100,
+    "ChipName": "dimensity_7300_energy",
+    "MaxCpuFreq": 2.5,
+    "CPUName": "Dimensity7300Energy"
+  },
+  {
+    "id": 101,
+    "ChipName": "dimensity_7300_ultra",
+    "MaxCpuFreq": 2.5,
+    "CPUName": "Dimensity7300Ultra"
+  },
+  {
+    "id": 102,
+    "ChipName": "dimensity_7200_ultra",
+    "MaxCpuFreq": 2.799999952316284,
+    "CPUName": "Dimensity7200Ultra"
+  },
+  {
+    "id": 103,
+    "ChipName": "dimensity_8100_max",
+    "MaxCpuFreq": 2.8499999046325684,
+    "CPUName": "Dimensity8100Max"
+  },
+  {
+    "id": 104,
+    "ChipName": "dimensity_6300",
+    "MaxCpuFreq": 2.4000000953674316,
+    "CPUName": "Dimensity6300"
+  },
+  {
+    "id": 105,
+    "ChipName": "mt6833",
+    "MaxCpuFreq": 2.200000047683716,
+    "CPUName": "MT6833"
+  },
+  {
+    "id": 106,
+    "ChipName": "unisoc_t760",
+    "MaxCpuFreq": 2.0,
+    "CPUName": "UnisocT760"
+  },
+  {
+    "id": 107,
+    "ChipName": "xring",
+    "MaxCpuFreq": 3.9000000953674316,
+    "CPUName": "XringO1"
+  }
+]

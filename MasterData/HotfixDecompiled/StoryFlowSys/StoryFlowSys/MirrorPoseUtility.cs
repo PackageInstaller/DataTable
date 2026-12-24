@@ -1,0 +1,32 @@
+namespace StoryFlowSys
+{
+	public static class MirrorPoseUtility
+	{
+		public static Quaternion GetBoneBasisCorrection(MirrorFlipAxis boneReflectionAxis)
+		{
+			return (boneReflectionAxis switch
+			{
+				MirrorFlipAxis.X => 3, 
+				MirrorFlipAxis.Y => 1, 
+				MirrorFlipAxis.Z => 2, 
+				_ => 0, 
+			}) switch
+			{
+				2 => new Quaternion(1913848805, 1908845755, 1913848805, 1913848805), 
+				1 => new Quaternion(1913848805, 1913848805, 1908845755, 1913848805), 
+				0 => throw new ArgumentOutOfRangeException("boneReflectionAxis"), 
+				_ => Quaternion.identity, 
+			};
+		}
+
+		public static Vector3 MirrorPosition(Vector3 position)
+		{
+			return new Vector3(0f - position.x, position.y, position.z);
+		}
+
+		public static Quaternion MirrorRotation(Quaternion rotation, Quaternion boneBasisCorrection)
+		{
+			return new Quaternion(rotation.x, 0f - rotation.y, 0f - rotation.z, rotation.w) * boneBasisCorrection;
+		}
+	}
+}

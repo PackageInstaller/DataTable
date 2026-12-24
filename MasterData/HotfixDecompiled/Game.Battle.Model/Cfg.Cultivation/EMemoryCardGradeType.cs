@@ -1,0 +1,46 @@
+namespace Cfg.Cultivation
+{
+	public enum EMemoryCardGradeType
+	{
+		[OriginalName("EMemoryCardGradeType_level0")]
+		Level0,
+		[OriginalName("EMemoryCardGradeType_level1")]
+		Level1,
+		[OriginalName("EMemoryCardGradeType_level2")]
+		Level2,
+		[OriginalName("EMemoryCardGradeType_level3")]
+		Level3,
+		[OriginalName("EMemoryCardGradeType_level4")]
+		Level4,
+		[OriginalName("EMemoryCardGradeType_level5")]
+		Level5,
+		[OriginalName("EMemoryCardGradeType_level6")]
+		Level6,
+		[OriginalName("EMemoryCardGradeType_level7")]
+		Level7,
+		[OriginalName("EMemoryCardGradeType_level8")]
+		Level8,
+		[OriginalName("EMemoryCardGradeType_level9")]
+		Level9,
+		[OriginalName("EMemoryCardGradeType_level10")]
+		Level10,
+		[OriginalName("EMemoryCardGradeType_level11")]
+		Level11,
+		[OriginalName("EMemoryCardGradeType_level12")]
+		Level12,
+		[OriginalName("EMemoryCardGradeType_level13")]
+		Level13,
+		[OriginalName("EMemoryCardGradeType_level14")]
+		Level14,
+		[OriginalName("EMemoryCardGradeType_level15")]
+		Level15,
+		[OriginalName("EMemoryCardGradeType_level16")]
+		Level16,
+		[OriginalName("EMemoryCardGradeType_level17")]
+		Level17,
+		[OriginalName("EMemoryCardGradeType_level18")]
+		Level18,
+		[OriginalName("EMemoryCardGradeType_level19")]
+		Level19
+	}
+}

@@ -1,0 +1,242 @@
+{
+  "id": 20142011,
+  "desc": "星瞳灯光秀-好感不足",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "d6fc5043-8984-4066-8e52-e47e206613a0",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.SetDelayFinishNode",
+                "_UID": "7a54e0ac-4852-4148-b681-f17fe2701c44",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "Delay": 3,
+                "nodeIndex": 2
+              },
+              {
+                "$type": "VGame.ModelView.DialogueNode",
+                "_UID": "e33950e7-75c7-4322-a589-27826c7251c0",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "res": "Dialogues/20142011/20142011_DialogueNode-1.prefab",
+                "choiceNams": [],
+                "sceneID": 10129,
+                "characterSceneID": [
+                  {
+                    "characterIP": 0,
+                    "sceneID": 0,
+                    "sceneStateId": 0
+                  }
+                ],
+                "characterSlots": [
+                  {
+                    "CharacterEnum": 1,
+                    "AvatarType": 4,
+                    "SpeakerPosition": 1,
+                    "NpcCharacterEnum": 0,
+                    "LightTemplateID": 0
+                  }
+                ],
+                "choiceIds": [],
+                "canSkip": false,
+                "hideSkipBtn": true,
+                "canTimeout": false,
+                "LoadingID": 0,
+                "stopType": 2,
+                "canRepeat": false,
+                "repeatChoice": false,
+                "repeatChoiceHide": false,
+                "CharacterConfigs": {},
+                "sceneGroupId": 2,
+                "branchNames": [],
+                "branchIDs": [],
+                "nodeIndex": 3,
+                "GraphIndex": 1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "b3fb26f2-3fb8-49b7-a15e-45db5d823839",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "nodeIndex": 4
+              },
+              {
+                "$type": "VGame.ModelView.CutToNode",
+                "_UID": "a2ca3cce-6dcc-4d07-a0ab-ee4c0f1e54ad",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 4,
+                "_inputPortValues": null,
+                "cutToType": 1,
+                "fadeDuration": 0.20000000298023224,
+                "closeImmediately": false,
+                "openHackEffect": false,
+                "nodeIndex": 5
+              },
+              {
+                "$type": "VGame.ModelView.LongSubtitleNode",
+                "_UID": "6bce7354-0808-4bc6-a54b-4330af2e8cdc",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 5,
+                "_inputPortValues": null,
+                "TxtStyle": 0,
+                "AlignmentH": 1,
+                "AlignmentV": 1,
+                "TxtAlignmentH": 1,
+                "TxtAlignmentV": 1,
+                "TxtOffset": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "FontSize": 38,
+                "TxtWidth": 500,
+                "Txt": "我们就近期的训练和生活进行了交流，并以运动的方式来帮助队员减压。",
+                "TxtAppearStyle": 0,
+                "TxtFadeIn": 1.0,
+                "TxtFadeOut": 1.0,
+                "TxtFadeInNextDelay": 0.20000000298023224,
+                "TxtAppearDelay": 1.0,
+                "TxtDisAppearDelay": 0.5,
+                "TxtColor": {
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0,
+                  "a": 1.0
+                },
+                "BgStyle": 0,
+                "EqualRatio": false,
+                "ImgBg": null,
+                "ImgBgFadeIn": 1.0,
+                "ImgBgFadeOut": 1.0,
+                "ImgBgDisappearDelay": 0.5,
+                "ShowSkipButton": true,
+                "AsCutToNode": true,
+                "ImgBgColor": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "ChangeTxtColor": false,
+                "nodeIndex": 6
+              },
+              {
+                "$type": "VGame.ModelView.CutToNode",
+                "_UID": "6efcaa8f-8184-4b80-9be4-6ffb6f0bf3e3",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 6,
+                "_inputPortValues": null,
+                "cutToType": 1,
+                "fadeDuration": 0.20000000298023224,
+                "closeImmediately": false,
+                "openHackEffect": false,
+                "nodeIndex": 7
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 2,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 4,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 5,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 6
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {
+                "SKIP_TEXT_ID": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Int32>",
+                  "_name": "SKIP_TEXT_ID",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 900001,
+                  "_propertyPath": null
+                }
+              }
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 2,
+          "_nodeCurIndex": 7
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {
+      "SKIP_TEXT_ID": {
+        "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Int32>",
+        "_name": "SKIP_TEXT_ID",
+        "_isPublic": false,
+        "isReadonly": false,
+        "isSkillID": false,
+        "_value": 900001,
+        "_propertyPath": null
+      }
+    }
+  },
+  "storytype": 0
+}

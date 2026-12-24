@@ -1,0 +1,425 @@
+[
+  {
+    "Id": 1,
+    "EffectType": "LiveMemmerCount",
+    "AssistEffectId": 0,
+    "DescTemplate": "同时参与直播人数上限{signedModifier:effect.MemberCount}",
+    "DiffTemplate": "{diff:signedModifier:effect.MemberCount}",
+    "DiffFallback": "",
+    "Comment": "同时直播人数"
+  },
+  {
+    "Id": 2,
+    "EffectType": "RemainTimesIncreasement",
+    "AssistEffectId": 0,
+    "DescTemplate": "对战失败后，可获得{effect.Count}次回溯机会",
+    "DiffTemplate": "{diff:effect.Count}",
+    "DiffFallback": "",
+    "Comment": "回溯次数增加"
+  },
+  {
+    "Id": 3,
+    "EffectType": "GainRandomChessBeforeStart",
+    "AssistEffectId": 0,
+    "DescTemplate": "开局随机获得1张稀有心得卡",
+    "DiffTemplate": "",
+    "DiffFallback": "",
+    "Comment": "给随机心得卡"
+  },
+  {
+    "Id": 4,
+    "EffectType": "ReducePressurePill",
+    "AssistEffectId": 0,
+    "DescTemplate": "每天有概率降低指定队员{effect.ReduceValue}压力<sprite name=\"icon_pressure_green\">",
+    "DiffTemplate": "恢复压力{diff:effect.ReduceValue}<sprite name=\"icon_pressure_green\">|概率{diff:dir:trigger.Ratio}|可触发次数{diff:dir:trigger.MaxTriggerCount}",
+    "DiffFallback": "",
+    "Comment": "降压药"
+  },
+  {
+    "Id": 5,
+    "EffectType": "NightChatClearNegtiveStatus",
+    "AssistEffectId": 0,
+    "DescTemplate": "情绪管理有概率消除负面状态",
+    "DiffTemplate": "概率{diff:dir:trigger.Ratio}|触发次数{diff:dir:trigger.MaxTriggerCount}",
+    "DiffFallback": "",
+    "Comment": "疗愈消除负面状态"
+  },
+  {
+    "Id": 6,
+    "EffectType": "ExtraLiveId",
+    "AssistEffectId": 0,
+    "DescTemplate": "可在某些养成日选择特殊盲盒直播",
+    "DiffTemplate": "",
+    "DiffFallback": "",
+    "Comment": "额外直播"
+  },
+  {
+    "Id": 7,
+    "EffectType": "GainMercenaryBeforeStart",
+    "AssistEffectId": 0,
+    "DescTemplate": "可选择雇佣兵选手出战，但雇佣兵无论是否上场都会在比赛后离开",
+    "DiffTemplate": "{diff:changed:effect.ChessID:更强的雇佣兵}|次数{diff:dir:trigger.MaxTriggerCount}",
+    "DiffFallback": "",
+    "Comment": "雇佣兵"
+  },
+  {
+    "Id": 8,
+    "EffectType": "PleasantVirtueModification",
+    "AssistEffectId": 0,
+    "DescTemplate": "队员触发心力交瘁时有较低概率恢复压力<sprite name=\"icon_pressure_green\">，清除心力交瘁状态，并获得增益效果",
+    "DiffTemplate": "概率{diff:dir:trigger.Ratio}|可触发次数{diff:dir:trigger.MaxTriggerCount}",
+    "DiffFallback": "",
+    "Comment": "美德"
+  },
+  {
+    "Id": 9,
+    "EffectType": "IAmFree",
+    "AssistEffectId": 0,
+    "DescTemplate": "队员有概率不听安排自主选择日程，收益提升",
+    "DiffTemplate": "",
+    "DiffFallback": "增益加成提升",
+    "Comment": "我Free了"
+  },
+  {
+    "Id": 10,
+    "EffectType": "GainChessBeforeStart",
+    "AssistEffectId": 0,
+    "DescTemplate": "开局获得{effect.Level}级心得卡：{link:chess:effect.ObjID:itemName:effect.Level}",
+    "DiffTemplate": "{diff:effect.Level}级",
+    "DiffFallback": "",
+    "Comment": "给心得卡"
+  },
+  {
+    "Id": 11,
+    "EffectType": "GainObjBeforeStart",
+    "AssistEffectId": 0,
+    "DescTemplate": "开局获得{effect.Count}{link:item:effect.ObjID:objName}",
+    "DiffTemplate": "{diff:effect.Count}",
+    "DiffFallback": "",
+    "Comment": "给道具"
+  },
+  {
+    "Id": 12,
+    "EffectType": "GainCellBoxBeforeStart",
+    "AssistEffectId": 0,
+    "DescTemplate": "开局获得芯盒：{link:board:effect.ObjID:boardName}",
+    "DiffTemplate": "",
+    "DiffFallback": "更高等级芯盒",
+    "Comment": "给芯盒"
+  },
+  {
+    "Id": 13,
+    "EffectType": "DateDay",
+    "AssistEffectId": 0,
+    "DescTemplate": "有概率可安排队员额外日程“约会”，恢复{abs:effect.DatePressure}<sprite name=\"icon_pressure_green\">压力",
+    "DiffTemplate": "{diff:negPressure:effect.DatePressure}<sprite name=\"icon_pressure_green\">",
+    "DiffFallback": "",
+    "Comment": "约会日"
+  },
+  {
+    "Id": 14,
+    "EffectType": "ShopRefreshPTDecreasement",
+    "AssistEffectId": 0,
+    "DescTemplate": "比赛日可额外刷新{effect.RefreshTimes}次商店",
+    "DiffTemplate": "{diff:effect.RefreshTimes}次",
+    "DiffFallback": "",
+    "Comment": "刷新商店次数增加"
+  },
+  {
+    "Id": 15,
+    "EffectType": "ModifyScheduleReward",
+    "AssistEffectId": 0,
+    "DescTemplate": "队员{schedule:effect}{rewardType:effect.RewardType}{signedModifier:info}",
+    "DiffTemplate": "{diff:signedModifier:info.ModificationValue}",
+    "DiffFallback": "",
+    "Comment": "修改日程收益"
+  },
+  {
+    "Id": 16,
+    "EffectType": "",
+    "AssistEffectId": 10052,
+    "DescTemplate": "单人参加直播或训练时，有概率{percentModifier:info[0][0].ModificationValue}收益",
+    "DiffTemplate": "{diff:percentModifier:info[0][0].ModificationValue}",
+    "DiffFallback": "",
+    "Comment": "耻辱下播"
+  },
+  {
+    "Id": 17,
+    "EffectType": "NightChatPressureDecreaseModification",
+    "AssistEffectId": 0,
+    "DescTemplate": "队员情绪管理时恢复的压力额外提升{info.ModificationValue}<sprite name=\"icon_pressure_green\">",
+    "DiffTemplate": "{diff:signedModifier:info.ModificationValue}<sprite name=\"icon_pressure_green\">",
+    "DiffFallback": "",
+    "Comment": "夜聊压力恢复"
+  },
+  {
+    "Id": 18,
+    "EffectType": "TraningExralPercentModification",
+    "AssistEffectId": 0,
+    "DescTemplate": "队员{trainingType:effect.TraningType}效果斐然概率{percentModifier:info}",
+    "DiffTemplate": "{diff:percentModifier:info.ModificationValue}",
+    "DiffFallback": "",
+    "Comment": "训练大成功率变更"
+  },
+  {
+    "Id": 19,
+    "EffectType": "LiveExralPercentModification",
+    "AssistEffectId": 0,
+    "DescTemplate": "队员{liveType:effect.LiveType}火热概率{percentModifier:info}",
+    "DiffTemplate": "{diff:percentModifier:info.ModificationValue}",
+    "DiffFallback": "",
+    "Comment": "直播大成功率变更"
+  },
+  {
+    "Id": 20,
+    "EffectType": "OversleepEffect",
+    "AssistEffectId": 0,
+    "DescTemplate": "队员压力较高时，有概率睡过头，恢复大量压力<sprite name=\"icon_pressure_green\">，但是错过日程安排",
+    "DiffTemplate": "概率{diff:dir:trigger.Ratio}|可触发次数{diff:dir:trigger.MaxTriggerCount}",
+    "DiffFallback": "",
+    "Comment": "睡过头"
+  },
+  {
+    "Id": 21,
+    "EffectType": "",
+    "AssistEffectId": 10029,
+    "DescTemplate": "比赛日可以选择一名队员进行打气，提升战斗力",
+    "DiffTemplate": "",
+    "DiffFallback": "",
+    "Comment": "临时猫饭"
+  },
+  {
+    "Id": 22,
+    "EffectType": "",
+    "AssistEffectId": 10030,
+    "DescTemplate": "队员训练与上一次种类不同时压力{signedModifier:info[0][0].ModificationValue}<sprite name=\"icon_pressure_green\">；如果相同，则压力{signedModifier:info[0][1].ModificationValue}<sprite name=\"icon_pressure_red\">",
+    "DiffTemplate": "不同时{diff:signedModifier:info[0][0].ModificationValue}<sprite name=\"icon_pressure_green\">|相同时{diff:signedModifier:info[0][1].ModificationValue}<sprite name=\"icon_pressure_red\">",
+    "DiffFallback": "",
+    "Comment": "多样化训练"
+  },
+  {
+    "Id": 23,
+    "EffectType": "HealingMeeting",
+    "AssistEffectId": 0,
+    "DescTemplate": "晚上可组织夜聊大会，全员恢复{effect.PressureValue}压力<sprite name=\"icon_pressure_green\">；其中{effect.ProbNum}个队友额外恢复{effect.ProbPressureValue-effect.PressureValue}压力<sprite name=\"icon_pressure_green\">",
+    "DiffTemplate": "全员恢复{diff:effect.PressureValue}<sprite name=\"icon_pressure_green\">|个别队友额外恢复{diff:effect.ProbPressureValue-effect.PressureValue}<sprite name=\"icon_pressure_green\">",
+    "DiffFallback": "",
+    "Comment": "夜聊大会"
+  },
+  {
+    "Id": 24,
+    "EffectType": "LiveGuestAssistEffect",
+    "AssistEffectId": 0,
+    "DescTemplate": "有概率出现直播外援，协助队伍完成直播",
+    "DiffTemplate": "外援助威效果{diff:dir:effect.MedalGame}|概率{diff:dir:trigger.Ratio}|可触发次数{diff:dir:trigger.MaxTriggerCount}",
+    "DiffFallback": "",
+    "Comment": "直播外援"
+  },
+  {
+    "Id": 25,
+    "EffectType": "NightBattle",
+    "AssistEffectId": 0,
+    "DescTemplate": "解锁夜晚可挑战的“奇迹杯”赛事",
+    "DiffTemplate": "{diff:changed:effect.NightKey:解锁新的挑战选项}|获胜积分{diff:effect.RewardPoints[0]}|获胜粉丝{diff:effect.RewardFans[0]}",
+    "DiffFallback": "",
+    "Comment": "夜晚赛事"
+  },
+  {
+    "Id": 26,
+    "EffectType": "GossipTogether",
+    "AssistEffectId": 0,
+    "DescTemplate": "多人一起安排休息时，角色有概率获得随机属性提升",
+    "DiffTemplate": "",
+    "DiffFallback": "更高概率",
+    "Comment": "一起八卦"
+  },
+  {
+    "Id": 27,
+    "EffectType": "ChessCardBatchBuyDiscount",
+    "AssistEffectId": 10035,
+    "DescTemplate": "单次购买2/3/4/5张心得卡时，费用分别{percentModifier:info[0][0].ModificationValue}/{percentModifier:info[0][1].ModificationValue}/{percentModifier:info[0][2].ModificationValue}/{percentModifier:info[0][3].ModificationValue}",
+    "DiffTemplate": "2张{diff:percentModifier:info[0][0].ModificationValue}|3张{diff:percentModifier:info[0][1].ModificationValue}|4张{diff:percentModifier:info[0][2].ModificationValue}|5张{diff:percentModifier:info[0][3].ModificationValue}",
+    "DiffFallback": "",
+    "Comment": "越买越省"
+  },
+  {
+    "Id": 28,
+    "EffectType": "ScheduleStressModification",
+    "AssistEffectId": 10036,
+    "DescTemplate": "与选手同行时，有概率使其直播或训练产生的压力{signedModifier:info[0][0].ModificationValue}<sprite name=\"icon_pressure_green\">",
+    "DiffTemplate": "压力{diff:signedModifier:info[0][0].ModificationValue}<sprite name=\"icon_pressure_green\">",
+    "DiffFallback": "",
+    "Comment": "平地摔"
+  },
+  {
+    "Id": 29,
+    "EffectType": "IntelExtraCountInfo",
+    "AssistEffectId": 0,
+    "DescTemplate": "过天时获得额外{info.ModificationValue}条情报",
+    "DiffTemplate": "{diff:info.ModificationValue}",
+    "DiffFallback": "",
+    "Comment": "神之一手"
+  },
+  {
+    "Id": 30,
+    "EffectType": "BattleFailCompensation",
+    "AssistEffectId": 0,
+    "DescTemplate": "战斗失败时获得{effect.PointsValue}积分、{effect.FansValue}粉丝，全队压力额外{signedModifier:effect.PressureValue}<sprite name=\"icon_pressure_green\">",
+    "DiffTemplate": "积分{diff:effect.PointsValue}|粉丝{diff:effect.FansValue}|压力{diff:signedModifier:effect.PressureValue}<sprite name=\"icon_pressure_green\">",
+    "DiffFallback": "",
+    "Comment": "小保底"
+  },
+  {
+    "Id": 31,
+    "EffectType": "StockInvestmentEffect",
+    "AssistEffectId": 0,
+    "DescTemplate": "比赛胜利时，积分{percentModifier:effect.WinPointsValue}、粉丝{percentModifier:effect.WinFansValue}；失败时，积分{percentModifier:effect.LosePointsValue}、粉丝{percentModifier:effect.LoseFansValue}",
+    "DiffTemplate": "胜利积分{diff:percentModifier:effect.WinPointsValue}|胜利粉丝{diff:percentModifier:effect.WinFansValue}|失败积分{diff:percentModifier:effect.LosePointsValue}|失败粉丝{diff:percentModifier:effect.LoseFansValue}",
+    "DiffFallback": "",
+    "Comment": "黑暗决斗"
+  },
+  {
+    "Id": 32,
+    "EffectType": "ChessCardUpgradeExtraTimes",
+    "AssistEffectId": 0,
+    "DescTemplate": "心得卡可升级次数增加{effect.ExtraCount}",
+    "DiffTemplate": "{diff:effect.ExtraCount}",
+    "DiffFallback": "",
+    "Comment": "升级次数"
+  },
+  {
+    "Id": 33,
+    "EffectType": "ChessCardWeeklyFreeUpgrade",
+    "AssistEffectId": 0,
+    "DescTemplate": "比赛胜利后，下个比赛日前{effect.FreeTimes}次心得卡升级费用{percentModifier:effect.ModificationValue}",
+    "DiffTemplate": "次数{diff:effect.FreeTimes}|费用{diff:percentModifier:effect.ModificationValue}",
+    "DiffFallback": "",
+    "Comment": "史低促销"
+  },
+  {
+    "Id": 34,
+    "EffectType": "",
+    "AssistEffectId": 10042,
+    "DescTemplate": "全员训练收益{percentModifier:info[0][1].ModificationValue}，但训练压力{signedModifier:info[0][0].ModificationValue}<sprite name=\"icon_pressure_red\">",
+    "DiffTemplate": "训练收益{diff:percentModifier:info[0][1].ModificationValue}|压力{diff:signedModifier:info[0][0].ModificationValue}<sprite name=\"icon_pressure_red\">",
+    "DiffFallback": "",
+    "Comment": "专注模式"
+  },
+  {
+    "Id": 35,
+    "EffectType": "ChessCardUpgradeCostModification",
+    "AssistEffectId": 0,
+    "DescTemplate": "前{effect.EffectTimes}次心得卡升级费用{percentModifier:effect.ModificationValue}",
+    "DiffTemplate": "次数{diff:effect.EffectTimes}|费用{diff:percentModifier:effect.ModificationValue}",
+    "DiffFallback": "",
+    "Comment": "心得卡升级折扣"
+  },
+  {
+    "Id": 36,
+    "EffectType": "",
+    "AssistEffectId": 10044,
+    "DescTemplate": "全员训练压力{signedModifier:info[0][0].ModificationValue}<sprite name=\"icon_pressure_green\">，但训练收益{percentModifier:info[0][1].ModificationValue}",
+    "DiffTemplate": "压力{diff:signedModifier:info[0][0].ModificationValue}<sprite name=\"icon_pressure_green\">|训练收益{diff:percentModifier:info[0][1].ModificationValue}",
+    "DiffFallback": "",
+    "Comment": "摸鱼技巧"
+  },
+  {
+    "Id": 37,
+    "EffectType": "TeamMateProbModifyReward",
+    "AssistEffectId": 0,
+    "DescTemplate": "多人参加同一种训练时，有概率触发收益提升{percentModifier:effect.Value}，同行队员越多概率越高",
+    "DiffTemplate": "收益提升{diff:percentModifier:effect.Value}",
+    "DiffFallback": "",
+    "Comment": "多人参加同一种训练"
+  },
+  {
+    "Id": 38,
+    "EffectType": "",
+    "AssistEffectId": 10046,
+    "DescTemplate": "每场比赛结束后都可以自由更换队长",
+    "DiffTemplate": "",
+    "DiffFallback": "",
+    "Comment": "轮值队长模式"
+  },
+  {
+    "Id": 39,
+    "EffectType": "PressureBlastTrigger",
+    "AssistEffectId": 0,
+    "DescTemplate": "选手压力达到{effect.PressureLow}<sprite name=\"icon_pressure_red\">时，有概率和本轮对手“爆了”，并获得心力交瘁",
+    "DiffTemplate": "",
+    "DiffFallback": "提升次数",
+    "Comment": "和对面爆了"
+  },
+  {
+    "Id": 40,
+    "EffectType": "ShopInitLevel",
+    "AssistEffectId": 0,
+    "DescTemplate": "提升商店初始等级{signedModifier:info.ModificationValue}",
+    "DiffTemplate": "{diff:signedModifier:info.ModificationValue}",
+    "DiffFallback": "",
+    "Comment": "初始商店等级"
+  },
+  {
+    "Id": 41,
+    "EffectType": "",
+    "AssistEffectId": 10049,
+    "DescTemplate": "比赛胜利时，额外获得1张随机心得卡",
+    "DiffTemplate": "",
+    "DiffFallback": "",
+    "Comment": "毛纸"
+  },
+  {
+    "Id": 42,
+    "EffectType": "ScriptCompleteFavorabilityModification",
+    "AssistEffectId": 0,
+    "DescTemplate": "每轮联赛结算时，角色的默契度额外增加{info.ModificationValue}",
+    "DiffTemplate": "{diff:info.ModificationValue}",
+    "DiffFallback": "",
+    "Comment": "处处D"
+  },
+  {
+    "Id": 43,
+    "EffectType": "",
+    "AssistEffectId": 10053,
+    "DescTemplate": "情绪管理有概率使队员获得【干劲十足】状态：下一场训练收益提升",
+    "DiffTemplate": "",
+    "DiffFallback": "提升概率",
+    "Comment": "状态绝佳"
+  },
+  {
+    "Id": 44,
+    "EffectType": "AddRandomStatusFromList",
+    "AssistEffectId": 10054,
+    "DescTemplate": "队员在每轮养成开始时获得一次随机单项训练收益提升",
+    "DiffTemplate": "",
+    "DiffFallback": "",
+    "Comment": "提升随机单项训练收益"
+  },
+  {
+    "Id": 45,
+    "EffectType": "TeamLiveTrainProbModifyReward",
+    "AssistEffectId": 10051,
+    "DescTemplate": "多人参加同一训练或同一直播时，有概率{percentModifier:effect[0].LiveValue}收益",
+    "DiffTemplate": "{diff:percentModifier:effect[0].LiveValue}",
+    "DiffFallback": "提升概率",
+    "Comment": "多人参加同一种训练或直播"
+  },
+  {
+    "Id": 46,
+    "EffectType": "ModifyScheduleCharacterAttr",
+    "AssistEffectId": 0,
+    "DescTemplate": "开局时，全员{attributeType:effect.AttributeType}增加{info.ModificationValue}点",
+    "DiffTemplate": "{diff:signedModifier:info.ModificationValue}",
+    "DiffFallback": "",
+    "Comment": "角色属性增减｜通用兜底"
+  },
+  {
+    "Id": 47,
+    "EffectType": "ModifyTeamStats",
+    "AssistEffectId": 0,
+    "DescTemplate": "开局时，队伍获得{info.ModificationValue}初始{teamRewardType:effect.RewardType}",
+    "DiffTemplate": "{diff:signedModifier:info.ModificationValue}",
+    "DiffFallback": "",
+    "Comment": "队伍资源增减｜通用兜底"
+  }
+]

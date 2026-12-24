@@ -1,0 +1,40 @@
+namespace Cfg.Dialogue
+{
+	public enum UIType
+	{
+		[OriginalName("UIType_UI_DEFAULT")]
+		UiDefault,
+		[OriginalName("UIType_UI_CHOICE")]
+		UiChoice,
+		[OriginalName("UIType_UI_BLACK")]
+		UiBlack,
+		[OriginalName("UIType_UI_BATTLE_DEFAULT")]
+		UiBattleDefault,
+		[OriginalName("UIType_UI_BATTLE_ARENA")]
+		UiBattleArena,
+		[OriginalName("UIType_UI_BATTLE_WAITING")]
+		UiBattleWaiting,
+		[OriginalName("UIType_UI_BATTLE_EXPLAIN")]
+		UiBattleExplain,
+		[OriginalName("UIType_UI_AUTO")]
+		UiAuto,
+		[OriginalName("UIType_UI_EXPLAN_BEFORE_BATTLE_L")]
+		UiExplanBeforeBattleL,
+		[OriginalName("UIType_UI_EXPLAN_BEFORE_BATTLE_S")]
+		UiExplanBeforeBattleS,
+		[OriginalName("UIType_UI_DIALOGUE_BEFORE_BATTLE_SYS")]
+		UiDialogueBeforeBattleSys,
+		[OriginalName("UIType_UI_DIALOGUE_BEFORE_BATTLE_CHARA")]
+		UiDialogueBeforeBattleChara,
+		[OriginalName("UIType_UI_VOIVE")]
+		UiVoive,
+		[OriginalName("UIType_UI_SC")]
+		UiSc,
+		[OriginalName("UIType_UI_PHONETALK")]
+		UiPhonetalk,
+		[OriginalName("UIType_UI_GALGAME_DEFAULT")]
+		UiGalgameDefault,
+		[OriginalName("UIType_UI_GALGAME_CHOICE")]
+		UiGalgameChoice
+	}
+}

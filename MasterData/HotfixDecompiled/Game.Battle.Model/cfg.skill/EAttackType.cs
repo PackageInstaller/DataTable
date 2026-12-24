@@ -1,0 +1,33 @@
+namespace cfg.skill
+{
+	public enum EAttackType
+	{
+		LightAttack,
+		MiddleAttack,
+		HeavyAttack,
+		CantParry,
+		PerformQTE,
+		PerformDodge,
+		PerformBattle,
+		PerformHit,
+		PerformParry,
+		RangeAttack,
+		PushAttack,
+		BattleBeginPerform,
+		PerformPHBattle,
+		PerformPHDodge,
+		PerformPHParry,
+		PerformPHHit,
+		HitFly,
+		HitStun,
+		HitFlyStun,
+		AbdominalLaunch,
+		HeadLaunch,
+		SpiralKnockback,
+		DoubleCrashLaunch,
+		DoubleAbdominalLaunch,
+		DoubleHeadLaunch,
+		DoubleSpiralKnockback,
+		OnlyDamage
+	}
+}

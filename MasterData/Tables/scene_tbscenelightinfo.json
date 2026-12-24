@@ -1,0 +1,1609 @@
+[
+  {
+    "sceneId": 100,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/a_Day/LP_101_baseroom_3state_a_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/a_Rain/LP_101_baseroom_3state_a_Rain.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一雨天"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 3,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/b_Day/LP_101_baseroom_3state_b_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "状态二"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 4,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/b_Rain/LP_101_baseroom_3state_b_Rain.asset",
+        "sceneWeatherData": "",
+        "comment": "状态二雨天"
+      },
+      {
+        "sceneStateId": 3,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 5,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/c_Day/LP_101_baseroom_3state_c_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "状态三"
+      },
+      {
+        "sceneStateId": 3,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 6,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/c_Rain/LP_101_baseroom_3state_c_Rain.asset",
+        "sceneWeatherData": "",
+        "comment": "状态三雨天"
+      }
+    ]
+  },
+  {
+    "sceneId": 100101,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/a_Day/LP_101_baseroom_3state_a_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/a_Rain/LP_101_baseroom_3state_a_Rain.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一雨天"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 3,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/b_Day/LP_101_baseroom_3state_b_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "状态二"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 4,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/b_Rain/LP_101_baseroom_3state_b_Rain.asset",
+        "sceneWeatherData": "",
+        "comment": "状态二雨天"
+      },
+      {
+        "sceneStateId": 3,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 5,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/c_Day/LP_101_baseroom_3state_c_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "状态三"
+      },
+      {
+        "sceneStateId": 3,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 6,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/c_Rain/LP_101_baseroom_3state_c_Rain.asset",
+        "sceneWeatherData": "",
+        "comment": "状态三雨天"
+      }
+    ]
+  },
+  {
+    "sceneId": 100132,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/a_Day/LP_101_baseroom_3state_a_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/a_Rain/LP_101_baseroom_3state_a_Rain.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一雨天"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 3,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/b_Day/LP_101_baseroom_3state_b_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "状态二"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 4,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/b_Rain/LP_101_baseroom_3state_b_Rain.asset",
+        "sceneWeatherData": "",
+        "comment": "状态二雨天"
+      },
+      {
+        "sceneStateId": 3,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 5,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/c_Day/LP_101_baseroom_3state_c_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "状态三"
+      },
+      {
+        "sceneStateId": 3,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 6,
+        "sceneLightmapData": "LightingProfile/101_baseroom_3state/c_Rain/LP_101_baseroom_3state_c_Rain.asset",
+        "sceneWeatherData": "",
+        "comment": "状态三雨天"
+      }
+    ]
+  },
+  {
+    "sceneId": 200103,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/101_baseroom_interface/day/LP_101_baseroom_interface_day.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/101_baseroom_interface_Day_RenderEnvironmentProfile_bundle.asset",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/101_baseroom_interface/night/LP_101_baseroom_interface_night.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/101_baseroom_interface_Night_RenderEnvironmentProfile_bundle.asset",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 100112,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/101_baseroom_story/day/LP_101_baseroom_story_day.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/101_baseroom_story_day_RenderEnvironmentProfile_bundle.asset",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/101_baseroom_story/night/LP_101_baseroom_story_night.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/101_baseroom_story_night_RenderEnvironmentProfile_bundle.asset",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10103,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/101_baseroom_story/day/LP_101_baseroom_story_day.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/101_baseroom_story_day_RenderEnvironmentProfile_bundle.asset",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/101_baseroom_story/night/LP_101_baseroom_story_night.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/101_baseroom_story_night_RenderEnvironmentProfile_bundle.asset",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10104,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/101_baseroom_offline/day/LP_101_baseroom_offline_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10101,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/101_baseroom_system/a_Day/LP_101_baseroom_system_a_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/101_baseroom_system/a_Rain/LP_101_baseroom_system_a_Rain.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/RainTemplate_RenderEnvironmentProfile_bundle.asset",
+        "comment": "状态一雨天"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 3,
+        "sceneLightmapData": "LightingProfile/101_baseroom_system/b_Day/LP_101_baseroom_system_b_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "状态二"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 4,
+        "sceneLightmapData": "LightingProfile/101_baseroom_system/b_Rain/LP_101_baseroom_system_b_Rain.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/RainTemplate_RenderEnvironmentProfile_bundle.asset",
+        "comment": "状态二雨天"
+      },
+      {
+        "sceneStateId": 3,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 5,
+        "sceneLightmapData": "LightingProfile/101_baseroom_system/c_Day/LP_101_baseroom_system_c_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "状态三"
+      },
+      {
+        "sceneStateId": 3,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 6,
+        "sceneLightmapData": "LightingProfile/101_baseroom_system/c_Rain/LP_101_baseroom_system_c_Rain.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/RainTemplate_RenderEnvironmentProfile_bundle.asset",
+        "comment": "状态三雨天"
+      }
+    ]
+  },
+  {
+    "sceneId": 10105,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/103_WaitingRoom_story/template/LP_WaitingRoom_story_template.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      }
+    ]
+  },
+  {
+    "sceneId": 10106,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/106_Kitchen_story/template/LP_106_Kitchen_story_template.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      }
+    ]
+  },
+  {
+    "sceneId": 10108,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/108_rooftop_system/system_Day/LP_108_rooftop_system_system_Day.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/108_Rooftop_Day_RenderEnvironmentProfile_bundle.asset",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/108_rooftop_system/system_Rain/LP_108_rooftop_system_system_Rain.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/108_Rooftop_Rain_RenderEnvironmentProfile_bundle.asset",
+        "comment": "雨天状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 3,
+        "sceneLightmapData": "LightingProfile/108_rooftop_system/system_Night/LP_108_rooftop_system_system_Night.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/108_Rooftop_Night_RenderEnvironmentProfile_bundle.asset",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10109,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/108_rooftop_story/108_Rooftop_story_Day_template/LP_108_rooftop_story_108_Rooftop_story_Day_template.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/108_Rooftop_Day_RenderEnvironmentProfile_bundle.asset",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/108_rooftop_story/108_Rooftop_story_Night_template/LP_108_rooftop_story_108_Rooftop_story_Night_template.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/108_Rooftop_Night_RenderEnvironmentProfile_bundle.asset",
+        "comment": "夜间状态"
+      },
+      {
+        "sceneStateId": 3,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 3,
+        "sceneLightmapData": "LightingProfile/108_rooftop_story/108_Rooftop_story_Night_circle/LP_108_rooftop_story_108_Rooftop_story_Night_circle.asset",
+        "sceneWeatherData": "",
+        "comment": "灯光秀彩色大环"
+      }
+    ]
+  },
+  {
+    "sceneId": 10111,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/111_street_story/template/LP_111_street_story_template.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/111_street_story/night/LP_111_street_story_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 3,
+        "sceneLightmapData": "LightingProfile/111_street_story/5001501/LP_111_street_story_5001501.asset",
+        "sceneWeatherData": "",
+        "comment": "路边一条"
+      }
+    ]
+  },
+  {
+    "sceneId": 10114,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/111_street_system/111_street_system_Day/LP_111_street_system_111_street_system_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/111_street_system/111_street_system_Rain/LP_111_street_system_111_street_system_Rain.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/111_street_v02_Rain_RenderEnvironmentProfile_bundle.asset",
+        "comment": "雨天状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10112,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/112_TrainingRoom_story/template/LP_112_TrainingRoom_story_template.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      }
+    ]
+  },
+  {
+    "sceneId": 10113,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/113_RestArea_story/day/LP_113_RestArea_story_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/113_RestArea_story/night/LP_113_RestArea_story_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10123,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Qihai/day/LP_123_GeneralRoom_Qihai_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Qihai/night/LP_123_GeneralRoom_Qihai_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10115,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/115_FitnessRoom_story/template/LP_115_FitnessRoom_story_template.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/115_FitnessRoom_Day_RenderEnvManager_bundle.asset",
+        "comment": "状态一"
+      }
+    ]
+  },
+  {
+    "sceneId": 10116,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/116_Restaurant_inside_story/Day_template/LP_116_Restaurant_inside_story_Day_template.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/116_Restaurant_inside_story_RenderEnvironmentProfile_bundle.asset",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10124,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/116_Restaurant_inside_system/Day_template/LP_116_Restaurant_inside_system_Day_template.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10117,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/117_Library_story/template/LP_117_Library_story_template.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/117_Library_v02_Day_RenderEnvironmentProfile_bundle.asset",
+        "comment": "状态一"
+      }
+    ]
+  },
+  {
+    "sceneId": 10125,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/117_Library_system/117_Library_system_Day/LP_117_Library_system_117_Library_system_Day.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/117_Library_v02_Day_RenderEnvironmentProfile_bundle.asset",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/117_Library_system/117_Library_system_Rain/LP_117_Library_system_117_Library_system_Rain.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/117_Library_v02__Rain_RenderEnvironmentProfile_bundle.asset",
+        "comment": "雨天状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10118,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/118_PsychologicalRoom_story/2000301/LP_118_PsychologicalRoom_story_2000301.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/118_PsychologicalRoom_story/template/LP_118_PsychologicalRoom_story_template.asset",
+        "sceneWeatherData": "",
+        "comment": "状态二"
+      }
+    ]
+  },
+  {
+    "sceneId": 10119,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/119_Beach_story/day/LP_119_Beach_story_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10121,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/121_PressRoom_story/hallway/LP_121_PressRoom_story_hallway.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/121_PressRoom_story/postmatch/LP_121_PressRoom_story_postmatch.asset",
+        "sceneWeatherData": "",
+        "comment": "状态二"
+      }
+    ]
+  },
+  {
+    "sceneId": 10122,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/122_ConferenceRoom_story/day/LP_122_ConferenceRoom_story_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/122_ConferenceRoom_story/night/LP_122_ConferenceRoom_story_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10127,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Tafei/day/LP_123_GeneralRoom_Tafei_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Tafei/night/LP_123_GeneralRoom_Tafei_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10128,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Nalulu/day/LP_123_GeneralRoom_Nalulu_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Nalulu/night/LP_123_GeneralRoom_Nalulu_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10129,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Xingtong/day/LP_123_GeneralRoom_Xingtong_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Xingtong/night/LP_123_GeneralRoom_Xingtong_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10136,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Tiandou/day/LP_123_GeneralRoom_Tiandou_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Tiandou/night/LP_123_GeneralRoom_Tiandou_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10137,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Dongaili/day/LP_123_GeneralRoom_Dongaili_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Dongaili/night/LP_123_GeneralRoom_Dongaili_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10144,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Baishenyao/day/LP_123_GeneralRoom_Baishenyao_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Baishenyao/night/LP_123_GeneralRoom_Baishenyao_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10130,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/130_WailingWall_story/day/LP_130_WailingWall_story_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/130_WailingWall_story/night/LP_130_WailingWall_story_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10145,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/130_WailingWall_system/130_WailingWall_system_cutscene1058/LP_130_WailingWall_system_130_WailingWall_system_cutscene1058.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/130_WailingWall_system/130_WailingWall_system_cutscene1059/LP_130_WailingWall_system_130_WailingWall_system_cutscene1059.asset",
+        "sceneWeatherData": "",
+        "comment": "状态二"
+      },
+      {
+        "sceneStateId": 3,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 3,
+        "sceneLightmapData": "LightingProfile/130_WailingWall_system/rain/LP_130_WailingWall_system_rain.asset",
+        "sceneWeatherData": "",
+        "comment": "雨天状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10133,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/133_FactoryPlatform_story/Cutscene2021102/LP_133_FactoryPlatform_story_Cutscene2021102.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      }
+    ]
+  },
+  {
+    "sceneId": 10134,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/134_Factorylnterior_story/template/LP_134_Factorylnterior_story_template.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      }
+    ]
+  },
+  {
+    "sceneId": 10135,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/135_VenueInterior_story/template/LP_135_VenueInterior_story_template.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      }
+    ]
+  },
+  {
+    "sceneId": 10140,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/140_Ward_story/day/LP_140_Ward_story_day.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/140_Ward_story_day_RenderEnvironmentProfile_bundle.asset",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/140_Ward_story/night/LP_140_Ward_story_night.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/140_Ward_story_night_RenderEnvironmentProfile_bundle.asset",
+        "comment": "夜间状态"
+      },
+      {
+        "sceneStateId": 3,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 3,
+        "sceneLightmapData": "LightingProfile/140_Ward_story/2020809/LP_140_Ward_story_2020809.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/140_Ward_story_day_RenderEnvironmentProfile_bundle.asset",
+        "comment": "2020809专用日间"
+      }
+    ]
+  },
+  {
+    "sceneId": 10141,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/141_Track_story/Cutscene2020406/LP_141_Track_story_Cutscene2020406.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      }
+    ]
+  },
+  {
+    "sceneId": 10142,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/142_Doorway_story/142_Doorway_offline_Cutscene1073/LP_142_Doorway_story_142_Doorway_offline_Cutscene1073.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/142_Doorway_story/Day_template_car/LP_142_Doorway_story_Day_template_car.asset",
+        "sceneWeatherData": "",
+        "comment": "车内状态"
+      },
+      {
+        "sceneStateId": 3,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 3,
+        "sceneLightmapData": "LightingProfile/142_Doorway_story/Day_template/LP_142_Doorway_story_Day_template.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/142_Doorway_Day_RenderEnvironmentManager_bundle.asset",
+        "comment": "无车状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10146,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/142_Doorway_system/Day_template/LP_142_Doorway_system_Day_template.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/142_Doorway_Day_RenderEnvironmentManager_bundle.asset",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/142_Doorway_system/Day_template/LP_142_Doorway_system_Day_template.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/142_Doorway_Day_RenderEnvironmentManager_bundle.asset",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 3,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 3,
+        "sceneLightmapData": "LightingProfile/142_Doorway_system/Night_template/LP_142_Doorway_system_Night_template.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/142_Doorway_Night_RenderEnvironmentManager_bundle.asset",
+        "comment": "夜间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 4,
+        "sceneLightmapData": "LightingProfile/142_Doorway_system/Rain_template/LP_142_Doorway_system_Rain_template.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/142_Doorway_Rain_RenderEnvironmentManager_bundle.asset",
+        "comment": "雨天状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10147,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_ZaoDaoJi/day/LP_123_GeneralRoom_ZaoDaoJi_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_ZaoDaoJi/night/LP_123_GeneralRoom_ZaoDaoJi_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10148,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_XueGao/day/LP_123_GeneralRoom_XueGao_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_XueGao/night/LP_123_GeneralRoom_XueGao_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10149,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_XuanXiaoZhi/day/LP_123_GeneralRoom_XuanXiaoZhi_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_XuanXiaoZhi/night/LP_123_GeneralRoom_XuanXiaoZhi_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10150,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_ZheYuanLuLu/day/LP_123_GeneralRoom_ZheYuanLuLu_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_ZheYuanLuLu/night/LP_123_GeneralRoom_ZheYuanLuLu_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10151,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Shanbao/day/LP_123_GeneralRoom_Shanbao_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Shanbao/night/LP_123_GeneralRoom_Shanbao_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10131,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/131_SeasideRoad_seasand_strory/day/LP_131_SeasideRoad_seasand_story_day.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/131_SeasideRoad_seasand_story_RenderEnvironmentProfile_bundle.asset",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10143,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/143_WishingTree_story/template/LP_143_WishingTree_story_template.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      }
+    ]
+  },
+  {
+    "sceneId": 10152,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/131_SeasideRoad_tunnel_story/day/LP_131_SeasideRoad_tunnel_story_day.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/131_SeasideRoad_tunnel_story_RenderEnvironmentProfile_bundle.asset",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10138,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/138_Furnacedoorway_story/template/LP_138_Furnacedoorway_story_template.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      }
+    ]
+  },
+  {
+    "sceneId": 10153,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/115_FitnessRoom_system/Day/LP_115_FitnessRoom_system_Day.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/115_FitnessRoom_Day_RenderEnvManager_bundle.asset",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/115_FitnessRoom_system/Rain/LP_115_FitnessRoom_system_Rain.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/115_FitnessRoom_Rain_RenderEnvManager_bundle.asset",
+        "comment": "雨天状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10155,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/132_FactoryGate_system/132_FactoryGate_system_Day/LP_132_FactoryGate_system_132_FactoryGate_system_Day.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/132_FactoryGate_system_Day_RenderEnvironmentProfile_bundle.asset",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/132_FactoryGate_system/system_Rain/LP_132_FactoryGate_system_system_Rain.asset",
+        "sceneWeatherData": "",
+        "comment": "雨天状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 3,
+        "sceneLightmapData": "LightingProfile/132_FactoryGate_system/132_FactoryGate_system_Night/LP_132_FactoryGate_system_132_FactoryGate_system_Night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10156,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/133_FactoryPlatform_system/133_FactoryPlatform_system_day/LP_133_FactoryPlatform_system_133_FactoryPlatform_system_day.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/133_FactoryPlatform_system_Day_RenderEnvironmentProfile_bundle.asset",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/133_FactoryPlatform_system/133_FactoryPlatform_system_rain/LP_133_FactoryPlatform_system_133_FactoryPlatform_system_rain.asset",
+        "sceneWeatherData": "RenderEnvironmentProfile/133_FactoryPlatform_system_Rain01_RenderEnvironmentProfile_bundle.asset",
+        "comment": "雨天状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10157,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/139_Block_system/Day/LP_139_Block_system_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/139_Block_system/Rain/LP_139_Block_system_Rain.asset",
+        "sceneWeatherData": "",
+        "comment": "雨天状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10158,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/134_Factorylnterior_system/day/LP_134_Factorylnterior_system_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/134_Factorylnterior_system/rain/LP_134_Factorylnterior_system_rain.asset",
+        "sceneWeatherData": "",
+        "comment": "雨天状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10139,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/139_Block_story/Day/LP_139_Block_story_Day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 2,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/139_Block_story/Rain/LP_139_Block_story_Rain.asset",
+        "sceneWeatherData": "",
+        "comment": "雨天状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10159,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_XueGao_story/123_GeneralRoom_XueGao_story_2021103/LP_123_GeneralRoom_XueGao_story_123_GeneralRoom_XueGao_story_2021103.asset",
+        "sceneWeatherData": "",
+        "comment": "凌乱状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10160,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/101_baseroom_atoc/day/LP_101_baseroom_atoc_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/101_baseroom_atoc/night/LP_101_baseroom_atoc_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10161,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/101_baseroom_story_old/day/LP_101_baseroom_story_old_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/101_baseroom_story_old/night/LP_101_baseroom_story_old_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10154,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/116_Restaurant_outside_story/Day_template/LP_116_Restaurant_outside_story_Day_template.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10162,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/101_baseroom_story_new/day/LP_101_baseroom_story_new_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/101_baseroom_story_new/night/LP_101_baseroom_story_new_night.asset",
+        "sceneWeatherData": "",
+        "comment": "夜间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10163,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/138_Furnacedoorway_system/template/LP_138_Furnacedoorway_system_template.asset",
+        "sceneWeatherData": "",
+        "comment": "状态一"
+      }
+    ]
+  },
+  {
+    "sceneId": 200104,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Dongaili/day/LP_123_GeneralRoom_Dongaili_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Dongaili/day/LP_123_GeneralRoom_Dongaili_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 200105,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Tiandou/day/LP_123_GeneralRoom_Tiandou_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Tiandou/day/LP_123_GeneralRoom_Tiandou_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 200106,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Xingtong/day/LP_123_GeneralRoom_Xingtong_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Xingtong/day/LP_123_GeneralRoom_Xingtong_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 200107,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Qihai/day/LP_123_GeneralRoom_Qihai_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Qihai/day/LP_123_GeneralRoom_Qihai_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 200108,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Nalulu/day/LP_123_GeneralRoom_Nalulu_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Nalulu/day/LP_123_GeneralRoom_Nalulu_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 200109,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Tafei/day/LP_123_GeneralRoom_Tafei_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Tafei/day/LP_123_GeneralRoom_Tafei_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 200110,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Baishenyao/day/LP_123_GeneralRoom_Baishenyao_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Baishenyao/day/LP_123_GeneralRoom_Baishenyao_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 200119,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Shanbao/day/LP_123_GeneralRoom_Shanbao_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_Shanbao/day/LP_123_GeneralRoom_Shanbao_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 200120,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_XuanXiaoZhi/day/LP_123_GeneralRoom_XuanXiaoZhi_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_XuanXiaoZhi/day/LP_123_GeneralRoom_XuanXiaoZhi_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 200121,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_XueGao/day/LP_123_GeneralRoom_XueGao_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_XueGao/day/LP_123_GeneralRoom_XueGao_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 200122,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_ZaoDaoJi/day/LP_123_GeneralRoom_ZaoDaoJi_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_ZaoDaoJi/day/LP_123_GeneralRoom_ZaoDaoJi_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 200123,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_ZheYuanLuLu/day/LP_123_GeneralRoom_ZheYuanLuLu_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      },
+      {
+        "sceneStateId": 2,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 2,
+        "sceneLightmapData": "LightingProfile/123_GeneralRoom_ZheYuanLuLu/day/LP_123_GeneralRoom_ZheYuanLuLu_day.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  },
+  {
+    "sceneId": 10165,
+    "sceneLightDataList": [
+      {
+        "sceneStateId": 1,
+        "sceneWeatherId": 1,
+        "sceneLightInfoId": 1,
+        "sceneLightmapData": "LightingProfile/118_PsychologicalRoom_story_7010304/7010304/LP_118_PsychologicalRoom_story_7010304_7010304.asset",
+        "sceneWeatherData": "",
+        "comment": "日间状态"
+      }
+    ]
+  }
+]

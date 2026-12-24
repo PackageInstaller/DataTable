@@ -1,0 +1,308 @@
+{
+  "name": "",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.Selector",
+        "_UID": "ea837dac-e2e8-486a-a62d-d6fe74120845",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "dynamic": false
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.ConditionalEvaluator",
+        "_UID": "7b31e2ec-d044-4ffd-b1c2-6033dd9ac7e4",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "isDynamic": true,
+        "conditionFailReturn": 0,
+        "_condition": {
+          "$type": "Game.Base.UniScript.CanvasCore.Check_bTurnStart",
+          "_isUserDisabled": false,
+          "Invert": false
+        }
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.Selector",
+        "_UID": "23fdd71e-c6de-4014-9e47-643dd361dac0",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "dynamic": false
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.ConditionalEvaluator",
+        "_UID": "7d9622a8-3ecb-4551-b8b7-ed65ac5fbf02",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "isDynamic": true,
+        "conditionFailReturn": 0,
+        "_condition": {
+          "$type": "Game.Base.UniScript.CanvasCore.Check_bPerform",
+          "_isUserDisabled": false,
+          "Invert": false,
+          "value": false
+        }
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.Sequencer",
+        "_UID": "1426fd54-b0fb-4e94-b5d8-966cd031bc49",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "dynamic": false
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.ActionNode",
+        "_UID": "cc08b12e-c30b-44c6-b485-fdf7ac471394",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 5,
+        "_action": {
+          "$type": "VGame.UniScript.Impl.WaitMoveStart",
+          "_isUserDisabled": false
+        }
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.ActionNode",
+        "_UID": "7f511ed1-a3e6-4528-982e-a8ca0b53f986",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 6,
+        "_action": {
+          "$type": "VGame.UniScript.Impl.InputMoveTo",
+          "_isUserDisabled": false
+        }
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.ActionNode",
+        "_UID": "42dec2f9-1621-4eaf-a7d7-cc1c5f21917d",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 7,
+        "_action": {
+          "$type": "VGame.UniScript.Impl.InputSkill",
+          "_isUserDisabled": false
+        }
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.ActionNode",
+        "_UID": "aba4a4c4-9789-4da2-9789-4202084d6995",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 8,
+        "_action": {
+          "$type": "Game.Base.UniScript.NodeCanvas.TurnEnd",
+          "_isUserDisabled": false,
+          "finishStatus": 1
+        }
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.ConditionalEvaluator",
+        "_UID": "1fbad122-9a54-4816-9375-b841f8505e38",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 9,
+        "isDynamic": true,
+        "conditionFailReturn": 0,
+        "_condition": {
+          "$type": "Game.Base.UniScript.CanvasCore.Check_bPerform",
+          "_isUserDisabled": false,
+          "Invert": false,
+          "value": true
+        }
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.Sequencer",
+        "_UID": "9b46de9f-698e-4076-9b27-e1cd7138a5f2",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 10,
+        "dynamic": false
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.ActionNode",
+        "_UID": "f9543686-e706-490f-918c-1ce972db6e16",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 11,
+        "_action": {
+          "$type": "VGame.UniScript.Impl.WaitPerformStart",
+          "_isUserDisabled": false
+        }
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.ActionNode",
+        "_UID": "3a82151d-75ce-415c-83bb-431c09a961be",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 12,
+        "_action": {
+          "$type": "VGame.UniScript.Impl.InputSkill",
+          "_isUserDisabled": false
+        }
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.ActionNode",
+        "_UID": "78729f7b-7b1c-4b34-8064-a73f107f0f9b",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 13,
+        "_action": {
+          "$type": "Game.Base.UniScript.NodeCanvas.TurnEnd",
+          "_isUserDisabled": false,
+          "finishStatus": 1
+        }
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTConnection",
+        "sourceNodeID": 0,
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTConnection",
+        "sourceNodeID": 1,
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTConnection",
+        "sourceNodeID": 2,
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTConnection",
+        "sourceNodeID": 2,
+        "targetNodeID": 9
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTConnection",
+        "sourceNodeID": 3,
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTConnection",
+        "sourceNodeID": 4,
+        "targetNodeID": 5
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTConnection",
+        "sourceNodeID": 4,
+        "targetNodeID": 6
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTConnection",
+        "sourceNodeID": 4,
+        "targetNodeID": 7
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTConnection",
+        "sourceNodeID": 4,
+        "targetNodeID": 8
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTConnection",
+        "sourceNodeID": 9,
+        "targetNodeID": 10
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTConnection",
+        "sourceNodeID": 10,
+        "targetNodeID": 11
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTConnection",
+        "sourceNodeID": 10,
+        "targetNodeID": 12
+      },
+      {
+        "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTConnection",
+        "sourceNodeID": 10,
+        "targetNodeID": 13
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {
+        "Target": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+          "_name": "Target",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": {
+            "InstanceId": 0,
+            "IsDisposed": false,
+            "Parent": null,
+            "Domain": null,
+            "RootScene": null,
+            "Children": null,
+            "Components": null,
+            "localScale": null,
+            "editorPause": false,
+            "_bHost": false,
+            "LogicId": 0,
+            "bLogicActive": false,
+            "bSetLogicActive": false,
+            "ConfigId": 0,
+            "AgainstWinPriority": false,
+            "EffectSuppressed": false,
+            "Config": null,
+            "Id": 0,
+            "Identifier": null,
+            "Type": 0,
+            "TeamCode": 0,
+            "Style": 0,
+            "RootUnit": null,
+            "FollowUnit": null,
+            "Position_NoCheck": null,
+            "lastDistance": 0,
+            "Position": null,
+            "LockX": false,
+            "LockZ": false,
+            "Forward": null,
+            "Rotation": null,
+            "LocalScale": null,
+            "Group": 0,
+            "EditorPause": false,
+            "BattlePause": false,
+            "Pause": false,
+            "Freeze": false,
+            "PauseOrFreeze": false,
+            "WillFreeze": false,
+            "WillFreezeFrames": 0,
+            "InForceTick": false,
+            "bHost": false,
+            "FreezeFrames": 0
+          },
+          "_propertyPath": null
+        }
+      }
+    },
+    "_derivedData": {
+      "$type": "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BehaviourTree.DerivedSerializationData",
+      "repeat": true,
+      "updateInterval": 0
+    }
+  },
+  "_graphId": 333,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

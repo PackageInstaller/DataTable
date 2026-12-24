@@ -1,0 +1,27 @@
+[
+  {
+    "ScheduleTypeCategoryID": 1001,
+    "ScheduleTypes": [
+      2,
+      4
+    ],
+    "TextID": 300789,
+    "DefaultText": "日程"
+  },
+  {
+    "ScheduleTypeCategoryID": 1002,
+    "ScheduleTypes": [
+      8
+    ],
+    "TextID": 300790,
+    "DefaultText": "休息"
+  },
+  {
+    "ScheduleTypeCategoryID": 1003,
+    "ScheduleTypes": [
+      16
+    ],
+    "TextID": 300791,
+    "DefaultText": "其它"
+  }
+]

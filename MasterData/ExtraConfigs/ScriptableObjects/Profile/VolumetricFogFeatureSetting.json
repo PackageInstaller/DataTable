@@ -1,0 +1,80 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3074488493408755453
+  },
+  "m_Name": "VolumetricFogFeatureSetting",
+  "_platformOverrides": [],
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "enable": 1,
+        "scale": 1.0,
+        "forceRGBA32": 0,
+        "stepCount": 32,
+        "spatialFilter": 1,
+        "temporalFilter": 1,
+        "supportAdditionalLights": 1,
+        "maxAdditionalLights": 5
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "enable": 1,
+        "scale": 1.0,
+        "forceRGBA32": 0,
+        "stepCount": 16,
+        "spatialFilter": 1,
+        "temporalFilter": 1,
+        "supportAdditionalLights": 1,
+        "maxAdditionalLights": 4
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "enable": 1,
+        "scale": 0.699999988079071,
+        "forceRGBA32": 0,
+        "stepCount": 16,
+        "spatialFilter": 0,
+        "temporalFilter": 0,
+        "supportAdditionalLights": 1,
+        "maxAdditionalLights": 3
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "enable": 1,
+        "scale": 0.699999988079071,
+        "forceRGBA32": 1,
+        "stepCount": 8,
+        "spatialFilter": 0,
+        "temporalFilter": 0,
+        "supportAdditionalLights": 0,
+        "maxAdditionalLights": 4
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "enable": 0,
+        "scale": 0.5,
+        "forceRGBA32": 1,
+        "stepCount": 8,
+        "spatialFilter": 0,
+        "temporalFilter": 0,
+        "supportAdditionalLights": 0,
+        "maxAdditionalLights": 4
+      }
+    }
+  ]
+}

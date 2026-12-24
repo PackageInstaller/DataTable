@@ -1,0 +1,120 @@
+{
+  "name": null,
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+        "_UID": "96cd03f7-e038-42d9-bb4c-6f1a8c82dcb2",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideCompositeNode",
+        "_UID": "9fe955a3-3103-4fcb-b9b0-82ea37235086",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "Holes": [
+          {
+            "TargetKeys": "AllViewParent/CultivationMainViewParent/CultivationMainView (Clone)/Item_TeamInfoBoard/Node_Anim/LeagueRating",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 0,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "CultivationMainPanel",
+            "ShowEffect": true
+          }
+        ],
+        "Presents": [
+          {
+            "Anchor": 4,
+            "Offset": {
+              "X": 50.0,
+              "Y": 0.0
+            },
+            "PictureType": 3,
+            "Rotation": 180,
+            "EndAnchor": 0,
+            "EndOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "MoveDurationMs": 0,
+            "MoveLoop": 0,
+            "ContentTextID": 1420094,
+            "BubbleOffset": {
+              "X": 10.0,
+              "Y": 0.0
+            },
+            "TargetMissingAsFailure": false,
+            "BubbleAnchor": 4,
+            "MoveStayMs": 0,
+            "TargetHoleIndex": 1,
+            "EndTargetHoleIndex": 0,
+            "TargetType": 1,
+            "EndTargetType": 0
+          }
+        ],
+        "CompleteMode": 0,
+        "DelayMs": 0,
+        "CompleteEventKey": "",
+        "MaskSoftness": 0.0,
+        "CompleteEventPanelPath": null,
+        "CompleteEventPath": null,
+        "CompleteEventBindName": null,
+        "CompleteEventPreInvoke": false,
+        "ClickDescPosition": 2,
+        "SeamlessNextOnSuccess": false,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+        "_UID": "f096c758-9a23-4d80-9757-67d5ffd0e819",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Once",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 0,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

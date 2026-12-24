@@ -1,0 +1,46 @@
+{
+  "periods": [
+    {
+      "name": "Day",
+      "startTime": "06:00:00",
+      "endTime": "16:00:00",
+      "videos": [
+        "Video/LogiBgVideo_Day1.usm",
+        "Video/BackGroudHotfixVideo/LogiBgVideo_Day2.usm",
+        "Video/BackGroudHotfixVideo/LogiBgVideo_Day3.usm"
+      ],
+      "audio": {
+        "soundBankName": "init_audio",
+        "eventName": "Play_audio_loading_day"
+      }
+    },
+    {
+      "name": "Dusk",
+      "startTime": "16:00:00",
+      "endTime": "20:00:00",
+      "videos": [
+        "Video/BackGroudHotfixVideo/LogiBgVideo_Dusk1.usm",
+        "Video/BackGroudHotfixVideo/LogiBgVideo_Dusk2.usm",
+        "Video/BackGroudHotfixVideo/LogiBgVideo_Dusk3.usm"
+      ],
+      "audio": {
+        "soundBankName": "init_audio",
+        "eventName": "Play_audio_loading_dusk"
+      }
+    },
+    {
+      "name": "Night",
+      "startTime": "20:00:00",
+      "endTime": "06:00:00",
+      "videos": [
+        "Video/BackGroudHotfixVideo/LogiBgVideo_Night1.usm",
+        "Video/BackGroudHotfixVideo/LogiBgVideo_Night2.usm",
+        "Video/BackGroudHotfixVideo/LogiBgVideo_Night3.usm"
+      ],
+      "audio": {
+        "soundBankName": "init_audio",
+        "eventName": "Play_audio_loading_night"
+      }
+    }
+  ]
+}

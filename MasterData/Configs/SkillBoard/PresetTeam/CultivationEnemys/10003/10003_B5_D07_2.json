@@ -1,0 +1,542 @@
+{
+  "info": {
+    "teamName": "CultivationEnemys/10003/10003_B5_D07_2",
+    "selectBoardIdx": 0,
+    "boardList": [
+      {
+        "boardID": 13001,
+        "ChessData": [
+          {
+            "pos": {
+              "x": 2,
+              "y": 2
+            },
+            "info": {
+              "id": 90019001,
+              "level": 1,
+              "instanceID": 1001,
+              "bCommodity": false
+            },
+            "idx": 1
+          },
+          {
+            "pos": {
+              "x": 3,
+              "y": 4
+            },
+            "info": {
+              "id": 90010001,
+              "level": 1,
+              "instanceID": 1002,
+              "bCommodity": false
+            },
+            "idx": 2
+          },
+          {
+            "pos": {
+              "x": 4,
+              "y": 1
+            },
+            "info": {
+              "id": 90011001,
+              "level": 1,
+              "instanceID": 1003,
+              "bCommodity": false
+            },
+            "idx": 3
+          },
+          {
+            "pos": {
+              "x": 2,
+              "y": 4
+            },
+            "info": {
+              "id": 93102,
+              "level": 6,
+              "instanceID": 1005,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 1,
+              "y": 3
+            },
+            "info": {
+              "id": 93201,
+              "level": 8,
+              "instanceID": 1006,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 2,
+              "y": 1
+            },
+            "info": {
+              "id": 93202,
+              "level": 9,
+              "instanceID": 1007,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 4,
+              "y": 0
+            },
+            "info": {
+              "id": 91101,
+              "level": 4,
+              "instanceID": 1010,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 5,
+              "y": 3
+            },
+            "info": {
+              "id": 91201,
+              "level": 9,
+              "instanceID": 1011,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 1,
+              "y": 2
+            },
+            "info": {
+              "id": 91303,
+              "level": 9,
+              "instanceID": 1012,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 5,
+              "y": 4
+            },
+            "info": {
+              "id": 93204,
+              "level": 8,
+              "instanceID": 1014,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 3,
+              "y": 1
+            },
+            "info": {
+              "id": 93305,
+              "level": 1,
+              "instanceID": 1015,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 2,
+              "y": 5
+            },
+            "info": {
+              "id": 93101,
+              "level": 9,
+              "instanceID": 1016,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 4,
+              "y": 3
+            },
+            "info": {
+              "id": 93201,
+              "level": 2,
+              "instanceID": 1017,
+              "bCommodity": false
+            },
+            "idx": 0
+          }
+        ],
+        "ReleaseList": [
+          {
+            "x": 1,
+            "y": 2
+          },
+          {
+            "x": 2,
+            "y": 1
+          },
+          {
+            "x": 2,
+            "y": 4
+          },
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 3,
+            "y": 4
+          },
+          {
+            "x": 3,
+            "y": 5
+          },
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 4,
+            "y": 2
+          },
+          {
+            "x": 4,
+            "y": 3
+          },
+          {
+            "x": 4,
+            "y": 4
+          },
+          {
+            "x": 4,
+            "y": 5
+          },
+          {
+            "x": 5,
+            "y": 1
+          },
+          {
+            "x": 5,
+            "y": 2
+          },
+          {
+            "x": 2,
+            "y": 5
+          },
+          {
+            "x": 4,
+            "y": 0
+          },
+          {
+            "x": 5,
+            "y": 4
+          },
+          {
+            "x": 1,
+            "y": 3
+          },
+          {
+            "x": 5,
+            "y": 3
+          }
+        ],
+        "characterBuildData": {
+          "15": {
+            "vTypeList": {
+              "90019001": {
+                "curStyleID": 1
+              }
+            },
+            "curVTypeID": [
+              90019001
+            ]
+          },
+          "16": {
+            "vTypeList": {
+              "90010001": {
+                "curStyleID": 2
+              }
+            },
+            "curVTypeID": [
+              90010001
+            ]
+          },
+          "13": {
+            "vTypeList": {
+              "90011001": {
+                "curStyleID": 1
+              }
+            },
+            "curVTypeID": [
+              90011001
+            ]
+          }
+        },
+        "FeatureList": [
+          1093102,
+          1093202
+        ],
+        "TacticList": [
+          0,
+          1,
+          3
+        ]
+      }
+    ],
+    "allChess": [
+      {
+        "id": 93102,
+        "level": 6,
+        "instanceID": 1005,
+        "bCommodity": false
+      },
+      {
+        "id": 93201,
+        "level": 8,
+        "instanceID": 1006,
+        "bCommodity": false
+      },
+      {
+        "id": 93202,
+        "level": 9,
+        "instanceID": 1007,
+        "bCommodity": false
+      },
+      {
+        "id": 91101,
+        "level": 4,
+        "instanceID": 1010,
+        "bCommodity": false
+      },
+      {
+        "id": 90019001,
+        "level": 1,
+        "instanceID": 1001,
+        "bCommodity": false
+      },
+      {
+        "id": 90010001,
+        "level": 1,
+        "instanceID": 1002,
+        "bCommodity": false
+      },
+      {
+        "id": 90011001,
+        "level": 1,
+        "instanceID": 1003,
+        "bCommodity": false
+      },
+      {
+        "id": 91201,
+        "level": 9,
+        "instanceID": 1011,
+        "bCommodity": false
+      },
+      {
+        "id": 91303,
+        "level": 9,
+        "instanceID": 1012,
+        "bCommodity": false
+      },
+      {
+        "id": 92302,
+        "level": 3,
+        "instanceID": 1013,
+        "bCommodity": false
+      },
+      {
+        "id": 93204,
+        "level": 8,
+        "instanceID": 1014,
+        "bCommodity": false
+      },
+      {
+        "id": 93305,
+        "level": 1,
+        "instanceID": 1015,
+        "bCommodity": false
+      },
+      {
+        "id": 93101,
+        "level": 9,
+        "instanceID": 1016,
+        "bCommodity": false
+      },
+      {
+        "id": 93201,
+        "level": 2,
+        "instanceID": 1017,
+        "bCommodity": false
+      }
+    ],
+    "characterVTypeList": {
+      "15": [
+        90019001
+      ],
+      "16": [
+        90010001
+      ],
+      "13": [
+        90011001
+      ]
+    },
+    "labels": []
+  },
+  "data": {
+    "data": {
+      "15": {
+        "ipid": 15,
+        "Attributes": {
+          "0": 791,
+          "1": 398,
+          "2": 807
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {
+          "90019001": {
+            "vtypeID": 90019001,
+            "styleID": [
+              1
+            ]
+          }
+        },
+        "ExtraNumeric": [
+          {
+            "Type": 7,
+            "Value": 4294967296000
+          },
+          {
+            "Type": 5,
+            "Value": 214748364800
+          },
+          {
+            "Type": 1,
+            "Value": 257698037760
+          },
+          {
+            "Type": 2,
+            "Value": 257698037760
+          },
+          {
+            "Type": 3,
+            "Value": 257698037760
+          },
+          {
+            "Type": 4,
+            "Value": 257698037760
+          }
+        ]
+      },
+      "16": {
+        "ipid": 16,
+        "Attributes": {
+          "0": 498,
+          "1": 257,
+          "2": 593
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {
+          "90010001": {
+            "vtypeID": 90010001,
+            "styleID": [
+              2
+            ]
+          }
+        },
+        "ExtraNumeric": [
+          {
+            "Type": 7,
+            "Value": 4294967296000
+          },
+          {
+            "Type": 5,
+            "Value": 214748364800
+          },
+          {
+            "Type": 1,
+            "Value": 257698037760
+          },
+          {
+            "Type": 2,
+            "Value": 257698037760
+          },
+          {
+            "Type": 3,
+            "Value": 257698037760
+          },
+          {
+            "Type": 4,
+            "Value": 257698037760
+          }
+        ]
+      },
+      "13": {
+        "ipid": 13,
+        "Attributes": {
+          "0": 152,
+          "1": 546,
+          "2": 631
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {
+          "90011001": {
+            "vtypeID": 90011001,
+            "styleID": [
+              1
+            ]
+          }
+        },
+        "ExtraNumeric": [
+          {
+            "Type": 7,
+            "Value": 4294967296000
+          },
+          {
+            "Type": 5,
+            "Value": 214748364800
+          },
+          {
+            "Type": 1,
+            "Value": 257698037760
+          },
+          {
+            "Type": 2,
+            "Value": 257698037760
+          },
+          {
+            "Type": 3,
+            "Value": 257698037760
+          },
+          {
+            "Type": 4,
+            "Value": 257698037760
+          }
+        ]
+      }
+    },
+    "fans": 183537,
+    "teamName": "CultivationEnemys/10003/10003_B5_D07_2",
+    "teamIcon": null,
+    "rankNameTextID": 0,
+    "rankLevel": 0,
+    "score": 0,
+    "CellsData": {},
+    "ExtraFeatures": []
+  }
+}

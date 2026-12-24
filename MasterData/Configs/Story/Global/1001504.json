@@ -1,0 +1,251 @@
+{
+  "id": 1001504,
+  "desc": "新手瑜伽疗愈-恬豆",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "53db1cd2-d836-4cf1-a1b2-3885e7610dd4",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.SetDelayFinishNode",
+                "_UID": "7bfd4eca-ea15-4081-82e2-1174083b8852",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "Delay": 3,
+                "nodeIndex": 2
+              },
+              {
+                "$type": "VGame.ModelView.AchievementNode",
+                "_UID": "81bfabfa-b74b-4287-9aa6-5da3bc105697",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "CmdNodeID": 0,
+                "ExclusionGroup": 0,
+                "AchievementID": 110005,
+                "nodeIndex": 14
+              },
+              {
+                "$type": "VGame.ModelView.LongSubtitleNode",
+                "_UID": "f327b315-7e7b-48e9-bc57-e7c4b5571743",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "TxtStyle": 0,
+                "AlignmentH": 1,
+                "AlignmentV": 1,
+                "TxtAlignmentH": 1,
+                "TxtAlignmentV": 1,
+                "TxtOffset": {
+                  "x": 0.0,
+                  "y": 0.0
+                },
+                "FontSize": 38,
+                "TxtWidth": 500,
+                "Txt": "我们就近期的训练和生活进行了交流，并以运动的方式来帮助队员减压。",
+                "TxtAppearStyle": 0,
+                "TxtFadeIn": 1.0,
+                "TxtFadeOut": 1.0,
+                "TxtFadeInNextDelay": 0.20000000298023224,
+                "TxtAppearDelay": 1.0,
+                "TxtDisAppearDelay": 0.5,
+                "TxtColor": {
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0,
+                  "a": 1.0
+                },
+                "BgStyle": 0,
+                "EqualRatio": false,
+                "ImgBg": null,
+                "ImgBgFadeIn": 0.0,
+                "ImgBgFadeOut": 1.0,
+                "ImgBgDisappearDelay": 0.5,
+                "ShowSkipButton": false,
+                "AsCutToNode": true,
+                "ImgBgColor": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "ChangeTxtColor": false,
+                "nodeIndex": 3
+              },
+              {
+                "$type": "VGame.ModelView.DialogueNode",
+                "_UID": "9b9c7871-e5e8-452f-8716-a038dc697670",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": "瑜伽",
+                "_ID": 4,
+                "_inputPortValues": null,
+                "res": "Dialogues/1001504/1001504_DialogueNode-2.prefab",
+                "choiceNams": [],
+                "sceneID": 10136,
+                "characterSceneID": [],
+                "characterSlots": [
+                  {
+                    "CharacterEnum": 4,
+                    "AvatarType": 4,
+                    "SpeakerPosition": 1,
+                    "NpcCharacterEnum": 0,
+                    "LightTemplateID": 0
+                  }
+                ],
+                "choiceIds": [],
+                "canSkip": true,
+                "hideSkipBtn": true,
+                "canTimeout": false,
+                "LoadingID": 0,
+                "stopType": 0,
+                "canRepeat": false,
+                "repeatChoice": false,
+                "repeatChoiceHide": false,
+                "CharacterConfigs": {},
+                "sceneGroupId": 2,
+                "branchNames": [],
+                "branchIDs": [],
+                "nodeIndex": 5,
+                "GraphIndex": 2,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.OpenUINode",
+                "_UID": "de4a0521-4429-41b4-a069-b0dbf6371f5f",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 5,
+                "_inputPortValues": null,
+                "panelName": "CultivationNightHealingPanel",
+                "reOpend": true,
+                "waitOpen": true,
+                "panelParam": [
+                  "2"
+                ],
+                "nodeIndex": 6
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "a84678b1-42b0-4ca9-ba80-2df50cfd4307",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 6,
+                "_inputPortValues": null,
+                "nodeIndex": 7
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 2,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 3,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 4
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 4,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 4,
+                "_sourcePortID": "SkipOut",
+                "_targetPortID": "In",
+                "targetNodeID": 5
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 5,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 6
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {
+                "SKIP_TEXT_ID": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Int32>",
+                  "_name": "SKIP_TEXT_ID",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "isSkillID": false,
+                  "_value": 900001,
+                  "_propertyPath": null
+                }
+              }
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 5,
+          "_nodeCurIndex": 14
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {
+      "SKIP_TEXT_ID": {
+        "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<System.Int32>",
+        "_name": "SKIP_TEXT_ID",
+        "_isPublic": false,
+        "isReadonly": false,
+        "isSkillID": false,
+        "_value": 900001,
+        "_propertyPath": null
+      }
+    }
+  },
+  "storytype": 0
+}

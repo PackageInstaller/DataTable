@@ -1,0 +1,223 @@
+{
+  "groups": [
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": null,
+        "timelineName": null,
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "enterTime": 0.7833333611488342,
+          "enterFrame": 47,
+          "duration": 3.8000001907348633,
+          "addressablePath": "Effects/Eff_ShanBao_10200000_Cutscene_6003_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10200000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 4.583333492279053,
+          "addressablePath": "Effects/Eff_ShanBao_10200000_Cutscene_6003_01_GlobalVolume.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10200000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 1.5166666507720947,
+          "enterFrame": 91,
+          "duration": 3.066666841506958,
+          "addressablePath": "Effects/Eff_ShanBao_10200000_Cutscene_6003_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10200000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 1.9500000476837158,
+          "enterFrame": 117,
+          "duration": 9.416666984558105,
+          "addressablePath": "Effects/Eff_ShanBao_10200000_Cutscene_6003_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": true,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10200000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 2.8744027614593506,
+          "enterFrame": 172,
+          "duration": 1.1422637701034546,
+          "addressablePath": "Effects/Eff_ShanBao_10200000_Cutscene_6003_04_hand.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_R_Hand",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10200000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 1.5166666507720947,
+          "enterFrame": 91,
+          "duration": 3.066666841506958,
+          "addressablePath": "Effects/Eff_ShanBao_10200000_Cutscene_6003_07.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Spine",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10200000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 1.5,
+          "enterFrame": 90,
+          "duration": 3.0833334922790527,
+          "addressablePath": "Effects/Eff_ShanBao_10200000_Cutscene_6003_08.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10200000,
+          "effectOwnerType": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": null
+      }
+    }
+  ]
+}

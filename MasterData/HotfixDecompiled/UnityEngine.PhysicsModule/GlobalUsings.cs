@@ -1,0 +1,14 @@
+global using System;
+global using System.ComponentModel;
+global using System.Diagnostics;
+global using System.Reflection;
+global using System.Runtime.CompilerServices;
+global using System.Runtime.InteropServices;
+global using Unity.Collections;
+global using Unity.Collections.LowLevel.Unsafe;
+global using Unity.Jobs;
+global using Unity.Jobs.LowLevel.Unsafe;
+global using UnityEngine;
+global using UnityEngine.Bindings;
+global using UnityEngine.Internal;
+global using UnityEngine.Scripting;

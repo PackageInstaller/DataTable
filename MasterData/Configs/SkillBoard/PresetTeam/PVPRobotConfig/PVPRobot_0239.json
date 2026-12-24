@@ -1,0 +1,447 @@
+{
+  "info": {
+    "teamName": "Kaze83",
+    "selectBoardIdx": 0,
+    "boardList": [
+      {
+        "boardID": 13001,
+        "ChessData": [
+          {
+            "pos": {
+              "x": 3,
+              "y": 4
+            },
+            "info": {
+              "id": 90005001,
+              "level": 1,
+              "instanceID": 1001,
+              "bCommodity": false
+            },
+            "idx": 1
+          },
+          {
+            "pos": {
+              "x": 1,
+              "y": 2
+            },
+            "info": {
+              "id": 90009001,
+              "level": 1,
+              "instanceID": 1002,
+              "bCommodity": false
+            },
+            "idx": 2
+          },
+          {
+            "pos": {
+              "x": 0,
+              "y": 4
+            },
+            "info": {
+              "id": 90018001,
+              "level": 1,
+              "instanceID": 1003,
+              "bCommodity": false
+            },
+            "idx": 3
+          },
+          {
+            "pos": {
+              "x": 2,
+              "y": 5
+            },
+            "info": {
+              "id": 93301,
+              "level": 5,
+              "instanceID": 1004,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 3,
+              "y": 2
+            },
+            "info": {
+              "id": 93201,
+              "level": 5,
+              "instanceID": 1005,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 0,
+              "y": 3
+            },
+            "info": {
+              "id": 93101,
+              "level": 5,
+              "instanceID": 1006,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 2,
+              "y": 4
+            },
+            "info": {
+              "id": 93203,
+              "level": 5,
+              "instanceID": 1007,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 5,
+              "y": 4
+            },
+            "info": {
+              "id": 93305,
+              "level": 5,
+              "instanceID": 1008,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 4,
+              "y": 3
+            },
+            "info": {
+              "id": 93302,
+              "level": 5,
+              "instanceID": 1009,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 0,
+              "y": 2
+            },
+            "info": {
+              "id": 93202,
+              "level": 5,
+              "instanceID": 1010,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 3,
+              "y": 3
+            },
+            "info": {
+              "id": 93103,
+              "level": 5,
+              "instanceID": 1011,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 1,
+              "y": 1
+            },
+            "info": {
+              "id": 91101,
+              "level": 1,
+              "instanceID": 1012,
+              "bCommodity": false
+            },
+            "idx": 0
+          }
+        ],
+        "ReleaseList": [
+          {
+            "x": 0,
+            "y": 2
+          },
+          {
+            "x": 0,
+            "y": 3
+          },
+          {
+            "x": 0,
+            "y": 4
+          },
+          {
+            "x": 0,
+            "y": 5
+          },
+          {
+            "x": 1,
+            "y": 2
+          },
+          {
+            "x": 1,
+            "y": 3
+          },
+          {
+            "x": 1,
+            "y": 4
+          },
+          {
+            "x": 1,
+            "y": 5
+          },
+          {
+            "x": 2,
+            "y": 4
+          },
+          {
+            "x": 2,
+            "y": 5
+          },
+          {
+            "x": 3,
+            "y": 4
+          },
+          {
+            "x": 3,
+            "y": 5
+          },
+          {
+            "x": 4,
+            "y": 3
+          },
+          {
+            "x": 4,
+            "y": 4
+          },
+          {
+            "x": 4,
+            "y": 5
+          },
+          {
+            "x": 5,
+            "y": 4
+          },
+          {
+            "x": 1,
+            "y": 1
+          }
+        ],
+        "characterBuildData": {
+          "3": {
+            "vTypeList": {
+              "90005001": {
+                "curStyleID": 1
+              }
+            },
+            "curVTypeID": [
+              90005001
+            ]
+          },
+          "5": {
+            "vTypeList": {
+              "90009001": {
+                "curStyleID": 2
+              }
+            },
+            "curVTypeID": [
+              90009001
+            ]
+          },
+          "14": {
+            "vTypeList": {
+              "90018001": {
+                "curStyleID": 2
+              }
+            },
+            "curVTypeID": [
+              90018001
+            ]
+          }
+        },
+        "FeatureList": [
+          2000007,
+          2000035,
+          2000009,
+          1093301,
+          1093201,
+          1093101,
+          1094201,
+          1094301,
+          1093302,
+          1093202,
+          1094101
+        ],
+        "TacticList": [
+          1,
+          0,
+          2
+        ]
+      }
+    ],
+    "allChess": [
+      {
+        "id": 90005001,
+        "level": 1,
+        "instanceID": 1001,
+        "bCommodity": false
+      },
+      {
+        "id": 90009001,
+        "level": 1,
+        "instanceID": 1002,
+        "bCommodity": false
+      },
+      {
+        "id": 90018001,
+        "level": 1,
+        "instanceID": 1003,
+        "bCommodity": false
+      },
+      {
+        "id": 93301,
+        "level": 5,
+        "instanceID": 1004,
+        "bCommodity": false
+      },
+      {
+        "id": 93201,
+        "level": 5,
+        "instanceID": 1005,
+        "bCommodity": false
+      },
+      {
+        "id": 93101,
+        "level": 5,
+        "instanceID": 1006,
+        "bCommodity": false
+      },
+      {
+        "id": 93203,
+        "level": 5,
+        "instanceID": 1007,
+        "bCommodity": false
+      },
+      {
+        "id": 93305,
+        "level": 5,
+        "instanceID": 1008,
+        "bCommodity": false
+      },
+      {
+        "id": 93302,
+        "level": 5,
+        "instanceID": 1009,
+        "bCommodity": false
+      },
+      {
+        "id": 93202,
+        "level": 5,
+        "instanceID": 1010,
+        "bCommodity": false
+      },
+      {
+        "id": 93103,
+        "level": 5,
+        "instanceID": 1011,
+        "bCommodity": false
+      },
+      {
+        "id": 91101,
+        "level": 1,
+        "instanceID": 1012,
+        "bCommodity": false
+      }
+    ],
+    "characterVTypeList": {
+      "3": [
+        90005001
+      ],
+      "5": [
+        90009001
+      ],
+      "14": [
+        90018001
+      ]
+    },
+    "labels": []
+  },
+  "data": {
+    "data": {
+      "3": {
+        "ipid": 3,
+        "Attributes": {
+          "0": 1000,
+          "1": 386,
+          "2": 738
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {
+          "90005001": {
+            "vtypeID": 90005001,
+            "styleID": [
+              1
+            ]
+          }
+        },
+        "ExtraNumeric": []
+      },
+      "5": {
+        "ipid": 5,
+        "Attributes": {
+          "0": 30,
+          "1": 53,
+          "2": 348
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {
+          "90009001": {
+            "vtypeID": 90009001,
+            "styleID": [
+              2
+            ]
+          }
+        },
+        "ExtraNumeric": []
+      },
+      "14": {
+        "ipid": 14,
+        "Attributes": {
+          "0": 346,
+          "1": 835,
+          "2": 679
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {
+          "90018001": {
+            "vtypeID": 90018001,
+            "styleID": [
+              2
+            ]
+          }
+        },
+        "ExtraNumeric": []
+      }
+    },
+    "fans": 438790,
+    "teamName": "Kaze83",
+    "teamIcon": null,
+    "rankNameTextID": 0,
+    "rankLevel": 0,
+    "score": 0,
+    "CellsData": {},
+    "ExtraFeatures": []
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "name": null,
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+        "_UID": "5a2c8d91-0e47-4f3b-b6a1-19d4e7c8320f",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideCompositeNode",
+        "_UID": "a7d3f510-2b64-4c8e-9f71-3d5b8a0c6241",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "Holes": [
+          {
+            "TargetKeys": "UI_PeakTeamEditor/Pnl_Top/Node/Layout/Btn_Share",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 0,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "PeakTeamEditorPanel",
+            "ShowEffect": true
+          }
+        ],
+        "Presents": [
+          {
+            "Anchor": 3,
+            "Offset": {
+              "X": 100.0,
+              "Y": -100.0
+            },
+            "PictureType": 3,
+            "Rotation": -90,
+            "EndAnchor": 0,
+            "EndOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "MoveDurationMs": 0,
+            "MoveLoop": 0,
+            "ContentTextID": 302153,
+            "BubbleOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "TargetMissingAsFailure": false,
+            "BubbleAnchor": 3,
+            "MoveStayMs": 0,
+            "TargetHoleIndex": 1,
+            "EndTargetHoleIndex": 0,
+            "TargetType": 1,
+            "EndTargetType": 0
+          }
+        ],
+        "CompleteMode": 0,
+        "DelayMs": 0,
+        "CompleteEventKey": "",
+        "MaskSoftness": 0.0,
+        "CompleteEventPanelPath": "",
+        "CompleteEventPath": "",
+        "CompleteEventBindName": "",
+        "CompleteEventPreInvoke": false,
+        "ClickDescPosition": 2,
+        "SeamlessNextOnSuccess": false,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideCompositeNode",
+        "_UID": "8b6e4c20-1d59-4a8f-9e73-2c5f0a8d164b",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "Holes": [
+          {
+            "TargetKeys": "CommonTeamEditor/Pnl_TeamEditor/RT_CoreRoot/W_TeamLeft/RT_Team/RT_TeamGroup/Title/LeftDetailWidget/Btn_MyTeamDetail",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 0,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "PeakTeamEditorPanel",
+            "ShowEffect": true
+          }
+        ],
+        "Presents": [
+          {
+            "Anchor": 4,
+            "Offset": {
+              "X": 30.0,
+              "Y": 0.0
+            },
+            "PictureType": 3,
+            "Rotation": 180,
+            "EndAnchor": 0,
+            "EndOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "MoveDurationMs": 0,
+            "MoveLoop": 0,
+            "ContentTextID": 302154,
+            "BubbleOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "TargetMissingAsFailure": false,
+            "BubbleAnchor": 4,
+            "MoveStayMs": 0,
+            "TargetHoleIndex": 1,
+            "EndTargetHoleIndex": 0,
+            "TargetType": 1,
+            "EndTargetType": 0
+          }
+        ],
+        "CompleteMode": 0,
+        "DelayMs": 0,
+        "CompleteEventKey": "",
+        "MaskSoftness": 0.0,
+        "CompleteEventPanelPath": "",
+        "CompleteEventPath": "",
+        "CompleteEventBindName": "",
+        "CompleteEventPreInvoke": false,
+        "ClickDescPosition": 2,
+        "SeamlessNextOnSuccess": false,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+        "_UID": "c4d7a018-6f2e-4b91-8c35-7e1a9d0b4526",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Once",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 3
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 0,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

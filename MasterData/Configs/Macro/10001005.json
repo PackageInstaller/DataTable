@@ -1,0 +1,344 @@
+{
+  "name": "策略卡 - 策略卡特效",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroInputNode",
+        "_UID": "7ad86968-fe9e-4eca-8f74-b1fcdb49ac3b",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "inputDefinitions": [
+          {
+            "_ID": "1ef9a551-2ca6-4435-9b15-5438d8753b24",
+            "_name": "In",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "c5ba78a0-8502-4e66-a4ef-6b2131b2ad01",
+            "_name": "Success",
+            "_type": {
+              "_baseInfo": "System.Boolean",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "e88ce538-22a4-4fe3-a679-e1290ed2027a",
+            "_name": "Owner",
+            "_type": {
+              "_baseInfo": "UniScript.IUniAgent",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "7e99cfd8-e2eb-410c-89ad-6f8119ec1c31",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "nodeIndex": 0
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_SimpleTaskEx",
+        "_UID": "926a297c-8486-4a5d-902c-0e268e9020c0",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": {
+          "res": "Effects/Eff_common_inbattle_strategy_success_01.prefab",
+          "mode": 1,
+          "pointID": 1,
+          "follow": true
+        },
+        "actionTask": {
+          "$type": "VGame.UniScript.Impl.AT_PlayEffect",
+          "_isUserDisabled": false,
+          "res": "Effects/Eff_common_inbattle_strategy_success_01.prefab",
+          "mode": 1,
+          "pointID": 1,
+          "pos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "follow": true,
+          "effectKey": null,
+          "scale": {
+            "x": 4294967296,
+            "y": 4294967296,
+            "z": 4294967296
+          },
+          "lockYPos": false,
+          "lockRot": false,
+          "needPause": false,
+          "effectId": 0,
+          "useEffectId": false,
+          "treatTargetYAsGround": false
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_SimpleTaskEx",
+        "_UID": "c5484a1f-7078-4b0b-9ad9-1b4ec7e1cee9",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": {
+          "res": "Effects/Eff_common_inbattle_strategy_success_02.prefab",
+          "mode": 3,
+          "pointID": 2,
+          "follow": true
+        },
+        "actionTask": {
+          "$type": "VGame.UniScript.Impl.AT_PlayEffect",
+          "_isUserDisabled": false,
+          "res": "Effects/Eff_common_inbattle_strategy_success_02.prefab",
+          "mode": 3,
+          "pointID": 2,
+          "pos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "follow": true,
+          "effectKey": null,
+          "scale": {
+            "x": 4294967296,
+            "y": 4294967296,
+            "z": 4294967296
+          },
+          "lockYPos": false,
+          "lockRot": false,
+          "needPause": false,
+          "effectId": 0,
+          "useEffectId": false,
+          "treatTargetYAsGround": false
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroOutputNode",
+        "_UID": "dbbab320-dcde-4d36-9ad7-bfb203943f08",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "_inputPortValues": null,
+        "outputDefinitions": [
+          {
+            "_ID": "474b27c8-564f-4208-bf43-89799ee0d042",
+            "_name": "Out",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_SimpleTaskEx",
+        "_UID": "b8f43168-e822-449c-bc6f-39dac13f40e9",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 5,
+        "_inputPortValues": {
+          "res": "Effects/Eff_common_inbattle_strategy_fail_02.prefab",
+          "mode": 1,
+          "pointID": 1,
+          "follow": true
+        },
+        "actionTask": {
+          "$type": "VGame.UniScript.Impl.AT_PlayEffect",
+          "_isUserDisabled": false,
+          "res": "Effects/Eff_common_inbattle_strategy_fail_02.prefab",
+          "mode": 1,
+          "pointID": 1,
+          "pos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "follow": true,
+          "effectKey": null,
+          "scale": {
+            "x": 4294967296,
+            "y": 4294967296,
+            "z": 4294967296
+          },
+          "lockYPos": false,
+          "lockRot": false,
+          "needPause": false,
+          "effectId": 0,
+          "useEffectId": false,
+          "treatTargetYAsGround": false
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_SimpleTaskEx",
+        "_UID": "c763ff9c-7cf9-4bcb-b3e8-5e84111a8746",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 6,
+        "_inputPortValues": {
+          "res": "Effects/fx_common_inbattle_buff_fail_02.prefab",
+          "mode": 3,
+          "pointID": 2,
+          "follow": true
+        },
+        "actionTask": {
+          "$type": "VGame.UniScript.Impl.AT_PlayEffect",
+          "_isUserDisabled": false,
+          "res": "Effects/fx_common_inbattle_buff_fail_02.prefab",
+          "mode": 3,
+          "pointID": 2,
+          "pos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "follow": true,
+          "effectKey": null,
+          "scale": {
+            "x": 4294967296,
+            "y": 4294967296,
+            "z": 4294967296
+          },
+          "lockYPos": false,
+          "lockRot": false,
+          "needPause": false,
+          "effectId": 0,
+          "useEffectId": false,
+          "treatTargetYAsGround": false
+        },
+        "nodeIndex": 0
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "1ef9a551-2ca6-4435-9b15-5438d8753b24",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "c5ba78a0-8502-4e66-a4ef-6b2131b2ad01",
+        "_targetPortID": "Condition",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<Game.Base.UniScript.IUniAgent>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "e88ce538-22a4-4fe3-a679-e1290ed2027a",
+        "_targetPortID": "Owner",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<Game.Base.UniScript.IUniAgent>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "e88ce538-22a4-4fe3-a679-e1290ed2027a",
+        "_targetPortID": "Owner",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<Game.Base.UniScript.IUniAgent>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "e88ce538-22a4-4fe3-a679-e1290ed2027a",
+        "_targetPortID": "Owner",
+        "targetNodeID": 5
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<Game.Base.UniScript.IUniAgent>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "e88ce538-22a4-4fe3-a679-e1290ed2027a",
+        "_targetPortID": "Owner",
+        "targetNodeID": 6
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "False",
+        "_targetPortID": "In",
+        "targetNodeID": 5
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 3,
+        "_sourcePortID": "Out",
+        "_targetPortID": "474b27c8-564f-4208-bf43-89799ee0d042",
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 5,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 6
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 6,
+        "_sourcePortID": "Out",
+        "_targetPortID": "474b27c8-564f-4208-bf43-89799ee0d042",
+        "targetNodeID": 4
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 10001005,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

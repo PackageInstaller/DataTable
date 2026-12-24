@@ -1,0 +1,14 @@
+global using System;
+global using System.Collections.Generic;
+global using System.Diagnostics;
+global using System.Reflection;
+global using System.Resources;
+global using System.Runtime.CompilerServices;
+global using System.Runtime.InteropServices;
+global using System.Runtime.Versioning;
+global using System.Threading;
+global using FxResources.Microsoft.Extensions.Logging;
+global using Microsoft.Extensions.DependencyInjection;
+global using Microsoft.Extensions.DependencyInjection.Extensions;
+global using Microsoft.Extensions.Logging;
+global using Microsoft.Extensions.Options;

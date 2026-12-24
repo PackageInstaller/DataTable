@@ -1,0 +1,217 @@
+{
+  "name": null,
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+        "_UID": "4471dc75-9512-438d-b459-9c3874c7fc05",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideFacePopNode",
+        "_UID": "a47dfc4a-2a17-4543-9623-7c8d187485f9",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "TipsID": 6000401,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideCompositeNode",
+        "_UID": "80905372-c64a-467a-a298-9f6344bdeb54",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "Holes": [
+          {
+            "TargetKeys": "AllViewParent/MyIdolPlayerViewParent/MyIdolPlayerView (Clone)/Player/PlayerLevel",
+            "Shape": 0,
+            "ExpandLeft": 10,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 10,
+            "ExpandTop": 10,
+            "ExpandBottom": 10,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "MyIdolPanel",
+            "ShowEffect": true
+          }
+        ],
+        "Presents": [
+          {
+            "Anchor": 3,
+            "Offset": {
+              "X": -50.0,
+              "Y": 0.0
+            },
+            "PictureType": 3,
+            "Rotation": 0,
+            "EndAnchor": 0,
+            "EndOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "MoveDurationMs": 0,
+            "MoveLoop": 0,
+            "ContentTextID": 1400001,
+            "BubbleOffset": {
+              "X": -20.0,
+              "Y": 0.0
+            },
+            "TargetMissingAsFailure": false,
+            "BubbleAnchor": 3,
+            "MoveStayMs": 0,
+            "TargetHoleIndex": 1,
+            "EndTargetHoleIndex": 0,
+            "TargetType": 1,
+            "EndTargetType": 0
+          }
+        ],
+        "CompleteMode": 0,
+        "DelayMs": 0,
+        "CompleteEventKey": "",
+        "MaskSoftness": 0.0,
+        "CompleteEventPanelPath": null,
+        "CompleteEventPath": null,
+        "CompleteEventBindName": null,
+        "CompleteEventPreInvoke": false,
+        "ClickDescPosition": 2,
+        "SeamlessNextOnSuccess": false,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideCompositeNode",
+        "_UID": "fc2c587a-b39d-4283-b1c0-f31df056f70f",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": "",
+        "_ID": 3,
+        "_inputPortValues": null,
+        "Holes": [
+          {
+            "TargetKeys": "AllViewParent/MyIdolPlayerViewParent/MyIdolPlayerView (Clone)/Player/MyIdolList",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 200,
+            "ExpandTop": -30,
+            "ExpandBottom": -30,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "MyIdolPanel",
+            "ShowEffect": true
+          }
+        ],
+        "Presents": [
+          {
+            "Anchor": 2,
+            "Offset": {
+              "X": 220.0,
+              "Y": -20.0
+            },
+            "PictureType": 1,
+            "Rotation": 0,
+            "EndAnchor": 0,
+            "EndOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "MoveDurationMs": 0,
+            "MoveLoop": 0,
+            "ContentTextID": 1400002,
+            "BubbleOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "TargetMissingAsFailure": false,
+            "BubbleAnchor": 4,
+            "MoveStayMs": 0,
+            "TargetHoleIndex": 1,
+            "EndTargetHoleIndex": 0,
+            "TargetType": 1,
+            "EndTargetType": 0
+          }
+        ],
+        "CompleteMode": 1,
+        "DelayMs": 0,
+        "CompleteEventKey": "Evt_MyIdolFollowPanelOpened",
+        "MaskSoftness": 0.0,
+        "CompleteEventPanelPath": null,
+        "CompleteEventPath": null,
+        "CompleteEventBindName": null,
+        "CompleteEventPreInvoke": false,
+        "ClickDescPosition": 0,
+        "SeamlessNextOnSuccess": false,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+        "_UID": "abce7b5e-3ea7-4577-9076-1e230d436b54",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Once",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 3,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 4
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 0,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

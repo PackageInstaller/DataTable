@@ -1,0 +1,144 @@
+{
+  "info": {
+    "teamName": "CultivationEnemys/10002/10002_B1_D01_3",
+    "selectBoardIdx": 0,
+    "boardList": [
+      {
+        "boardID": 13001,
+        "ChessData": [
+          {
+            "pos": {
+              "x": 2,
+              "y": 2
+            },
+            "info": {
+              "id": 90007001,
+              "level": 1,
+              "instanceID": 1001,
+              "bCommodity": false
+            },
+            "idx": 1
+          },
+          {
+            "pos": {
+              "x": 4,
+              "y": 3
+            },
+            "info": {
+              "id": 91301,
+              "level": 1,
+              "instanceID": 1006,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "info": {
+              "id": 90001,
+              "level": 3,
+              "instanceID": 1007,
+              "bCommodity": false
+            },
+            "idx": 0
+          }
+        ],
+        "ReleaseList": [
+          {
+            "x": 4,
+            "y": 3
+          },
+          {
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "characterBuildData": {
+          "6": {
+            "vTypeList": {
+              "90007001": {
+                "curStyleID": 2
+              }
+            },
+            "curVTypeID": [
+              90007001
+            ]
+          }
+        },
+        "FeatureList": [],
+        "TacticList": [
+          1,
+          2,
+          0
+        ]
+      }
+    ],
+    "allChess": [
+      {
+        "id": 92303,
+        "level": 1,
+        "instanceID": 1005,
+        "bCommodity": false
+      },
+      {
+        "id": 90007001,
+        "level": 1,
+        "instanceID": 1001,
+        "bCommodity": false
+      },
+      {
+        "id": 91301,
+        "level": 1,
+        "instanceID": 1006,
+        "bCommodity": false
+      },
+      {
+        "id": 90001,
+        "level": 3,
+        "instanceID": 1007,
+        "bCommodity": false
+      }
+    ],
+    "characterVTypeList": {
+      "6": [
+        90007001
+      ]
+    },
+    "labels": []
+  },
+  "data": {
+    "data": {
+      "6": {
+        "ipid": 6,
+        "Attributes": {
+          "0": 111,
+          "1": 47,
+          "2": 78
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {
+          "90007001": {
+            "vtypeID": 90007001,
+            "styleID": [
+              2
+            ]
+          }
+        },
+        "ExtraNumeric": []
+      }
+    },
+    "fans": 5046,
+    "teamName": "CultivationEnemys/10002/10002_B1_D01_3",
+    "teamIcon": null,
+    "rankNameTextID": 0,
+    "rankLevel": 0,
+    "score": 0,
+    "CellsData": {},
+    "ExtraFeatures": []
+  }
+}

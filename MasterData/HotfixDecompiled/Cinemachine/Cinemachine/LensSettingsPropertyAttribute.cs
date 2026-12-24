@@ -1,0 +1,6 @@
+namespace Cinemachine
+{
+	public sealed class LensSettingsPropertyAttribute : PropertyAttribute
+	{
+	}
+}

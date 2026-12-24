@@ -1,0 +1,6 @@
+[assembly: Debuggable(DebuggableAttribute.DebuggingModes.IgnoreSymbolStoreSequencePoints)]
+[assembly: RuntimeCompatibility(WrapNonExceptionThrows = true)]
+[assembly: CompilationRelaxations(8)]
+[assembly: InternalsVisibleTo("com.unity.cinemachine.editor")]
+[assembly: InternalsVisibleTo("com.unity.cinemachine.Tests")]
+[assembly: AssemblyVersion("0.0.0.0")]

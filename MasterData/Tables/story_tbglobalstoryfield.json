@@ -1,0 +1,254 @@
+[
+  {
+    "GlobalStoryVarName": 1,
+    "DefaultValue": 1,
+    "Memo": "一号位动作状态",
+    "VariableType": 0
+  },
+  {
+    "GlobalStoryVarName": 2,
+    "DefaultValue": 1,
+    "Memo": "二号位动作状态",
+    "VariableType": 0
+  },
+  {
+    "GlobalStoryVarName": 3,
+    "DefaultValue": 1,
+    "Memo": "三号位动作状态",
+    "VariableType": 0
+  },
+  {
+    "GlobalStoryVarName": 4,
+    "DefaultValue": 1,
+    "Memo": "四号位动作状态",
+    "VariableType": 0
+  },
+  {
+    "GlobalStoryVarName": 5,
+    "DefaultValue": 0,
+    "Memo": "养成初始剧情",
+    "VariableType": 0
+  },
+  {
+    "GlobalStoryVarName": 6,
+    "DefaultValue": 0,
+    "Memo": "养成本首次胜利结算",
+    "VariableType": 0
+  },
+  {
+    "GlobalStoryVarName": 7,
+    "DefaultValue": 0,
+    "Memo": "养成本首次失败结算",
+    "VariableType": 0
+  },
+  {
+    "GlobalStoryVarName": 8,
+    "DefaultValue": 0,
+    "Memo": "星瞳特殊疗愈剧情状态",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 9,
+    "DefaultValue": 0,
+    "Memo": "七海特殊疗愈剧情状态",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 10,
+    "DefaultValue": 0,
+    "Memo": "雫lulu特殊疗愈剧情状态",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 11,
+    "DefaultValue": 0,
+    "Memo": "塔菲特殊疗愈剧情状态",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 12,
+    "DefaultValue": 0,
+    "Memo": "东爱璃特殊疗愈剧情状态",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 13,
+    "DefaultValue": 0,
+    "Memo": "恬豆特殊疗愈剧情状态",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 14,
+    "DefaultValue": 0,
+    "Memo": "白神遥特殊疗愈剧情状态",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 15,
+    "DefaultValue": 0,
+    "Memo": "第一天疗愈所选对象，1为选择星瞳，2为选择七海",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 16,
+    "DefaultValue": 0,
+    "Memo": "塔菲星瞳天台吵架的分支\n\n1为选择支持星瞳\n2为选择支持塔菲\n3为选择支持塔菲，且选择爆点\n4为选择支持星瞳，且塔菲直播过\n5为选择支持星瞳，且塔菲没有直播过",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 17,
+    "DefaultValue": 0,
+    "Memo": "塔菲星瞳天台吵架，用于换队长判断",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 18,
+    "DefaultValue": 0,
+    "Memo": "塔菲三剪一，1为选择星瞳，2为选择塔菲",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 19,
+    "DefaultValue": 0,
+    "Memo": "lulu的梦想分支，1为lulu暂离",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 20,
+    "DefaultValue": 0,
+    "Memo": "看灯光秀的情况，1为星瞳，2为七海，3为塔菲",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 21,
+    "DefaultValue": 0,
+    "Memo": "七海是否夜晚路边自闭的判断，1为是",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 22,
+    "DefaultValue": 0,
+    "Memo": "女团本的战斗周数判断，1为第一周，5为第五周",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 23,
+    "DefaultValue": 0,
+    "Memo": "判断是否看过女团本第一周假战斗视频",
+    "VariableType": 0
+  },
+  {
+    "GlobalStoryVarName": 24,
+    "DefaultValue": 0,
+    "Memo": "W1D1夜聊选择对象\n\n1为选了早稻叽\n2为选了折原露露\n3为选了扇宝\n4为选了雪糕",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 25,
+    "DefaultValue": 0,
+    "Memo": "说服雪糕判断，1为经历过",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 26,
+    "DefaultValue": 0,
+    "Memo": "W2D1夜聊选择对象\n\n1为选了折原露露\n2为选了早稻叽\n3为选了扇宝\n4为选了雪糕",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 27,
+    "DefaultValue": 0,
+    "Memo": "W4D2雪糕是否离队，1为暂离，2为离队",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 28,
+    "DefaultValue": 0,
+    "Memo": "当期本地事件角色\n\n1为星瞳\n2为七海\n3为扇宝\n4为恬豆\n5为塔菲\n6为lulu\n7为东爱璃\n8为白神遥\n9为早稻叽\n10为雪糕\n11为宣小纸\n12为折原露露",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 29,
+    "DefaultValue": 0,
+    "Memo": "投票时领队的选择\n\n0为超时\n1为赞成\n2为反对",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 30,
+    "DefaultValue": 0,
+    "Memo": "当期第一次本地事件角色",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 31,
+    "DefaultValue": 0,
+    "Memo": "当期第二次本地事件角色",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 32,
+    "DefaultValue": 0,
+    "Memo": "当期第三次本地事件角色",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 33,
+    "DefaultValue": 30,
+    "Memo": "塔菲旮旯game好感度黑板值，好感度进度用这个值控制",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 34,
+    "DefaultValue": 0,
+    "Memo": "联动直播是否选择去医院，1为是",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 35,
+    "DefaultValue": 0,
+    "Memo": "早稻叽的梦当天，是否选择去早稻叽房间，1为否",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 36,
+    "DefaultValue": 0,
+    "Memo": "用来判断是否首次通关过养成本第二章，1为是",
+    "VariableType": 0
+  },
+  {
+    "GlobalStoryVarName": 37,
+    "DefaultValue": 0,
+    "Memo": "执法调查，是否触发全员free，1为是",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 38,
+    "DefaultValue": 0,
+    "Memo": "判断大满贯是否播放了舞台剧情，1为是",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 39,
+    "DefaultValue": 0,
+    "Memo": "判断是否要播放上楼剧情，0为是1为否",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 40,
+    "DefaultValue": 0,
+    "Memo": "用于控制新开本才播调查前置",
+    "VariableType": 1
+  },
+  {
+    "GlobalStoryVarName": 41,
+    "DefaultValue": 0,
+    "Memo": "用于判断是否执行调查任务1.3猫卡，1为是",
+    "VariableType": 0
+  },
+  {
+    "GlobalStoryVarName": 42,
+    "DefaultValue": 0,
+    "Memo": "用于判断赛程通知里面播谁的剧情\n1为星瞳\n2为七海\n3为塔菲\n4为lulu",
+    "VariableType": 0
+  }
+]

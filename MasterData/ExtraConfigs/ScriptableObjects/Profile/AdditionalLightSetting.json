@@ -1,0 +1,50 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8023011189360307649
+  },
+  "m_Name": "AdditionalLightSetting",
+  "_platformOverrides": [],
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "overdrawBudget": -1.0,
+        "maxShadowLights": -1
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "overdrawBudget": 4.0,
+        "maxShadowLights": 8
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "overdrawBudget": 2.0,
+        "maxShadowLights": 4
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "overdrawBudget": 1.5,
+        "maxShadowLights": 2
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "overdrawBudget": 1.0,
+        "maxShadowLights": 1
+      }
+    }
+  ]
+}

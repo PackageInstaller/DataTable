@@ -1,0 +1,483 @@
+[
+  {
+    "id": 60000001,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "七海冲击球",
+    "effect": "",
+    "action_map": {
+      "3": 6000001,
+      "14": 6000002
+    }
+  },
+  {
+    "id": 60000002,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "七海丢丢球",
+    "effect": "",
+    "action_map": {
+      "3": 6000003,
+      "14": 6000004
+    }
+  },
+  {
+    "id": 60000003,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "恬豆atk04投掷法球",
+    "effect": "",
+    "action_map": {
+      "3": 6000005,
+      "14": 6000006
+    }
+  },
+  {
+    "id": 60000004,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "恬豆通用球",
+    "effect": "",
+    "action_map": {
+      "3": 6000007,
+      "14": 6000008
+    }
+  },
+  {
+    "id": 60500018,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-OwnerTimeline32-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051011,
+      "14": 6000008
+    }
+  },
+  {
+    "id": 60500017,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-PAtk40-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051010,
+      "14": 6000008
+    }
+  },
+  {
+    "id": 60500016,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-Atk26-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051009,
+      "14": 6000008
+    }
+  },
+  {
+    "id": 60500015,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-Atk26-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051008,
+      "14": 6000008
+    }
+  },
+  {
+    "id": 60500014,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-Atk6-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051007,
+      "14": 6000008
+    }
+  },
+  {
+    "id": 60500013,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-Atk6-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051006,
+      "14": 6000008
+    }
+  },
+  {
+    "id": 60500012,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-Atk1-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051005,
+      "14": 6000008
+    }
+  },
+  {
+    "id": 60500011,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-Atk4-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051004,
+      "14": 6000008
+    }
+  },
+  {
+    "id": 60500010,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-Atk2-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051003,
+      "14": 6000008
+    }
+  },
+  {
+    "id": 60500009,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-Atk2-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051002,
+      "14": 6000008
+    }
+  },
+  {
+    "id": 60000005,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "恬豆atk02投掷法球2号",
+    "effect": "",
+    "action_map": {
+      "3": 6000009,
+      "14": 6000010
+    }
+  },
+  {
+    "id": 60500020,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-Atk26-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051013,
+      "14": 6000010
+    }
+  },
+  {
+    "id": 60500019,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-Atk2-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051012,
+      "14": 6000010
+    }
+  },
+  {
+    "id": 60000006,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "恬豆atk02投掷法球3号",
+    "effect": "",
+    "action_map": {
+      "3": 6000011,
+      "14": 6000012
+    }
+  },
+  {
+    "id": 60000007,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "恬豆atk07投掷法球",
+    "effect": "",
+    "action_map": {
+      "3": 6000013,
+      "14": 6000014
+    }
+  },
+  {
+    "id": 60500022,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-PAtk42-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051015,
+      "14": 6000014
+    }
+  },
+  {
+    "id": 60500021,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-Atk7-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051014,
+      "14": 6000014
+    }
+  },
+  {
+    "id": 60000008,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "雫露露atk26远程攻击剑气",
+    "effect": "",
+    "action_map": {
+      "3": 6000015,
+      "14": 6000016
+    }
+  },
+  {
+    "id": 60000009,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "牙仙atk26远程攻击剑气",
+    "effect": "",
+    "action_map": {
+      "3": 6000017,
+      "14": 6000018
+    }
+  },
+  {
+    "id": 60000010,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "配置测试子弹",
+    "effect": "",
+    "action_map": {
+      "3": 6000019,
+      "14": 6000020
+    }
+  },
+  {
+    "id": 60500001,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "恬豆atk05大球",
+    "effect": "",
+    "action_map": {
+      "3": 6050001,
+      "14": 6051001
+    }
+  },
+  {
+    "id": 60500024,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-PAtk41-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051017,
+      "14": 6051001
+    }
+  },
+  {
+    "id": 60500023,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-Atk5-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051016,
+      "14": 6051001
+    }
+  },
+  {
+    "id": 60500002,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "恬豆不同方向元件1",
+    "effect": "",
+    "action_map": {
+      "3": 6050002,
+      "14": 6000010
+    }
+  },
+  {
+    "id": 60500003,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "恬豆不同方向元件2",
+    "effect": "",
+    "action_map": {
+      "3": 6050003,
+      "14": 6051020
+    }
+  },
+  {
+    "id": 60500004,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "恬豆不同方向元件3",
+    "effect": "",
+    "action_map": {
+      "3": 6050004,
+      "14": 6051020
+    }
+  },
+  {
+    "id": 60500005,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "恬豆不同方向元件4",
+    "effect": "",
+    "action_map": {
+      "3": 6050005,
+      "14": 6000010
+    }
+  },
+  {
+    "id": 60500006,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "恬豆中球",
+    "effect": "",
+    "action_map": {
+      "3": 6050006,
+      "14": 6051001
+    }
+  },
+  {
+    "id": 60500026,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-Atk4-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051019,
+      "14": 6051001
+    }
+  },
+  {
+    "id": 60500025,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宫廷法师-Atk3-专用元件",
+    "effect": "",
+    "action_map": {
+      "3": 6051018,
+      "14": 6051001
+    }
+  },
+  {
+    "id": 60500007,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "恬豆通用球+死亡大爆炸",
+    "effect": "",
+    "action_map": {
+      "3": 6050007,
+      "14": 6051001
+    }
+  },
+  {
+    "id": 60500008,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "恬豆通用球+浮空打击版本",
+    "effect": "",
+    "action_map": {
+      "3": 6050008,
+      "14": 6051001
+    }
+  },
+  {
+    "id": 60500050,
+    "tags": [],
+    "editor_name": "",
+    "prefab": "BattleItems/Bullet.prefab",
+    "fsm": 11,
+    "name": "宣小纸atk7元件剑气",
+    "effect": "",
+    "action_map": {
+      "3": 6018001,
+      "14": 6018002
+    }
+  }
+]

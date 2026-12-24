@@ -1,0 +1,9 @@
+global using System;
+global using System.Diagnostics;
+global using System.Reflection;
+global using System.Runtime.CompilerServices;
+global using Unity.Collections;
+global using Unity.Collections.LowLevel.Unsafe;
+global using UnityEngine;
+global using UnityEngine.Bindings;
+global using UnityEngine.Experimental.Rendering;

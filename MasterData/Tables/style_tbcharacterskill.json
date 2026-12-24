@@ -1,0 +1,1042 @@
+[
+  {
+    "configID": 90003001,
+    "SkillID": 1,
+    "name": "圣遗物",
+    "Icon": "990003002",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>转伤<End>：受到攻击时，有<重点色2>25%<End>概率将<黄>抗压伤害<End>转化为<黄>同接伤害<End>，并<重点色2>获得1<End>个<黄>小星星<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90003001,
+    "SkillID": 2,
+    "name": "游戏玄学",
+    "Icon": "990003003",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>反击<End>：<黄>格挡<End>时，有概率触发<黄>反击<End>，并<重点色2>获得1<End>个<黄>小星星<End>。",
+    "VideoPath": "Video/SkillVideo/xingtong_youxixuanxue.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90003001,
+    "SkillID": 3,
+    "name": "复盘大会",
+    "Icon": "990003004",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>格挡<End>：己方每损失<重点色2>10%<End>的<黄>同接<End>，<重点色2>获得3%<End>的<黄>格挡率<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90003001,
+    "SkillID": 4,
+    "name": "眉笔力量",
+    "Icon": "990003005",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>机制<End>：释放<黄>协助<End>时，有<重点色2>50%<End>概率变为<黄>更替协助<End>，并<重点色2>获得3<End>个<黄>小星星<End>。",
+    "VideoPath": "Video/SkillVideo/xingtong_meibililiang.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90003001,
+    "SkillID": 5,
+    "name": "屏中人",
+    "Icon": "990003012",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>反击<End>：<黄>闪避<End>时，有<重点色2>5%<End>+<重点色2>2%<End>*小星星层数概率触发<黄>反击<End>。\n<黄>伤害<End>：积攒<重点色2>6<End>个<黄>小星星<End>后，闪避反击升级为强力的幻影斩。",
+    "VideoPath": "Video/SkillVideo/xingtong_pingzhongren.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90003001,
+    "SkillID": 6,
+    "name": "血中心愿",
+    "Icon": "990003013",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>闪避<End>：<重点色1>行动值<End>耗尽时，每积攒<重点色2>3<End>个小星星<重点色2>获得1<End>个<黄>闪避增益<End>\n<黄>对抗<End>：积攒<重点色2>8<End>个<黄>小星星<End>后，额外发起一次基于自身<黄>优势属性<End>的<黄>对抗<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90003001,
+    "SkillID": 7,
+    "name": "星引力",
+    "Icon": "990003014",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>对抗<End>：<黄>对抗<End>时，有<重点色2>80%<End>概率取得<黄>对抗<End>胜利。",
+    "VideoPath": "Video/SkillVideo/xingtong_xingyinli.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90003001,
+    "SkillID": 8,
+    "name": "灰色地带",
+    "Icon": "990003015",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>更替<End>：触发<黄>更替协助<End>时，额外发起一次基于自身<黄>优势属性<End>的<黄>对抗<End>，胜利则<重点色2>获得3<End>个<黄>小星星<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90004001,
+    "SkillID": 1,
+    "name": "应激呐喊",
+    "Icon": "990004002",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>反击<End>：触发<黄>完美格挡<End>时，有<重点色2>35%<End>概率<黄>反击<End> 。\n<黄>增益<End>：触发<黄>反击<End>时，<重点色2>获得3<End>个<黄>脆鲨<End>。",
+    "VideoPath": "Video/SkillVideo/qihai_yingjinahan.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90004001,
+    "SkillID": 2,
+    "name": "庇护的约定",
+    "Icon": "990004003",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>增益<End>：每损失<重点色2>10%<End>最大<黄>抗压值<End>，有<重点色2>50%<End>概率获得一个<黄>脆鲨<End>。\n<黄>强化<End>：每个<黄>脆鲨<End>提供额外<重点色2>3%<End><黄>格挡率<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90004001,
+    "SkillID": 3,
+    "name": "私人领域",
+    "Icon": "990004004",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>增益<End>：触发<黄>反击<End>或<黄>对抗<End>胜利时，获得一个<黄>脆鲨<End>。\n<黄>对抗<End>：触发<黄>反击<End>时，若处于<重点色2>1<End>号位，额外发起一次基于自身<黄>优势属性<End>的<黄>对抗<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90004001,
+    "SkillID": 4,
+    "name": "歌声萦绕",
+    "Icon": "990004005",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>增益<End>：七海<黄>退场<End>时<重点色2>50%<End>的概率获得一个<黄>脆鲨<End>。\n<黄>抗压<End>：七海<黄>退场<End>时回复自身<重点色2>5%<End>最大<黄>抗压值<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90004001,
+    "SkillID": 5,
+    "name": "鲨影奇袭",
+    "Icon": "990004012",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>伤害<End>：七海触发<黄>追击协助<End>时，有<重点色2>50%<End>概率强化为<黄>直伤攻击<End>。\n<黄>减益<End>：<黄>追击协助<End>触发<黄>直伤攻击<End>时，施加<重点色2>3<End>个<黄>撕咬<End>。",
+    "VideoPath": "Video/SkillVideo/qihai_shayingqixi.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90004001,
+    "SkillID": 6,
+    "name": "鲨鳍连拍",
+    "Icon": "990004013",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>伤害<End>：七海<黄>破招<End>时，基于对手<重点色2>1<End>号位<黄>撕咬<End>个数，有<重点色2>5%<End>+<重点色2>2%<End>*<黄>撕咬<End>层数概率释放<黄>电锯追击<End>。",
+    "VideoPath": "Video/SkillVideo/qihai_shaqilianpai.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90004001,
+    "SkillID": 7,
+    "name": "鲨漩涡",
+    "Icon": "990004014",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>压制<End>：对手<重点色2>1<End>号位<黄>闪避<End>时，基于对手<黄>撕咬<End>个数，有<重点色2>30%<End>+<重点色2>2%<End>*<黄>撕咬<End>层数概率释放<黄>大风车<End>。\n<黄>增益<End>：<黄>大风车<End>每次命中对手角色时，施加<重点色2>1<End>个<黄>撕咬<End>。",
+    "VideoPath": "Video/SkillVideo/qihai_shaxuanwo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90004001,
+    "SkillID": 8,
+    "name": "鲨心渐起",
+    "Icon": "990004015",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>连携<End>：对对手施加<黄>撕咬<End>时，回复<重点色2>20<End>点<重点色2>2<End>号位<黄>连携值<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90005001,
+    "SkillID": 1,
+    "name": "​格挡蹲防",
+    "Icon": "990005002",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>格挡<End>：<黄>格挡<End>时<重点色2>20%<End>概率进入<黄>特殊防御<End>，<重点色2>获得50%<End>减伤，受击<重点色2>2<End>次后退出<黄>特殊防御<End>。\n<黄>反击<End>：<黄>特殊防御<End>时获得<黄>出手权<End>，释放上勾拳。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90005001,
+    "SkillID": 2,
+    "name": "土宝瓶击",
+    "Icon": "990005003",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>连携<End>：扇宝在<重点色2>1<End>号位<黄>出手时<End>，有<重点色2>15%<End>概率触发瓶子连击，回复<重点色2>2<End>号位<黄>连携值<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90005001,
+    "SkillID": 3,
+    "name": "快速奥义",
+    "Icon": "990005004",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>强化奥义<End>：奥义所需<黄>火力<End><紫>降低<End>为<重点色2>4<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90005001,
+    "SkillID": 4,
+    "name": "勾拳激励",
+    "Icon": "990005005",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>破招<End>：释放奥义后，全队额外<重点色2>获得12%<End><黄>破招率<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90005001,
+    "SkillID": 5,
+    "name": "土匪囚禁",
+    "Icon": "990005012",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>换人<End>：强制<黄>退场<End>角色不能<黄>登场<End>，持续<重点色2>2<End>个<重点色1>行动值<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90005001,
+    "SkillID": 6,
+    "name": "扭屁激励",
+    "Icon": "990005013",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>连携<End>：释放奥义后，回复<重点色2>50<End>点<重点色2>2<End>号位<黄>连携值<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90005001,
+    "SkillID": 7,
+    "name": "粉色狂热",
+    "Icon": "990005014",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>攻击<End>：释放奥义后，全队<重点色2>获得1<End>个<黄>增伤标记<End>",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90005001,
+    "SkillID": 8,
+    "name": "这次不拉",
+    "Icon": "990005015",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>释放<End>：不再通过<黄>协助<End>释放奥义。获得<黄>预设策略<End>：扇宝首次<黄>出手时<End>释放奥义。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90006001,
+    "SkillID": 1,
+    "name": "超新星爆发",
+    "Icon": "990006002",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>追击<End>：触发<黄>追击协助<End>时，有<重点色2>50%<End>概率将<黄>追击协助<End>替换为一次强力的<黄>直伤攻击<End>。",
+    "VideoPath": "Video/SkillVideo/tiandou_chaoxinxingbaofa.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90006001,
+    "SkillID": 2,
+    "name": "0帧起手",
+    "Icon": "990006003",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>强化奥义<End>：释放<黄>头脑风暴<End>所需<黄>宇宙<End>数量加<重点色2>1<End>，己方<重点色2>1<End>号位<黄>出手时<End>，若<黄>宇宙<End>超过<重点色2>6<End>+<重点色2>2<End>个，清除<重点色2>6<End>+<重点色2>2<End>个<黄>宇宙<End>立即触发无消耗的<黄>追击协助<End>并释放<黄>头脑风暴<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90006001,
+    "SkillID": 3,
+    "name": "看热闹",
+    "Icon": "990006004",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>增益<End>：敌我双方<黄>闪避<End>时，有概率<重点色2>获得2<End>个<黄>宇宙<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90006001,
+    "SkillID": 4,
+    "name": "美丽的谎言",
+    "Icon": "990006005",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>闪避<End>：<黄>抗压值<End>不为<重点色2>0<End>时，基于当前<黄>宇宙<End>的数量，为全队提供<黄>闪避率<End>(基础<重点色2>5%<End>+<重点色2>1%<End>*<黄>宇宙层数<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90006001,
+    "SkillID": 5,
+    "name": "共享奶豆",
+    "Icon": "990006012",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>治疗<End>：<黄>连携奶豆<End>与<黄>豆破苍穹<End>将同时治疗<重点色2>3<End>号位。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90006001,
+    "SkillID": 6,
+    "name": "光速逃跑",
+    "Icon": "990006013",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>生存<End>：触发<黄>闪避<End>时，有<重点色2>50%<End>概率无消耗触发<重点色2>2<End>号位的<黄>更替协助<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90006001,
+    "SkillID": 7,
+    "name": "连携奶豆",
+    "Icon": "990006014",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>治疗<End>：<黄>追击协助<End>伤害<重点色4>降低50%<End>，可以同时治疗<重点色2>10%<End><重点色2>1<End>号位的<黄>抗压值<End>。",
+    "VideoPath": "Video/SkillVideo/tiandou_lianxienaidou.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90006001,
+    "SkillID": 8,
+    "name": "绽放的谎言",
+    "Icon": "990006015",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>增益<End>：恬豆释放治疗时，<重点色2>50%<End>几率自身<重点色2>获得1<End>个<黄>闪避增益<End>",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90007001,
+    "SkillID": 1,
+    "name": "对线冲锋",
+    "Icon": "990007002",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>行动<End>：<紫>降低<End><重点色2>1<End>号位攻击时的<重点色1>行动值<End>消耗。(<重点色2>5%<End>)\n<黄>强化奥义<End>：释放奥义时，基于<黄>刃魂<End>数量回复<重点色2>1<End>个<重点色1>行动值<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90007001,
+    "SkillID": 2,
+    "name": "真心补给",
+    "Icon": "990007003",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>连携<End>：提升<重点色2>2<End>&<重点色2>3<End>号位的<黄>连携值<End>获得效率。(<重点色2>20%<End>)\n<黄>强化奥义<End>：释放奥义时，基于<黄>刃魂<End>数量<紫>降低<End>队友的<黄>连携值<End>上限。(每个<重点色4>降低5<End>)",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90007001,
+    "SkillID": 3,
+    "name": "牙仙大暴走",
+    "Icon": "990007004",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>攻击<End>：<重点色2>1<End>号位攻击时，有<重点色2>20%<End>概率触发<黄>牙仙追击<End>。\n<黄>强化奥义<End>：释放奥义时，基于<黄>刃魂<End>数量赋予<重点色2>1<End>号位等量的<黄>会心增益<End>与<黄>伤害增益<End>。(<重点色2>2<End>个转<重点色2>1<End>个)",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90007001,
+    "SkillID": 4,
+    "name": "舍牙镇魂",
+    "Icon": "990007005",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>防御<End>：提升牙仙转移<黄>抗压伤害<End>的比例。\n<黄>强化奥义<End>：释放奥义时，基于<黄>刃魂<End>数量赋予<重点色2>1<End>号位等量的<黄>格挡增益<End>与<黄>减伤增益<End>。(<重点色2>2<End>个转<重点色2>1<End>个)",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90007001,
+    "SkillID": 5,
+    "name": "无限续杯",
+    "Icon": "990007012",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>会心<End>：触发<黄>牙仙追击<End>时，有<重点色2>25%<End>概率为<重点色2>1<End>号位提供<重点色2>1<End>个<黄>会心增益<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90007001,
+    "SkillID": 6,
+    "name": "影子武士",
+    "Icon": "990007013",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>强化奥义<End>：雫lulu处于<重点色2>2<End>或<重点色2>3<End>号位时，也可触发自身奥义。",
+    "VideoPath": "Video/SkillVideo/lulu_yingziwushi.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90007001,
+    "SkillID": 7,
+    "name": "露民一心",
+    "Icon": "990007014",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>机制<End>：雫lulu的协助类型变为<黄>追击协助<End>，且触发<黄>协助<End>时造成的伤害提升。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90007001,
+    "SkillID": 8,
+    "name": "双刃牙",
+    "Icon": "990007015",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>协助<End>：触发<黄>牙仙追击<End>时，<重点色2>2<End>号位获得额外<重点色2>20<End><黄>连携值<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90008001,
+    "SkillID": 1,
+    "name": "圣衣闪耀",
+    "Icon": "990008002",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>反击<End>：<黄>圣衣<End>不为<重点色2>0<End>时，每次受到伤害有概率触发<黄>反击<End>。",
+    "VideoPath": "Video/SkillVideo/dongaili_shengyishanyao.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90008001,
+    "SkillID": 2,
+    "name": "月汐潮升",
+    "Icon": "990008003",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>增益<End>：登场时，额外<重点色2>获得6<End>个<黄>圣衣<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90008001,
+    "SkillID": 3,
+    "name": "衣橱纳月",
+    "Icon": "990008004",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>增益<End>：<黄>反击<End>时，基于消耗的<黄>圣衣<End>，为<重点色2>2<End>号位提供对应数量的<黄>伤害增益<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90008001,
+    "SkillID": 4,
+    "name": "债多护体",
+    "Icon": "990008005",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>减伤<End>：受到伤害时，<重点色4>消耗2<End>个<黄>圣衣<End>，每个<黄>圣衣<End>提供减伤效果提高到<重点色2>40%<End>。\n<黄>机制<End>：<黄>圣衣<End>耗尽时，不再释放<黄>圣罚裁决<End>。\n<黄>机制<End>：<黄>圣衣<End>耗尽时，<重点色2>获得12<End>个<黄>圣衣<End>",
+    "VideoPath": "Video/SkillVideo/dongaili_zhaiduohuti.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90008001,
+    "SkillID": 5,
+    "name": "发薪冲锋",
+    "Icon": "990008012",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>机制<End>：东爱璃的协助类型变为<黄>更替协助<End>，<重点色2>获得3<End>个<黄>圣衣<End>。",
+    "VideoPath": "Video/SkillVideo/dongaili_faxinchongfeng.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90008001,
+    "SkillID": 6,
+    "name": "爱沐同泽",
+    "Icon": "990008013",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>增益<End>：东爱璃在<重点色2>1<End>号位时，<重点色2>2<End>&<重点色2>3<End>号位触发<黄>追击协助<End>与<黄>更替协助<End>视为东爱璃造成的伤害，获得<黄>月光的责难<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90008001,
+    "SkillID": 7,
+    "name": "精准捡漏",
+    "Icon": "990008014",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>增益<End>：敌我双方消耗<黄>通用增益<End>时，<重点色2>获得2<End>个<黄>圣衣<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90008001,
+    "SkillID": 8,
+    "name": "月璃星散",
+    "Icon": "990008015",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>增益<End>：释放奥义时，消耗所有<黄>圣衣<End>，基于消耗的<黄>圣衣<End>为<重点色2>1<End>号位提供对应数量的随机<黄>通用增益<End>。(<重点色2>6<End>转<重点色2>1<End>)",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90009001,
+    "SkillID": 1,
+    "name": "别似喵",
+    "Icon": "990009002",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>反击<End><黄>生存<End>：永雏塔菲受击时，有概率<黄>反击<End>并获得持续<重点色2>1<End>个<重点色1>行动值<End>的<黄>无敌<End>。",
+    "VideoPath": "Video/SkillVideo/tafei_biesimiao.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90009001,
+    "SkillID": 2,
+    "name": "狂小菲",
+    "Icon": "990009003",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>行动<End>：永雏塔菲<黄>出手时<End>，每次消耗<重点色1>行动值<End>，<重点色2>获得1<End>个<黄>行动增益<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90009001,
+    "SkillID": 3,
+    "name": "小菲快跑",
+    "Icon": "990009004",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>做个好人<End>：<黄>菲球<End>属性提升效果<重点色2>-80%<End>，<黄>连携值<End>上限不再<紫>增加<End>。<黄>登场<End>时<重点色4>减少1<End>个<重点色1>行动值<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90009001,
+    "SkillID": 4,
+    "name": "小菲忍耐",
+    "Icon": "990009005",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>做个坏人<End>：<黄>菲球<End>属性提升效果+<重点色2>50%<End>，<黄>连携值<End>上限+<重点色2>600%<End>。<黄>登场<End>时<紫>增加<End><重点色2>1<End>个<重点色1>行动值<End>，获得<黄>别似喵<End>和<黄>狂小菲<End>效果。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90009001,
+    "SkillID": 5,
+    "name": "害怕喵",
+    "Icon": "990009012",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>减益<End>：永雏塔菲的<黄>闪避值<End>强制为<重点色2>0<End>。若自身<黄>抗压值百分比<End>高于对手<重点色2>30%<End>及以上，获得<黄>菲柱喵<End>并提升格挡率；否则获得<黄>玉玉喵<End>并降低格挡率。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90009001,
+    "SkillID": 6,
+    "name": "愤怒喵",
+    "Icon": "990009013",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>反击<End>：每回合己方<重点色1>行动值<End>耗尽时，若永雏塔菲累计格挡<重点色2>5<End>次及以上，则释放一次攻击。强化后，攻击可额外回复最大<黄>抗压值<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90009001,
+    "SkillID": 7,
+    "name": "唐笑",
+    "Icon": "990009014",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>强化<End>：永雏塔菲连续命中敌人<重点色2>3<End>次后，会后撤大笑，并使自身最大<黄>抗压值<End><重点色2>提升10%<End>，每场比赛只触发一次。强化后，格挡时也有概率触发。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90009001,
+    "SkillID": 8,
+    "name": "捣年糕",
+    "Icon": "990009015",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>协助<End><黄>反击<End>：永雏塔菲通过<黄>援护<End>出场时发动反击。强化后，反击每一击附带当前<黄>抗压值<End><重点色2>6%<End>的额外伤害。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90013001,
+    "SkillID": 1,
+    "name": "5835?5842!",
+    "Icon": "990013002",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>减益<End>：奥义释放条件改为<重点色2>42<End>个。\n<黄>连携<End>：奥义释放后，发动<重点色2>2<End>&<重点色2>3<End>号位无消耗的<黄>追击协助<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90013001,
+    "SkillID": 2,
+    "name": "我不玩儿啦！",
+    "Icon": "990013003",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>释放奥义<End>：累计<重点色2>2<End>次消耗<重点色1>行动值<End>未造成伤害时，释放奥义。\n<黄>机制<End>：奥义效果改为，敌我双方移除随机<重点色2>2<End>个<黄>通用增益<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90013001,
+    "SkillID": 3,
+    "name": "领域展开",
+    "Icon": "990013004",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>机制<End>：释放奥义后且在<重点色2>1<End>号位时，<黄>通用增益<End>与<黄>豹击率<End>将无法被正常添加和移除。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90013001,
+    "SkillID": 4,
+    "name": "豹炸藕片",
+    "Icon": "990013005",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>连携<End>：<黄>追击协助<End>命中时，获得基于敌我双方被移除的<黄>通用增益<End>和<黄>豹击率<End>的<黄>连携值<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90013001,
+    "SkillID": 5,
+    "name": "打击豹腹",
+    "Icon": "990013012",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>更替<End>：触发<黄>更替协助<End>后，发动<黄>对抗<End>。\n<黄>机制<End>：胜利方获取敌我双方的<黄>豹击率<End>。",
+    "VideoPath": "Video/SkillVideo/baishenyao_dajibaofu.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90013001,
+    "SkillID": 6,
+    "name": "海豹宣传大使",
+    "Icon": "990013013",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "<黄>增益<End>：敌我双方<黄>豹击率<End>的获取效率<重点色2>提升50%<End>。\n<黄>增益<End>：全队<黄>豹击率<End>的效果<重点色2>提升100%<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90013001,
+    "SkillID": 7,
+    "name": "欧吃矛",
+    "Icon": "990013014",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 7,
+    "Desc": "<黄>伤害<End>：<重点色1>行动值<End>耗尽时，触发<黄>直伤攻击<End>，造成基于目标<黄>豹击率<End>个数的伤害。",
+    "VideoPath": "Video/SkillVideo/baishenyao_ouchimao.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90013001,
+    "SkillID": 8,
+    "name": "后宫兲",
+    "Icon": "990013015",
+    "ConditionStyleIDs": [
+      2
+    ],
+    "UnlockShowValue": 18,
+    "Desc": "<黄>更替<End>：己方角色触发<黄>更替协助<End>时，获得<重点色2>1<End>号位<黄>豹击率<End>个数的<黄>豹击率<End>。",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90019001,
+    "SkillID": 1,
+    "name": "5835?5842!",
+    "Icon": "",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90019001,
+    "SkillID": 2,
+    "name": "5835?5842!",
+    "Icon": "",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90019001,
+    "SkillID": 3,
+    "name": "5835?5842!",
+    "Icon": "",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90019001,
+    "SkillID": 4,
+    "name": "5835?5842!",
+    "Icon": "",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90019001,
+    "SkillID": 5,
+    "name": "5835?5842!",
+    "Icon": "",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90019001,
+    "SkillID": 6,
+    "name": "5835?5842!",
+    "Icon": "",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90019001,
+    "SkillID": 7,
+    "name": "5835?5842!",
+    "Icon": "",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 90019001,
+    "SkillID": 8,
+    "name": "5835?5842!",
+    "Icon": "",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 990010002,
+    "SkillID": 1,
+    "name": "未配置",
+    "Icon": "990009015",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 990010003,
+    "SkillID": 2,
+    "name": "未配置",
+    "Icon": "990009015",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 990010004,
+    "SkillID": 3,
+    "name": "未配置",
+    "Icon": "990009015",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 990010005,
+    "SkillID": 4,
+    "name": "未配置",
+    "Icon": "990009015",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 990010012,
+    "SkillID": 5,
+    "name": "未配置",
+    "Icon": "990009015",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 990010013,
+    "SkillID": 6,
+    "name": "未配置",
+    "Icon": "990009015",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 990010014,
+    "SkillID": 7,
+    "name": "未配置",
+    "Icon": "990009015",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  },
+  {
+    "configID": 990010015,
+    "SkillID": 8,
+    "name": "未配置",
+    "Icon": "990009015",
+    "ConditionStyleIDs": [
+      1
+    ],
+    "UnlockShowValue": 0,
+    "Desc": "",
+    "VideoPath": "Video/SkillVideo/novideo.mp4",
+    "WWiseID": 0
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "id": 10157,
+  "audios": [
+    {
+      "pos": {
+        "x": -9.220332145690918,
+        "y": 19.641000747680664,
+        "z": 23.42799949645996
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "soundBank": "amb_scene_outside",
+      "soundEvent": "Play_amb_scene_outside_block",
+      "triggerType": 0,
+      "loopEnabled": true,
+      "loopCount": 0,
+      "loopDelayMs": 0,
+      "stopOnSceneLeave": true,
+      "stopFadeTimeMs": -1,
+      "fadeCurveType": 4,
+      "clickColliderCenter": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "clickColliderSize": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    }
+  ]
+}

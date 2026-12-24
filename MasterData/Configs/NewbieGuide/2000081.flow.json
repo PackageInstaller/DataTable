@@ -1,0 +1,933 @@
+{
+  "name": null,
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+        "_UID": "2d36594d-0c9e-4d08-9ca4-e595e82d261d",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideCompositeNode",
+        "_UID": "c9aefce2-8e3c-47fe-8204-5dbd15f0c8c9",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "Holes": [
+          {
+            "TargetKeys": "AllViewParent/NightHealingViewParent/NightHealingView (Clone)/MainFuncEntrance/Container_ButtonGroupRight/Btn_Cellbox",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 0,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "CultivationNightHealingPanel",
+            "ShowEffect": true
+          }
+        ],
+        "Presents": [
+          {
+            "Anchor": 3,
+            "Offset": {
+              "X": -40.0,
+              "Y": 0.0
+            },
+            "PictureType": 1,
+            "Rotation": 0,
+            "EndAnchor": 0,
+            "EndOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "MoveDurationMs": 0,
+            "MoveLoop": 0,
+            "ContentTextID": 1420050,
+            "BubbleOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "TargetMissingAsFailure": false,
+            "BubbleAnchor": 3,
+            "MoveStayMs": 0,
+            "TargetHoleIndex": 1,
+            "EndTargetHoleIndex": 0,
+            "TargetType": 1,
+            "EndTargetType": 0
+          }
+        ],
+        "CompleteMode": 1,
+        "DelayMs": 0,
+        "CompleteEventKey": "ClickCellbox_2000081",
+        "MaskSoftness": 0.0,
+        "CompleteEventPanelPath": "CultivationNightHealingPanel",
+        "CompleteEventPath": "AllViewParent/NightHealingViewParent/NightHealingView (Clone)/MainFuncEntrance/Container_ButtonGroupRight/Btn_Cellbox",
+        "CompleteEventBindName": "u_EventCellbox",
+        "CompleteEventPreInvoke": false,
+        "ClickDescPosition": 0,
+        "SeamlessNextOnSuccess": false,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideDelayNode",
+        "_UID": "c12354a0-636a-4187-9bd9-219533d64a53",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "WaitType": 1,
+        "WaitMs": 1000,
+        "PanelName": "BoardEditorPanelPanel",
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideFacePopNode",
+        "_UID": "7c79ad4a-6f5a-4fc3-8412-57abb0477602",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": null,
+        "TipsID": 6000207,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideCompositeNode",
+        "_UID": "4b5a600d-bd7c-4acb-937b-0546a7601613",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "_inputPortValues": null,
+        "Holes": [
+          {
+            "TargetKeys": "AllViewParent/Slot_ChessBackUp/ChessBackUp(Clone)/BackUpRoot/ListRoot/W_SlotRoot/List_SlotRoot",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": -20,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "BoardEditorPanelPanel",
+            "ShowEffect": true
+          }
+        ],
+        "Presents": [
+          {
+            "Anchor": 3,
+            "Offset": {
+              "X": -50.0,
+              "Y": 0.0
+            },
+            "PictureType": 3,
+            "Rotation": 0,
+            "EndAnchor": 0,
+            "EndOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "MoveDurationMs": 0,
+            "MoveLoop": 0,
+            "ContentTextID": 1420114,
+            "BubbleOffset": {
+              "X": -20.0,
+              "Y": 0.0
+            },
+            "TargetMissingAsFailure": false,
+            "BubbleAnchor": 3,
+            "MoveStayMs": 0,
+            "TargetHoleIndex": 1,
+            "EndTargetHoleIndex": 0,
+            "TargetType": 1,
+            "EndTargetType": 0
+          }
+        ],
+        "CompleteMode": 0,
+        "DelayMs": 0,
+        "CompleteEventKey": "",
+        "MaskSoftness": 0.0,
+        "CompleteEventPanelPath": null,
+        "CompleteEventPath": null,
+        "CompleteEventBindName": null,
+        "CompleteEventPreInvoke": false,
+        "ClickDescPosition": 2,
+        "SeamlessNextOnSuccess": false,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideCompositeNode",
+        "_UID": "aff5cedd-b687-4475-b708-12e277fa5f0b",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 5,
+        "_inputPortValues": null,
+        "Holes": [
+          {
+            "TargetKeys": "AllViewParent/Slot_BoardView/BoardViewItem(Clone)/BoardRoot/Board/BoardCellRoot/BoardCell1_2",
+            "Shape": 0,
+            "ExpandLeft": 5,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 5,
+            "ExpandTop": 5,
+            "ExpandBottom": 5,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "BoardEditorPanelPanel",
+            "ShowEffect": true
+          }
+        ],
+        "Presents": [
+          {
+            "Anchor": 4,
+            "Offset": {
+              "X": 45.0,
+              "Y": 0.0
+            },
+            "PictureType": 1,
+            "Rotation": 0,
+            "EndAnchor": 0,
+            "EndOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "MoveDurationMs": 0,
+            "MoveLoop": 0,
+            "ContentTextID": 1420051,
+            "BubbleOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "TargetMissingAsFailure": false,
+            "BubbleAnchor": 4,
+            "MoveStayMs": 0,
+            "TargetHoleIndex": 1,
+            "EndTargetHoleIndex": 0,
+            "TargetType": 1,
+            "EndTargetType": 0
+          }
+        ],
+        "CompleteMode": 1,
+        "DelayMs": 0,
+        "CompleteEventKey": "ClickBoardCell",
+        "MaskSoftness": 0.0,
+        "CompleteEventPanelPath": "BoardEditorPanelPanel",
+        "CompleteEventPath": "AllViewParent/Slot_BoardView/BoardViewItem(Clone)/BoardRoot/Board/BoardCellRoot/BoardCell1_2",
+        "CompleteEventBindName": null,
+        "CompleteEventPreInvoke": false,
+        "ClickDescPosition": 0,
+        "SeamlessNextOnSuccess": false,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideCheckCellUnlockedNode",
+        "_UID": "fb43906a-9703-47a9-9395-780b682af2b4",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 6,
+        "_inputPortValues": null,
+        "Cells": "1,2",
+        "WaitEvent": null,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideForceDragPosNode",
+        "_UID": "7d7cb57e-9f0c-4f6e-ab48-9136f7684c54",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 7,
+        "_inputPortValues": null,
+        "Force": true,
+        "X": 1,
+        "Y": 2,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideCompositeNode",
+        "_UID": "bf80b742-bf9b-4652-866c-8042007fdb74",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 8,
+        "_inputPortValues": null,
+        "Holes": [
+          {
+            "TargetKeys": "AllViewParent/Slot_ChessBackUp/ChessBackUp(Clone)/BackUpRoot/ListRoot/W_SlotRoot/List_SlotRoot/ChessRoot/ChessSlotItem(Clone)/ChessRoot/Feature",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 0,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "BoardEditorPanelPanel",
+            "ShowEffect": true
+          },
+          {
+            "TargetKeys": "AllViewParent/Slot_BoardView/BoardViewItem(Clone)/BoardRoot/Board/BoardCellRoot/BoardCell1_2",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 0,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "BoardEditorPanelPanel",
+            "ShowEffect": true
+          }
+        ],
+        "Presents": [
+          {
+            "Anchor": 0,
+            "Offset": {
+              "X": 100.0,
+              "Y": -200.0
+            },
+            "PictureType": 2,
+            "Rotation": 0,
+            "EndAnchor": 0,
+            "EndOffset": {
+              "X": 100.0,
+              "Y": -200.0
+            },
+            "MoveDurationMs": 1200,
+            "MoveLoop": 1,
+            "ContentTextID": 0,
+            "BubbleOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "TargetMissingAsFailure": false,
+            "BubbleAnchor": 0,
+            "MoveStayMs": 200,
+            "TargetHoleIndex": 1,
+            "EndTargetHoleIndex": 2,
+            "TargetType": 1,
+            "EndTargetType": 1
+          },
+          {
+            "Anchor": 3,
+            "Offset": {
+              "X": -40.0,
+              "Y": 40.0
+            },
+            "PictureType": 0,
+            "Rotation": 0,
+            "EndAnchor": 0,
+            "EndOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "MoveDurationMs": 0,
+            "MoveLoop": 0,
+            "ContentTextID": 1420052,
+            "BubbleOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "TargetMissingAsFailure": false,
+            "BubbleAnchor": 3,
+            "MoveStayMs": 0,
+            "TargetHoleIndex": 1,
+            "EndTargetHoleIndex": 0,
+            "TargetType": 1,
+            "EndTargetType": 0
+          }
+        ],
+        "CompleteMode": 1,
+        "DelayMs": 0,
+        "CompleteEventKey": "LongPressItem",
+        "MaskSoftness": 0.0,
+        "CompleteEventPanelPath": null,
+        "CompleteEventPath": null,
+        "CompleteEventBindName": null,
+        "CompleteEventPreInvoke": false,
+        "ClickDescPosition": 0,
+        "SeamlessNextOnSuccess": true,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideCompositeNode",
+        "_UID": "ca7ec0db-7f4f-40ad-9a1b-2db4e60f9a6c",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 9,
+        "_inputPortValues": null,
+        "Holes": [
+          {
+            "TargetKeys": "AllViewParent/Slot_BoardView/BoardViewItem(Clone)/BoardRoot/Board/Feature/Tips_Feature",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 0,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "BoardEditorPanelPanel",
+            "ShowEffect": false
+          },
+          {
+            "TargetKeys": "AllViewParent/Slot_BoardView/BoardViewItem(Clone)/BoardRoot/Board/Feature",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 0,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "BoardEditorPanelPanel",
+            "ShowEffect": false
+          },
+          {
+            "TargetKeys": "AllViewParent/Slot_BoardView/BoardViewItem(Clone)/BoardRoot/Board/BoardCellRoot/BoardCell1_2",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 0,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "BoardEditorPanelPanel",
+            "ShowEffect": false
+          }
+        ],
+        "Presents": [],
+        "CompleteMode": 1,
+        "DelayMs": 0,
+        "CompleteEventKey": "DragItemCompleted",
+        "MaskSoftness": 0.0,
+        "CompleteEventPanelPath": null,
+        "CompleteEventPath": null,
+        "CompleteEventBindName": null,
+        "CompleteEventPreInvoke": false,
+        "ClickDescPosition": 0,
+        "SeamlessNextOnSuccess": false,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideDelayNode",
+        "_UID": "6b8cec88-e5f9-46d5-abd7-bb8cd9bf1c23",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 10,
+        "_inputPortValues": null,
+        "WaitType": 0,
+        "WaitMs": 1,
+        "PanelName": "",
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideFeatureTipsVisibleNode",
+        "_UID": "7fa85e50-ee76-49c6-a4c8-8f61a9bd1dab",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 11,
+        "_inputPortValues": null,
+        "Cells": "1,2",
+        "Show": true,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideCompositeNode",
+        "_UID": "4e9067ef-5023-465e-b536-0f212558bda9",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 12,
+        "_inputPortValues": null,
+        "Holes": [
+          {
+            "TargetKeys": "AllViewParent/Slot_BoardView/BoardViewItem(Clone)/BoardRoot/Board/Feature1_2",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 0,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "BoardEditorPanelPanel",
+            "ShowEffect": false
+          },
+          {
+            "TargetKeys": "AllViewParent/Slot_BoardView/BoardViewItem(Clone)/BoardRoot/Board/Feature1_2/Tips_Feature",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 0,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "BoardEditorPanelPanel",
+            "ShowEffect": true
+          },
+          {
+            "TargetKeys": "AllViewParent/Slot_BoardView/BoardViewItem(Clone)/pnl_CoreName/Bg_Core",
+            "Shape": 0,
+            "ExpandLeft": 5,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 5,
+            "ExpandTop": 5,
+            "ExpandBottom": 5,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "BoardEditorPanelPanel",
+            "ShowEffect": true
+          }
+        ],
+        "Presents": [
+          {
+            "Anchor": 4,
+            "Offset": {
+              "X": 40.0,
+              "Y": -30.0
+            },
+            "PictureType": 3,
+            "Rotation": 180,
+            "EndAnchor": 0,
+            "EndOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "MoveDurationMs": 0,
+            "MoveLoop": 0,
+            "ContentTextID": 1420053,
+            "BubbleOffset": {
+              "X": 10.0,
+              "Y": 0.0
+            },
+            "TargetMissingAsFailure": false,
+            "BubbleAnchor": 4,
+            "MoveStayMs": 0,
+            "TargetHoleIndex": 2,
+            "EndTargetHoleIndex": 0,
+            "TargetType": 1,
+            "EndTargetType": 0
+          }
+        ],
+        "CompleteMode": 0,
+        "DelayMs": 0,
+        "CompleteEventKey": "",
+        "MaskSoftness": 0.0,
+        "CompleteEventPanelPath": null,
+        "CompleteEventPath": null,
+        "CompleteEventBindName": null,
+        "CompleteEventPreInvoke": false,
+        "ClickDescPosition": 2,
+        "SeamlessNextOnSuccess": false,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideCompositeNode",
+        "_UID": "c1d5a638-e062-4a55-871f-3b10151b49f4",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 13,
+        "_inputPortValues": null,
+        "Holes": [
+          {
+            "TargetKeys": "AllViewParent/Slot_BoardView/BoardViewItem(Clone)/BoardRoot/Board/Feature1_2",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 0,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "BoardEditorPanelPanel",
+            "ShowEffect": false
+          },
+          {
+            "TargetKeys": "AllViewParent/Slot_BoardView/BoardViewItem(Clone)/BoardRoot/Board/Feature1_2/Tips_Feature",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 0,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "BoardEditorPanelPanel",
+            "ShowEffect": false
+          },
+          {
+            "TargetKeys": "AllViewParent/Slot_BoardView/BoardViewItem(Clone)/pnl_CoreName/Bg_Core",
+            "Shape": 0,
+            "ExpandLeft": 5,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 5,
+            "ExpandTop": 5,
+            "ExpandBottom": 5,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "BoardEditorPanelPanel",
+            "ShowEffect": true
+          }
+        ],
+        "Presents": [
+          {
+            "Anchor": 4,
+            "Offset": {
+              "X": 30.0,
+              "Y": 0.0
+            },
+            "PictureType": 3,
+            "Rotation": 180,
+            "EndAnchor": 0,
+            "EndOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "MoveDurationMs": 0,
+            "MoveLoop": 0,
+            "ContentTextID": 1420054,
+            "BubbleOffset": {
+              "X": 10.0,
+              "Y": 0.0
+            },
+            "TargetMissingAsFailure": false,
+            "BubbleAnchor": 4,
+            "MoveStayMs": 0,
+            "TargetHoleIndex": 3,
+            "EndTargetHoleIndex": 0,
+            "TargetType": 1,
+            "EndTargetType": 0
+          }
+        ],
+        "CompleteMode": 0,
+        "DelayMs": 0,
+        "CompleteEventKey": "",
+        "MaskSoftness": 0.0,
+        "CompleteEventPanelPath": null,
+        "CompleteEventPath": null,
+        "CompleteEventBindName": null,
+        "CompleteEventPreInvoke": false,
+        "ClickDescPosition": 2,
+        "SeamlessNextOnSuccess": false,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideFeatureTipsVisibleNode",
+        "_UID": "2d7634a5-8b33-4b9f-8dba-ea10bfa18e4f",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 14,
+        "_inputPortValues": null,
+        "Cells": "1,2",
+        "Show": false,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.NewbieGuide.GuideCompositeNode",
+        "_UID": "1fa16735-84b0-48de-8d5f-c43ba0e7f470",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 15,
+        "_inputPortValues": null,
+        "Holes": [
+          {
+            "TargetKeys": "AllViewParent/pnl_Btn/btn_ChrIdx/Nod/Img_Bg",
+            "Shape": 0,
+            "ExpandLeft": 0,
+            "TargetMissingAsFailure": true,
+            "SpecialTargetType": 0,
+            "SpecialTargetParam": "",
+            "FollowTarget": true,
+            "ExpandRight": 0,
+            "ExpandTop": 0,
+            "ExpandBottom": 0,
+            "IncludeChildrenBounds": false,
+            "CornerRadius": 12,
+            "TargetPanelPath": "BoardEditorPanelPanel",
+            "ShowEffect": true
+          }
+        ],
+        "Presents": [
+          {
+            "Anchor": 3,
+            "Offset": {
+              "X": -30.0,
+              "Y": 0.0
+            },
+            "PictureType": 1,
+            "Rotation": 0,
+            "EndAnchor": 0,
+            "EndOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "MoveDurationMs": 0,
+            "MoveLoop": 0,
+            "ContentTextID": 1420055,
+            "BubbleOffset": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "TargetMissingAsFailure": false,
+            "BubbleAnchor": 3,
+            "MoveStayMs": 0,
+            "TargetHoleIndex": 1,
+            "EndTargetHoleIndex": 0,
+            "TargetType": 1,
+            "EndTargetType": 0
+          }
+        ],
+        "CompleteMode": 1,
+        "DelayMs": 0,
+        "CompleteEventKey": "ClickBoardSaveAndExit",
+        "MaskSoftness": 0.0,
+        "CompleteEventPanelPath": null,
+        "CompleteEventPath": null,
+        "CompleteEventBindName": null,
+        "CompleteEventPreInvoke": false,
+        "ClickDescPosition": 0,
+        "SeamlessNextOnSuccess": false,
+        "CheckpointStepId": 0,
+        "IsCheckpoint": false,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+        "_UID": "e76a6fd4-c8f7-4249-b7c6-f148c0b65119",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 16,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Once",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 3,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 4,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 5
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 5,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 6
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 6,
+        "_sourcePortID": "Failure",
+        "_targetPortID": "In",
+        "targetNodeID": 5
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 6,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 7
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 7,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 8
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 8,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 9
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 9,
+        "_sourcePortID": "Failure",
+        "_targetPortID": "In",
+        "targetNodeID": 8
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 9,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 10
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 10,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 11
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 11,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 12
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 12,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 13
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 13,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 14
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 14,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 15
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 15,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 16
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 0,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

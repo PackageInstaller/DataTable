@@ -1,0 +1,492 @@
+[
+  {
+    "id": 1,
+    "effect_prefab": "Effects/Eff_common_inbattle_block_middle_01.prefab",
+    "EffectSoundId": 20011
+  },
+  {
+    "id": 2,
+    "effect_prefab": "Effects/Eff_common_inbattle_block_middle_01.prefab",
+    "EffectSoundId": 20011
+  },
+  {
+    "id": 3,
+    "effect_prefab": "Effects/Eff_common_inbattle_block_big_01.prefab",
+    "EffectSoundId": 20011
+  },
+  {
+    "id": 4,
+    "effect_prefab": "Effects/Eff_common_inbattle_perfectblock_middle_01.prefab",
+    "EffectSoundId": 20010
+  },
+  {
+    "id": 5,
+    "effect_prefab": "Effects/Eff_common_inbattle_perfectblock_middle_01.prefab",
+    "EffectSoundId": 20010
+  },
+  {
+    "id": 6,
+    "effect_prefab": "Effects/Eff_common_inbattle_perfectblock_big_01.prefab",
+    "EffectSoundId": 20010
+  },
+  {
+    "id": 7,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_slash_small_01.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 8,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_slash_middle_01.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 9,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_slash_big_01.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 10,
+    "effect_prefab": "Effects/Eff_common_inbattle_block_big_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 11,
+    "effect_prefab": "Effects/Eff_common_inbattle_block_big_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 12,
+    "effect_prefab": "Effects/Eff_common_inbattle_block_big_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 13,
+    "effect_prefab": "Effects/Eff_common_inbattle_perfectblock_middle_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 14,
+    "effect_prefab": "Effects/Eff_common_inbattle_perfectblock_middle_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 15,
+    "effect_prefab": "Effects/Eff_common_inbattle_perfectblock_big_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 16,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_impact_small_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 17,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_impact_middle_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 18,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_impact_big_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 19,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_slash_big_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 20,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_fist_small_01.prefab",
+    "EffectSoundId": 20008
+  },
+  {
+    "id": 21,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_fist_middle_01.prefab",
+    "EffectSoundId": 20008
+  },
+  {
+    "id": 22,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_fist_big_01.prefab",
+    "EffectSoundId": 20008
+  },
+  {
+    "id": 23,
+    "effect_prefab": "Effects/fx_td_hitgedangl_01_up.prefab",
+    "EffectSoundId": 20012
+  },
+  {
+    "id": 24,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_energy_small_01.prefab",
+    "EffectSoundId": 20006
+  },
+  {
+    "id": 25,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_energy_middle_01.prefab",
+    "EffectSoundId": 20006
+  },
+  {
+    "id": 26,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_energy_big_01.prefab",
+    "EffectSoundId": 20006
+  },
+  {
+    "id": 27,
+    "effect_prefab": "Effects/Eff_TaFei_10600000_inbattle_hit_small_01.prefab",
+    "EffectSoundId": 20007
+  },
+  {
+    "id": 28,
+    "effect_prefab": "Effects/Eff_TaFei_10600000_inbattle_hit_middle_01.prefab",
+    "EffectSoundId": 20007
+  },
+  {
+    "id": 29,
+    "effect_prefab": "Effects/Eff_TaFei_10600000_inbattle_hit_big_01.prefab",
+    "EffectSoundId": 20007
+  },
+  {
+    "id": 30,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_impact_small_02.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 31,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_impact_middle_02.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 32,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_impact_big_02.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 33,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_impact_small_03.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 34,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_impact_middle_03.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 35,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_impact_big_03.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 36,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_slash_small_02.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 37,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_slash_middle_02.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 38,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_slash_big_02.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 39,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_slash_small_03.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 40,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_slash_middle_03.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 41,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_slash_big_03.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 100,
+    "effect_prefab": "Effects/Eff_common_inbattle_heroselect_admission.prefab",
+    "EffectSoundId": 20014
+  },
+  {
+    "id": 101,
+    "effect_prefab": "Effects/Eff_common_inbattle_heroselect_common.prefab",
+    "EffectSoundId": 20014
+  },
+  {
+    "id": 102,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_impact_middle_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 103,
+    "effect_prefab": "Effects/Eff_common_inbattle_breakdefenses_01.prefab",
+    "EffectSoundId": 0
+  },
+  {
+    "id": 104,
+    "effect_prefab": "Effects/Eff_common_inbattle_HuiXin.prefab",
+    "EffectSoundId": 0
+  },
+  {
+    "id": 105,
+    "effect_prefab": "Effects/Eff_common_inbattle_hit_01.prefab",
+    "EffectSoundId": 0
+  },
+  {
+    "id": 106,
+    "effect_prefab": "Effects/Eff_common_EvadeL_Back_01.prefab",
+    "EffectSoundId": 0
+  },
+  {
+    "id": 107,
+    "effect_prefab": "Effects/Eff_common_inbattle_heroselect_admission.prefab",
+    "EffectSoundId": 20014
+  },
+  {
+    "id": 108,
+    "effect_prefab": "Effects/Eff_common_inbattle_heroselect_common.prefab",
+    "EffectSoundId": 20014
+  },
+  {
+    "id": 109,
+    "effect_prefab": "Effects/Eff_common_inbattle_breakdefenses_02.prefab",
+    "EffectSoundId": 0
+  },
+  {
+    "id": 110,
+    "effect_prefab": "Effects/Eff_common_inbattle_HuiXin_01.prefab",
+    "EffectSoundId": 0
+  },
+  {
+    "id": 111,
+    "effect_prefab": "Effects/Eff_common_EvadeL_Back_02.prefab",
+    "EffectSoundId": 0
+  },
+  {
+    "id": 112,
+    "effect_prefab": "Effects/Eff_common_inbattle_heroselect_admission_zhanqian.prefab",
+    "EffectSoundId": 20014
+  },
+  {
+    "id": 113,
+    "effect_prefab": "Effects/Eff_common_inbattle_glow_01.prefab",
+    "EffectSoundId": 0
+  },
+  {
+    "id": 114,
+    "effect_prefab": "Effects/Eff_common_inbattle_glow_02.prefab",
+    "EffectSoundId": 0
+  },
+  {
+    "id": 115,
+    "effect_prefab": "Effects/Eff_common_inbattle_glow_03.prefab",
+    "EffectSoundId": 0
+  },
+  {
+    "id": 116,
+    "effect_prefab": "Effects/Eff_common_inbattle_knifeloop_spark_start_01.prefab",
+    "EffectSoundId": 0
+  },
+  {
+    "id": 117,
+    "effect_prefab": "Effects/Eff_common_inbattle_knifeloop_spark_loop_01.prefab",
+    "EffectSoundId": 0
+  },
+  {
+    "id": 118,
+    "effect_prefab": "Effects/Eff_common_inbattle_knifeloop_spark_end_01.prefab",
+    "EffectSoundId": 0
+  },
+  {
+    "id": 119,
+    "effect_prefab": "Effects/Eff_TianDou_10300000_Skill01_test.prefab",
+    "EffectSoundId": 0
+  },
+  {
+    "id": 1050000001,
+    "effect_prefab": "Effects/Eff_DongAiLi_10500000_Attack04_RR_01_05_Hit.prefab",
+    "EffectSoundId": 20009
+  },
+  {
+    "id": 1050000002,
+    "effect_prefab": "Effects/Eff_DongAiLi_10500000_Attack04_RR_01_06_Hit.prefab",
+    "EffectSoundId": 20009
+  },
+  {
+    "id": 1050000003,
+    "effect_prefab": "Effects/Eff_DongAiLi_10500000_Attack04_RR_01_06_Hit.prefab",
+    "EffectSoundId": 20009
+  },
+  {
+    "id": 1050000004,
+    "effect_prefab": "Effects/Eff_DongAiLi_10500000_inbattle_hit_small_01.prefab",
+    "EffectSoundId": 20009
+  },
+  {
+    "id": 1050000005,
+    "effect_prefab": "Effects/Eff_DongAiLi_10500000_inbattle_hit_middle_01.prefab",
+    "EffectSoundId": 20009
+  },
+  {
+    "id": 1050000006,
+    "effect_prefab": "Effects/Eff_DongAiLi_10500000_inbattle_hit_big_01.prefab",
+    "EffectSoundId": 20009
+  },
+  {
+    "id": 1000000001,
+    "effect_prefab": "Effects/Eff_XingTong_10000000_Skill05_01_Hit_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1070000001,
+    "effect_prefab": "Effects/Eff_NaLuLu_10400000_Skill03_01_daoguang_03_hit.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 1070000002,
+    "effect_prefab": "Effects/Eff_NaLuLu_10400000_attack08_Hit_01.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 1070000003,
+    "effect_prefab": "Effects/Eff_NaLuLu_10400000_attack08_Hit_02.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 1070000004,
+    "effect_prefab": "Effects/Eff_NaLuLu_10400000_inbattle_hit_small_01.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 1070000005,
+    "effect_prefab": "Effects/Eff_NaLuLu_10400000_inbattle_hit_middle_01.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 1070000006,
+    "effect_prefab": "Effects/Eff_NaLuLu_10400000_inbattle_hit_big_01.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 1000000002,
+    "effect_prefab": "Effects/Eff_XingTong_10000000_Attack02_03_Hit_01.prefab",
+    "EffectSoundId": 20004
+  },
+  {
+    "id": 1000000003,
+    "effect_prefab": "Effects/Eff_XingTong_10000000_Skill01_01_End_Hit_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1090000001,
+    "effect_prefab": "Effects/Eff_ZaoDaoJi_10900000_Skill06_02_Hit.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1090000002,
+    "effect_prefab": "Effects/Eff_ZaoDaoJi_10900000_Attack04_LM_02_Hit.prefab",
+    "EffectSoundId": 20008
+  },
+  {
+    "id": 1090000003,
+    "effect_prefab": "Effects/Eff_ZaoDaoJi_10900000_hit_big_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1090000004,
+    "effect_prefab": "Effects/Eff_ZaoDaoJi_10900000_xiapi_hit_001.prefab",
+    "EffectSoundId": 20008
+  },
+  {
+    "id": 1090000005,
+    "effect_prefab": "Effects/Eff_ZaoDaoJi_10900000_hit_slash_big_01.prefab",
+    "EffectSoundId": 20008
+  },
+  {
+    "id": 1090000006,
+    "effect_prefab": "Effects/Eff_ZaoDaoJi_10900000_Skill03_01_Camera_ZhanJiHit.prefab",
+    "EffectSoundId": 20008
+  },
+  {
+    "id": 1010000001,
+    "effect_prefab": "Effects/Eff_QiHai_10100000_inbattle_hit_small_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1010000002,
+    "effect_prefab": "Effects/Eff_QiHai_10100000_inbattle_hit_middle_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1010000003,
+    "effect_prefab": "Effects/Eff_QiHai_10100000_inbattle_hit_big_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1000000004,
+    "effect_prefab": "Effects/Eff_XingTong_10000000_inbattle_hit_small_01.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 1000000005,
+    "effect_prefab": "Effects/Eff_XingTong_10000000_inbattle_hit_middle_01.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 1000000006,
+    "effect_prefab": "Effects/Eff_XingTong_10000000_inbattle_hit_big_01.prefab",
+    "EffectSoundId": 20005
+  },
+  {
+    "id": 1100000001,
+    "effect_prefab": "Effects/Eff_ZheYuanLuLu_10700000_Hit_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1100000002,
+    "effect_prefab": "Effects/Eff_ZheYuanLuLu_10700000_Hit_Fire_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1200000001,
+    "effect_prefab": "Effects/Eff_XuanXiaoZhi_11500000_inbattle_hit_small_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1200000002,
+    "effect_prefab": "Effects/Eff_XuanXiaoZhi_11500000_inbattle_hit_big_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1190000001,
+    "effect_prefab": "Effects/Eff_YiWan_11600000_Hit_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1190000002,
+    "effect_prefab": "Effects/Eff_YiWan_11600000_Hit_B_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1190000003,
+    "effect_prefab": "Effects/Eff_YiWan_11600000_Skill03_01_Hit_big_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1190000004,
+    "effect_prefab": "Effects/Eff_YiWan_11600000_Skill03_01_Hit_small_01.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 1100000003,
+    "effect_prefab": "Effects/Eff_ZheYuanLuLu_10700000_Skill_02_01_Hit_Cube.prefab",
+    "EffectSoundId": 20001
+  },
+  {
+    "id": 120,
+    "effect_prefab": "Effects/Eff_common_EvadeL_Back_03.prefab",
+    "EffectSoundId": 0
+  }
+]

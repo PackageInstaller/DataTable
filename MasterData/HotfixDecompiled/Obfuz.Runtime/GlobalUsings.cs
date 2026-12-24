@@ -1,0 +1,13 @@
+global using System;
+global using System.CodeDom.Compiler;
+global using System.Collections.Generic;
+global using System.ComponentModel;
+global using System.Diagnostics;
+global using System.IO;
+global using System.Reflection;
+global using System.Runtime.CompilerServices;
+global using System.Runtime.InteropServices;
+global using System.Text;
+global using Obfuz.EncryptionVM;
+global using Unity.Collections.LowLevel.Unsafe;
+global using UnityEngine;

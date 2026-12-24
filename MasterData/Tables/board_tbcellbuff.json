@@ -1,0 +1,260 @@
+[
+  {
+    "CellBuffType": 0,
+    "Name": "",
+    "cellSkillText": "当前无特殊芯盒效果",
+    "Icon": "",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 1,
+    "Name": "区域骑士",
+    "cellSkillText": "",
+    "Icon": "区域骑士特殊格",
+    "bAddFeature": true,
+    "buffCellAction": [
+      {
+        "$type": "cfg.script.AT_AddStarBySpecialSlot",
+        "AddStar": 0
+      }
+    ]
+  },
+  {
+    "CellBuffType": 10001,
+    "Name": "",
+    "cellSkillText": "角色每次登场获得【闪避】",
+    "Icon": "ICON_BOARD_ACT01",
+    "bAddFeature": true,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 20001,
+    "Name": "",
+    "cellSkillText": "策略卡生效时，获得2个【命中】",
+    "Icon": "通用棋盘格",
+    "bAddFeature": true,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 30001,
+    "Name": "",
+    "cellSkillText": "奥义释放时，恢复20%HP",
+    "Icon": "通用棋盘格",
+    "bAddFeature": true,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40026,
+    "Name": "超级加倍",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40046,
+    "Name": "心乱了",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": [
+      {
+        "$type": "cfg.script.AT_ChangeChessNumMultiple",
+        "Value": 0.5
+      }
+    ]
+  },
+  {
+    "CellBuffType": 40050,
+    "Name": "俺不中咧",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40052,
+    "Name": "哥哥在吗",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40053,
+    "Name": "你先别急",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40065,
+    "Name": "蚌埠住了",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40047,
+    "Name": "看力竭了",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40054,
+    "Name": "白子闭嘴",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40055,
+    "Name": "我已急哭",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40056,
+    "Name": "主播挑战赛区域56",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40057,
+    "Name": "贴贴",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40059,
+    "Name": "燃起来了",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40061,
+    "Name": "何意味",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40064,
+    "Name": "取关了",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40070,
+    "Name": "尊嘟假嘟",
+    "cellSkillText": "",
+    "Icon": "ICON_BOARD_ACT01",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40069,
+    "Name": "很难的啦",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40060,
+    "Name": "点了",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40048,
+    "Name": "我不明白",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40049,
+    "Name": "逗逗你的",
+    "cellSkillText": "",
+    "Icon": "ICON_BOARD_ACT03",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40051,
+    "Name": "已黑化",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40058,
+    "Name": "他真的我哭死",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40062,
+    "Name": "恨海情天",
+    "cellSkillText": "",
+    "Icon": "ICON_BOARD_ACT02",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40063,
+    "Name": "那我问你",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40066,
+    "Name": "活到头了",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40067,
+    "Name": "我重生了",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  },
+  {
+    "CellBuffType": 40068,
+    "Name": "不像演的",
+    "cellSkillText": "",
+    "Icon": "通用棋盘格",
+    "bAddFeature": false,
+    "buffCellAction": []
+  }
+]

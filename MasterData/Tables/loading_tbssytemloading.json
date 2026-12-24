@@ -1,0 +1,47 @@
+[
+  {
+    "LoadingID": 1,
+    "PrevDomainCategory": 0,
+    "NextDomainCategory": 0,
+    "PrevDomainType": -1,
+    "NextDomainType": 1,
+    "UIPath": "CommonLoadingPanel",
+    "OverrideSceneLoading": 0
+  },
+  {
+    "LoadingID": 2,
+    "PrevDomainCategory": 0,
+    "NextDomainCategory": 0,
+    "PrevDomainType": -1,
+    "NextDomainType": 2,
+    "UIPath": "CommonLoadingPanel",
+    "OverrideSceneLoading": 0
+  },
+  {
+    "LoadingID": 3,
+    "PrevDomainCategory": 0,
+    "NextDomainCategory": 0,
+    "PrevDomainType": -1,
+    "NextDomainType": 4,
+    "UIPath": "CommonLoadingPanel",
+    "OverrideSceneLoading": 0
+  },
+  {
+    "LoadingID": 4,
+    "PrevDomainCategory": 0,
+    "NextDomainCategory": 0,
+    "PrevDomainType": -1,
+    "NextDomainType": 5,
+    "UIPath": "PVPLoadingPanel",
+    "OverrideSceneLoading": 0
+  },
+  {
+    "LoadingID": 5,
+    "PrevDomainCategory": 0,
+    "NextDomainCategory": 0,
+    "PrevDomainType": 6,
+    "NextDomainType": 2,
+    "UIPath": "BlackScreenLoadingPanel",
+    "OverrideSceneLoading": 0
+  }
+]

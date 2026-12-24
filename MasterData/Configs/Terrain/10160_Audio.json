@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "id": 10160,
+  "audios": [
+    {
+      "pos": {
+        "x": -0.7020000219345093,
+        "y": 1.0151000022888184,
+        "z": -7.110300064086914
+      },
+      "rotation": {
+        "x": 0.01064310036599636,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.9999433755874634
+      },
+      "soundBank": "",
+      "soundEvent": "",
+      "triggerType": 0,
+      "loopEnabled": false,
+      "loopCount": 0,
+      "loopDelayMs": 0,
+      "stopOnSceneLeave": true,
+      "stopFadeTimeMs": -1,
+      "fadeCurveType": 4,
+      "clickColliderCenter": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "clickColliderSize": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    }
+  ]
+}

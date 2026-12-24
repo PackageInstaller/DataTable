@@ -1,0 +1,69 @@
+{
+  "name": "技能 - 移除双方豹击率",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroInputNode",
+        "_UID": "cb961810-d3a8-4765-a853-4e6bbf7b9494",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "inputDefinitions": [
+          {
+            "_ID": "8693a383-eed2-4c68-b127-21077716b87a",
+            "_name": "Flow Input",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroOutputNode",
+        "_UID": "710bc3cd-8d5a-452b-b31c-d3df76248328",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "outputDefinitions": [
+          {
+            "_ID": "bc2f9d9a-ded1-4afc-aed9-7ffece74541d",
+            "_name": "总共移除双方豹击率",
+            "_type": {
+              "_baseInfo": "TrueSync.FP",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "6d308b3f-2669-4b22-a82e-c05d82e85b9a",
+            "_name": "Flow Input",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "8693a383-eed2-4c68-b127-21077716b87a",
+        "_targetPortID": "6d308b3f-2669-4b22-a82e-c05d82e85b9a",
+        "targetNodeID": 1
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 10004007,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

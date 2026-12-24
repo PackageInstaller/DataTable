@@ -1,0 +1,119 @@
+{
+  "name": "策略卡 - 初始化策略卡",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroInputNode",
+        "_UID": "07851bd6-bfa6-4ca9-8b12-f8662d33662d",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "inputDefinitions": [
+          {
+            "_ID": "2390c0a4-9a1a-405b-9cea-291c4eb5514a",
+            "_name": "maxNum",
+            "_type": {
+              "_baseInfo": "System.Int32",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "84c9f36a-2133-4246-875b-16ccd5828a4c",
+            "_name": "In",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_SimpleTaskEx",
+        "_UID": "78f40d08-accb-4a20-991b-5eacd5a2df5e",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": {
+          "anim": "Idle"
+        },
+        "actionTask": {
+          "$type": "VGame.UniScript.Impl.AT_UpdateTacticUI",
+          "_isUserDisabled": false,
+          "maxNum": 1,
+          "curNum": 0,
+          "anim": "Idle"
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroOutputNode",
+        "_UID": "865e1832-1417-416f-911a-776a63980d90",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "outputDefinitions": [
+          {
+            "_ID": "56a81935-6acd-4c32-98d5-8838c95d4310",
+            "_name": "Out",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.WaitForOneFrame",
+        "_UID": "5ce4f8b3-41d1-47ba-9ecf-6d1fd17f6413",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": null,
+        "nodeIndex": 0
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "2390c0a4-9a1a-405b-9cea-291c4eb5514a",
+        "_targetPortID": "maxNum",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "84c9f36a-2133-4246-875b-16ccd5828a4c",
+        "_targetPortID": "In",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Out",
+        "_targetPortID": "56a81935-6acd-4c32-98d5-8838c95d4310",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 3,
+        "_sourcePortID": "end",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 10001001,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

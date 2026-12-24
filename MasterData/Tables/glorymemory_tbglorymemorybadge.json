@@ -1,0 +1,3328 @@
+[
+  {
+    "BadgeID": 10101,
+    "TeamID": 1,
+    "Name": "教练之星荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_02",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 960,
+    "TaskList": [
+      70010001
+    ]
+  },
+  {
+    "BadgeID": 10102,
+    "TeamID": 1,
+    "Name": "教练之星荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_03",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 970,
+    "TaskList": [
+      70010002
+    ]
+  },
+  {
+    "BadgeID": 10103,
+    "TeamID": 1,
+    "Name": "教练之星荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_04",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 980,
+    "TaskList": [
+      70010003
+    ]
+  },
+  {
+    "BadgeID": 10104,
+    "TeamID": 1,
+    "Name": "教练之星荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_05",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 990,
+    "TaskList": [
+      70010004
+    ]
+  },
+  {
+    "BadgeID": 10105,
+    "TeamID": 1,
+    "Name": "身经百战荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_02",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 920,
+    "TaskList": [
+      70010005
+    ]
+  },
+  {
+    "BadgeID": 10106,
+    "TeamID": 1,
+    "Name": "身经百战荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_03",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 930,
+    "TaskList": [
+      70010006
+    ]
+  },
+  {
+    "BadgeID": 10107,
+    "TeamID": 1,
+    "Name": "身经百战荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_04",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 940,
+    "TaskList": [
+      70010007
+    ]
+  },
+  {
+    "BadgeID": 10108,
+    "TeamID": 1,
+    "Name": "身经百战荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_05",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 950,
+    "TaskList": [
+      70010008
+    ]
+  },
+  {
+    "BadgeID": 10109,
+    "TeamID": 1,
+    "Name": "战无不胜荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_03",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 890,
+    "TaskList": [
+      70010009
+    ]
+  },
+  {
+    "BadgeID": 10110,
+    "TeamID": 1,
+    "Name": "战无不胜荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_04",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 900,
+    "TaskList": [
+      70010010
+    ]
+  },
+  {
+    "BadgeID": 10111,
+    "TeamID": 1,
+    "Name": "战无不胜荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_05",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 910,
+    "TaskList": [
+      70010011
+    ]
+  },
+  {
+    "BadgeID": 10112,
+    "TeamID": 1,
+    "Name": "最佳选手奖章-星瞳·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XINGTONG_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 630,
+    "TaskList": [
+      70010012
+    ]
+  },
+  {
+    "BadgeID": 10113,
+    "TeamID": 1,
+    "Name": "最佳选手奖章-星瞳·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XINGTONG_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 640,
+    "TaskList": [
+      70010013
+    ]
+  },
+  {
+    "BadgeID": 10114,
+    "TeamID": 1,
+    "Name": "最佳选手奖章-星瞳·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XINGTONG_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 650,
+    "TaskList": [
+      70010014
+    ]
+  },
+  {
+    "BadgeID": 10115,
+    "TeamID": 1,
+    "Name": "最佳选手奖章-七海Nana7mi·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_QIHAI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 730,
+    "TaskList": [
+      70010015
+    ]
+  },
+  {
+    "BadgeID": 10116,
+    "TeamID": 1,
+    "Name": "最佳选手奖章-七海Nana7mi·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_QIHAI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 740,
+    "TaskList": [
+      70010016
+    ]
+  },
+  {
+    "BadgeID": 10117,
+    "TeamID": 1,
+    "Name": "最佳选手奖章-七海Nana7mi·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_QIHAI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 750,
+    "TaskList": [
+      70010017
+    ]
+  },
+  {
+    "BadgeID": 10118,
+    "TeamID": 1,
+    "Name": "最佳选手奖章-雫るる·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_KULULU_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 830,
+    "TaskList": [
+      70010018
+    ]
+  },
+  {
+    "BadgeID": 10119,
+    "TeamID": 1,
+    "Name": "最佳选手奖章-雫るる·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_KULULU_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 840,
+    "TaskList": [
+      70010019
+    ]
+  },
+  {
+    "BadgeID": 10120,
+    "TeamID": 1,
+    "Name": "最佳选手奖章-雫るる·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_KULULU_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 850,
+    "TaskList": [
+      70010020
+    ]
+  },
+  {
+    "BadgeID": 10121,
+    "TeamID": 1,
+    "Name": "最佳选手奖章-永雏塔菲·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TAFEI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 530,
+    "TaskList": [
+      70010021
+    ]
+  },
+  {
+    "BadgeID": 10122,
+    "TeamID": 1,
+    "Name": "最佳选手奖章-永雏塔菲·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TAFEI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 540,
+    "TaskList": [
+      70010022
+    ]
+  },
+  {
+    "BadgeID": 10123,
+    "TeamID": 1,
+    "Name": "最佳选手奖章-永雏塔菲·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TAFEI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 550,
+    "TaskList": [
+      70010023
+    ]
+  },
+  {
+    "BadgeID": 20101,
+    "TeamID": 2,
+    "Name": "教练之星荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_02",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 960,
+    "TaskList": [
+      70020001
+    ]
+  },
+  {
+    "BadgeID": 20102,
+    "TeamID": 2,
+    "Name": "教练之星荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_03",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 970,
+    "TaskList": [
+      70020002
+    ]
+  },
+  {
+    "BadgeID": 20103,
+    "TeamID": 2,
+    "Name": "教练之星荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_04",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 980,
+    "TaskList": [
+      70020003
+    ]
+  },
+  {
+    "BadgeID": 20104,
+    "TeamID": 2,
+    "Name": "教练之星荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_05",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 990,
+    "TaskList": [
+      70020004
+    ]
+  },
+  {
+    "BadgeID": 20105,
+    "TeamID": 2,
+    "Name": "身经百战荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_02",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 920,
+    "TaskList": [
+      70020005
+    ]
+  },
+  {
+    "BadgeID": 20106,
+    "TeamID": 2,
+    "Name": "身经百战荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_03",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 930,
+    "TaskList": [
+      70020006
+    ]
+  },
+  {
+    "BadgeID": 20107,
+    "TeamID": 2,
+    "Name": "身经百战荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_04",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 940,
+    "TaskList": [
+      70020007
+    ]
+  },
+  {
+    "BadgeID": 20108,
+    "TeamID": 2,
+    "Name": "身经百战荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_05",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 950,
+    "TaskList": [
+      70020008
+    ]
+  },
+  {
+    "BadgeID": 20109,
+    "TeamID": 2,
+    "Name": "战无不胜荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_03",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 890,
+    "TaskList": [
+      70020009
+    ]
+  },
+  {
+    "BadgeID": 20110,
+    "TeamID": 2,
+    "Name": "战无不胜荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_04",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 900,
+    "TaskList": [
+      70020010
+    ]
+  },
+  {
+    "BadgeID": 20111,
+    "TeamID": 2,
+    "Name": "战无不胜荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_05",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 910,
+    "TaskList": [
+      70020011
+    ]
+  },
+  {
+    "BadgeID": 20112,
+    "TeamID": 2,
+    "Name": "最佳选手奖章-七海Nana7mi·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_QIHAI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 730,
+    "TaskList": [
+      70020012
+    ]
+  },
+  {
+    "BadgeID": 20113,
+    "TeamID": 2,
+    "Name": "最佳选手奖章-七海Nana7mi·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_QIHAI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 740,
+    "TaskList": [
+      70020013
+    ]
+  },
+  {
+    "BadgeID": 20114,
+    "TeamID": 2,
+    "Name": "最佳选手奖章-七海Nana7mi·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_QIHAI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 750,
+    "TaskList": [
+      70020014
+    ]
+  },
+  {
+    "BadgeID": 20115,
+    "TeamID": 2,
+    "Name": "最佳选手奖章-恬豆发芽了·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 530,
+    "TaskList": [
+      70020015
+    ]
+  },
+  {
+    "BadgeID": 20116,
+    "TeamID": 2,
+    "Name": "最佳选手奖章-恬豆发芽了·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 540,
+    "TaskList": [
+      70020016
+    ]
+  },
+  {
+    "BadgeID": 20117,
+    "TeamID": 2,
+    "Name": "最佳选手奖章-恬豆发芽了·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 550,
+    "TaskList": [
+      70020017
+    ]
+  },
+  {
+    "BadgeID": 20118,
+    "TeamID": 2,
+    "Name": "最佳选手奖章-扇宝·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_SHANBAO_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 630,
+    "TaskList": [
+      70020018
+    ]
+  },
+  {
+    "BadgeID": 20119,
+    "TeamID": 2,
+    "Name": "最佳选手奖章-扇宝·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_SHANBAO_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 640,
+    "TaskList": [
+      70020019
+    ]
+  },
+  {
+    "BadgeID": 20120,
+    "TeamID": 2,
+    "Name": "最佳选手奖章-扇宝·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_SHANBAO_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 650,
+    "TaskList": [
+      70020020
+    ]
+  },
+  {
+    "BadgeID": 20121,
+    "TeamID": 2,
+    "Name": "最佳选手奖章-雫るる·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_KULULU_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 830,
+    "TaskList": [
+      70020021
+    ]
+  },
+  {
+    "BadgeID": 20122,
+    "TeamID": 2,
+    "Name": "最佳选手奖章-雫るる·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_KULULU_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 840,
+    "TaskList": [
+      70020022
+    ]
+  },
+  {
+    "BadgeID": 20123,
+    "TeamID": 2,
+    "Name": "最佳选手奖章-雫るる·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_KULULU_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 850,
+    "TaskList": [
+      70020023
+    ]
+  },
+  {
+    "BadgeID": 30101,
+    "TeamID": 3,
+    "Name": "教练之星荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_02",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 960,
+    "TaskList": [
+      70030001
+    ]
+  },
+  {
+    "BadgeID": 30102,
+    "TeamID": 3,
+    "Name": "教练之星荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_03",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 970,
+    "TaskList": [
+      70030002
+    ]
+  },
+  {
+    "BadgeID": 30103,
+    "TeamID": 3,
+    "Name": "教练之星荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_04",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 980,
+    "TaskList": [
+      70030003
+    ]
+  },
+  {
+    "BadgeID": 30104,
+    "TeamID": 3,
+    "Name": "教练之星荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_05",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 990,
+    "TaskList": [
+      70030004
+    ]
+  },
+  {
+    "BadgeID": 30105,
+    "TeamID": 3,
+    "Name": "身经百战荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_02",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 920,
+    "TaskList": [
+      70030005
+    ]
+  },
+  {
+    "BadgeID": 30106,
+    "TeamID": 3,
+    "Name": "身经百战荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_03",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 930,
+    "TaskList": [
+      70030006
+    ]
+  },
+  {
+    "BadgeID": 30107,
+    "TeamID": 3,
+    "Name": "身经百战荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_04",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 940,
+    "TaskList": [
+      70030007
+    ]
+  },
+  {
+    "BadgeID": 30108,
+    "TeamID": 3,
+    "Name": "身经百战荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_05",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 950,
+    "TaskList": [
+      70030008
+    ]
+  },
+  {
+    "BadgeID": 30109,
+    "TeamID": 3,
+    "Name": "战无不胜荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_03",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 890,
+    "TaskList": [
+      70030009
+    ]
+  },
+  {
+    "BadgeID": 30110,
+    "TeamID": 3,
+    "Name": "战无不胜荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_04",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 900,
+    "TaskList": [
+      70030010
+    ]
+  },
+  {
+    "BadgeID": 30111,
+    "TeamID": 3,
+    "Name": "战无不胜荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_05",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 910,
+    "TaskList": [
+      70030011
+    ]
+  },
+  {
+    "BadgeID": 30112,
+    "TeamID": 3,
+    "Name": "最佳选手奖章-七海Nana7mi·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_QIHAI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 830,
+    "TaskList": [
+      70030012
+    ]
+  },
+  {
+    "BadgeID": 30113,
+    "TeamID": 3,
+    "Name": "最佳选手奖章-七海Nana7mi·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_QIHAI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 840,
+    "TaskList": [
+      70030013
+    ]
+  },
+  {
+    "BadgeID": 30114,
+    "TeamID": 3,
+    "Name": "最佳选手奖章-七海Nana7mi·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_QIHAI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 850,
+    "TaskList": [
+      70030014
+    ]
+  },
+  {
+    "BadgeID": 30115,
+    "TeamID": 3,
+    "Name": "最佳选手奖章-恬豆发芽了·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 730,
+    "TaskList": [
+      70030015
+    ]
+  },
+  {
+    "BadgeID": 30116,
+    "TeamID": 3,
+    "Name": "最佳选手奖章-恬豆发芽了·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 740,
+    "TaskList": [
+      70030016
+    ]
+  },
+  {
+    "BadgeID": 30117,
+    "TeamID": 3,
+    "Name": "最佳选手奖章-恬豆发芽了·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 750,
+    "TaskList": [
+      70030017
+    ]
+  },
+  {
+    "BadgeID": 40101,
+    "TeamID": 4,
+    "Name": "教练之星荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_02",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 960,
+    "TaskList": [
+      70040001
+    ]
+  },
+  {
+    "BadgeID": 40102,
+    "TeamID": 4,
+    "Name": "教练之星荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_03",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 970,
+    "TaskList": [
+      70040002
+    ]
+  },
+  {
+    "BadgeID": 40103,
+    "TeamID": 4,
+    "Name": "教练之星荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_04",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 980,
+    "TaskList": [
+      70040003
+    ]
+  },
+  {
+    "BadgeID": 40104,
+    "TeamID": 4,
+    "Name": "教练之星荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_05",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 990,
+    "TaskList": [
+      70040004
+    ]
+  },
+  {
+    "BadgeID": 40105,
+    "TeamID": 4,
+    "Name": "身经百战荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_02",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 920,
+    "TaskList": [
+      70040005
+    ]
+  },
+  {
+    "BadgeID": 40106,
+    "TeamID": 4,
+    "Name": "身经百战荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_03",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 930,
+    "TaskList": [
+      70040006
+    ]
+  },
+  {
+    "BadgeID": 40107,
+    "TeamID": 4,
+    "Name": "身经百战荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_04",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 940,
+    "TaskList": [
+      70040007
+    ]
+  },
+  {
+    "BadgeID": 40108,
+    "TeamID": 4,
+    "Name": "身经百战荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_05",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 950,
+    "TaskList": [
+      70040008
+    ]
+  },
+  {
+    "BadgeID": 40109,
+    "TeamID": 4,
+    "Name": "战无不胜荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_03",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 890,
+    "TaskList": [
+      70040009
+    ]
+  },
+  {
+    "BadgeID": 40110,
+    "TeamID": 4,
+    "Name": "战无不胜荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_04",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 900,
+    "TaskList": [
+      70040010
+    ]
+  },
+  {
+    "BadgeID": 40111,
+    "TeamID": 4,
+    "Name": "战无不胜荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_05",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 910,
+    "TaskList": [
+      70040011
+    ]
+  },
+  {
+    "BadgeID": 40112,
+    "TeamID": 4,
+    "Name": "最佳选手奖章-恬豆发芽了·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 630,
+    "TaskList": [
+      70040012
+    ]
+  },
+  {
+    "BadgeID": 40113,
+    "TeamID": 4,
+    "Name": "最佳选手奖章-恬豆发芽了·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 640,
+    "TaskList": [
+      70040013
+    ]
+  },
+  {
+    "BadgeID": 40114,
+    "TeamID": 4,
+    "Name": "最佳选手奖章-恬豆发芽了·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 650,
+    "TaskList": [
+      70040014
+    ]
+  },
+  {
+    "BadgeID": 40115,
+    "TeamID": 4,
+    "Name": "最佳选手奖章-东爱璃Lovely·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_DONGAILI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 730,
+    "TaskList": [
+      70040015
+    ]
+  },
+  {
+    "BadgeID": 40116,
+    "TeamID": 4,
+    "Name": "最佳选手奖章-东爱璃Lovely·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_DONGAILI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 740,
+    "TaskList": [
+      70040016
+    ]
+  },
+  {
+    "BadgeID": 40117,
+    "TeamID": 4,
+    "Name": "最佳选手奖章-东爱璃Lovely·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_DONGAILI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 750,
+    "TaskList": [
+      70040017
+    ]
+  },
+  {
+    "BadgeID": 40118,
+    "TeamID": 4,
+    "Name": "最佳选手奖章-白神遥Haruka·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_BAISHENYAO_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 830,
+    "TaskList": [
+      70040018
+    ]
+  },
+  {
+    "BadgeID": 40119,
+    "TeamID": 4,
+    "Name": "最佳选手奖章-白神遥Haruka·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_BAISHENYAO_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 840,
+    "TaskList": [
+      70040019
+    ]
+  },
+  {
+    "BadgeID": 40120,
+    "TeamID": 4,
+    "Name": "最佳选手奖章-白神遥Haruka·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_BAISHENYAO_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 850,
+    "TaskList": [
+      70040020
+    ]
+  },
+  {
+    "BadgeID": 40121,
+    "TeamID": 4,
+    "Name": "最佳选手奖章-早稻叽·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZAODAOJI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 530,
+    "TaskList": [
+      70040021
+    ]
+  },
+  {
+    "BadgeID": 40122,
+    "TeamID": 4,
+    "Name": "最佳选手奖章-早稻叽·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZAODAOJI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 540,
+    "TaskList": [
+      70040022
+    ]
+  },
+  {
+    "BadgeID": 40123,
+    "TeamID": 4,
+    "Name": "最佳选手奖章-早稻叽·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZAODAOJI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 550,
+    "TaskList": [
+      70040023
+    ]
+  },
+  {
+    "BadgeID": 50101,
+    "TeamID": 5,
+    "Name": "教练之星荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_02",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 960,
+    "TaskList": [
+      70050001
+    ]
+  },
+  {
+    "BadgeID": 50102,
+    "TeamID": 5,
+    "Name": "教练之星荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_03",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 970,
+    "TaskList": [
+      70050002
+    ]
+  },
+  {
+    "BadgeID": 50103,
+    "TeamID": 5,
+    "Name": "教练之星荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_04",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 980,
+    "TaskList": [
+      70050003
+    ]
+  },
+  {
+    "BadgeID": 50104,
+    "TeamID": 5,
+    "Name": "教练之星荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_05",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 990,
+    "TaskList": [
+      70050004
+    ]
+  },
+  {
+    "BadgeID": 50105,
+    "TeamID": 5,
+    "Name": "身经百战荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_02",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 920,
+    "TaskList": [
+      70050005
+    ]
+  },
+  {
+    "BadgeID": 50106,
+    "TeamID": 5,
+    "Name": "身经百战荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_03",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 930,
+    "TaskList": [
+      70050006
+    ]
+  },
+  {
+    "BadgeID": 50107,
+    "TeamID": 5,
+    "Name": "身经百战荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_04",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 940,
+    "TaskList": [
+      70050007
+    ]
+  },
+  {
+    "BadgeID": 50108,
+    "TeamID": 5,
+    "Name": "身经百战荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_05",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 950,
+    "TaskList": [
+      70050008
+    ]
+  },
+  {
+    "BadgeID": 50109,
+    "TeamID": 5,
+    "Name": "战无不胜荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_03",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 890,
+    "TaskList": [
+      70050009
+    ]
+  },
+  {
+    "BadgeID": 50110,
+    "TeamID": 5,
+    "Name": "战无不胜荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_04",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 900,
+    "TaskList": [
+      70050010
+    ]
+  },
+  {
+    "BadgeID": 50111,
+    "TeamID": 5,
+    "Name": "战无不胜荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_05",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 910,
+    "TaskList": [
+      70050011
+    ]
+  },
+  {
+    "BadgeID": 50112,
+    "TeamID": 5,
+    "Name": "最佳选手奖章-早稻叽·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZAODAOJI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 630,
+    "TaskList": [
+      70050012
+    ]
+  },
+  {
+    "BadgeID": 50113,
+    "TeamID": 5,
+    "Name": "最佳选手奖章-早稻叽·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZAODAOJI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 640,
+    "TaskList": [
+      70050013
+    ]
+  },
+  {
+    "BadgeID": 50114,
+    "TeamID": 5,
+    "Name": "最佳选手奖章-早稻叽·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZAODAOJI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 650,
+    "TaskList": [
+      70050014
+    ]
+  },
+  {
+    "BadgeID": 50115,
+    "TeamID": 5,
+    "Name": "最佳选手奖章-折原露露·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZHEYUANLULU_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 530,
+    "TaskList": [
+      70050015
+    ]
+  },
+  {
+    "BadgeID": 50116,
+    "TeamID": 5,
+    "Name": "最佳选手奖章-折原露露·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZHEYUANLULU_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 540,
+    "TaskList": [
+      70050016
+    ]
+  },
+  {
+    "BadgeID": 50117,
+    "TeamID": 5,
+    "Name": "最佳选手奖章-折原露露·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZHEYUANLULU_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 550,
+    "TaskList": [
+      70050017
+    ]
+  },
+  {
+    "BadgeID": 50118,
+    "TeamID": 5,
+    "Name": "最佳选手奖章-雪糕cheese·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUEGAO_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 730,
+    "TaskList": [
+      70050018
+    ]
+  },
+  {
+    "BadgeID": 50119,
+    "TeamID": 5,
+    "Name": "最佳选手奖章-雪糕cheese·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUEGAO_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 740,
+    "TaskList": [
+      70050019
+    ]
+  },
+  {
+    "BadgeID": 50120,
+    "TeamID": 5,
+    "Name": "最佳选手奖章-雪糕cheese·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUEGAO_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 750,
+    "TaskList": [
+      70050020
+    ]
+  },
+  {
+    "BadgeID": 50121,
+    "TeamID": 5,
+    "Name": "最佳选手奖章-扇宝·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_SHANBAO_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 830,
+    "TaskList": [
+      70050021
+    ]
+  },
+  {
+    "BadgeID": 50122,
+    "TeamID": 5,
+    "Name": "最佳选手奖章-扇宝·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_SHANBAO_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 840,
+    "TaskList": [
+      70050022
+    ]
+  },
+  {
+    "BadgeID": 50123,
+    "TeamID": 5,
+    "Name": "最佳选手奖章-扇宝·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_SHANBAO_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 850,
+    "TaskList": [
+      70050023
+    ]
+  },
+  {
+    "BadgeID": 60101,
+    "TeamID": 6,
+    "Name": "教练之星荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_02",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 960,
+    "TaskList": [
+      70060001
+    ]
+  },
+  {
+    "BadgeID": 60102,
+    "TeamID": 6,
+    "Name": "教练之星荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_03",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 970,
+    "TaskList": [
+      70060002
+    ]
+  },
+  {
+    "BadgeID": 60103,
+    "TeamID": 6,
+    "Name": "教练之星荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_04",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 980,
+    "TaskList": [
+      70060003
+    ]
+  },
+  {
+    "BadgeID": 60104,
+    "TeamID": 6,
+    "Name": "教练之星荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_05",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 990,
+    "TaskList": [
+      70060004
+    ]
+  },
+  {
+    "BadgeID": 60105,
+    "TeamID": 6,
+    "Name": "身经百战荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_02",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 920,
+    "TaskList": [
+      70060005
+    ]
+  },
+  {
+    "BadgeID": 60106,
+    "TeamID": 6,
+    "Name": "身经百战荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_03",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 930,
+    "TaskList": [
+      70060006
+    ]
+  },
+  {
+    "BadgeID": 60107,
+    "TeamID": 6,
+    "Name": "身经百战荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_04",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 940,
+    "TaskList": [
+      70060007
+    ]
+  },
+  {
+    "BadgeID": 60108,
+    "TeamID": 6,
+    "Name": "身经百战荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_05",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 950,
+    "TaskList": [
+      70060008
+    ]
+  },
+  {
+    "BadgeID": 60109,
+    "TeamID": 6,
+    "Name": "战无不胜荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_03",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 890,
+    "TaskList": [
+      70060009
+    ]
+  },
+  {
+    "BadgeID": 60110,
+    "TeamID": 6,
+    "Name": "战无不胜荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_04",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 900,
+    "TaskList": [
+      70060010
+    ]
+  },
+  {
+    "BadgeID": 60111,
+    "TeamID": 6,
+    "Name": "战无不胜荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_05",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 910,
+    "TaskList": [
+      70060011
+    ]
+  },
+  {
+    "BadgeID": 60112,
+    "TeamID": 6,
+    "Name": "最佳选手奖章-东爱璃Lovely·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_DONGAILI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 730,
+    "TaskList": [
+      70060012
+    ]
+  },
+  {
+    "BadgeID": 60113,
+    "TeamID": 6,
+    "Name": "最佳选手奖章-东爱璃Lovely·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_DONGAILI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 740,
+    "TaskList": [
+      70060013
+    ]
+  },
+  {
+    "BadgeID": 60114,
+    "TeamID": 6,
+    "Name": "最佳选手奖章-东爱璃Lovely·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_DONGAILI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 750,
+    "TaskList": [
+      70060014
+    ]
+  },
+  {
+    "BadgeID": 60115,
+    "TeamID": 6,
+    "Name": "最佳选手奖章-白神遥Haruka·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_BAISHENYAO_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 830,
+    "TaskList": [
+      70060015
+    ]
+  },
+  {
+    "BadgeID": 60116,
+    "TeamID": 6,
+    "Name": "最佳选手奖章-白神遥Haruka·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_BAISHENYAO_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 840,
+    "TaskList": [
+      70060016
+    ]
+  },
+  {
+    "BadgeID": 60117,
+    "TeamID": 6,
+    "Name": "最佳选手奖章-白神遥Haruka·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_BAISHENYAO_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 850,
+    "TaskList": [
+      70060017
+    ]
+  },
+  {
+    "BadgeID": 60118,
+    "TeamID": 6,
+    "Name": "最佳选手奖章-折原露露·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZHEYUANLULU_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 630,
+    "TaskList": [
+      70060018
+    ]
+  },
+  {
+    "BadgeID": 60119,
+    "TeamID": 6,
+    "Name": "最佳选手奖章-折原露露·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZHEYUANLULU_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 640,
+    "TaskList": [
+      70060019
+    ]
+  },
+  {
+    "BadgeID": 60120,
+    "TeamID": 6,
+    "Name": "最佳选手奖章-折原露露·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZHEYUANLULU_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 650,
+    "TaskList": [
+      70060020
+    ]
+  },
+  {
+    "BadgeID": 70101,
+    "TeamID": 7,
+    "Name": "教练之星荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_02",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 960,
+    "TaskList": [
+      70070001
+    ]
+  },
+  {
+    "BadgeID": 70102,
+    "TeamID": 7,
+    "Name": "教练之星荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_03",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 970,
+    "TaskList": [
+      70070002
+    ]
+  },
+  {
+    "BadgeID": 70103,
+    "TeamID": 7,
+    "Name": "教练之星荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_04",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 980,
+    "TaskList": [
+      70070003
+    ]
+  },
+  {
+    "BadgeID": 70104,
+    "TeamID": 7,
+    "Name": "教练之星荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_05",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 990,
+    "TaskList": [
+      70070004
+    ]
+  },
+  {
+    "BadgeID": 70105,
+    "TeamID": 7,
+    "Name": "身经百战荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_02",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 920,
+    "TaskList": [
+      70070005
+    ]
+  },
+  {
+    "BadgeID": 70106,
+    "TeamID": 7,
+    "Name": "身经百战荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_03",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 930,
+    "TaskList": [
+      70070006
+    ]
+  },
+  {
+    "BadgeID": 70107,
+    "TeamID": 7,
+    "Name": "身经百战荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_04",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 940,
+    "TaskList": [
+      70070007
+    ]
+  },
+  {
+    "BadgeID": 70108,
+    "TeamID": 7,
+    "Name": "身经百战荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_05",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 950,
+    "TaskList": [
+      70070008
+    ]
+  },
+  {
+    "BadgeID": 70109,
+    "TeamID": 7,
+    "Name": "战无不胜荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_03",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 890,
+    "TaskList": [
+      70070009
+    ]
+  },
+  {
+    "BadgeID": 70110,
+    "TeamID": 7,
+    "Name": "战无不胜荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_04",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 900,
+    "TaskList": [
+      70070010
+    ]
+  },
+  {
+    "BadgeID": 70111,
+    "TeamID": 7,
+    "Name": "战无不胜荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_05",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 910,
+    "TaskList": [
+      70070011
+    ]
+  },
+  {
+    "BadgeID": 70112,
+    "TeamID": 7,
+    "Name": "最佳选手奖章-东爱璃Lovely·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_DONGAILI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 830,
+    "TaskList": [
+      70070012
+    ]
+  },
+  {
+    "BadgeID": 70113,
+    "TeamID": 7,
+    "Name": "最佳选手奖章-东爱璃Lovely·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_DONGAILI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 840,
+    "TaskList": [
+      70070013
+    ]
+  },
+  {
+    "BadgeID": 70114,
+    "TeamID": 7,
+    "Name": "最佳选手奖章-东爱璃Lovely·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_DONGAILI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 850,
+    "TaskList": [
+      70070014
+    ]
+  },
+  {
+    "BadgeID": 70115,
+    "TeamID": 7,
+    "Name": "最佳选手奖章-折原露露·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZHEYUANLULU_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 530,
+    "TaskList": [
+      70070015
+    ]
+  },
+  {
+    "BadgeID": 70116,
+    "TeamID": 7,
+    "Name": "最佳选手奖章-折原露露·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZHEYUANLULU_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 540,
+    "TaskList": [
+      70070016
+    ]
+  },
+  {
+    "BadgeID": 70117,
+    "TeamID": 7,
+    "Name": "最佳选手奖章-折原露露·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZHEYUANLULU_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 550,
+    "TaskList": [
+      70070017
+    ]
+  },
+  {
+    "BadgeID": 70118,
+    "TeamID": 7,
+    "Name": "最佳选手奖章-扇宝·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_SHANBAO_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 730,
+    "TaskList": [
+      70070018
+    ]
+  },
+  {
+    "BadgeID": 70119,
+    "TeamID": 7,
+    "Name": "最佳选手奖章-扇宝·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_SHANBAO_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 740,
+    "TaskList": [
+      70070019
+    ]
+  },
+  {
+    "BadgeID": 70120,
+    "TeamID": 7,
+    "Name": "最佳选手奖章-扇宝·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_SHANBAO_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 750,
+    "TaskList": [
+      70070020
+    ]
+  },
+  {
+    "BadgeID": 70121,
+    "TeamID": 7,
+    "Name": "最佳选手奖章-星瞳·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XINGTONG_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 630,
+    "TaskList": [
+      70070021
+    ]
+  },
+  {
+    "BadgeID": 70122,
+    "TeamID": 7,
+    "Name": "最佳选手奖章-星瞳·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XINGTONG_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 640,
+    "TaskList": [
+      70070022
+    ]
+  },
+  {
+    "BadgeID": 70123,
+    "TeamID": 7,
+    "Name": "最佳选手奖章-星瞳·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XINGTONG_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 650,
+    "TaskList": [
+      70070023
+    ]
+  },
+  {
+    "BadgeID": 80101,
+    "TeamID": 8,
+    "Name": "教练之星荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_02",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 960,
+    "TaskList": [
+      70080001
+    ]
+  },
+  {
+    "BadgeID": 80102,
+    "TeamID": 8,
+    "Name": "教练之星荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_03",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 970,
+    "TaskList": [
+      70080002
+    ]
+  },
+  {
+    "BadgeID": 80103,
+    "TeamID": 8,
+    "Name": "教练之星荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_04",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 980,
+    "TaskList": [
+      70080003
+    ]
+  },
+  {
+    "BadgeID": 80104,
+    "TeamID": 8,
+    "Name": "教练之星荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_05",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 990,
+    "TaskList": [
+      70080004
+    ]
+  },
+  {
+    "BadgeID": 80105,
+    "TeamID": 8,
+    "Name": "身经百战荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_02",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 920,
+    "TaskList": [
+      70080005
+    ]
+  },
+  {
+    "BadgeID": 80106,
+    "TeamID": 8,
+    "Name": "身经百战荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_03",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 930,
+    "TaskList": [
+      70080006
+    ]
+  },
+  {
+    "BadgeID": 80107,
+    "TeamID": 8,
+    "Name": "身经百战荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_04",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 940,
+    "TaskList": [
+      70080007
+    ]
+  },
+  {
+    "BadgeID": 80108,
+    "TeamID": 8,
+    "Name": "身经百战荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_05",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 950,
+    "TaskList": [
+      70080008
+    ]
+  },
+  {
+    "BadgeID": 80109,
+    "TeamID": 8,
+    "Name": "战无不胜荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_03",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 890,
+    "TaskList": [
+      70080009
+    ]
+  },
+  {
+    "BadgeID": 80110,
+    "TeamID": 8,
+    "Name": "战无不胜荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_04",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 900,
+    "TaskList": [
+      70080010
+    ]
+  },
+  {
+    "BadgeID": 80111,
+    "TeamID": 8,
+    "Name": "战无不胜荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_05",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 910,
+    "TaskList": [
+      70080011
+    ]
+  },
+  {
+    "BadgeID": 80112,
+    "TeamID": 8,
+    "Name": "最佳选手奖章-永雏塔菲·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TAFEI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 530,
+    "TaskList": [
+      70080012
+    ]
+  },
+  {
+    "BadgeID": 80113,
+    "TeamID": 8,
+    "Name": "最佳选手奖章-永雏塔菲·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TAFEI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 540,
+    "TaskList": [
+      70080013
+    ]
+  },
+  {
+    "BadgeID": 80114,
+    "TeamID": 8,
+    "Name": "最佳选手奖章-永雏塔菲·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TAFEI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 550,
+    "TaskList": [
+      70080014
+    ]
+  },
+  {
+    "BadgeID": 80115,
+    "TeamID": 8,
+    "Name": "最佳选手奖章-宣小纸不怕火·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUANXIAOZHI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 730,
+    "TaskList": [
+      70080015
+    ]
+  },
+  {
+    "BadgeID": 80116,
+    "TeamID": 8,
+    "Name": "最佳选手奖章-宣小纸不怕火·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUANXIAOZHI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 740,
+    "TaskList": [
+      70080016
+    ]
+  },
+  {
+    "BadgeID": 80117,
+    "TeamID": 8,
+    "Name": "最佳选手奖章-宣小纸不怕火·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUANXIAOZHI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 750,
+    "TaskList": [
+      70080017
+    ]
+  },
+  {
+    "BadgeID": 80118,
+    "TeamID": 8,
+    "Name": "最佳选手奖章-白神遥Haruka·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_BAISHENYAO_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 830,
+    "TaskList": [
+      70080018
+    ]
+  },
+  {
+    "BadgeID": 80119,
+    "TeamID": 8,
+    "Name": "最佳选手奖章-白神遥Haruka·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_BAISHENYAO_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 840,
+    "TaskList": [
+      70080019
+    ]
+  },
+  {
+    "BadgeID": 80120,
+    "TeamID": 8,
+    "Name": "最佳选手奖章-白神遥Haruka·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_BAISHENYAO_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 850,
+    "TaskList": [
+      70080020
+    ]
+  },
+  {
+    "BadgeID": 80121,
+    "TeamID": 8,
+    "Name": "最佳选手奖章-早稻叽·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZAODAOJI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 630,
+    "TaskList": [
+      70080021
+    ]
+  },
+  {
+    "BadgeID": 80122,
+    "TeamID": 8,
+    "Name": "最佳选手奖章-早稻叽·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZAODAOJI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 640,
+    "TaskList": [
+      70080022
+    ]
+  },
+  {
+    "BadgeID": 80123,
+    "TeamID": 8,
+    "Name": "最佳选手奖章-早稻叽·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZAODAOJI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 650,
+    "TaskList": [
+      70080023
+    ]
+  },
+  {
+    "BadgeID": 90101,
+    "TeamID": 9,
+    "Name": "教练之星荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_02",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 960,
+    "TaskList": [
+      70090001
+    ]
+  },
+  {
+    "BadgeID": 90102,
+    "TeamID": 9,
+    "Name": "教练之星荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_03",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 970,
+    "TaskList": [
+      70090002
+    ]
+  },
+  {
+    "BadgeID": 90103,
+    "TeamID": 9,
+    "Name": "教练之星荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_04",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 980,
+    "TaskList": [
+      70090003
+    ]
+  },
+  {
+    "BadgeID": 90104,
+    "TeamID": 9,
+    "Name": "教练之星荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_05",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 990,
+    "TaskList": [
+      70090004
+    ]
+  },
+  {
+    "BadgeID": 90105,
+    "TeamID": 9,
+    "Name": "身经百战荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_02",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 920,
+    "TaskList": [
+      70090005
+    ]
+  },
+  {
+    "BadgeID": 90106,
+    "TeamID": 9,
+    "Name": "身经百战荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_03",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 930,
+    "TaskList": [
+      70090006
+    ]
+  },
+  {
+    "BadgeID": 90107,
+    "TeamID": 9,
+    "Name": "身经百战荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_04",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 940,
+    "TaskList": [
+      70090007
+    ]
+  },
+  {
+    "BadgeID": 90108,
+    "TeamID": 9,
+    "Name": "身经百战荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_05",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 950,
+    "TaskList": [
+      70090008
+    ]
+  },
+  {
+    "BadgeID": 90109,
+    "TeamID": 9,
+    "Name": "战无不胜荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_03",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 890,
+    "TaskList": [
+      70090009
+    ]
+  },
+  {
+    "BadgeID": 90110,
+    "TeamID": 9,
+    "Name": "战无不胜荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_04",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 900,
+    "TaskList": [
+      70090010
+    ]
+  },
+  {
+    "BadgeID": 90111,
+    "TeamID": 9,
+    "Name": "战无不胜荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_05",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 910,
+    "TaskList": [
+      70090011
+    ]
+  },
+  {
+    "BadgeID": 90112,
+    "TeamID": 9,
+    "Name": "最佳选手奖章-星瞳·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XINGTONG_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 630,
+    "TaskList": [
+      70090012
+    ]
+  },
+  {
+    "BadgeID": 90113,
+    "TeamID": 9,
+    "Name": "最佳选手奖章-星瞳·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XINGTONG_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 640,
+    "TaskList": [
+      70090013
+    ]
+  },
+  {
+    "BadgeID": 90114,
+    "TeamID": 9,
+    "Name": "最佳选手奖章-星瞳·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XINGTONG_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 650,
+    "TaskList": [
+      70090014
+    ]
+  },
+  {
+    "BadgeID": 90115,
+    "TeamID": 9,
+    "Name": "最佳选手奖章-东爱璃Lovely·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_DONGAILI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 830,
+    "TaskList": [
+      70090015
+    ]
+  },
+  {
+    "BadgeID": 90116,
+    "TeamID": 9,
+    "Name": "最佳选手奖章-东爱璃Lovely·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_DONGAILI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 840,
+    "TaskList": [
+      70090016
+    ]
+  },
+  {
+    "BadgeID": 90117,
+    "TeamID": 9,
+    "Name": "最佳选手奖章-东爱璃Lovely·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_DONGAILI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 850,
+    "TaskList": [
+      70090017
+    ]
+  },
+  {
+    "BadgeID": 90118,
+    "TeamID": 9,
+    "Name": "最佳选手奖章-恬豆发芽了·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 730,
+    "TaskList": [
+      70090018
+    ]
+  },
+  {
+    "BadgeID": 90119,
+    "TeamID": 9,
+    "Name": "最佳选手奖章-恬豆发芽了·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 740,
+    "TaskList": [
+      70090019
+    ]
+  },
+  {
+    "BadgeID": 90120,
+    "TeamID": 9,
+    "Name": "最佳选手奖章-恬豆发芽了·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 750,
+    "TaskList": [
+      70090020
+    ]
+  },
+  {
+    "BadgeID": 90121,
+    "TeamID": 9,
+    "Name": "最佳选手奖章-宣小纸不怕火·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUANXIAOZHI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 530,
+    "TaskList": [
+      70090021
+    ]
+  },
+  {
+    "BadgeID": 90122,
+    "TeamID": 9,
+    "Name": "最佳选手奖章-宣小纸不怕火·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUANXIAOZHI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 540,
+    "TaskList": [
+      70090022
+    ]
+  },
+  {
+    "BadgeID": 90123,
+    "TeamID": 9,
+    "Name": "最佳选手奖章-宣小纸不怕火·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUANXIAOZHI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 550,
+    "TaskList": [
+      70090023
+    ]
+  },
+  {
+    "BadgeID": 100101,
+    "TeamID": 10,
+    "Name": "教练之星荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_02",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 960,
+    "TaskList": [
+      70100001
+    ]
+  },
+  {
+    "BadgeID": 100102,
+    "TeamID": 10,
+    "Name": "教练之星荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_03",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 970,
+    "TaskList": [
+      70100002
+    ]
+  },
+  {
+    "BadgeID": 100103,
+    "TeamID": 10,
+    "Name": "教练之星荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_04",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 980,
+    "TaskList": [
+      70100003
+    ]
+  },
+  {
+    "BadgeID": 100104,
+    "TeamID": 10,
+    "Name": "教练之星荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_05",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 990,
+    "TaskList": [
+      70100004
+    ]
+  },
+  {
+    "BadgeID": 100105,
+    "TeamID": 10,
+    "Name": "身经百战荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_02",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 920,
+    "TaskList": [
+      70100005
+    ]
+  },
+  {
+    "BadgeID": 100106,
+    "TeamID": 10,
+    "Name": "身经百战荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_03",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 930,
+    "TaskList": [
+      70100006
+    ]
+  },
+  {
+    "BadgeID": 100107,
+    "TeamID": 10,
+    "Name": "身经百战荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_04",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 940,
+    "TaskList": [
+      70100007
+    ]
+  },
+  {
+    "BadgeID": 100108,
+    "TeamID": 10,
+    "Name": "身经百战荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_05",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 950,
+    "TaskList": [
+      70100008
+    ]
+  },
+  {
+    "BadgeID": 100109,
+    "TeamID": 10,
+    "Name": "战无不胜荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_03",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 890,
+    "TaskList": [
+      70100009
+    ]
+  },
+  {
+    "BadgeID": 100110,
+    "TeamID": 10,
+    "Name": "战无不胜荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_04",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 900,
+    "TaskList": [
+      70100010
+    ]
+  },
+  {
+    "BadgeID": 100111,
+    "TeamID": 10,
+    "Name": "战无不胜荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_05",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 910,
+    "TaskList": [
+      70100011
+    ]
+  },
+  {
+    "BadgeID": 100112,
+    "TeamID": 10,
+    "Name": "最佳选手奖章-雫るる·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_KULULU_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 830,
+    "TaskList": [
+      70100012
+    ]
+  },
+  {
+    "BadgeID": 100113,
+    "TeamID": 10,
+    "Name": "最佳选手奖章-雫るる·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_KULULU_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 840,
+    "TaskList": [
+      70100013
+    ]
+  },
+  {
+    "BadgeID": 100114,
+    "TeamID": 10,
+    "Name": "最佳选手奖章-雫るる·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_KULULU_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 850,
+    "TaskList": [
+      70100014
+    ]
+  },
+  {
+    "BadgeID": 100115,
+    "TeamID": 10,
+    "Name": "最佳选手奖章-永雏塔菲·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TAFEI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 530,
+    "TaskList": [
+      70100015
+    ]
+  },
+  {
+    "BadgeID": 100116,
+    "TeamID": 10,
+    "Name": "最佳选手奖章-永雏塔菲·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TAFEI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 540,
+    "TaskList": [
+      70100016
+    ]
+  },
+  {
+    "BadgeID": 100117,
+    "TeamID": 10,
+    "Name": "最佳选手奖章-永雏塔菲·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TAFEI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 550,
+    "TaskList": [
+      70100017
+    ]
+  },
+  {
+    "BadgeID": 100118,
+    "TeamID": 10,
+    "Name": "最佳选手奖章-雪糕cheese·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUEGAO_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 630,
+    "TaskList": [
+      70100018
+    ]
+  },
+  {
+    "BadgeID": 100119,
+    "TeamID": 10,
+    "Name": "最佳选手奖章-雪糕cheese·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUEGAO_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 640,
+    "TaskList": [
+      70100019
+    ]
+  },
+  {
+    "BadgeID": 100120,
+    "TeamID": 10,
+    "Name": "最佳选手奖章-雪糕cheese·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUEGAO_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 650,
+    "TaskList": [
+      70100020
+    ]
+  },
+  {
+    "BadgeID": 100121,
+    "TeamID": 10,
+    "Name": "最佳选手奖章-宣小纸不怕火·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUANXIAOZHI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 730,
+    "TaskList": [
+      70100021
+    ]
+  },
+  {
+    "BadgeID": 100122,
+    "TeamID": 10,
+    "Name": "最佳选手奖章-宣小纸不怕火·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUANXIAOZHI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 740,
+    "TaskList": [
+      70100022
+    ]
+  },
+  {
+    "BadgeID": 100123,
+    "TeamID": 10,
+    "Name": "最佳选手奖章-宣小纸不怕火·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUANXIAOZHI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 750,
+    "TaskList": [
+      70100023
+    ]
+  },
+  {
+    "BadgeID": 110101,
+    "TeamID": 11,
+    "Name": "教练之星荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_02",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 960,
+    "TaskList": [
+      70110001
+    ]
+  },
+  {
+    "BadgeID": 110102,
+    "TeamID": 11,
+    "Name": "教练之星荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_03",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 970,
+    "TaskList": [
+      70110002
+    ]
+  },
+  {
+    "BadgeID": 110103,
+    "TeamID": 11,
+    "Name": "教练之星荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_04",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 980,
+    "TaskList": [
+      70110003
+    ]
+  },
+  {
+    "BadgeID": 110104,
+    "TeamID": 11,
+    "Name": "教练之星荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_05",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 990,
+    "TaskList": [
+      70110004
+    ]
+  },
+  {
+    "BadgeID": 110105,
+    "TeamID": 11,
+    "Name": "身经百战荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_02",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 920,
+    "TaskList": [
+      70110005
+    ]
+  },
+  {
+    "BadgeID": 110106,
+    "TeamID": 11,
+    "Name": "身经百战荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_03",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 930,
+    "TaskList": [
+      70110006
+    ]
+  },
+  {
+    "BadgeID": 110107,
+    "TeamID": 11,
+    "Name": "身经百战荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_04",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 940,
+    "TaskList": [
+      70110007
+    ]
+  },
+  {
+    "BadgeID": 110108,
+    "TeamID": 11,
+    "Name": "身经百战荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_05",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 950,
+    "TaskList": [
+      70110008
+    ]
+  },
+  {
+    "BadgeID": 110109,
+    "TeamID": 11,
+    "Name": "战无不胜荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_03",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 890,
+    "TaskList": [
+      70110009
+    ]
+  },
+  {
+    "BadgeID": 110110,
+    "TeamID": 11,
+    "Name": "战无不胜荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_04",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 900,
+    "TaskList": [
+      70110010
+    ]
+  },
+  {
+    "BadgeID": 110111,
+    "TeamID": 11,
+    "Name": "战无不胜荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_05",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 910,
+    "TaskList": [
+      70110011
+    ]
+  },
+  {
+    "BadgeID": 110112,
+    "TeamID": 11,
+    "Name": "最佳选手奖章-恬豆发芽了·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 730,
+    "TaskList": [
+      70110012
+    ]
+  },
+  {
+    "BadgeID": 110113,
+    "TeamID": 11,
+    "Name": "最佳选手奖章-恬豆发芽了·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 740,
+    "TaskList": [
+      70110013
+    ]
+  },
+  {
+    "BadgeID": 110114,
+    "TeamID": 11,
+    "Name": "最佳选手奖章-恬豆发芽了·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_TIANDOU_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 750,
+    "TaskList": [
+      70110014
+    ]
+  },
+  {
+    "BadgeID": 110115,
+    "TeamID": 11,
+    "Name": "最佳选手奖章-白神遥Haruka·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_BAISHENYAO_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 830,
+    "TaskList": [
+      70110015
+    ]
+  },
+  {
+    "BadgeID": 110116,
+    "TeamID": 11,
+    "Name": "最佳选手奖章-白神遥Haruka·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_BAISHENYAO_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 840,
+    "TaskList": [
+      70110016
+    ]
+  },
+  {
+    "BadgeID": 110117,
+    "TeamID": 11,
+    "Name": "最佳选手奖章-白神遥Haruka·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_BAISHENYAO_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 850,
+    "TaskList": [
+      70110017
+    ]
+  },
+  {
+    "BadgeID": 110118,
+    "TeamID": 11,
+    "Name": "最佳选手奖章-早稻叽·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZAODAOJI_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 530,
+    "TaskList": [
+      70110018
+    ]
+  },
+  {
+    "BadgeID": 110119,
+    "TeamID": 11,
+    "Name": "最佳选手奖章-早稻叽·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZAODAOJI_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 540,
+    "TaskList": [
+      70110019
+    ]
+  },
+  {
+    "BadgeID": 110120,
+    "TeamID": 11,
+    "Name": "最佳选手奖章-早稻叽·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_ZAODAOJI_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 550,
+    "TaskList": [
+      70110020
+    ]
+  },
+  {
+    "BadgeID": 110121,
+    "TeamID": 11,
+    "Name": "最佳选手奖章-雪糕cheese·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUEGAO_03",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 630,
+    "TaskList": [
+      70110021
+    ]
+  },
+  {
+    "BadgeID": 110122,
+    "TeamID": 11,
+    "Name": "最佳选手奖章-雪糕cheese·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUEGAO_04",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 640,
+    "TaskList": [
+      70110022
+    ]
+  },
+  {
+    "BadgeID": 110123,
+    "TeamID": 11,
+    "Name": "最佳选手奖章-雪糕cheese·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_MVP_XUEGAO_05",
+    "Desc": "授予在比赛中表现优异、发挥核心作用的选手。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 650,
+    "TaskList": [
+      70110023
+    ]
+  },
+  {
+    "BadgeID": 9990101,
+    "TeamID": 999,
+    "Name": "教练之星荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_02",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 960,
+    "TaskList": [
+      79990001
+    ]
+  },
+  {
+    "BadgeID": 9990102,
+    "TeamID": 999,
+    "Name": "教练之星荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_03",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 970,
+    "TaskList": [
+      79990002
+    ]
+  },
+  {
+    "BadgeID": 9990103,
+    "TeamID": 999,
+    "Name": "教练之星荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_04",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 980,
+    "TaskList": [
+      79990003
+    ]
+  },
+  {
+    "BadgeID": 9990104,
+    "TeamID": 999,
+    "Name": "教练之星荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_COACH_05",
+    "Desc": "授予带领战队取得佳绩的教练，以表彰其对虚环战队建设的贡献。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 990,
+    "TaskList": [
+      79990004
+    ]
+  },
+  {
+    "BadgeID": 9990105,
+    "TeamID": 999,
+    "Name": "身经百战荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_02",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 920,
+    "TaskList": [
+      79990005
+    ]
+  },
+  {
+    "BadgeID": 9990106,
+    "TeamID": 999,
+    "Name": "身经百战荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_03",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 930,
+    "TaskList": [
+      79990006
+    ]
+  },
+  {
+    "BadgeID": 9990107,
+    "TeamID": 999,
+    "Name": "身经百战荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_04",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 940,
+    "TaskList": [
+      79990007
+    ]
+  },
+  {
+    "BadgeID": 9990108,
+    "TeamID": 999,
+    "Name": "身经百战荣耀勋章·铂金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_WIN_05",
+    "Desc": "授予历经无数赛事考验，始终保持稳定竞技状态的战队，见证每一场全力以赴的赛场征程。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 950,
+    "TaskList": [
+      79990008
+    ]
+  },
+  {
+    "BadgeID": 9990109,
+    "TeamID": 999,
+    "Name": "战无不胜荣耀勋章·青铜",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_03",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 890,
+    "TaskList": [
+      79990009
+    ]
+  },
+  {
+    "BadgeID": 9990110,
+    "TeamID": 999,
+    "Name": "战无不胜荣耀勋章·白银",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_04",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 900,
+    "TaskList": [
+      79990010
+    ]
+  },
+  {
+    "BadgeID": 9990111,
+    "TeamID": 999,
+    "Name": "战无不胜荣耀勋章·黄金",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_PVP_STREAK_05",
+    "Desc": "授予在赛事中创下连胜记录，面对任何对手都能保持绝对压制力，从未轻易折戟的战队。",
+    "BadgeAwardType": 1,
+    "ItemTextID": 0,
+    "Order": 910,
+    "TaskList": [
+      79990011
+    ]
+  },
+  {
+    "BadgeID": 999990101,
+    "TeamID": 99999,
+    "Name": "「满月回」测试纪念勋章",
+    "IconName": "ICON_ITEM_GLORY_MEDAL_TEST2_04",
+    "Desc": "参与了「满月回」测试的共演证明。",
+    "BadgeAwardType": 0,
+    "ItemTextID": 1500212,
+    "Order": 10,
+    "TaskList": []
+  }
+]

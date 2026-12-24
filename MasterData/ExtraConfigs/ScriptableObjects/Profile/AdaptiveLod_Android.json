@@ -1,0 +1,619 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4922770403770971933
+  },
+  "m_Name": "AdaptiveLod_Android",
+  "qualityChangeCooldown": 10.0,
+  "AdaptiveLodList": [
+    {
+      "mute": 1,
+      "lodType": 0,
+      "platforms": 7,
+      "formFactors": 3,
+      "impactSceneType": 0,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [],
+      "settingDownSteps": 1,
+      "visImpactLv": 4,
+      "triggerDatas": [
+        {
+          "conditionType": 5,
+          "triggerDownValue": 55,
+          "triggerUpValue": 58,
+          "triggerDownThermalStatus": 0,
+          "triggerDownHeadroom": 0.75,
+          "downHoldTime": 0.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.550000011920929,
+          "upHoldTime": 0.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 2.0
+    },
+    {
+      "mute": 0,
+      "lodType": 3,
+      "platforms": 1,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 12,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 3,
+          "triggerDownHeadroom": 0.9300000071525574,
+          "downHoldTime": 5.0,
+          "triggerUpThermalStatus": 2,
+          "triggerUpHeadroom": 0.8500000238418579,
+          "upHoldTime": 15.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 1,
+      "lodType": 1,
+      "platforms": 1,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 12,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 2,
+          "triggerDownHeadroom": 0.8500000238418579,
+          "downHoldTime": 5.0,
+          "triggerUpThermalStatus": 1,
+          "triggerUpHeadroom": 0.7799999713897705,
+          "upHoldTime": 15.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 0,
+      "lodType": 4,
+      "platforms": 1,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 12,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 1,
+          "triggerDownHeadroom": 0.7200000286102295,
+          "downHoldTime": 5.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.6600000262260437,
+          "upHoldTime": 15.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 0,
+      "lodType": 6,
+      "platforms": 1,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [
+        13
+      ],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 12,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 1,
+          "triggerDownHeadroom": 0.7799999713897705,
+          "downHoldTime": 8.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.7200000286102295,
+          "upHoldTime": 15.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 0,
+      "lodType": 6,
+      "platforms": 1,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [
+        14
+      ],
+      "settingDownSteps": 2,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 12,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 1,
+          "triggerDownHeadroom": 0.7799999713897705,
+          "downHoldTime": 8.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.7200000286102295,
+          "upHoldTime": 15.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 0,
+      "lodType": 6,
+      "platforms": 1,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [
+        12
+      ],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 12,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 1,
+          "triggerDownHeadroom": 0.7200000286102295,
+          "downHoldTime": 5.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.6600000262260437,
+          "upHoldTime": 15.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 0,
+      "lodType": 6,
+      "platforms": 1,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [
+        4,
+        5,
+        18,
+        2
+      ],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 12,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 1,
+          "triggerDownHeadroom": 0.75,
+          "downHoldTime": 8.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.6899999976158142,
+          "upHoldTime": 15.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 0,
+      "lodType": 6,
+      "platforms": 1,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [
+        10
+      ],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 12,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 1,
+          "triggerDownHeadroom": 0.7200000286102295,
+          "downHoldTime": 5.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.6600000262260437,
+          "upHoldTime": 15.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 0,
+      "lodType": 6,
+      "platforms": 1,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [
+        3
+      ],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 12,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 1,
+          "triggerDownHeadroom": 0.7799999713897705,
+          "downHoldTime": 8.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.7200000286102295,
+          "upHoldTime": 15.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 0,
+      "lodType": 3,
+      "platforms": 2,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 8,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 3,
+          "triggerDownHeadroom": 0.9300000071525574,
+          "downHoldTime": 5.0,
+          "triggerUpThermalStatus": 2,
+          "triggerUpHeadroom": 0.8500000238418579,
+          "upHoldTime": 10.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 1,
+      "lodType": 1,
+      "platforms": 2,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 8,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 2,
+          "triggerDownHeadroom": 0.8500000238418579,
+          "downHoldTime": 4.0,
+          "triggerUpThermalStatus": 1,
+          "triggerUpHeadroom": 0.7799999713897705,
+          "upHoldTime": 4.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 1,
+      "lodType": 4,
+      "platforms": 2,
+      "formFactors": 3,
+      "impactSceneType": 2,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 8,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 1,
+          "triggerDownHeadroom": 0.7200000286102295,
+          "downHoldTime": 5.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.6600000262260437,
+          "upHoldTime": 5.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 0,
+      "lodType": 6,
+      "platforms": 2,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [
+        13
+      ],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 8,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 1,
+          "triggerDownHeadroom": 0.7799999713897705,
+          "downHoldTime": 11.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.7200000286102295,
+          "upHoldTime": 5.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 0,
+      "lodType": 6,
+      "platforms": 2,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [
+        14
+      ],
+      "settingDownSteps": 2,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 8,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 1,
+          "triggerDownHeadroom": 0.7799999713897705,
+          "downHoldTime": 11.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.7200000286102295,
+          "upHoldTime": 5.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 0,
+      "lodType": 6,
+      "platforms": 2,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [
+        12
+      ],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 8,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 1,
+          "triggerDownHeadroom": 0.7200000286102295,
+          "downHoldTime": 5.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.6600000262260437,
+          "upHoldTime": 5.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 0,
+      "lodType": 6,
+      "platforms": 2,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [
+        4,
+        5,
+        18,
+        2
+      ],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 8,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 1,
+          "triggerDownHeadroom": 0.75,
+          "downHoldTime": 8.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.6899999976158142,
+          "upHoldTime": 5.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 0,
+      "lodType": 6,
+      "platforms": 2,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [
+        10
+      ],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 8,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 1,
+          "triggerDownHeadroom": 0.7200000286102295,
+          "downHoldTime": 5.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.6600000262260437,
+          "upHoldTime": 5.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    },
+    {
+      "mute": 0,
+      "lodType": 6,
+      "platforms": 2,
+      "formFactors": 3,
+      "impactSceneType": 3,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [
+        3
+      ],
+      "settingDownSteps": 1,
+      "visImpactLv": 0,
+      "triggerDatas": [
+        {
+          "conditionType": 8,
+          "triggerDownValue": 0,
+          "triggerUpValue": 0,
+          "triggerDownThermalStatus": 1,
+          "triggerDownHeadroom": 0.7799999713897705,
+          "downHoldTime": 11.0,
+          "triggerUpThermalStatus": 0,
+          "triggerUpHeadroom": 0.7200000286102295,
+          "upHoldTime": 5.0,
+          "customScore": 0,
+          "statisticsTime": 10,
+          "fpsPercentBaseLine": 0
+        }
+      ],
+      "upNeedTime": 0.0
+    }
+  ],
+  "VisImpactLvScoreList": [
+    {
+      "visImpactLv": 0,
+      "score": 10
+    },
+    {
+      "visImpactLv": 0,
+      "score": 10
+    },
+    {
+      "visImpactLv": 0,
+      "score": 10
+    },
+    {
+      "visImpactLv": 0,
+      "score": 10
+    },
+    {
+      "visImpactLv": 0,
+      "score": 10
+    }
+  ],
+  "PerformanceScoreList": []
+}

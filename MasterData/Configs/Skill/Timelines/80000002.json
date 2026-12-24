@@ -1,0 +1,88 @@
+{
+  "Id": 80000002,
+  "_defaultWrapMode": 0,
+  "_defaultStopMode": 0,
+  "_playbackSpeed": 4294967296,
+  "groups": [
+    {
+      "$type": "Game.Base.UniScript.TL.DirectorGroup",
+      "_tracks": [
+        {
+          "$type": "Game.Base.UniScript.TL.DirectorActionTrack",
+          "bConditionTrigger": false,
+          "bOnlyCheckOwner": false,
+          "evt": null,
+          "bEvtTrigger": false,
+          "_condition": null,
+          "_uid": -1068332988,
+          "_id": 1,
+          "_name": null,
+          "_active": true,
+          "_isLocked": false,
+          "_serializeActionClips": []
+        }
+      ],
+      "_isCollapsed": false,
+      "_active": true,
+      "_isLocked": false,
+      "_uid": -1421910991
+    },
+    {
+      "$type": "Game.Base.UniScript.TL.ActorGroup",
+      "_tracks": [
+        {
+          "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+          "bConditionTrigger": false,
+          "bOnlyCheckOwner": false,
+          "evt": null,
+          "bEvtTrigger": false,
+          "_condition": null,
+          "_uid": -910949508,
+          "_id": 13,
+          "_name": null,
+          "_active": true,
+          "_isLocked": false,
+          "_serializeActionClips": [
+            {
+              "$type": "VGame.UniScript.Impl.CLIP_TriggerChangeDef",
+              "_id": 101,
+              "_startTime": 0,
+              "_enable": true,
+              "_length": 357921080,
+              "_uid": 192047684,
+              "bForceTrigger": true,
+              "ChangeID": 20002
+            }
+          ]
+        }
+      ],
+      "_isCollapsed": false,
+      "_active": true,
+      "_isLocked": false,
+      "_uid": 1836210059,
+      "_name": null,
+      "Id": 1,
+      "_actor": {
+        "$type": "VGame.Battle.Model.SerializableUnit",
+        "configId": 90005001
+      },
+      "_referenceMode": 0,
+      "_initialCoordinates": 0,
+      "_initialLocalPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "_initialLocalRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "_displayVirtualMeshGizmo": true,
+      "_bEnemy": false,
+      "_bGeneral": false,
+      "_teamIdx": 0
+    }
+  ],
+  "_length": 357921080
+}

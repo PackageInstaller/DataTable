@@ -1,0 +1,47 @@
+[
+  {
+    "PrevSystemDomain": 101,
+    "NextSystemDomain": -1,
+    "AudioSignal": 600001,
+    "AudioList": [
+      {
+        "BankName": "init_audio",
+        "EventName": "stop_audio_login",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "PrevSystemDomain": -1,
+    "NextSystemDomain": 101,
+    "AudioSignal": 600002,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_global",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "PrevSystemDomain": 2,
+    "NextSystemDomain": 1,
+    "AudioSignal": 600001,
+    "AudioList": [
+      {
+        "BankName": "music_common_event",
+        "EventName": "stop_music_narrative",
+        "StateGroupName": "",
+        "StateName": "",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  }
+]

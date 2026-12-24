@@ -1,0 +1,214 @@
+{
+  "info": {
+    "teamName": "",
+    "selectBoardIdx": 0,
+    "boardList": [
+      {
+        "boardID": 13001,
+        "ChessData": [
+          {
+            "pos": {
+              "x": 2,
+              "y": 2
+            },
+            "info": {
+              "id": 90004001,
+              "level": 1,
+              "instanceID": 1001,
+              "bCommodity": false
+            },
+            "idx": 1
+          },
+          {
+            "pos": {
+              "x": 1,
+              "y": 2
+            },
+            "info": {
+              "id": 91202,
+              "level": 1,
+              "instanceID": 1004,
+              "bCommodity": false
+            },
+            "idx": 2
+          },
+          {
+            "pos": {
+              "x": 1,
+              "y": 3
+            },
+            "info": {
+              "id": 91401,
+              "level": 1,
+              "instanceID": 1009,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 2,
+              "y": 1
+            },
+            "info": {
+              "id": 92201,
+              "level": 1,
+              "instanceID": 1010,
+              "bCommodity": false
+            },
+            "idx": 0
+          }
+        ],
+        "ReleaseList": [
+          {
+            "x": 1,
+            "y": 2
+          },
+          {
+            "x": 1,
+            "y": 3
+          },
+          {
+            "x": 2,
+            "y": 1
+          }
+        ],
+        "characterBuildData": {
+          "1": {
+            "vTypeList": {
+              "90003001": {
+                "curStyleID": 1
+              }
+            },
+            "curVTypeID": [
+              90003001
+            ]
+          },
+          "2": {
+            "vTypeList": {
+              "90004001": {
+                "curStyleID": 1
+              }
+            },
+            "curVTypeID": [
+              90004001
+            ]
+          },
+          "3": {
+            "vTypeList": {
+              "90005001": {
+                "curStyleID": 1
+              }
+            },
+            "curVTypeID": [
+              90005001
+            ]
+          }
+        },
+        "FeatureList": [],
+        "TacticList": []
+      }
+    ],
+    "allChess": [
+      {
+        "id": 90003001,
+        "level": 1,
+        "instanceID": 1002,
+        "bCommodity": false
+      },
+      {
+        "id": 90004001,
+        "level": 1,
+        "instanceID": 1001,
+        "bCommodity": false
+      },
+      {
+        "id": 90005001,
+        "level": 1,
+        "instanceID": 1003,
+        "bCommodity": false
+      },
+      {
+        "id": 91202,
+        "level": 1,
+        "instanceID": 1004,
+        "bCommodity": false
+      },
+      {
+        "id": 91401,
+        "level": 1,
+        "instanceID": 1009,
+        "bCommodity": false
+      },
+      {
+        "id": 92201,
+        "level": 1,
+        "instanceID": 1010,
+        "bCommodity": false
+      }
+    ],
+    "characterVTypeList": {
+      "1": [
+        90003001
+      ],
+      "2": [
+        90004001
+      ],
+      "3": [
+        90005001
+      ]
+    },
+    "labels": []
+  },
+  "data": {
+    "data": {
+      "1": {
+        "ipid": 1,
+        "Attributes": {
+          "0": 100,
+          "1": 100,
+          "2": 100
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {},
+        "ExtraNumeric": []
+      },
+      "2": {
+        "ipid": 2,
+        "Attributes": {
+          "0": 100,
+          "1": 100,
+          "2": 100
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {},
+        "ExtraNumeric": []
+      },
+      "3": {
+        "ipid": 3,
+        "Attributes": {
+          "0": 120,
+          "1": 120,
+          "2": 80
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {},
+        "ExtraNumeric": []
+      }
+    },
+    "fans": 0,
+    "teamName": "新队伍",
+    "teamIcon": "四叶草",
+    "rankNameTextID": 0,
+    "rankLevel": 0,
+    "score": 0,
+    "CellsData": {},
+    "ExtraFeatures": []
+  }
+}

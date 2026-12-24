@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "defaultBoxType": 2,
+    "CostTokens": [
+      {
+        "Type": 1,
+        "bEnemy": true
+      },
+      {
+        "Type": 0,
+        "bEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "defaultBoxType": 3,
+    "CostTokens": [
+      {
+        "Type": 3,
+        "bEnemy": true
+      },
+      {
+        "Type": 2,
+        "bEnemy": false
+      }
+    ]
+  }
+]

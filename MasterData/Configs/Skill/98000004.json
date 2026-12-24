@@ -1,0 +1,2541 @@
+{
+  "name": "气口-PV2塔菲出场",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+        "_UID": "770a2c0a-f32f-429f-b68d-268b86c789a9",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.SwitchBonusSceneId",
+        "_UID": "8eac9ad9-ff6a-49dc-847c-ed5df0cb7ed0",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "comparisonOutputs": [
+          98000004
+        ],
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.GS_PlayTimeline",
+        "_UID": "e28b54b2-0c2e-4a80-80f5-4af32c0c137a",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "AssetType": 0,
+        "SubSkillIndex": 1,
+        "_persistentId": 0,
+        "enableEffectJsonOverride": false,
+        "effectJson": null,
+        "MTimeline": {
+          "Id": 0,
+          "_defaultWrapMode": 0,
+          "_defaultStopMode": 0,
+          "_playbackSpeed": 4294967296,
+          "groups": [
+            {
+              "$type": "Game.Base.UniScript.TL.DirectorGroup",
+              "_tracks": [
+                {
+                  "$type": "Game.Base.UniScript.TL.DirectorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": 1908005682,
+                  "_id": 1,
+                  "_name": null,
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": []
+                }
+              ],
+              "_isCollapsed": false,
+              "_active": true,
+              "_isLocked": false,
+              "_uid": 0
+            },
+            {
+              "$type": "Game.Base.UniScript.TL.ActorGroup",
+              "_tracks": [
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -1373350443,
+                  "_id": 2,
+                  "_name": "Cutscene Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_PlayCutscene",
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": -830368729,
+                      "res": "Cutscenes/Cutscene_6015.prefab",
+                      "bLockToCharacter": false,
+                      "cutsceneOffset": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                      },
+                      "cutsceneRotate": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                      },
+                      "blendStyle": 0,
+                      "blendTime": 0.0,
+                      "startTime": 0,
+                      "battleFinishTime": 0,
+                      "bFinishCutscene": false,
+                      "bPeaceSettle": false,
+                      "_length": 0,
+                      "bMoveWorldToBattleCenter": true
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_PlayCutscene",
+                      "_id": 2,
+                      "_startTime": 19470906752,
+                      "_enable": true,
+                      "_uid": -389290559,
+                      "res": "Cutscenes/Cutscene_6014.prefab",
+                      "bLockToCharacter": false,
+                      "cutsceneOffset": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                      },
+                      "cutsceneRotate": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                      },
+                      "blendStyle": 0,
+                      "blendTime": 0.0,
+                      "startTime": 0,
+                      "battleFinishTime": 0,
+                      "bFinishCutscene": false,
+                      "bPeaceSettle": false,
+                      "_length": 0,
+                      "bMoveWorldToBattleCenter": true
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -1093124980,
+                  "_id": 5,
+                  "_name": "脚本 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 2,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": -1572947753,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_SwitchUI",
+                          "_isUserDisabled": false,
+                          "bOpen": false,
+                          "noPlayAnimation": false
+                        },
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_RotationCorrection",
+                          "_isUserDisabled": true,
+                          "rotateTargetType": 0,
+                          "AngleLimit": 270,
+                          "Invert": false,
+                          "frames": 0,
+                          "bHurt": false
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": 45417946,
+                  "_id": 3,
+                  "_name": "脚本 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": 1946679877,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_HiddenSelf",
+                          "_isUserDisabled": false,
+                          "bForce": true,
+                          "bIgnoreEffect": true
+                        },
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_SwitchCharacterShow",
+                          "_isUserDisabled": false,
+                          "bOpen": false,
+                          "bMyTeam": false,
+                          "bIgnoreEff": false,
+                          "bIncludeOwner": false
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 2,
+                      "_startTime": 49751030120,
+                      "_enable": true,
+                      "_uid": 1858736669,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_SwitchCharacterShow",
+                          "_isUserDisabled": false,
+                          "bOpen": true,
+                          "bMyTeam": false,
+                          "bIgnoreEff": false,
+                          "bIncludeOwner": false
+                        },
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_ShowSelf",
+                          "_isUserDisabled": false
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 3,
+                      "_startTime": 43022113816,
+                      "_enable": true,
+                      "_uid": 1031413508,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_ShowBreakingDefense",
+                          "_isUserDisabled": false,
+                          "breakingDefenseType": 3,
+                          "MaxDuration": 1.0
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -399941860,
+                  "_id": 1,
+                  "_name": "动画 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": []
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": 222400298,
+                  "_id": 4,
+                  "_name": "GameObject Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": []
+                }
+              ],
+              "_isCollapsed": false,
+              "_active": true,
+              "_isLocked": false,
+              "_uid": 0,
+              "_name": null,
+              "Id": 2,
+              "_actor": {
+                "$type": "VGame.Battle.Model.SerializableUnit",
+                "configId": 90008001
+              },
+              "_referenceMode": 0,
+              "_initialCoordinates": 0,
+              "_initialLocalPosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "_initialLocalRotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "_displayVirtualMeshGizmo": true,
+              "_bEnemy": false,
+              "_bGeneral": false,
+              "_teamIdx": 0
+            }
+          ],
+          "_length": 49822614336
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.GS_PlayTimeline",
+        "_UID": "15d68410-b188-4b8d-8c55-eec93d76491e",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": null,
+        "AssetType": 0,
+        "SubSkillIndex": 0,
+        "_persistentId": 0,
+        "enableEffectJsonOverride": false,
+        "effectJson": null,
+        "MTimeline": {
+          "Id": 0,
+          "_defaultWrapMode": 0,
+          "_defaultStopMode": 0,
+          "_playbackSpeed": 4294967296,
+          "groups": [
+            {
+              "$type": "Game.Base.UniScript.TL.DirectorGroup",
+              "_tracks": [
+                {
+                  "$type": "Game.Base.UniScript.TL.DirectorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": 1908005682,
+                  "_id": 1,
+                  "_name": null,
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": []
+                }
+              ],
+              "_isCollapsed": false,
+              "_active": true,
+              "_isLocked": false,
+              "_uid": 0
+            },
+            {
+              "$type": "Game.Base.UniScript.TL.ActorGroup",
+              "_tracks": [
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -1373350443,
+                  "_id": 2,
+                  "_name": "脚本 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": []
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -1093124980,
+                  "_id": 5,
+                  "_name": "脚本 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 2,
+                      "_startTime": 5655153064,
+                      "_enable": true,
+                      "_uid": -1519108926,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_FoundFlashEx",
+                          "_isUserDisabled": false,
+                          "TeamIdx": 0,
+                          "configID": 0,
+                          "bEnemy": false,
+                          "SearchType": 0,
+                          "bChangePos": true,
+                          "offsetPos": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 42949672960
+                          },
+                          "bChangeRot": true,
+                          "offsetEuler": {
+                            "x": 0,
+                            "y": 773094113280,
+                            "z": 0
+                          }
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 3,
+                      "_startTime": 38583892424,
+                      "_enable": false,
+                      "_uid": 66734455,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_FoundFlashEx",
+                          "_isUserDisabled": false,
+                          "TeamIdx": 0,
+                          "configID": 0,
+                          "bEnemy": false,
+                          "SearchType": 0,
+                          "bChangePos": true,
+                          "offsetPos": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 42949672960
+                          },
+                          "bChangeRot": true,
+                          "offsetEuler": {
+                            "x": 0,
+                            "y": 773094113280,
+                            "z": 0
+                          }
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 4,
+                      "_startTime": 29850618072,
+                      "_enable": true,
+                      "_uid": -895998855,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_FoundFlashEx",
+                          "_isUserDisabled": false,
+                          "TeamIdx": 0,
+                          "configID": 90009001,
+                          "bEnemy": true,
+                          "SearchType": 2,
+                          "bChangePos": true,
+                          "offsetPos": {
+                            "x": 0,
+                            "y": 0,
+                            "z": -34359738368
+                          },
+                          "bChangeRot": true,
+                          "offsetEuler": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                          }
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": 45417946,
+                  "_id": 3,
+                  "_name": "动画相机 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_CameraAnimation",
+                      "_id": 3,
+                      "_startTime": 38583892424,
+                      "_enable": true,
+                      "_uid": 1936352857,
+                      "_camAnimeCruveKey_enemy": null,
+                      "_length": 5869905712,
+                      "_camAnimeCruveKey": "DongAiLi_10500000_Act_A_2815_Cam01_CAC.Asset",
+                      "type": 0,
+                      "modifiedTargetTransform": false,
+                      "bExitOnStop": true,
+                      "bChangeBlendIn": true,
+                      "blendInStyle": 0,
+                      "blendInTime": 0.0,
+                      "bSetNextCam": true,
+                      "NextCamConf": {
+                        "Type": 25,
+                        "CameraPosType": 2,
+                        "bLockPriority": false,
+                        "priority": 999,
+                        "bChangeMinLen": false,
+                        "minLen": 0.0,
+                        "bChangeMinAngle": false,
+                        "minAngle": 0.0,
+                        "bChangeFollowOffset": false,
+                        "followOffset": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeDamping": false,
+                        "damping": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeDutch": false,
+                        "dutch": 0.0,
+                        "bChangeTrackObjOffset": false,
+                        "trackObjOffset": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeScreenX": false,
+                        "screenX": 0.0,
+                        "bChangeSoftZoneWidth": false,
+                        "SoftZoneWidth": 0.0,
+                        "bChangeFOV": false,
+                        "fovMin": 0.0,
+                        "fovMax": 0.0,
+                        "bChangeBlend": true,
+                        "blendStyle": 1,
+                        "blendTime": 0.30000001192092896,
+                        "bForceExitAnimCam": false
+                      },
+                      "bIsPvpOpening": false,
+                      "startCutFrame": 0,
+                      "ignoreMidpointLookAtHeight": false,
+                      "midpointYOffset": 0.0,
+                      "reverseMidpointSide": false
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_CameraAnimation",
+                      "_id": 4,
+                      "_startTime": 44453798136,
+                      "_enable": true,
+                      "_uid": -1571755696,
+                      "_camAnimeCruveKey_enemy": null,
+                      "_length": 2362279128,
+                      "_camAnimeCruveKey": "DongAiLi_10500000_Act_A_2816_Cam01_CAC.Asset",
+                      "type": 0,
+                      "modifiedTargetTransform": false,
+                      "bExitOnStop": true,
+                      "bChangeBlendIn": true,
+                      "blendInStyle": 0,
+                      "blendInTime": 0.0,
+                      "bSetNextCam": true,
+                      "NextCamConf": {
+                        "Type": 25,
+                        "CameraPosType": 2,
+                        "bLockPriority": false,
+                        "priority": 999,
+                        "bChangeMinLen": false,
+                        "minLen": 0.0,
+                        "bChangeMinAngle": false,
+                        "minAngle": 0.0,
+                        "bChangeFollowOffset": false,
+                        "followOffset": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeDamping": false,
+                        "damping": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeDutch": false,
+                        "dutch": 0.0,
+                        "bChangeTrackObjOffset": false,
+                        "trackObjOffset": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeScreenX": false,
+                        "screenX": 0.0,
+                        "bChangeSoftZoneWidth": false,
+                        "SoftZoneWidth": 0.0,
+                        "bChangeFOV": false,
+                        "fovMin": 0.0,
+                        "fovMax": 0.0,
+                        "bChangeBlend": true,
+                        "blendStyle": 1,
+                        "blendTime": 0.30000001192092896,
+                        "bForceExitAnimCam": false
+                      },
+                      "bIsPvpOpening": false,
+                      "startCutFrame": 0,
+                      "ignoreMidpointLookAtHeight": false,
+                      "midpointYOffset": 0.0,
+                      "reverseMidpointSide": false
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_CameraAnimation",
+                      "_id": 5,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": -915505453,
+                      "_camAnimeCruveKey_enemy": null,
+                      "_length": 5583568848,
+                      "_camAnimeCruveKey": "DongAiLi_10500000_Act_A_2804_Cam01_CAC.Asset",
+                      "type": 0,
+                      "modifiedTargetTransform": false,
+                      "bExitOnStop": true,
+                      "bChangeBlendIn": true,
+                      "blendInStyle": 0,
+                      "blendInTime": 0.0,
+                      "bSetNextCam": true,
+                      "NextCamConf": {
+                        "Type": 25,
+                        "CameraPosType": 2,
+                        "bLockPriority": false,
+                        "priority": 999,
+                        "bChangeMinLen": false,
+                        "minLen": 0.0,
+                        "bChangeMinAngle": false,
+                        "minAngle": 0.0,
+                        "bChangeFollowOffset": false,
+                        "followOffset": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeDamping": false,
+                        "damping": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeDutch": false,
+                        "dutch": 0.0,
+                        "bChangeTrackObjOffset": false,
+                        "trackObjOffset": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeScreenX": false,
+                        "screenX": 0.0,
+                        "bChangeSoftZoneWidth": false,
+                        "SoftZoneWidth": 0.0,
+                        "bChangeFOV": false,
+                        "fovMin": 0.0,
+                        "fovMax": 0.0,
+                        "bChangeBlend": true,
+                        "blendStyle": 1,
+                        "blendTime": 0.30000001192092896,
+                        "bForceExitAnimCam": false
+                      },
+                      "bIsPvpOpening": false,
+                      "startCutFrame": 0,
+                      "ignoreMidpointLookAtHeight": false,
+                      "midpointYOffset": 0.0,
+                      "reverseMidpointSide": false
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_CameraAnimation",
+                      "_id": 6,
+                      "_startTime": 30136954936,
+                      "_enable": true,
+                      "_uid": 907749236,
+                      "_camAnimeCruveKey_enemy": null,
+                      "_length": 8446937488,
+                      "_camAnimeCruveKey": "DongAiLi_10500000_Act_A_2827_Cam01_CAC.Asset",
+                      "type": 0,
+                      "modifiedTargetTransform": false,
+                      "bExitOnStop": true,
+                      "bChangeBlendIn": true,
+                      "blendInStyle": 0,
+                      "blendInTime": 0.0,
+                      "bSetNextCam": false,
+                      "NextCamConf": {
+                        "Type": 25,
+                        "CameraPosType": 2,
+                        "bLockPriority": false,
+                        "priority": 999,
+                        "bChangeMinLen": false,
+                        "minLen": 0.0,
+                        "bChangeMinAngle": false,
+                        "minAngle": 0.0,
+                        "bChangeFollowOffset": false,
+                        "followOffset": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeDamping": false,
+                        "damping": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeDutch": false,
+                        "dutch": 0.0,
+                        "bChangeTrackObjOffset": false,
+                        "trackObjOffset": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeScreenX": false,
+                        "screenX": 0.0,
+                        "bChangeSoftZoneWidth": false,
+                        "SoftZoneWidth": 0.0,
+                        "bChangeFOV": false,
+                        "fovMin": 0.0,
+                        "fovMax": 0.0,
+                        "bChangeBlend": true,
+                        "blendStyle": 1,
+                        "blendTime": 0.30000001192092896,
+                        "bForceExitAnimCam": false
+                      },
+                      "bIsPvpOpening": false,
+                      "startCutFrame": 2,
+                      "ignoreMidpointLookAtHeight": false,
+                      "midpointYOffset": 0.0,
+                      "reverseMidpointSide": false
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -399941860,
+                  "_id": 1,
+                  "_name": "动画 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_PlayAnimation",
+                      "_id": 3,
+                      "_startTime": 29993786504,
+                      "_enable": true,
+                      "_uid": 1147108792,
+                      "overrideBlend": true,
+                      "_blendIn": 0,
+                      "startCutFrame": 0,
+                      "endCutFrame": 0,
+                      "_animationClipConfigId": 2827,
+                      "playEffect": true,
+                      "autoScaleTimeline": false,
+                      "useSpecialModel": false,
+                      "useCulling": false,
+                      "_animationClipConfigId_enemy": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_PlayAnimation",
+                      "_id": 4,
+                      "_startTime": 38583892424,
+                      "_enable": true,
+                      "_uid": 1911497032,
+                      "overrideBlend": true,
+                      "_blendIn": 0,
+                      "startCutFrame": 0,
+                      "endCutFrame": 0,
+                      "_animationClipConfigId": 2815,
+                      "playEffect": true,
+                      "autoScaleTimeline": false,
+                      "useSpecialModel": false,
+                      "useCulling": false,
+                      "_animationClipConfigId_enemy": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_PlayAnimation",
+                      "_id": 5,
+                      "_startTime": 44453798136,
+                      "_enable": true,
+                      "_uid": -1234122344,
+                      "overrideBlend": true,
+                      "_blendIn": 0,
+                      "startCutFrame": 0,
+                      "endCutFrame": 0,
+                      "_animationClipConfigId": 2816,
+                      "playEffect": true,
+                      "autoScaleTimeline": false,
+                      "useSpecialModel": false,
+                      "useCulling": false,
+                      "_animationClipConfigId_enemy": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_PlayAnimation",
+                      "_id": 6,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": 307629015,
+                      "overrideBlend": true,
+                      "_blendIn": 0,
+                      "startCutFrame": 0,
+                      "endCutFrame": 0,
+                      "_animationClipConfigId": 2804,
+                      "playEffect": true,
+                      "autoScaleTimeline": false,
+                      "useSpecialModel": false,
+                      "useCulling": false,
+                      "_animationClipConfigId_enemy": 0
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": 222400298,
+                  "_id": 4,
+                  "_name": "GameObject Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": []
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": -1325311879,
+                  "_id": 10,
+                  "_name": "脚本 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 1,
+                      "_startTime": 44596966568,
+                      "_enable": true,
+                      "_uid": 337726851,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_SwitchUI",
+                          "_isUserDisabled": false,
+                          "bOpen": true,
+                          "noPlayAnimation": false
+                        },
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_RotationCorrection",
+                          "_isUserDisabled": true,
+                          "rotateTargetType": 0,
+                          "AngleLimit": 270,
+                          "Invert": false,
+                          "frames": 0,
+                          "bHurt": false
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    }
+                  ]
+                },
+                {
+                  "$type": "VGame.UniScript.Impl.WwiseTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": -1302420257,
+                  "_id": 8,
+                  "_name": null,
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_WwiseEvent",
+                      "_id": 1,
+                      "_startTime": 29850618072,
+                      "_enable": true,
+                      "_uid": -1275324220,
+                      "soundId": 0,
+                      "_soundBank": "Chinese/vo_battle_dongaili_90008001.bnk",
+                      "_soundEvent": "Play_vo_battle_dongaili_90008001_pv2_02",
+                      "follow": false,
+                      "needStopWhenClipEnd": false,
+                      "needStopWhenTimelineEnd": true,
+                      "fadeoutTime": 2000,
+                      "fadeoutCurveId": -1,
+                      "_length": 4294967296,
+                      "volumeDb": 0.0,
+                      "pan": 0.0
+                    }
+                  ]
+                },
+                {
+                  "$type": "VGame.UniScript.Impl.WwiseTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": 1854435866,
+                  "_id": 9,
+                  "_name": null,
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_WwiseEvent",
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": -696907776,
+                      "soundId": 0,
+                      "_soundBank": "Chinese/vo_battle_tafei_90009001.bnk",
+                      "_soundEvent": "Play_vo_battle_tafei_90009001_pv2_huhe_04",
+                      "follow": false,
+                      "needStopWhenClipEnd": false,
+                      "needStopWhenTimelineEnd": true,
+                      "fadeoutTime": 2000,
+                      "fadeoutCurveId": -1,
+                      "_length": 4294967296,
+                      "volumeDb": 0.0,
+                      "pan": 0.0
+                    }
+                  ]
+                },
+                {
+                  "$type": "VGame.UniScript.Impl.WwiseTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": 187491668,
+                  "_id": 11,
+                  "_name": null,
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_WwiseEvent",
+                      "_id": 1,
+                      "_startTime": 2004358048,
+                      "_enable": true,
+                      "_uid": 1144786083,
+                      "soundId": 0,
+                      "_soundBank": "char_tafei_90009001.bnk",
+                      "_soundEvent": "Play_char_tafei_90009001_assist_pv2_01",
+                      "follow": false,
+                      "needStopWhenClipEnd": false,
+                      "needStopWhenTimelineEnd": true,
+                      "fadeoutTime": 500,
+                      "fadeoutCurveId": -1,
+                      "_length": 4294967296,
+                      "volumeDb": 0.0,
+                      "pan": 0.0
+                    }
+                  ]
+                },
+                {
+                  "$type": "VGame.UniScript.Impl.WwiseSoundTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": 382672321,
+                  "_id": 12,
+                  "_name": null,
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_WwiseWeaponType",
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": 637969761,
+                      "weaponType": 10,
+                      "_length": 46816077264
+                    }
+                  ]
+                },
+                {
+                  "$type": "VGame.ModelView.UniScript.Timeline.CharacterLightTimelineTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -65992806,
+                  "_id": 6,
+                  "_name": "灯光 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_CharacterLight",
+                      "interpolation": 3,
+                      "_blendOut": 0,
+                      "_blendIn": 0,
+                      "_animationData": {
+                        "_animatedParameters": [
+                          {
+                            "_serializedData": "{\"parameterName\":\"FullDisableSelfShadow\",\"declaringTypeName\":\"CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 9.453410148620605,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 10.183839797973633,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"localLightColor\",\"declaringTypeName\":\"CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 10.216870307922363,
+                                    "m_Value": 1.0281139612197876,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 1,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 10.216870307922363,
+                                    "m_Value": 1.0281139612197876,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 1,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 10.216870307922363,
+                                    "m_Value": 1.0281139612197876,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 1,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 10.216870307922363,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 1,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"localShadowColor\",\"declaringTypeName\":\"CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 9.453410148620605,
+                                    "m_Value": 1.0717730522155762,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 10.100199699401855,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 9.453410148620605,
+                                    "m_Value": 0.9251629114151001,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 10.100199699401855,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 9.453410148620605,
+                                    "m_Value": 0.9251629114151001,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 10.100199699401855,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 9.453410148620605,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 10.100199699401855,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"MainLightDir\",\"declaringTypeName\":\"CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 11.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.516757011413574,
+                                    "m_Value": 11.0,
+                                    "m_InTangent": -0.48082658648490906,
+                                    "m_OutTangent": -0.48082658648490906,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 9.300185203552246,
+                                    "m_Value": 6.400000095367432,
+                                    "m_InTangent": 0.4981253147125244,
+                                    "m_OutTangent": 0.4981253147125244,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 9.453410148620605,
+                                    "m_Value": 20.899999618530273,
+                                    "m_InTangent": 1.9579039812088013,
+                                    "m_OutTangent": 1.9579039812088013,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 4,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 320.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.516757011413574,
+                                    "m_Value": 320.0,
+                                    "m_InTangent": -31.410520553588867,
+                                    "m_OutTangent": -31.410520553588867,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 9.300185203552246,
+                                    "m_Value": 19.5,
+                                    "m_InTangent": -31.410520553588867,
+                                    "m_OutTangent": -31.410520553588867,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 9.453410148620605,
+                                    "m_Value": 17.5,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 4,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.516757011413574,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 9.300185203552246,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 9.453410148620605,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 4,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"MainlightColor\",\"declaringTypeName\":\"CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 9.453410148620605,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 9.650192260742188,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 9.453410148620605,
+                                    "m_Value": 0.8820754885673523,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 9.650192260742188,
+                                    "m_Value": 0.9103773832321167,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 9.453410148620605,
+                                    "m_Value": 0.8864325284957886,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 9.650192260742188,
+                                    "m_Value": 0.9194959998130798,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 9.453410148620605,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 9.650192260742188,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"MaintainCharacterLightDarkSeparation\",\"declaringTypeName\":\"VGame.Mono.Graphics.CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 10.900219917297363,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          }
+                        ]
+                      },
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": 2007194587,
+                      "_length": 46816077264,
+                      "outlineColorMeshes": [],
+                      "outlineColorChannels": [],
+                      "overlayIgnoreMeshes": [],
+                      "overlayIgnoreChannels": [],
+                      "useMaterialOutlineColor": false
+                    }
+                  ],
+                  "bChangeBybEnemy": false,
+                  "bEnableColorCard": false
+                },
+                {
+                  "$type": "VGame.UniScript.Impl.DirectorLightTimelineTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": 129214889,
+                  "_id": 7,
+                  "_name": "灯光 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_DirectorLight",
+                      "interpolation": 3,
+                      "_blendOut": 0,
+                      "_blendIn": 0,
+                      "_animationData": {
+                        "_animatedParameters": null
+                      },
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": -1805661216,
+                      "_length": 46816077264
+                    }
+                  ],
+                  "bChangeBybEnemy": false
+                }
+              ],
+              "_isCollapsed": false,
+              "_active": true,
+              "_isLocked": false,
+              "_uid": 0,
+              "_name": null,
+              "Id": 2,
+              "_actor": {
+                "$type": "VGame.Battle.Model.SerializableUnit",
+                "configId": 90008001
+              },
+              "_referenceMode": 0,
+              "_initialCoordinates": 0,
+              "_initialLocalPosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "_initialLocalRotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "_displayVirtualMeshGizmo": true,
+              "_bEnemy": false,
+              "_bGeneral": false,
+              "_teamIdx": 0
+            },
+            {
+              "$type": "Game.Base.UniScript.TL.ActorGroup",
+              "_tracks": [
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -1486638589,
+                  "_id": 4,
+                  "_name": "脚本 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": -767607676,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_FoundFlashEx",
+                          "_isUserDisabled": false,
+                          "TeamIdx": 0,
+                          "configID": 0,
+                          "bEnemy": false,
+                          "SearchType": 0,
+                          "bChangePos": true,
+                          "offsetPos": {
+                            "x": 0,
+                            "y": 0,
+                            "z": -42949672960
+                          },
+                          "bChangeRot": true,
+                          "offsetEuler": {
+                            "x": 0,
+                            "y": 773094113280,
+                            "z": 0
+                          }
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -910842342,
+                  "_id": 5,
+                  "_name": "脚本 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 1,
+                      "_startTime": 44453798136,
+                      "_enable": true,
+                      "_uid": 59192577,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_FoundFlashEx",
+                          "_isUserDisabled": false,
+                          "TeamIdx": 0,
+                          "configID": 0,
+                          "bEnemy": false,
+                          "SearchType": 0,
+                          "bChangePos": false,
+                          "offsetPos": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 42949672960
+                          },
+                          "bChangeRot": true,
+                          "offsetEuler": {
+                            "x": 0,
+                            "y": 773094113280,
+                            "z": 0
+                          }
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 2,
+                      "_startTime": 29993786504,
+                      "_enable": true,
+                      "_uid": 190149944,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_FoundFlashEx",
+                          "_isUserDisabled": false,
+                          "TeamIdx": 0,
+                          "configID": 90009001,
+                          "bEnemy": true,
+                          "SearchType": 1,
+                          "bChangePos": false,
+                          "offsetPos": {
+                            "x": 0,
+                            "y": 0,
+                            "z": -34359738368
+                          },
+                          "bChangeRot": true,
+                          "offsetEuler": {
+                            "x": 0,
+                            "y": 773094113280,
+                            "z": 0
+                          }
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 3,
+                      "_startTime": 4366637176,
+                      "_enable": true,
+                      "_uid": 286195662,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_ChangeSkill_ChangeMain",
+                          "_isUserDisabled": false,
+                          "bForceMain": true
+                        }
+                      ],
+                      "conditions": null,
+                      "checkMode": 0
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -1614480355,
+                  "_id": 8,
+                  "_name": "脚本 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 1,
+                      "_startTime": 4366637176,
+                      "_enable": true,
+                      "_uid": -473375336,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_ShowSelf",
+                          "_isUserDisabled": false
+                        }
+                      ],
+                      "conditions": null,
+                      "checkMode": 0
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": 1770732654,
+                  "_id": 3,
+                  "_name": "动画相机 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_CameraAnimation",
+                      "_id": 1,
+                      "_startTime": 5655153064,
+                      "_enable": true,
+                      "_uid": 31809078,
+                      "_camAnimeCruveKey_enemy": null,
+                      "_length": 24338633440,
+                      "_camAnimeCruveKey": "TaFei_10600000_Act_A_2814_Cam01_CAC.Asset",
+                      "type": 0,
+                      "modifiedTargetTransform": false,
+                      "bExitOnStop": false,
+                      "bChangeBlendIn": true,
+                      "blendInStyle": 0,
+                      "blendInTime": 0.0,
+                      "bSetNextCam": false,
+                      "NextCamConf": {
+                        "Type": 25,
+                        "CameraPosType": 2,
+                        "bLockPriority": false,
+                        "priority": 999,
+                        "bChangeMinLen": false,
+                        "minLen": 0.0,
+                        "bChangeMinAngle": false,
+                        "minAngle": 0.0,
+                        "bChangeFollowOffset": false,
+                        "followOffset": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeDamping": false,
+                        "damping": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeDutch": false,
+                        "dutch": 0.0,
+                        "bChangeTrackObjOffset": false,
+                        "trackObjOffset": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeScreenX": false,
+                        "screenX": 0.0,
+                        "bChangeSoftZoneWidth": false,
+                        "SoftZoneWidth": 0.0,
+                        "bChangeFOV": false,
+                        "fovMin": 0.0,
+                        "fovMax": 0.0,
+                        "bChangeBlend": true,
+                        "blendStyle": 1,
+                        "blendTime": 0.30000001192092896,
+                        "bForceExitAnimCam": false
+                      },
+                      "bIsPvpOpening": false,
+                      "startCutFrame": 0,
+                      "ignoreMidpointLookAtHeight": false,
+                      "midpointYOffset": 0.0,
+                      "reverseMidpointSide": false
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -29344610,
+                  "_id": 2,
+                  "_name": "动画 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_PlayAnimation",
+                      "_id": 1,
+                      "_startTime": 29993786504,
+                      "_enable": true,
+                      "_uid": -1431455631,
+                      "overrideBlend": true,
+                      "_blendIn": 0,
+                      "startCutFrame": 0,
+                      "endCutFrame": 0,
+                      "_animationClipConfigId": 2827,
+                      "playEffect": true,
+                      "autoScaleTimeline": false,
+                      "useSpecialModel": false,
+                      "useCulling": true,
+                      "_animationClipConfigId_enemy": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_PlayAnimation",
+                      "_id": 2,
+                      "_startTime": 5655153064,
+                      "_enable": true,
+                      "_uid": 1064305047,
+                      "overrideBlend": true,
+                      "_blendIn": 0,
+                      "startCutFrame": 0,
+                      "endCutFrame": 0,
+                      "_animationClipConfigId": 2814,
+                      "playEffect": false,
+                      "autoScaleTimeline": false,
+                      "useSpecialModel": false,
+                      "useCulling": false,
+                      "_animationClipConfigId_enemy": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_PlayAnimation",
+                      "_id": 3,
+                      "_startTime": 44453798136,
+                      "_enable": true,
+                      "_uid": -1050092290,
+                      "overrideBlend": true,
+                      "_blendIn": 0,
+                      "startCutFrame": 0,
+                      "endCutFrame": 0,
+                      "_animationClipConfigId": 2816,
+                      "playEffect": true,
+                      "autoScaleTimeline": false,
+                      "useSpecialModel": false,
+                      "useCulling": true,
+                      "_animationClipConfigId_enemy": 0
+                    }
+                  ]
+                },
+                {
+                  "$type": "VGame.ModelView.UniScript.Timeline.CharacterLightTimelineTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -1215598890,
+                  "_id": 9,
+                  "_name": "灯光 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_CharacterLight",
+                      "interpolation": 3,
+                      "_blendOut": 0,
+                      "_blendIn": 0,
+                      "_animationData": {
+                        "_animatedParameters": [
+                          {
+                            "_serializedData": "{\"parameterName\":\"MaintainCharacterLightDarkSeparation\",\"declaringTypeName\":\"VGame.Mono.Graphics.CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 10.900219917297363,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          }
+                        ]
+                      },
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": -610782424,
+                      "_length": 46816077264,
+                      "outlineColorMeshes": [],
+                      "outlineColorChannels": [],
+                      "overlayIgnoreMeshes": [],
+                      "overlayIgnoreChannels": [],
+                      "useMaterialOutlineColor": false
+                    }
+                  ],
+                  "bChangeBybEnemy": false,
+                  "bEnableColorCard": false
+                }
+              ],
+              "_isCollapsed": false,
+              "_active": true,
+              "_isLocked": false,
+              "_uid": 0,
+              "_name": null,
+              "Id": 4,
+              "_actor": {
+                "$type": "VGame.Battle.Model.SerializableUnit",
+                "configId": 90009001
+              },
+              "_referenceMode": 0,
+              "_initialCoordinates": 0,
+              "_initialLocalPosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "_initialLocalRotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "_displayVirtualMeshGizmo": true,
+              "_bEnemy": true,
+              "_bGeneral": false,
+              "_teamIdx": 0
+            },
+            {
+              "$type": "Game.Base.UniScript.TL.ActorGroup",
+              "_tracks": [
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": 959005745,
+                  "_id": 2,
+                  "_name": "脚本 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": 1698821201,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_ChangeSkill_ShowNew",
+                          "_isUserDisabled": false
+                        },
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_HiddenSelf",
+                          "_isUserDisabled": false,
+                          "bForce": true,
+                          "bIgnoreEffect": true
+                        }
+                      ],
+                      "conditions": null,
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 3,
+                      "_startTime": 5941489928,
+                      "_enable": true,
+                      "_uid": -640533095,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_PauseSelf",
+                          "_isUserDisabled": false,
+                          "bForce": true
+                        }
+                      ],
+                      "conditions": null,
+                      "checkMode": 0
+                    }
+                  ]
+                }
+              ],
+              "_isCollapsed": false,
+              "_active": true,
+              "_isLocked": false,
+              "_uid": 0,
+              "_name": null,
+              "Id": 5,
+              "_actor": {
+                "$type": "VGame.Battle.Model.SerializableUnit",
+                "configId": 90007001
+              },
+              "_referenceMode": 0,
+              "_initialCoordinates": 0,
+              "_initialLocalPosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "_initialLocalRotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "_displayVirtualMeshGizmo": true,
+              "_bEnemy": true,
+              "_bGeneral": false,
+              "_teamIdx": 0
+            }
+          ],
+          "_length": 46816077264
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+        "_UID": "44a9402c-c963-4e39-b842-6294c0f97ab5",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.GS_PlayTimeline",
+        "_UID": "708af69c-94aa-4a5c-931e-95c343e3f0d2",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 5,
+        "_inputPortValues": null,
+        "AssetType": 0,
+        "SubSkillIndex": 2,
+        "_persistentId": 0,
+        "enableEffectJsonOverride": false,
+        "effectJson": null,
+        "MTimeline": {
+          "Id": 0,
+          "_defaultWrapMode": 0,
+          "_defaultStopMode": 0,
+          "_playbackSpeed": 4294967296,
+          "groups": [
+            {
+              "$type": "Game.Base.UniScript.TL.DirectorGroup",
+              "_tracks": [
+                {
+                  "$type": "Game.Base.UniScript.TL.DirectorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": 1908005682,
+                  "_id": 1,
+                  "_name": null,
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": []
+                }
+              ],
+              "_isCollapsed": false,
+              "_active": true,
+              "_isLocked": false,
+              "_uid": 0
+            },
+            {
+              "$type": "Game.Base.UniScript.TL.ActorGroup",
+              "_tracks": [
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -1373350443,
+                  "_id": 2,
+                  "_name": "Cutscene Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": []
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -1093124980,
+                  "_id": 5,
+                  "_name": "脚本 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": []
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": 45417946,
+                  "_id": 3,
+                  "_name": "动画相机 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": []
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": -399941860,
+                  "_id": 1,
+                  "_name": "动画 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": []
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": 222400298,
+                  "_id": 4,
+                  "_name": "GameObject Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": []
+                }
+              ],
+              "_isCollapsed": false,
+              "_active": true,
+              "_isLocked": false,
+              "_uid": 0,
+              "_name": null,
+              "Id": 2,
+              "_actor": {
+                "$type": "VGame.Battle.Model.SerializableUnit",
+                "configId": 90008001
+              },
+              "_referenceMode": 0,
+              "_initialCoordinates": 0,
+              "_initialLocalPosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "_initialLocalRotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "_displayVirtualMeshGizmo": true,
+              "_bEnemy": false,
+              "_bGeneral": false,
+              "_teamIdx": 0
+            }
+          ],
+          "_length": 30423291800
+        },
+        "nodeIndex": -1
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Once",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "98000004",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "end",
+        "_targetPortID": "In",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 3,
+        "_sourcePortID": "end",
+        "_targetPortID": "In",
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 5,
+        "_sourcePortID": "end",
+        "_targetPortID": "In",
+        "targetNodeID": 3
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {
+        "self": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+          "_name": "self",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": {
+            "InstanceId": 0,
+            "IsDisposed": false,
+            "Parent": null,
+            "Domain": null,
+            "RootScene": null,
+            "Children": null,
+            "Components": null,
+            "localScale": null,
+            "editorPause": false,
+            "_bHost": false,
+            "LogicId": 0,
+            "bLogicActive": false,
+            "bSetLogicActive": false,
+            "ConfigId": 0,
+            "AgainstWinPriority": false,
+            "EffectSuppressed": false,
+            "Config": null,
+            "Id": 0,
+            "Identifier": null,
+            "Type": 0,
+            "TeamCode": 0,
+            "Style": 0,
+            "RootUnit": null,
+            "FollowUnit": null,
+            "Position_NoCheck": null,
+            "lastDistance": 0,
+            "Position": null,
+            "LockX": false,
+            "LockZ": false,
+            "Forward": null,
+            "Rotation": null,
+            "LocalScale": null,
+            "Group": 0,
+            "EditorPause": false,
+            "BattlePause": false,
+            "Pause": false,
+            "Freeze": false,
+            "PauseOrFreeze": false,
+            "WillFreeze": false,
+            "WillFreezeFrames": 0,
+            "InForceTick": false,
+            "bHost": false,
+            "FreezeFrames": 0
+          },
+          "_propertyPath": null
+        },
+        "Target": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+          "_name": "Target",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": {
+            "InstanceId": 0,
+            "IsDisposed": false,
+            "Parent": null,
+            "Domain": null,
+            "RootScene": null,
+            "Children": null,
+            "Components": null,
+            "localScale": null,
+            "editorPause": false,
+            "_bHost": false,
+            "LogicId": 0,
+            "bLogicActive": false,
+            "bSetLogicActive": false,
+            "ConfigId": 0,
+            "AgainstWinPriority": false,
+            "EffectSuppressed": false,
+            "Config": null,
+            "Id": 0,
+            "Identifier": null,
+            "Type": 0,
+            "TeamCode": 0,
+            "Style": 0,
+            "RootUnit": null,
+            "FollowUnit": null,
+            "Position_NoCheck": null,
+            "lastDistance": 0,
+            "Position": null,
+            "LockX": false,
+            "LockZ": false,
+            "Forward": null,
+            "Rotation": null,
+            "LocalScale": null,
+            "Group": 0,
+            "EditorPause": false,
+            "BattlePause": false,
+            "Pause": false,
+            "Freeze": false,
+            "PauseOrFreeze": false,
+            "WillFreeze": false,
+            "WillFreezeFrames": 0,
+            "InForceTick": false,
+            "bHost": false,
+            "FreezeFrames": 0
+          },
+          "_propertyPath": null
+        }
+      }
+    },
+    "_derivedData": null
+  },
+  "_graphId": 98000004,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

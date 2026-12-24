@@ -1,0 +1,2146 @@
+[
+  {
+    "ID": 10000,
+    "FileName": "CEditor/Single.prefab",
+    "DerTags": "Null",
+    "SubCameraGroupName": "Single",
+    "Detail": "单人镜头",
+    "Type": "Single"
+  },
+  {
+    "ID": 9990000,
+    "FileName": "CEditor/TenPerson-BStoryDefault-Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TenPerson",
+    "Detail": "B类自动生成剧情默认站位模板",
+    "Type": "TenPerson"
+  },
+  {
+    "ID": 20000,
+    "FileName": "CEditor/TwoPerson-0.46_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(15)B(-15)",
+    "Detail": "双人镜头，间距0.46m 初始旋转：角色A15° 角色B-15°",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 30000,
+    "FileName": "CEditor/TwoPerson-0.6_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(15)B(-15)",
+    "Detail": "双人镜头，间距0.6m 初始旋转：角色A15° 角色B-15°",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 40000,
+    "FileName": "CEditor/TwoPerson-0.8_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(15)B(-15)",
+    "Detail": "双人镜头，间距0.8m 初始旋转：角色A15° 角色B-15°",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 50000,
+    "FileName": "CEditor/ThreePerson-Line_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(10)C(-10)B(0)",
+    "Detail": "三人镜头，三人间距0.6m 初始旋转：角色A10° B角色0° C角色 -10°",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 60000,
+    "FileName": "CEditor/ThreePerson-Arc_Tags.prefab",
+    "DerTags": "30000#10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(15)C(-15)B(0)",
+    "Detail": "三人弧形镜头，三人间距0.5m 初始旋转：角色A15° B角色0° C角色 -15°",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 70000,
+    "FileName": "CEditor/ThreePerson-ArcR_Tags.prefab",
+    "DerTags": "30000#10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(15)C(-15)B(0)",
+    "Detail": "三人反弧形镜头，三人间距0.5m 初始旋转：角色A15° B角色0° C角色 -15°",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 80000,
+    "FileName": "CEditor/ThreePerson-TraR_Tags.prefab",
+    "DerTags": "40000#10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(15)C(-15)B(0)",
+    "Detail": "三人三角站位镜头，三人间距0.8m 初始旋转：角色A15° B角色0° C角色 -15°",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 90000,
+    "FileName": "CEditor/SingleSit.prefab",
+    "DerTags": "Null",
+    "SubCameraGroupName": "Single",
+    "Detail": "单人坐姿镜头",
+    "Type": "SingleSit"
+  },
+  {
+    "ID": 100000,
+    "FileName": "CEditor/TwoPersonSit-0.46_Tags.prefab",
+    "DerTags": "90000",
+    "SubCameraGroupName": "TwoPersonSit Camera_#A(15)B(-15)",
+    "Detail": "双人坐姿镜头，间距0.46m 初始旋转：角色A15° 角色B-15°",
+    "Type": "TwoPersonSit"
+  },
+  {
+    "ID": 110000,
+    "FileName": "CEditor/TwoPersonSit-0.6_Tags.prefab",
+    "DerTags": "90000",
+    "SubCameraGroupName": "TwoPersonSit Camera_#A(15)B(-15)",
+    "Detail": "双人坐姿镜头，间距0.6m 初始旋转：角色A15° 角色B-15°",
+    "Type": "TwoPersonSit"
+  },
+  {
+    "ID": 120000,
+    "FileName": "CEditor/ThreePerson-TraR-2_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(15)C(-15)B(0)",
+    "Detail": "三人三角站位镜头，三人间距2m 初始旋转：角色A15° B角色 0°C角色-15°",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 130000,
+    "FileName": "CEditor/ThreePersonSit-Line_Tags.prefab",
+    "DerTags": "90000",
+    "SubCameraGroupName": "ThreePersonSit Camera_#A(10)C(-10)B(0)",
+    "Detail": "三人坐姿镜头，三人间距0.6m 初始旋转：角色A10° B角色0° C角色 -10°",
+    "Type": "ThreePersonSit"
+  },
+  {
+    "ID": 140000,
+    "FileName": "CEditor/FourPerson-BasesRoom_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(0)B(0)C(0)D(0)",
+    "Detail": "四人镜头，1003定制位置，初始旋转均为0°",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 141000,
+    "FileName": "CEditor/FourPerson-50001W2LULU_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(0)B(0)C(0)D(0)",
+    "Detail": "四人镜头，女团本1瘸腿lulu专用",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 145000,
+    "FileName": "CEditor/FourPerson-50002Stay.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(270.7777)B(270.7777)C(270.7777)D(270.7777)",
+    "Detail": "四人镜头，女团本2四人待机镜头",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 146000,
+    "FileName": "CEditor/FourPerson-1000301_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(270.998)B(270.7777)C(270.7777)D(270.7777)",
+    "Detail": "四人镜头，养成本2第一天四人待机镜头",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 147000,
+    "FileName": "CEditor/FivePerson-1020301_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FivePerson Camera_#A(270.998)B(270.7777)C(270.7777)D(270.7777)E(270.998)",
+    "Detail": "五人镜头，潘妮选rp引导特殊",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 160000,
+    "FileName": "CEditor/OnePerson-roomtop_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(160.6899)",
+    "Detail": "单人镜头，天台和星瞳说话",
+    "Type": "Single"
+  },
+  {
+    "ID": 150000,
+    "FileName": "CEditor/FourPerson-RestArea_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(7.388)B(91)C(-223.045)D(-180)",
+    "Detail": "四人镜头,休息区定制场景",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 170000,
+    "FileName": "CEditor/TwoPerson-RoomTop_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(195)B(180)",
+    "Detail": "双人镜头，天台和塔菲星瞳说话",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 190000,
+    "FileName": "CEditor/OnePerson-RestRoom1L_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(150)",
+    "Detail": "单人镜头，一楼训练区-星瞳打拳",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 200000,
+    "FileName": "CEditor/TwoPerson-QihaiRoom_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(96.67)B(45)",
+    "Detail": "双人镜头，七海房间-星瞳出柜",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 220000,
+    "FileName": "CEditor/OnePerson-StreetQiHai_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(60)",
+    "Detail": "单人镜头，夜晚接自闭七海",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 230000,
+    "FileName": "CEditor/OnePerson-StreetDongAili_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(58.4)",
+    "Detail": "单人镜头，白天东爱璃",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 240000,
+    "FileName": "CEditor/TwoPerson-RoomTopTafeiXingTong_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(-15)B(15)",
+    "Detail": "双人镜头，塔菲星瞳天台彩蛋",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 250000,
+    "FileName": "CEditor/ThreePerson-StreetDayRun_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(-35)C(-35)B(-35)",
+    "Detail": "三人镜头，三人在街道跑步",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 260000,
+    "FileName": "CEditor/TwoPerson-GroupLivingRoomLive_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(-150)B(180)",
+    "Detail": "双人镜头，塔菲lulu团播",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 270000,
+    "FileName": "CEditor/ThreePerson-RoomTopSingShow_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(187.818)B(163.159)C(160)",
+    "Detail": "三人镜头，天台歌唱秀",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 180000,
+    "FileName": "CEditor/OnePerson-RestRoom2L_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(180)",
+    "Detail": "单人镜头，二楼休息区-星瞳单人",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 210000,
+    "FileName": "CEditor/ThreePerson-RestRoom2L_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(-120)B(-180)C(93.024)",
+    "Detail": "三人镜头，七海失踪时的休息区",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 280000,
+    "FileName": "CEditor/OnePerson-PhotoWall_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，照片墙（记得后续去改）",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 290000,
+    "FileName": "CEditor/Nobody-BasesRoom_Tags.prefab",
+    "DerTags": "Null",
+    "SubCameraGroupName": "Nobody",
+    "Detail": "无人镜头Demo",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 300000,
+    "FileName": "CEditor/TwoPerson-QiHai-XingTong-window_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(315)B(99.99999)",
+    "Detail": "双人镜头，录音室，录音室窗口",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 310000,
+    "FileName": "CEditor/FourPerson-BeiZhanshi_Tags.prefab",
+    "DerTags": "311000",
+    "SubCameraGroupName": "FourPerson Camera_#A(270)B(300)C(99.99999)D(0)",
+    "Detail": "四人镜头，2011701 采访之后",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 311000,
+    "FileName": "CEditor/FourPerson-2011701-2_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(348.19)B(104.6867)C(67.88623)D(175.3172)",
+    "Detail": "四人镜头，2011701 采访之后-2",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 312000,
+    "FileName": "CEditor/FourPerson-2011701_1_Tags.prefab",
+    "DerTags": "Null",
+    "SubCameraGroupName": "FourPerson Camera_#A(109.2796)B(282.4955)C(287.8065)D(200.2365)",
+    "Detail": "四人镜头，2011701采访之后-1",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 313000,
+    "FileName": "CEditor/TwoPerson-2011004_Tags.prefab",
+    "DerTags": "Null",
+    "SubCameraGroupName": "TwoPerson Camera_#A(265.8888)B(272.5952)",
+    "Detail": "双人镜头，2011004七海星瞳共同行动",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 314000,
+    "FileName": "CEditor/TwoPerson-2011005_Tags.prefab",
+    "DerTags": "Null",
+    "SubCameraGroupName": "TwoPerson Camera_#A(90.33482)B(82.41062)",
+    "Detail": "双人镜头，2011005七海星瞳共同行动",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 315000,
+    "FileName": "CEditor/OnePerson-ShowLetter.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(164.6379)",
+    "Detail": "单人镜头，W4D1查看信封",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 320000,
+    "FileName": "CEditor/OnePerson-XingTong-playphone_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(130)",
+    "Detail": "单人镜头，休息室（坐沙发）",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 330000,
+    "FileName": "CEditor/OnePerson-zoulan-yunyingA_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(90)",
+    "Detail": "单人镜头，运营A走在走廊",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 340000,
+    "FileName": "CEditor/ThreePerson-Lulu-jidi-sofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(180)B(0)C(0)",
+    "Detail": "三人镜头，基地，沙发区",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 350000,
+    "FileName": "CEditor/TwoPerson-Lulu-room_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(180)B(0)",
+    "Detail": "双人镜头，七海房间-lulu",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 360000,
+    "FileName": "CEditor/TwoPerson-Xingtong-jidi-sofaqu_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(180)B(0)",
+    "Detail": "双人镜头，基地，沙发正面",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 370000,
+    "FileName": "CEditor/TwoPerson-Beizhan-sofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(74.99999)B(0)",
+    "Detail": "双人镜头，备战室，沙发",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 380000,
+    "FileName": "CEditor/FourPerson-jidi-sad_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(270)B(0)C(0)D(20)",
+    "Detail": "四人镜头，基地，沙发丧气",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 390000,
+    "FileName": "CEditor/TwoPerson-Xingtong-roomtop_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(270)B(0)",
+    "Detail": "双人镜头，天台，星瞳聊天",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 400000,
+    "FileName": "CEditor/OnePerson-3010401_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，3010401星瞳夜聊",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 410000,
+    "FileName": "CEditor/OnePerson-PointMatch_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(243.6088)",
+    "Detail": "单人镜头，2011301积分比赛",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 411000,
+    "FileName": "CEditor/OnePerson-2011301-2_Tags.prefab",
+    "DerTags": "Null",
+    "SubCameraGroupName": "OnePerson Camera_#A(57.8036)",
+    "Detail": "单人镜头，2011301积分比赛2",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 420000,
+    "FileName": "CEditor/FourPerson-MatchOver_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(269.873)B(338.0896)C(0)D(313.4232)",
+    "Detail": "四人镜头，2011601赛后采访",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 430000,
+    "FileName": "CEditor/FourPerson-MatchOver2_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(5.036094)B(225.7405)C(200.0017)D(268.5845)",
+    "Detail": "四人镜头，2011603塔菲归队赛后采访",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 440000,
+    "FileName": "CEditor/FourPerson-MatchOver3_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(5.036094)B(225.7405)C(200.0017)D(268.5845)",
+    "Detail": "四人镜头，2011603塔菲归队赛后采访-塔菲单人",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 441000,
+    "FileName": "CEditor/FourPerson-MatchOver4_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(5.036094)B(225.7405)C(200.0017)D(268.5845)",
+    "Detail": "四人镜头，2011603塔菲归队赛后采访-星瞳走掉",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 442000,
+    "FileName": "CEditor/FivePerson-2011601-3_Tags.prefab",
+    "DerTags": "Null",
+    "SubCameraGroupName": "FivePerson Camera_#A(76.9104)B(114.1543)C(104.8632)D(115.9891)E(180.3886)",
+    "Detail": "五人镜头，2011603塔菲归队赛后采访-总体",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 443000,
+    "FileName": "CEditor/FivePerson-2011601-4_Tags.prefab",
+    "DerTags": "Null",
+    "SubCameraGroupName": "FivePerson Camera_#A(76.9104)B(114.1543)C(104.8632)D(115.9891)E(114.0065)",
+    "Detail": "五人镜头，2011601赛后采访",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 444000,
+    "FileName": "CEditor/OnePerson-3010801_Tags.prefab",
+    "DerTags": "Null",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，3010801星瞳出舱互动",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 445000,
+    "FileName": "CEditor/OnePerson-7010402_Tags.prefab",
+    "DerTags": "Null",
+    "SubCameraGroupName": "OnePerson Camera_#A(184.3392)",
+    "Detail": "单人镜头，7010402调查任务遇到菜菜子",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 450000,
+    "FileName": "CEditor/FourPerson-TaFei3-1_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(0)B(0)C(0)D(330.9105)",
+    "Detail": "四人镜头，2012501塔菲三剪一",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 455000,
+    "FileName": "CEditor/TwoPerson-3010601_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(267.7301)B(335.7971)",
+    "Detail": "双人镜头，3010601星瞳梁文吵架",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 460000,
+    "FileName": "CEditor/OnePerson-3010602_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，3010602星瞳梁文吵架后续",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 470000,
+    "FileName": "CEditor/Nobody-3010501_Tags.prefab",
+    "DerTags": "Null",
+    "SubCameraGroupName": "Nobody",
+    "Detail": "无人镜头，3010501领队看论坛评论",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 480000,
+    "FileName": "CEditor/OnePerson-2010601_Tags.prefab",
+    "DerTags": "Null",
+    "SubCameraGroupName": "OnePerson Camera_#A(218.1234)",
+    "Detail": "单人镜头，2010601催lulu",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 481000,
+    "FileName": "CEditor/OnePerson-2011601-YunYingA_Tags.prefab",
+    "DerTags": "Null",
+    "SubCameraGroupName": "OnePerson Camera_#A(63.70594)",
+    "Detail": "单人镜头，2011601赛后采访-运营A",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 500000,
+    "FileName": "CEditor/ThreePerson-SignNote_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(0)B(348.0661)C(22.73552)",
+    "Detail": "三人镜头，3010101签保密协议",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 510000,
+    "FileName": "CEditor/ThreePerson-Pick_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(178.9374)B(93.80482)C(265.1318)",
+    "Detail": "三人镜头，3010201星瞳捡笔",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 520000,
+    "FileName": "CEditor/TwoPerson-2010101Only_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(194.2569)B(164.257)",
+    "Detail": "双人镜头，2010101拆穿吵架（新捕）",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 521000,
+    "FileName": "CEditor/TwoPerson-2011101Only_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(195)B(180)",
+    "Detail": "双人镜头，2011101星瞳夜聊（新捕，适配塔菲位置）",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 600000,
+    "FileName": "CEditor/TwoPerson-Caicaizi-soulroom_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(90)B(0)",
+    "Detail": "双人镜头，心理咨询室，菜菜子登场",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 610000,
+    "FileName": "CEditor/TwoPerson-Street-lulu_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(45)B(0)",
+    "Detail": "双人镜头，街道，露露丧气",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 620000,
+    "FileName": "CEditor/ThreePerson-Qihai-Xingtong-Beizhanshi_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(15)B(-15)",
+    "Detail": "三人镜头，运营介绍选手",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 630000,
+    "FileName": "CEditor/TwoPerson-Roomtop-lightshow_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(0)B(330)",
+    "Detail": "双人镜头，天台，灯光秀",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 640000,
+    "FileName": "CEditor/TwoPerson-Jidi-chuanyue_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(0)B(0)",
+    "Detail": "双人镜头，基地，穿越过来",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 650000,
+    "FileName": "CEditor/TwoPerson-Tianxilou-Tafei_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(69.99999)B(0)",
+    "Detail": "双人镜头，天台（禧运楼），座位",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 660000,
+    "FileName": "CEditor/TwoPerson-QiHai-tiantai1_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(0)B(270)",
+    "Detail": "双人镜头，天台七海",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 700000,
+    "FileName": "CEditor/OnePerson-XT_BasesPiano3_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(180)",
+    "Detail": "单人镜头，主界面待机，基地钢琴坐姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 750000,
+    "FileName": "CEditor/OnePerson-QH-BasesStairs_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(86.5)",
+    "Detail": "单人镜头，主界面待机，基地楼梯七海坐姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 800000,
+    "FileName": "CEditor/OnePerson-Qihai_BasesStairs2_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(90)",
+    "Detail": "单人镜头，主界面待机，基地楼梯坐姿2",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 850000,
+    "FileName": "CEditor/OnePerson-Qihai_WallSofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(105)",
+    "Detail": "单人镜头，主界面待机，基地照片墙沙发坐姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 710000,
+    "FileName": "CEditor/OnePerson-DalBasesCabinet_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(270)",
+    "Detail": "单人镜头，主界面待机，基地柜子东爱璃站姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 720000,
+    "FileName": "CEditor/OnePerson-TD_WallTV_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(170)",
+    "Detail": "单人镜头，主界面待机，基地照片墙电视站姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 730000,
+    "FileName": "CEditor/OnePerson-BSY_WallSofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(90)",
+    "Detail": "单人镜头，主界面待机，基地照片墙沙发坐姿-白神遥",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 740000,
+    "FileName": "CEditor/OnePerson-Naruru_BasesEntrance_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(11.52)",
+    "Detail": "单人镜头，主界面待机，基地玄关站姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 900000,
+    "FileName": "CEditor/OnePerson-LULU_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "lulu天台",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 910000,
+    "FileName": "CEditor/OnePerson-tiandou_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "恬豆待机",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 760000,
+    "FileName": "CEditor/OnePerson-XT-BasesCabinet_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(69.99999)",
+    "Detail": "单人镜头，主界面待机，基地柜子星瞳站姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 770000,
+    "FileName": "CEditor/OnePerson-BSY-BasesCabinet_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(90)",
+    "Detail": "单人镜头，主界面待机，基地柜子白神遥站姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 780000,
+    "FileName": "CEditor/OnePerson-TD-Run_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(174.7401)",
+    "Detail": "单人镜头，主界面待机，基地楼梯恬豆路过",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 790000,
+    "FileName": "CEditor/OnePerson-NRR-BasesPiano_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(180)",
+    "Detail": "单人镜头，主界面待机，基地lulu钢琴坐姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 810000,
+    "FileName": "CEditor/OnePerson-test-NRR-sofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面待机，基地沙发lulu坐姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 820000,
+    "FileName": "CEditor/OnePerson-BasesPC_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(74.18999)",
+    "Detail": "单人镜头，主界面待机，基地电脑坐姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 830000,
+    "FileName": "CEditor/OnePerson-DAL-BasesSofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(354.14)",
+    "Detail": "单人镜头，主界面待机，基地沙发东爱璃坐姿",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 840000,
+    "FileName": "CEditor/OnePerson-TF-Room_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(344.65)",
+    "Detail": "单人镜头，宿舍待机，塔菲",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2100000,
+    "FileName": "CEditor/OnePerson-Qihai-Sit-Sofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "（临时）单人镜头，2010401七海初疗",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2110000,
+    "FileName": "CEditor/FourPerson-Xingtong_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(187.7117)B(93.73931)C(270.4778)D(92.1992)",
+    "Detail": "（临时）四人镜头，3010201星瞳捡笔",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 680000,
+    "FileName": "CEditor/FourPerson-jidi-TaFei3-1_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(220)B(30.00001)C(320)D(110)",
+    "Detail": "四人镜头，基地，3-1",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 690000,
+    "FileName": "CEditor/TwoPerson-QiHai-beach_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(5.000001)B(355)",
+    "Detail": "双人镜头，海滩，七海内心",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 860000,
+    "FileName": "CEditor/OnePerson-XingTong-chugui_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，星瞳出柜",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 870000,
+    "FileName": "CEditor/TwoPerson-QiHairoom-chugui_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(300)B(270)",
+    "Detail": "双人镜头，七海房间，星瞳出柜-七海",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 880000,
+    "FileName": "CEditor/OnePerson-Lulu-lastlight_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(190)",
+    "Detail": "单人镜头，休息室，灯光秀后续",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 890000,
+    "FileName": "CEditor/OnePerson-Lulu-sofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(180)",
+    "Detail": "单人镜头，基地，沙发lulu",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 960000,
+    "FileName": "CEditor/TwoPerson-Roomtop-Tafeilight_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(0)B(330)",
+    "Detail": "双人镜头，天台，塔菲灯光秀",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 970000,
+    "FileName": "CEditor/TwoPerson-Roomtop-lightQiHai_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(0)B(340)",
+    "Detail": "双人镜头，天台，七海灯光秀",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 8600000,
+    "FileName": "CEditor/ThreePerson-2000201A_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(0)B(92.05936)C(117.2239)",
+    "Detail": "2000201推镜头",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 8700000,
+    "FileName": "CEditor/ThreePerson-2000201B_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(270)B(92.05936)C(117.2239)",
+    "Detail": "2000201展示屏幕",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 8800000,
+    "FileName": "CEditor/ThreePerson-2000201C_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(270)B(0)C(0)",
+    "Detail": "2000201更衣室",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 8900000,
+    "FileName": "CEditor/ThreePerson-2000201D_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(270)B(0)C(0)",
+    "Detail": "2000201更衣室门口",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 9000000,
+    "FileName": "CEditor/OnePerson-2000201E_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(90)",
+    "Detail": "2000201座舱前",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 9100000,
+    "FileName": "CEditor/OnePerson-2000201F_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(270)",
+    "Detail": "2000201启动座舱",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 9200000,
+    "FileName": "CEditor/FourPerson-2000201FAGU_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(0)B(0)C(90)D(180)",
+    "Detail": "2000201发箍动画",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9300000,
+    "FileName": "CEditor/OnePerson-2000301A_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(270)",
+    "Detail": "单人镜头，2000301菜菜子正面",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 9400000,
+    "FileName": "CEditor/OnePerson-2000301B_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(90)",
+    "Detail": "单人镜头，2000301菜菜子反面",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 9500000,
+    "FileName": "CEditor/OnePerson-2000401_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "2000201穿越基地——运营敲门",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 9600000,
+    "FileName": "CEditor/FivePerson-2000201-all.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FivePerson Camera_#A(0)B(95.64334)C(115.6716)D(0)E(0)",
+    "Detail": "2000201-all",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 980000,
+    "FileName": "CEditor/OnePerson-Library-baopingan_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(270)",
+    "Detail": "单人镜头，图书馆报平安",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 990000,
+    "FileName": "CEditor/OnePerson-Room-lulu_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(90)",
+    "Detail": "单人镜头，房间，lulu的梦想",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 920000,
+    "FileName": "CEditor/TwoPerson-Lib_XTQH_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(270)B(270)",
+    "Detail": "双人，图书馆星瞳七海",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 930000,
+    "FileName": "CEditor/OnePerson-Work-qihai_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(220)",
+    "Detail": "单人镜头，办公区，七海请战",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 940000,
+    "FileName": "CEditor/TwoPerson-RoomTop_BSYDAL_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(193)B(193)",
+    "Detail": "双人，天台，白神遥东爱璃",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 950000,
+    "FileName": "CEditor/TwoPerson-Live_XTLL_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(270)B(270)",
+    "Detail": "双人，团播，星瞳lulu",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1000000,
+    "FileName": "CEditor/TwoPerson-Live_QHTD_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(233.4002)B(314.0238)",
+    "Detail": "双人，团播，七海恬豆",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 9140000,
+    "FileName": "CEditor/FourPerson-5000914_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(237.4442)B(244.1846)C(72.29179)D(86.14808)",
+    "Detail": "四人镜头，录音棚，表演训练",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9240000,
+    "FileName": "CEditor/FourPerson-5000924_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(186.7385)B(0)C(324.9303)D(359.7998)",
+    "Detail": "四人镜头，图书馆，策略训练",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9340000,
+    "FileName": "CEditor/FourPerson-5000934_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(265.696)B(261.7107)C(262.4938)D(175.8024)",
+    "Detail": "四人镜头，图书馆，策略训练2",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9440000,
+    "FileName": "CEditor/FourPerson-5000944_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(187.6789)B(200.87)C(36.71941)D(228.9082)",
+    "Detail": "四人镜头，团播区，游戏回",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9540000,
+    "FileName": "CEditor/FourPerson-5000954_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(274.1141)B(268.4007)C(178.0141)D(254.6357)",
+    "Detail": "四人镜头，团播区，杂谈回",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9640000,
+    "FileName": "CEditor/FourPerson-5000964_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(328.5278)B(324.0917)C(328.6529)D(319.3392)",
+    "Detail": "四人镜头，街景，体能训练1",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1010000,
+    "FileName": "CEditor/TwoPerson-Rec_TFXT_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(225.8201)B(42.35099)",
+    "Detail": "双人，录音，塔菲星瞳",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1020000,
+    "FileName": "CEditor/OnePerson-street-lulu_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(260)",
+    "Detail": "单人镜头，街道，找lulu",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1030000,
+    "FileName": "CEditor/OnePerson-Waitingroom-yunyingA_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(230)",
+    "Detail": "单人镜头，备战室，运营A",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1040000,
+    "FileName": "CEditor/FourPerson-Fail_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(0)B(0)C(0)D(358.9166)",
+    "Detail": "四人镜头，基地，失败结算",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1050000,
+    "FileName": "CEditor/FivePerson-Win_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FivePerson Camera_#A(181.7331)B(0)C(0)D(0)E(8.318829)",
+    "Detail": "五人镜头，采访间，胜利结算",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 1060000,
+    "FileName": "CEditor/FivePerson-newWin_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FivePerson Camera_#A(0)B(0)C(0)D(8.265745)E(153.9002)",
+    "Detail": "五人镜头，采访间，胜利结算新",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 1070000,
+    "FileName": "CEditor/FourPerson-newFail_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(350.9621)B(3.99696)C(354.8532)D(2.456973)",
+    "Detail": "四人镜头，基地，失败结算新",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1080000,
+    "FileName": "CEditor/TwoPerson-Dongaili-Computer_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(318.2903)B(318.2903)",
+    "Detail": "双人镜头，东爱璃玩电脑",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1090000,
+    "FileName": "CEditor/TwoPerson-Waitingroom-suxing_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(300)B(240)",
+    "Detail": "双人镜头，备战室，七海苏醒",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1100000,
+    "FileName": "CEditor/TwoPerson-QiHairoom-guizi_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(90)B(200)",
+    "Detail": "双人镜头，七海房间柜子",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 9040000,
+    "FileName": "CEditor/FourPerson-5000904_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(171.3531)B(144.889)C(164.7451)D(166.8226)",
+    "Detail": "四人镜头，天台，直播才艺回",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9740000,
+    "FileName": "CEditor/FourPerson-5000974_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(354.8542)B(172.7625)C(288.9244)D(244.3804)",
+    "Detail": "四人镜头，基地，体能训练2",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 9810000,
+    "FileName": "CEditor/FourPerson-5000981_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(0)B(173.4803)C(0)D(168.3703)",
+    "Detail": "四人镜头，禧运楼，白天休息",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1110000,
+    "FileName": "CEditor/TwoPerson-Roomtop-wanou_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(164.43)B(19.955)",
+    "Detail": "双人镜头，天台星瞳送玩偶",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1120000,
+    "FileName": "CEditor/OnePerson-Roomtop-cameralulu_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(30.00001)",
+    "Detail": "单人镜头，天台，lulu拿相机",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 9820000,
+    "FileName": "CEditor/OnePerson-Psy_CCZ_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(268.8474)",
+    "Detail": "单人镜头，心理咨询室，菜菜子",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 9920000,
+    "FileName": "CEditor/FourPerson-5000992_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(0)B(0)C(0)D(0)",
+    "Detail": "四人镜头，街边，路边一条",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 59820000,
+    "FileName": "CEditor/OnePerson-5000982_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(266.782)",
+    "Detail": "单人镜头，房间，夜间疗愈",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 8500000,
+    "FileName": "CEditor/ThreePerson-12.29_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(0)B(0)C(0)",
+    "Detail": "单人镜头，2000301修正",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 1130000,
+    "FileName": "CEditor/OnePerson-ConferenceRoom_Sit_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，会议室，坐在会议桌前的椅子上",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 12397000,
+    "FileName": "CEditor/ThreePerson-1012397_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(322.6254)B(161.2988)C(4.77879)",
+    "Detail": "三人镜头，房间，通用爆压",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 1140000,
+    "FileName": "CEditor/FourPerson-victoryphoto_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(0)B(0)C(0)D(0)",
+    "Detail": "四人镜头，采访间，胜利结算拍照",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1150000,
+    "FileName": "CEditor/OnePerson-XingTong-gife_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，备战室，星瞳（御姐体型）送礼物",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1160000,
+    "FileName": "CEditor/FourPerson-failurePhoto_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(0)B(13.22827)C(0)D(347.2422)",
+    "Detail": "四人镜头，基地门口，失败结算拍照",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1170000,
+    "FileName": "CEditor/OnePerson-top-QiHai_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(20)",
+    "Detail": "单人镜头，天台，近七海",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1180000,
+    "FileName": "CEditor/FourPerson-10119_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(220.2896)B(272.8257)C(99.37531)D(30.73525)",
+    "Detail": "四人镜头，二楼休息室，10119",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1190000,
+    "FileName": "CEditor/FourPerson-10119-2_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(146.6252)B(146.105)C(129.3664)D(120.7386)",
+    "Detail": "四人镜头，二楼休息室，10119-2",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1200000,
+    "FileName": "CEditor/OnePerson-1012398-yizi_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(322.6254)",
+    "Detail": "单人镜头，房间，通用爆压-椅子",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1210000,
+    "FileName": "CEditor/OnePerson-1012397-chuang_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(2.579813)",
+    "Detail": "单人镜头，房间，通用爆压-床",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1220000,
+    "FileName": "CEditor/OnePerson-1012399-guizi_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(83.33556)",
+    "Detail": "单人镜头，房间，通用爆压-柜子",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1230000,
+    "FileName": "CEditor/OnePerson-XT_Room_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(305.126)",
+    "Detail": "单人镜头，星瞳宿舍",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1240000,
+    "FileName": "CEditor/FourPerson-waitingroom-victory.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(263.9114)B(241.8318)C(293.4558)D(327.6415)",
+    "Detail": "四人镜头，备战室，w4胜利战后",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1250000,
+    "FileName": "CEditor/FivePerson-2021100_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FivePerson Camera_#A(0)B(0)C(0)D(0)E(47.60204)",
+    "Detail": "五人镜头，基地沙发，救命工商",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 1260000,
+    "FileName": "CEditor/OnePerson-2021104_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(86.59532)",
+    "Detail": "单人镜头，二楼休息区，雪糕离队-扇宝",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1270000,
+    "FileName": "CEditor/FourPerson-2021302_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(146.1501)B(339.01)C(312.1127)D(2.049057E-05)",
+    "Detail": "四人镜头，基地门口，运营上门",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1280000,
+    "FileName": "CEditor/FourPerson-2021501_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(341.2527)B(0)C(5.369194)D(30.53411)",
+    "Detail": "四人镜头，基地沙发，战前讲话",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1290000,
+    "FileName": "CEditor/OnePerson-Venue-LaoTan_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(224.6011)",
+    "Detail": "单人镜头，熔炉中心，老谭的比赛点评",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1300000,
+    "FileName": "CEditor/FivePerson-lifesavingbusiness_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FivePerson Camera_#A(178.68)B(324.774)C(206.465)D(206.2882)E(151.8941)",
+    "Detail": "五人镜头，沙发，救命工商2",
+    "Type": "FivePerson"
+  },
+  {
+    "ID": 1310000,
+    "FileName": "CEditor/OnePerson-2021007_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，有人上门",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1320000,
+    "FileName": "CEditor/FourPerson-2020504_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(0)B(189.0223)C(149.7227)D(99.3745)",
+    "Detail": "四人镜头，二楼休息区，投票（下）",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1330000,
+    "FileName": "CEditor/OnePerson-2020413_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，卧室，宝宝肚肚打雷了",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1340000,
+    "FileName": "CEditor/OnePerson-xuegao-qinpei_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(224.6011)",
+    "Detail": "单人镜头，基地二楼，雪糕的钦佩",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1350000,
+    "FileName": "CEditor/ThreePerson-2020501_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(71.24715)B(147.8461)C(74.18635)",
+    "Detail": "三人镜头，基地厨房，换人吧",
+    "Type": "ThreePerson"
+  },
+  {
+    "ID": 1360000,
+    "FileName": "CEditor/TwoPerson-xuegao-zaodaoji-waitingroom_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(63.0034)B(167.7837)",
+    "Detail": "双人镜头，战斗室，雪糕和早稻叽",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1370000,
+    "FileName": "CEditor/TwoPerson-zaodaojishanbao_Rooftop.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(261.7415)B(211.688)",
+    "Detail": "双人镜头，天台，早稻叽和扇宝交涉",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1380000,
+    "FileName": "CEditor/TwoPerson-2021000_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(0)B(149.8333)",
+    "Detail": "双人镜头，基地门口，早稻叽归队",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1390000,
+    "FileName": "CEditor/OnePerson-3010504_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(178.5481)",
+    "Detail": "单人镜头，禧运楼，塔菲个人本",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1400000,
+    "FileName": "ThreePerson-taffygerenben_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "ThreePerson Camera_#A(24.37346)B(0)C(347.02)",
+    "Detail": "四人镜头，基地沙发塔菲个人本",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 1410000,
+    "FileName": "CEditor/OnePerson-Dorm-Live_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，宿舍直播待机，通用",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1420000,
+    "FileName": "CEditor/OnePerson-Dorm-A_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍坐姿待机，153以上",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1430000,
+    "FileName": "CEditor/OnePerson-Dorm-B-XXZ_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍站姿待机，153以上",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1440000,
+    "FileName": "CEditor/TwoPerson-Dorm-A-Intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(356.309)B(0)",
+    "Detail": "双人镜头，宿舍串门入场，通用",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1450000,
+    "FileName": "CEditor/OnePerson-Dorm-A-Intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍大厅入场，通用",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1460000,
+    "FileName": "CEditor/Nobody-GeneralRoom_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "Nobody",
+    "Detail": "无人镜头，宿舍通用",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 1470000,
+    "FileName": "CEditor/OnePerson-Dorm-A-129_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍坐姿待机，129",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1480000,
+    "FileName": "CEditor/OnePerson-Dorm-B-129_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍站姿待机，129",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1490000,
+    "FileName": "CEditor/OnePerson-Dorm-A-138_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍坐姿待机，138",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1500000,
+    "FileName": "CEditor/OnePerson-Dorm-B-138_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍站姿待机，138",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1510000,
+    "FileName": "CEditor/OnePerson-Dorm-A-156_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍坐姿待机，156",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1520000,
+    "FileName": "CEditor/OnePerson-Dorm-A-Intro-TD_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍大厅入场，恬豆",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1530000,
+    "FileName": "CEditor/TwoPerson-Dorm-A-Intro-TD_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(356.309)B(0)",
+    "Detail": "双人镜头，宿舍串门入场，恬豆",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 1540000,
+    "FileName": "CEditor/OnePerson-Dorm-A-153-DAL_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍坐姿待机，东爱璃",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1550000,
+    "FileName": "CEditor/OnePerson-Hud-XG-sofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面雪糕沙发",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1560000,
+    "FileName": "CEditor/OnePerson-Hud-XG-wall-intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(189.1837)",
+    "Detail": "单人镜头，主界面雪糕过道入场",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1570000,
+    "FileName": "CEditor/OnePerson-Hud-XG-wall_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(189.1837)",
+    "Detail": "单人镜头，主界面雪糕过道",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1580000,
+    "FileName": "CEditor/OnePerson-Hud-XG-wallsofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面雪糕照片墙沙发",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1590000,
+    "FileName": "CEditor/OnePerson-Hud-Live_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(90)",
+    "Detail": "单人镜头，主界面大厅直播通用",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1600000,
+    "FileName": "CEditor/OnePerson-Hud-SB-stairs_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面扇宝楼梯",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1610000,
+    "FileName": "CEditor/OnePerson-Hud-SB-gym_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(180)",
+    "Detail": "单人镜头，主界面扇宝健身区",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1620000,
+    "FileName": "CEditor/OnePerson-Hud-SB-gym-intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(180)",
+    "Detail": "单人镜头，主界面扇宝健身区入场",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1630000,
+    "FileName": "CEditor/OnePerson-Hud-SB-ring_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(210.7935)",
+    "Detail": "单人镜头，主界面扇宝擂台",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1640000,
+    "FileName": "CEditor/OnePerson-Hud-ZYLL-kitchen_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(90)",
+    "Detail": "单人镜头，主界面折原露露厨房",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1650000,
+    "FileName": "CEditor/OnePerson-Hud-ZYLL-kitchen-intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(90)",
+    "Detail": "单人镜头，主界面折原露露厨房入场",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1660000,
+    "FileName": "CEditor/OnePerson-Hud-ZYLL-gym_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(180)",
+    "Detail": "单人镜头，主界面折原露露健身区",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1670000,
+    "FileName": "CEditor/OnePerson-Hud-ZYLL-sofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面折原露露沙发",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1680000,
+    "FileName": "CEditor/OnePerson-Hud-ZDJ-wallsofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(90)",
+    "Detail": "单人镜头，主界面早稻叽照片墙沙发",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1690000,
+    "FileName": "CEditor/OnePerson-Hud-ZDJ-sofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面早稻叽沙发",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1700000,
+    "FileName": "CEditor/OnePerson-Hud-ZDJ-stairs_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面早稻叽楼梯",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1710000,
+    "FileName": "CEditor/OnePerson-Hud-ZDJ-stairs-intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面早稻叽楼梯入场",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1720000,
+    "FileName": "CEditor/OnePerson-Dorm-A-163_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍坐姿待机，星瞳",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1730000,
+    "FileName": "CEditor/OnePerson-Hud-XXZ-sofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面宣小纸沙发",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1740000,
+    "FileName": "CEditor/OnePerson-Hud-XXZ-PC_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(77.05845)",
+    "Detail": "单人镜头，主界面宣小纸电脑",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1750000,
+    "FileName": "CEditor/OnePerson-Hud-XXZ-cabinet_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(270)",
+    "Detail": "单人镜头，主界面宣小纸柜子",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1760000,
+    "FileName": "CEditor/OnePerson-Hud-XXZ-cabinet-intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(270)",
+    "Detail": "单人镜头，主界面宣小纸柜子入场",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1770000,
+    "FileName": "CEditor/OnePerson-Hud-YW-kitchen_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(47.34047)",
+    "Detail": "单人镜头，主界面伊万厨房",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1780000,
+    "FileName": "CEditor/OnePerson-Hud-YW-sofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面伊万沙发",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1790000,
+    "FileName": "CEditor/OnePerson-Hud-YW-sofa-intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面伊万沙发入场",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1800000,
+    "FileName": "CEditor/OnePerson-Hud-YW-gym_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(268.6692)",
+    "Detail": "单人镜头，主界面伊万健身区",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1810000,
+    "FileName": "CEditor/OnePerson-Dorm-B-163_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍站姿待机，163",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1820000,
+    "FileName": "CEditor/OnePerson-Dorm-A-ZDJ_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍坐姿待机，早稻叽",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1830000,
+    "FileName": "CEditor/OnePerson-Dorm-A-153-XG_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍坐姿待机，雪糕",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1840000,
+    "FileName": "CEditor/OnePerson-Dorm-A-156-YW_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍坐姿待机，伊万",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1850000,
+    "FileName": "CEditor/Nobody-Hud_XT_stand-in_01_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "Nobody",
+    "Detail": "无人镜头，主界面替代物-沙发，星瞳",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 1860000,
+    "FileName": "CEditor/Nobody-Hud_XT_stand-in_02_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "Nobody",
+    "Detail": "无人镜头，主界面替代物-门口，星瞳",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 1870000,
+    "FileName": "CEditor/Nobody-Hud_XT_stand-in_03_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "Nobody",
+    "Detail": "无人镜头，主界面替代物-厨房，星瞳",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 1880000,
+    "FileName": "CEditor/OnePerson-XT_Intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(55)",
+    "Detail": "单人镜头，主界面星瞳柜子入场",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1890000,
+    "FileName": "CEditor/OnePerson-XT_Sofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面星瞳沙发",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1900000,
+    "FileName": "CEditor/OnePerson-BSY_Sofa_Run_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(247.4683)",
+    "Detail": "单人镜头，主界面白神遥沙发",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1910000,
+    "FileName": "CEditor/OnePerson-QH_BasesPC_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面七海电脑",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1920000,
+    "FileName": "CEditor/OnePerson-QHPCIntro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面七海电脑入场",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1930000,
+    "FileName": "CEditor/OnePerson-NRR_PC_Run_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(90)",
+    "Detail": "单人镜头，主界面lulu电脑",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1940000,
+    "FileName": "CEditor/OnePerson-NLL_Wall_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(67.61427)",
+    "Detail": "单人镜头，主界面雫lulu照片墙过道",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1950000,
+    "FileName": "CEditor/OnePerson-NLL_Sofa_Intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面雫lulu沙发入场",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1960000,
+    "FileName": "CEditor/OnePerson-DAL_WallSofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(86.09999)",
+    "Detail": "单人镜头，主界面东爱璃照片墙沙发",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1970000,
+    "FileName": "CEditor/OnePerson-DAL_Sofa_Intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(98.98508)",
+    "Detail": "单人镜头，主界面东爱璃照片墙沙发入场",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1980000,
+    "FileName": "CEditor/OnePerson-TF_Piano_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(17.55727)",
+    "Detail": "单人镜头，主界面塔菲钢琴",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 1990000,
+    "FileName": "CEditor/OnePerson-TF_WallSpace_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(337.11)",
+    "Detail": "单人镜头，主界面塔菲照片墙空地",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2000000,
+    "FileName": "CEditor/OnePerson-TF_Wall_Intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(357.6744)",
+    "Detail": "单人镜头，主界面塔菲照片墙空地入场",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2010000,
+    "FileName": "CEditor/OnePerson-BSY_Cabinet_Intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(270)",
+    "Detail": "单人镜头，主界面待机，基地柜子白神遥站姿入场",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2020000,
+    "FileName": "CEditor/OnePerson-TD_Piano_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(348)",
+    "Detail": "单人镜头，主界面恬豆钢琴",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2030000,
+    "FileName": "CEditor/OnePerson-TD_Sofa_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(0)",
+    "Detail": "单人镜头，主界面恬豆沙发",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2040000,
+    "FileName": "CEditor/OnePerson-TD_Wall_Intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(175.5105)",
+    "Detail": "单人镜头，主界面待机，基地照片墙电视站姿入场",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2050000,
+    "FileName": "CEditor/Nobody-Hud_TF_stand-in_01_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "Nobody",
+    "Detail": "无人镜头，主界面替代物-电视柜，塔菲",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 2060000,
+    "FileName": "CEditor/Nobody-Hud_TF_stand-in_02_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "Nobody",
+    "Detail": "无人镜头，主界面替代物-沙发，塔菲",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 2070000,
+    "FileName": "CEditor/Nobody-Hud_QH_stand-in_01_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "Nobody",
+    "Detail": "无人镜头，主界面替代物-沙发，七海",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 2080000,
+    "FileName": "CEditor/Nobody-Hud_NLL_stand-in_01_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "Nobody",
+    "Detail": "无人镜头，主界面替代物-沙发，雫lulu",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 2090000,
+    "FileName": "CEditor/Nobody-Hud_NLL_stand-in_02_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "Nobody",
+    "Detail": "无人镜头，主界面替代物-门口，雫lulu",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 2120000,
+    "FileName": "CEditor/Nobody-Hud_NLL_stand-in_03_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "Nobody",
+    "Detail": "无人镜头，主界面替代物-茶几，雫lulu",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 2130000,
+    "FileName": "CEditor/OnePerson-Dorm-A-ZYLL-Intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍坐姿入场，折原露露",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2140000,
+    "FileName": "CEditor/OnePerson-Dorm-A-ZYLL_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍坐姿待机，折原露露",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2150000,
+    "FileName": "CEditor/OnePerson-Dorm-A-NLL_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍坐姿待机，雫lulu",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2160000,
+    "FileName": "CEditor/OnePerson-Dorm-A-NLL-Intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(356.309)",
+    "Detail": "单人镜头，宿舍坐姿入场，雫lulu",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2170000,
+    "FileName": "CEditor/TwoPerson-Dorm-A-Intro-BSY_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(357.9989)B(0)",
+    "Detail": "双人镜头，宿舍坐姿入场，白神遥",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 2180000,
+    "FileName": "CEditor/OnePerson-Dorm-A-BSY_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(357.9989)",
+    "Detail": "单人镜头，宿舍坐姿待机，白神遥",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2190000,
+    "FileName": "CEditor/OnePerson-Dorm-A-BSY-Intro_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "OnePerson Camera_#A(357.9989)",
+    "Detail": "单人镜头，宿舍坐姿入场，白神遥",
+    "Type": "OnePerson"
+  },
+  {
+    "ID": 2200000,
+    "FileName": "CEditor/Nobody-Hud-NYE-stand-in-XT_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "Nobody",
+    "Detail": "无人镜头，主界面跨年活动替代物",
+    "Type": "Nobody"
+  },
+  {
+    "ID": 2210000,
+    "FileName": "CEditor/TwoPerson-Dorm-A-Intro-DAL_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(0.7219578)B(0)",
+    "Detail": "双人镜头，宿舍坐姿入场，东爱璃",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 2220000,
+    "FileName": "CEditor/TwoPerson-Dorm-A-Intro-NLL_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(359.5676)B(0)",
+    "Detail": "双人镜头，宿舍坐姿入场，雫lulu",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 2230000,
+    "FileName": "CEditor/TwoPerson-Dorm-A-Intro-QH_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(359.2657)B(0)",
+    "Detail": "双人镜头，宿舍坐姿入场，七海",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 2240000,
+    "FileName": "CEditor/TwoPerson-Dorm-A-Intro-SB_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(0.7129817)B(0)",
+    "Detail": "双人镜头，宿舍坐姿入场，扇宝",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 2250000,
+    "FileName": "CEditor/TwoPerson-Dorm-A-Intro-TF_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(1.905144)B(0)",
+    "Detail": "双人镜头，宿舍坐姿入场，塔菲",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 2260000,
+    "FileName": "CEditor/TwoPerson-Dorm-A-Intro-XG_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(7.770712)B(0)",
+    "Detail": "双人镜头，宿舍坐姿入场，雪糕",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 2270000,
+    "FileName": "CEditor/TwoPerson-Dorm-A-Intro-XT_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(357.0576)B(0)",
+    "Detail": "双人镜头，宿舍坐姿入场，星瞳",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 2280000,
+    "FileName": "CEditor/TwoPerson-Dorm-A-Intro-XXZ_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(1.471741)B(0)",
+    "Detail": "双人镜头，宿舍坐姿入场，宣小纸",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 2290000,
+    "FileName": "CEditor/TwoPerson-Dorm-A-Intro-ZDJ_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(1.916904)B(0)",
+    "Detail": "双人镜头，宿舍坐姿入场，早稻叽",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 2300000,
+    "FileName": "CEditor/TwoPerson-Dorm-A-Intro-ZYLL_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "TwoPerson Camera_#A(1.905144)B(0)",
+    "Detail": "双人镜头，宿舍坐姿入场，折原露露",
+    "Type": "TwoPerson"
+  },
+  {
+    "ID": 2320000,
+    "FileName": "CEditor/FourPerson-mid_battle_cashout_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(182.5021)B(180.7696)C(124.2571)D(83.78344)",
+    "Detail": "四人镜头，基地餐厅，1站姿3坐姿，塔菲，星瞳，七海，LULU",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 2330000,
+    "FileName": "CEditor/FourPerson-EarlyClear_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(171.9729)B(173.4126)C(91.61644)D(45.56093)",
+    "Detail": "四人镜头，厨房，一站三坐，塔菲，星瞳，七海，lulu",
+    "Type": "FourPerson"
+  },
+  {
+    "ID": 2340000,
+    "FileName": "CEditor/FourPerson-PreWin_Tags.prefab",
+    "DerTags": "10000",
+    "SubCameraGroupName": "FourPerson Camera_#A(198.946)B(177.832)C(173.557)D(178.22)",
+    "Detail": "四人镜头，天台，提前结算",
+    "Type": "FourPerson"
+  }
+]

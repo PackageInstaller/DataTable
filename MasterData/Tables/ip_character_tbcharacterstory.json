@@ -1,0 +1,996 @@
+[
+  {
+    "ID": 10000,
+    "Sequence": 1,
+    "NameTextID": 510001,
+    "StoryType": 1,
+    "StoryLogicID": 5000801,
+    "Locked": "星瞳剧情1未解锁",
+    "Unlocked": "星瞳剧情1已解锁",
+    "Completed": "星瞳剧情1已完成",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": []
+  },
+  {
+    "ID": 10001,
+    "Sequence": 2,
+    "NameTextID": 510002,
+    "StoryType": 1,
+    "StoryLogicID": 3010102,
+    "Locked": "星瞳剧情2未解锁",
+    "Unlocked": "星瞳剧情2已解锁",
+    "Completed": "星瞳剧情2已完成",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.VtypeSkill",
+        "SkillNumberID": 1
+      }
+    ]
+  },
+  {
+    "ID": 10002,
+    "Sequence": 3,
+    "NameTextID": 510003,
+    "StoryType": 1,
+    "StoryLogicID": 3010202,
+    "Locked": "星瞳剧情3未解锁",
+    "Unlocked": "星瞳剧情3已解锁",
+    "Completed": "星瞳剧情3已完成",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CaptainStatus",
+        "StateID": 210020
+      }
+    ]
+  },
+  {
+    "ID": 10003,
+    "Sequence": 4,
+    "NameTextID": 510004,
+    "StoryType": 1,
+    "StoryLogicID": 3010401,
+    "Locked": "星瞳剧情4未解锁",
+    "Unlocked": "星瞳剧情4已解锁",
+    "Completed": "星瞳剧情4已完成",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.VtypeSkill",
+        "SkillNumberID": 2
+      }
+    ]
+  },
+  {
+    "ID": 10004,
+    "Sequence": 5,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "星瞳剧情5未解锁",
+    "Unlocked": "星瞳剧情5已解锁",
+    "Completed": "星瞳剧情5已完成",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CaptainStatus",
+        "StateID": 220020
+      }
+    ]
+  },
+  {
+    "ID": 10006,
+    "Sequence": 6,
+    "NameTextID": 510007,
+    "StoryType": 2,
+    "StoryLogicID": 0,
+    "Locked": "星瞳剧情6未解锁",
+    "Unlocked": "星瞳剧情6已解锁",
+    "Completed": "星瞳剧情6已完成",
+    "BattleID": 210001,
+    "BattleAreaName": 510021,
+    "BattleName": 510022,
+    "DescriptionTextID": 510011,
+    "CompetitionLimitList": [
+      {
+        "$type": "cfg.CommonCondition.VtuberOutSiderBattleCondition",
+        "IpId": 1
+      }
+    ],
+    "RewardList": []
+  },
+  {
+    "ID": 10007,
+    "Sequence": 7,
+    "NameTextID": 510034,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "星瞳剧情7未解锁",
+    "Unlocked": "星瞳剧情7已解锁",
+    "Completed": "星瞳剧情7已完成",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CharacterExclusiveStatus",
+        "StateID": 200082
+      }
+    ]
+  },
+  {
+    "ID": 10100,
+    "Sequence": 1,
+    "NameTextID": 510040,
+    "StoryType": 1,
+    "StoryLogicID": 5000802,
+    "Locked": "七海敬请期待文戏",
+    "Unlocked": "七海敬请期待文戏",
+    "Completed": "七海敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": []
+  },
+  {
+    "ID": 10101,
+    "Sequence": 2,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "七海敬请期待文戏",
+    "Unlocked": "七海敬请期待文戏",
+    "Completed": "七海敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.VtypeSkill",
+        "SkillNumberID": 1
+      }
+    ]
+  },
+  {
+    "ID": 10102,
+    "Sequence": 3,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "七海敬请期待文戏",
+    "Unlocked": "七海敬请期待文戏",
+    "Completed": "七海敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CaptainStatus",
+        "StateID": 210021
+      }
+    ]
+  },
+  {
+    "ID": 10103,
+    "Sequence": 4,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "七海敬请期待文戏",
+    "Unlocked": "七海敬请期待文戏",
+    "Completed": "七海敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.VtypeSkill",
+        "SkillNumberID": 2
+      }
+    ]
+  },
+  {
+    "ID": 10104,
+    "Sequence": 5,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "七海敬请期待文戏",
+    "Unlocked": "七海敬请期待文戏",
+    "Completed": "七海敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CaptainStatus",
+        "StateID": 220021
+      }
+    ]
+  },
+  {
+    "ID": 10105,
+    "Sequence": 6,
+    "NameTextID": 510026,
+    "StoryType": 2,
+    "StoryLogicID": 0,
+    "Locked": "七海战斗",
+    "Unlocked": "七海战斗",
+    "Completed": "七海战斗",
+    "BattleID": 210101,
+    "BattleAreaName": 510021,
+    "BattleName": 510022,
+    "DescriptionTextID": 510020,
+    "CompetitionLimitList": [
+      {
+        "$type": "cfg.CommonCondition.VtuberOutSiderBattleCondition",
+        "IpId": 2
+      }
+    ],
+    "RewardList": []
+  },
+  {
+    "ID": 10106,
+    "Sequence": 7,
+    "NameTextID": 510033,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "七海敬请期待文戏",
+    "Unlocked": "七海敬请期待文戏",
+    "Completed": "七海敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CharacterExclusiveStatus",
+        "StateID": 200083
+      }
+    ]
+  },
+  {
+    "ID": 10300,
+    "Sequence": 1,
+    "NameTextID": 510042,
+    "StoryType": 1,
+    "StoryLogicID": 5000804,
+    "Locked": "恬豆敬请期待文戏",
+    "Unlocked": "恬豆敬请期待文戏",
+    "Completed": "恬豆敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": []
+  },
+  {
+    "ID": 10301,
+    "Sequence": 2,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "恬豆敬请期待文戏",
+    "Unlocked": "恬豆敬请期待文戏",
+    "Completed": "恬豆敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.VtypeSkill",
+        "SkillNumberID": 1
+      }
+    ]
+  },
+  {
+    "ID": 10302,
+    "Sequence": 3,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "恬豆敬请期待文戏",
+    "Unlocked": "恬豆敬请期待文戏",
+    "Completed": "恬豆敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CaptainStatus",
+        "StateID": 210025
+      }
+    ]
+  },
+  {
+    "ID": 10303,
+    "Sequence": 4,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "恬豆敬请期待文戏",
+    "Unlocked": "恬豆敬请期待文戏",
+    "Completed": "恬豆敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.VtypeSkill",
+        "SkillNumberID": 2
+      }
+    ]
+  },
+  {
+    "ID": 10304,
+    "Sequence": 5,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "恬豆敬请期待文戏",
+    "Unlocked": "恬豆敬请期待文戏",
+    "Completed": "恬豆敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CaptainStatus",
+        "StateID": 220025
+      }
+    ]
+  },
+  {
+    "ID": 10305,
+    "Sequence": 6,
+    "NameTextID": 510028,
+    "StoryType": 2,
+    "StoryLogicID": 0,
+    "Locked": "恬豆战斗",
+    "Unlocked": "恬豆战斗",
+    "Completed": "恬豆战斗",
+    "BattleID": 210301,
+    "BattleAreaName": 510021,
+    "BattleName": 510022,
+    "DescriptionTextID": 510020,
+    "CompetitionLimitList": [
+      {
+        "$type": "cfg.CommonCondition.VtuberOutSiderBattleCondition",
+        "IpId": 4
+      }
+    ],
+    "RewardList": []
+  },
+  {
+    "ID": 10306,
+    "Sequence": 7,
+    "NameTextID": 510035,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "恬豆敬请期待文戏",
+    "Unlocked": "恬豆敬请期待文戏",
+    "Completed": "恬豆敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CharacterExclusiveStatus",
+        "StateID": 200087
+      }
+    ]
+  },
+  {
+    "ID": 10400,
+    "Sequence": 1,
+    "NameTextID": 510043,
+    "StoryType": 1,
+    "StoryLogicID": 5000806,
+    "Locked": "雫るる敬请期待文戏",
+    "Unlocked": "雫るる敬请期待文戏",
+    "Completed": "雫るる敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": []
+  },
+  {
+    "ID": 10401,
+    "Sequence": 2,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "雫るる敬请期待文戏",
+    "Unlocked": "雫るる敬请期待文戏",
+    "Completed": "雫るる敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.VtypeSkill",
+        "SkillNumberID": 1
+      }
+    ]
+  },
+  {
+    "ID": 10402,
+    "Sequence": 3,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "雫るる敬请期待文戏",
+    "Unlocked": "雫るる敬请期待文戏",
+    "Completed": "雫るる敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CaptainStatus",
+        "StateID": 210023
+      }
+    ]
+  },
+  {
+    "ID": 10403,
+    "Sequence": 4,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "雫るる敬请期待文戏",
+    "Unlocked": "雫るる敬请期待文戏",
+    "Completed": "雫るる敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.VtypeSkill",
+        "SkillNumberID": 2
+      }
+    ]
+  },
+  {
+    "ID": 10404,
+    "Sequence": 5,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "雫るる敬请期待文戏",
+    "Unlocked": "雫るる敬请期待文戏",
+    "Completed": "雫るる敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CaptainStatus",
+        "StateID": 220023
+      }
+    ]
+  },
+  {
+    "ID": 10405,
+    "Sequence": 6,
+    "NameTextID": 510029,
+    "StoryType": 2,
+    "StoryLogicID": 0,
+    "Locked": "雫るる战斗",
+    "Unlocked": "雫るる战斗",
+    "Completed": "雫るる战斗",
+    "BattleID": 210401,
+    "BattleAreaName": 510021,
+    "BattleName": 510022,
+    "DescriptionTextID": 510020,
+    "CompetitionLimitList": [
+      {
+        "$type": "cfg.CommonCondition.VtuberOutSiderBattleCondition",
+        "IpId": 6
+      }
+    ],
+    "RewardList": []
+  },
+  {
+    "ID": 10406,
+    "Sequence": 7,
+    "NameTextID": 510036,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "雫るる敬请期待文戏",
+    "Unlocked": "雫るる敬请期待文戏",
+    "Completed": "雫るる敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CharacterExclusiveStatus",
+        "StateID": 200085
+      }
+    ]
+  },
+  {
+    "ID": 10500,
+    "Sequence": 1,
+    "NameTextID": 510044,
+    "StoryType": 1,
+    "StoryLogicID": 5000807,
+    "Locked": "东爱璃敬请期待文戏",
+    "Unlocked": "东爱璃敬请期待文戏",
+    "Completed": "东爱璃敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": []
+  },
+  {
+    "ID": 10501,
+    "Sequence": 2,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "东爱璃敬请期待文戏",
+    "Unlocked": "东爱璃敬请期待文戏",
+    "Completed": "东爱璃敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.VtypeSkill",
+        "SkillNumberID": 1
+      }
+    ]
+  },
+  {
+    "ID": 10502,
+    "Sequence": 3,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "东爱璃敬请期待文戏",
+    "Unlocked": "东爱璃敬请期待文戏",
+    "Completed": "东爱璃敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CaptainStatus",
+        "StateID": 210027
+      }
+    ]
+  },
+  {
+    "ID": 10503,
+    "Sequence": 4,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "东爱璃敬请期待文戏",
+    "Unlocked": "东爱璃敬请期待文戏",
+    "Completed": "东爱璃敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.VtypeSkill",
+        "SkillNumberID": 2
+      }
+    ]
+  },
+  {
+    "ID": 10504,
+    "Sequence": 5,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "东爱璃敬请期待文戏",
+    "Unlocked": "东爱璃敬请期待文戏",
+    "Completed": "东爱璃敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CaptainStatus",
+        "StateID": 220027
+      }
+    ]
+  },
+  {
+    "ID": 10505,
+    "Sequence": 6,
+    "NameTextID": 510030,
+    "StoryType": 2,
+    "StoryLogicID": 0,
+    "Locked": "东爱璃战斗",
+    "Unlocked": "东爱璃战斗",
+    "Completed": "东爱璃战斗",
+    "BattleID": 210501,
+    "BattleAreaName": 510021,
+    "BattleName": 510022,
+    "DescriptionTextID": 510020,
+    "CompetitionLimitList": [
+      {
+        "$type": "cfg.CommonCondition.VtuberOutSiderBattleCondition",
+        "IpId": 7
+      }
+    ],
+    "RewardList": []
+  },
+  {
+    "ID": 10506,
+    "Sequence": 7,
+    "NameTextID": 510037,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "东爱璃敬请期待文戏",
+    "Unlocked": "东爱璃敬请期待文戏",
+    "Completed": "东爱璃敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CharacterExclusiveStatus",
+        "StateID": 200089
+      }
+    ]
+  },
+  {
+    "ID": 10600,
+    "Sequence": 1,
+    "NameTextID": 510045,
+    "StoryType": 1,
+    "StoryLogicID": 5000805,
+    "Locked": "塔菲敬请期待文戏",
+    "Unlocked": "塔菲敬请期待文戏",
+    "Completed": "塔菲敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": []
+  },
+  {
+    "ID": 10601,
+    "Sequence": 2,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "塔菲敬请期待文戏",
+    "Unlocked": "塔菲敬请期待文戏",
+    "Completed": "塔菲敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.VtypeSkill",
+        "SkillNumberID": 1
+      }
+    ]
+  },
+  {
+    "ID": 10602,
+    "Sequence": 3,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "塔菲敬请期待文戏",
+    "Unlocked": "塔菲敬请期待文戏",
+    "Completed": "塔菲敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CaptainStatus",
+        "StateID": 210022
+      }
+    ]
+  },
+  {
+    "ID": 10603,
+    "Sequence": 4,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "塔菲敬请期待文戏",
+    "Unlocked": "塔菲敬请期待文戏",
+    "Completed": "塔菲敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.VtypeSkill",
+        "SkillNumberID": 2
+      }
+    ]
+  },
+  {
+    "ID": 10604,
+    "Sequence": 5,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "塔菲敬请期待文戏",
+    "Unlocked": "塔菲敬请期待文戏",
+    "Completed": "塔菲敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CaptainStatus",
+        "StateID": 220022
+      }
+    ]
+  },
+  {
+    "ID": 10605,
+    "Sequence": 6,
+    "NameTextID": 510031,
+    "StoryType": 2,
+    "StoryLogicID": 0,
+    "Locked": "塔菲战斗",
+    "Unlocked": "塔菲战斗",
+    "Completed": "塔菲战斗",
+    "BattleID": 210601,
+    "BattleAreaName": 510021,
+    "BattleName": 510022,
+    "DescriptionTextID": 510020,
+    "CompetitionLimitList": [
+      {
+        "$type": "cfg.CommonCondition.VtuberOutSiderBattleCondition",
+        "IpId": 5
+      }
+    ],
+    "RewardList": []
+  },
+  {
+    "ID": 10606,
+    "Sequence": 7,
+    "NameTextID": 510038,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "塔菲敬请期待文戏",
+    "Unlocked": "塔菲敬请期待文戏",
+    "Completed": "塔菲敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CharacterExclusiveStatus",
+        "StateID": 200084
+      }
+    ]
+  },
+  {
+    "ID": 10700,
+    "Sequence": 1,
+    "NameTextID": 510046,
+    "StoryType": 1,
+    "StoryLogicID": 5000810,
+    "Locked": "白神遥敬请期待文戏",
+    "Unlocked": "白神遥敬请期待文戏",
+    "Completed": "白神遥敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": []
+  },
+  {
+    "ID": 10701,
+    "Sequence": 2,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "白神遥敬请期待文戏",
+    "Unlocked": "白神遥敬请期待文戏",
+    "Completed": "白神遥敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.VtypeSkill",
+        "SkillNumberID": 1
+      }
+    ]
+  },
+  {
+    "ID": 10702,
+    "Sequence": 3,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "白神遥敬请期待文戏",
+    "Unlocked": "白神遥敬请期待文戏",
+    "Completed": "白神遥敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CaptainStatus",
+        "StateID": 210024
+      }
+    ]
+  },
+  {
+    "ID": 10703,
+    "Sequence": 4,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "白神遥敬请期待文戏",
+    "Unlocked": "白神遥敬请期待文戏",
+    "Completed": "白神遥敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.VtypeSkill",
+        "SkillNumberID": 2
+      }
+    ]
+  },
+  {
+    "ID": 10704,
+    "Sequence": 5,
+    "NameTextID": 510019,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "白神遥敬请期待文戏",
+    "Unlocked": "白神遥敬请期待文戏",
+    "Completed": "白神遥敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CaptainStatus",
+        "StateID": 220024
+      }
+    ]
+  },
+  {
+    "ID": 10705,
+    "Sequence": 6,
+    "NameTextID": 510032,
+    "StoryType": 2,
+    "StoryLogicID": 0,
+    "Locked": "白神遥战斗",
+    "Unlocked": "白神遥战斗",
+    "Completed": "白神遥战斗",
+    "BattleID": 210701,
+    "BattleAreaName": 510021,
+    "BattleName": 510022,
+    "DescriptionTextID": 510020,
+    "CompetitionLimitList": [
+      {
+        "$type": "cfg.CommonCondition.VtuberOutSiderBattleCondition",
+        "IpId": 10
+      }
+    ],
+    "RewardList": []
+  },
+  {
+    "ID": 10706,
+    "Sequence": 7,
+    "NameTextID": 510039,
+    "StoryType": 1,
+    "StoryLogicID": 0,
+    "Locked": "白神遥敬请期待文戏",
+    "Unlocked": "白神遥敬请期待文戏",
+    "Completed": "白神遥敬请期待文戏",
+    "BattleID": 0,
+    "BattleAreaName": 0,
+    "BattleName": 0,
+    "DescriptionTextID": 0,
+    "CompetitionLimitList": [],
+    "RewardList": [
+      {
+        "$type": "cfg.ip_character.CharacterExclusiveStatus",
+        "StateID": 200086
+      }
+    ]
+  }
+]

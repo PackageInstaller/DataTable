@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "id": 10101,
+  "audios": [
+    {
+      "pos": {
+        "x": -1.1829999685287476,
+        "y": 0.9350000023841858,
+        "z": -6.061999797821045
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "soundBank": "amb_scene_inside",
+      "soundEvent": "Play_amb_scene_inside_baseroom",
+      "triggerType": 0,
+      "loopEnabled": true,
+      "loopCount": 0,
+      "loopDelayMs": 0,
+      "stopOnSceneLeave": true,
+      "stopFadeTimeMs": -1,
+      "fadeCurveType": 4,
+      "clickColliderCenter": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "clickColliderSize": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    }
+  ]
+}

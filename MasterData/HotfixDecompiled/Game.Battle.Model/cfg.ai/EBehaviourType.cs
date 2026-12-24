@@ -1,0 +1,36 @@
+namespace cfg.ai
+{
+	public enum EBehaviourType
+	{
+		None,
+		Pick,
+		CutDownTree,
+		EncourageCollect,
+		Farm,
+		EncourageFarm,
+		Eat,
+		Casual,
+		Clean,
+		PlayGame,
+		Sing,
+		Draw,
+		WanderRandom,
+		WanderAlongPath,
+		Follow,
+		Fix,
+		DoWork,
+		_DEPRECATED_Chemical,
+		_DEPRECATED_Cook,
+		_DEPRECATED_Engineering,
+		Building,
+		Dance,
+		Medical,
+		Husbandry,
+		Hurt,
+		Rest,
+		Trick,
+		Tricked,
+		SlackOff,
+		Sleep
+	}
+}

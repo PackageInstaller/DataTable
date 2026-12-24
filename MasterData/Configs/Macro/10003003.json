@@ -1,0 +1,271 @@
+{
+  "name": "场景特性 - 队伍胜利",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroInputNode",
+        "_UID": "820bf3df-d5a9-44f9-9ea4-0c777e24ba4f",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "inputDefinitions": [
+          {
+            "_ID": "38c43cc7-a53c-43ec-93f9-eea460e88f58",
+            "_name": "Winner",
+            "_type": {
+              "_baseInfo": "UniScript.IUniAgent",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "6af62fb7-2e74-490f-9e58-56c1a503a570",
+            "_name": "In",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "d6c2b5aa-7d9b-4a91-96dd-2d44a86495f9",
+            "_name": "被动技能ID",
+            "_type": {
+              "_baseInfo": "System.Int32",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "c257f117-ac25-4dbf-9d74-2cc5aa5b5a96",
+            "_name": "技能等级",
+            "_type": {
+              "_baseInfo": "System.Int32",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "VGame.UniScript.Impl.GS_SendRoundScoreEvent",
+        "_UID": "94daed6b-6040-4dac-82c5-5ec9fb49f34e",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": {
+          "IsWinner": true
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SwitchBool",
+        "_UID": "2447f174-9931-4c05-884b-5c4d6fda10f9",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "nodeIndex": 0
+      },
+      {
+        "$type": "VGame.Battle.Model.TS_AddPassiveSkill",
+        "_UID": "e3448f94-1207-4328-ae6d-9e14ceede785",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": null,
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroOutputNode",
+        "_UID": "7bcb4498-1c39-4f83-8857-3d4b017b0f59",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "_inputPortValues": null,
+        "outputDefinitions": [
+          {
+            "_ID": "88f81ced-28df-48d6-bb8d-37cbcc792f2a",
+            "_name": "Out",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_SimpleTaskEx",
+        "_UID": "5f8a75c9-6b79-4219-bfcd-1d6b8e4d9805",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 5,
+        "_inputPortValues": {
+          "res": "Effects/fx_common_inbattle_buff_trigger_02_1.prefab",
+          "mode": 1,
+          "pointID": 1,
+          "follow": true
+        },
+        "actionTask": {
+          "$type": "VGame.UniScript.Impl.AT_PlayEffect",
+          "_isUserDisabled": false,
+          "res": "Effects/fx_common_inbattle_buff_trigger_02_1.prefab",
+          "mode": 1,
+          "pointID": 1,
+          "pos": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "follow": true,
+          "effectKey": null,
+          "scale": {
+            "x": 4294967296,
+            "y": 4294967296,
+            "z": 4294967296
+          },
+          "lockYPos": false,
+          "lockRot": false,
+          "needPause": false,
+          "effectId": 0,
+          "useEffectId": false,
+          "treatTargetYAsGround": false
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper<Game.Base.UniScript.FlowCanvas.Nodes.IntegerNotEqual>",
+        "_UID": "556c375a-3ad7-4a77-bc06-0a4ab8b0f72e",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 6,
+        "_inputPortValues": null,
+        "_simplexNode": {
+          "name": null,
+          "description": null,
+          "parameters": null
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "VGame.Battle.Model.TS_GetRelativeEntity",
+        "_UID": "46dac467-aae4-4c6a-802c-7840535a05bb",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 7,
+        "_inputPortValues": null,
+        "nodeIndex": 0
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "6af62fb7-2e74-490f-9e58-56c1a503a570",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "d6c2b5aa-7d9b-4a91-96dd-2d44a86495f9",
+        "_targetPortID": "被动技能ID",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "c257f117-ac25-4dbf-9d74-2cc5aa5b5a96",
+        "_targetPortID": "技能等级",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<Game.Base.UniScript.IUniAgent>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "38c43cc7-a53c-43ec-93f9-eea460e88f58",
+        "_targetPortID": "Owner",
+        "targetNodeID": 5
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "d6c2b5aa-7d9b-4a91-96dd-2d44a86495f9",
+        "_targetPortID": "a",
+        "targetNodeID": 6
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<Game.Base.UniScript.IUniAgent>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "38c43cc7-a53c-43ec-93f9-eea460e88f58",
+        "_targetPortID": "Owner",
+        "targetNodeID": 7
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<ET.Entity>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "38c43cc7-a53c-43ec-93f9-eea460e88f58",
+        "_targetPortID": "Target",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "True",
+        "_targetPortID": "In",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "Then",
+        "_targetPortID": "88f81ced-28df-48d6-bb8d-37cbcc792f2a",
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 5,
+        "_sourcePortID": "Out",
+        "_targetPortID": "88f81ced-28df-48d6-bb8d-37cbcc792f2a",
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Boolean>",
+        "sourceNodeID": 6,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Condition",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<Game.Base.UniScript.IUniAgent>",
+        "sourceNodeID": 7,
+        "_sourcePortID": "CurTeam",
+        "_targetPortID": "Owner",
+        "targetNodeID": 3
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 10003003,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

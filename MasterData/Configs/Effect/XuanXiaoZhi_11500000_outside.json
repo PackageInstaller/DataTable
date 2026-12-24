@@ -1,0 +1,5119 @@
+{
+  "groups": [
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Attack04_LM_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 2.2333333492279053,
+          "EnterFrame": 134,
+          "Duration": 1.75,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Attack04_LM_DaoGuang_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 135,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.0166666507720947,
+          "EnterFrame": 121,
+          "Duration": 1.2666666507720947,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Attack04_LM_Flash.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.2833333015441895,
+          "EnterFrame": 137,
+          "Duration": 1.0499999523162842,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Attack04_LM_zadi_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.0166666507720947,
+          "EnterFrame": 121,
+          "Duration": 4.433333396911621,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Attack04_LM_wuqi_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_SoftSword_M_01",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.4333300590515137,
+          "EnterFrame": 86,
+          "Duration": 5.316667079925537,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Attack04_LM_Zhi_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_SoftSword_M_01",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.5,
+          "EnterFrame": 90,
+          "Duration": 2.416670083999634,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Attack04_LM_Zhi_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Attack04_LR_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.30000001192092896,
+          "EnterFrame": 18,
+          "Duration": 6.366666793823242,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_LR_01_Daoguang_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.10000000149011612,
+          "EnterFrame": 6,
+          "Duration": 6.566667079925537,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_LR_01_Wave_07.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.44999998807907104,
+          "EnterFrame": 27,
+          "Duration": 6.216667175292969,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_LR_01_Daoguang_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.9333333373069763,
+          "EnterFrame": 56,
+          "Duration": 5.733333587646484,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_LR_01_Daoguang_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.399999976158142,
+          "EnterFrame": 84,
+          "Duration": 5.266666889190674,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_LR_01_Daoguang_04.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.1833332777023315,
+          "EnterFrame": 71,
+          "Duration": 5.483333587646484,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_LR_01_Canying_05.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.450000047683716,
+          "EnterFrame": 147,
+          "Duration": 4.216667175292969,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_LR_01_Daoguang_08.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 174,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.049999952316284,
+          "EnterFrame": 123,
+          "Duration": 4.616666793823242,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_LR_01_weapon_09.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Attack04_ML_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.5166666507720947,
+          "EnterFrame": 31,
+          "Duration": 6.4166669845581055,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_ML_01_Daoguang_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.1666666716337204,
+          "EnterFrame": 10,
+          "Duration": 6.4166669845581055,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_ML_01_Daoguang_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.0333333015441895,
+          "EnterFrame": 62,
+          "Duration": 6.4166669845581055,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_ML_01_Canying_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.1333333253860474,
+          "EnterFrame": 68,
+          "Duration": 6.4166669845581055,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_ML_01_Daoguang_04.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.2666666507720947,
+          "EnterFrame": 76,
+          "Duration": 6.4166669845581055,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_ML_01_Daoguang_05.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.4833333492279053,
+          "EnterFrame": 89,
+          "Duration": 6.4166669845581055,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_ML_01_qiliu_06.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Attack04_MM_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.10000000149011612,
+          "EnterFrame": 6,
+          "Duration": 3.883333444595337,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MM_01_qiliu_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Attack04_MM_02",
+        "timelineName": "Eff_XuanXiaoZhi_11500000_Attack04_MM_02_Timeline",
+        "actionType": 1,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.46666666865348816,
+          "EnterFrame": 28,
+          "Duration": 4.933333396911621,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MM_01_Daoguang_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.8333333134651184,
+          "EnterFrame": 50,
+          "Duration": 60.0,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MM_01_weapon_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_R_Hand",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.20000000298023224,
+          "EnterFrame": 12,
+          "Duration": 4.933333396911621,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MM_01_Chongci_04.prefab",
+          "effectPosMode": 0,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.44999998807907104,
+          "EnterFrame": 27,
+          "Duration": 4.933333396911621,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MM_01_qiliu_06.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.1166666746139526,
+          "EnterFrame": 67,
+          "Duration": 4.933333396911621,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MM_01_Daoguang_07.prefab",
+          "effectPosMode": 0,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Attack04_MR_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.30000001192092896,
+          "EnterFrame": 18,
+          "Duration": 5.933333873748779,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MR_01_Daoguang_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.7333333492279053,
+          "EnterFrame": 44,
+          "Duration": 5.933333873748779,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MR_01_Daoguang_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.9166666865348816,
+          "EnterFrame": 55,
+          "Duration": 5.933333873748779,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MR_01_Daoguang_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.100000023841858,
+          "EnterFrame": 66,
+          "Duration": 5.933333873748779,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MR_01_Daoguang_04.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.0,
+          "EnterFrame": 60,
+          "Duration": 5.933333873748779,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MR_01_Wave_05.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.3166667222976685,
+          "EnterFrame": 79,
+          "Duration": 5.933333873748779,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MR_01_Daoguang_06.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.5,
+          "EnterFrame": 90,
+          "Duration": 5.933333873748779,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MR_01_Daoguang_07.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.850000023841858,
+          "EnterFrame": 111,
+          "Duration": 5.933333873748779,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MR_01_weapon_08.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_R_Hand",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.0999999046325684,
+          "EnterFrame": 126,
+          "Duration": 5.933333873748779,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_MR_01_Daoguang_09.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Attack04_RL_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.21666666865348816,
+          "EnterFrame": 13,
+          "Duration": 4.766666889190674,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RL_01_Daoguang_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.4333333373069763,
+          "EnterFrame": 26,
+          "Duration": 4.766666889190674,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RL_01_Daoguang_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.0333333015441895,
+          "EnterFrame": 62,
+          "Duration": 4.766666889190674,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RL_01_Daoguang_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.1333333253860474,
+          "EnterFrame": 68,
+          "Duration": 4.766666889190674,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RL_01_Daoguang_04.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.3499999940395355,
+          "EnterFrame": 21,
+          "Duration": 4.766666889190674,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RL_01_Wave_05.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.350000023841858,
+          "EnterFrame": 81,
+          "Duration": 4.766666889190674,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RL_01_Daoguang_06.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.6333333253860474,
+          "EnterFrame": 98,
+          "Duration": 4.766666889190674,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RL_01_Daoguang_07.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 106,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.7999999523162842,
+          "EnterFrame": 108,
+          "Duration": 4.766666889190674,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RL_01_Chongci_08.prefab",
+          "effectPosMode": 0,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.4000000953674316,
+          "EnterFrame": 144,
+          "Duration": 4.766666889190674,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RL_01_Daoguang_09.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Attack04_RM_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.1666666716337204,
+          "EnterFrame": 10,
+          "Duration": 6.316667079925537,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RM_01_Daoguang_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.0,
+          "EnterFrame": 60,
+          "Duration": 6.316667079925537,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RM_01_Daoguang_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.699999988079071,
+          "EnterFrame": 42,
+          "Duration": 6.316667079925537,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RM_01_Daoguang_02.prefab",
+          "effectPosMode": 0,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.3166667222976685,
+          "EnterFrame": 79,
+          "Duration": 6.316667079925537,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RM_01_Daoguang_04.prefab",
+          "effectPosMode": 0,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 6.316667079925537,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RM_01_Wave_07.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.2833333015441895,
+          "EnterFrame": 77,
+          "Duration": 6.316667079925537,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RM_01_Canying_06.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.5166666507720947,
+          "EnterFrame": 91,
+          "Duration": 6.316667079925537,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack04_RM_01_Daoguang_05.prefab",
+          "effectPosMode": 0,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Attack06",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.21666666865348816,
+          "EnterFrame": 13,
+          "Duration": 2.049999952316284,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack07_Daoguang_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.5833333134651184,
+          "EnterFrame": 35,
+          "Duration": 2.7833333015441895,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack07_Daoguang_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.7833333611488342,
+          "EnterFrame": 47,
+          "Duration": 3.25,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack07_Daoguang_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.2000000476837158,
+          "EnterFrame": 72,
+          "Duration": 2.799999952316284,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack07_Daoguang_04.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.4166666269302368,
+          "EnterFrame": 85,
+          "Duration": 2.450000047683716,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack07_Daoguang_05.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 4.266666889190674,
+          "EnterFrame": 256,
+          "Duration": 7.666667461395264,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack07_Daoguang_06.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 2.450000047683716,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack07_Daoguang_07.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.4000000953674316,
+          "EnterFrame": 144,
+          "Duration": 9.40000057220459,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_attack07_Daoguang_08.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 145,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.316666603088379,
+          "EnterFrame": 199,
+          "Duration": 1.7166666984558105,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 249,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 4.2166666984558105,
+          "EnterFrame": 253,
+          "Duration": 3.549999952316284,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 254,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 9.40000057220459,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 5.150000095367432,
+          "EnterFrame": 309,
+          "Duration": 4.683333396911621,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 310,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Attack06_Cam01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Attack06_Cam02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Attack06_Cam03",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Attack06_Cam04",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Call_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_EvadeH_Back_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_EvadeH_Front_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_EvadeH_Left_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_EvadeH_Right_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_EvadeJumpB_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_EvadeJumpF_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_GameReady4L_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_GameReady4R_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFly01_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFly01_Failling_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFly01_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFly01_Turn",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFly01_Up_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFly02_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFly02_Turn",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFly02_Up_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFly03_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFly03_Turn",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFly03_Up_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFly04_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFly04_Turn",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFly04_Up_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFlyLand_Back_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFlyLand_Back_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitFlyLand_Front_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitGeDangAttackD_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitGeDangAttackL_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitGeDangAttackR_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitGeDangAttackU_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitGeDangAttackU_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitGeDangH_01_Down",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitGeDangH_01_Middle",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitGeDangH_01_Up",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitGeDangL_01_Down",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitGeDangL_01_Middle",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitGeDangL_01_Up",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitH_BackDown_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitH_BackLeft_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitH_BackLeft_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitH_BackRight_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitH_BackRight_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitH_BackUp_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitH_FrontDown_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitH_FrontUp_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitL_BackDown_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitL_BackLeft_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitL_BackLeft_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitL_BackRight_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitL_BackRight_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitL_BackUp_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitL_FrontDown_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitL_FrontUp_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitStun_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitStun_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_HitStun_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Hurt_XTSkill04_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_KnifeLoopLR_01_L_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_KnifeLoopLR_01_L_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_KnifeLoopLR_01_L_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.6000000238418579,
+          "EnterFrame": 36,
+          "Duration": 0.7000000476837158,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.5666666626930237,
+          "EnterFrame": 34,
+          "Duration": 0.7000000476837158,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_KnifeLoopLR_01_R_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_KnifeLoopLR_01_R_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_KnifeLoopLR_01_R_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.6166666746139526,
+          "EnterFrame": 37,
+          "Duration": 7.699999809265137,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.6000000238418579,
+          "EnterFrame": 36,
+          "Duration": 0.7000000476837158,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_KnifeLoopUD_01_D_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_KnifeLoopUD_01_D_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_KnifeLoopUD_01_D_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.5666666626930237,
+          "EnterFrame": 34,
+          "Duration": 0.7000000476837158,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.6333333253860474,
+          "EnterFrame": 38,
+          "Duration": 0.7000000476837158,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_KnifeLoopUD_01_U_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_KnifeLoopUD_01_U_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_KnifeLoopUD_01_U_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.6499999761581421,
+          "EnterFrame": 39,
+          "Duration": 5.0,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_SoftSword_M_01",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.23333333432674408,
+          "EnterFrame": 14,
+          "Duration": 60.0,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_Pelvis",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_RolesSupport01_01",
+        "timelineName": "Eff_XuanXiaoZhi_11500000_RolesSupport01_01_Timeline",
+        "actionType": 1,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.6666666865348816,
+          "EnterFrame": 40,
+          "Duration": 5.6666669845581055,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_RoleSupport01_01_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.4333333373069763,
+          "EnterFrame": 26,
+          "Duration": 5.900000095367432,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_RoleSupport01_01_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.800000011920929,
+          "EnterFrame": 48,
+          "Duration": 5.5333333015441895,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_RoleSupport01_01_03_volume.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.5166666507720947,
+          "EnterFrame": 211,
+          "Duration": 2.816666841506958,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_RoleSupport01_01_04.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.8999999761581421,
+          "EnterFrame": 54,
+          "Duration": 6.333333492279053,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_RoleSupport01_01_05.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_RolesSupport01_01_Cam01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_RolesSupport01_01_Cam02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_RolesSupport01_01_Cam03",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_RolesSupport01_01_Cam04",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill03_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 1.3166667222976685,
+          "EnterFrame": 79,
+          "Duration": 1.4666666984558105,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_DaoGuang_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.4500000476837158,
+          "EnterFrame": 87,
+          "Duration": 1.6833332777023315,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_DaoGuang_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.6833333373069763,
+          "EnterFrame": 41,
+          "Duration": 3.933333396911621,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_Flash_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.4500000476837158,
+          "EnterFrame": 87,
+          "Duration": 1.0499999523162842,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_Hit_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_SoftSword_M_End",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 3.933333396911621,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_WuQi_01.prefab",
+          "effectPosMode": 0,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.6833332777023315,
+          "EnterFrame": 101,
+          "Duration": 4.633333206176758,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_Zhi_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 102,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.133333444595337,
+          "EnterFrame": 188,
+          "Duration": 2.933333396911621,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_DaoGuang_04.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 190,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.0333333015441895,
+          "EnterFrame": 182,
+          "Duration": 2.933333396911621,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_DaoGuang_05.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.299999952316284,
+          "EnterFrame": 198,
+          "Duration": 2.450000047683716,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_DaoGuang_06.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 6.550000190734863,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_Volume.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.06666667014360428,
+          "EnterFrame": 4,
+          "Duration": 6.550000190734863,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_cam_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.6833333373069763,
+          "EnterFrame": 41,
+          "Duration": 1.6833332777023315,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_cam_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.366666555404663,
+          "EnterFrame": 202,
+          "Duration": 2.450000047683716,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_DaoGuang_07.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.9666666984558105,
+          "EnterFrame": 178,
+          "Duration": 2.366666555404663,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_DaoGuang_08.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.1666667461395264,
+          "EnterFrame": 130,
+          "Duration": 1.3166667222976685,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_Zhi_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_SoftSword_M_End",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.433333396911621,
+          "EnterFrame": 206,
+          "Duration": 1.6333333253860474,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill03_01_yanchen.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": "Eff_XuanXiaoZhi_11500000_Skill03_01_scene_timeline"
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill03_01_Cam01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill03_01_Cam02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill03_01_Cam03",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill03_01_Cam04",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill04_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill04_01_Cam01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill04_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.15000000596046448,
+          "EnterFrame": 9,
+          "Duration": 2.2333333492279053,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_02_01_Wave.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.6333333253860474,
+          "EnterFrame": 38,
+          "Duration": 2.2333333492279053,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_02_02_Wave.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_SoftSword_M_01",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.100000023841858,
+          "EnterFrame": 66,
+          "Duration": 2.2333333492279053,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_02_03_cam.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 2.3333334922790527,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_02_03_hair.prefab",
+          "effectPosMode": 0,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill04_02_Cam01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill04_03",
+        "timelineName": "Eff_XuanXiaoZhi_11500000_Skill04_03_Timeline",
+        "actionType": 1,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 4.699999809265137,
+          "EnterFrame": 282,
+          "Duration": 0.8166666626930237,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_01_qiang.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_SoftSword_M_01",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 9.883333206176758,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_15_Volum.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 5.316666603088379,
+          "EnterFrame": 319,
+          "Duration": 0.6000000238418579,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_02_qiang2.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_SoftSword_M_01",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 5.316666603088379,
+          "EnterFrame": 319,
+          "Duration": 0.6000000238418579,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_03_cam.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 5.900000095367432,
+          "EnterFrame": 354,
+          "Duration": 1.9333339929580688,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_04_luodi.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 6.5333333015441895,
+          "EnterFrame": 392,
+          "Duration": 2.7166666984558105,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_06_hit.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 6.0333333015441895,
+          "EnterFrame": 362,
+          "Duration": 0.6000000238418579,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_05_heibaishan.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.550000011920929,
+          "EnterFrame": 33,
+          "Duration": 0.800000011920929,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_07_saoguang.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_SoftSword_M_01",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.7333333492279053,
+          "EnterFrame": 44,
+          "Duration": 0.6166666746139526,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_08_Wave.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 8.616666793823242,
+          "EnterFrame": 517,
+          "Duration": 6.3666672706604,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_09_scence.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.1500000953674316,
+          "EnterFrame": 129,
+          "Duration": 2.366666555404663,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_10_huiji.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.350000023841858,
+          "EnterFrame": 81,
+          "Duration": 3.9166667461395264,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_11_suizhi.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.9833333492279053,
+          "EnterFrame": 239,
+          "Duration": 0.949999988079071,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_11_cam1.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.3333332538604736,
+          "EnterFrame": 140,
+          "Duration": 2.7333333492279053,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_12_ring.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 4.516666889190674,
+          "EnterFrame": 271,
+          "Duration": 0.6833333373069763,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_13_beijing1.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 8.833333969116211,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_00_hair.prefab",
+          "effectPosMode": 0,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.3333332538604736,
+          "EnterFrame": 140,
+          "Duration": 3.0333333015441895,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_14_campaper.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 4.983333110809326,
+          "EnterFrame": 299,
+          "Duration": 0.9333333373069763,
+          "addressablePath": "Effects/Eff_XuanXiaoZhi_11500000_Skill_04_03_16_heibaishan2.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 6.5333333015441895,
+          "EnterFrame": 392,
+          "Duration": 5.833333492279053,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.1333333253860474,
+          "EnterFrame": 68,
+          "Duration": 0.5333333611488342,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill04_03_A4Paper01_VFX_1172",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill04_03_Cam01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill04_03_Cam02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill05_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "XuanXiaoZhi_11500000_Skill05_01_Cam01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": 2020907,
+  "desc": "W3剧情杀图",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "15bef549-81a0-4cb7-ba9b-e3ea33d544fa",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.LongSubtitleNode",
+                "_UID": "56c1c95b-3a19-43e0-8e29-a7af016a7f86",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "TxtStyle": 2,
+                "AlignmentH": 1,
+                "AlignmentV": 0,
+                "TxtAlignmentH": 1,
+                "TxtAlignmentV": 1,
+                "TxtOffset": {
+                  "x": 0.0,
+                  "y": 100.0
+                },
+                "FontSize": 35,
+                "TxtWidth": 1200,
+                "Txt": "病床上的早稻叽等来的是战队失败的消息\n\n她们在病房里吃完了最后一顿外卖团餐后，走上了各自的道路",
+                "TxtAppearStyle": 1,
+                "TxtFadeIn": 2.0,
+                "TxtFadeOut": 2.0,
+                "TxtFadeInNextDelay": 1.0,
+                "TxtAppearDelay": 2.0,
+                "TxtDisAppearDelay": 8.0,
+                "TxtColor": {
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0,
+                  "a": 1.0
+                },
+                "BgStyle": 2,
+                "EqualRatio": false,
+                "ImgBg": "Textures/Pad/week3_fail.png",
+                "ImgBgFadeIn": 2.0,
+                "ImgBgFadeOut": 2.0,
+                "ImgBgDisappearDelay": 9.0,
+                "ShowSkipButton": true,
+                "AsCutToNode": true,
+                "ImgBgColor": {
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0,
+                  "a": 1.0
+                },
+                "ChangeTxtColor": false,
+                "nodeIndex": 5
+              },
+              {
+                "$type": "VGame.ModelView.AchievementNode",
+                "_UID": "c699aeef-bc80-4d6b-852a-ee346f2c45f7",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "CmdNodeID": 1,
+                "ExclusionGroup": 0,
+                "AchievementID": 150044,
+                "nodeIndex": 4
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "c36b8d42-ef96-4dcf-9de8-d32f2f9c382a",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "nodeIndex": 2
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 2,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {}
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 0,
+          "_nodeCurIndex": 5
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {}
+  },
+  "storytype": 0
+}

@@ -1,0 +1,6084 @@
+{
+  "groups": [
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Act_A_2201",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Act_A_2301",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Act_A_2806",
+        "timelineName": "Eff_TianDou_10300000_Act_A_2806_Timeline",
+        "actionType": 1,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Act_A_2807",
+        "timelineName": "Eff_TianDou_10300000_Act_A_2807_Timeline",
+        "actionType": 1,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 1.0833300352096558,
+          "addressablePath": "",
+          "effectPosMode": 2,
+          "joint": "VFX_Head",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Act_A_2808",
+        "timelineName": "Eff_TianDou_10300000_Act_A_2808_Timeline",
+        "actionType": 1,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.949999988079071,
+          "EnterFrame": 57,
+          "Duration": 4.550000190734863,
+          "addressablePath": "Effects/Eff_Tiandou_10300000_Act_A_2808_Particle_01.prefab",
+          "effectPosMode": 2,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": -0.20000000298023224,
+            "y": 1.7200000286102295,
+            "z": 0.8539999723434448
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Attack04_LL_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.3166700005531311,
+          "EnterFrame": 19,
+          "Duration": 2.3499999046325684,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LL_01_Trail_Big.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.100000023841858
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.800000011920929,
+          "EnterFrame": 48,
+          "Duration": 1.783329963684082,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LL_01_Burst.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": -0.7400000095367432,
+            "y": 2.5,
+            "z": -0.029999999329447746
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 2.583329916000366,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LL_01_Ball.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Attack04_LR_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.3333300054073334,
+          "EnterFrame": 20,
+          "Duration": 2.766669988632202,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_01_Spellcasting.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 1.100000023841858,
+            "z": 1.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 0.8500000238418579,
+            "y": 0.8500000238418579,
+            "z": 0.8500000238418579
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.7166699767112732,
+          "EnterFrame": 43,
+          "Duration": 2.766669988632202,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_01_Spellcasting.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 1.2000000476837158,
+            "z": 0.75
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 0.699999988079071,
+            "y": 0.699999988079071,
+            "z": 0.699999988079071
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.033329963684082,
+          "EnterFrame": 62,
+          "Duration": 2.766669988632202,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_01_Spellcasting.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 1.350000023841858,
+            "z": 1.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 2.766669988632202,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_01_Trail_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 2.766669988632202,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_01_Ball_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.7166699767112732,
+          "EnterFrame": 43,
+          "Duration": 2.049999952316284,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_01_Trail_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 2.766669988632202,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_01_Ball_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.7166699767112732,
+          "EnterFrame": 43,
+          "Duration": 2.033329963684082,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_01_Ball_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.033329963684082,
+          "EnterFrame": 62,
+          "Duration": 1.75,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_01_Trail_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -2.51200008392334
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Attack04_LR_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.7666699886322021,
+          "EnterFrame": 46,
+          "Duration": 2.3833301067352295,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LL_01_Burst.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.6800000071525574,
+            "y": 2.799999952316284,
+            "z": -0.30000001192092896
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 0.8999999761581421,
+            "y": 0.8999999761581421,
+            "z": 0.8999999761581421
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.30000001192092896,
+          "EnterFrame": 18,
+          "Duration": 3.1500000953674316,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_02_Trail.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 3.1500000953674316,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_02_Ball_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Attack04_ML_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.25,
+          "EnterFrame": 15,
+          "Duration": 3.0666699409484863,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_01_Spellcasting.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 1.2999999523162842,
+            "z": 0.5
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Attack04_RL_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 3.083329916000366,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_RL_01_Lizi.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_R_Hand",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.25,
+          "EnterFrame": 15,
+          "Duration": 3.083329916000366,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_RL_01_Lizi.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_L_Hand",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.75,
+          "EnterFrame": 45,
+          "Duration": 3.083329916000366,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_RL_01_Lizi.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_R_Hand",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.533329963684082,
+          "EnterFrame": 92,
+          "Duration": 3.083329916000366,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_01_Spellcasting.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 1.100000023841858,
+            "z": 0.8999999761581421
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.100000023841858,
+          "EnterFrame": 66,
+          "Duration": 1.9833300113677979,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_01_Spellcasting.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.2800000011920929,
+            "y": 1.149999976158142,
+            "z": 0.5699999928474426
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 0.75,
+            "y": 0.75,
+            "z": 0.75
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.44999998807907104,
+          "EnterFrame": 27,
+          "Duration": 2.6333301067352295,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_01_Spellcasting.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 1.2000000476837158,
+            "z": 0.699999988079071
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 0.699999988079071,
+            "y": 0.699999988079071,
+            "z": 0.699999988079071
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.16666999459266663,
+          "EnterFrame": 10,
+          "Duration": 2.916670083999634,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_LR_01_Spellcasting.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": -0.25,
+            "y": 1.0,
+            "z": 0.6499999761581421
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 0.699999988079071,
+            "y": 0.699999988079071,
+            "z": 0.699999988079071
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.11666999757289886,
+          "EnterFrame": 7,
+          "Duration": 3.083329916000366,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_RL_01_Trail_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.38332998752593994,
+          "EnterFrame": 23,
+          "Duration": 3.083329916000366,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_RL_01_Trail_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.9833300113677979,
+          "EnterFrame": 59,
+          "Duration": 2.0999999046325684,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_RL_01_Trail_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Attack04_RL_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Attack04_RM_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 3.6166698932647705,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_RM_01_Absorb.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_TD_02",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 3.6166698932647705,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_RM_01_Atmosphere.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Pelvis",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 3.6166698932647705,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_RM_01_Ball.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_TD_02",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 3.6166698932647705,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_RM_01_Burst.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_TD_02",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.6166700124740601,
+          "EnterFrame": 37,
+          "Duration": 3.0,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_RM_01_Spellcasting.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 1.2000000476837158,
+            "z": 1.2999999523162842
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Attack04_RM_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 2.416670083999634,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_Rm_02_Absorb.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": -1.6699999570846558,
+            "y": 2.743000030517578,
+            "z": 0.3400000035762787
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 2.416670083999634,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_Rm_02_Bullet.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.7833300232887268,
+          "EnterFrame": 47,
+          "Duration": 1.63332998752594,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_Rm_02_Explosion.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 4.86299991607666
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.4666700065135956,
+          "EnterFrame": 28,
+          "Duration": 1.9500000476837158,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_Rm_02_Trail.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Attack04_RR_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.3166700005531311,
+          "EnterFrame": 19,
+          "Duration": 2.0999999046325684,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_RR_01_Shifa_07.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": -0.6200000047683716,
+            "y": 1.3200000524520874,
+            "z": 0.6000000238418579
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.666670024394989,
+          "EnterFrame": 40,
+          "Duration": 3.0999999046325684,
+          "addressablePath": "Effects/Eff_Tiandou_10300000_Attack04_RR_01_Daoguang.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": -0.30000001192092896,
+            "y": -0.05000000074505806,
+            "z": -2.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.2999999523162842,
+          "EnterFrame": 78,
+          "Duration": 2.0,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_RR_01_Shifa_06.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.10000000149011612,
+            "y": 1.0,
+            "z": -0.3499999940395355
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Attack06",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 5.066669940948486,
+          "EnterFrame": 304,
+          "Duration": 1.4333300590515137,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack06_01_Ball.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 5.050000190734863,
+          "EnterFrame": 303,
+          "Duration": 5.0,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack06_02_Blast.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 5.050000190734863,
+          "EnterFrame": 303,
+          "Duration": 5.483329772949219,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack06_03_Volume.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 6.36667013168335,
+          "EnterFrame": 382,
+          "Duration": 10.533329963684082,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack06_05_Blast.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 2,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 6.416669845581055,
+          "EnterFrame": 385,
+          "Duration": 6.300000190734863,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack06_06_Camera01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Attack07",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 2.5299999713897705,
+          "EnterFrame": 152,
+          "Duration": 5.183330059051514,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_JianYing_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.1166698932647705,
+          "EnterFrame": 187,
+          "Duration": 4.583330154418945,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_JianYing_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 2.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.533329963684082,
+          "EnterFrame": 212,
+          "Duration": 4.166669845581055,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_JianYing_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 4.016670227050781,
+          "EnterFrame": 241,
+          "Duration": 4.166669845581055,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_JianYing_04.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 4.230000019073486,
+          "EnterFrame": 254,
+          "Duration": 2.656670093536377,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_013_Ball.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.9700000286102295,
+            "y": 0.27000001072883606,
+            "z": -1.3200000524520874
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 4.670000076293945,
+          "EnterFrame": 280,
+          "Duration": 2.216670036315918,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_016_Trail.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_R_Foot",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.5299999713897705,
+          "EnterFrame": 152,
+          "Duration": 4.356669902801514,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_010_Ball_1.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 4.5
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.1700000762939453,
+          "EnterFrame": 190,
+          "Duration": 3.716670036315918,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_010_Ball_2.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 7.0
+          },
+          "birthRotation": {
+            "x": 40.0,
+            "y": 90.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.630000114440918,
+          "EnterFrame": 218,
+          "Duration": 4.036670207977295,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_010_Ball_3.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 4.166669845581055,
+          "EnterFrame": 250,
+          "Duration": 3.5,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_010_Ball_4.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 5.53000020980835,
+          "EnterFrame": 332,
+          "Duration": 1.38332998752594,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_020_Aura.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": 6.900000095367432
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 5.699999809265137,
+          "EnterFrame": 342,
+          "Duration": 1.966670036315918,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_01_Anjiao.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 2.5999999046325684
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 5.966670036315918,
+          "EnterFrame": 358,
+          "Duration": 1.7000000476837158,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_01_Guangzhu_New.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 2.0,
+            "y": 0.0,
+            "z": 6.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 5.050000190734863,
+          "EnterFrame": 303,
+          "Duration": 2.6166698932647705,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_Hand.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.2699999809265137,
+          "EnterFrame": 76,
+          "Duration": 6.396669864654541,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_HeiDong.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 90,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.10000000149011612,
+          "EnterFrame": 6,
+          "Duration": 7.566669940948486,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_Ball_HuiJu.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_TD_02",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 5.800000190734863,
+          "EnterFrame": 348,
+          "Duration": 1.86667001247406,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_01_GuangBoom.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 2.0,
+            "y": 0.0,
+            "z": 6.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.899999976158142,
+          "EnterFrame": 114,
+          "Duration": 5.766670227050781,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_Trail_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 1,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.700000047683716,
+          "EnterFrame": 162,
+          "Duration": 6.396669864654541,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_029_Baodian_1.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": 2.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.333329916000366,
+          "EnterFrame": 200,
+          "Duration": 4.349999904632568,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_029_Baodian_1.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -2.200000047683716
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.8666698932647705,
+          "EnterFrame": 232,
+          "Duration": 3.799999952316284,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_029_Baodian_1.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": 1.100000023841858
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 4.266670227050781,
+          "EnterFrame": 256,
+          "Duration": 7.666669845581055,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_029_Baodian_1.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -2.5
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_EvadeH_Back_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_EvadeH_Front_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_EvadeH_Left_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_EvadeH_Right_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_EvadeJumpB_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_EvadeJumpF_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_EvadeL_Back_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_EvadeL_Front_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_EvadeL_Left_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_EvadeL_Right_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameEnd_KillEnd_Loser",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameEndFail01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameEndFail01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameEndWin01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameEndWin01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReady0_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReady4L_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReady4R_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyA1_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyA1ToA2_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyA2_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyA2ToA1_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyA2ToA3_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyA2ToA4_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyA3_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyA3ToA2_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyB1_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyB1ToB2_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyB2_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyB2ToB1_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyB2ToB3_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyB3ToB2_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyC1_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyC1ToC2_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyC2_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyC2ToC1_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyC2ToC3_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_GameReadyC3ToC2_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFly01_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFly01_Failling_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFly01_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFly01_Turn",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFly01_Up_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFly02_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFly02_Turn",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFly02_Up_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFly03_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFly03_Turn",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFly03_Up_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFly04_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFly04_Turn",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFly04_Up_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFlyBack01_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFlyBack01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFlyBack01_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFlyLand_Back_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFlyLand_Back_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitFlyLand_Front_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitGeDangH_01_Down",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitGeDangH_01_Middle",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitGeDangH_01_Up",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitGeDangL_01_Down",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitGeDangL_01_Middle",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitGeDangL_01_Up",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 0.0,
+          "addressablePath": "",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 1.2799999713897705,
+            "z": 1.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitH_BackDown_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitH_BackLeft_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitH_BackLeft_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitH_BackRight_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitH_BackRight_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitH_BackUp_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitH_FrontDown_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitH_FrontUp_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitKneelDown_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitKneelDown_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitKneelDown_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitL_BackDown_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitL_BackLeft_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitL_BackLeft_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitL_BackRight_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitL_BackRight_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitL_BackUp_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitL_FrontDown_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitL_FrontUp_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitStun_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitStun_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_HitStun_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Hurt_XTAttack_09",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Hurt_XTSkill04_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_KnifeLoopLR_01_L_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_KnifeLoopLR_01_L_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 0.699999988079071,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack_Ball_New.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 1.0,
+            "z": 0.8500000238418579
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_KnifeLoopLR_01_L_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 0.699999988079071,
+          "addressablePath": "Effects/Eff_TianDou_10300000_knifeloop_LR_01_L_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 1.0,
+          "addressablePath": "Effects/Eff_TianDou_10300000_knifeloop_LR_01_L_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_KnifeLoopLR_01_R_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_KnifeLoopLR_01_R_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 0.699999988079071,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack_Ball_New.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 1.0,
+            "z": 0.8500000238418579
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_KnifeLoopLR_01_R_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 0.699999988079071,
+          "addressablePath": "Effects/Eff_TianDou_10300000_knifeloop_LR_01_R_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 1.0,
+          "addressablePath": "Effects/Eff_TianDou_10300000_knifeloop_LR_01_R_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_KnifeLoopUD_01_D_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_KnifeLoopUD_01_D_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 0.699999988079071,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack_Ball_New.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 1.149999976158142,
+            "z": 0.8500000238418579
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_KnifeLoopUD_01_D_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 0.699999988079071,
+          "addressablePath": "Effects/Eff_TianDou_10300000_knifeloop_UP_01_D_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 1.0,
+          "addressablePath": "Effects/Eff_TianDou_10300000_knifeloop_UP_01_D_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_KnifeLoopUD_01_U_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_KnifeLoopUD_01_U_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 0.699999988079071,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack_Ball_New.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 1.149999976158142,
+            "z": 0.800000011920929
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_KnifeLoopUD_01_U_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 0.699999988079071,
+          "addressablePath": "Effects/Eff_TianDou_10300000_knifeloop_UP_01_U_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 1.0,
+          "addressablePath": "Effects/Eff_TianDou_10300000_knifeloop_UP_01_U_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Skill01_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.08332999795675278,
+          "EnterFrame": 5,
+          "Duration": 3.716670036315918,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill01_01_Wind_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.1833300590515137,
+          "EnterFrame": 71,
+          "Duration": 0.9666699767112732,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill01_01_Explosion.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.08332999795675278,
+          "EnterFrame": 5,
+          "Duration": 1.2666699886322021,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill01_01_Ball_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.9666699767112732,
+          "EnterFrame": 58,
+          "Duration": 3.716670036315918,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill01_01_beijing_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.850000023841858,
+          "EnterFrame": 111,
+          "Duration": 3.716670036315918,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill01_01_bz.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.0166699886322021,
+          "EnterFrame": 61,
+          "Duration": 3.716670036315918,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill01_01_Trail_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.200000047683716,
+          "EnterFrame": 132,
+          "Duration": 3.716670036315918,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill01_01_Boom.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.08332999795675278,
+          "EnterFrame": 5,
+          "Duration": 3.716670036315918,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill01_01_Volume.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.083329916000366,
+          "EnterFrame": 125,
+          "Duration": 3.716670036315918,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill01_01_Camera01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Skill01_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.08332999795675278,
+          "EnterFrame": 5,
+          "Duration": 7.61667013168335,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill01_02_BG_Ball.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.916670083999634,
+          "EnterFrame": 175,
+          "Duration": 7.61667013168335,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill01_02_Heidong.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 5.583330154418945,
+          "EnterFrame": 335,
+          "Duration": 7.61667013168335,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill01_02_Boom_Ball.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.916670083999634,
+          "EnterFrame": 175,
+          "Duration": 7.61667013168335,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill01_02_dong.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 3,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.08332999795675278,
+        "timelineName": "Eff_TianDou_10300000_Skill01_02_scene_timeline"
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Skill01_03",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.9333299994468689,
+          "EnterFrame": 56,
+          "Duration": 1.5166699886322021,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack06_02_Blast.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 3.5999999046325684,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill03_01_Volume.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.5333300232887268,
+          "EnterFrame": 32,
+          "Duration": 3.5999999046325684,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill03_03_hand.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_R_Hand",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.9333299994468689,
+          "EnterFrame": 56,
+          "Duration": 3.5999999046325684,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill03_04_cam.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.4000000953674316,
+          "EnterFrame": 144,
+          "Duration": 3.5999999046325684,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill03_06_cam.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": "Eff_TianDou_10300000_Skill01_03_scene_timeline"
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Skill02_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 1.0,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_Camera_BlackBack.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.833299994468689,
+          "EnterFrame": 50,
+          "Duration": 2.550029993057251,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_Ball_ChuXian_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_TD_01",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": -0.01269999984651804,
+            "y": 0.0,
+            "z": 0.018799999728798866
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.283329963684082,
+          "EnterFrame": 197,
+          "Duration": 2.049999952316284,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_ShockWave.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": -0.03999999910593033,
+            "y": 1.2799999713897705,
+            "z": 10.0
+          },
+          "birthRotation": {
+            "x": 0.20000000298023224,
+            "y": 0.0,
+            "z": -6.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 5.233329772949219,
+          "EnterFrame": 314,
+          "Duration": 1.9500000476837158,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_Boom.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.350000023841858,
+          "EnterFrame": 81,
+          "Duration": 5.900000095367432,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_Camera_Font.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.466670036315918,
+          "EnterFrame": 208,
+          "Duration": 3.8499999046325684,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_Camera_ShockWave.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.15000000596046448,
+            "y": -0.019999999552965164,
+            "z": 1.4900000095367432
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.3600000143051147,
+            "y": 1.3600000143051147,
+            "z": 1.3600000143051147
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.75,
+          "EnterFrame": 105,
+          "Duration": 5.5,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_Huan.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.9299999475479126,
+          "EnterFrame": 116,
+          "Duration": 1.686669945716858,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_BackGround_Line.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 3.0399999618530273
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.1166698932647705,
+          "EnterFrame": 187,
+          "Duration": 0.11666999757289886,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_Wind.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.7166699767112732,
+          "EnterFrame": 43,
+          "Duration": 2.4000000953674316,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_BlackGround.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.916670024394989,
+          "EnterFrame": 55,
+          "Duration": 0.25,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_Ball_Light.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_TD_02",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": -1262.0,
+            "y": 706.0,
+            "z": 888.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 7.25,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_Volume.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 5.183330059051514,
+          "EnterFrame": 311,
+          "Duration": 1.9333300590515137,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_Camera_Heibaishan.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.266669988632202,
+          "EnterFrame": 196,
+          "Duration": 3.983330011367798,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_Camera_Heibaishan_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 3.416670083999634,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_BackFlow_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.3833301067352295,
+          "EnterFrame": 203,
+          "Duration": 2.016669988632202,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_BackFlow_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.833329975605011,
+          "EnterFrame": 50,
+          "Duration": 2.549999952316284,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill02_01_Ball_ChuXian_04.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_TD_01",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": -0.01269999984651804,
+            "y": 0.0,
+            "z": 0.018799999728798866
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Skill03_01",
+        "timelineName": "Eff_TianDou_10300000_Skill03_01_Timeline",
+        "actionType": 1,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.666670024394989,
+          "EnterFrame": 40,
+          "Duration": 1.5,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack06_02_Blast.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 3.166670083999634,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill03_01_Volume.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 1.86667001247406,
+          "EnterFrame": 112,
+          "Duration": 3.166670083999634,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack06_06_Camera01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.0,
+          "EnterFrame": 120,
+          "Duration": 3.166670083999634,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack06_07_Blast.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.25,
+          "EnterFrame": 15,
+          "Duration": 3.166670083999634,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill03_03_hand.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_R_Hand",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.833329975605011,
+          "EnterFrame": 50,
+          "Duration": 3.166670083999634,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill03_04_cam.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 2.4333300590515137,
+          "EnterFrame": 146,
+          "Duration": 3.166670083999634,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill03_06_cam.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": "Eff_TianDou_10300000_Skill03_01_scene_timeline"
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Skill03_02",
+        "timelineName": "Eff_TianDou_10300000_Skill03_02_Timeline",
+        "actionType": 1,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.13333000242710114,
+          "EnterFrame": 8,
+          "Duration": 0.583329975605011,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_02_Aura.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0666700005531311,
+          "EnterFrame": 4,
+          "Duration": 0.583329975605011,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack07_03_Aura.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.20000000298023224,
+            "z": -0.5
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.0,
+          "EnterFrame": 0,
+          "Duration": 0.48333001136779785,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill03_02_Ball.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_TD_01",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.44999998807907104,
+          "EnterFrame": 27,
+          "Duration": 0.583329975605011,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Attack04_RM_01_Burst.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 3.0,
+            "z": -0.3499999940395355
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.5,
+            "y": 1.5,
+            "z": 1.5
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Skill04_01",
+        "timelineName": "Eff_TianDou_10300000_Skill04_01_Timeline",
+        "actionType": 1,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 4.316669940948486,
+          "EnterFrame": 259,
+          "Duration": 4.966670036315918,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill04_01_Ball_Black_White.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 2.4000000953674316,
+            "z": 0.5
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 7.88332986831665,
+          "EnterFrame": 473,
+          "Duration": 5.0,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill04_01_Huixue_001_Big.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.05000000074505806,
+          "EnterFrame": 3,
+          "Duration": 4.283329963684082,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill04_01_Ball_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_TD_01",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 4.283329963684082,
+          "EnterFrame": 257,
+          "Duration": 2.716670036315918,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill04_01_Ball_01_Big.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_TD_01",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.516669988632202,
+          "EnterFrame": 211,
+          "Duration": 3.483330011367798,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill04_01_Ball_Trail.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.30000001192092896
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 6.36667013168335,
+          "EnterFrame": 382,
+          "Duration": 3.6333301067352295,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill04_01_Ball_01_Camera.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": true,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.033330000936985016,
+          "EnterFrame": 2,
+          "Duration": 7.416669845581055,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill04_01_Ball_Sky.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 4.283329963684082,
+          "EnterFrame": 257,
+          "Duration": 4.650000095367432,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill04_01_Volume_Blur.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 3.333329916000366,
+          "EnterFrame": 200,
+          "Duration": 0.9833300113677979,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill04_02_Ball_Trail.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 8.333330154418945,
+          "EnterFrame": 500,
+          "Duration": 5.0,
+          "addressablePath": "Effects/Eff_TianDou_10300000_Skill04_01_01_Healing_Buff.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.15000000596046448,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "TianDou_10300000_Skill04_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": [],
+      "carrierEffectDatas": []
+    }
+  ]
+}

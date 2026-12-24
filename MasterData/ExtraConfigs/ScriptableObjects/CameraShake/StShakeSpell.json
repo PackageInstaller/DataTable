@@ -1,0 +1,84 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6960688480961759279
+  },
+  "m_Name": "StShakeSpell",
+  "PositionNoise": [
+    {
+      "X": {
+        "Frequency": 3.0,
+        "Amplitude": 0.05000000074505806,
+        "Constant": 1
+      },
+      "Y": {
+        "Frequency": 3.0,
+        "Amplitude": 0.05000000074505806,
+        "Constant": 1
+      },
+      "Z": {
+        "Frequency": 8.0,
+        "Amplitude": 0.05000000074505806,
+        "Constant": 1
+      }
+    }
+  ],
+  "OrientationNoise": [
+    {
+      "X": {
+        "Frequency": 12.0,
+        "Amplitude": 0.05000000074505806,
+        "Constant": 1
+      },
+      "Y": {
+        "Frequency": 12.0,
+        "Amplitude": 0.05000000074505806,
+        "Constant": 1
+      },
+      "Z": {
+        "Frequency": 0.5,
+        "Amplitude": 0.10000000149011612,
+        "Constant": 1
+      }
+    },
+    {
+      "X": {
+        "Frequency": 0.0,
+        "Amplitude": 0.0,
+        "Constant": 0
+      },
+      "Y": {
+        "Frequency": 0.0,
+        "Amplitude": 0.0,
+        "Constant": 0
+      },
+      "Z": {
+        "Frequency": 0.0,
+        "Amplitude": 0.0,
+        "Constant": 0
+      }
+    },
+    {
+      "X": {
+        "Frequency": 0.0,
+        "Amplitude": 0.0,
+        "Constant": 0
+      },
+      "Y": {
+        "Frequency": 0.0,
+        "Amplitude": 0.0,
+        "Constant": 0
+      },
+      "Z": {
+        "Frequency": 0.0,
+        "Amplitude": 0.0,
+        "Constant": 0
+      }
+    }
+  ]
+}

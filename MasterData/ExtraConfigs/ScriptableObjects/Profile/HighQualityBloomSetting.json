@@ -1,0 +1,60 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7557059728488189319
+  },
+  "m_Name": "HighQualityBloomSetting",
+  "_platformOverrides": [],
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "enable": 1,
+        "enableSecondBloom": 1,
+        "quality": 1,
+        "renderPriority": 1
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "enable": 1,
+        "enableSecondBloom": 0,
+        "quality": 2,
+        "renderPriority": 1
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "enable": 1,
+        "enableSecondBloom": 0,
+        "quality": 4,
+        "renderPriority": 2
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "enable": 1,
+        "enableSecondBloom": 0,
+        "quality": 8,
+        "renderPriority": 2
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "enable": 1,
+        "enableSecondBloom": 0,
+        "quality": 12,
+        "renderPriority": 2
+      }
+    }
+  ]
+}

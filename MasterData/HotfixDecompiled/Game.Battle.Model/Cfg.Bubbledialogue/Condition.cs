@@ -1,0 +1,30 @@
+namespace Cfg.Bubbledialogue
+{
+	public enum Condition
+	{
+		[OriginalName("Condition_NONE")]
+		None,
+		[OriginalName("Condition_BB_BUBBLE_FINISH")]
+		BbBubbleFinish,
+		[OriginalName("Condition_BB_GLOBAL_VALUE")]
+		BbGlobalValue,
+		[OriginalName("Condition_BB_RELATION")]
+		BbRelation,
+		[OriginalName("Condition_BB_PRESSURE")]
+		BbPressure,
+		[OriginalName("Condition_BB_STATE")]
+		BbState,
+		[OriginalName("Condition_BB_BATTLE")]
+		BbBattle,
+		[OriginalName("Condition_BB_UI_CLOSE")]
+		BbUiClose,
+		[OriginalName("Condition_BB_SCHEDULE")]
+		BbSchedule,
+		[OriginalName("Condition_BB_PLOT")]
+		BbPlot,
+		[OriginalName("Condition_BB_DATE")]
+		BbDate,
+		[OriginalName("Condition_BB_GUIDE_FINISH")]
+		BbGuideFinish
+	}
+}

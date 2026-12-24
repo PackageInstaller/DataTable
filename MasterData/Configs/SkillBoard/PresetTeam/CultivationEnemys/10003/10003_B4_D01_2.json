@@ -1,0 +1,276 @@
+{
+  "info": {
+    "teamName": "CultivationEnemys/10003/10003_B4_D01_2",
+    "selectBoardIdx": 0,
+    "boardList": [
+      {
+        "boardID": 12004,
+        "ChessData": [
+          {
+            "pos": {
+              "x": 2,
+              "y": 2
+            },
+            "info": {
+              "id": 90019001,
+              "level": 1,
+              "instanceID": 1001,
+              "bCommodity": false
+            },
+            "idx": 1
+          },
+          {
+            "pos": {
+              "x": 3,
+              "y": 0
+            },
+            "info": {
+              "id": 90004001,
+              "level": 1,
+              "instanceID": 1002,
+              "bCommodity": false
+            },
+            "idx": 2
+          },
+          {
+            "pos": {
+              "x": 4,
+              "y": 3
+            },
+            "info": {
+              "id": 90012001,
+              "level": 1,
+              "instanceID": 1003,
+              "bCommodity": false
+            },
+            "idx": 3
+          },
+          {
+            "pos": {
+              "x": 4,
+              "y": 2
+            },
+            "info": {
+              "id": 93404,
+              "level": 7,
+              "instanceID": 1005,
+              "bCommodity": false
+            },
+            "idx": 0
+          },
+          {
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "info": {
+              "id": 90001,
+              "level": 9,
+              "instanceID": 1006,
+              "bCommodity": false
+            },
+            "idx": 0
+          }
+        ],
+        "ReleaseList": [
+          {
+            "x": 3,
+            "y": 0
+          },
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 4,
+            "y": 0
+          },
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 4,
+            "y": 2
+          },
+          {
+            "x": 4,
+            "y": 3
+          },
+          {
+            "x": 4,
+            "y": 4
+          },
+          {
+            "x": 5,
+            "y": 3
+          },
+          {
+            "x": 5,
+            "y": 4
+          },
+          {
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "characterBuildData": {
+          "15": {
+            "vTypeList": {
+              "90019001": {
+                "curStyleID": 1
+              }
+            },
+            "curVTypeID": [
+              90019001
+            ]
+          },
+          "2": {
+            "vTypeList": {
+              "90004001": {
+                "curStyleID": 2
+              }
+            },
+            "curVTypeID": [
+              90004001
+            ]
+          },
+          "11": {
+            "vTypeList": {
+              "90012001": {
+                "curStyleID": 1
+              }
+            },
+            "curVTypeID": [
+              90012001
+            ]
+          }
+        },
+        "FeatureList": [
+          1093404
+        ],
+        "TacticList": [
+          0,
+          3,
+          1
+        ]
+      }
+    ],
+    "allChess": [
+      {
+        "id": 93404,
+        "level": 7,
+        "instanceID": 1005,
+        "bCommodity": false
+      },
+      {
+        "id": 90019001,
+        "level": 1,
+        "instanceID": 1001,
+        "bCommodity": false
+      },
+      {
+        "id": 90004001,
+        "level": 1,
+        "instanceID": 1002,
+        "bCommodity": false
+      },
+      {
+        "id": 90012001,
+        "level": 1,
+        "instanceID": 1003,
+        "bCommodity": false
+      },
+      {
+        "id": 90001,
+        "level": 9,
+        "instanceID": 1006,
+        "bCommodity": false
+      }
+    ],
+    "characterVTypeList": {
+      "15": [
+        90019001
+      ],
+      "2": [
+        90004001
+      ],
+      "11": [
+        90012001
+      ]
+    },
+    "labels": []
+  },
+  "data": {
+    "data": {
+      "15": {
+        "ipid": 15,
+        "Attributes": {
+          "0": 365,
+          "1": 153,
+          "2": 200
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {
+          "90019001": {
+            "vtypeID": 90019001,
+            "styleID": [
+              1
+            ]
+          }
+        },
+        "ExtraNumeric": []
+      },
+      "2": {
+        "ipid": 2,
+        "Attributes": {
+          "0": 250,
+          "1": 107,
+          "2": 154
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {
+          "90004001": {
+            "vtypeID": 90004001,
+            "styleID": [
+              2
+            ]
+          }
+        },
+        "ExtraNumeric": []
+      },
+      "11": {
+        "ipid": 11,
+        "Attributes": {
+          "0": 49,
+          "1": 157,
+          "2": 138
+        },
+        "OnStageState": 0,
+        "ExtraPSkill": [],
+        "StarLevel": 0,
+        "StyleList": {
+          "90012001": {
+            "vtypeID": 90012001,
+            "styleID": [
+              1
+            ]
+          }
+        },
+        "ExtraNumeric": []
+      }
+    },
+    "fans": 66213,
+    "teamName": "CultivationEnemys/10003/10003_B4_D01_2",
+    "teamIcon": null,
+    "rankNameTextID": 0,
+    "rankLevel": 0,
+    "score": 0,
+    "CellsData": {},
+    "ExtraFeatures": []
+  }
+}

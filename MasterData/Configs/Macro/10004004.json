@@ -1,0 +1,259 @@
+{
+  "name": "技能 - 命中分歧逻辑",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroInputNode",
+        "_UID": "a45db841-5e59-4a97-bb60-cd2cf0145bf3",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "inputDefinitions": [
+          {
+            "_ID": "dfb95130-80a4-49cf-bf06-6c2934d591ba",
+            "_name": "In",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "VGame.UniScript.Impl.SwitchLastColliderResult",
+        "_UID": "0b78341c-d6e3-43ea-a8f1-7a6f951369ef",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "type": 2,
+        "nodeIndex": 0
+      },
+      {
+        "$type": "VGame.UniScript.Impl.SwitchLastColliderResult",
+        "_UID": "d69185c2-bf9a-4659-bad7-40f908604821",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "type": 1,
+        "nodeIndex": 0
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_ConditionTaskEx",
+        "_UID": "4c3c1a79-a99c-4b59-bdcd-0128f4f86511",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": {
+          "Target": 1,
+          "StateList": [
+            10
+          ]
+        },
+        "conditionTask": {
+          "$type": "cfg.script.CT_CheckState",
+          "_isUserDisabled": false,
+          "Invert": false,
+          "Target": 1,
+          "StateList": [
+            10
+          ]
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_ConditionTaskEx",
+        "_UID": "72412718-cff3-4530-af9a-2bff3aad212c",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "_inputPortValues": {
+          "Target": 1,
+          "StateList": [
+            21
+          ]
+        },
+        "conditionTask": {
+          "$type": "cfg.script.CT_CheckState",
+          "_isUserDisabled": false,
+          "Invert": false,
+          "Target": 1,
+          "StateList": [
+            21
+          ]
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroOutputNode",
+        "_UID": "3e028d1a-aa62-4e53-a72b-6ea1f26227da",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 5,
+        "_inputPortValues": null,
+        "outputDefinitions": [
+          {
+            "_ID": "ce2263d2-4c1a-4b27-8d5c-e91e4b1308fa",
+            "_name": "命中",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "8402c5c7-b436-499b-9f33-41e752d8d999",
+            "_name": "被拼刀",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "5ba13b44-838c-4bb7-a4a1-89cab6235af1",
+            "_name": "被闪避",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Merge",
+        "_UID": "6a4fd14a-8144-4fab-b208-0bb691c5b8f1",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 6,
+        "_inputPortValues": null,
+        "_portCount": 3,
+        "nodeIndex": 0
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_ConditionTaskEx",
+        "_UID": "e47e4427-e900-4252-bc81-32452737a54f",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 7,
+        "_inputPortValues": {
+          "Target": 1,
+          "StateList": [
+            9
+          ]
+        },
+        "conditionTask": {
+          "$type": "cfg.script.CT_CheckState",
+          "_isUserDisabled": false,
+          "Invert": false,
+          "Target": 1,
+          "StateList": [
+            9
+          ]
+        },
+        "nodeIndex": 0
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "dfb95130-80a4-49cf-bf06-6c2934d591ba",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Fail",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Success",
+        "_targetPortID": "In",
+        "targetNodeID": 7
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "Success",
+        "_targetPortID": "In",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "Fail",
+        "_targetPortID": "2",
+        "targetNodeID": 6
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 3,
+        "_sourcePortID": "False",
+        "_targetPortID": "In",
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 3,
+        "_sourcePortID": "True",
+        "_targetPortID": "1",
+        "targetNodeID": 6
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 4,
+        "_sourcePortID": "True",
+        "_targetPortID": "8402c5c7-b436-499b-9f33-41e752d8d999",
+        "targetNodeID": 5
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 4,
+        "_sourcePortID": "False",
+        "_targetPortID": "0",
+        "targetNodeID": 6
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 6,
+        "_sourcePortID": "Out",
+        "_targetPortID": "ce2263d2-4c1a-4b27-8d5c-e91e4b1308fa",
+        "targetNodeID": 5
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 7,
+        "_sourcePortID": "True",
+        "_targetPortID": "5ba13b44-838c-4bb7-a4a1-89cab6235af1",
+        "targetNodeID": 5
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 7,
+        "_sourcePortID": "False",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 10004004,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

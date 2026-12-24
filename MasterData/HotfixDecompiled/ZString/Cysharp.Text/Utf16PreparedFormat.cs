@@ -1,0 +1,68 @@
+namespace Cysharp.Text
+{
+	public sealed class Utf16PreparedFormat<T1>
+	{
+		private readonly Utf16FormatSegment[] segments;
+
+		public string FormatString { get; }
+
+		public int MinSize { get; }
+
+		public Utf16PreparedFormat(string format)
+		{
+			FormatString = format;
+			segments = PreparedFormatHelper.Utf16Parse(format);
+			int num = 0;
+			Utf16FormatSegment[] array = segments;
+			for (int i = 0; i < array.Length; i++)
+			{
+				Utf16FormatSegment utf16FormatSegment = array[i];
+				if (!utf16FormatSegment.IsFormatArgument)
+				{
+					num += utf16FormatSegment.Count;
+				}
+			}
+			MinSize = num;
+		}
+
+		public string Format(T1 arg1)
+		{
+			Utf16ValueStringBuilder sb = new Utf16ValueStringBuilder(disposeImmediately: true);
+			try
+			{
+				FormatTo(ref sb, arg1);
+				return sb.ToString();
+			}
+			finally
+			{
+				sb.Dispose();
+			}
+		}
+
+		public void FormatTo<TBufferWriter>(ref TBufferWriter sb, T1 arg1) where TBufferWriter : IBufferWriter<char>
+		{
+			ReadOnlySpan<char> readOnlySpan = FormatString;
+			Utf16FormatSegment[] array = segments;
+			for (int i = 0; i < array.Length; i++)
+			{
+				Utf16FormatSegment utf16FormatSegment = array[i];
+				switch (utf16FormatSegment.FormatIndex)
+				{
+				case -1:
+				{
+					ReadOnlySpan<char> readOnlySpan2 = readOnlySpan.Slice(utf16FormatSegment.Offset, utf16FormatSegment.Count);
+					int count = utf16FormatSegment.Count;
+					Span<char> span = sb.GetSpan(count);
+					readOnlySpan2.TryCopyTo(span);
+					int count2 = utf16FormatSegment.Count;
+					sb.Advance(count2);
+					break;
+				}
+				case 0:
+					Utf16FormatHelper.FormatTo(ref sb, arg1, utf16FormatSegment.Alignment, readOnlySpan.Slice(utf16FormatSegment.Offset, utf16FormatSegment.Count), "arg1");
+					break;
+				}
+			}
+		}
+	}
+}

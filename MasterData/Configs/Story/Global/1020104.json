@@ -1,0 +1,116 @@
+{
+  "id": 1020104,
+  "desc": "潘妮的名片-卡片1",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "15bef549-81a0-4cb7-ba9b-e3ea33d544fa",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.OpenPhoneUINode",
+                "_UID": "f14e6cb0-d7b3-449e-a046-bbe551894b79",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "panelName": "PhonePanel",
+                "reOpend": true,
+                "waitOpen": false,
+                "panelParam": [],
+                "senderID": 0,
+                "openCallPhone": false,
+                "enterCallDuring": false,
+                "showSkip": false,
+                "openPhoneMode": 2,
+                "playScanOpenAnim": false,
+                "nodeIndex": 5
+              },
+              {
+                "$type": "VGame.ModelView.PhoneScanObjectNode",
+                "_UID": "8bd7c5a7-81db-43e5-bfaa-706a22a6289a",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "leftMax": 1000,
+                "rightMax": 1000,
+                "scanObjectList": [
+                  {
+                    "objectId": 6005,
+                    "longPressType": 0,
+                    "photoOrientation": 0
+                  }
+                ],
+                "scanTextureName": "拍照底图_卡片1",
+                "nodeIndex": 6
+              },
+              {
+                "$type": "VGame.ModelView.PhoneShowPictureNode",
+                "_UID": "ae2b8a7b-2ec0-4036-ae39-ac39c5f86552",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "picturePath": "AI广告",
+                "nodeIndex": 7
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 2,
+                "_sourcePortID": "Obj_6005",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {}
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 0,
+          "_nodeCurIndex": 7
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {}
+  },
+  "storytype": 1
+}

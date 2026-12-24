@@ -1,0 +1,674 @@
+[
+  {
+    "NumericSkillId": 990004012,
+    "ShowState": 4,
+    "NextShowState": 1,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": ""
+  },
+  {
+    "NumericSkillId": 990004012,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": ""
+  },
+  {
+    "NumericSkillId": 990003011,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "消耗所有行动值与星星，释放强大的<重点色1>直伤<End>连携追击"
+  },
+  {
+    "NumericSkillId": 990005009,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "处于<重点色2>2<End>号位队友破防时登场触发<重点色1>格挡架势<End>，消耗<重点色1>内劲<End>可<重点色2>获得@(args:DamageDown|percent0)<End>减伤"
+  },
+  {
+    "NumericSkillId": 990005011,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "释放任意招式后，有概率追加强力<重点色1>直伤<End>追击，并强化队伍<重点色1>格挡<End>"
+  },
+  {
+    "NumericSkillId": 990005012,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "!释放任意招式后，有概率追加强力<重点色1>直伤<End>追击，并强化队伍<重点色1>格挡<End>"
+  },
+  {
+    "NumericSkillId": 990005019,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "!释放任意招式后，有概率追加强力<重点色1>直伤<End>追击，并强化队伍<重点色1>格挡<End>"
+  },
+  {
+    "NumericSkillId": 990005032,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "退出<重点色1>格挡架势<End>时，与<重点色2>2<End>号位队友交换位置"
+  },
+  {
+    "NumericSkillId": 990006011,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "宇宙首次大于等于<重点色2>@(args:fpExtraThCnt|int)<End>层时，直接释放连携追击并消耗全部宇宙。"
+  },
+  {
+    "NumericSkillId": 990007031,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "我方行动值耗尽时，登场使当前刃魂层数翻倍并获得额外行动值"
+  },
+  {
+    "NumericSkillId": 990008023,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "1号位队友受到同接伤害时，概率登场援护，并恢复队友抗压"
+  },
+  {
+    "NumericSkillId": 990008029,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "1号位受到同接伤害时，概率登场援护，自身获得闪耀并恢复队友抗压"
+  },
+  {
+    "NumericSkillId": 990010009,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "此次攻击触发<重点色1>会心<End>时，追加一次追击并登场"
+  },
+  {
+    "NumericSkillId": 990010011,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "对手至少有<重点色2>3<End>层饥饿时，消耗对手的全部饥饿，释放追击造成<重点色1>直伤<End>伤害"
+  },
+  {
+    "NumericSkillId": 990010011,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "对手只有<重点色2>1<End>名角色至少有<重点色2>@(args:nEatTh)<End>层饥饿时，造成伤害回收饥饿并获得自身强化"
+  },
+  {
+    "NumericSkillId": 990010029,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "连携攻击时若<重点色1>破招<End>达标，则登场吞吃在场队友恢复自身抗压"
+  },
+  {
+    "NumericSkillId": 990010029,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "<重点色2>1<End>号位队友破防时，无视<重点色1>破招<End>条件登场吞吃在场队友强化自身"
+  },
+  {
+    "NumericSkillId": 990010029,
+    "ShowState": 3,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "<重点色2>1<End>号位队友破防时，无视<重点色1>破招<End>条件登场吞吃在场队友恢复自身抗压"
+  },
+  {
+    "NumericSkillId": 990010023,
+    "ShowState": 4,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990010025,
+    "BattleDesc": "吞吃队友时若已经吃过队友，则释放追击"
+  },
+  {
+    "NumericSkillId": 990010029,
+    "ShowState": 4,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990010025,
+    "BattleDesc": "吞吃队友时若已经吃过队友，则释放追击"
+  },
+  {
+    "NumericSkillId": 990010029,
+    "ShowState": 5,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990010031,
+    "BattleDesc": "吞吃队友时若已经吃过队友，则释放追击"
+  },
+  {
+    "NumericSkillId": 990010029,
+    "ShowState": 6,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990010036,
+    "BattleDesc": "第<重点色2>3<End>次吞吃队友后释放追击"
+  },
+  {
+    "NumericSkillId": 990010029,
+    "ShowState": 7,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990010039,
+    "BattleDesc": "第<重点色2>2<End>次吞吃队友后释放追击"
+  },
+  {
+    "NumericSkillId": 990011009,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "处于<重点色2>1<End>号位，队友连携攻击时，有概率释放追击，触发落子"
+  },
+  {
+    "NumericSkillId": 990011011,
+    "ShowState": 1,
+    "NextShowState": 2,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "首次破防时消耗全部落子，与队友换位恢复队友抗压"
+  },
+  {
+    "NumericSkillId": 990011011,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "若消耗落子总数不少于<重点色2>@(args:fpThCnt1|int)<End>，则恢复同接"
+  },
+  {
+    "NumericSkillId": 990011012,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "<重点色1>闪避<End>时，有概率释放<重点色1>反击<End>，将@(args:nCnt3)枚黑子·御转换为白子·御"
+  },
+  {
+    "NumericSkillId": 990011031,
+    "ShowState": 1,
+    "NextShowState": 2,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "若黑子·策数量大于白子·策，每多出<重点色2>1<End>个会额外追加伤害"
+  },
+  {
+    "NumericSkillId": 990011031,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "若黑子·策数量大于白子·策，每多出<重点色2>1<End>个会额外追加伤害"
+  },
+  {
+    "NumericSkillId": 990012009,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "自身处于<重点色2>1<End>号位<重点色1>会心<End>时若抗压不高于<重点色2>@(args:fpGrdSelfRat1|percent0)<End>，有<重点色2>@(args:fpAtkSelfChRat|percent0)<End>概率释放<重点色1>追击<End>"
+  },
+  {
+    "NumericSkillId": 990012011,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "释放时消耗全部恶魔，使此招式<重点色1>破招值<End>提升"
+  },
+  {
+    "NumericSkillId": 990012023,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "释放此招式时给目标添加<重点色2>@(args:nTokenAddTarget|int)<End>层睡意"
+  },
+  {
+    "NumericSkillId": 990012031,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "释放此招式时给目标添加<重点色2>@(args:nTokenAddTarget|int)<End>层睡意"
+  },
+  {
+    "NumericSkillId": 990012025,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "若对方同接小于等于<重点色2>@(args:fpZhanShaBasicRat|percent0)<End>，对对方同接造成致命的<重点色1>直伤<End>追击。"
+  },
+  {
+    "NumericSkillId": 990012027,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "释放此招式时给目标添加@(args:nTokenAddTarget|int)层睡意"
+  },
+  {
+    "NumericSkillId": 990012029,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "使用<重点色1>破招<End>策略的回合结束时，扣除同接释放追击/连携追击登场。"
+  },
+  {
+    "NumericSkillId": 990012029,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "若对方同接小于等于<重点色2>@(args:fpZhanShaBasicRat|percent0)<End>，对对方同接造成致命的<重点色1>直伤<End>伤害。"
+  },
+  {
+    "NumericSkillId": 990012033,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "释放此招式时给目标添加@(args:nTokenAddTarget|int)层睡意"
+  },
+  {
+    "NumericSkillId": 990013009,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "有概率清空目标全部特殊资源"
+  },
+  {
+    "NumericSkillId": 990013005,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "当豹击率达到@(args:TokenUse)层时，释放追击，并且自身获得豹豹常数光环"
+  },
+  {
+    "NumericSkillId": 990013011,
+    "ShowState": 1,
+    "NextShowState": 2,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "释放后<重点色1>豹击率<End>层数变为<重点色2>@(args:nTokenAfterCast|int)<End>"
+  },
+  {
+    "NumericSkillId": 990013011,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "释放后豹击率层数变为<重点色2>42<End>"
+  },
+  {
+    "NumericSkillId": 990013007,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "每累计受到<重点色2>@(args:GuardPct|percent0)<End>抗压伤害使下一次受击前有概率召唤队友援护"
+  },
+  {
+    "NumericSkillId": 990013012,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "每累计消耗<重点色2>30%<End>抗压使下次受击有概率队友援护，豹击率改为减伤效果"
+  },
+  {
+    "NumericSkillId": 990013023,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "自身连携值满时，有概率改为释放连携追击并引爆豹复心"
+  },
+  {
+    "NumericSkillId": 990013029,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "白神摇在<重点色2>1<End>号位时，队友连携攻击后也有概率夺取<重点色1>豹复心<End>并释放<重点色1>追击<End>"
+  },
+  {
+    "NumericSkillId": 990013029,
+    "ShowState": 3,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "白神摇在<重点色2>1<End>号位时，队友连携攻击后也有概率释放追击并引爆豹复心"
+  },
+  {
+    "NumericSkillId": 990013031,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "自身的豹复心层数首次大于等于<重点色2>@(args:fpExtraThCnt|int)<End>以上时，释放连携追击"
+  },
+  {
+    "NumericSkillId": 990013032,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "消耗豹复心的<重点色2>@(args:fpTransferUpRatio|percent0)<End>转移给白神遥"
+  },
+  {
+    "NumericSkillId": 990013039,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "<重点色2>1<End>号位将全部豹复心转移给白神遥"
+  },
+  {
+    "NumericSkillId": 990018005,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "每<重点色4>消耗10<End>层真纸棒时释放<重点色1>反击<End>。"
+  },
+  {
+    "NumericSkillId": 990018011,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "每<重点色4>消耗<End><重点色2>@(args:passive/990018020/1/nUltimateCost|int)<End>层真纸棒时释放<重点色1>反击<End>"
+  },
+  {
+    "NumericSkillId": 990018012,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "真纸棒层数为<重点色2>0<End>时释放<重点色1>反击<End>，若<重点色2>2<End>/<重点色2>3<End>号位有角色则自身退场"
+  },
+  {
+    "NumericSkillId": 990018025,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "若对抗全部获胜，则消耗全部信条对对手额外造成伤害"
+  },
+  {
+    "NumericSkillId": 990018025,
+    "ShowState": 3,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "随后与敌方全部角色依次进行<重点色1>会心<End>对抗"
+  },
+  {
+    "NumericSkillId": 990018030,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "随后与敌方全部角色依次进行<重点色1>会心<End>对抗"
+  },
+  {
+    "NumericSkillId": 990018030,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "若对抗全部获胜，则消耗全部信条对对手同接额外造成伤害"
+  },
+  {
+    "NumericSkillId": 990018030,
+    "ShowState": 3,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "随后与敌方全部角色依次进行<重点色1>会心<End>对抗"
+  },
+  {
+    "NumericSkillId": 990019011,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "同接即将归<重点色2>0<End>时，登场援护释放<重点色1>反击<End>，消耗野火恢复抗压与同接"
+  },
+  {
+    "NumericSkillId": 990005009,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "释放任意招式后，有概率追加强力<重点色1>直伤<End>追击，并强化队伍<重点色1>格挡<End>"
+  },
+  {
+    "NumericSkillId": 990005011,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "释放任意招式后，有概率追加强力<重点色1>直伤<End>追击，并强化队伍<重点色1>格挡<End>"
+  },
+  {
+    "NumericSkillId": 990005012,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "有概率追加强力<重点色1>直伤<End>追击。"
+  },
+  {
+    "NumericSkillId": 990005019,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "有概率追加强力<重点色1>直伤<End>追击。"
+  },
+  {
+    "NumericSkillId": 990003020,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990003020,
+    "BattleDesc": "星瞳处于<重点色2>3<End>号位时，队友<重点色1>闪避<End>策略对抗胜利会直接触发魔瞳降世+\n"
+  },
+  {
+    "NumericSkillId": 990003040,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990003040,
+    "BattleDesc": "队友使用<重点色1>会心<End>策略对抗失败的回合中，队友被破防会触发瞳话主义+"
+  },
+  {
+    "NumericSkillId": 990004020,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990004020,
+    "BattleDesc": "七海使用<重点色1>格挡<End>策略对抗胜利时，<重点色2>获得@(args:nGainCnt|int)<End>层脆鲨"
+  },
+  {
+    "NumericSkillId": 990004040,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990004040,
+    "BattleDesc": "使用<重点色1>破招<End>策略对抗胜利时，本回合内队友<重点色1>破招<End>也使七海获得撕咬"
+  },
+  {
+    "NumericSkillId": 990005020,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990005020,
+    "BattleDesc": "扇宝使用<重点色1>格挡<End>策略对抗胜利时，部分招式有概率追加火箭上勾拳+"
+  },
+  {
+    "NumericSkillId": 990005040,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990005040,
+    "BattleDesc": "扇宝使用任意策略对抗失败时，立刻释放霸王摔投+"
+  },
+  {
+    "NumericSkillId": 990007020,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990007020,
+    "BattleDesc": "触发对抗时，将雫露露对应策略属性的<重点色2>@(args:=fpAttrTransferRat|percent0)<End>，附加给<重点色2>1<End>号位队友"
+  },
+  {
+    "NumericSkillId": 990007040,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990007040,
+    "BattleDesc": "雫露露使用<重点色1>会心<End>策略对抗胜利时，本回合释放多动症+将立即获得行动值"
+  },
+  {
+    "NumericSkillId": 990008020,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990008020,
+    "BattleDesc": "东爱璃使用<重点色1>格挡<End>策略对抗胜利时，本回合消耗圣衣获得额外攻击"
+  },
+  {
+    "NumericSkillId": 990008040,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990008040,
+    "BattleDesc": "累计<重点色2>@(args:fpQteFailTargetCnt|int)<End>次对抗失败后，当回合我方行动开始时东爱璃<重点色1>闪耀<End>层数<重点色2>+@(args:fpHolyClothCntMul|percent0)<End>"
+  },
+  {
+    "NumericSkillId": 990009020,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990009020,
+    "BattleDesc": "队友使用<重点色1>破招<End>策略对抗胜利时，塔菲立刻<重点色2>获得@(args:=fpGainRatio|percent0)<End>连携值"
+  },
+  {
+    "NumericSkillId": 990009040,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990009040,
+    "BattleDesc": "塔菲使用<重点色1>闪避<End>策略对抗时，以<重点色1>格挡值<End>属性计算对抗结果"
+  },
+  {
+    "NumericSkillId": 990006020,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990006020,
+    "BattleDesc": "队友使用<重点色1>破招<End>对抗策略获胜时，宇宙效果改变"
+  },
+  {
+    "NumericSkillId": 990006040,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990006040,
+    "BattleDesc": "我方使用<重点色1>闪避<End>策略对抗获胜时，恬豆奥义不再恢复抗压改为我方强化"
+  },
+  {
+    "NumericSkillId": 990012020,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990012020,
+    "BattleDesc": "早稻叽使用<重点色1>会心<End>对抗策略失败时，根据恶魔的层数恢复抗压"
+  },
+  {
+    "NumericSkillId": 990012040,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990012040,
+    "BattleDesc": "奥义不在第<重点色2>2<End>回合结束释放，改为使用<重点色1>破招<End>策略的回合结束时释放。"
+  },
+  {
+    "NumericSkillId": 990013020,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990013020,
+    "BattleDesc": "白神遥使用<重点色1>格挡<End>策略对抗成功时，敌我双方本回合不会获得连携值"
+  },
+  {
+    "NumericSkillId": 990013040,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990013040,
+    "BattleDesc": "队友使用<重点色1>破招<End>/<重点色1>会心<End>策略对抗成功时该回合夺取豹复心改为引爆。"
+  },
+  {
+    "NumericSkillId": 990018020,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990018020,
+    "BattleDesc": "宣小纸使用<重点色1>格挡<End>策略对抗胜利后奥义条件降低至<重点色2>@(args:nUltimateCost|int)<End>，招式不恢复抗压"
+  },
+  {
+    "NumericSkillId": 990018040,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990018040,
+    "BattleDesc": "若我方<重点色2>@(args:fpQteFailTriggerCnt)<End>回合对抗全部失败，奥义改为直接造成伤害"
+  },
+  {
+    "NumericSkillId": 990011020,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990011020,
+    "BattleDesc": "使用<重点色1>闪避<End>/<重点色1>格挡<End>策略对抗失败后，技能的落子不消耗抗压改为下黑子·御"
+  },
+  {
+    "NumericSkillId": 990011040,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990011040,
+    "BattleDesc": "我方使用<重点色1>格挡<End>/<重点色1>会心<End>策略对抗成功后，最多<重点色2>@(args:fpThCnt4|int)<End>枚白子·策转换为黑子·策"
+  },
+  {
+    "NumericSkillId": 990010020,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990010020,
+    "BattleDesc": "折原露露<重点色1>会心<End>策略对抗失败后，奥义需求降低，效果改变"
+  },
+  {
+    "NumericSkillId": 990010040,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990010040,
+    "BattleDesc": "队友使用<重点色1>破招<End>策略对抗失败后，吞吃队友时改为恢复自身抗压"
+  },
+  {
+    "NumericSkillId": 990019020,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990019020,
+    "BattleDesc": "伊万使用除<重点色1>格挡<End>外的策略对抗成功后，奥义替换为复活"
+  },
+  {
+    "NumericSkillId": 990009001,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990009005,
+    "BattleDesc": "触发连携时，解封所有招式与被动，并<重点色2>恢复1<End>行动值"
+  },
+  {
+    "NumericSkillId": 990009001,
+    "ShowState": 2,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990009011,
+    "BattleDesc": "触发连携时，解封所有招式与被动，属性大幅提升并<重点色2>恢复1<End>行动值"
+  },
+  {
+    "NumericSkillId": 990009011,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990009011,
+    "BattleDesc": "封印解除期间，我方出手前塔菲会再次登场"
+  },
+  {
+    "NumericSkillId": 990009032,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990009032,
+    "BattleDesc": "<重点色1>格挡<End>时，概率提升自身最大抗压值"
+  },
+  {
+    "NumericSkillId": 990008039,
+    "ShowState": 1,
+    "NextShowState": 0,
+    "ShowNumericSkillId": 990008039,
+    "BattleDesc": "使用<重点色1>会心<End>策略获得对抗胜利时，与<重点色2>2<End>号位队友交换位置"
+  },
+  {
+    "NumericSkillId": 990018011,
+    "ShowState": 1,
+    "NextShowState": 1,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "每<重点色4>消耗@(args:passive/990018020/1/nUltimateCost|int)<End>层真纸棒时释放<重点色1>反击<End>"
+  },
+  {
+    "NumericSkillId": 990018025,
+    "ShowState": 1,
+    "NextShowState": 1,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "随后与敌方全部角色依次进行<重点色1>会心<End>对抗"
+  },
+  {
+    "NumericSkillId": 990013029,
+    "ShowState": 1,
+    "NextShowState": 1,
+    "ShowNumericSkillId": 0,
+    "BattleDesc": "自身连携值满时，有概率改为释放<重点色1>连携追击<End>并引爆<重点色1>豹复心<End>"
+  }
+]

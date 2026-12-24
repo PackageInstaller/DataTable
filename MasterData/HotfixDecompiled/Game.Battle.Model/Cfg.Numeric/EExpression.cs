@@ -1,0 +1,42 @@
+namespace Cfg.Numeric
+{
+	public enum EExpression
+	{
+		[OriginalName("EExpression_Nan")]
+		Nan,
+		[OriginalName("EExpression_One")]
+		One,
+		[OriginalName("EExpression_PerformProb")]
+		PerformProb,
+		[OriginalName("EExpression_RoundPauseAPSelf")]
+		RoundPauseApself,
+		[OriginalName("EExpression_RoundPauseAPEnemy")]
+		RoundPauseApenemy,
+		[OriginalName("EExpression_AsistDefProb")]
+		AsistDefProb,
+		[OriginalName("EExpression_ChangeAtkProb")]
+		ChangeAtkProb,
+		[OriginalName("EExpression_AsistAtkProb")]
+		AsistAtkProb,
+		[OriginalName("EExpression_CombatDodgeProb")]
+		CombatDodgeProb,
+		[OriginalName("EExpression_CombatBlockProb")]
+		CombatBlockProb,
+		[OriginalName("EExpression_AgainstResult")]
+		AgainstResult,
+		[OriginalName("EExpression_CombatFocusProb")]
+		CombatFocusProb,
+		[OriginalName("EExpression_CombatCrushProb")]
+		CombatCrushProb,
+		[OriginalName("EExpression_ManaRecover")]
+		ManaRecover,
+		[OriginalName("EExpression_PPCost")]
+		Ppcost,
+		[OriginalName("EExpression_AttackDamage")]
+		AttackDamage,
+		[OriginalName("EExpression_AttrTotalScore")]
+		AttrTotalScore,
+		[OriginalName("EExpression_SkillManaRecover")]
+		SkillManaRecover
+	}
+}

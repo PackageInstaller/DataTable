@@ -1,0 +1,44 @@
+namespace Cfg.Dialogue
+{
+	public enum SpeakerPosition
+	{
+		[OriginalName("SpeakerPosition_SP_SELF")]
+		SpSelf,
+		[OriginalName("SpeakerPosition_SP_1")]
+		Sp1,
+		[OriginalName("SpeakerPosition_SP_2")]
+		Sp2,
+		[OriginalName("SpeakerPosition_SP_3")]
+		Sp3,
+		[OriginalName("SpeakerPosition_SP_4")]
+		Sp4,
+		[OriginalName("SpeakerPosition_TEAM_1")]
+		Team1,
+		[OriginalName("SpeakerPosition_TEAM_2")]
+		Team2,
+		[OriginalName("SpeakerPosition_TEAM_3")]
+		Team3,
+		[OriginalName("SpeakerPosition_ENEMY_1")]
+		Enemy1,
+		[OriginalName("SpeakerPosition_ENEMY_2")]
+		Enemy2,
+		[OriginalName("SpeakerPosition_ENEMY_3")]
+		Enemy3,
+		[OriginalName("SpeakerPosition_WAITING_1")]
+		Waiting1,
+		[OriginalName("SpeakerPosition_SP_EXPLAIN")]
+		SpExplain,
+		[OriginalName("SpeakerPosition_NPC_1")]
+		Npc1,
+		[OriginalName("SpeakerPosition_NPC_2")]
+		Npc2,
+		[OriginalName("SpeakerPosition_NPC_3")]
+		Npc3,
+		[OriginalName("SpeakerPosition_NPC_4")]
+		Npc4,
+		[OriginalName("SpeakerPosition_NPC_5")]
+		Npc5,
+		[OriginalName("SpeakerPosition_NPC_6")]
+		Npc6
+	}
+}

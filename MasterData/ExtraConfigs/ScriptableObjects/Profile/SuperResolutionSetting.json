@@ -1,0 +1,2001 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8970087741795661154
+  },
+  "m_Name": "SuperResolutionSetting",
+  "_platformOverrides": [],
+  "_settingPairs": [
+    {
+      "level": 0,
+      "data": {
+        "superResolutionType": 6,
+        "superResolutionTypeAndroid": 6,
+        "superResolutionTypeIOS": 6,
+        "hasPlatformSettings": 1,
+        "taaSettings": {
+          "quality": {
+            "value": 0,
+            "overridePC": 0,
+            "valuePC": 0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0,
+            "overrideIOS": 0,
+            "valueIOS": 0
+          },
+          "frameInfluence": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "jitterScale": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "mipBias": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "varianceClampScale": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "contrastAdaptiveSharpening": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          }
+        },
+        "detailSettings": {
+          "pc": {
+            "xess": {
+              "quality": 0,
+              "renderScale": 0.0
+            },
+            "dlss": {
+              "quality": 0,
+              "preset": 0
+            },
+            "sgsr2": {
+              "quality": 0,
+              "renderScale": 0.0
+            }
+          },
+          "android": {
+            "sgsr2": {
+              "quality": 0,
+              "renderScale": 0.0
+            }
+          },
+          "ios": {
+            "metalfx": {
+              "mode": 0,
+              "renderScale": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "superResolutionType": 5,
+        "superResolutionTypeAndroid": 5,
+        "superResolutionTypeIOS": 5,
+        "hasPlatformSettings": 1,
+        "taaSettings": {
+          "quality": {
+            "value": 0,
+            "overridePC": 0,
+            "valuePC": 0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0,
+            "overrideIOS": 0,
+            "valueIOS": 0
+          },
+          "frameInfluence": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "jitterScale": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "mipBias": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "varianceClampScale": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "contrastAdaptiveSharpening": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          }
+        },
+        "detailSettings": {
+          "pc": {
+            "xess": {
+              "quality": 0,
+              "renderScale": 0.0
+            },
+            "dlss": {
+              "quality": 0,
+              "preset": 0
+            },
+            "sgsr2": {
+              "quality": 0,
+              "renderScale": 0.0
+            }
+          },
+          "android": {
+            "sgsr2": {
+              "quality": 0,
+              "renderScale": 0.0
+            }
+          },
+          "ios": {
+            "metalfx": {
+              "mode": 0,
+              "renderScale": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "superResolutionType": 4,
+        "superResolutionTypeAndroid": 4,
+        "superResolutionTypeIOS": 4,
+        "hasPlatformSettings": 1,
+        "taaSettings": {
+          "quality": {
+            "value": 0,
+            "overridePC": 0,
+            "valuePC": 0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0,
+            "overrideIOS": 0,
+            "valueIOS": 0
+          },
+          "frameInfluence": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "jitterScale": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "mipBias": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "varianceClampScale": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "contrastAdaptiveSharpening": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          }
+        },
+        "detailSettings": {
+          "pc": {
+            "xess": {
+              "quality": 0,
+              "renderScale": 0.0
+            },
+            "dlss": {
+              "quality": 0,
+              "preset": 0
+            },
+            "sgsr2": {
+              "quality": 0,
+              "renderScale": 0.0
+            }
+          },
+          "android": {
+            "sgsr2": {
+              "quality": 0,
+              "renderScale": 0.0
+            }
+          },
+          "ios": {
+            "metalfx": {
+              "mode": 0,
+              "renderScale": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "superResolutionType": 3,
+        "superResolutionTypeAndroid": 3,
+        "superResolutionTypeIOS": 3,
+        "hasPlatformSettings": 1,
+        "taaSettings": {
+          "quality": {
+            "value": 0,
+            "overridePC": 0,
+            "valuePC": 0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0,
+            "overrideIOS": 0,
+            "valueIOS": 0
+          },
+          "frameInfluence": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "jitterScale": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "mipBias": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "varianceClampScale": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "contrastAdaptiveSharpening": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          }
+        },
+        "detailSettings": {
+          "pc": {
+            "xess": {
+              "quality": 0,
+              "renderScale": 0.0
+            },
+            "dlss": {
+              "quality": 0,
+              "preset": 0
+            },
+            "sgsr2": {
+              "quality": 0,
+              "renderScale": 0.0
+            }
+          },
+          "android": {
+            "sgsr2": {
+              "quality": 0,
+              "renderScale": 0.0
+            }
+          },
+          "ios": {
+            "metalfx": {
+              "mode": 0,
+              "renderScale": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "level": 4,
+      "data": {
+        "superResolutionType": 2,
+        "superResolutionTypeAndroid": 2,
+        "superResolutionTypeIOS": 2,
+        "hasPlatformSettings": 1,
+        "taaSettings": {
+          "quality": {
+            "value": 3,
+            "overridePC": 0,
+            "valuePC": 3,
+            "overrideAndroid": 1,
+            "valueAndroid": 1,
+            "overrideIOS": 1,
+            "valueIOS": 1
+          },
+          "frameInfluence": {
+            "value": 0.10000000149011612,
+            "overridePC": 0,
+            "valuePC": 0.10000000149011612,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.10000000149011612,
+            "overrideIOS": 0,
+            "valueIOS": 0.10000000149011612
+          },
+          "jitterScale": {
+            "value": 1.0,
+            "overridePC": 0,
+            "valuePC": 1.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 1.0,
+            "overrideIOS": 0,
+            "valueIOS": 1.0
+          },
+          "mipBias": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "varianceClampScale": {
+            "value": 0.8999999761581421,
+            "overridePC": 0,
+            "valuePC": 0.8999999761581421,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.8999999761581421,
+            "overrideIOS": 0,
+            "valueIOS": 0.8999999761581421
+          },
+          "contrastAdaptiveSharpening": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          }
+        },
+        "detailSettings": {
+          "pc": {
+            "xess": {
+              "quality": 0,
+              "renderScale": 0.0
+            },
+            "dlss": {
+              "quality": 0,
+              "preset": 0
+            },
+            "sgsr2": {
+              "quality": 0,
+              "renderScale": 0.0
+            }
+          },
+          "android": {
+            "sgsr2": {
+              "quality": 0,
+              "renderScale": 0.0
+            }
+          },
+          "ios": {
+            "metalfx": {
+              "mode": 0,
+              "renderScale": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "level": 5,
+      "data": {
+        "superResolutionType": 1,
+        "superResolutionTypeAndroid": 1,
+        "superResolutionTypeIOS": 1,
+        "hasPlatformSettings": 1,
+        "taaSettings": {
+          "quality": {
+            "value": 3,
+            "overridePC": 0,
+            "valuePC": 3,
+            "overrideAndroid": 1,
+            "valueAndroid": 1,
+            "overrideIOS": 1,
+            "valueIOS": 1
+          },
+          "frameInfluence": {
+            "value": 0.10000000149011612,
+            "overridePC": 0,
+            "valuePC": 0.10000000149011612,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.10000000149011612,
+            "overrideIOS": 0,
+            "valueIOS": 0.10000000149011612
+          },
+          "jitterScale": {
+            "value": 1.0,
+            "overridePC": 0,
+            "valuePC": 1.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 1.0,
+            "overrideIOS": 0,
+            "valueIOS": 1.0
+          },
+          "mipBias": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "varianceClampScale": {
+            "value": 0.8999999761581421,
+            "overridePC": 0,
+            "valuePC": 0.8999999761581421,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.8999999761581421,
+            "overrideIOS": 0,
+            "valueIOS": 0.8999999761581421
+          },
+          "contrastAdaptiveSharpening": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          }
+        },
+        "detailSettings": {
+          "pc": {
+            "xess": {
+              "quality": 0,
+              "renderScale": 0.0
+            },
+            "dlss": {
+              "quality": 0,
+              "preset": 0
+            },
+            "sgsr2": {
+              "quality": 0,
+              "renderScale": 0.0
+            }
+          },
+          "android": {
+            "sgsr2": {
+              "quality": 0,
+              "renderScale": 0.0
+            }
+          },
+          "ios": {
+            "metalfx": {
+              "mode": 0,
+              "renderScale": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "level": 6,
+      "data": {
+        "superResolutionType": 0,
+        "superResolutionTypeAndroid": 0,
+        "superResolutionTypeIOS": 0,
+        "hasPlatformSettings": 1,
+        "taaSettings": {
+          "quality": {
+            "value": 0,
+            "overridePC": 0,
+            "valuePC": 0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0,
+            "overrideIOS": 0,
+            "valueIOS": 0
+          },
+          "frameInfluence": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "jitterScale": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "mipBias": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "varianceClampScale": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          },
+          "contrastAdaptiveSharpening": {
+            "value": 0.0,
+            "overridePC": 0,
+            "valuePC": 0.0,
+            "overrideAndroid": 0,
+            "valueAndroid": 0.0,
+            "overrideIOS": 0,
+            "valueIOS": 0.0
+          }
+        },
+        "detailSettings": {
+          "pc": {
+            "xess": {
+              "quality": 0,
+              "renderScale": 1.0
+            },
+            "dlss": {
+              "quality": 0,
+              "preset": 0
+            },
+            "sgsr2": {
+              "quality": 0,
+              "renderScale": 0.5
+            }
+          },
+          "android": {
+            "sgsr2": {
+              "quality": 2,
+              "renderScale": 0.5
+            }
+          },
+          "ios": {
+            "metalfx": {
+              "mode": 1,
+              "renderScale": 0.699999988079071
+            }
+          }
+        }
+      }
+    }
+  ],
+  "_battlePC": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_battleAndroid": {
+    "followOutOfBattle": 0,
+    "settingPairs": [
+      {
+        "level": 0,
+        "data": {
+          "superResolutionType": 6,
+          "superResolutionTypeAndroid": 6,
+          "superResolutionTypeIOS": 6,
+          "hasPlatformSettings": 1,
+          "taaSettings": {
+            "quality": {
+              "value": 0,
+              "overridePC": 0,
+              "valuePC": 0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0,
+              "overrideIOS": 0,
+              "valueIOS": 0
+            },
+            "frameInfluence": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "jitterScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "mipBias": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "varianceClampScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "contrastAdaptiveSharpening": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            }
+          },
+          "detailSettings": {
+            "pc": {
+              "xess": {
+                "quality": 0,
+                "renderScale": 0.0
+              },
+              "dlss": {
+                "quality": 0,
+                "preset": 0
+              },
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "android": {
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "ios": {
+              "metalfx": {
+                "mode": 0,
+                "renderScale": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "superResolutionType": 5,
+          "superResolutionTypeAndroid": 5,
+          "superResolutionTypeIOS": 5,
+          "hasPlatformSettings": 1,
+          "taaSettings": {
+            "quality": {
+              "value": 0,
+              "overridePC": 0,
+              "valuePC": 0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0,
+              "overrideIOS": 0,
+              "valueIOS": 0
+            },
+            "frameInfluence": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "jitterScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "mipBias": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "varianceClampScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "contrastAdaptiveSharpening": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            }
+          },
+          "detailSettings": {
+            "pc": {
+              "xess": {
+                "quality": 0,
+                "renderScale": 0.0
+              },
+              "dlss": {
+                "quality": 0,
+                "preset": 0
+              },
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "android": {
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "ios": {
+              "metalfx": {
+                "mode": 0,
+                "renderScale": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "superResolutionType": 4,
+          "superResolutionTypeAndroid": 4,
+          "superResolutionTypeIOS": 4,
+          "hasPlatformSettings": 1,
+          "taaSettings": {
+            "quality": {
+              "value": 0,
+              "overridePC": 0,
+              "valuePC": 0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0,
+              "overrideIOS": 0,
+              "valueIOS": 0
+            },
+            "frameInfluence": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "jitterScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "mipBias": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "varianceClampScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "contrastAdaptiveSharpening": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            }
+          },
+          "detailSettings": {
+            "pc": {
+              "xess": {
+                "quality": 0,
+                "renderScale": 0.0
+              },
+              "dlss": {
+                "quality": 0,
+                "preset": 0
+              },
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "android": {
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "ios": {
+              "metalfx": {
+                "mode": 0,
+                "renderScale": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "superResolutionType": 3,
+          "superResolutionTypeAndroid": 3,
+          "superResolutionTypeIOS": 3,
+          "hasPlatformSettings": 1,
+          "taaSettings": {
+            "quality": {
+              "value": 0,
+              "overridePC": 0,
+              "valuePC": 0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0,
+              "overrideIOS": 0,
+              "valueIOS": 0
+            },
+            "frameInfluence": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "jitterScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "mipBias": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "varianceClampScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "contrastAdaptiveSharpening": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            }
+          },
+          "detailSettings": {
+            "pc": {
+              "xess": {
+                "quality": 0,
+                "renderScale": 0.0
+              },
+              "dlss": {
+                "quality": 0,
+                "preset": 0
+              },
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "android": {
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "ios": {
+              "metalfx": {
+                "mode": 0,
+                "renderScale": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "level": 4,
+        "data": {
+          "superResolutionType": 2,
+          "superResolutionTypeAndroid": 2,
+          "superResolutionTypeIOS": 2,
+          "hasPlatformSettings": 1,
+          "taaSettings": {
+            "quality": {
+              "value": 3,
+              "overridePC": 0,
+              "valuePC": 3,
+              "overrideAndroid": 1,
+              "valueAndroid": 1,
+              "overrideIOS": 1,
+              "valueIOS": 1
+            },
+            "frameInfluence": {
+              "value": 0.10000000149011612,
+              "overridePC": 0,
+              "valuePC": 0.10000000149011612,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.10000000149011612,
+              "overrideIOS": 0,
+              "valueIOS": 0.10000000149011612
+            },
+            "jitterScale": {
+              "value": 1.0,
+              "overridePC": 0,
+              "valuePC": 1.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 1.0,
+              "overrideIOS": 0,
+              "valueIOS": 1.0
+            },
+            "mipBias": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "varianceClampScale": {
+              "value": 0.8999999761581421,
+              "overridePC": 0,
+              "valuePC": 0.8999999761581421,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.8999999761581421,
+              "overrideIOS": 0,
+              "valueIOS": 0.8999999761581421
+            },
+            "contrastAdaptiveSharpening": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            }
+          },
+          "detailSettings": {
+            "pc": {
+              "xess": {
+                "quality": 0,
+                "renderScale": 0.0
+              },
+              "dlss": {
+                "quality": 0,
+                "preset": 0
+              },
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "android": {
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "ios": {
+              "metalfx": {
+                "mode": 0,
+                "renderScale": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "level": 5,
+        "data": {
+          "superResolutionType": 1,
+          "superResolutionTypeAndroid": 1,
+          "superResolutionTypeIOS": 1,
+          "hasPlatformSettings": 1,
+          "taaSettings": {
+            "quality": {
+              "value": 3,
+              "overridePC": 0,
+              "valuePC": 3,
+              "overrideAndroid": 1,
+              "valueAndroid": 1,
+              "overrideIOS": 1,
+              "valueIOS": 1
+            },
+            "frameInfluence": {
+              "value": 0.10000000149011612,
+              "overridePC": 0,
+              "valuePC": 0.10000000149011612,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.10000000149011612,
+              "overrideIOS": 0,
+              "valueIOS": 0.10000000149011612
+            },
+            "jitterScale": {
+              "value": 1.0,
+              "overridePC": 0,
+              "valuePC": 1.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 1.0,
+              "overrideIOS": 0,
+              "valueIOS": 1.0
+            },
+            "mipBias": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "varianceClampScale": {
+              "value": 0.8999999761581421,
+              "overridePC": 0,
+              "valuePC": 0.8999999761581421,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.8999999761581421,
+              "overrideIOS": 0,
+              "valueIOS": 0.8999999761581421
+            },
+            "contrastAdaptiveSharpening": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            }
+          },
+          "detailSettings": {
+            "pc": {
+              "xess": {
+                "quality": 0,
+                "renderScale": 0.0
+              },
+              "dlss": {
+                "quality": 0,
+                "preset": 0
+              },
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "android": {
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "ios": {
+              "metalfx": {
+                "mode": 0,
+                "renderScale": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "level": 6,
+        "data": {
+          "superResolutionType": 2,
+          "superResolutionTypeAndroid": 2,
+          "superResolutionTypeIOS": 2,
+          "hasPlatformSettings": 1,
+          "taaSettings": {
+            "quality": {
+              "value": 3,
+              "overridePC": 0,
+              "valuePC": 3,
+              "overrideAndroid": 1,
+              "valueAndroid": 1,
+              "overrideIOS": 1,
+              "valueIOS": 1
+            },
+            "frameInfluence": {
+              "value": 0.10000000149011612,
+              "overridePC": 0,
+              "valuePC": 0.10000000149011612,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.10000000149011612,
+              "overrideIOS": 0,
+              "valueIOS": 0.10000000149011612
+            },
+            "jitterScale": {
+              "value": 1.0,
+              "overridePC": 0,
+              "valuePC": 1.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 1.0,
+              "overrideIOS": 0,
+              "valueIOS": 1.0
+            },
+            "mipBias": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "varianceClampScale": {
+              "value": 0.8999999761581421,
+              "overridePC": 0,
+              "valuePC": 0.8999999761581421,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.8999999761581421,
+              "overrideIOS": 0,
+              "valueIOS": 0.8999999761581421
+            },
+            "contrastAdaptiveSharpening": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            }
+          },
+          "detailSettings": {
+            "pc": {
+              "xess": {
+                "quality": 0,
+                "renderScale": 1.0
+              },
+              "dlss": {
+                "quality": 0,
+                "preset": 0
+              },
+              "sgsr2": {
+                "quality": 2,
+                "renderScale": 0.5
+              }
+            },
+            "android": {
+              "sgsr2": {
+                "quality": 2,
+                "renderScale": 0.5
+              }
+            },
+            "ios": {
+              "metalfx": {
+                "mode": 1,
+                "renderScale": 0.699999988079071
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "_battleIOS": {
+    "followOutOfBattle": 0,
+    "settingPairs": [
+      {
+        "level": 0,
+        "data": {
+          "superResolutionType": 6,
+          "superResolutionTypeAndroid": 6,
+          "superResolutionTypeIOS": 6,
+          "hasPlatformSettings": 1,
+          "taaSettings": {
+            "quality": {
+              "value": 0,
+              "overridePC": 0,
+              "valuePC": 0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0,
+              "overrideIOS": 0,
+              "valueIOS": 0
+            },
+            "frameInfluence": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "jitterScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "mipBias": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "varianceClampScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "contrastAdaptiveSharpening": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            }
+          },
+          "detailSettings": {
+            "pc": {
+              "xess": {
+                "quality": 0,
+                "renderScale": 0.0
+              },
+              "dlss": {
+                "quality": 0,
+                "preset": 0
+              },
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "android": {
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "ios": {
+              "metalfx": {
+                "mode": 0,
+                "renderScale": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "superResolutionType": 5,
+          "superResolutionTypeAndroid": 5,
+          "superResolutionTypeIOS": 5,
+          "hasPlatformSettings": 1,
+          "taaSettings": {
+            "quality": {
+              "value": 0,
+              "overridePC": 0,
+              "valuePC": 0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0,
+              "overrideIOS": 0,
+              "valueIOS": 0
+            },
+            "frameInfluence": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "jitterScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "mipBias": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "varianceClampScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "contrastAdaptiveSharpening": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            }
+          },
+          "detailSettings": {
+            "pc": {
+              "xess": {
+                "quality": 0,
+                "renderScale": 0.0
+              },
+              "dlss": {
+                "quality": 0,
+                "preset": 0
+              },
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "android": {
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "ios": {
+              "metalfx": {
+                "mode": 0,
+                "renderScale": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "superResolutionType": 4,
+          "superResolutionTypeAndroid": 4,
+          "superResolutionTypeIOS": 4,
+          "hasPlatformSettings": 1,
+          "taaSettings": {
+            "quality": {
+              "value": 0,
+              "overridePC": 0,
+              "valuePC": 0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0,
+              "overrideIOS": 0,
+              "valueIOS": 0
+            },
+            "frameInfluence": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "jitterScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "mipBias": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "varianceClampScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "contrastAdaptiveSharpening": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            }
+          },
+          "detailSettings": {
+            "pc": {
+              "xess": {
+                "quality": 0,
+                "renderScale": 0.0
+              },
+              "dlss": {
+                "quality": 0,
+                "preset": 0
+              },
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "android": {
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "ios": {
+              "metalfx": {
+                "mode": 0,
+                "renderScale": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "superResolutionType": 3,
+          "superResolutionTypeAndroid": 3,
+          "superResolutionTypeIOS": 3,
+          "hasPlatformSettings": 1,
+          "taaSettings": {
+            "quality": {
+              "value": 0,
+              "overridePC": 0,
+              "valuePC": 0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0,
+              "overrideIOS": 0,
+              "valueIOS": 0
+            },
+            "frameInfluence": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "jitterScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "mipBias": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "varianceClampScale": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "contrastAdaptiveSharpening": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            }
+          },
+          "detailSettings": {
+            "pc": {
+              "xess": {
+                "quality": 0,
+                "renderScale": 0.0
+              },
+              "dlss": {
+                "quality": 0,
+                "preset": 0
+              },
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "android": {
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "ios": {
+              "metalfx": {
+                "mode": 0,
+                "renderScale": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "level": 4,
+        "data": {
+          "superResolutionType": 2,
+          "superResolutionTypeAndroid": 2,
+          "superResolutionTypeIOS": 2,
+          "hasPlatformSettings": 1,
+          "taaSettings": {
+            "quality": {
+              "value": 3,
+              "overridePC": 0,
+              "valuePC": 3,
+              "overrideAndroid": 1,
+              "valueAndroid": 1,
+              "overrideIOS": 1,
+              "valueIOS": 1
+            },
+            "frameInfluence": {
+              "value": 0.10000000149011612,
+              "overridePC": 0,
+              "valuePC": 0.10000000149011612,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.10000000149011612,
+              "overrideIOS": 0,
+              "valueIOS": 0.10000000149011612
+            },
+            "jitterScale": {
+              "value": 1.0,
+              "overridePC": 0,
+              "valuePC": 1.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 1.0,
+              "overrideIOS": 0,
+              "valueIOS": 1.0
+            },
+            "mipBias": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "varianceClampScale": {
+              "value": 0.8999999761581421,
+              "overridePC": 0,
+              "valuePC": 0.8999999761581421,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.8999999761581421,
+              "overrideIOS": 0,
+              "valueIOS": 0.8999999761581421
+            },
+            "contrastAdaptiveSharpening": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            }
+          },
+          "detailSettings": {
+            "pc": {
+              "xess": {
+                "quality": 0,
+                "renderScale": 0.0
+              },
+              "dlss": {
+                "quality": 0,
+                "preset": 0
+              },
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "android": {
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "ios": {
+              "metalfx": {
+                "mode": 0,
+                "renderScale": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "level": 5,
+        "data": {
+          "superResolutionType": 1,
+          "superResolutionTypeAndroid": 1,
+          "superResolutionTypeIOS": 1,
+          "hasPlatformSettings": 1,
+          "taaSettings": {
+            "quality": {
+              "value": 3,
+              "overridePC": 0,
+              "valuePC": 3,
+              "overrideAndroid": 1,
+              "valueAndroid": 1,
+              "overrideIOS": 1,
+              "valueIOS": 1
+            },
+            "frameInfluence": {
+              "value": 0.10000000149011612,
+              "overridePC": 0,
+              "valuePC": 0.10000000149011612,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.10000000149011612,
+              "overrideIOS": 0,
+              "valueIOS": 0.10000000149011612
+            },
+            "jitterScale": {
+              "value": 1.0,
+              "overridePC": 0,
+              "valuePC": 1.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 1.0,
+              "overrideIOS": 0,
+              "valueIOS": 1.0
+            },
+            "mipBias": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "varianceClampScale": {
+              "value": 0.8999999761581421,
+              "overridePC": 0,
+              "valuePC": 0.8999999761581421,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.8999999761581421,
+              "overrideIOS": 0,
+              "valueIOS": 0.8999999761581421
+            },
+            "contrastAdaptiveSharpening": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            }
+          },
+          "detailSettings": {
+            "pc": {
+              "xess": {
+                "quality": 0,
+                "renderScale": 0.0
+              },
+              "dlss": {
+                "quality": 0,
+                "preset": 0
+              },
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "android": {
+              "sgsr2": {
+                "quality": 0,
+                "renderScale": 0.0
+              }
+            },
+            "ios": {
+              "metalfx": {
+                "mode": 0,
+                "renderScale": 0.0
+              }
+            }
+          }
+        }
+      },
+      {
+        "level": 6,
+        "data": {
+          "superResolutionType": 2,
+          "superResolutionTypeAndroid": 2,
+          "superResolutionTypeIOS": 0,
+          "hasPlatformSettings": 1,
+          "taaSettings": {
+            "quality": {
+              "value": 3,
+              "overridePC": 0,
+              "valuePC": 3,
+              "overrideAndroid": 1,
+              "valueAndroid": 1,
+              "overrideIOS": 1,
+              "valueIOS": 1
+            },
+            "frameInfluence": {
+              "value": 0.10000000149011612,
+              "overridePC": 0,
+              "valuePC": 0.10000000149011612,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.10000000149011612,
+              "overrideIOS": 0,
+              "valueIOS": 0.10000000149011612
+            },
+            "jitterScale": {
+              "value": 1.0,
+              "overridePC": 0,
+              "valuePC": 1.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 1.0,
+              "overrideIOS": 0,
+              "valueIOS": 1.0
+            },
+            "mipBias": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            },
+            "varianceClampScale": {
+              "value": 0.8999999761581421,
+              "overridePC": 0,
+              "valuePC": 0.8999999761581421,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.8999999761581421,
+              "overrideIOS": 0,
+              "valueIOS": 0.8999999761581421
+            },
+            "contrastAdaptiveSharpening": {
+              "value": 0.0,
+              "overridePC": 0,
+              "valuePC": 0.0,
+              "overrideAndroid": 0,
+              "valueAndroid": 0.0,
+              "overrideIOS": 0,
+              "valueIOS": 0.0
+            }
+          },
+          "detailSettings": {
+            "pc": {
+              "xess": {
+                "quality": 0,
+                "renderScale": 1.0
+              },
+              "dlss": {
+                "quality": 0,
+                "preset": 0
+              },
+              "sgsr2": {
+                "quality": 2,
+                "renderScale": 0.5
+              }
+            },
+            "android": {
+              "sgsr2": {
+                "quality": 2,
+                "renderScale": 0.5
+              }
+            },
+            "ios": {
+              "metalfx": {
+                "mode": 1,
+                "renderScale": 0.699999988079071
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "_tabletAndroid": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletIOS": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletBattleAndroid": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletBattleIOS": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_iosMetalFXTemporalDenyList": [
+    "23A8330"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5367085151331277416
+  },
+  "m_Name": "DOFSetting",
+  "_platformOverrides": [],
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "enable": 1,
+        "overrideMode": 0,
+        "preferredMode": 2,
+        "forceLowQualitySampling": 0
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "enable": 1,
+        "overrideMode": 0,
+        "preferredMode": 2,
+        "forceLowQualitySampling": 0
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "enable": 1,
+        "overrideMode": 0,
+        "preferredMode": 2,
+        "forceLowQualitySampling": 0
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "enable": 0,
+        "overrideMode": 0,
+        "preferredMode": 2,
+        "forceLowQualitySampling": 0
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "enable": 0,
+        "overrideMode": 0,
+        "preferredMode": 2,
+        "forceLowQualitySampling": 0
+      }
+    }
+  ]
+}

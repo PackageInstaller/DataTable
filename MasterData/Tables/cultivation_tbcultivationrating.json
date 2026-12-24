@@ -1,0 +1,1297 @@
+[
+  {
+    "ScriptID": 90001,
+    "CultivationRatingList": [
+      {
+        "GradeID": 0,
+        "GradeName": 300312,
+        "GradeType": 0,
+        "Limit": 0,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 1,
+        "GradeName": 300313,
+        "GradeType": 1,
+        "Limit": 500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 2,
+        "GradeName": 300314,
+        "GradeType": 2,
+        "Limit": 1000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 3,
+        "GradeName": 300300,
+        "GradeType": 3,
+        "Limit": 2000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 4,
+        "GradeName": 300315,
+        "GradeType": 4,
+        "Limit": 2500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 5,
+        "GradeName": 300316,
+        "GradeType": 5,
+        "Limit": 3500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 6,
+        "GradeName": 300301,
+        "GradeType": 6,
+        "Limit": 4000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 7,
+        "GradeName": 300302,
+        "GradeType": 7,
+        "Limit": 6000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 8,
+        "GradeName": 300317,
+        "GradeType": 8,
+        "Limit": 7500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 9,
+        "GradeName": 300303,
+        "GradeType": 9,
+        "Limit": 9000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 10,
+        "GradeName": 300304,
+        "GradeType": 10,
+        "Limit": 14000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 11,
+        "GradeName": 300318,
+        "GradeType": 11,
+        "Limit": 17000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 12,
+        "GradeName": 300305,
+        "GradeType": 12,
+        "Limit": 20000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 13,
+        "GradeName": 300306,
+        "GradeType": 13,
+        "Limit": 30000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 14,
+        "GradeName": 300319,
+        "GradeType": 14,
+        "Limit": 36000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 15,
+        "GradeName": 300307,
+        "GradeType": 15,
+        "Limit": 42000,
+        "MaxQualityType": 4,
+        "Style": 3,
+        "MaxNum": 4
+      },
+      {
+        "GradeID": 16,
+        "GradeName": 300308,
+        "GradeType": 16,
+        "Limit": 55000,
+        "MaxQualityType": 4,
+        "Style": 3,
+        "MaxNum": 4
+      },
+      {
+        "GradeID": 17,
+        "GradeName": 300309,
+        "GradeType": 17,
+        "Limit": 71000,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      },
+      {
+        "GradeID": 18,
+        "GradeName": 300320,
+        "GradeType": 18,
+        "Limit": 80500,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      },
+      {
+        "GradeID": 19,
+        "GradeName": 300310,
+        "GradeType": 19,
+        "Limit": 90000,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      }
+    ]
+  },
+  {
+    "ScriptID": 10001,
+    "CultivationRatingList": [
+      {
+        "GradeID": 0,
+        "GradeName": 300312,
+        "GradeType": 0,
+        "Limit": 0,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 1,
+        "GradeName": 300313,
+        "GradeType": 1,
+        "Limit": 500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 2,
+        "GradeName": 300314,
+        "GradeType": 2,
+        "Limit": 1000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 3,
+        "GradeName": 300300,
+        "GradeType": 3,
+        "Limit": 2000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 4,
+        "GradeName": 300315,
+        "GradeType": 4,
+        "Limit": 2500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 5,
+        "GradeName": 300316,
+        "GradeType": 5,
+        "Limit": 3500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 6,
+        "GradeName": 300301,
+        "GradeType": 6,
+        "Limit": 4000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 7,
+        "GradeName": 300302,
+        "GradeType": 7,
+        "Limit": 6000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 8,
+        "GradeName": 300317,
+        "GradeType": 8,
+        "Limit": 7500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 9,
+        "GradeName": 300303,
+        "GradeType": 9,
+        "Limit": 9000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 10,
+        "GradeName": 300304,
+        "GradeType": 10,
+        "Limit": 14000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 11,
+        "GradeName": 300318,
+        "GradeType": 11,
+        "Limit": 17000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 12,
+        "GradeName": 300305,
+        "GradeType": 12,
+        "Limit": 20000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 13,
+        "GradeName": 300306,
+        "GradeType": 13,
+        "Limit": 30000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 14,
+        "GradeName": 300319,
+        "GradeType": 14,
+        "Limit": 36000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 15,
+        "GradeName": 300307,
+        "GradeType": 15,
+        "Limit": 42000,
+        "MaxQualityType": 4,
+        "Style": 3,
+        "MaxNum": 4
+      },
+      {
+        "GradeID": 16,
+        "GradeName": 300308,
+        "GradeType": 16,
+        "Limit": 55000,
+        "MaxQualityType": 4,
+        "Style": 3,
+        "MaxNum": 4
+      },
+      {
+        "GradeID": 17,
+        "GradeName": 300309,
+        "GradeType": 17,
+        "Limit": 71000,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      },
+      {
+        "GradeID": 18,
+        "GradeName": 300320,
+        "GradeType": 18,
+        "Limit": 80500,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      },
+      {
+        "GradeID": 19,
+        "GradeName": 300310,
+        "GradeType": 19,
+        "Limit": 90000,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      }
+    ]
+  },
+  {
+    "ScriptID": 10002,
+    "CultivationRatingList": [
+      {
+        "GradeID": 0,
+        "GradeName": 300312,
+        "GradeType": 0,
+        "Limit": 0,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 1,
+        "GradeName": 300313,
+        "GradeType": 1,
+        "Limit": 500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 2,
+        "GradeName": 300314,
+        "GradeType": 2,
+        "Limit": 1000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 3,
+        "GradeName": 300300,
+        "GradeType": 3,
+        "Limit": 2000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 4,
+        "GradeName": 300315,
+        "GradeType": 4,
+        "Limit": 2500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 5,
+        "GradeName": 300316,
+        "GradeType": 5,
+        "Limit": 3500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 6,
+        "GradeName": 300301,
+        "GradeType": 6,
+        "Limit": 4000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 7,
+        "GradeName": 300302,
+        "GradeType": 7,
+        "Limit": 6000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 8,
+        "GradeName": 300317,
+        "GradeType": 8,
+        "Limit": 7500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 9,
+        "GradeName": 300303,
+        "GradeType": 9,
+        "Limit": 9000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 10,
+        "GradeName": 300304,
+        "GradeType": 10,
+        "Limit": 14000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 11,
+        "GradeName": 300318,
+        "GradeType": 11,
+        "Limit": 17000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 12,
+        "GradeName": 300305,
+        "GradeType": 12,
+        "Limit": 20000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 13,
+        "GradeName": 300306,
+        "GradeType": 13,
+        "Limit": 30000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 14,
+        "GradeName": 300319,
+        "GradeType": 14,
+        "Limit": 36000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 15,
+        "GradeName": 300307,
+        "GradeType": 15,
+        "Limit": 42000,
+        "MaxQualityType": 4,
+        "Style": 3,
+        "MaxNum": 4
+      },
+      {
+        "GradeID": 16,
+        "GradeName": 300308,
+        "GradeType": 16,
+        "Limit": 55000,
+        "MaxQualityType": 4,
+        "Style": 3,
+        "MaxNum": 4
+      },
+      {
+        "GradeID": 17,
+        "GradeName": 300309,
+        "GradeType": 17,
+        "Limit": 71000,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      },
+      {
+        "GradeID": 18,
+        "GradeName": 300320,
+        "GradeType": 18,
+        "Limit": 80500,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      },
+      {
+        "GradeID": 19,
+        "GradeName": 300310,
+        "GradeType": 19,
+        "Limit": 90000,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      }
+    ]
+  },
+  {
+    "ScriptID": 50001,
+    "CultivationRatingList": [
+      {
+        "GradeID": 0,
+        "GradeName": 300312,
+        "GradeType": 0,
+        "Limit": 0,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 1,
+        "GradeName": 300313,
+        "GradeType": 1,
+        "Limit": 500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 2,
+        "GradeName": 300314,
+        "GradeType": 2,
+        "Limit": 1000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 3,
+        "GradeName": 300300,
+        "GradeType": 3,
+        "Limit": 2000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 4,
+        "GradeName": 300315,
+        "GradeType": 4,
+        "Limit": 2500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 5,
+        "GradeName": 300316,
+        "GradeType": 5,
+        "Limit": 3500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 6,
+        "GradeName": 300301,
+        "GradeType": 6,
+        "Limit": 4000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 7,
+        "GradeName": 300302,
+        "GradeType": 7,
+        "Limit": 6000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 8,
+        "GradeName": 300317,
+        "GradeType": 8,
+        "Limit": 7500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 9,
+        "GradeName": 300303,
+        "GradeType": 9,
+        "Limit": 9000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 10,
+        "GradeName": 300304,
+        "GradeType": 10,
+        "Limit": 14000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 11,
+        "GradeName": 300318,
+        "GradeType": 11,
+        "Limit": 17000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 12,
+        "GradeName": 300305,
+        "GradeType": 12,
+        "Limit": 20000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 13,
+        "GradeName": 300306,
+        "GradeType": 13,
+        "Limit": 30000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 14,
+        "GradeName": 300319,
+        "GradeType": 14,
+        "Limit": 36000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 15,
+        "GradeName": 300307,
+        "GradeType": 15,
+        "Limit": 42000,
+        "MaxQualityType": 4,
+        "Style": 3,
+        "MaxNum": 4
+      },
+      {
+        "GradeID": 16,
+        "GradeName": 300308,
+        "GradeType": 16,
+        "Limit": 55000,
+        "MaxQualityType": 4,
+        "Style": 3,
+        "MaxNum": 4
+      },
+      {
+        "GradeID": 17,
+        "GradeName": 300309,
+        "GradeType": 17,
+        "Limit": 71000,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      },
+      {
+        "GradeID": 18,
+        "GradeName": 300320,
+        "GradeType": 18,
+        "Limit": 80500,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      },
+      {
+        "GradeID": 19,
+        "GradeName": 300310,
+        "GradeType": 19,
+        "Limit": 90000,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      }
+    ]
+  },
+  {
+    "ScriptID": 10003,
+    "CultivationRatingList": [
+      {
+        "GradeID": 0,
+        "GradeName": 300312,
+        "GradeType": 0,
+        "Limit": 0,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 1,
+        "GradeName": 300313,
+        "GradeType": 1,
+        "Limit": 500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 2,
+        "GradeName": 300314,
+        "GradeType": 2,
+        "Limit": 1000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 3,
+        "GradeName": 300300,
+        "GradeType": 3,
+        "Limit": 2000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 4,
+        "GradeName": 300315,
+        "GradeType": 4,
+        "Limit": 2500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 5,
+        "GradeName": 300316,
+        "GradeType": 5,
+        "Limit": 3500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 6,
+        "GradeName": 300301,
+        "GradeType": 6,
+        "Limit": 4000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 7,
+        "GradeName": 300302,
+        "GradeType": 7,
+        "Limit": 6000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 8,
+        "GradeName": 300317,
+        "GradeType": 8,
+        "Limit": 7500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 9,
+        "GradeName": 300303,
+        "GradeType": 9,
+        "Limit": 9000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 10,
+        "GradeName": 300304,
+        "GradeType": 10,
+        "Limit": 14000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 11,
+        "GradeName": 300318,
+        "GradeType": 11,
+        "Limit": 17000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 12,
+        "GradeName": 300305,
+        "GradeType": 12,
+        "Limit": 20000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 13,
+        "GradeName": 300306,
+        "GradeType": 13,
+        "Limit": 30000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 14,
+        "GradeName": 300319,
+        "GradeType": 14,
+        "Limit": 36000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 15,
+        "GradeName": 300307,
+        "GradeType": 15,
+        "Limit": 42000,
+        "MaxQualityType": 4,
+        "Style": 3,
+        "MaxNum": 4
+      },
+      {
+        "GradeID": 16,
+        "GradeName": 300308,
+        "GradeType": 16,
+        "Limit": 55000,
+        "MaxQualityType": 4,
+        "Style": 3,
+        "MaxNum": 4
+      },
+      {
+        "GradeID": 17,
+        "GradeName": 300309,
+        "GradeType": 17,
+        "Limit": 71000,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      },
+      {
+        "GradeID": 18,
+        "GradeName": 300320,
+        "GradeType": 18,
+        "Limit": 80500,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      },
+      {
+        "GradeID": 19,
+        "GradeName": 300310,
+        "GradeType": 19,
+        "Limit": 90000,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      }
+    ]
+  },
+  {
+    "ScriptID": 50002,
+    "CultivationRatingList": [
+      {
+        "GradeID": 0,
+        "GradeName": 300312,
+        "GradeType": 0,
+        "Limit": 0,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 1,
+        "GradeName": 300313,
+        "GradeType": 1,
+        "Limit": 500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 2,
+        "GradeName": 300314,
+        "GradeType": 2,
+        "Limit": 1000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 3,
+        "GradeName": 300300,
+        "GradeType": 3,
+        "Limit": 2000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 4,
+        "GradeName": 300315,
+        "GradeType": 4,
+        "Limit": 2500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 5,
+        "GradeName": 300316,
+        "GradeType": 5,
+        "Limit": 3500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 6,
+        "GradeName": 300301,
+        "GradeType": 6,
+        "Limit": 4000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 7,
+        "GradeName": 300302,
+        "GradeType": 7,
+        "Limit": 6000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 8,
+        "GradeName": 300317,
+        "GradeType": 8,
+        "Limit": 7500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 9,
+        "GradeName": 300303,
+        "GradeType": 9,
+        "Limit": 9000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 10,
+        "GradeName": 300304,
+        "GradeType": 10,
+        "Limit": 14000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 11,
+        "GradeName": 300318,
+        "GradeType": 11,
+        "Limit": 17000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 12,
+        "GradeName": 300305,
+        "GradeType": 12,
+        "Limit": 20000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 13,
+        "GradeName": 300306,
+        "GradeType": 13,
+        "Limit": 30000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 14,
+        "GradeName": 300319,
+        "GradeType": 14,
+        "Limit": 36000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 15,
+        "GradeName": 300307,
+        "GradeType": 15,
+        "Limit": 42000,
+        "MaxQualityType": 4,
+        "Style": 3,
+        "MaxNum": 4
+      },
+      {
+        "GradeID": 16,
+        "GradeName": 300308,
+        "GradeType": 16,
+        "Limit": 55000,
+        "MaxQualityType": 4,
+        "Style": 3,
+        "MaxNum": 4
+      },
+      {
+        "GradeID": 17,
+        "GradeName": 300309,
+        "GradeType": 17,
+        "Limit": 71000,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      },
+      {
+        "GradeID": 18,
+        "GradeName": 300320,
+        "GradeType": 18,
+        "Limit": 80500,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      },
+      {
+        "GradeID": 19,
+        "GradeName": 300310,
+        "GradeType": 19,
+        "Limit": 90000,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      }
+    ]
+  },
+  {
+    "ScriptID": 20001,
+    "CultivationRatingList": [
+      {
+        "GradeID": 0,
+        "GradeName": 300312,
+        "GradeType": 0,
+        "Limit": 0,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 1,
+        "GradeName": 300313,
+        "GradeType": 1,
+        "Limit": 500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 2,
+        "GradeName": 300314,
+        "GradeType": 2,
+        "Limit": 1000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 3,
+        "GradeName": 300300,
+        "GradeType": 3,
+        "Limit": 2000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 4,
+        "GradeName": 300315,
+        "GradeType": 4,
+        "Limit": 2500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 5,
+        "GradeName": 300316,
+        "GradeType": 5,
+        "Limit": 3500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 6,
+        "GradeName": 300301,
+        "GradeType": 6,
+        "Limit": 4000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 7,
+        "GradeName": 300302,
+        "GradeType": 7,
+        "Limit": 6000,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 8,
+        "GradeName": 300317,
+        "GradeType": 8,
+        "Limit": 7500,
+        "MaxQualityType": 4,
+        "Style": 0,
+        "MaxNum": 1
+      },
+      {
+        "GradeID": 9,
+        "GradeName": 300303,
+        "GradeType": 9,
+        "Limit": 9000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 10,
+        "GradeName": 300304,
+        "GradeType": 10,
+        "Limit": 14000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 11,
+        "GradeName": 300318,
+        "GradeType": 11,
+        "Limit": 17000,
+        "MaxQualityType": 4,
+        "Style": 1,
+        "MaxNum": 2
+      },
+      {
+        "GradeID": 12,
+        "GradeName": 300305,
+        "GradeType": 12,
+        "Limit": 20000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 13,
+        "GradeName": 300306,
+        "GradeType": 13,
+        "Limit": 30000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 14,
+        "GradeName": 300319,
+        "GradeType": 14,
+        "Limit": 36000,
+        "MaxQualityType": 4,
+        "Style": 2,
+        "MaxNum": 3
+      },
+      {
+        "GradeID": 15,
+        "GradeName": 300307,
+        "GradeType": 15,
+        "Limit": 42000,
+        "MaxQualityType": 4,
+        "Style": 3,
+        "MaxNum": 4
+      },
+      {
+        "GradeID": 16,
+        "GradeName": 300308,
+        "GradeType": 16,
+        "Limit": 55000,
+        "MaxQualityType": 4,
+        "Style": 3,
+        "MaxNum": 4
+      },
+      {
+        "GradeID": 17,
+        "GradeName": 300309,
+        "GradeType": 17,
+        "Limit": 71000,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      },
+      {
+        "GradeID": 18,
+        "GradeName": 300320,
+        "GradeType": 18,
+        "Limit": 80500,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      },
+      {
+        "GradeID": 19,
+        "GradeName": 300310,
+        "GradeType": 19,
+        "Limit": 90000,
+        "MaxQualityType": 4,
+        "Style": 4,
+        "MaxNum": 5
+      }
+    ]
+  }
+]

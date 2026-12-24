@@ -1,0 +1,38 @@
+namespace GUA
+{
+	public enum GUAFunnelStep
+	{
+		kStartAppLaunch,
+		kAgreementShowUserAgreement,
+		kAgreementFinishUserAgreement,
+		kUpdateCheckForUpdates,
+		kUpdateDownloadUpdates,
+		kUpdateUnzipFiles,
+		kUpdateCompleteUpdates,
+		kAuthConfirmLoginChannel,
+		kAuthChannelAuthSuccess,
+		kAuthLoginAuthSuccess,
+		kPolicyQueryCompliance,
+		kPolicySelectRegionAndAge,
+		kPolicyAgreePrivacyPolicy,
+		kPolicyPrivacyAuthSucess,
+		kNavigateShowServerList,
+		kNavigateSubmitArea,
+		kNavigateConfirmArea,
+		kNavigateConnectSvrSuccess,
+		kEnterGameShowEnterGame,
+		kEnterGameClickIntoGame,
+		kLobbyEnterLobbySuccess,
+		kPayAuthentication,
+		kPayPullUpTheListOfGoods,
+		kPayPullUpPriceList,
+		kPayStartOrder,
+		kPaySuccessfulOrder,
+		kPayStartPayment,
+		kPaySuccessfulPayment,
+		kPayStartDelivery,
+		kPaySuccessfulDelivery,
+		kAuthRegisterSuccess,
+		kUNDEFINE
+	}
+}

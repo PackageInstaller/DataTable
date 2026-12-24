@@ -1,0 +1,76 @@
+namespace Cysharp.Text
+{
+	public sealed class Utf8PreparedFormat<T1, T2, T3>
+	{
+		private readonly Utf8FormatSegment[] segments;
+
+		private readonly byte[] utf8PreEncodedbuffer;
+
+		public string FormatString { get; }
+
+		public int MinSize { get; }
+
+		public Utf8PreparedFormat(string format)
+		{
+			FormatString = format;
+			segments = PreparedFormatHelper.Utf8Parse(format, out utf8PreEncodedbuffer);
+			int num = 0;
+			Utf8FormatSegment[] array = segments;
+			for (int i = 0; i < array.Length; i++)
+			{
+				Utf8FormatSegment utf8FormatSegment = array[i];
+				if (!utf8FormatSegment.IsFormatArgument)
+				{
+					num += utf8FormatSegment.Count;
+				}
+			}
+			MinSize = num;
+		}
+
+		public string Format(T1 arg1, T2 arg2, T3 arg3)
+		{
+			Utf8ValueStringBuilder sb = new Utf8ValueStringBuilder(disposeImmediately: true);
+			try
+			{
+				FormatTo(ref sb, arg1, arg2, arg3);
+				return sb.ToString();
+			}
+			finally
+			{
+				sb.Dispose();
+			}
+		}
+
+		public void FormatTo<TBufferWriter>(ref TBufferWriter sb, T1 arg1, T2 arg2, T3 arg3) where TBufferWriter : IBufferWriter<byte>
+		{
+			Span<byte> span = utf8PreEncodedbuffer.AsSpan();
+			Utf8FormatSegment[] array = segments;
+			for (int i = 0; i < array.Length; i++)
+			{
+				Utf8FormatSegment utf8FormatSegment = array[i];
+				switch (utf8FormatSegment.FormatIndex)
+				{
+				case -1:
+				{
+					Span<byte> span2 = span.Slice(utf8FormatSegment.Offset, utf8FormatSegment.Count);
+					int count = utf8FormatSegment.Count;
+					Span<byte> span3 = sb.GetSpan(count);
+					span2.TryCopyTo(span3);
+					int count2 = utf8FormatSegment.Count;
+					sb.Advance(count2);
+					break;
+				}
+				case 0:
+					Utf8FormatHelper.FormatTo(ref sb, arg1, utf8FormatSegment.Alignment, utf8FormatSegment.StandardFormat, "arg1");
+					break;
+				case 1:
+					Utf8FormatHelper.FormatTo(ref sb, arg2, utf8FormatSegment.Alignment, utf8FormatSegment.StandardFormat, "arg2");
+					break;
+				case 2:
+					Utf8FormatHelper.FormatTo(ref sb, arg3, utf8FormatSegment.Alignment, utf8FormatSegment.StandardFormat, "arg3");
+					break;
+				}
+			}
+		}
+	}
+}

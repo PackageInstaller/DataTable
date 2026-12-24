@@ -1,0 +1,194 @@
+{
+  "groups": [
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": null,
+        "timelineName": null,
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "enterTime": 0.25,
+          "enterFrame": 15,
+          "duration": 5.083333492279053,
+          "addressablePath": "Effects/Eff_QiHai_10100000_Cutscene_6001_Background_001.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10100000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 1.149999976158142,
+          "enterFrame": 69,
+          "duration": 4.183333396911621,
+          "addressablePath": "Effects/Eff_QiHai_10100000_Cutscene_6001_Daoguang_001.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10100000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 1.7666666507720947,
+          "enterFrame": 106,
+          "duration": 3.566666841506958,
+          "addressablePath": "Effects/Eff_QiHai_10100000_Cutscene_6001_Daoguang_002.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10100000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 3.9166667461395264,
+          "enterFrame": 235,
+          "duration": 6.449999809265137,
+          "addressablePath": "Effects/Eff_QiHai_10100000_Cutscene_6001_Screen_001.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": true,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10100000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.25,
+          "enterFrame": 15,
+          "duration": 5.083333492279053,
+          "addressablePath": "Effects/Eff_QiHai_10100000_Cutscene_6001_Weapon_001.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_QH_LunZi",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10100000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.25,
+          "enterFrame": 15,
+          "duration": 3.883333444595337,
+          "addressablePath": "Effects/Eff_QiHai_10100000_Cutscene_6001_Weapon_002.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_QH_LunZi",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10100000,
+          "effectOwnerType": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": "Cutscene_6001"
+      }
+    }
+  ]
+}

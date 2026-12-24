@@ -1,0 +1,115 @@
+[
+  {
+    "id": 100,
+    "SoundItems": [
+      {
+        "CharacterCondition": {
+          "$type": "cfg.character.CharacterCondition",
+          "CharacterId": 10005000
+        },
+        "Sounds": [
+          {
+            "event": "Play_vo_narrative_500090401_CH_TIANDOU",
+            "bank": "vo_narrative_5.bnk",
+            "event_type": 0,
+            "follow_type": 0,
+            "stop_fade_time": 0,
+            "stop_fade_curve": 0,
+            "play_cd": 0
+          },
+          {
+            "event": "Play_object_narrative_common_bass_cymbal_hit",
+            "bank": "object_narrative_common_props.bnk",
+            "event_type": 0,
+            "follow_type": 0,
+            "stop_fade_time": 0,
+            "stop_fade_curve": 0,
+            "play_cd": 0
+          }
+        ]
+      },
+      {
+        "CharacterCondition": {
+          "$type": "cfg.character.IpIdCondition",
+          "IpId": 1
+        },
+        "Sounds": [
+          {
+            "event": "Play_vo_narrative_500090401_CH_QIHAI",
+            "bank": "vo_narrative_5.bnk",
+            "event_type": 0,
+            "follow_type": 0,
+            "stop_fade_time": 0,
+            "stop_fade_curve": 0,
+            "play_cd": 0
+          },
+          {
+            "event": "Play_object_narrative_common_bass_cymbal_hit",
+            "bank": "object_narrative_common_props.bnk",
+            "event_type": 0,
+            "follow_type": 0,
+            "stop_fade_time": 0,
+            "stop_fade_curve": 0,
+            "play_cd": 0
+          }
+        ]
+      },
+      {
+        "CharacterCondition": {
+          "$type": "cfg.character.IpIdCondition",
+          "IpId": 2
+        },
+        "Sounds": [
+          {
+            "event": "Play_vo_narrative_500090401_CH_HARUKA",
+            "bank": "vo_narrative_5.bnk",
+            "event_type": 0,
+            "follow_type": 0,
+            "stop_fade_time": 0,
+            "stop_fade_curve": 0,
+            "play_cd": 0
+          }
+        ]
+      },
+      {
+        "CharacterCondition": {
+          "$type": "cfg.character.NpcCondition",
+          "NpcId": 2
+        },
+        "Sounds": [
+          {
+            "event": "Play_vo_narrative_500090401_CH_DONGAILI",
+            "bank": "vo_narrative_5.bnk",
+            "event_type": 0,
+            "follow_type": 0,
+            "stop_fade_time": 0,
+            "stop_fade_curve": 0,
+            "play_cd": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "SoundItems": [
+      {
+        "CharacterCondition": {
+          "$type": "cfg.character.NpcCondition",
+          "NpcId": 2
+        },
+        "Sounds": [
+          {
+            "event": "Play_vo_narrative_500090401_CH_DONGAILI",
+            "bank": "vo_narrative_5.bnk",
+            "event_type": 0,
+            "follow_type": 0,
+            "stop_fade_time": 0,
+            "stop_fade_curve": 0,
+            "play_cd": 0
+          }
+        ]
+      }
+    ]
+  }
+]

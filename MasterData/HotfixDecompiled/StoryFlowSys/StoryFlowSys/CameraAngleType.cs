@@ -1,0 +1,19 @@
+namespace StoryFlowSys
+{
+	public enum CameraAngleType
+	{
+		L5,
+		L4,
+		L3,
+		L2,
+		L1,
+		F,
+		R1,
+		R2,
+		R3,
+		R4,
+		R5,
+		B,
+		SP
+	}
+}

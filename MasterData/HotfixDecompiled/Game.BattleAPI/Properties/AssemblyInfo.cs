@@ -1,0 +1,7 @@
+[assembly: CompilationRelaxations(8)]
+[assembly: RuntimeCompatibility(WrapNonExceptionThrows = true)]
+[assembly: Debuggable(DebuggableAttribute.DebuggingModes.IgnoreSymbolStoreSequencePoints)]
+[assembly: InternalsVisibleTo("Game.Editor")]
+[assembly: InternalsVisibleTo("Game.GM")]
+[assembly: InternalsVisibleTo("Game.BattleConcurrency.Tests")]
+[assembly: AssemblyVersion("0.0.0.0")]

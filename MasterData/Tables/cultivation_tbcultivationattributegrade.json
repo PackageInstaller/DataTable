@@ -1,0 +1,503 @@
+[
+  {
+    "ID": 0,
+    "Name": "意志",
+    "GradeList": [
+      {
+        "GradeType": 0,
+        "Name": "F",
+        "Limit": 0,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 1,
+        "Name": "F+",
+        "Limit": 30,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 2,
+        "Name": "E-",
+        "Limit": 60,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 3,
+        "Name": "E",
+        "Limit": 90,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 4,
+        "Name": "E+",
+        "Limit": 150,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 5,
+        "Name": "D-",
+        "Limit": 210,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 6,
+        "Name": "D",
+        "Limit": 240,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 7,
+        "Name": "D+",
+        "Limit": 270,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 8,
+        "Name": "C-",
+        "Limit": 390,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 9,
+        "Name": "C",
+        "Limit": 450,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 10,
+        "Name": "C+",
+        "Limit": 540,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 11,
+        "Name": "B-",
+        "Limit": 630,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 12,
+        "Name": "B",
+        "Limit": 720,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 13,
+        "Name": "B+",
+        "Limit": 900,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 14,
+        "Name": "A-",
+        "Limit": 1100,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 15,
+        "Name": "A",
+        "Limit": 1300,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 16,
+        "Name": "A+",
+        "Limit": 1550,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 17,
+        "Name": "S",
+        "Limit": 1800,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 18,
+        "Name": "S+",
+        "Limit": 2400,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 19,
+        "Name": "SS",
+        "Limit": 3000,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      }
+    ],
+    "Color": ""
+  },
+  {
+    "ID": 1,
+    "Name": "逻辑",
+    "GradeList": [
+      {
+        "GradeType": 0,
+        "Name": "F",
+        "Limit": 0,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 1,
+        "Name": "F+",
+        "Limit": 30,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 2,
+        "Name": "E-",
+        "Limit": 60,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 3,
+        "Name": "E",
+        "Limit": 90,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 4,
+        "Name": "E+",
+        "Limit": 150,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 5,
+        "Name": "D-",
+        "Limit": 210,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 6,
+        "Name": "D",
+        "Limit": 240,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 7,
+        "Name": "D+",
+        "Limit": 270,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 8,
+        "Name": "C-",
+        "Limit": 390,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 9,
+        "Name": "C",
+        "Limit": 450,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 10,
+        "Name": "C+",
+        "Limit": 540,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 11,
+        "Name": "B-",
+        "Limit": 630,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 12,
+        "Name": "B",
+        "Limit": 720,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 13,
+        "Name": "B+",
+        "Limit": 900,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 14,
+        "Name": "A-",
+        "Limit": 1100,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 15,
+        "Name": "A",
+        "Limit": 1300,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 16,
+        "Name": "A+",
+        "Limit": 1550,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 17,
+        "Name": "S",
+        "Limit": 1800,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 18,
+        "Name": "S+",
+        "Limit": 2400,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 19,
+        "Name": "SS",
+        "Limit": 3000,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      }
+    ],
+    "Color": ""
+  },
+  {
+    "ID": 2,
+    "Name": "感知",
+    "GradeList": [
+      {
+        "GradeType": 0,
+        "Name": "F",
+        "Limit": 0,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 1,
+        "Name": "F+",
+        "Limit": 30,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 2,
+        "Name": "E-",
+        "Limit": 60,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 3,
+        "Name": "E",
+        "Limit": 90,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 4,
+        "Name": "E+",
+        "Limit": 150,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 5,
+        "Name": "D-",
+        "Limit": 210,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 6,
+        "Name": "D",
+        "Limit": 240,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 7,
+        "Name": "D+",
+        "Limit": 270,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 8,
+        "Name": "C-",
+        "Limit": 390,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 9,
+        "Name": "C",
+        "Limit": 450,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 10,
+        "Name": "C+",
+        "Limit": 540,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 11,
+        "Name": "B-",
+        "Limit": 630,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 12,
+        "Name": "B",
+        "Limit": 720,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 13,
+        "Name": "B+",
+        "Limit": 900,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 14,
+        "Name": "A-",
+        "Limit": 1100,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 15,
+        "Name": "A",
+        "Limit": 1300,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 16,
+        "Name": "A+",
+        "Limit": 1550,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 17,
+        "Name": "S",
+        "Limit": 1800,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 18,
+        "Name": "S+",
+        "Limit": 2400,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      },
+      {
+        "GradeType": 19,
+        "Name": "SS",
+        "Limit": 3000,
+        "GrowthSmallLimit": 0,
+        "GrowthMidLimit": 40,
+        "GrowthLargeLimit": 100
+      }
+    ],
+    "Color": ""
+  }
+]

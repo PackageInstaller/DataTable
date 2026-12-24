@@ -1,0 +1,36 @@
+namespace Cfg.Storyarchive
+{
+	public enum TagType
+	{
+		[OriginalName("TagType_None")]
+		None,
+		[OriginalName("TagType_PersonalStory")]
+		PersonalStory,
+		[OriginalName("TagType_StoryCultivationCommon")]
+		StoryCultivationCommon,
+		[OriginalName("TagType_StoryCultivationSpecial")]
+		StoryCultivationSpecial,
+		[OriginalName("TagType_StoryCultivationEnd")]
+		StoryCultivationEnd,
+		[OriginalName("TagType_CultivationCommon")]
+		CultivationCommon,
+		[OriginalName("TagType_CultivationSpecial")]
+		CultivationSpecial,
+		[OriginalName("TagType_CultivationEnd")]
+		CultivationEnd,
+		[OriginalName("TagType_HealingStory")]
+		HealingStory,
+		[OriginalName("TagType_PressureStory")]
+		PressureStory,
+		[OriginalName("TagType_PersonalStage")]
+		PersonalStage,
+		[OriginalName("TagType_TeamStage")]
+		TeamStage,
+		[OriginalName("TagType_AssistStory")]
+		AssistStory,
+		[OriginalName("TagType_InquiryStory")]
+		InquiryStory,
+		[OriginalName("TagType_SystemStory")]
+		SystemStory
+	}
+}

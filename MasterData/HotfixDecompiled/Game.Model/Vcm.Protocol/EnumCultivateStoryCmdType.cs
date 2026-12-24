@@ -1,0 +1,32 @@
+namespace Vcm.Protocol
+{
+	public enum EnumCultivateStoryCmdType
+	{
+		[OriginalName("E_CULTIVATE_STORY_CMD_TYPE_INVALID")]
+		ECultivateStoryCmdTypeInvalid,
+		[OriginalName("E_CULTIVATE_STORY_CMD_TYPE_CHANGE_SHOW_POS")]
+		ECultivateStoryCmdTypeChangeShowPos,
+		[OriginalName("E_CULTIVATE_STORY_CMD_TYPE_CHANGE_FAVOR")]
+		ECultivateStoryCmdTypeChangeFavor,
+		[OriginalName("E_CULTIVATE_STORY_CMD_TYPE_STATUS_CHANGE")]
+		ECultivateStoryCmdTypeStatusChange,
+		[OriginalName("E_CULTIVATE_STORY_CMD_TYPE_CHANGE_TEAM_FORM")]
+		ECultivateStoryCmdTypeChangeTeamForm,
+		[OriginalName("E_CULTIVATE_STORY_CMD_TYPE_EXPLOSION_SHOW")]
+		ECultivateStoryCmdTypeExplosionShow,
+		[OriginalName("E_CULTIVATE_STORY_CMD_TYPE_CANCEL_NIGHT_HEALTH_CHARACTER")]
+		ECultivateStoryCmdTypeCancelNightHealthCharacter,
+		[OriginalName("E_CULTIVATE_STORY_CMD_TYPE_PRESSURE_PILL")]
+		ECultivateStoryCmdTypePressurePill,
+		[OriginalName("E_CULTIVATE_STORY_CMD_TYPE_COMPLETE_STORY_ACHIEVEMENT")]
+		ECultivateStoryCmdTypeCompleteStoryAchievement,
+		[OriginalName("E_CULTIVATE_STORY_CMD_TYPE_EXPLOSION_CHANGE")]
+		ECultivateStoryCmdTypeExplosionChange,
+		[OriginalName("E_CULTIVATE_STORY_CMD_TYPE_CHANGE_CHARACTER_VALUE")]
+		ECultivateStoryCmdTypeChangeCharacterValue,
+		[OriginalName("E_CULTIVATE_STORY_CMD_TYPE_ALL_STATUS_CHANGE")]
+		ECultivateStoryCmdTypeAllStatusChange,
+		[OriginalName("E_CULTIVATE_STORY_CMD_TYPE_FORCE_END_SCRIPT")]
+		ECultivateStoryCmdTypeForceEndScript
+	}
+}

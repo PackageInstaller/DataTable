@@ -1,0 +1,427 @@
+[
+  {
+    "id": 1,
+    "Name": "test",
+    "selfTeam": [
+      90003001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 90003101,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 98000001,
+    "Name": "女团故事_恬豆突突突星瞳击飞",
+    "selfTeam": [
+      90003001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [
+      90006001,
+      90008001
+    ],
+    "enemyTeamCheckType": 0,
+    "bCheckBattleID": true,
+    "BattleIDList": [
+      200002,
+      200003,
+      200004,
+      200005,
+      200006
+    ],
+    "skillID": 98000001,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 98000002,
+    "Name": "女团故事_nalulu砍球",
+    "selfTeam": [
+      90007001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [
+      90008001,
+      90006001
+    ],
+    "enemyTeamCheckType": 0,
+    "bCheckBattleID": true,
+    "BattleIDList": [
+      200002,
+      200003,
+      200004,
+      200005,
+      200006
+    ],
+    "skillID": 98000002,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 98000004,
+    "Name": "女团故事-塔菲出场东爱璃不服",
+    "selfTeam": [
+      90008001,
+      90006001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [
+      90007001,
+      90003001,
+      90009001
+    ],
+    "enemyTeamCheckType": 0,
+    "bCheckBattleID": true,
+    "BattleIDList": [
+      200002,
+      200003,
+      200004,
+      200005,
+      200006
+    ],
+    "skillID": 98000004,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 4,
+    "Name": "剧情战前_女团故事_1",
+    "selfTeam": [
+      90003001,
+      90007001,
+      90009001
+    ],
+    "selfTeamCheckType": 1,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": true,
+    "BattleIDList": [
+      200002,
+      200003,
+      200004,
+      200005,
+      200006
+    ],
+    "skillID": 99000001,
+    "bPreBattle": true,
+    "RandWeight": 100.0
+  },
+  {
+    "id": 5,
+    "Name": "剧情战前_序章",
+    "selfTeam": [
+      90004001,
+      90003001
+    ],
+    "selfTeamCheckType": 1,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": true,
+    "BattleIDList": [
+      999999
+    ],
+    "skillID": 99000002,
+    "bPreBattle": true,
+    "RandWeight": 100.0
+  },
+  {
+    "id": 11,
+    "Name": "女团故事-七海剧情",
+    "selfTeam": [
+      90004001
+    ],
+    "selfTeamCheckType": 2,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": true,
+    "BattleIDList": [
+      200007
+    ],
+    "skillID": 98000009,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 6,
+    "Name": "女团故事-破防美德气口-塔菲",
+    "selfTeam": [
+      90009001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": true,
+    "BattleIDList": [
+      200009
+    ],
+    "skillID": 98000003,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 8,
+    "Name": "女团故事-破防美德气口-nalulu",
+    "selfTeam": [
+      90007001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": true,
+    "BattleIDList": [
+      200009
+    ],
+    "skillID": 98000003,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 9,
+    "Name": "女团故事-破防美德气口-星瞳",
+    "selfTeam": [
+      90003001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": true,
+    "BattleIDList": [
+      200009
+    ],
+    "skillID": 98000003,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 10,
+    "Name": "女团故事-破防美德气口-七海",
+    "selfTeam": [
+      90004001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": true,
+    "BattleIDList": [
+      200009
+    ],
+    "skillID": 98000003,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 980000061,
+    "Name": "女团2_折原露露_气口1",
+    "selfTeam": [
+      90010001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 98000006,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 980000062,
+    "Name": "女团2_折原露露_气口2",
+    "selfTeam": [
+      90010001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 98000006,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 980000063,
+    "Name": "女团2_折原露露_气口2_星瞳part",
+    "selfTeam": [
+      90003001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 98000006,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 980000064,
+    "Name": "女团2_折原露露_气口2_星瞳part_七杀后续",
+    "selfTeam": [
+      90003001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 98000006,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 980000071,
+    "Name": "女团2_雪糕_气口1",
+    "selfTeam": [
+      90011001
+    ],
+    "selfTeamCheckType": 2,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 98000007,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 980000072,
+    "Name": "女团2_雪糕_气口2",
+    "selfTeam": [
+      90011001
+    ],
+    "selfTeamCheckType": 2,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 98000007,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 980000073,
+    "Name": "女团2_雪糕_气口3",
+    "selfTeam": [
+      90011001
+    ],
+    "selfTeamCheckType": 2,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 98000007,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 980000081,
+    "Name": "女团2_扇宝_气口1",
+    "selfTeam": [
+      90005001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 98000008,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 980000082,
+    "Name": "女团2_扇宝_气口2",
+    "selfTeam": [
+      90005001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 98000008,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 980000050,
+    "Name": "女团2_早稻叽_气口1",
+    "selfTeam": [
+      90012001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 98000005,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 980000051,
+    "Name": "女团2_早稻叽_气口2",
+    "selfTeam": [
+      90012001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 98000005,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 980000052,
+    "Name": "女团2_早稻叽_气口3",
+    "selfTeam": [
+      90012001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 98000005,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 980000053,
+    "Name": "女团2_早稻叽_气口4",
+    "selfTeam": [
+      90012001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 98000005,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  },
+  {
+    "id": 980000054,
+    "Name": "女团2_早稻叽_气口5",
+    "selfTeam": [
+      90012001
+    ],
+    "selfTeamCheckType": 0,
+    "enemyTeam": [],
+    "enemyTeamCheckType": 2,
+    "bCheckBattleID": false,
+    "BattleIDList": [],
+    "skillID": 98000005,
+    "bPreBattle": false,
+    "RandWeight": 0.0
+  }
+]

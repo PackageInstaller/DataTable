@@ -1,0 +1,136 @@
+{
+  "groups": [
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 18.88333511352539,
+          "addressablePath": "Effects/Eff_common_R_LeiMu_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Eye_R",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10305000,
+          "effectOwnerType": 1
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 18.88333511352539,
+          "addressablePath": "Effects/Eff_common_L_LeiMu_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Eye_L",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10305000,
+          "effectOwnerType": 1
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 18.88333511352539,
+          "addressablePath": "Effects/Eff_common_L_LeiMu_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Eye_L",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 1,
+          "effectOwnerType": 1
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 18.88333511352539,
+          "addressablePath": "Effects/Eff_common_R_LeiMu_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Eye_R",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 1,
+          "effectOwnerType": 1
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      }
+    }
+  ]
+}

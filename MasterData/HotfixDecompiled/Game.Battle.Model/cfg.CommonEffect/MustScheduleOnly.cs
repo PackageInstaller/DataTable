@@ -1,0 +1,90 @@
+namespace cfg.CommonEffect
+{
+	[Serializable]
+	[Name("唯一必选行程项", 0)]
+	public sealed class MustScheduleOnly : CultivationEffectBase
+	{
+		[fsSerializeAs("ScheduleType")]
+		[LubanName("ScheduleType")]
+		private cfg.Cultivation.ECharacterScheduleType __ScheduleType;
+
+		[fsSerializeAs("ScheduleSubType")]
+		[LubanName("ScheduleSubType")]
+		private int __ScheduleSubType;
+
+		public const int __ID__ = -496981026;
+
+		public cfg.Cultivation.ECharacterScheduleType ScheduleType
+		{
+			get
+			{
+				return __ScheduleType;
+			}
+			set
+			{
+				__ScheduleType = value;
+			}
+		}
+
+		public int ScheduleSubType
+		{
+			get
+			{
+				return __ScheduleSubType;
+			}
+			set
+			{
+				__ScheduleSubType = value;
+			}
+		}
+
+		public MustScheduleOnly(ByteBuf _buf)
+			: base(_buf)
+		{
+			((cfg.CommonEffect.MustScheduleOnly)(this)).ScheduleType = (cfg.Cultivation.ECharacterScheduleType)(((ByteBuf)(_buf)).ReadInt());
+			((cfg.CommonEffect.MustScheduleOnly)(this)).ScheduleSubType = (((ByteBuf)(_buf)).ReadInt());
+		}
+
+		public new void ReDeserialize(ByteBuf _buf)
+		{
+			((cfg.CommonEffect.MustScheduleOnly)(this)).ScheduleType = (cfg.Cultivation.ECharacterScheduleType)(((ByteBuf)(_buf)).ReadInt());
+			((cfg.CommonEffect.MustScheduleOnly)(this)).ScheduleSubType = (((ByteBuf)(_buf)).ReadInt());
+		}
+
+		public static MustScheduleOnly DeserializeMustScheduleOnly(ByteBuf _buf)
+		{
+			return new MustScheduleOnly(_buf);
+		}
+
+		public override int GetTypeId()
+		{
+			return -496981026;
+		}
+
+		public override void Resolve(Dictionary<string, object> _tables)
+		{
+			((cfg.CommonEffect.CultivationEffectBase)(this)).Resolve((Dictionary<string, object>)(_tables));
+		}
+
+		public override void TranslateText(Func<string, string, string> translator)
+		{
+			((cfg.CommonEffect.CultivationEffectBase)(this)).TranslateText((Func<string, string, string>)(translator));
+		}
+
+		public override string ToString()
+		{
+			string[] array = new string[5];
+			array[0] = "{ ScheduleType:";
+			array[1] = ((cfg.CommonEffect.MustScheduleOnly)(this)).ScheduleType.ToString();
+			array[2] = ",ScheduleSubType:";
+			array[3] = ((cfg.CommonEffect.MustScheduleOnly)(this)).ScheduleSubType.ToString();
+			array[ExprUtility.Add((2018297415), (-2018297411))] = ",}";
+			return string.Concat(array);
+		}
+
+		public new string DisplayName()
+		{
+			return ToString();
+		}
+	}
+}

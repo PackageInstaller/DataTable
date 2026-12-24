@@ -1,0 +1,39 @@
+namespace EnhancedUI.EnhancedScroller
+{
+	public enum TweenType
+	{
+		immediate,
+		linear,
+		spring,
+		easeInQuad,
+		easeOutQuad,
+		easeInOutQuad,
+		easeInCubic,
+		easeOutCubic,
+		easeInOutCubic,
+		easeInQuart,
+		easeOutQuart,
+		easeInOutQuart,
+		easeInQuint,
+		easeOutQuint,
+		easeInOutQuint,
+		easeInSine,
+		easeOutSine,
+		easeInOutSine,
+		easeInExpo,
+		easeOutExpo,
+		easeInOutExpo,
+		easeInCirc,
+		easeOutCirc,
+		easeInOutCirc,
+		easeInBounce,
+		easeOutBounce,
+		easeInOutBounce,
+		easeInBack,
+		easeOutBack,
+		easeInOutBack,
+		easeInElastic,
+		easeOutElastic,
+		easeInOutElastic
+	}
+}

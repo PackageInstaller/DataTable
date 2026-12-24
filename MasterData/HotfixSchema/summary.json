@@ -1,0 +1,1553 @@
+{
+ "lib": "/home/rikka/Games/虚环/libil2cpp.so",
+ "cache_dir": "/tmp/vc/mp/cdph",
+ "assemblies": {
+  "Game.Base": {
+   "types": 1357,
+   "fields": 5295,
+   "properties": 904,
+   "memorypackable_types": 324,
+   "stream_len": 472100,
+   "row_end": 472098,
+   "padding": 2,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 1353944,
+    "metadata_size": 783672,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 2136448,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 259,
+   "diff_count": 7,
+   "new_memorypackable": [
+    "Game.Base.UniScript.NodeCanvas.Tasks.Conditions.CheckVariable`1",
+    "Game.Base.UniScript.NodeCanvas.Tasks.Conditions.ListContainsElement`1",
+    "Game.Base.UniScript.NodeCanvas.Tasks.Conditions.Blackboard.Dictionaries.TryGetValue`1",
+    "Game.Base.UniScript.NodeCanvas.Tasks.Actions.AddElementToDictionary`1",
+    "Game.Base.UniScript.NodeCanvas.Tasks.Actions.GetDictionaryElement`1",
+    "Game.Base.UniScript.NodeCanvas.Tasks.Actions.AddElementToList`1",
+    "Game.Base.UniScript.NodeCanvas.Tasks.Actions.GetIndexOfElement`1",
+    "Game.Base.UniScript.NodeCanvas.Tasks.Actions.InsertElementToList`1",
+    "Game.Base.UniScript.NodeCanvas.Tasks.Actions.PickListElement`1",
+    "Game.Base.UniScript.NodeCanvas.Tasks.Actions.PickRandomListElement`1",
+    "Game.Base.UniScript.NodeCanvas.Tasks.Actions.RemoveElementFromList`1",
+    "Game.Base.UniScript.NodeCanvas.Tasks.Actions.SetListElement`1",
+    "Game.Base.UniScript.NodeCanvas.Tasks.Actions.SetVariable`1",
+    "DerivedSerializationData",
+    "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTNodeNested`1",
+    "Game.Base.UniScript.FlowCanvas.BinderConnection`1",
+    "Game.Base.UniScript.FlowCanvas.FlowNodeNested`1",
+    "Game.Base.UniScript.FlowCanvas.FSMNodeNested`1",
+    "Game.Base.UniScript.FlowCanvas.FSMStateNested`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.ForEach`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.ForEachStep`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnBool`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnEnum`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnInt`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnString`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.SelectRange`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.ConditionTaskWrapper`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.AddDictionaryItem`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.GetDictionaryItem`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.RemoveDictionaryKey`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.TryGetValue`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.DictionaryContainsKey`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.GetListCount`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.ClearList`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.AddListItem`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.InsertListItem`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.RemoveListItem`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.RemoveListItemAt`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.SetListItem`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.ShuffleList`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.GetListItem`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.ConvertToList`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.Contain`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.GetRandomListItem`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.GetLastListItem`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.GetFirstListItem`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.GetListItemIndex`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.SwapListItem`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.EnumToInt`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.IntToEnum`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.Cast`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.Identity`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.Cache`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.SimpleTaskWrapper`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.RelayValueInput`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.RelayValueOutput`1",
+    "Game.Base.UniScript.FlowCanvas.Nodes.SetVariable`1",
+    "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.NodeReference`1",
+    "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.CheckVariable`1",
+    "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.TryGetValue`1",
+    "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.ListContainsElement`1",
+    "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.BBParameter`1",
+    "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.Variable`1",
+    "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.NonMemoryPackableVariable`1",
+    "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable`1"
+   ],
+   "elapsed_sec": 7.57
+  },
+  "Game.BaseExt": {
+   "types": 44,
+   "fields": 222,
+   "properties": 4,
+   "memorypackable_types": 0,
+   "stream_len": 11716,
+   "row_end": 11716,
+   "padding": 0,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 45608,
+    "metadata_size": 32276,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 76716,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 0,
+   "diff_count": 0,
+   "new_memorypackable": [],
+   "elapsed_sec": 7.7
+  },
+  "Game.Battle.Function": {
+   "types": 1024,
+   "fields": 8253,
+   "properties": 25,
+   "memorypackable_types": 0,
+   "stream_len": 394004,
+   "row_end": 394002,
+   "padding": 2,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 1902252,
+    "metadata_size": 758432,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 2659516,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 0,
+   "diff_count": 0,
+   "new_memorypackable": [],
+   "elapsed_sec": 8.31
+  },
+  "Game.Battle.Model": {
+   "types": 6462,
+   "fields": 43685,
+   "properties": 12793,
+   "memorypackable_types": 591,
+   "stream_len": 3212476,
+   "row_end": 3212476,
+   "padding": 0,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 8201656,
+    "metadata_size": 5518708,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 13719196,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 570,
+   "diff_count": 6,
+   "new_memorypackable": [
+    "cfg.script.AT_AddStarByCharacterRange",
+    "VGame.UniScript.Impl.CT_CompareGraphVariable`1",
+    "VGame.UniScript.Impl.GS_IsFakeScript",
+    "VGame.UniScript.Impl.GS_RecordSkillUse",
+    "STypeValue",
+    "VGame.UniScript.Impl.TS_GetTargetSkillVar`1",
+    "VGame.UniScript.Impl.TS_GetUnitBlackboard`1",
+    "VGame.UniScript.Impl.TS_SetUnitBlackboard`1",
+    "VGame.UniScript.Impl.AT_SetGraphVariable`1",
+    "VGame.UniScript.Impl.CLIP_OnTriggerEvent`1",
+    "VGame.Battle.Model.FE_Event`1",
+    "VGame.Battle.Model.TG_Event`1"
+   ],
+   "elapsed_sec": 21.64
+  },
+  "Game.BattleAPI": {
+   "types": 269,
+   "fields": 1749,
+   "properties": 410,
+   "memorypackable_types": 0,
+   "stream_len": 133432,
+   "row_end": 133432,
+   "padding": 0,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 495548,
+    "metadata_size": 296204,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 790584,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 0,
+   "diff_count": 0,
+   "new_memorypackable": [],
+   "elapsed_sec": 3.57
+  },
+  "Game.Function": {
+   "types": 958,
+   "fields": 4353,
+   "properties": 89,
+   "memorypackable_types": 1,
+   "stream_len": 454072,
+   "row_end": 454070,
+   "padding": 2,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 1378592,
+    "metadata_size": 1002048,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 2379472,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 1,
+   "diff_count": 0,
+   "new_memorypackable": [],
+   "elapsed_sec": 2.07
+  },
+  "Game.FunctionView": {
+   "types": 1486,
+   "fields": 6928,
+   "properties": 224,
+   "memorypackable_types": 0,
+   "stream_len": 527840,
+   "row_end": 527838,
+   "padding": 2,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 1846324,
+    "metadata_size": 1088512,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 2933668,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 0,
+   "diff_count": 0,
+   "new_memorypackable": [],
+   "elapsed_sec": 2.09
+  },
+  "Game.Model": {
+   "types": 2426,
+   "fields": 12728,
+   "properties": 5415,
+   "memorypackable_types": 22,
+   "stream_len": 1155680,
+   "row_end": 1155678,
+   "padding": 2,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 2727552,
+    "metadata_size": 2080972,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 4807356,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 22,
+   "diff_count": 0,
+   "new_memorypackable": [],
+   "elapsed_sec": 3.32
+  },
+  "Game.ModelView": {
+   "types": 2677,
+   "fields": 13167,
+   "properties": 2599,
+   "memorypackable_types": 267,
+   "stream_len": 997304,
+   "row_end": 997304,
+   "padding": 0,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 3125088,
+    "metadata_size": 1846876,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 4970796,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 265,
+   "diff_count": 3,
+   "new_memorypackable": [
+    "VGame.UniScript.Impl.AT_TriggerNewbieGuide",
+    "VGame.ModelView.NewbieGuide.GuideBattleTacticCounterCondNode"
+   ],
+   "elapsed_sec": 3.6
+  },
+  "Game.Mono": {
+   "types": 798,
+   "fields": 6361,
+   "properties": 478,
+   "memorypackable_types": 2,
+   "stream_len": 353668,
+   "row_end": 353666,
+   "padding": 2,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 1164336,
+    "metadata_size": 735652,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 1898820,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 2,
+   "diff_count": 0,
+   "new_memorypackable": [],
+   "elapsed_sec": 1.36
+  },
+  "Game.RenderCore.Extends": {
+   "types": 259,
+   "fields": 2731,
+   "properties": 60,
+   "memorypackable_types": 0,
+   "stream_len": 79528,
+   "row_end": 79528,
+   "padding": 0,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 287688,
+    "metadata_size": 218384,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 504904,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 0,
+   "diff_count": 0,
+   "new_memorypackable": [],
+   "elapsed_sec": 0.82
+  },
+  "Game.RenderCore.Runtime": {
+   "types": 180,
+   "fields": 1530,
+   "properties": 170,
+   "memorypackable_types": 0,
+   "stream_len": 58344,
+   "row_end": 58342,
+   "padding": 2,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 246304,
+    "metadata_size": 158544,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 403680,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 0,
+   "diff_count": 0,
+   "new_memorypackable": [],
+   "elapsed_sec": 0.8
+  },
+  "Game.UI.Function": {
+   "types": 6267,
+   "fields": 38607,
+   "properties": 11161,
+   "memorypackable_types": 0,
+   "stream_len": 2795224,
+   "row_end": 2795222,
+   "padding": 2,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 7360600,
+    "metadata_size": 5543952,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 12903384,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 0,
+   "diff_count": 0,
+   "new_memorypackable": [],
+   "elapsed_sec": 11.74
+  },
+  "Game.UI.Model": {
+   "types": 338,
+   "fields": 1056,
+   "properties": 180,
+   "memorypackable_types": 0,
+   "stream_len": 35576,
+   "row_end": 35574,
+   "padding": 2,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 125440,
+    "metadata_size": 92552,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 216824,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 0,
+   "diff_count": 0,
+   "new_memorypackable": [],
+   "elapsed_sec": 3.93
+  },
+  "StoryFlowSys": {
+   "types": 262,
+   "fields": 1966,
+   "properties": 263,
+   "memorypackable_types": 0,
+   "stream_len": 106404,
+   "row_end": 106402,
+   "padding": 2,
+   "cdph_header": {
+    "key_check": true,
+    "instructions": [
+     256,
+     128,
+     128,
+     128,
+     16,
+     128,
+     16,
+     16
+    ],
+    "metadata_rva": 367724,
+    "metadata_size": 241872,
+    "sections": [
+     {
+      "rva": 1168,
+      "file_off": 1168,
+      "size": 608428,
+      "va_delta": 0
+     }
+    ]
+   },
+   "diff_checked": 0,
+   "diff_count": 0,
+   "new_memorypackable": [],
+   "elapsed_sec": 3.31
+  }
+ },
+ "totals": {
+  "assemblies": 15,
+  "types": 24807,
+  "fields": 148631,
+  "properties": 34775,
+  "checked": 1119,
+  "diffs": 16,
+  "new_memorypackable": 81
+ },
+ "diff": {},
+ "findings": {
+  "Game.Base.UniScript.FlowCanvas.StateMachines.NestedFSMState": {
+   "assembly": "Game.Base",
+   "base": "<TypeSpec210>",
+   "attrs": [
+    "Game.Base.UniScript.CanvasCore.Design.NameAttribute",
+    "Game.Base.UniScript.CanvasCore.Design.DescriptionAttribute",
+    "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.DropReferenceType",
+    "MemoryPack.MemoryPackableAttribute"
+   ],
+   "fields": [
+    {
+     "name": "_nestedFSM",
+     "order": -29,
+     "include": true
+    },
+    {
+     "name": "exitMode",
+     "order": -28,
+     "include": false
+    },
+    {
+     "name": "previousFsmTag",
+     "order": null,
+     "include": false
+    }
+   ]
+  },
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.Internal.GraphSource": {
+   "assembly": "Game.Base",
+   "base": "System.Object",
+   "attrs": [
+    "Game.Base.UniScript.CanvasCore.Serialization.FullSerializer.fsDeserializeOverwrite",
+    "MemoryPack.MemoryPackableAttribute"
+   ],
+   "fields": [
+    {
+     "name": "<allTasks>k__BackingField",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "<allParameters>k__BackingField",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "_type",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "_nodes",
+     "order": 5,
+     "include": true
+    },
+    {
+     "name": "_connections",
+     "order": 6,
+     "include": true
+    },
+    {
+     "name": "_localBlackboard",
+     "order": 8,
+     "include": true
+    },
+    {
+     "name": "_derivedData",
+     "order": 9,
+     "include": true
+    }
+   ]
+  },
+  "CSubSkillParamFormatter": {
+   "assembly": "Game.Battle.Model",
+   "base": "<TypeSpec3384>",
+   "attrs": [
+    "System.Runtime.CompilerServices.NullableContextAttribute",
+    "System.Runtime.CompilerServices.NullableAttribute",
+    "MemoryPack.Internal.PreserveAttribute"
+   ],
+   "fields": []
+  },
+  "CSubSkillFormatter": {
+   "assembly": "Game.Battle.Model",
+   "base": "<TypeSpec3386>",
+   "attrs": [
+    "System.Runtime.CompilerServices.NullableContextAttribute",
+    "System.Runtime.CompilerServices.NullableAttribute",
+    "MemoryPack.Internal.PreserveAttribute"
+   ],
+   "fields": []
+  },
+  "VGame.Battle.Model.CSubSkillOverride": {
+   "assembly": "Game.Battle.Model",
+   "base": "System.Object",
+   "attrs": [
+    "MemoryPack.MemoryPackableAttribute"
+   ],
+   "fields": [
+    {
+     "name": "MaxFieldOrder",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "maskWords",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "<Values>k__BackingField",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "Param0",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "Param1",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "Param2",
+     "order": null,
+     "include": false
+    }
+   ]
+  },
+  "VGame.Battle.Model.CSubSkillOverrideMemoryPackFormatter": {
+   "assembly": "Game.Battle.Model",
+   "base": "<TypeSpec4660>",
+   "attrs": [
+    "MemoryPack.Internal.PreserveAttribute"
+   ],
+   "fields": []
+  },
+  "VGame.Battle.Model.CSubSkillParamOverride": {
+   "assembly": "Game.Battle.Model",
+   "base": "System.Object",
+   "attrs": [],
+   "fields": [
+    {
+     "name": "ReplaceMode",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "MaxFieldOrder",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "maskWords",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "<Mode>k__BackingField",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "<Values>k__BackingField",
+     "order": null,
+     "include": false
+    }
+   ]
+  },
+  "VGame.Battle.Model.CSubSkillParamOverrideMemoryPackFormatter": {
+   "assembly": "Game.Battle.Model",
+   "base": "<TypeSpec4661>",
+   "attrs": [
+    "MemoryPack.Internal.PreserveAttribute"
+   ],
+   "fields": []
+  },
+  "VGame.ModelView.DialogueNode": {
+   "assembly": "Game.ModelView",
+   "base": "VGame.ModelView.CutsceneNodeBase",
+   "attrs": [
+    "Game.Base.UniScript.CanvasCore.Design.NameAttribute",
+    "Game.Base.UniScript.CanvasCore.Design.CategoryAttribute",
+    "Game.Base.UniScript.CanvasCore.Design.StoryTypeAttribute",
+    "Game.Base.UniScript.CanvasCore.Design.ColorAttribute",
+    "MemoryPack.MemoryPackableAttribute",
+    "Game.Base.UniScript.CanvasCore.Design.ViewScriptAttribute"
+   ],
+   "fields": [
+    {
+     "name": "choiceNams",
+     "order": 1,
+     "include": false
+    },
+    {
+     "name": "sceneID",
+     "order": 2,
+     "include": false
+    },
+    {
+     "name": "sceneGroupId",
+     "order": 15,
+     "include": false
+    },
+    {
+     "name": "<LoadSceneReason>k__BackingField",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "characterSceneID",
+     "order": 2,
+     "include": false
+    },
+    {
+     "name": "characterSlots",
+     "order": 3,
+     "include": false
+    },
+    {
+     "name": "choiceIds",
+     "order": 4,
+     "include": false
+    },
+    {
+     "name": "canSkip",
+     "order": 5,
+     "include": false
+    },
+    {
+     "name": "hideSkipBtn",
+     "order": 6,
+     "include": false
+    },
+    {
+     "name": "canTimeout",
+     "order": 7,
+     "include": false
+    },
+    {
+     "name": "LoadingID",
+     "order": 8,
+     "include": false
+    },
+    {
+     "name": "stopType",
+     "order": 10,
+     "include": false
+    },
+    {
+     "name": "canRepeat",
+     "order": 11,
+     "include": false
+    },
+    {
+     "name": "repeatChoice",
+     "order": 12,
+     "include": false
+    },
+    {
+     "name": "repeatChoiceHide",
+     "order": 13,
+     "include": false
+    },
+    {
+     "name": "CharacterConfigs",
+     "order": 14,
+     "include": false
+    },
+    {
+     "name": "branchNames",
+     "order": 15,
+     "include": false
+    },
+    {
+     "name": "branchIDs",
+     "order": 16,
+     "include": false
+    },
+    {
+     "name": "skipOutput",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "timeout",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "outSelectionDict",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "outBranchFlows",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "cachedFlow",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "index",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "stepActions",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "hasChoiceIds",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "selectIdx",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "IsSkipped",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "waitPanelCloseName",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "waitPanelCloseTcs",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "loadSceneTcs",
+     "order": null,
+     "include": false
+    }
+   ]
+  },
+  "VGame.ModelView.LongSubtitleNode": {
+   "assembly": "Game.ModelView",
+   "base": "VGame.Model.TriggerNode",
+   "attrs": [
+    "Game.Base.UniScript.CanvasCore.Design.NameAttribute",
+    "Game.Base.UniScript.CanvasCore.Design.CategoryAttribute",
+    "Game.Base.UniScript.CanvasCore.Design.ColorAttribute",
+    "MemoryPack.MemoryPackableAttribute",
+    "Game.Base.UniScript.CanvasCore.Design.ViewScriptAttribute"
+   ],
+   "fields": [
+    {
+     "name": "cachedFlow",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "TxtStyle",
+     "order": 0,
+     "include": false
+    },
+    {
+     "name": "AlignmentH",
+     "order": 1,
+     "include": false
+    },
+    {
+     "name": "AlignmentV",
+     "order": 2,
+     "include": false
+    },
+    {
+     "name": "TxtAlignmentH",
+     "order": 3,
+     "include": false
+    },
+    {
+     "name": "TxtAlignmentV",
+     "order": 4,
+     "include": false
+    },
+    {
+     "name": "TxtOffset",
+     "order": 5,
+     "include": false
+    },
+    {
+     "name": "FontSize",
+     "order": 6,
+     "include": false
+    },
+    {
+     "name": "TxtWidth",
+     "order": 7,
+     "include": false
+    },
+    {
+     "name": "Txt",
+     "order": 8,
+     "include": false
+    },
+    {
+     "name": "TxtAppearStyle",
+     "order": 9,
+     "include": false
+    },
+    {
+     "name": "TxtFadeIn",
+     "order": 10,
+     "include": false
+    },
+    {
+     "name": "TxtFadeOut",
+     "order": 11,
+     "include": false
+    },
+    {
+     "name": "TxtFadeInNextDelay",
+     "order": 12,
+     "include": false
+    },
+    {
+     "name": "TxtAppearDelay",
+     "order": 13,
+     "include": false
+    },
+    {
+     "name": "TxtDisAppearDelay",
+     "order": 14,
+     "include": false
+    },
+    {
+     "name": "ChangeTxtColor",
+     "order": 25,
+     "include": false
+    },
+    {
+     "name": "TxtColor",
+     "order": 15,
+     "include": false
+    },
+    {
+     "name": "BgStyle",
+     "order": 16,
+     "include": false
+    },
+    {
+     "name": "_lastBgStyle",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "ImgSprite",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "_lastImgSprite",
+     "order": null,
+     "include": false
+    },
+    {
+     "name": "EqualRatio",
+     "order": 18,
+     "include": false
+    },
+    {
+     "name": "ImgBg",
+     "order": 19,
+     "include": false
+    },
+    {
+     "name": "ImgBgFadeIn",
+     "order": 20,
+     "include": false
+    },
+    {
+     "name": "ImgBgFadeOut",
+     "order": 21,
+     "include": false
+    },
+    {
+     "name": "ImgBgDisappearDelay",
+     "order": 22,
+     "include": false
+    },
+    {
+     "name": "ImgBgColor",
+     "order": 24,
+     "include": false
+    },
+    {
+     "name": "ShowSkipButton",
+     "order": 23,
+     "include": false
+    },
+    {
+     "name": "AsCutToNode",
+     "order": 23,
+     "include": false
+    },
+    {
+     "name": "ResLoadPath",
+     "order": null,
+     "include": false
+    }
+   ]
+  }
+ },
+ "diff_list": [
+  {
+   "assembly": "Game.Base",
+   "full_name": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+   "hotfix_base": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.Connection",
+   "cs_bases": "BinderConnection, IGenericScript, IMemoryPackable<BinderConnection<T>>",
+   "hotfix_only": [
+    {
+     "name": "_sourcePortID",
+     "order": -40,
+     "include": true,
+     "sig_blob": 18193
+    },
+    {
+     "name": "_targetPortID",
+     "order": -39,
+     "include": true,
+     "sig_blob": 18193
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Base",
+   "full_name": "Game.Base.UniScript.FlowCanvas.Nodes.ConditionTaskWrapper",
+   "hotfix_base": "Game.Base.UniScript.FlowCanvas.Nodes.FlowControlNode",
+   "cs_bases": "ConditionTaskWrapper, IMemoryPackable<ConditionTaskWrapper<T>>",
+   "hotfix_only": [],
+   "cs_only": [
+    {
+     "name": "_ConditionTask",
+     "order": 0,
+     "include": false,
+     "type": "T",
+     "kind": "field"
+    }
+   ],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Base",
+   "full_name": "Game.Base.UniScript.FlowCanvas.Nodes.SimpleTaskWrapper",
+   "hotfix_base": "Game.Base.UniScript.FlowCanvas.Nodes.FlowControlNode",
+   "cs_bases": "SimpleTaskWrapper, IMemoryPackable<SimpleTaskWrapper<T>>",
+   "hotfix_only": [],
+   "cs_only": [
+    {
+     "name": "_SimpleTask",
+     "order": 0,
+     "include": false,
+     "type": "T",
+     "kind": "field"
+    }
+   ],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Base",
+   "full_name": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper",
+   "hotfix_base": "Game.Base.UniScript.FlowCanvas.FlowNode",
+   "cs_bases": "SimplexNodeWrapper, IMemoryPackable<SimplexNodeWrapper<T>>",
+   "hotfix_only": [
+    {
+     "name": "nodeIndex",
+     "order": 98,
+     "include": false,
+     "sig_blob": 18465
+    }
+   ],
+   "cs_only": [
+    {
+     "name": "_simplexNode",
+     "order": 0,
+     "include": true,
+     "type": "T",
+     "kind": "field"
+    }
+   ],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Base",
+   "full_name": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.ConditionTask",
+   "hotfix_base": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.Task",
+   "cs_bases": "ConditionTask",
+   "hotfix_only": [
+    {
+     "name": "Invert",
+     "order": -10,
+     "include": false,
+     "sig_blob": 17947
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Base",
+   "full_name": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.BBParameter",
+   "hotfix_base": "System.Object",
+   "cs_bases": "BBParameter, IMemoryPackable<BBParameter<T>>",
+   "hotfix_only": [
+    {
+     "name": "_name",
+     "order": -20,
+     "include": false,
+     "sig_blob": 18193
+    },
+    {
+     "name": "_targetVariableID",
+     "order": -19,
+     "include": false,
+     "sig_blob": 18193
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Base",
+   "full_name": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.Variable",
+   "hotfix_base": "System.Object",
+   "cs_bases": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.Variable, IGenericScript",
+   "hotfix_only": [
+    {
+     "name": "_name",
+     "order": -20,
+     "include": false,
+     "sig_blob": 18193
+    },
+    {
+     "name": "_isPublic",
+     "order": -19,
+     "include": false,
+     "sig_blob": 17947
+    },
+    {
+     "name": "_debugBoundValue",
+     "order": -18,
+     "include": false,
+     "sig_blob": 17947
+    },
+    {
+     "name": "isReadonly",
+     "order": -17,
+     "include": false,
+     "sig_blob": 17947
+    },
+    {
+     "name": "isSkillID",
+     "order": -16,
+     "include": false,
+     "sig_blob": 17947
+    }
+   ],
+   "cs_only": [
+    {
+     "name": "_propertyPath",
+     "order": -9,
+     "include": true,
+     "type": "string",
+     "kind": "field"
+    }
+   ],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Battle.Model",
+   "full_name": "cfg.script.AT_AddTeamHpByBoardStar",
+   "hotfix_base": "cfg.script.CActionTask",
+   "cs_bases": "cfg.script.CActionTask, IMemoryPackable<cfg.script.AT_AddTeamHpByBoardStar>",
+   "hotfix_only": [
+    {
+     "name": "StartStar",
+     "order": 2,
+     "include": false,
+     "sig_blob": 213291
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Battle.Model",
+   "full_name": "cfg.script.AT_FeatureAddStarInterval",
+   "hotfix_base": "cfg.script.CActionTask",
+   "cs_bases": "cfg.script.CActionTask, IMemoryPackable<cfg.script.AT_FeatureAddStarInterval>",
+   "hotfix_only": [
+    {
+     "name": "MaxAddStar",
+     "order": 8,
+     "include": false,
+     "sig_blob": 213291
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Battle.Model",
+   "full_name": "VGame.UniScript.Impl.TS_TriggerAgainst",
+   "hotfix_base": "Game.Base.UniScript.CanvasCore.ATargetScriptBase",
+   "cs_bases": "ATargetScriptBase, IMemoryPackable<TS_TriggerAgainst>",
+   "hotfix_only": [
+    {
+     "name": "performType",
+     "order": 1,
+     "include": true,
+     "sig_blob": 374418
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Battle.Model",
+   "full_name": "VGame.UniScript.Impl.TS_TriggerSkillPerform",
+   "hotfix_base": "Game.Base.UniScript.CanvasCore.ATargetScriptBase",
+   "cs_bases": "ATargetScriptBase, IMemoryPackable<TS_TriggerSkillPerform>",
+   "hotfix_only": [
+    {
+     "name": "bSkipSkillUseCount",
+     "order": 5,
+     "include": false,
+     "sig_blob": 212755
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Battle.Model",
+   "full_name": "VGame.UniScript.Impl.CLIP_PlayAnimation",
+   "hotfix_base": "Game.Base.UniScript.TL.ActionClip",
+   "cs_bases": "Game.Base.UniScript.TL.ActionClip, IResourceMapping, IMemoryPackable<CLIP_PlayAnimation>",
+   "hotfix_only": [
+    {
+     "name": "_animationClipConfigId_enemy",
+     "order": 9,
+     "include": true,
+     "sig_blob": 213291
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Battle.Model",
+   "full_name": "VGame.Battle.Model.DungeonRecord",
+   "hotfix_base": "System.Object",
+   "cs_bases": "IMemoryPackable<VGame.Battle.Model.DungeonRecord>",
+   "hotfix_only": [
+    {
+     "name": "patchHash",
+     "order": 15,
+     "include": false,
+     "sig_blob": 237518
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.ModelView",
+   "full_name": "VGame.UniScript.Impl.AT_MoveWorldToBattleCenter",
+   "hotfix_base": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.SimpleTask",
+   "cs_bases": "SimpleTask, IMemoryPackable<AT_MoveWorldToBattleCenter>",
+   "hotfix_only": [
+    {
+     "name": "useSkillOwnerAsCenter",
+     "order": 0,
+     "include": false,
+     "sig_blob": 27785
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.ModelView",
+   "full_name": "VGame.UniScript.Impl.CLIP_CameraAnimation",
+   "hotfix_base": "Game.Base.UniScript.TL.ActionClip",
+   "cs_bases": "Game.Base.UniScript.TL.ActionClip, IResourceMapping, IMemoryPackable<CLIP_CameraAnimation>",
+   "hotfix_only": [
+    {
+     "name": "_camAnimeCruveKey_enemy",
+     "order": -1,
+     "include": false,
+     "sig_blob": 27339
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.ModelView",
+   "full_name": "VGame.ModelView.LongSubtitleNode",
+   "hotfix_base": "VGame.Model.TriggerNode",
+   "cs_bases": "TriggerNode, ICutToNodeBase, IResCollector, IMemoryPackable<LongSubtitleNode>",
+   "hotfix_only": [
+    {
+     "name": "ChangeTxtColor",
+     "order": 25,
+     "include": false,
+     "sig_blob": 27785
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  }
+ ],
+ "new_memorypackable": [
+  "DerivedSerializationData",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.BBParameter`1",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.CheckVariable`1",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.ListContainsElement`1",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable`1",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.NodeReference`1",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.NonMemoryPackableVariable`1",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.TryGetValue`1",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.Variable`1",
+  "Game.Base.UniScript.FlowCanvas.BinderConnection`1",
+  "Game.Base.UniScript.FlowCanvas.FSMNodeNested`1",
+  "Game.Base.UniScript.FlowCanvas.FSMStateNested`1",
+  "Game.Base.UniScript.FlowCanvas.FlowNodeNested`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.AddDictionaryItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.AddListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.Cache`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.Cast`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.ClearList`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.ConditionTaskWrapper`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.Contain`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.ConvertToList`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.DictionaryContainsKey`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.EnumToInt`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.ForEachStep`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.ForEach`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetDictionaryItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetFirstListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetLastListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetListCount`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetListItemIndex`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetRandomListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.Identity`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.InsertListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.IntToEnum`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.RelayValueInput`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.RelayValueOutput`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.RemoveDictionaryKey`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.RemoveListItemAt`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.RemoveListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnBool`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnEnum`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnInt`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnString`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SelectRange`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SetListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SetVariable`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.ShuffleList`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SimpleTaskWrapper`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SwapListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.TryGetValue`1",
+  "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTNodeNested`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.AddElementToDictionary`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.AddElementToList`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.GetDictionaryElement`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.GetIndexOfElement`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.InsertElementToList`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.PickListElement`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.PickRandomListElement`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.RemoveElementFromList`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.SetListElement`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.SetVariable`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Conditions.Blackboard.Dictionaries.TryGetValue`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Conditions.CheckVariable`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Conditions.ListContainsElement`1",
+  "STypeValue",
+  "VGame.Battle.Model.FE_Event`1",
+  "VGame.Battle.Model.TG_Event`1",
+  "VGame.ModelView.NewbieGuide.GuideBattleTacticCounterCondNode",
+  "VGame.UniScript.Impl.AT_SetGraphVariable`1",
+  "VGame.UniScript.Impl.AT_TriggerNewbieGuide",
+  "VGame.UniScript.Impl.CLIP_OnTriggerEvent`1",
+  "VGame.UniScript.Impl.CT_CompareGraphVariable`1",
+  "VGame.UniScript.Impl.GS_IsFakeScript",
+  "VGame.UniScript.Impl.GS_RecordSkillUse",
+  "VGame.UniScript.Impl.TS_GetTargetSkillVar`1",
+  "VGame.UniScript.Impl.TS_GetUnitBlackboard`1",
+  "VGame.UniScript.Impl.TS_SetUnitBlackboard`1",
+  "cfg.script.AT_AddStarByCharacterRange"
+ ]
+}

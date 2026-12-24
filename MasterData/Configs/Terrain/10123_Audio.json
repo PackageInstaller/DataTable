@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "id": 10123,
+  "audios": [
+    {
+      "pos": {
+        "x": 0.27300000190734863,
+        "y": 1.0269999504089355,
+        "z": -2.869999885559082
+      },
+      "rotation": {
+        "x": 0.01765245944261551,
+        "y": 0.023403029888868332,
+        "z": 0.008311628364026546,
+        "w": 0.9995356798171997
+      },
+      "soundBank": "amb_scene_inside",
+      "soundEvent": "Play_amb_scene_inside_generalroom_qihai",
+      "triggerType": 0,
+      "loopEnabled": true,
+      "loopCount": 0,
+      "loopDelayMs": 0,
+      "stopOnSceneLeave": true,
+      "stopFadeTimeMs": -1,
+      "fadeCurveType": 4,
+      "clickColliderCenter": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "clickColliderSize": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    }
+  ]
+}

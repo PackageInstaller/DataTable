@@ -1,0 +1,104 @@
+[
+  {
+    "DungeonID": 999999,
+    "SystemID": 0,
+    "StoryID": 0,
+    "ScheduleID": 0,
+    "AudioSignal": 100007,
+    "AudioSysList": [
+      {
+        "AudioSignalDelay": 5,
+        "BankName": "vo_battlepre",
+        "EventName": "Play_vo_battlepre_201001_CH_JIESHUO",
+        "StateGroupName": "",
+        "StateName": "",
+        "StopFadeTime": 0,
+        "StopFadeCurve": 0,
+        "TextID": 113004,
+        "GroupID": 1000001,
+        "Interval": 0
+      }
+    ]
+  },
+  {
+    "DungeonID": 200009,
+    "SystemID": 0,
+    "StoryID": 0,
+    "ScheduleID": 0,
+    "AudioSignal": 100007,
+    "AudioSysList": [
+      {
+        "AudioSignalDelay": 5,
+        "BankName": "vo_battlepre",
+        "EventName": "Play_vo_battlepre_201017_CH_XINGTONG",
+        "StateGroupName": "",
+        "StateName": "",
+        "StopFadeTime": 0,
+        "StopFadeCurve": 0,
+        "TextID": 120015,
+        "GroupID": 1002001,
+        "Interval": 0
+      },
+      {
+        "AudioSignalDelay": 0,
+        "BankName": "vo_battlepre",
+        "EventName": "Play_vo_battlepre_201018_CH_XINGTONG",
+        "StateGroupName": "",
+        "StateName": "",
+        "StopFadeTime": 0,
+        "StopFadeCurve": 0,
+        "TextID": 120016,
+        "GroupID": 1002002,
+        "Interval": 600
+      },
+      {
+        "AudioSignalDelay": 0,
+        "BankName": "vo_battlepre",
+        "EventName": "Play_vo_battlepre_201019_CH_XINGTONG",
+        "StateGroupName": "",
+        "StateName": "",
+        "StopFadeTime": 0,
+        "StopFadeCurve": 0,
+        "TextID": 120017,
+        "GroupID": 1002003,
+        "Interval": 1200
+      },
+      {
+        "AudioSignalDelay": 0,
+        "BankName": "vo_battlepre",
+        "EventName": "Play_vo_battlepre_201020_CH_XINGTONG",
+        "StateGroupName": "",
+        "StateName": "",
+        "StopFadeTime": 0,
+        "StopFadeCurve": 0,
+        "TextID": 120018,
+        "GroupID": 1002004,
+        "Interval": 1000
+      },
+      {
+        "AudioSignalDelay": 0,
+        "BankName": "vo_battlepre",
+        "EventName": "Play_vo_battlepre_201021_CH_XINGTONG",
+        "StateGroupName": "",
+        "StateName": "",
+        "StopFadeTime": 0,
+        "StopFadeCurve": 0,
+        "TextID": 120019,
+        "GroupID": 1002005,
+        "Interval": 500
+      },
+      {
+        "AudioSignalDelay": 0,
+        "BankName": "vo_battlepre",
+        "EventName": "Play_vo_battlepre_201022_CH_XINGTONG",
+        "StateGroupName": "",
+        "StateName": "",
+        "StopFadeTime": 0,
+        "StopFadeCurve": 0,
+        "TextID": 120020,
+        "GroupID": 1002006,
+        "Interval": 1000
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+namespace Cfg.Item
+{
+	public enum EItemShowType
+	{
+		[OriginalName("EItemShowType_MISC")]
+		Misc,
+		[OriginalName("EItemShowType_CONSUMABLE")]
+		Consumable,
+		[OriginalName("EItemShowType_PACKAGE")]
+		Package,
+		[OriginalName("EItemShowType_SKIN")]
+		Skin,
+		[OriginalName("EItemShowType_VTYPE")]
+		Vtype,
+		[OriginalName("EItemShowType_PROTOCOLCARD")]
+		Protocolcard,
+		[OriginalName("EItemShowType_SUPPPROTOCOL")]
+		Suppprotocol,
+		[OriginalName("EItemShowType_CURRENCY")]
+		Currency,
+		[OriginalName("EItemShowType_REFLECTIONCARD")]
+		Reflectioncard,
+		[OriginalName("EItemShowType_VTYPE_STYLE")]
+		VtypeStyle,
+		[OriginalName("EItemShowType_DORM_REWARD")]
+		DormReward,
+		[OriginalName("EItemShowType_GLORY_BADGE")]
+		GloryBadge
+	}
+}

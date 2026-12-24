@@ -1,0 +1,54 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5909721942396552387
+  },
+  "m_Name": "ShaderLODSetting",
+  "_platformOverrides": [],
+  "data": {
+    "enable": 0,
+    "ShaderLODLevel": 0
+  },
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "enable": 1,
+        "ShaderLODLevel": 400
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "enable": 1,
+        "ShaderLODLevel": 300
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "enable": 1,
+        "ShaderLODLevel": 200
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "enable": 1,
+        "ShaderLODLevel": 100
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "enable": 1,
+        "ShaderLODLevel": 100
+      }
+    }
+  ]
+}

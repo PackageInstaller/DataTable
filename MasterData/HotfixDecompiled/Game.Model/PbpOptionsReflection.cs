@@ -1,0 +1,96 @@
+public static class PbpOptionsReflection
+{
+	private static FileDescriptor descriptor;
+
+	public static FileDescriptor Descriptor => descriptor;
+
+	static PbpOptionsReflection()
+	{
+		string[] array = new string[32];
+		array[0] = "ChFwYnBfb3B0aW9ucy5wcm90bxogZ29vZ2xlL3Byb3RvYnVmL2Rlc2NyaXB0";
+		array[1] = "b3IucHJvdG8i+wEKEFBicEZpZWxkTWV0YUluZm8SEQoJZmllbGRfbnVtGAEg";
+		array[2] = "ASgFEhIKCmZpZWxkX3R5cGUYAiABKAUSFAoMZmllbGRfb2Zmc2V0GAMgASgF";
+		array[3] = "EhEKCWZpZWxkX2xlbhgEIAEoBRITCgtwYnBfb3B0X2xlbhgFIAEoBRITCgtw";
+		array[ExprUtility.Add((2018297415), (-2018297411))] = "YnBfb3B0X251bRgGIAEoBRIQCghtc2dfbmFtZRgHIAEoCRITCgtpc19yZXBl";
+		array[5] = "YXRlZBgIIAEoCBIQCghpc19maXhlZBgJIAEoCBIYChBpc19lbWJlZGRlZF9t";
+		array[6] = "ZXRhGAogASgIEhoKEmlzX3NraXBfZGF0YV9tYWdpYxgLIAEoCCK2AgoOUGJw";
+		array[7] = "TXNnTWV0YUluZm8SEQoJaGFzaF9jb2RlGAEgASgJEhAKCG1zZ19uYW1lGAIg";
+		array[8] = "ASgJEhYKDmZpZWxkX251bV9saXN0GAMgAygFEjkKDmZpZWxkX21ldGFfbWFw";
+		array[9] = "GAQgAygLMiEuUGJwTXNnTWV0YUluZm8uRmllbGRNZXRhTWFwRW50cnkSGAoQ";
+		array[10] = "dG90YWxfZmllbGRfc2l6ZRgFIAEoBRIYChBpc19lbWJlZGRlZF9tZXRhGAYg";
+		array[11] = "ASgIEhoKEmlzX3NraXBfbWV0YV9tYWdpYxgHIAEoCBIUCgxpc19vbmVvZl9t";
+		array[12] = "c2cYCCABKAgaRgoRRmllbGRNZXRhTWFwRW50cnkSCwoDa2V5GAEgASgFEiAK";
+		array[13] = "BXZhbHVlGAIgASgLMhEuUGJwRmllbGRNZXRhSW5mbzoCOAEiowEKEVBicE1z";
+		array[ExprUtility.Add((1343776737), (-1343776723))] = "Z01ldGFJbmZvTWFwEhAKCG1zZ19uYW1lGAEgASgJEjgKDG1zZ19tZXRhX21h";
+		array[0x7FE0CA88 ^ 2145438343] = "cBgCIAMoCzIiLlBicE1zZ01ldGFJbmZvTWFwLk1zZ01ldGFNYXBFbnRyeRpC";
+		array[16] = "Cg9Nc2dNZXRhTWFwRW50cnkSCwoDa2V5GAEgASgJEh4KBXZhbHVlGAIgASgL";
+		array[17] = "Mg8uUGJwTXNnTWV0YUluZm86AjgBKnYKDlBicEhlYWRlckNvbnN0Eh4KGkVf";
+		array[18] = "UEJQX0hFQURFUl9DT05TVF9JTlZBTElEEAASIQodRV9QQlBfSEVBREVSX0NP";
+		array[19] = "TlNUX01FVEFfTUFHSUMQOhIhCh1FX1BCUF9IRUFERVJfQ09OU1RfREFUQV9N";
+		array[ExprUtility.Multiply((-875938825), (1760768908))] = "QUdJQxBvOjMKC3BicF9pbmNsdWRlEhwuZ29vZ2xlLnByb3RvYnVmLkZpbGVP";
+		array[21] = "cHRpb25zGKKQAyADKAk6NwoPcGJwX2N1c3RvbV9jb2RlEhwuZ29vZ2xlLnBy";
+		array[22] = "b3RvYnVmLkZpbGVPcHRpb25zGKOQAyADKAk6NQoKcGJwX2NyZWF0ZRIfLmdv";
+		array[23] = "b2dsZS5wcm90b2J1Zi5NZXNzYWdlT3B0aW9ucxikkAMgASgIOjwKEXBicF9l";
+		array[24] = "bWJlZGRlZF9tZXRhEh8uZ29vZ2xlLnByb3RvYnVmLk1lc3NhZ2VPcHRpb25z";
+		array[25] = "GKWQAyABKAg6PAoRcGJwX3B1YmxpY19tZW1iZXISHy5nb29nbGUucHJvdG9i";
+		array[26] = "dWYuTWVzc2FnZU9wdGlvbnMYppADIAEoCDo5Cg5wYnBfc2tpcF9tYWdpYxIf";
+		array[ExprUtility.Xor((1715253908), (1715253903))] = "Lmdvb2dsZS5wcm90b2J1Zi5NZXNzYWdlT3B0aW9ucxinkAMgASgIOjAKB3Bi";
+		array[28] = "cF9sZW4SHS5nb29nbGUucHJvdG9idWYuRmllbGRPcHRpb25zGKWQAyABKAk6";
+		array[29] = "MAoHcGJwX251bRIdLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE9wdGlvbnMYppAD";
+		array[0x23965891 ^ 597055631] = "IAEoCTowCgdwYnBfZml4Eh0uZ29vZ2xlLnByb3RvYnVmLkZpZWxkT3B0aW9u";
+		array[ExprUtility.Add((-883016648), (883016679))] = "cxinkAMgASgIYgZwcm90bzM=";
+		byte[] array2 = Convert.FromBase64String(string.Concat(array));
+		FileDescriptor[] array3 = new FileDescriptor[1];
+		array3[0] = DescriptorReflection.Descriptor;
+		Type[] array4 = new Type[1];
+		array4[ExprUtility.Multiply((-1691519837), (0))] = typeof(PbpHeaderConst);
+		Extension[] array5 = new Extension[9];
+		array5[0] = PbpOptionsExtensions.PbpInclude;
+		array5[1] = PbpOptionsExtensions.PbpCustomCode;
+		array5[2] = PbpOptionsExtensions.PbpCreate;
+		array5[3] = PbpOptionsExtensions.PbpEmbeddedMeta;
+		array5[4] = PbpOptionsExtensions.PbpPublicMember;
+		array5[5] = PbpOptionsExtensions.PbpSkipMagic;
+		array5[6] = PbpOptionsExtensions.PbpLen;
+		array5[7] = PbpOptionsExtensions.PbpNum;
+		array5[8] = PbpOptionsExtensions.PbpFix;
+		GeneratedClrTypeInfo[] array6 = new GeneratedClrTypeInfo[3];
+		int num = ExprUtility.Multiply((-1691519837), (0));
+		Type typeFromHandle = typeof(PbpFieldMetaInfo);
+		MessageParser<PbpFieldMetaInfo> parser = PbpFieldMetaInfo.Parser;
+		string[] array7 = new string[11];
+		array7[0] = "FieldNum";
+		array7[1] = "FieldType";
+		array7[2] = "FieldOffset";
+		array7[3] = "FieldLen";
+		array7[ExprUtility.Add((2018297415), (-2018297411))] = "PbpOptLen";
+		array7[5] = "PbpOptNum";
+		array7[6] = "MsgName";
+		array7[7] = "IsRepeated";
+		array7[8] = "IsFixed";
+		array7[9] = "IsEmbeddedMeta";
+		array7[10] = "IsSkipDataMagic";
+		array6[num] = new GeneratedClrTypeInfo(typeFromHandle, parser, array7, null, null, null, null);
+		int num2 = 1;
+		Type typeFromHandle2 = typeof(PbpMsgMetaInfo);
+		MessageParser<PbpMsgMetaInfo> parser2 = PbpMsgMetaInfo.Parser;
+		string[] array8 = new string[8];
+		array8[0] = "HashCode";
+		array8[1] = "MsgName";
+		array8[2] = "FieldNumList";
+		array8[3] = "FieldMetaMap";
+		array8[4] = "TotalFieldSize";
+		array8[5] = "IsEmbeddedMeta";
+		array8[6] = "IsSkipMetaMagic";
+		array8[7] = "IsOneofMsg";
+		array6[num2] = new GeneratedClrTypeInfo(typeFromHandle2, parser2, array8, null, null, null, new GeneratedClrTypeInfo[1]);
+		int num3 = 2;
+		Type typeFromHandle3 = typeof(PbpMsgMetaInfoMap);
+		MessageParser<PbpMsgMetaInfoMap> parser3 = PbpMsgMetaInfoMap.Parser;
+		string[] array9 = new string[2];
+		array9[0] = "MsgName";
+		array9[ExprUtility.Xor((-2097817526), (-2097817525))] = "MsgMetaMap";
+		array6[num3] = new GeneratedClrTypeInfo(typeFromHandle3, parser3, array9, null, null, null, new GeneratedClrTypeInfo[ExprUtility.Xor((-2097817526), (-2097817525))]);
+		descriptor = FileDescriptor.FromGeneratedCode((array2), (array3), (GeneratedClrTypeInfo)(new GeneratedClrTypeInfo(array4, array5, array6)));
+	}
+}

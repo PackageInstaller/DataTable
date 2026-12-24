@@ -1,0 +1,97 @@
+{
+  "id": 4000101,
+  "desc": "第二节战斗内剧情",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "d29056cf-9bbb-4992-8b47-0e0f0b8706e1",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.Internal.MissingNode",
+                "_UID": "7475a4a5-e92c-478e-8bab-0de8adf0f224",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_missingType": 6351,
+                "_missingTypeName": "VGame.ModelView.InBattleDialogueNode",
+                "_recoveryState": "{\n\t\"choiceNames\": [],\n\t\"choiceIds\": [],\n\t\"characterSlots\": [\n\t\t{\n\t\t\t\"CharacterEnum\": 1,\n\t\t\t\"SpeakerPosition\": 5\n\t\t},\n\t\t{\n\t\t\t\"CharacterEnum\": 6,\n\t\t\t\"SpeakerPosition\": 6\n\t\t},\n\t\t{\n\t\t\t\"CharacterEnum\": 5,\n\t\t\t\"SpeakerPosition\": 7\n\t\t}\n\t],\n\t\"res\": \"Dialogues/4000101/4000101_DialogueNode-1.prefab\",\n\t\"GraphIndex\": 1,\n\t\"HideGoList\": [],\n\t\"ShowGoList\": [],\n\t\"NodeIndex\": 2,\n\t\"_UID\": \"7475a4a5-e92c-478e-8bab-0de8adf0f224\",\n\t\"_position\": {\n\t\t\"x\": 249.3334,\n\t\t\"y\": 431.6667\n\t},\n\t\"_ID\": 1,\n\t\"$type\": 6351,\n\t\"$typename\": \"VGame.ModelView.InBattleDialogueNode\"\n}"
+              },
+              {
+                "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.Internal.MissingNode",
+                "_UID": "46ec6c38-1d09-4015-ba32-953b7eca106c",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_missingType": 6351,
+                "_missingTypeName": "VGame.ModelView.InBattleDialogueNode",
+                "_recoveryState": "{\n\t\"choiceNames\": [],\n\t\"choiceIds\": [],\n\t\"characterSlots\": [\n\t\t{\n\t\t\t\"CharacterEnum\": 1,\n\t\t\t\"SpeakerPosition\": 5\n\t\t},\n\t\t{\n\t\t\t\"CharacterEnum\": 6,\n\t\t\t\"SpeakerPosition\": 6\n\t\t},\n\t\t{\n\t\t\t\"CharacterEnum\": 5,\n\t\t\t\"SpeakerPosition\": 7\n\t\t}\n\t],\n\t\"res\": \"Dialogues/4000101/4000101_DialogueNode-2.prefab\",\n\t\"GraphIndex\": 2,\n\t\"HideGoList\": [],\n\t\"ShowGoList\": [],\n\t\"NodeIndex\": 3,\n\t\"_UID\": \"46ec6c38-1d09-4015-ba32-953b7eca106c\",\n\t\"_position\": {\n\t\t\"x\": 731.0,\n\t\t\"y\": 458.0\n\t},\n\t\"_ID\": 2,\n\t\"$type\": 6351,\n\t\"$typename\": \"VGame.ModelView.InBattleDialogueNode\"\n}"
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "639f354e-8c91-4426-a0fe-7cf992f73e7e",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "nodeIndex": 4
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 2,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {}
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 2,
+          "_nodeCurIndex": 4
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {}
+  },
+  "storytype": 0
+}

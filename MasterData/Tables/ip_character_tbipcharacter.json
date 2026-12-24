@@ -1,0 +1,296 @@
+[
+  {
+    "id": 12,
+    "name": "梁文",
+    "CharacterNature": 0,
+    "Icon": "",
+    "Illustration": "",
+    "IllustrationFull": "",
+    "AppearanceList": [],
+    "VTypeIDList": [],
+    "ChessID": 0,
+    "CharacterModuleType": 2,
+    "InteractionHostWeight": 0,
+    "InteractionGuestWeight": 0,
+    "RPTextID": 0,
+    "PhoneID": 0
+  },
+  {
+    "id": 1,
+    "name": "星瞳",
+    "CharacterNature": 2,
+    "Icon": "星瞳-文头像",
+    "Illustration": "星瞳文立绘",
+    "IllustrationFull": "星瞳文立绘FULL",
+    "AppearanceList": [
+      10005000
+    ],
+    "VTypeIDList": [
+      90003001
+    ],
+    "ChessID": 90003001,
+    "CharacterModuleType": 1,
+    "InteractionHostWeight": 100,
+    "InteractionGuestWeight": 100,
+    "RPTextID": 310000,
+    "PhoneID": 10005000
+  },
+  {
+    "id": 2,
+    "name": "七海Nana7mi",
+    "CharacterNature": 3,
+    "Icon": "七海-文头像",
+    "Illustration": "七海文立绘",
+    "IllustrationFull": "七海文立绘FULL",
+    "AppearanceList": [
+      10105000
+    ],
+    "VTypeIDList": [
+      90004001
+    ],
+    "ChessID": 90004001,
+    "CharacterModuleType": 1,
+    "InteractionHostWeight": 100,
+    "InteractionGuestWeight": 100,
+    "RPTextID": 310001,
+    "PhoneID": 10105000
+  },
+  {
+    "id": 3,
+    "name": "扇宝",
+    "CharacterNature": 1,
+    "Icon": "扇宝-文头像",
+    "Illustration": "扇宝文立绘",
+    "IllustrationFull": "扇宝文立绘FULL",
+    "AppearanceList": [
+      10205000
+    ],
+    "VTypeIDList": [
+      90005001
+    ],
+    "ChessID": 90005001,
+    "CharacterModuleType": 1,
+    "InteractionHostWeight": 100,
+    "InteractionGuestWeight": 100,
+    "RPTextID": 310006,
+    "PhoneID": 10205000
+  },
+  {
+    "id": 4,
+    "name": "恬豆发芽了",
+    "CharacterNature": 3,
+    "Icon": "恬豆-文头像",
+    "Illustration": "恬豆文立绘",
+    "IllustrationFull": "恬豆文立绘FULL",
+    "AppearanceList": [
+      10305000
+    ],
+    "VTypeIDList": [
+      90006001
+    ],
+    "ChessID": 90006001,
+    "CharacterModuleType": 1,
+    "InteractionHostWeight": 100,
+    "InteractionGuestWeight": 100,
+    "RPTextID": 310010,
+    "PhoneID": 10305000
+  },
+  {
+    "id": 6,
+    "name": "雫るる",
+    "CharacterNature": 1,
+    "Icon": "雫るる-文头像",
+    "Illustration": "lulu文立绘",
+    "IllustrationFull": "lulu文立绘FULL",
+    "AppearanceList": [
+      10405000
+    ],
+    "VTypeIDList": [
+      90007001
+    ],
+    "ChessID": 90007001,
+    "CharacterModuleType": 1,
+    "InteractionHostWeight": 100,
+    "InteractionGuestWeight": 100,
+    "RPTextID": 310002,
+    "PhoneID": 10405000
+  },
+  {
+    "id": 7,
+    "name": "东爱璃Lovely",
+    "CharacterNature": 1,
+    "Icon": "东爱璃-文头像",
+    "Illustration": "东爱璃文立绘",
+    "IllustrationFull": "东爱璃文立绘FULL",
+    "AppearanceList": [
+      10505000
+    ],
+    "VTypeIDList": [
+      90008001
+    ],
+    "ChessID": 90008001,
+    "CharacterModuleType": 1,
+    "InteractionHostWeight": 100,
+    "InteractionGuestWeight": 100,
+    "RPTextID": 310004,
+    "PhoneID": 10505000
+  },
+  {
+    "id": 5,
+    "name": "永雏塔菲",
+    "CharacterNature": 3,
+    "Icon": "塔菲-文头像",
+    "Illustration": "塔菲文立绘",
+    "IllustrationFull": "塔菲文立绘FULL",
+    "AppearanceList": [
+      10605000
+    ],
+    "VTypeIDList": [
+      90009001
+    ],
+    "ChessID": 90009001,
+    "CharacterModuleType": 1,
+    "InteractionHostWeight": 100,
+    "InteractionGuestWeight": 100,
+    "RPTextID": 310003,
+    "PhoneID": 10605000
+  },
+  {
+    "id": 10,
+    "name": "白神遥Haruka",
+    "CharacterNature": 3,
+    "Icon": "白神遥-文头像",
+    "Illustration": "白神遥文立绘",
+    "IllustrationFull": "白神遥文立绘FULL",
+    "AppearanceList": [
+      11005000
+    ],
+    "VTypeIDList": [
+      90013001
+    ],
+    "ChessID": 90013001,
+    "CharacterModuleType": 1,
+    "InteractionHostWeight": 100,
+    "InteractionGuestWeight": 100,
+    "RPTextID": 310005,
+    "PhoneID": 10805000
+  },
+  {
+    "id": 11,
+    "name": "早稻叽",
+    "CharacterNature": 3,
+    "Icon": "早稻叽-文头像",
+    "Illustration": "早稻叽文立绘",
+    "IllustrationFull": "早稻叽文立绘FULL",
+    "AppearanceList": [
+      10905000
+    ],
+    "VTypeIDList": [
+      90012001
+    ],
+    "ChessID": 90012001,
+    "CharacterModuleType": 1,
+    "InteractionHostWeight": 100,
+    "InteractionGuestWeight": 100,
+    "RPTextID": 310007,
+    "PhoneID": 10905001
+  },
+  {
+    "id": 9,
+    "name": "菜菜子Nanako",
+    "CharacterNature": 3,
+    "Icon": "菜菜子-文头像",
+    "Illustration": "菜菜子文立绘",
+    "IllustrationFull": "",
+    "AppearanceList": [
+      11105000
+    ],
+    "VTypeIDList": [],
+    "ChessID": 0,
+    "CharacterModuleType": 2,
+    "InteractionHostWeight": 100,
+    "InteractionGuestWeight": 100,
+    "RPTextID": 0,
+    "PhoneID": 10705000
+  },
+  {
+    "id": 16,
+    "name": "折原露露",
+    "CharacterNature": 3,
+    "Icon": "折原露露-文头像",
+    "Illustration": "折原露露文立绘",
+    "IllustrationFull": "折原露露文立绘FULL",
+    "AppearanceList": [
+      10705000
+    ],
+    "VTypeIDList": [
+      90010001
+    ],
+    "ChessID": 90010001,
+    "CharacterModuleType": 1,
+    "InteractionHostWeight": 100,
+    "InteractionGuestWeight": 100,
+    "RPTextID": 310009,
+    "PhoneID": 10705001
+  },
+  {
+    "id": 13,
+    "name": "雪糕cheese",
+    "CharacterNature": 3,
+    "Icon": "雪糕-文头像",
+    "Illustration": "雪糕文立绘",
+    "IllustrationFull": "雪糕文立绘FULL",
+    "AppearanceList": [
+      10805000
+    ],
+    "VTypeIDList": [
+      90011001
+    ],
+    "ChessID": 90011001,
+    "CharacterModuleType": 1,
+    "InteractionHostWeight": 100,
+    "InteractionGuestWeight": 100,
+    "RPTextID": 310008,
+    "PhoneID": 10805001
+  },
+  {
+    "id": 14,
+    "name": "宣小纸不怕火",
+    "CharacterNature": 3,
+    "Icon": "宣小纸-文头像",
+    "Illustration": "宣小纸文立绘",
+    "IllustrationFull": "宣小纸文立绘FULL",
+    "AppearanceList": [
+      11505000
+    ],
+    "VTypeIDList": [
+      90018001
+    ],
+    "ChessID": 90018001,
+    "CharacterModuleType": 1,
+    "InteractionHostWeight": 100,
+    "InteractionGuestWeight": 100,
+    "RPTextID": 310011,
+    "PhoneID": 11505000
+  },
+  {
+    "id": 15,
+    "name": "伊万酱哒油",
+    "CharacterNature": 3,
+    "Icon": "伊万-文头像",
+    "Illustration": "伊万文立绘",
+    "IllustrationFull": "伊万文立绘FULL",
+    "AppearanceList": [
+      11600000
+    ],
+    "VTypeIDList": [
+      90019001
+    ],
+    "ChessID": 90019001,
+    "CharacterModuleType": 2,
+    "InteractionHostWeight": 100,
+    "InteractionGuestWeight": 100,
+    "RPTextID": 0,
+    "PhoneID": 0
+  }
+]

@@ -1,0 +1,29 @@
+namespace UnityEngine.Profiling
+{
+	[NativeHeader("Runtime/Profiler/Marker.h")]
+	[UsedByNativeCode]
+	[NativeHeader("Runtime/Profiler/ScriptBindings/Sampler.bindings.h")]
+	public sealed class CustomSampler : Sampler
+	{
+		internal static CustomSampler s_InvalidCustomSampler = new CustomSampler();
+
+		internal CustomSampler()
+		{
+		}
+
+		internal CustomSampler(IntPtr ptr)
+		{
+			m_Ptr = ptr;
+		}
+
+		public static CustomSampler Create(string name, bool collectGpuData = false)
+		{
+			IntPtr intPtr = ProfilerUnsafeUtility.CreateMarker(name, 1, (MarkerFlags)(8 | (collectGpuData ? 256 : 0)), 0);
+			if (intPtr == IntPtr.Zero)
+			{
+				return s_InvalidCustomSampler;
+			}
+			return new CustomSampler(intPtr);
+		}
+	}
+}

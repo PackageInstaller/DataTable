@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "id": 100132,
+  "audios": [
+    {
+      "pos": {
+        "x": -1.3389999866485596,
+        "y": 0.5239999890327454,
+        "z": -6.702000141143799
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "soundBank": "amb_scene_room",
+      "soundEvent": "Play_amb_scene_generalroom_common_day",
+      "triggerType": 0,
+      "loopEnabled": false,
+      "loopCount": 0,
+      "loopDelayMs": 0,
+      "stopOnSceneLeave": true,
+      "stopFadeTimeMs": -1,
+      "fadeCurveType": 4,
+      "clickColliderCenter": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "clickColliderSize": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    }
+  ]
+}

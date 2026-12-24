@@ -1,0 +1,213 @@
+[
+  {
+    "id": 1,
+    "grade": 1,
+    "device_type": 1,
+    "CPU": [],
+    "CPUCoreNums": 4,
+    "CPUFrequency": 0,
+    "Mermroy": 0,
+    "GPUNameRegax": [],
+    "CPUNameRegax": []
+  },
+  {
+    "id": 2,
+    "grade": 2,
+    "device_type": 1,
+    "CPU": [],
+    "CPUCoreNums": 8,
+    "CPUFrequency": 0,
+    "Mermroy": 0,
+    "GPUNameRegax": [],
+    "CPUNameRegax": []
+  },
+  {
+    "id": 3,
+    "grade": 3,
+    "device_type": 1,
+    "CPU": [],
+    "CPUCoreNums": 12,
+    "CPUFrequency": 0,
+    "Mermroy": 0,
+    "GPUNameRegax": [],
+    "CPUNameRegax": []
+  },
+  {
+    "id": 4,
+    "grade": 4,
+    "device_type": 1,
+    "CPU": [],
+    "CPUCoreNums": 16,
+    "CPUFrequency": 0,
+    "Mermroy": 0,
+    "GPUNameRegax": [],
+    "CPUNameRegax": []
+  },
+  {
+    "id": 5,
+    "grade": 5,
+    "device_type": 1,
+    "CPU": [],
+    "CPUCoreNums": 20,
+    "CPUFrequency": 0,
+    "Mermroy": 0,
+    "GPUNameRegax": [],
+    "CPUNameRegax": []
+  },
+  {
+    "id": 6,
+    "grade": 1,
+    "device_type": 2,
+    "CPU": [],
+    "CPUCoreNums": 0,
+    "CPUFrequency": 1800,
+    "Mermroy": 4,
+    "GPUNameRegax": [
+      "Adreno\\s?6[1-9][0-9][A-Z]{0,2}",
+      "\\b(?:Arm\\s+)?Mali-G(5[1-9])[\\w\\s]*"
+    ],
+    "CPUNameRegax": []
+  },
+  {
+    "id": 7,
+    "grade": 2,
+    "device_type": 2,
+    "CPU": [],
+    "CPUCoreNums": 0,
+    "CPUFrequency": 1900,
+    "Mermroy": 4,
+    "GPUNameRegax": [
+      "Adreno\\s?6(1[2-9]|2[0-9])[A-Z]{0,2}",
+      "Adreno\\s?5[1-9][2-9][A-Z]{0,2}",
+      "\\b(?:Arm\\s+)?Mali-G(5[2-9])[\\w\\s]*",
+      "^IMG BX.*",
+      "^PowerVRGM9.*"
+    ],
+    "CPUNameRegax": []
+  },
+  {
+    "id": 8,
+    "grade": 3,
+    "device_type": 2,
+    "CPU": [],
+    "CPUCoreNums": 0,
+    "CPUFrequency": 2200,
+    "Mermroy": 4,
+    "GPUNameRegax": [
+      "Adreno\\s?6([3-4][0-9])[A-Z]{0,2}",
+      "\\b(?:Arm\\s+)?Mali-G(5[7-9]|6[0-9]|7[0-8])[\\w\\s]*"
+    ],
+    "CPUNameRegax": []
+  },
+  {
+    "id": 9,
+    "grade": 4,
+    "device_type": 2,
+    "CPU": [],
+    "CPUCoreNums": 0,
+    "CPUFrequency": 2620,
+    "Mermroy": 6,
+    "GPUNameRegax": [
+      "Adreno\\s?(6[5-9][0-9]|7[0-3][0-9])[A-Z]{0,2}",
+      "\\b(?:Arm\\s+)?Mali-G(7[8-9])MP2[4-9][\\w\\s]*",
+      "\\b(?:Arm\\s+)?Mali-G7(?:[1-9][0-9]|9[0-9]?)[\\w\\s]*",
+      "Maleoon 9[1-2]0"
+    ],
+    "CPUNameRegax": []
+  },
+  {
+    "id": 10,
+    "grade": 5,
+    "device_type": 2,
+    "CPU": [],
+    "CPUCoreNums": 0,
+    "CPUFrequency": 3050,
+    "Mermroy": 8,
+    "GPUNameRegax": [
+      "Adreno\\s?(7[4-9][0-9])[A-Z]{0,2}",
+      "\\b(?:Arm\\s+)?Immortalis-G[7-9][0-9].*",
+      "^IMG DX.*"
+    ],
+    "CPUNameRegax": []
+  },
+  {
+    "id": 11,
+    "grade": 1,
+    "device_type": 3,
+    "CPU": [
+      "A11"
+    ],
+    "CPUCoreNums": 0,
+    "CPUFrequency": 0,
+    "Mermroy": 0,
+    "GPUNameRegax": [],
+    "CPUNameRegax": []
+  },
+  {
+    "id": 12,
+    "grade": 2,
+    "device_type": 3,
+    "CPU": [
+      "A12",
+      "A12X",
+      "A12Z",
+      "A13",
+      "A14",
+      "A15-4GB"
+    ],
+    "CPUCoreNums": 0,
+    "CPUFrequency": 0,
+    "Mermroy": 0,
+    "GPUNameRegax": [],
+    "CPUNameRegax": []
+  },
+  {
+    "id": 13,
+    "grade": 3,
+    "device_type": 3,
+    "CPU": [
+      "A15-6GB"
+    ],
+    "CPUCoreNums": 0,
+    "CPUFrequency": 0,
+    "Mermroy": 0,
+    "GPUNameRegax": [],
+    "CPUNameRegax": []
+  },
+  {
+    "id": 14,
+    "grade": 4,
+    "device_type": 3,
+    "CPU": [
+      "A16",
+      "A17 Pro",
+      "A18",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "CPUCoreNums": 0,
+    "CPUFrequency": 0,
+    "Mermroy": 0,
+    "GPUNameRegax": [],
+    "CPUNameRegax": []
+  },
+  {
+    "id": 15,
+    "grade": 5,
+    "device_type": 3,
+    "CPU": [
+      "A18 Pro",
+      "A19",
+      "A19 Pro",
+      "A20 Pro",
+      "M4",
+      "M5"
+    ],
+    "CPUCoreNums": 0,
+    "CPUFrequency": 0,
+    "Mermroy": 0,
+    "GPUNameRegax": [],
+    "CPUNameRegax": []
+  }
+]

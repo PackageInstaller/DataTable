@@ -1,0 +1,93 @@
+{
+  "name": "场景特性 - 光环触发",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroInputNode",
+        "_UID": "ad4bb076-19db-436e-9c13-7d8fdd8ff649",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "inputDefinitions": [
+          {
+            "_ID": "3c307895-f95a-46c1-961e-18599bfb0c99",
+            "_name": "In",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "f4cdc188-e51c-4d04-9e9c-fa8c64ddfce1",
+            "_name": "Owner",
+            "_type": {
+              "_baseInfo": "ET.Entity",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "VGame.UniScript.Impl.GS_SendRoundScoreEvent",
+        "_UID": "59e02135-a0f6-4d37-95e4-66c9f9800455",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroOutputNode",
+        "_UID": "6b810aa7-58e2-48dc-a768-3b2d7902b9ff",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "outputDefinitions": [
+          {
+            "_ID": "1fd556bb-8726-4799-85f8-da96977f8dbb",
+            "_name": "Out",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "3c307895-f95a-46c1-961e-18599bfb0c99",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<ET.Entity>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "f4cdc188-e51c-4d04-9e9c-fa8c64ddfce1",
+        "_targetPortID": "Target",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Out",
+        "_targetPortID": "1fd556bb-8726-4799-85f8-da96977f8dbb",
+        "targetNodeID": 2
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 10003004,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

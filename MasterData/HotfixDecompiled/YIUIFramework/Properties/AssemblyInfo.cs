@@ -1,0 +1,7 @@
+[assembly: InternalsVisibleTo("YIUIBind")]
+[assembly: CompilationRelaxations(8)]
+[assembly: RuntimeCompatibility(WrapNonExceptionThrows = true)]
+[assembly: Debuggable(DebuggableAttribute.DebuggingModes.IgnoreSymbolStoreSequencePoints)]
+[assembly: InternalsVisibleTo("YIUIFramework")]
+[assembly: InternalsVisibleTo("I2Localization")]
+[assembly: AssemblyVersion("0.0.0.0")]

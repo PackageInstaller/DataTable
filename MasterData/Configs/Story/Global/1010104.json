@@ -1,0 +1,148 @@
+{
+  "id": 1010104,
+  "desc": "养成被本-开场剧情衔接",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "b077a4d9-fb21-4cb7-ad96-271a0a47455b",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 0
+              },
+              {
+                "$type": "VGame.ModelView.DialogueNode",
+                "_UID": "5fa763aa-f07d-4027-b3b2-3c78230a066c",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "res": "Dialogues/1010104/1010104_DialogueNode-1.prefab",
+                "choiceNams": [],
+                "sceneID": 100132,
+                "characterSceneID": [
+                  {
+                    "characterIP": 0,
+                    "sceneID": 0,
+                    "sceneStateId": 1,
+                    "__hotfix_int": 0
+                  }
+                ],
+                "choiceIds": [],
+                "canSkip": true,
+                "hideSkipBtn": false,
+                "canTimeout": false,
+                "LoadingID": 0,
+                "stopType": 2,
+                "canRepeat": false,
+                "repeatChoice": false,
+                "repeatChoiceHide": false,
+                "__hotfix_bool": true,
+                "sceneGroupId": 1,
+                "branchNames": [],
+                "branchIDs": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "e3d7f751-8276-4c81-8e26-74e2cb11a877",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "nodeIndex": 0
+              },
+              {
+                "$type": "VGame.ModelView.CloseUINode",
+                "_UID": "7ba09618-64f6-4cdf-b3a7-44f42de95ad3",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "UIName": "ScreenTransitionPanel",
+                "Delay": 0.0,
+                "nodeIndex": 0
+              },
+              {
+                "$type": "VGame.ModelView.SetDelayFinishNode",
+                "_UID": "3431b419-2033-4a54-a99a-7bd2d197f074",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 4,
+                "_inputPortValues": null,
+                "Delay": 0,
+                "nodeIndex": 0
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {
+                "GV_SCRIPT_10001": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.StoryVariable>",
+                  "_name": "GV_SCRIPT_10001",
+                  "_isPublic": false,
+                  "isReadonly": false,
+                  "_value": {
+                    "VariableType": 0,
+                    "Value": 1
+                  },
+                  "_propertyPath": null
+                }
+              }
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 0,
+          "_nodeCurIndex": 1
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {
+      "GV_SCRIPT_10001": {
+        "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.StoryVariable>",
+        "_name": "GV_SCRIPT_10001",
+        "_isPublic": false,
+        "isReadonly": false,
+        "_value": {
+          "VariableType": 0,
+          "Value": 1
+        },
+        "_propertyPath": null
+      }
+    }
+  },
+  "storytype": 0
+}

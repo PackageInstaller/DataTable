@@ -1,0 +1,31 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4922770403770971933
+  },
+  "m_Name": "AdaptiveLod_IOS",
+  "qualityChangeCooldown": 10.0,
+  "AdaptiveLodList": [
+    {
+      "mute": 0,
+      "lodType": 0,
+      "platforms": 7,
+      "formFactors": 3,
+      "impactSceneType": 0,
+      "adaptiveDownFPS": 30,
+      "battle60DownFPS": 0,
+      "settingTargets": [],
+      "settingDownSteps": 1,
+      "visImpactLv": 4,
+      "triggerDatas": [],
+      "upNeedTime": 0.0
+    }
+  ],
+  "VisImpactLvScoreList": [],
+  "PerformanceScoreList": []
+}

@@ -1,0 +1,157 @@
+{
+  "name": "通用 - 添加默认图标",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroInputNode",
+        "_UID": "286ac1cd-8f54-4ec4-8e06-cba038eb4ad8",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "inputDefinitions": [
+          {
+            "_ID": "28050ef0-faf9-4974-a521-df75d2d5e4c7",
+            "_name": "In",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "3e829c9e-7ae7-4dbe-8cd6-4f502f719e28",
+            "_name": "value",
+            "_type": {
+              "_baseInfo": "TrueSync.FP",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "0fc3732a-9e8b-4d41-bd65-9d657f4abd3c",
+            "_name": "state",
+            "_type": {
+              "_baseInfo": "VGame.EBuffViewState",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "cab77826-f8d7-405c-a53b-051774328315",
+            "_name": "valueState",
+            "_type": {
+              "_baseInfo": "VGame.EBuffValueState",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_SimpleTaskEx",
+        "_UID": "c0ed3c5c-4609-44a3-9ec7-620d9b55307b",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "actionTask": {
+          "$type": "VGame.UniScript.Impl.AT_AddOrSetBuffView",
+          "_isUserDisabled": false,
+          "key": "Default",
+          "id": 0,
+          "level": 0,
+          "value": 0,
+          "state": 0,
+          "valueState": 1
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroOutputNode",
+        "_UID": "b6a03d3e-e803-47cc-b4c4-928026a77d90",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "outputDefinitions": [
+          {
+            "_ID": "6611d771-ef01-4e24-b9b0-8517eb9bc6d9",
+            "_name": "Out",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "VGame.Battle.Model.GS_GetPSkillInfo",
+        "_UID": "44e17241-ec7b-4af5-8daa-88a6c7c98b7b",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": null,
+        "nodeIndex": 0
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "28050ef0-faf9-4974-a521-df75d2d5e4c7",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<TrueSync.FP>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "3e829c9e-7ae7-4dbe-8cd6-4f502f719e28",
+        "_targetPortID": "value",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<VGame.Battle.Model.EBuffViewState>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "0fc3732a-9e8b-4d41-bd65-9d657f4abd3c",
+        "_targetPortID": "state",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<VGame.Battle.Model.EBuffValueState>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "cab77826-f8d7-405c-a53b-051774328315",
+        "_targetPortID": "valueState",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Out",
+        "_targetPortID": "6611d771-ef01-4e24-b9b0-8517eb9bc6d9",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+        "sourceNodeID": 3,
+        "_sourcePortID": "SkillId",
+        "_targetPortID": "id",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+        "sourceNodeID": 3,
+        "_sourcePortID": "Level",
+        "_targetPortID": "level",
+        "targetNodeID": 1
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 10002002,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

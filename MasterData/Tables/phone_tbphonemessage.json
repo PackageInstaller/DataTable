@@ -1,0 +1,23 @@
+[
+  {
+    "ID": 10000001,
+    "condition": 0,
+    "condition_parameter": "1111",
+    "resource_id": 1000,
+    "repeat": true
+  },
+  {
+    "ID": 10000101,
+    "condition": 0,
+    "condition_parameter": "1111",
+    "resource_id": 1000,
+    "repeat": true
+  },
+  {
+    "ID": 10000201,
+    "condition": 1,
+    "condition_parameter": "1111",
+    "resource_id": 1000,
+    "repeat": true
+  }
+]

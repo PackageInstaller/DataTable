@@ -1,0 +1,62 @@
+[
+  {
+    "ID": 1,
+    "CultivateStatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "NameTextID": 0,
+    "TypeNameTextID": 0
+  },
+  {
+    "ID": 2,
+    "CultivateStatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 1
+    },
+    "NameTextID": 1,
+    "TypeNameTextID": 400168
+  },
+  {
+    "ID": 3,
+    "CultivateStatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": -1
+    },
+    "NameTextID": 1,
+    "TypeNameTextID": 400169
+  },
+  {
+    "ID": 4,
+    "CultivateStatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterInit",
+      "CharacterId": -1
+    },
+    "NameTextID": 1,
+    "TypeNameTextID": 400170
+  },
+  {
+    "ID": 5,
+    "CultivateStatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 1
+    },
+    "NameTextID": 0,
+    "TypeNameTextID": 0
+  },
+  {
+    "ID": 6,
+    "CultivateStatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "NameTextID": 1,
+    "TypeNameTextID": 400171
+  },
+  {
+    "ID": 7,
+    "CultivateStatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeMemoryCardEffect"
+    },
+    "NameTextID": 1,
+    "TypeNameTextID": 410051
+  }
+]

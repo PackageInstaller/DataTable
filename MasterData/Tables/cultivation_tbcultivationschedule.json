@@ -1,0 +1,2174 @@
+[
+  {
+    "ID": 900010623,
+    "ScriptID": 90001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210623,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 900010624,
+    "ScriptID": 90001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210624,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 900010625,
+    "ScriptID": 90001,
+    "Type": 3,
+    "Name": 500007,
+    "BattleAreaName": 500037,
+    "VictoryTextID": 500012,
+    "FailureTextID": 500013,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210625,
+    "CalendarBattleName": 500083,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 900010626,
+    "ScriptID": 90001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210626,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 900010627,
+    "ScriptID": 90001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210627,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 900010628,
+    "ScriptID": 90001,
+    "Type": 3,
+    "Name": 500008,
+    "BattleAreaName": 500037,
+    "VictoryTextID": 500014,
+    "FailureTextID": 500015,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210628,
+    "CalendarBattleName": 500084,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 900010629,
+    "ScriptID": 90001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20003,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210629,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 900010630,
+    "ScriptID": 90001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20003,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210630,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 900010701,
+    "ScriptID": 90001,
+    "Type": 3,
+    "Name": 500009,
+    "BattleAreaName": 500037,
+    "VictoryTextID": 500016,
+    "FailureTextID": 500017,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20003,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210701,
+    "CalendarBattleName": 500085,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 900010702,
+    "ScriptID": 90001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210702,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 900010703,
+    "ScriptID": 90001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210703,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 900010704,
+    "ScriptID": 90001,
+    "Type": 1,
+    "Name": 500010,
+    "BattleAreaName": 500037,
+    "VictoryTextID": 500018,
+    "FailureTextID": 500019,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210704,
+    "CalendarBattleName": 500086,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 900010705,
+    "ScriptID": 90001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210705,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 900010706,
+    "ScriptID": 90001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210706,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 900010707,
+    "ScriptID": 90001,
+    "Type": 1,
+    "Name": 500011,
+    "BattleAreaName": 500037,
+    "VictoryTextID": 500020,
+    "FailureTextID": 500021,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210707,
+    "CalendarBattleName": 500087,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100010625,
+    "ScriptID": 10001,
+    "Type": 2,
+    "Name": 599905,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20002,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 20001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210625,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100010626,
+    "ScriptID": 10001,
+    "Type": 3,
+    "Name": 599905,
+    "BattleAreaName": 500037,
+    "VictoryTextID": 300507,
+    "FailureTextID": 300508,
+    "StandbyList": [
+      {
+        "RegionID": 0,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210626,
+    "CalendarBattleName": 599905,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100010627,
+    "ScriptID": 10001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 0,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210627,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100010628,
+    "ScriptID": 10001,
+    "Type": 3,
+    "Name": 500008,
+    "BattleAreaName": 500037,
+    "VictoryTextID": 300507,
+    "FailureTextID": 300508,
+    "StandbyList": [
+      {
+        "RegionID": 0,
+        "WeatherID": 1,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 0,
+        "WeatherID": 2,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210628,
+    "CalendarBattleName": 500008,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100010629,
+    "ScriptID": 10001,
+    "Type": 2,
+    "Name": 599904,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 0,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210629,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100010630,
+    "ScriptID": 10001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 0,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210630,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100010701,
+    "ScriptID": 10001,
+    "Type": 1,
+    "Name": 500011,
+    "BattleAreaName": 500037,
+    "VictoryTextID": 300507,
+    "FailureTextID": 300508,
+    "StandbyList": [
+      {
+        "RegionID": 0,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210701,
+    "CalendarBattleName": 500011,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020623,
+    "ScriptID": 10002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210623,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020624,
+    "ScriptID": 10002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210624,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020625,
+    "ScriptID": 10002,
+    "Type": 3,
+    "Name": 500007,
+    "BattleAreaName": 500037,
+    "VictoryTextID": 500012,
+    "FailureTextID": 500013,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210625,
+    "CalendarBattleName": 500083,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020626,
+    "ScriptID": 10002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210626,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020627,
+    "ScriptID": 10002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210627,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020628,
+    "ScriptID": 10002,
+    "Type": 3,
+    "Name": 500008,
+    "BattleAreaName": 500037,
+    "VictoryTextID": 500014,
+    "FailureTextID": 500015,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210628,
+    "CalendarBattleName": 500084,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020629,
+    "ScriptID": 10002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20003,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210629,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020630,
+    "ScriptID": 10002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20003,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210630,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020701,
+    "ScriptID": 10002,
+    "Type": 3,
+    "Name": 500009,
+    "BattleAreaName": 500037,
+    "VictoryTextID": 500016,
+    "FailureTextID": 500017,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 20003,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210701,
+    "CalendarBattleName": 500085,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020702,
+    "ScriptID": 10002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210702,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020703,
+    "ScriptID": 10002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210703,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020704,
+    "ScriptID": 10002,
+    "Type": 1,
+    "Name": 500010,
+    "BattleAreaName": 500037,
+    "VictoryTextID": 500018,
+    "FailureTextID": 500019,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210704,
+    "CalendarBattleName": 500086,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020705,
+    "ScriptID": 10002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210705,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020706,
+    "ScriptID": 10002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210706,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100020707,
+    "ScriptID": 10002,
+    "Type": 1,
+    "Name": 500011,
+    "BattleAreaName": 500037,
+    "VictoryTextID": 500020,
+    "FailureTextID": 500021,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210707,
+    "CalendarBattleName": 500087,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030804,
+    "ScriptID": 10003,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210804,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030805,
+    "ScriptID": 10003,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210805,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030806,
+    "ScriptID": 10003,
+    "Type": 3,
+    "Name": 500095,
+    "BattleAreaName": 500094,
+    "VictoryTextID": 500212,
+    "FailureTextID": 500213,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210806,
+    "CalendarBattleName": 500083,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030807,
+    "ScriptID": 10003,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210807,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030808,
+    "ScriptID": 10003,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210808,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030809,
+    "ScriptID": 10003,
+    "Type": 3,
+    "Name": 500096,
+    "BattleAreaName": 500094,
+    "VictoryTextID": 500214,
+    "FailureTextID": 500215,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210809,
+    "CalendarBattleName": 500084,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030810,
+    "ScriptID": 10003,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210810,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030811,
+    "ScriptID": 10003,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210811,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030812,
+    "ScriptID": 10003,
+    "Type": 3,
+    "Name": 500097,
+    "BattleAreaName": 500094,
+    "VictoryTextID": 500216,
+    "FailureTextID": 500217,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210812,
+    "CalendarBattleName": 500085,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030813,
+    "ScriptID": 10003,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210813,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030814,
+    "ScriptID": 10003,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210814,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030815,
+    "ScriptID": 10003,
+    "Type": 1,
+    "Name": 500098,
+    "BattleAreaName": 500094,
+    "VictoryTextID": 500101,
+    "FailureTextID": 500102,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210815,
+    "CalendarBattleName": 500086,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030816,
+    "ScriptID": 10003,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210816,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030817,
+    "ScriptID": 10003,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210817,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 100030818,
+    "ScriptID": 10003,
+    "Type": 1,
+    "Name": 500099,
+    "BattleAreaName": 500094,
+    "VictoryTextID": 500103,
+    "FailureTextID": 500104,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210818,
+    "CalendarBattleName": 500099,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010623,
+    "ScriptID": 50001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210623,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010624,
+    "ScriptID": 50001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210624,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010625,
+    "ScriptID": 50001,
+    "Type": 3,
+    "Name": 500022,
+    "BattleAreaName": 500038,
+    "VictoryTextID": 500027,
+    "FailureTextID": 500028,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210625,
+    "CalendarBattleName": 500083,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010626,
+    "ScriptID": 50001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 500011,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210626,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010627,
+    "ScriptID": 50001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 500011,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210627,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010628,
+    "ScriptID": 50001,
+    "Type": 3,
+    "Name": 500023,
+    "BattleAreaName": 500038,
+    "VictoryTextID": 500029,
+    "FailureTextID": 500030,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210628,
+    "CalendarBattleName": 500084,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010629,
+    "ScriptID": 50001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210629,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010630,
+    "ScriptID": 50001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210630,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010701,
+    "ScriptID": 50001,
+    "Type": 3,
+    "Name": 500024,
+    "BattleAreaName": 500038,
+    "VictoryTextID": 500031,
+    "FailureTextID": 500032,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210701,
+    "CalendarBattleName": 500085,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010702,
+    "ScriptID": 50001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210702,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010703,
+    "ScriptID": 50001,
+    "Type": 2,
+    "Name": 500088,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210703,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010704,
+    "ScriptID": 50001,
+    "Type": 1,
+    "Name": 500025,
+    "BattleAreaName": 500038,
+    "VictoryTextID": 500033,
+    "FailureTextID": 500034,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210704,
+    "CalendarBattleName": 500086,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010705,
+    "ScriptID": 50001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210705,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010706,
+    "ScriptID": 50001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210706,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500010707,
+    "ScriptID": 50001,
+    "Type": 1,
+    "Name": 500026,
+    "BattleAreaName": 500038,
+    "VictoryTextID": 500035,
+    "FailureTextID": 500036,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210707,
+    "CalendarBattleName": 500087,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020804,
+    "ScriptID": 50002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210804,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020805,
+    "ScriptID": 50002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210805,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020806,
+    "ScriptID": 50002,
+    "Type": 3,
+    "Name": 500095,
+    "BattleAreaName": 500094,
+    "VictoryTextID": 500098,
+    "FailureTextID": 500098,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210806,
+    "CalendarBattleName": 500083,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020807,
+    "ScriptID": 50002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210807,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020808,
+    "ScriptID": 50002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210808,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020809,
+    "ScriptID": 50002,
+    "Type": 3,
+    "Name": 500096,
+    "BattleAreaName": 500094,
+    "VictoryTextID": 500098,
+    "FailureTextID": 500098,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210809,
+    "CalendarBattleName": 500084,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020810,
+    "ScriptID": 50002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210810,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020811,
+    "ScriptID": 50002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210811,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020812,
+    "ScriptID": 50002,
+    "Type": 3,
+    "Name": 500097,
+    "BattleAreaName": 500094,
+    "VictoryTextID": 500098,
+    "FailureTextID": 500098,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210812,
+    "CalendarBattleName": 500085,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020813,
+    "ScriptID": 50002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210813,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020814,
+    "ScriptID": 50002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210814,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020815,
+    "ScriptID": 50002,
+    "Type": 1,
+    "Name": 500098,
+    "BattleAreaName": 500094,
+    "VictoryTextID": 500101,
+    "FailureTextID": 500102,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210815,
+    "CalendarBattleName": 500086,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020816,
+    "ScriptID": 50002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210816,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020817,
+    "ScriptID": 50002,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210817,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 500020818,
+    "ScriptID": 50002,
+    "Type": 1,
+    "Name": 500099,
+    "BattleAreaName": 500094,
+    "VictoryTextID": 500103,
+    "FailureTextID": 500104,
+    "StandbyList": [
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20210818,
+    "CalendarBattleName": 500087,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010101,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20261224,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010102,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20261225,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010116,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20261226,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010103,
+    "ScriptID": 20001,
+    "Type": 3,
+    "Name": 500206,
+    "BattleAreaName": 500211,
+    "VictoryTextID": 500027,
+    "FailureTextID": 500028,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20261227,
+    "CalendarBattleName": 500083,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010104,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20261228,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010105,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20261229,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010117,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20261230,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010106,
+    "ScriptID": 20001,
+    "Type": 3,
+    "Name": 500207,
+    "BattleAreaName": 500211,
+    "VictoryTextID": 500029,
+    "FailureTextID": 500030,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20261231,
+    "CalendarBattleName": 500084,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010107,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20270101,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010108,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20270102,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010118,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20270103,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010109,
+    "ScriptID": 20001,
+    "Type": 3,
+    "Name": 500208,
+    "BattleAreaName": 500211,
+    "VictoryTextID": 500031,
+    "FailureTextID": 500032,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20270104,
+    "CalendarBattleName": 500085,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010110,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20270105,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010111,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20270106,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010119,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20270107,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010112,
+    "ScriptID": 20001,
+    "Type": 1,
+    "Name": 500209,
+    "BattleAreaName": 500211,
+    "VictoryTextID": 500033,
+    "FailureTextID": 500034,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20270108,
+    "CalendarBattleName": 500086,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010113,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20270109,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010114,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20270110,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010120,
+    "ScriptID": 20001,
+    "Type": 0,
+    "Name": 0,
+    "BattleAreaName": 0,
+    "VictoryTextID": 0,
+    "FailureTextID": 0,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20270111,
+    "CalendarBattleName": 0,
+    "NightHealingFinishType": 0
+  },
+  {
+    "ID": 200010115,
+    "ScriptID": 20001,
+    "Type": 1,
+    "Name": 500210,
+    "BattleAreaName": 500211,
+    "VictoryTextID": 500035,
+    "FailureTextID": 500036,
+    "StandbyList": [
+      {
+        "RegionID": 1,
+        "WeatherID": 0,
+        "DayStandbyID": 10001,
+        "NightStandbyID": 90001
+      },
+      {
+        "RegionID": 2,
+        "WeatherID": 0,
+        "DayStandbyID": 50002,
+        "NightStandbyID": 90001
+      }
+    ],
+    "CalendarDate": 20270112,
+    "CalendarBattleName": 500087,
+    "NightHealingFinishType": 0
+  }
+]

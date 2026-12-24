@@ -1,0 +1,976 @@
+[
+  {
+    "Type": 0,
+    "State": 0,
+    "Icon": "700000000",
+    "Name": "会心标记",
+    "Desc": "提高会心概率",
+    "bInherit": false,
+    "tokenFlag": 13,
+    "HoldNum": 43,
+    "ActiveNum": 51,
+    "CostNum": 47,
+    "Max": -1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 1,
+    "State": 0,
+    "Icon": "700000003",
+    "Name": "闪避标记",
+    "Desc": "提高闪避概率",
+    "bInherit": false,
+    "tokenFlag": 13,
+    "HoldNum": 44,
+    "ActiveNum": 52,
+    "CostNum": 48,
+    "Max": -1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 2,
+    "State": 0,
+    "Icon": "700000001",
+    "Name": "破招标记",
+    "Desc": "提高破招概率",
+    "bInherit": false,
+    "tokenFlag": 13,
+    "HoldNum": 45,
+    "ActiveNum": 53,
+    "CostNum": 49,
+    "Max": -1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 3,
+    "State": 0,
+    "Icon": "700000002",
+    "Name": "格挡标记",
+    "Desc": "提高格挡概率",
+    "bInherit": false,
+    "tokenFlag": 13,
+    "HoldNum": 46,
+    "ActiveNum": 54,
+    "CostNum": 50,
+    "Max": -1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 9,
+    "State": 0,
+    "Icon": "700000009",
+    "Name": "增伤",
+    "Desc": "造成伤害提升",
+    "bInherit": false,
+    "tokenFlag": 5,
+    "HoldNum": 154,
+    "ActiveNum": 156,
+    "CostNum": 155,
+    "Max": -1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 10,
+    "State": 0,
+    "Icon": "700000010",
+    "Name": "减伤",
+    "Desc": "承受伤害减少",
+    "bInherit": false,
+    "tokenFlag": 5,
+    "HoldNum": 157,
+    "ActiveNum": 159,
+    "CostNum": 158,
+    "Max": -1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 3001,
+    "State": 0,
+    "Icon": "700003001",
+    "Name": "星星",
+    "Desc": "每层效果：<重点色1>格挡值<End><重点色2>+@(args:token/3001/Block|int)<End>，<重点色1>闪避值<End><重点色2>+@(args:token/3001/Dodge|int)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 70,
+    "ActiveNum": 72,
+    "CostNum": 71,
+    "Max": 10,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 2,
+        "Value": 20.0
+      },
+      {
+        "Type": 1,
+        "Value": 20.0
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 3002,
+    "State": 0,
+    "Icon": "700003002",
+    "Name": "黑星",
+    "Desc": "每层效果：<重点色1>攻击力<End><重点色2>+@(args:token/3002/AtkPct|percent0)<End>。\n当前合计：<重点色1>攻击力<End><重点色2>+@(args:live/modifier/0|percent0)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 194,
+    "ActiveNum": 196,
+    "CostNum": 195,
+    "Max": 12,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 8,
+        "Value": 0.009999999776482582
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 3003,
+    "State": 0,
+    "Icon": "700003001",
+    "Name": "破军",
+    "Desc": "破军激活瞳话主义专属标记",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 253,
+    "ActiveNum": 255,
+    "CostNum": 254,
+    "Max": 1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 3004,
+    "State": 0,
+    "Icon": "700003001",
+    "Name": "七杀",
+    "Desc": "七杀激活魔瞳降世专属标记",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 256,
+    "ActiveNum": 258,
+    "CostNum": 257,
+    "Max": 1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 4001,
+    "State": 0,
+    "Icon": "700004001",
+    "Name": "脆鲨",
+    "Desc": "每层效果：<重点色1>格挡值<End><重点色2>+@(args:token/4001/BlockPct|percent0)<End>，最高不超过<重点色2>100%<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 126,
+    "ActiveNum": 127,
+    "CostNum": 128,
+    "Max": 20,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 22,
+        "Value": 0.049999999813735485
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 4002,
+    "State": 0,
+    "Icon": "700004002",
+    "Name": "撕咬",
+    "Desc": "若处于<重点色2>1<End>号位，每层撕咬<重点色4>@(args:passive/990004021/1/fpDmgReduceRatio|percent0)<End>的<重点色1>攻击力<End>，若处于<重点色2>2<End>号位，每层撕咬<重点色2>+@(args:token/4002/AtkPct|percent0)<End><重点色1>攻击力<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 129,
+    "ActiveNum": 130,
+    "CostNum": 131,
+    "Max": 8,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 8,
+        "Value": 0.03999999980442226
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 4002,
+    "State": 1,
+    "Icon": "700004002",
+    "Name": "撕咬",
+    "Desc": "若处于<重点色2>1<End>号位，每层撕咬<重点色4>@(args:passive/990004021/1/fpDmgReduceRatio|percent0)<End>的<重点色1>攻击力<End>，若处于<重点色2>2<End>号位，每层撕咬<重点色2>+8%<End><重点色1>攻击力<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 129,
+    "ActiveNum": 130,
+    "CostNum": 131,
+    "Max": 8,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 8,
+        "Value": 0.03999999980442226
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 5001,
+    "State": 0,
+    "Icon": "700005001",
+    "Name": "内劲",
+    "Desc": "每层效果：<重点色1>格挡值<End><重点色2>+@(args:token/5001/Block|int)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 73,
+    "ActiveNum": 75,
+    "CostNum": 74,
+    "Max": 6,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 2,
+        "Value": 40.0
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 5002,
+    "State": 0,
+    "Icon": "700005002",
+    "Name": "拳势",
+    "Desc": "每层效果：全队<重点色1>破招值<End><重点色2>+@(args:token/5002/Crush|int)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 209,
+    "ActiveNum": 211,
+    "CostNum": 210,
+    "Max": 10,
+    "Target": 1,
+    "num": [
+      {
+        "Type": 4,
+        "Value": 20.0
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 6001,
+    "State": 0,
+    "Icon": "700006001",
+    "Name": "宇宙",
+    "Desc": "每层效果：全队<重点色1>闪避值<End><重点色2>+@(args:token/6001/Dodge|int)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 76,
+    "ActiveNum": 78,
+    "CostNum": 77,
+    "Max": 8,
+    "Target": 1,
+    "num": [
+      {
+        "Type": 1,
+        "Value": 30.0
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 6001,
+    "State": 1,
+    "Icon": "700006001",
+    "Name": "宇宙",
+    "Desc": "每层效果：恬豆的<重点色1>连携值获取效率<End><重点色2>+20%<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 76,
+    "ActiveNum": 78,
+    "CostNum": 77,
+    "Max": 8,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 28,
+        "Value": 0.19999999995343387
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 6002,
+    "State": 0,
+    "Icon": "700006002",
+    "Name": "豆蔻",
+    "Desc": "每层效果：<重点色1>闪避值<End><重点色2>+50<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 247,
+    "ActiveNum": 249,
+    "CostNum": 248,
+    "Max": 10,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 7001,
+    "State": 0,
+    "Icon": "700007001",
+    "Name": "刃魂",
+    "Desc": "每层效果：<重点色1>伤害加成<End><重点色2>+@(args:token/7001/AtkMulti|percent0)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 164,
+    "ActiveNum": 165,
+    "CostNum": 166,
+    "Max": 50,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 25,
+        "Value": 0.009999999776482582
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 8001,
+    "State": 0,
+    "Icon": "700008001",
+    "Name": "圣衣",
+    "Desc": "每次受击消耗<重点色4>@(args:passive/990008001/1/fpHolyClothUseCnt|int)<End>层圣衣，该次受到的伤害<重点色1>伤害减免<End><重点色2>+@(args:live/bb/DamageReduce|percent0)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 118,
+    "ActiveNum": 119,
+    "CostNum": 120,
+    "Max": 12,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 8001,
+    "State": 1,
+    "Icon": "700008001",
+    "Name": "圣衣",
+    "Desc": "东爱璃专属标记（减伤强化）",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 118,
+    "ActiveNum": 119,
+    "CostNum": 120,
+    "Max": 12,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 20,
+        "Value": 0.049999999813735485
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 8001,
+    "State": 2,
+    "Icon": "700008001",
+    "Name": "圣衣",
+    "Desc": "东爱璃专属标记（减伤+全队增伤）",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 118,
+    "ActiveNum": 119,
+    "CostNum": 120,
+    "Max": 12,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 20,
+        "Value": 0.049999999813735485
+      },
+      {
+        "Type": 25,
+        "Value": 0.019999999785795808
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 8002,
+    "State": 0,
+    "Icon": "700008002",
+    "Name": "闪耀",
+    "Desc": "每层效果：1号位角色<重点色1>伤害减免<End><重点色2>+@(args:token/8002/DamageReduce|percent0)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 250,
+    "ActiveNum": 251,
+    "CostNum": 252,
+    "Max": 10,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 20,
+        "Value": 0.009999999776482582
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 8002,
+    "State": 1,
+    "Icon": "700008002",
+    "Name": "闪耀",
+    "Desc": "每层效果：1号位角色<重点色1>伤害减免<End><重点色2>+1.5%<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 250,
+    "ActiveNum": 251,
+    "CostNum": 252,
+    "Max": 10,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 20,
+        "Value": 0.014999999897554517
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 8002,
+    "State": 2,
+    "Icon": "700008002",
+    "Name": "闪耀",
+    "Desc": "每层效果：1号位角色<重点色1>伤害减免<End><重点色2>+2%<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 250,
+    "ActiveNum": 251,
+    "CostNum": 252,
+    "Max": 10,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 20,
+        "Value": 0.019999999785795808
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 9002,
+    "State": 0,
+    "Icon": "700009002",
+    "Name": "菲柱喵",
+    "Desc": "基础<重点色1>格挡值<End><重点色2>+@(args:passive/990009031/1/fpGuardAddPct|percent0)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 188,
+    "ActiveNum": 189,
+    "CostNum": 190,
+    "Max": 1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 9003,
+    "State": 0,
+    "Icon": "700009003",
+    "Name": "玉玉喵",
+    "Desc": "基础<重点色1>格挡值<End><重点色4>-@(args:passive/990009031/1/fpGuardReducePct|percent0)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 191,
+    "ActiveNum": 192,
+    "CostNum": 193,
+    "Max": 1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 13001,
+    "State": 0,
+    "Icon": "700013001",
+    "Name": "豹击率",
+    "Desc": "每层效果：全队<重点色1>伤害加成<End><重点色2>+@(args:token/13001/AtkMulti|percent1)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 144,
+    "ActiveNum": 145,
+    "CostNum": 146,
+    "Max": 50,
+    "Target": 1,
+    "num": [
+      {
+        "Type": 25,
+        "Value": 0.0029999997932463884
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 13001,
+    "State": 1,
+    "Icon": "700013001",
+    "Name": "豹击率",
+    "Desc": "每层使我方全队伤害减免<重点色2>+0.3%<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 144,
+    "ActiveNum": 145,
+    "CostNum": 146,
+    "Max": 50,
+    "Target": 1,
+    "num": [
+      {
+        "Type": 20,
+        "Value": 0.0029999997932463884
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 13002,
+    "State": 0,
+    "Icon": "700013002",
+    "Name": "豹复心",
+    "Desc": "每层效果：<重点色1>伤害加成<End><重点色2>+@(args:token/13002/AtkMulti|percent0)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 147,
+    "ActiveNum": 148,
+    "CostNum": 149,
+    "Max": 20,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 25,
+        "Value": 0.019999999785795808
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 13003,
+    "State": 0,
+    "Icon": "700013001",
+    "Name": "焦炭",
+    "Desc": "白神瑶焦炭",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 171,
+    "ActiveNum": 172,
+    "CostNum": 173,
+    "Max": -1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 13004,
+    "State": 0,
+    "Icon": "990013016",
+    "Name": "光环",
+    "Desc": "白神遥在场时，双方<重点色1>特殊资源<End>的效果全部无效。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 262,
+    "ActiveNum": 263,
+    "CostNum": 264,
+    "Max": 1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 9004,
+    "State": 0,
+    "Icon": "700012001",
+    "Name": "恶魔",
+    "Desc": "每次命中恢复最大<重点色1>抗压<End><重点色2>1.5%<End>的<重点色1>抗压<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 203,
+    "ActiveNum": 204,
+    "CostNum": 205,
+    "Max": 8,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 9005,
+    "State": 0,
+    "Icon": "700012002",
+    "Name": "睡意",
+    "Desc": "每层效果：造成的<重点色1>伤害加成<End><重点色4>@(args:token/9005/AtkMulti|percent0)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 206,
+    "ActiveNum": 207,
+    "CostNum": 208,
+    "Max": 6,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 25,
+        "Value": -0.019999999785795808
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 11001,
+    "State": 0,
+    "Icon": "700011001",
+    "Name": "黑子·御",
+    "Desc": "每层效果：1号位角色<重点色1>伤害减免<End><重点色2>+@(args:token/11001/DamageReduce|percent0)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 212,
+    "ActiveNum": 213,
+    "CostNum": 214,
+    "Max": 8,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 20,
+        "Value": 0.03999999980442226
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 11002,
+    "State": 0,
+    "Icon": "700011002",
+    "Name": "白子·御",
+    "Desc": "每层效果：2/3号位角色<重点色1>伤害加成<End><重点色2>+@(args:token/11002/SupportAtk|percent0)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 215,
+    "ActiveNum": 216,
+    "CostNum": 217,
+    "Max": 8,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 16,
+        "Value": 0.049999999813735485
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 11003,
+    "State": 0,
+    "Icon": "700011003",
+    "Name": "黑子·策",
+    "Desc": "无效果。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 218,
+    "ActiveNum": 219,
+    "CostNum": 220,
+    "Max": 20,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 11004,
+    "State": 0,
+    "Icon": "700011004",
+    "Name": "白子·策",
+    "Desc": "无效果。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 221,
+    "ActiveNum": 222,
+    "CostNum": 223,
+    "Max": 20,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 18001,
+    "State": 0,
+    "Icon": "700018001",
+    "Name": "真纸棒",
+    "Desc": "每层效果：<重点色1>格挡值<End><重点色2>+@(args:token/18001/Block|int)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 235,
+    "ActiveNum": 236,
+    "CostNum": 237,
+    "Max": 16,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 2,
+        "Value": 40.0
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 18002,
+    "State": 0,
+    "Icon": "700018002",
+    "Name": "信条",
+    "Desc": "每层效果：<重点色1>会心值<End><重点色2>+@(args:token/18002/Focus|int)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 238,
+    "ActiveNum": 239,
+    "CostNum": 240,
+    "Max": 14,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 3,
+        "Value": 40.0
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 18002,
+    "State": 1,
+    "Icon": "700018002",
+    "Name": "信条",
+    "Desc": "每层使<重点色1>会心值<End><重点色2>+70<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 238,
+    "ActiveNum": 239,
+    "CostNum": 240,
+    "Max": 14,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 3,
+        "Value": 70.0
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 10001,
+    "State": 0,
+    "Icon": "700010001",
+    "Name": "饥饿",
+    "Desc": "每层效果：<重点色1>会心值<End><重点色2>+@(args:token/10001/Focus|int)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 241,
+    "ActiveNum": 242,
+    "CostNum": 243,
+    "Max": 15,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 3,
+        "Value": 30.0
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 10002,
+    "State": 0,
+    "Icon": "700010002",
+    "Name": "义气",
+    "Desc": "每层效果：<重点色1>破招值<End><重点色2>+@(args:passive/990010021/1/fpGainPerCnt|int)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 244,
+    "ActiveNum": 245,
+    "CostNum": 246,
+    "Max": 8,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 4,
+        "Value": 40.0
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 10001,
+    "State": 1,
+    "Icon": "700010001",
+    "Name": "饥饿",
+    "Desc": "<重点色1>饥饿<End>每层使<重点色1>会心值<End><重点色2>+40<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 241,
+    "ActiveNum": 242,
+    "CostNum": 243,
+    "Max": 40,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 3,
+        "Value": 40.0
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 4,
+    "State": 0,
+    "Icon": "700000023",
+    "Name": "行动标记",
+    "Desc": "积攒后获得行动点",
+    "bInherit": false,
+    "tokenFlag": 33,
+    "HoldNum": 55,
+    "ActiveNum": 57,
+    "CostNum": 56,
+    "Max": -1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 7,
+    "State": 0,
+    "Icon": "700019001",
+    "Name": "虚弱",
+    "Desc": "造成伤害减少",
+    "bInherit": false,
+    "tokenFlag": 6,
+    "HoldNum": 64,
+    "ActiveNum": 66,
+    "CostNum": 65,
+    "Max": -1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 8,
+    "State": 0,
+    "Icon": "700019001",
+    "Name": "易伤",
+    "Desc": "承受伤害增加",
+    "bInherit": false,
+    "tokenFlag": 6,
+    "HoldNum": 67,
+    "ActiveNum": 69,
+    "CostNum": 68,
+    "Max": -1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 6,
+    "State": 0,
+    "Icon": "700019001",
+    "Name": "援助攻击（废弃）",
+    "Desc": "提高援助攻击概率",
+    "bInherit": false,
+    "tokenFlag": 0,
+    "HoldNum": 61,
+    "ActiveNum": 63,
+    "CostNum": 62,
+    "Max": -1,
+    "Target": 0,
+    "num": [],
+    "pSkill": 0
+  },
+  {
+    "Type": 19001,
+    "State": 0,
+    "Icon": "700019001",
+    "Name": "野火",
+    "Desc": "每层效果：<重点色1>伤害减免<End><重点色2>+@(args:token/19001/DamageReduce|percent0)<End>。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 224,
+    "ActiveNum": 226,
+    "CostNum": 225,
+    "Max": 15,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 20,
+        "Value": 0.009999999776482582
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 19001,
+    "State": 1,
+    "Icon": "700019001",
+    "Name": "野火",
+    "Desc": "<黄>自爆<End>伊万的专属标记。提升减伤/伤害，并在自爆奥义中提供伤害加成。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 224,
+    "ActiveNum": 226,
+    "CostNum": 225,
+    "Max": 15,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 8,
+        "Value": 0.019999999785795808
+      }
+    ],
+    "pSkill": 0
+  },
+  {
+    "Type": 19002,
+    "State": 0,
+    "Icon": "700019001",
+    "Name": "自爆",
+    "Desc": "<黄>自爆<End>伊万的专属标记2。",
+    "bInherit": false,
+    "tokenFlag": 17,
+    "HoldNum": 227,
+    "ActiveNum": 229,
+    "CostNum": 228,
+    "Max": -1,
+    "Target": 0,
+    "num": [
+      {
+        "Type": 8,
+        "Value": 0.019999999785795808
+      }
+    ],
+    "pSkill": 0
+  }
+]

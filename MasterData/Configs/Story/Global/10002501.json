@@ -1,0 +1,141 @@
+{
+  "id": 10002501,
+  "desc": null,
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "7ccf38ad-c109-4712-855e-c1d847463f77",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.PlayCutsceneNode",
+                "_UID": "d23cd2eb-41b3-44d4-8078-77b7d6b043a3",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "res": "Cutscenes/Cutscene_1007.prefab",
+                "sceneID": 0,
+                "bIsA2C": true,
+                "canSkip": false,
+                "sceneGroupId": 0,
+                "canTimeout": false,
+                "choiceIds": [],
+                "choiceNames": [],
+                "stopType": 2,
+                "nodeIndex": 2,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "VGame.ModelView.PlayCutsceneNode",
+                "_UID": "d13beaad-c2e1-4b84-b7ba-e63f2339ca39",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "res": "Cutscenes/Cutscene_1006.prefab",
+                "sceneID": 0,
+                "bIsA2C": true,
+                "canSkip": false,
+                "sceneGroupId": 0,
+                "canTimeout": false,
+                "choiceIds": [],
+                "choiceNames": [],
+                "stopType": 2,
+                "nodeIndex": 3,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "b3dd3f3d-80d4-4e0f-86fa-07b740a3c566",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "nodeIndex": 4
+              },
+              {
+                "$type": "VGame.ModelView.PlayCutsceneNode",
+                "_UID": "f44ceae3-a845-48d2-a58f-75274631c253",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 4,
+                "_inputPortValues": null,
+                "res": "Cutscenes/Cutscene_1004.prefab",
+                "sceneID": 0,
+                "bIsA2C": true,
+                "canSkip": false,
+                "sceneGroupId": 0,
+                "canTimeout": false,
+                "choiceIds": [],
+                "choiceNames": [],
+                "stopType": 0,
+                "nodeIndex": 5,
+                "GraphIndex": -1,
+                "HideGoList": [],
+                "ShowGoList": []
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 2,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {}
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 0,
+          "_nodeCurIndex": 5
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {}
+  },
+  "storytype": 0
+}

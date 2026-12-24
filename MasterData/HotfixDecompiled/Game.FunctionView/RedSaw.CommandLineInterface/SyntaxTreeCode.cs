@@ -1,0 +1,23 @@
+namespace RedSaw.CommandLineInterface
+{
+	public enum SyntaxTreeCode
+	{
+		FACTOR_STRING,
+		FACTOR_FLOAT,
+		FACTOR_TRUE,
+		FACTOR_FALSE,
+		FACTOR_NULL,
+		FACTOR_INT,
+		FACTOR_ID,
+		FACTOR_INPUT,
+		FACTOR_PARAMS,
+		OP_SET_ELEMENT,
+		OP_SET_FIELD,
+		OP_LOADVAR,
+		OP_ASSIGN,
+		OP_INDEX,
+		OP_CALL,
+		OP_CVT,
+		OP_DOT
+	}
+}

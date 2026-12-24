@@ -1,0 +1,1102 @@
+[
+  {
+    "ID": -100001,
+    "Text": "参数错误",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100002,
+    "Text": "系统错误",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100003,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100004,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100005,
+    "Text": "请求超时",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100006,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100101,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100102,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100111,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100112,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100121,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100122,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100123,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100124,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100125,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100126,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100127,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100128,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100129,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100140,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100141,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100142,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -100143,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300001,
+    "Text": "服务器当前处于维护状态",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300002,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300003,
+    "Text": "您已经进入防沉迷限定时间，此时将不会获得任何收益。建议您下线进行休息。",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300004,
+    "Text": "当前服务器繁忙，请稍后再试",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300011,
+    "Text": "错误的玩家状态",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300012,
+    "Text": "当前状态不能进入战斗",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300013,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300014,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300015,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300021,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300022,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300023,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300024,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300101,
+    "Text": "当前登录账号未注册",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300102,
+    "Text": "lua相关错误",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300103,
+    "Text": "系统当前繁忙中",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300104,
+    "Text": "登录状态错误，请稍后重试",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300105,
+    "Text": "您的账号已在其他设备登录",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300106,
+    "Text": "账号数据异常",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300107,
+    "Text": "您的登录状态已过期，请重新登录",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300108,
+    "Text": "AccessToken失效，需要重新授权",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300109,
+    "Text": "版本信息过低，请前往更新",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300110,
+    "Text": "登陆过高APP版本的用户，无法再回溯登录更低的APP版本",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300111,
+    "Text": "请求太频繁，请稍后再试",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300112,
+    "Text": "当前系统暂时关闭",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300113,
+    "Text": "虚环系统中断，您已被强制登出，请领队谅解。",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300114,
+    "Text": "登录异常",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300115,
+    "Text": "服务器维护中，暂时无法登录",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300116,
+    "Text": "账号已被封禁",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300117,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300118,
+    "Text": "当前登陆人数过多，请稍后再试",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300119,
+    "Text": "名称包含非法字符",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300120,
+    "Text": "请输入为2~7个文字、数字或字母",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300121,
+    "Text": "服务器到达最大同时在线人数",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300122,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300123,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300124,
+    "Text": "「时空杯」赛事系统维护中，开放时间敬请期待。",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300125,
+    "Text": "功能紧急维护中，暂无法使用",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300126,
+    "Text": "更新到最新版本可正常体验",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300127,
+    "Text": "今日电量采购次数已达到上限",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300130,
+    "Text": "当前游戏版本过低，请重启客户端更新后再试",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300131,
+    "Text": "当前资源包版本过低，请重启客户端更新后再试",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300201,
+    "Text": "团队总感知不足，无法解锁芯盒格子",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300202,
+    "Text": "心得卡数量已达上限",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300203,
+    "Text": "压力值达到最大不能安排直播/训练",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300204,
+    "Text": "直播id不在可选列表",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300205,
+    "Text": "训练id不在可选列表",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300206,
+    "Text": "心力交瘁状态无法安排日程",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300207,
+    "Text": "芯盒格子已经解锁",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300208,
+    "Text": "当前状态无法进行安排",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300209,
+    "Text": "直播或训练无法与休息同时安排",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300210,
+    "Text": "协议达到最大等级",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300211,
+    "Text": "协议达到最大星级",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300212,
+    "Text": "协议经验不足",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300213,
+    "Text": "队员处于离开状态",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300214,
+    "Text": "比赛日任务未完成",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300215,
+    "Text": "直播人数超出限制",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300216,
+    "Text": "今日已达最大刷新次数，请明天再来",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300217,
+    "Text": "好好吃饭协议触发次数已达上限",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300218,
+    "Text": "拓印槽解锁数量到达上限",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300219,
+    "Text": "查询不到该参赛记录",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300220,
+    "Text": "当前选择选手的行为重复",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300221,
+    "Text": "没有找到该雇佣兵",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300222,
+    "Text": "雇佣兵次数不足",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300223,
+    "Text": "剧情字段记录错误",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300224,
+    "Text": "剧情字段记录错误",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300225,
+    "Text": "该调查没有数据",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300226,
+    "Text": "获取心得卡数量超过限制",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300227,
+    "Text": "雇佣兵数量超过限制",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300228,
+    "Text": "决赛阶段禁用雇佣兵",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300229,
+    "Text": "禁止跳转到非法阶段",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300230,
+    "Text": "协议技能容量不足，无法装备",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300231,
+    "Text": "心得卡背包格子已经解锁",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300232,
+    "Text": "电量不足，请充电后再试",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300233,
+    "Text": "联赛状态错误",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300234,
+    "Text": "协议卡未满级",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300235,
+    "Text": "协议卡不存在",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300236,
+    "Text": "道具不足",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300237,
+    "Text": "剧情已完成",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300238,
+    "Text": "荣耀征途携带参数记录不正确",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300239,
+    "Text": "差分线携带参数记录不正确",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300240,
+    "Text": "中继空间名称过长",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300241,
+    "Text": "需安排2号位参与直播",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300301,
+    "Text": "背包已满",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300302,
+    "Text": "物品道具不足",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300303,
+    "Text": "物品道具不存在",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300304,
+    "Text": "虚拟道具溢出",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300305,
+    "Text": "道具不能使用",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300306,
+    "Text": "电量达到上限",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300307,
+    "Text": "道具已过期",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300308,
+    "Text": "使用次数达到上限",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300309,
+    "Text": "已达到使用限制，无法继续使用道具",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300401,
+    "Text": "匹配超时",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300402,
+    "Text": "匹配错误",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300403,
+    "Text": "玩家状态错误",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300404,
+    "Text": "匹配版本号检查错误",
+    "EPromptType": 0
+  },
+  {
+    "ID": -300405,
+    "Text": "巅峰赛在仅晚上8-10点开放",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300451,
+    "Text": "进入的副本错误",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300452,
+    "Text": "战斗结算状态异常",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300453,
+    "Text": "无回溯次数",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300454,
+    "Text": "上一局战斗尚未结束，请稍后再试",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300455,
+    "Text": "战斗尚未结算，请稍后再试",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300601,
+    "Text": "已经解锁选手",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300602,
+    "Text": "选手未解锁",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300603,
+    "Text": "选手已经是最大等级",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300604,
+    "Text": "选手等级不存在",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300605,
+    "Text": "选手好感度已经是最大等级",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300606,
+    "Text": "奖励已拥有",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300607,
+    "Text": "奖励已领取",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300608,
+    "Text": "选手未解锁",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300609,
+    "Text": "选手Vtype未解锁",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300610,
+    "Text": "奖励已领取",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300611,
+    "Text": "个人故事未解锁",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300614,
+    "Text": "个人故事已完成",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300615,
+    "Text": "个人故事完成顺序异常",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300701,
+    "Text": "属性点已耗尽",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300702,
+    "Text": "Style卡刷新次数已达上限",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300703,
+    "Text": "商店全部位置已被锁定，暂无空闲位置",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300704,
+    "Text": "刷新次数已使用完毕",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300801,
+    "Text": "成就尚未完成",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300802,
+    "Text": "成就id不存在",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300803,
+    "Text": "成就奖励已领取",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300804,
+    "Text": "尚未领取前置奖励",
+    "EPromptType": 1
+  },
+  {
+    "ID": -300901,
+    "Text": "抱歉领队！该好友搜索结果为空。",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301001,
+    "Text": "发送失败，还不是好友",
+    "EPromptType": 0
+  },
+  {
+    "ID": -301002,
+    "Text": "发送失败",
+    "EPromptType": 0
+  },
+  {
+    "ID": -301003,
+    "Text": "发送失败",
+    "EPromptType": 0
+  },
+  {
+    "ID": -301101,
+    "Text": "参赛记录印象不足，无法使用",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301102,
+    "Text": "参赛记录超出最大修理次数",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301103,
+    "Text": "印象碎片不足",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301105,
+    "Text": "印象已满，无需修复",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301106,
+    "Text": "当前参赛记录评级获取失败",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301107,
+    "Text": "参赛记录名称过长",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301108,
+    "Text": "选择的参赛记录不存在",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301109,
+    "Text": "此赛事的参赛记录已达上限，请回收不需要的参赛记录",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301201,
+    "Text": "此战队可保存的荣耀之证已达上限",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301202,
+    "Text": "队伍不存在于任何战队中",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301203,
+    "Text": "当前没有需要处理的临时队伍",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301204,
+    "Text": "还未获得对应勋章",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301205,
+    "Text": "勋章最多只可同时展示6个",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301206,
+    "Text": "无法找到荣耀之证的队伍位置",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301207,
+    "Text": "荣耀之证的标签最多只有1个",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301208,
+    "Text": "荣耀之证标签最多为4个字",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301209,
+    "Text": "临时队伍尚未保存，是否确认？",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301210,
+    "Text": "勋章已满，无法继续添加",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301301,
+    "Text": "赛事委托占用中，无法使用",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301302,
+    "Text": "未达到解锁条件",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301303,
+    "Text": "当前联赛已在赛事委托中",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301304,
+    "Text": "赛事委托不存在",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301305,
+    "Text": "参赛记录不存在",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301306,
+    "Text": "赛事委托状态已发生变化，请重试",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301307,
+    "Text": "中继空间已满",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301308,
+    "Text": "难度参数不在配置范围内",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301309,
+    "Text": "携带参赛记录总评分不满足当前挑战等级",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301401,
+    "Text": "已经在房间中",
+    "EPromptType": 0
+  },
+  {
+    "ID": -301402,
+    "Text": "不在房间中",
+    "EPromptType": 0
+  },
+  {
+    "ID": -301403,
+    "Text": "不是房主",
+    "EPromptType": 0
+  },
+  {
+    "ID": -301404,
+    "Text": "不是房客",
+    "EPromptType": 0
+  },
+  {
+    "ID": -301501,
+    "Text": "此教练特权今日已使用，无法关闭",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301601,
+    "Text": "当前全服发送祝福的领队较多，请稍后再试。",
+    "EPromptType": 1
+  },
+  {
+    "ID": -301602,
+    "Text": "活动期间最多可以给选手发送6条祝福。",
+    "EPromptType": 1
+  },
+  {
+    "ID": -700001,
+    "Text": "角色已经注册过",
+    "EPromptType": 0
+  },
+  {
+    "ID": -700002,
+    "Text": "服务器注册人数已达上限",
+    "EPromptType": 0
+  },
+  {
+    "ID": -700003,
+    "Text": "抱歉领队！该名称已重复，请换一个试试～",
+    "EPromptType": 1
+  },
+  {
+    "ID": -700004,
+    "Text": "",
+    "EPromptType": 0
+  },
+  {
+    "ID": -700005,
+    "Text": "登录失败，账号已封禁",
+    "EPromptType": 0
+  },
+  {
+    "ID": -700006,
+    "Text": "抱歉领队！虚环联赛尚未检测到您账号的参赛资格，暂时无法进入。",
+    "EPromptType": 1
+  },
+  {
+    "ID": -1000002,
+    "Text": "房间不存在，请检查邀请码",
+    "EPromptType": 0
+  },
+  {
+    "ID": -1000006,
+    "Text": "房间已满",
+    "EPromptType": 0
+  },
+  {
+    "ID": -1000001,
+    "Text": "创建房间失败，请稍后重试",
+    "EPromptType": 0
+  },
+  {
+    "ID": -1000003,
+    "Text": "你当前不在房间中",
+    "EPromptType": 0
+  },
+  {
+    "ID": -1000004,
+    "Text": "只有房主才能进行此操作",
+    "EPromptType": 0
+  },
+  {
+    "ID": -1000005,
+    "Text": "房间内还没有房客",
+    "EPromptType": 0
+  },
+  {
+    "ID": -1000007,
+    "Text": "请先设置队伍，再点击准备",
+    "EPromptType": 0
+  },
+  {
+    "ID": -1000008,
+    "Text": "请先取消准备，再调整队伍",
+    "EPromptType": 0
+  },
+  {
+    "ID": -1000009,
+    "Text": "比赛已开始，无法更改准备状态",
+    "EPromptType": 0
+  },
+  {
+    "ID": -2800001,
+    "Text": "未找到匹配信息，请重新匹配",
+    "EPromptType": 1
+  },
+  {
+    "ID": -2800002,
+    "Text": "当前匹配状态异常，请稍后重试",
+    "EPromptType": 1
+  },
+  {
+    "ID": -2800003,
+    "Text": "加入匹配失败，请稍后重试",
+    "EPromptType": 1
+  },
+  {
+    "ID": -2800004,
+    "Text": "暂不支持该匹配模式",
+    "EPromptType": 1
+  },
+  {
+    "ID": -2800005,
+    "Text": "匹配超时，请重新匹配",
+    "EPromptType": 1
+  },
+  {
+    "ID": 2900001,
+    "Text": "复活次数已用完",
+    "EPromptType": 1
+  },
+  {
+    "ID": 2900002,
+    "Text": "金币不足，无法复活",
+    "EPromptType": 1
+  },
+  {
+    "ID": 2900003,
+    "Text": "药品不足，无法使用",
+    "EPromptType": 1
+  },
+  {
+    "ID": -2900001,
+    "Text": "未找到该场对局",
+    "EPromptType": 1
+  },
+  {
+    "ID": -2900002,
+    "Text": "录像文件异常，暂时无法播放",
+    "EPromptType": 1
+  },
+  {
+    "ID": -3500008,
+    "Text": "你的游戏版本与房主不一致，无法加入房间。版本一致后可再次使用该邀请码。",
+    "EPromptType": 0
+  },
+  {
+    "ID": -800001,
+    "Text": "当前在线人数过多，请稍后再试",
+    "EPromptType": 0
+  },
+  {
+    "ID": -800002,
+    "Text": "IP地址有误，请检查您的配置",
+    "EPromptType": 0
+  },
+  {
+    "ID": -800003,
+    "Text": "网络出错，请稍后再试",
+    "EPromptType": 0
+  },
+  {
+    "ID": -800004,
+    "Text": "当前游戏关闭中，请稍后再试",
+    "EPromptType": 0
+  },
+  {
+    "ID": -800005,
+    "Text": "没有找到您要加入的服务器，请稍后再试",
+    "EPromptType": 0
+  },
+  {
+    "ID": -800006,
+    "Text": "游戏维护中，请稍后再试",
+    "EPromptType": 0
+  },
+  {
+    "ID": -800007,
+    "Text": "您的本地游戏版本需要更新",
+    "EPromptType": 0
+  },
+  {
+    "ID": -800008,
+    "Text": "当前注册已达上限",
+    "EPromptType": 0
+  },
+  {
+    "ID": -800009,
+    "Text": "您的账号已被注销",
+    "EPromptType": 0
+  },
+  {
+    "ID": -800010,
+    "Text": "当前已暂停新玩家的登录，请留意官方公告",
+    "EPromptType": 0
+  }
+]

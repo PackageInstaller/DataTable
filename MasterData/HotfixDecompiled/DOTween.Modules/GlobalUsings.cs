@@ -1,0 +1,16 @@
+global using System;
+global using System.CodeDom.Compiler;
+global using System.ComponentModel;
+global using System.Diagnostics;
+global using System.Globalization;
+global using System.Reflection;
+global using System.Runtime.CompilerServices;
+global using System.Threading.Tasks;
+global using DG.Tweening.Core;
+global using DG.Tweening.Core.Enums;
+global using DG.Tweening.Plugins;
+global using DG.Tweening.Plugins.Core.PathCore;
+global using DG.Tweening.Plugins.Options;
+global using UnityEngine;
+global using UnityEngine.Scripting;
+global using UnityEngine.UI;

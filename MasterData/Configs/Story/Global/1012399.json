@@ -1,0 +1,186 @@
+{
+  "id": 1012399,
+  "desc": "压力事件-通用3柜",
+  "triggerGroups": [
+    {
+      "id": 0,
+      "name": "触发器组",
+      "type": 1,
+      "enabled": true,
+      "graphs": [
+        {
+          "name": "触发器",
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "ce27930d-70b6-454d-930c-f5d036344191",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": 1
+              },
+              {
+                "$type": "VGame.ModelView.SetDelayFinishNode",
+                "_UID": "06ce95b4-c5e8-48cd-a3de-2c32870493ec",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "Delay": 3,
+                "nodeIndex": 2
+              },
+              {
+                "$type": "VGame.ModelView.DialogueNode",
+                "_UID": "4a1ec1dd-60a3-4c58-9d13-20cd42baa97c",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "res": "Dialogues/1012399/1012399_DialogueNode-1.prefab",
+                "choiceNams": [],
+                "sceneID": 10129,
+                "characterSceneID": [
+                  {
+                    "characterIP": 1,
+                    "sceneID": 10129,
+                    "sceneStateId": 2
+                  },
+                  {
+                    "characterIP": 2,
+                    "sceneID": 10123,
+                    "sceneStateId": 2
+                  },
+                  {
+                    "characterIP": 4,
+                    "sceneID": 10136,
+                    "sceneStateId": 2
+                  },
+                  {
+                    "characterIP": 5,
+                    "sceneID": 10127,
+                    "sceneStateId": 2
+                  },
+                  {
+                    "characterIP": 6,
+                    "sceneID": 10128,
+                    "sceneStateId": 2
+                  },
+                  {
+                    "characterIP": 7,
+                    "sceneID": 10137,
+                    "sceneStateId": 2
+                  },
+                  {
+                    "characterIP": 10,
+                    "sceneID": 10144,
+                    "sceneStateId": 2
+                  },
+                  {
+                    "characterIP": 3,
+                    "sceneID": 10151,
+                    "sceneStateId": 2
+                  },
+                  {
+                    "characterIP": 11,
+                    "sceneID": 10147,
+                    "sceneStateId": 2
+                  },
+                  {
+                    "characterIP": 16,
+                    "sceneID": 10150,
+                    "sceneStateId": 2
+                  },
+                  {
+                    "characterIP": 14,
+                    "sceneID": 10149,
+                    "sceneStateId": 2
+                  },
+                  {
+                    "characterIP": 13,
+                    "sceneID": 10148,
+                    "sceneStateId": 2
+                  }
+                ],
+                "characterSlots": [
+                  {
+                    "CharacterEnum": -1,
+                    "AvatarType": 0,
+                    "SpeakerPosition": 1,
+                    "NpcCharacterEnum": 0,
+                    "LightTemplateID": 0
+                  }
+                ],
+                "choiceIds": [],
+                "canSkip": true,
+                "hideSkipBtn": false,
+                "canTimeout": false,
+                "LoadingID": 0,
+                "stopType": 2,
+                "canRepeat": false,
+                "repeatChoice": false,
+                "repeatChoiceHide": false,
+                "CharacterConfigs": {},
+                "sceneGroupId": 2,
+                "branchNames": [],
+                "branchIDs": [],
+                "nodeIndex": 3,
+                "GraphIndex": 1,
+                "HideGoList": [],
+                "ShowGoList": []
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "48c07227-0259-4ec4-a947-29e1d4169a56",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": null,
+                "nodeIndex": 4
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 2,
+                "_sourcePortID": "Out",
+                "_targetPortID": "In",
+                "targetNodeID": 3
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {}
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 1,
+          "_nodeCurIndex": 4
+        }
+      ]
+    }
+  ],
+  "localBlackboard": {
+    "_variables": {}
+  },
+  "storytype": 0
+}

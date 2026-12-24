@@ -1,0 +1,192 @@
+namespace Vcm.Protocol
+{
+	public sealed class ZoneCultivateScheduleWatchInfoReq : IMessage<ZoneCultivateScheduleWatchInfoReq>, IMessage, IEquatable<ZoneCultivateScheduleWatchInfoReq>, IDeepCloneable<ZoneCultivateScheduleWatchInfoReq>, IBufferMessage, IMsg
+	{
+		private static readonly MessageParser<ZoneCultivateScheduleWatchInfoReq> _parser = new MessageParser<ZoneCultivateScheduleWatchInfoReq>(() => new ZoneCultivateScheduleWatchInfoReq());
+
+		private UnknownFieldSet _unknownFields;
+
+		[DebuggerNonUserCode]
+		public static MessageParser<ZoneCultivateScheduleWatchInfoReq> Parser => _parser;
+
+		[DebuggerNonUserCode]
+		public static MessageDescriptor Descriptor => ((FileDescriptor)(ModuleCultivateReflection.Descriptor)).MessageTypes[61];
+
+		[DebuggerNonUserCode]
+		MessageDescriptor IMessage.Descriptor => ZoneCultivateScheduleWatchInfoReq.Descriptor;
+
+		[DebuggerNonUserCode]
+		public ZoneCultivateScheduleWatchInfoReq()
+		{
+		}
+
+		[DebuggerNonUserCode]
+		public ZoneCultivateScheduleWatchInfoReq(ZoneCultivateScheduleWatchInfoReq other)
+			: this()
+		{
+			_unknownFields = UnknownFieldSet.Clone((UnknownFieldSet)(other._unknownFields));
+		}
+
+		[DebuggerNonUserCode]
+		public ZoneCultivateScheduleWatchInfoReq Clone()
+		{
+			return new ZoneCultivateScheduleWatchInfoReq(this);
+		}
+
+		[DebuggerNonUserCode]
+		public override bool Equals(object other)
+		{
+			return ((ZoneCultivateScheduleWatchInfoReq)(this)).Equals((ZoneCultivateScheduleWatchInfoReq)(other as ZoneCultivateScheduleWatchInfoReq));
+		}
+
+		[DebuggerNonUserCode]
+		public bool Equals(ZoneCultivateScheduleWatchInfoReq other)
+		{
+			int num = ((other != null) ? 1 : 2);
+			while (true)
+			{
+				switch (num)
+				{
+				case 1:
+					num = ((other == this) ? 0 : 3);
+					break;
+				default:
+					return (byte)(0) != 0;
+				case 0:
+					return (byte)(1) != 0;
+				case 3:
+					return object.Equals(_unknownFields, other._unknownFields);
+				}
+			}
+		}
+
+		[DebuggerNonUserCode]
+		public override int GetHashCode()
+		{
+			int num = 1;
+			int num2 = default;
+			while (true)
+			{
+				switch (num)
+				{
+				default:
+					num2 = 1;
+					if (_unknownFields != null)
+					{
+						goto IL_0044;
+					}
+					break;
+				case 0:
+					num2 ^= _unknownFields.GetHashCode();
+					break;
+				}
+				break;
+				IL_0044:
+				num = 0;
+			}
+			return num2;
+		}
+
+		[DebuggerNonUserCode]
+		public override string ToString()
+		{
+			return JsonFormatter.ToDiagnosticString((IMessage)(this));
+		}
+
+		[DebuggerNonUserCode]
+		public void WriteTo(CodedOutputStream output)
+		{
+			((CodedOutputStream)(output)).WriteRawMessage((IMessage)(this));
+		}
+
+		[DebuggerNonUserCode]
+		unsafe void IBufferMessage.InternalWriteTo(ref WriteContext output)
+		{
+			int num = 1;
+			while (true)
+			{
+				switch (num)
+				{
+				case 0:
+					((UnknownFieldSet)(_unknownFields)).WriteTo(ref output);
+					return;
+				}
+				if (_unknownFields != null)
+				{
+					num = 0;
+					continue;
+				}
+				return;
+			}
+		}
+
+		[DebuggerNonUserCode]
+		public int CalculateSize()
+		{
+			int num = 1;
+			int num2 = default;
+			while (true)
+			{
+				switch (num)
+				{
+				default:
+					num2 = 0;
+					if (_unknownFields != null)
+					{
+						goto IL_0049;
+					}
+					break;
+				case 0:
+					num2 += ((UnknownFieldSet)(_unknownFields)).CalculateSize();
+					break;
+				}
+				break;
+				IL_0049:
+				num = 0;
+			}
+			return num2;
+		}
+
+		[DebuggerNonUserCode]
+		public void MergeFrom(ZoneCultivateScheduleWatchInfoReq other)
+		{
+			if (other != null)
+			{
+				switch (0)
+				{
+				}
+				_unknownFields = UnknownFieldSet.MergeFrom((UnknownFieldSet)(_unknownFields), (UnknownFieldSet)(other._unknownFields));
+			}
+		}
+
+		[DebuggerNonUserCode]
+		public void MergeFrom(CodedInputStream input)
+		{
+			((CodedInputStream)(input)).ReadRawMessage((IMessage)(this));
+		}
+
+		[DebuggerNonUserCode]
+		unsafe void IBufferMessage.InternalMergeFrom(ref ParseContext input)
+		{
+			while (true)
+			{
+				int num = 1;
+				while (true)
+				{
+					switch (num)
+					{
+					case 1:
+						if (((ParseContext*)((nint)System.Runtime.CompilerServices.Unsafe.AsPointer(ref input)))->ReadTag() != 0)
+						{
+							num = 0;
+							continue;
+						}
+						return;
+					}
+					break;
+				}
+				_unknownFields = UnknownFieldSet.MergeFieldFrom((UnknownFieldSet)(_unknownFields), ref input);
+			}
+		}
+	}
+}

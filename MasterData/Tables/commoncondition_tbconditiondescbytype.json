@@ -1,0 +1,164 @@
+[
+  {
+    "Id": 1,
+    "ConditionType": "Attribute",
+    "DescTemplate": "拥有{attrName:condition.AttrType}达到{condition.AttrValue}的选手{condition.CharacterCount}名",
+    "Comment": "角色属性数值"
+  },
+  {
+    "Id": 2,
+    "ConditionType": "AttributeGrade",
+    "DescTemplate": "拥有{attrName:condition.AttrType}达到{gradeName:condition.AttrGrade}级的选手{condition.CharacterCount}名",
+    "Comment": "角色属性级别"
+  },
+  {
+    "Id": 3,
+    "ConditionType": "BombPressure",
+    "DescTemplate": "在{scriptName:condition.ScriptID}中累计爆压{condition.FinishNum}次",
+    "Comment": "爆压次数"
+  },
+  {
+    "Id": 4,
+    "ConditionType": "CellBoxActivation",
+    "DescTemplate": "累计激活芯盒共振{condition.Num}次",
+    "Comment": "芯盒激活共振"
+  },
+  {
+    "Id": 5,
+    "ConditionType": "CellBoxUnlockCell",
+    "DescTemplate": "累计解锁{condition.Num}个芯盒格子",
+    "Comment": "解锁芯盒格子"
+  },
+  {
+    "Id": 6,
+    "ConditionType": "CharacterSkillNum",
+    "DescTemplate": "拥有{condition.SkillNum}个激活技能的选手{condition.CharacterNum}名",
+    "Comment": "角色激活技能"
+  },
+  {
+    "Id": 7,
+    "ConditionType": "ChessCardActivation",
+    "DescTemplate": "累计激活{condition.Num}条心得卡加成",
+    "Comment": "激活心得卡加成"
+  },
+  {
+    "Id": 8,
+    "ConditionType": "ChessCardPercent",
+    "DescTemplate": "单局中{condition.Num}张心得卡发挥度达到{percent:condition.Percent}",
+    "Comment": "心得卡发挥度"
+  },
+  {
+    "Id": 9,
+    "ConditionType": "CompleteBattle",
+    "DescTemplate": "完成{battleName:condition.BattleID}{condition.FinishNum}次",
+    "Comment": "完成战斗"
+  },
+  {
+    "Id": 10,
+    "ConditionType": "CompleteCumulativeCultivate",
+    "DescTemplate": "在{scriptName:condition.ScriptID}中累计完成{scheduleName:condition.ScheduleType}日程{condition.FinishNum}次",
+    "Comment": "累计完成养成"
+  },
+  {
+    "Id": 11,
+    "ConditionType": "CompleteCultivate",
+    "DescTemplate": "在{scriptName:condition.ScriptID}中完成{scheduleName:condition.ScheduleType}日程{condition.FinishNum}次",
+    "Comment": "完成养成剧本"
+  },
+  {
+    "Id": 12,
+    "ConditionType": "CultivateRating",
+    "DescTemplate": "{scriptName:condition.ScriptID}养成评分达到{condition.ScoreValue}",
+    "Comment": "养成评分"
+  },
+  {
+    "Id": 13,
+    "ConditionType": "CumulativeCoreBoxActivation",
+    "DescTemplate": "在{scriptName:condition.ScriptID}中激活共振{condition.FinishNum}次",
+    "Comment": "激活共振"
+  },
+  {
+    "Id": 14,
+    "ConditionType": "ExperienceCard",
+    "DescTemplate": "拥有{qualityName:condition.ChessCardRarity}品质心得卡{condition.ChessCardCount}张",
+    "Comment": "拥有心得卡数量"
+  },
+  {
+    "Id": 15,
+    "ConditionType": "FansCount",
+    "DescTemplate": "团队粉丝数达到{condition.FansNum}",
+    "Comment": "团队粉丝数"
+  },
+  {
+    "Id": 16,
+    "ConditionType": "InquiryStoryProgress",
+    "DescTemplate": "{scriptName:condition.ScriptID}的剧本调查进度达到{condition.InquiryStoryFinishNum}",
+    "Comment": "剧本调查进度"
+  },
+  {
+    "Id": 17,
+    "ConditionType": "InquiryTaskProgress",
+    "DescTemplate": "完成{scriptName:condition.ScriptID}的前置调查任务{condition.InquiryTaskFinishNum}个",
+    "Comment": "完成前置调查任务数量"
+  },
+  {
+    "Id": 18,
+    "ConditionType": "LiveSuccess",
+    "DescTemplate": "直播达到火爆{condition.Num}次",
+    "Comment": "直播火爆"
+  },
+  {
+    "Id": 19,
+    "ConditionType": "ShopBuyCard",
+    "DescTemplate": "在{scriptName:condition.ScriptID}中购买{cardName:condition.CardID}{condition.FinishNum}张",
+    "Comment": "购买心得卡"
+  },
+  {
+    "Id": 20,
+    "ConditionType": "StatusCharacterPressure",
+    "DescTemplate": "{ipName:condition.IpId}在{scriptName:condition.ScriptID}中压力达到{percent:condition.PressurePercent}",
+    "Comment": "角色到达压力值"
+  },
+  {
+    "Id": 21,
+    "ConditionType": "TeamNum",
+    "DescTemplate": "{scriptName:condition.ScriptID}结局队伍中{attrName:condition.AttributeType}达到{condition.AttributeValue}的选手{condition.TeamFinialNumbers}名",
+    "Comment": "单人数值要求"
+  },
+  {
+    "Id": 22,
+    "ConditionType": "TeamScore",
+    "DescTemplate": "{scriptName:condition.ScriptID}结局队伍总{attrName:condition.AttributeType}达到{condition.AttributeValue}",
+    "Comment": "队伍数值要求"
+  },
+  {
+    "Id": 23,
+    "ConditionType": "UsedCardCommonBattle",
+    "DescTemplate": "在{scriptName:condition.ScriptID}中使用{cardName:condition.ChessID}{condition.FinishNum}张",
+    "Comment": "使用心得卡"
+  },
+  {
+    "Id": 24,
+    "ConditionType": "UsedIPIDFinshScript",
+    "DescTemplate": "使用{condition.IpidNum}名选手完成{scriptName:condition.ScriptID}",
+    "Comment": "角色数量"
+  },
+  {
+    "Id": 25,
+    "ConditionType": "VtuberOutSiderBattleCondition",
+    "DescTemplate": "{ipName:condition.IpId}必须出战",
+    "Comment": "出战必选角色"
+  },
+  {
+    "Id": 26,
+    "ConditionType": "VtuberOutSiderBattleStory",
+    "DescTemplate": "完成{ipName:condition.IpId}的宿舍战斗剧情{condition.BattleStoryId}",
+    "Comment": "角色宿舍战斗剧情"
+  },
+  {
+    "Id": 27,
+    "ConditionType": "VtuberOutSiderFavorability",
+    "DescTemplate": "{ipName:condition.IpId}的宿舍好感度达到{condition.FavorabilityLevel}级",
+    "Comment": "角色宿舍好感度"
+  }
+]

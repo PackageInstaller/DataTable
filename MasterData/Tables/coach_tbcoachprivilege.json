@@ -1,0 +1,218 @@
+[
+  {
+    "ID": 100001,
+    "NameTextID": 300079,
+    "DescriptionTextID": 300091,
+    "UnlockCoachLevel": 8,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 1,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.PhysicalRecoverSpeed",
+      "SpeedParam": 2
+    }
+  },
+  {
+    "ID": 100002,
+    "NameTextID": 300080,
+    "DescriptionTextID": 300092,
+    "UnlockCoachLevel": 7,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 1,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.PhysicalMaxLimit",
+      "AddPoint": 10
+    }
+  },
+  {
+    "ID": 100003,
+    "NameTextID": 300082,
+    "DescriptionTextID": 300094,
+    "UnlockCoachLevel": 1,
+    "PrivilegeCountCost": 0,
+    "PrivilegePointCost": 0,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.SupplyDeliveryLimitIncrease",
+      "AddPoint": 2
+    }
+  },
+  {
+    "ID": 100004,
+    "NameTextID": 300083,
+    "DescriptionTextID": 300095,
+    "UnlockCoachLevel": 5,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 1,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.FanBadgeExpBoost",
+      "AddPoint": 1500
+    }
+  },
+  {
+    "ID": 100005,
+    "NameTextID": 300084,
+    "DescriptionTextID": 300096,
+    "UnlockCoachLevel": 20,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 2,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.GloryMemoryTeamSlotLimitIncrease",
+      "AddPoint": 1
+    }
+  },
+  {
+    "ID": 100006,
+    "NameTextID": 300085,
+    "DescriptionTextID": 300097,
+    "UnlockCoachLevel": 24,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 2,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.InsightCardPrivilegeBagUnlocked",
+      "AddPoint": 1
+    }
+  },
+  {
+    "ID": 100007,
+    "NameTextID": 300086,
+    "DescriptionTextID": 300098,
+    "UnlockCoachLevel": 10,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 2,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.AffectionGainBoost",
+      "AddPoint": 1000
+    }
+  },
+  {
+    "ID": 100008,
+    "NameTextID": 300087,
+    "DescriptionTextID": 300099,
+    "UnlockCoachLevel": 14,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 3,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.ProtocolCardExpGainBoost",
+      "AddPoint": 2500
+    }
+  },
+  {
+    "ID": 100009,
+    "NameTextID": 300088,
+    "DescriptionTextID": 300152,
+    "UnlockCoachLevel": 2,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 3,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.InstantModeChallengeCountIncrease",
+      "AddPoint": 1
+    }
+  },
+  {
+    "ID": 100010,
+    "NameTextID": 300089,
+    "DescriptionTextID": 300153,
+    "UnlockCoachLevel": 30,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 3,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.QuickChallengeTimeReduction",
+      "AddPoint": 300
+    }
+  },
+  {
+    "ID": 100011,
+    "NameTextID": 300090,
+    "DescriptionTextID": 300154,
+    "UnlockCoachLevel": 35,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 3,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.ProtocolCardSkillExclusiveEnergyLimit",
+      "AddPoint": 1
+    }
+  },
+  {
+    "ID": 100012,
+    "NameTextID": 300196,
+    "DescriptionTextID": 300092,
+    "UnlockCoachLevel": 16,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 1,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.PhysicalMaxLimit",
+      "AddPoint": 10
+    }
+  },
+  {
+    "ID": 100013,
+    "NameTextID": 300197,
+    "DescriptionTextID": 300092,
+    "UnlockCoachLevel": 28,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 1,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.PhysicalMaxLimit",
+      "AddPoint": 10
+    }
+  },
+  {
+    "ID": 100014,
+    "NameTextID": 300198,
+    "DescriptionTextID": 300092,
+    "UnlockCoachLevel": 32,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 1,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.PhysicalMaxLimit",
+      "AddPoint": 10
+    }
+  },
+  {
+    "ID": 100015,
+    "NameTextID": 300490,
+    "DescriptionTextID": 300094,
+    "UnlockCoachLevel": 12,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 2,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.SupplyDeliveryLimitIncrease",
+      "AddPoint": 1
+    }
+  },
+  {
+    "ID": 100016,
+    "NameTextID": 300491,
+    "DescriptionTextID": 300095,
+    "UnlockCoachLevel": 18,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 2,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.FanBadgeExpBoost",
+      "AddPoint": 1500
+    }
+  },
+  {
+    "ID": 100017,
+    "NameTextID": 300492,
+    "DescriptionTextID": 300098,
+    "UnlockCoachLevel": 22,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 2,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.AffectionGainBoost",
+      "AddPoint": 1000
+    }
+  },
+  {
+    "ID": 100018,
+    "NameTextID": 300493,
+    "DescriptionTextID": 300099,
+    "UnlockCoachLevel": 26,
+    "PrivilegeCountCost": 1,
+    "PrivilegePointCost": 3,
+    "PrivilegeEffect": {
+      "$type": "cfg.Coach.ProtocolCardExpGainBoost",
+      "AddPoint": 2500
+    }
+  }
+]

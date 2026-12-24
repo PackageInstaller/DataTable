@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "match_keyword": "Threadripper",
+    "min_threads": 64,
+    "grade": 5
+  },
+  {
+    "id": 2,
+    "match_keyword": "Threadripper",
+    "min_threads": 48,
+    "grade": 4
+  },
+  {
+    "id": 3,
+    "match_keyword": "Threadripper",
+    "min_threads": 24,
+    "grade": 3
+  },
+  {
+    "id": 4,
+    "match_keyword": "Threadripper",
+    "min_threads": 0,
+    "grade": 2
+  },
+  {
+    "id": 5,
+    "match_keyword": "Xeon",
+    "min_threads": 0,
+    "grade": 1
+  },
+  {
+    "id": 6,
+    "match_keyword": "EPYC",
+    "min_threads": 0,
+    "grade": 1
+  }
+]

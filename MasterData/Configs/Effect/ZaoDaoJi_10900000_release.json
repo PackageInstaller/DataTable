@@ -1,0 +1,1848 @@
+{
+  "groups": [
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Attack04_LM_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Attack04_LM_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Attack04_LR_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Attack04_LR_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "EnterTime": 0.23333333432674408,
+          "EnterFrame": 14,
+          "Duration": 5.133333683013916,
+          "addressablePath": "Effects/Eff_ZaoDaoJi_10900000_Attack04_LR_02_Daoguang01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        },
+        {
+          "EnterTime": 0.46666666865348816,
+          "EnterFrame": 28,
+          "Duration": 4.900000095367432,
+          "addressablePath": "Effects/Eff_ZaoDaoJi_10900000_Attack04_LR_02_Daoguang02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "cameraJointVfx": false,
+          "LeaveFrameWhenUnLockAxis": 0,
+          "uiJointVfx": false,
+          "ClipInTime": 0.0,
+          "ClipInFrame": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Attack04_RL_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Attack04_RM_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Attack07",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_EvadeJumpB_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_EvadeJumpF_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_EvadeL_Back_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_EvadeL_Front_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_EvadeL_Left_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_EvadeL_Right_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_FIdleToIdle",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReady0_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReady4L_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReady4R_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyA1_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyA1ToA2_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyA2_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyA2ToA1_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyA2ToA3_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyA2ToA4_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyA3_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyA3ToA2_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyB1_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyB1ToB2_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyB2_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyB2ToB1_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyB2ToB3_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyB3ToB2_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyC1_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyC1ToC2_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyC2_01_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyC2ToC1_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyC2ToC3_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_GameReadyC3ToC2_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFly01_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFly01_Failling_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFly01_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFly01_Turn",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFly01_Up_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFly02_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFly02_Turn",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFly02_Up_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFly03_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFly03_Turn",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFly03_Up_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFly04_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFly04_Turn",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFly04_Up_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFlyLand_Back_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFlyLand_Back_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitFlyLand_Front_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitGeDangAttackD_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitGeDangAttackL_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitGeDangAttackR_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitGeDangAttackU_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitGeDangH_01_Down",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitGeDangH_01_Middle",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitGeDangH_01_Up",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitGeDangL_01_Down",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitGeDangL_01_Middle",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitGeDangL_01_Up",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitH_BackDown_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitH_BackLeft_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitH_BackLeft_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitH_BackRight_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitH_BackRight_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitH_BackUp_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitH_FrontDown_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitH_FrontUp_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitKneelDown_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitKneelDown_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitKneelDown_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitL_BackDown_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitL_BackLeft_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitL_BackLeft_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitL_BackRight_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitL_BackRight_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitL_BackUp_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitL_FrontDown_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitL_FrontUp_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_HitStun_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_KnifeLoopLR_01_L_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_KnifeLoopLR_01_L_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_KnifeLoopLR_01_L_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_KnifeLoopLR_01_R_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_KnifeLoopLR_01_R_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_KnifeLoopLR_01_R_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_KnifeLoopUD_01_D_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_KnifeLoopUD_01_D_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_KnifeLoopUD_01_D_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_KnifeLoopUD_01_U_End",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_KnifeLoopUD_01_U_Loop",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_KnifeLoopUD_01_U_Start",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Skill04_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Skill04_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Skill04_03",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Skill04_04",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Skill06_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Skill06_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Skill07_01",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Skill07_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    },
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": "ZaoDaoJi_10900000_Skill09_02",
+        "timelineName": "",
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": ""
+      },
+      "materialClipDatas": null,
+      "carrierEffectDatas": null
+    }
+  ]
+}

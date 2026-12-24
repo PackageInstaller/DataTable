@@ -1,0 +1,192 @@
+{
+  "assemblies": {
+    "Game.Battle.Model": {
+      "const_total": 12733,
+      "const_subst": 391671,
+      "int_folds": 33472,
+      "dispatch_defs": 4414,
+      "proxy_calls": 157580,
+      "proxy_resolved": 157580,
+      "proxy_unresolved": 0,
+      "classes_removed": 18,
+      "flattened": 2526,
+      "const_decrypted": 12733,
+      "flatten_skipped": 8487,
+      "stats_scope": "full_run_plus_residual_fix"
+    },
+    "Game.Function": {
+      "const_total": 932,
+      "const_subst": 0,
+      "int_folds": 0,
+      "dispatch_defs": 2654,
+      "proxy_calls": 9,
+      "proxy_resolved": 9,
+      "proxy_unresolved": 0,
+      "classes_removed": 1,
+      "flattened": 0,
+      "flatten_skipped": 1992,
+      "const_decrypted": 932,
+      "stats_scope": "residual_rerun_only",
+      "note": "常量/大部分代理/平坦化在批量轮次完成；最后残余代理调用 40 个已全部展开"
+    },
+    "Game.FunctionView": {
+      "const_total": 2796,
+      "const_subst": 0,
+      "int_folds": 0,
+      "dispatch_defs": 2233,
+      "proxy_calls": 3,
+      "proxy_resolved": 3,
+      "proxy_unresolved": 0,
+      "classes_removed": 1,
+      "flattened": 0,
+      "flatten_skipped": 2171,
+      "const_decrypted": 2796,
+      "stats_scope": "residual_rerun_only",
+      "note": "最后残余代理调用 3 个已全部展开"
+    },
+    "Game.Mono": {
+      "const_total": 429,
+      "const_subst": 0,
+      "int_folds": 0,
+      "dispatch_defs": 1404,
+      "proxy_calls": 7,
+      "proxy_resolved": 7,
+      "proxy_unresolved": 0,
+      "classes_removed": 1,
+      "flattened": 0,
+      "flatten_skipped": 1446,
+      "const_decrypted": 429,
+      "stats_scope": "residual_rerun_only",
+      "note": "最后残余代理调用 35 个已全部展开"
+    },
+    "Game.UI.Function": {
+      "const_total": 3967,
+      "const_subst": 346812,
+      "int_folds": 32038,
+      "dispatch_defs": 5044,
+      "proxy_calls": 163108,
+      "proxy_resolved": 163108,
+      "proxy_unresolved": 0,
+      "classes_removed": 7,
+      "flattened": 1346,
+      "const_decrypted": 3967,
+      "flatten_skipped": 7825,
+      "stats_scope": "full_run_plus_residual_fix"
+    },
+    "StoryFlowSys": {
+      "const_total": 208,
+      "const_subst": 0,
+      "int_folds": 0,
+      "dispatch_defs": 500,
+      "proxy_calls": 6,
+      "proxy_resolved": 6,
+      "proxy_unresolved": 0,
+      "classes_removed": 1,
+      "flattened": 0,
+      "flatten_skipped": 377,
+      "const_decrypted": 208,
+      "stats_scope": "residual_rerun_only",
+      "note": "最后残余代理调用 66 个已全部展开"
+    },
+    "Game.Base": {
+      "const_total": 2811,
+      "const_subst": 58142,
+      "const_decrypted": 2811,
+      "proxy_calls": 19537,
+      "proxy_resolved": 19537,
+      "proxy_unresolved": 0,
+      "flattened": 286,
+      "classes_removed": 5,
+      "stats_scope": "recorded_full_run"
+    },
+    "Game.BaseExt": {
+      "const_total": 48,
+      "const_subst": 1629,
+      "const_decrypted": 48,
+      "proxy_calls": 514,
+      "proxy_resolved": 514,
+      "proxy_unresolved": 0,
+      "flattened": 6,
+      "stats_scope": "recorded_full_run"
+    },
+    "Game.Battle.Function": {
+      "const_total": 6739,
+      "const_subst": 78688,
+      "const_decrypted": 6739,
+      "proxy_calls": 31121,
+      "proxy_resolved": 31121,
+      "proxy_unresolved": 0,
+      "flattened": 37,
+      "classes_removed": 10,
+      "stats_scope": "recorded_full_run"
+    },
+    "Game.ModelView": {
+      "const_total": 1935,
+      "const_subst": 138480,
+      "const_decrypted": 1935,
+      "proxy_calls": 50432,
+      "proxy_resolved": 50432,
+      "proxy_unresolved": 0,
+      "flattened": 1237,
+      "int_folds": 10778,
+      "classes_removed": 4,
+      "stats_scope": "recorded_full_run"
+    },
+    "Game.BattleAPI": {
+      "const_total": 255,
+      "const_decrypted": 255,
+      "stats_scope": "const_count_from_obfuz_workdir",
+      "note": "输出已确认无 $Obfuz 残留；本轮未逐项记录常量替换/ProxyCall 次数"
+    },
+    "Game.Foundation": {
+      "const_total": 19,
+      "const_decrypted": 19,
+      "stats_scope": "const_count_from_obfuz_workdir",
+      "note": "输出已确认无 $Obfuz 残留；本轮未逐项记录常量替换/ProxyCall 次数"
+    },
+    "Game.Model": {
+      "const_total": 1127,
+      "const_decrypted": 1127,
+      "stats_scope": "const_count_from_obfuz_workdir",
+      "note": "输出已确认无 $Obfuz 残留；本轮未逐项记录常量替换/ProxyCall 次数"
+    },
+    "Game.RenderCore.Extends": {
+      "const_total": 298,
+      "const_decrypted": 298,
+      "stats_scope": "const_count_from_obfuz_workdir",
+      "note": "输出已确认无 $Obfuz 残留；本轮未逐项记录常量替换/ProxyCall 次数"
+    },
+    "Game.RenderCore.Extends.Event": {
+      "const_total": 10,
+      "const_decrypted": 10,
+      "stats_scope": "const_count_from_obfuz_workdir",
+      "note": "输出已确认无 $Obfuz 残留；本轮未逐项记录常量替换/ProxyCall 次数"
+    },
+    "Game.RenderCore.Runtime": {
+      "const_total": 212,
+      "const_decrypted": 212,
+      "stats_scope": "const_count_from_obfuz_workdir",
+      "note": "输出已确认无 $Obfuz 残留；本轮未逐项记录常量替换/ProxyCall 次数"
+    },
+    "Game.UI.Model": {
+      "const_total": 78,
+      "const_decrypted": 78,
+      "stats_scope": "const_count_from_obfuz_workdir",
+      "note": "输出已确认无 $Obfuz 残留；本轮未逐项记录常量替换/ProxyCall 次数"
+    }
+  },
+  "totals": {
+    "obfuz_assemblies": 17,
+    "constants_total_unique": 34597,
+    "const_subst_recorded": 1015422,
+    "proxy_calls_resolved_recorded": 422282,
+    "flattened_recorded": 5438,
+    "residual_obfuz_tokens_all_files": 0,
+    "residual_proxy_dispatch_calls_all_files": 0,
+    "remaining_while_switch_all_files": 32733,
+    "ilspy_undecodable_members": 1,
+    "note": "常数唯一数 34,597 覆盖全部 17 个含 Obfuz 程序集（15 个工作目录请求 + Battle.Model 12,733 + UI.Function 3,967）。const_subst/proxy_calls_resolved/flattened 仅汇总了有完整或接近完整记录的 6 个主要程序集；其余 11 个程序集最终输出均已通过全量 $Obfuz 残留扫描。"
+  },
+  "elapsed_sec": 355.2,
+  "generated_at": "2026-12-24T16:16:48"
+}

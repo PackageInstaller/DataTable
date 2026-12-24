@@ -1,0 +1,954 @@
+[
+  {
+    "ID": 2000,
+    "Emote": "Emote_Idle",
+    "Detail": "待机",
+    "Type": "Purpose",
+    "Sentiment": "Common"
+  },
+  {
+    "ID": 2100,
+    "Emote": "Emote_Angry",
+    "Detail": "生气",
+    "Type": "Mood",
+    "Sentiment": "Angry"
+  },
+  {
+    "ID": 2200,
+    "Emote": "Emote_Sad",
+    "Detail": "悲伤",
+    "Type": "Mood",
+    "Sentiment": "Sad"
+  },
+  {
+    "ID": 2400,
+    "Emote": "Emote_Afraid",
+    "Detail": "恐惧",
+    "Type": "Mood",
+    "Sentiment": "Afraid"
+  },
+  {
+    "ID": 2500,
+    "Emote": "Emote_Cry",
+    "Detail": "哭泣",
+    "Type": "Purpose",
+    "Sentiment": "Sad"
+  },
+  {
+    "ID": 2700,
+    "Emote": "Emote_Talk",
+    "Detail": "说话",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 2800,
+    "Emote": "Emote_No",
+    "Detail": "拒绝",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 2900,
+    "Emote": "Emote_Bye",
+    "Detail": "再见",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 3000,
+    "Emote": "Emote_Listen",
+    "Detail": "倾听",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 3200,
+    "Emote": "Emote_Power",
+    "Detail": "有干劲",
+    "Type": "Mood",
+    "Sentiment": "Power"
+  },
+  {
+    "ID": 3300,
+    "Emote": "Emote_Balance",
+    "Detail": "平衡",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 3400,
+    "Emote": "Emote_Tired",
+    "Detail": "劳累",
+    "Type": "Mood",
+    "Sentiment": "Tired"
+  },
+  {
+    "ID": 3500,
+    "Emote": "Emote_Look",
+    "Detail": "四处看，观望",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 3600,
+    "Emote": "Emote_Agree",
+    "Detail": "同意",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 3700,
+    "Emote": "Emote_Tease",
+    "Detail": "戏弄",
+    "Type": "Purpose",
+    "Sentiment": "Tease"
+  },
+  {
+    "ID": 3800,
+    "Emote": "Emote_Read",
+    "Detail": "阅读",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 3900,
+    "Emote": "Emote_Flattery",
+    "Detail": "献媚",
+    "Type": "Mood",
+    "Sentiment": "Flattery"
+  },
+  {
+    "ID": 4000,
+    "Emote": "Emote_Deliver",
+    "Detail": "递东西",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 4100,
+    "Emote": "Emote_Sigh",
+    "Detail": "叹气",
+    "Type": "Purpose",
+    "Sentiment": "Sad"
+  },
+  {
+    "ID": 4200,
+    "Emote": "Emote_Think",
+    "Detail": "思考",
+    "Type": "Purpose",
+    "Sentiment": "Think"
+  },
+  {
+    "ID": 4300,
+    "Emote": "Emote_Feelling",
+    "Detail": "察觉",
+    "Type": "Purpose",
+    "Sentiment": "Amazed"
+  },
+  {
+    "ID": 4400,
+    "Emote": "Emote_Pray",
+    "Detail": "祈祷",
+    "Type": "Purpose",
+    "Sentiment": "Panic"
+  },
+  {
+    "ID": 4500,
+    "Emote": "Emote_ReachOut",
+    "Detail": "伸手",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 4600,
+    "Emote": "Emote_Bow",
+    "Detail": "鞠躬",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 4700,
+    "Emote": "Emote_Amazed",
+    "Detail": "惊讶",
+    "Type": "Purpose",
+    "Sentiment": "Amazed"
+  },
+  {
+    "ID": 4800,
+    "Emote": "Emote_Perk",
+    "Detail": "振作",
+    "Type": "Purpose",
+    "Sentiment": "Power"
+  },
+  {
+    "ID": 4900,
+    "Emote": "Emote_Tumble",
+    "Detail": "冒失摔倒",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 5000,
+    "Emote": "Emote_Laugh",
+    "Detail": "笑",
+    "Type": "Purpose",
+    "Sentiment": "Laugh"
+  },
+  {
+    "ID": 5100,
+    "Emote": "Emote_Pointing",
+    "Detail": "指",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 5200,
+    "Emote": "Emote_Grimace",
+    "Detail": "搞怪",
+    "Type": "Purpose",
+    "Sentiment": "Sly"
+  },
+  {
+    "ID": 5300,
+    "Emote": "Emote_Lazy",
+    "Detail": "慵懒",
+    "Type": "Purpose",
+    "Sentiment": "Lazy"
+  },
+  {
+    "ID": 5400,
+    "Emote": "Emote_Coquetry",
+    "Detail": "撒娇",
+    "Type": "Purpose",
+    "Sentiment": "Coquetry"
+  },
+  {
+    "ID": 5500,
+    "Emote": "Emote_Stand",
+    "Detail": "站",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 5600,
+    "Emote": "Emote_Trouble",
+    "Detail": "烦恼",
+    "Type": "Mood",
+    "Sentiment": "Trouble"
+  },
+  {
+    "ID": 5700,
+    "Emote": "Emote_Petting",
+    "Detail": "抚摸",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 5800,
+    "Emote": "Emote_Staring",
+    "Detail": "盯视",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 5900,
+    "Emote": "Emote_Fall",
+    "Detail": "倒下",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 6000,
+    "Emote": "Emote_Shy",
+    "Detail": "害羞",
+    "Type": "Mood",
+    "Sentiment": "Shy"
+  },
+  {
+    "ID": 6100,
+    "Emote": "Emote_Running",
+    "Detail": "跑步",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 6200,
+    "Emote": "Emote_Stick",
+    "Detail": "被捏住",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 6300,
+    "Emote": "Emote_Request",
+    "Detail": "拜托",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 6500,
+    "Emote": "Emote_Confident",
+    "Detail": "自信",
+    "Type": "Purpose",
+    "Sentiment": "Confident"
+  },
+  {
+    "ID": 6600,
+    "Emote": "Emote_Fistfight",
+    "Detail": "格斗",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 6700,
+    "Emote": "Emote_Drink",
+    "Detail": "喝水",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 6800,
+    "Emote": "Emote_Walk",
+    "Detail": "走",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 6900,
+    "Emote": "Emote_OneOff",
+    "Detail": "定制",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 7000,
+    "Emote": "Emote_Phoneon",
+    "Detail": "接电话",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 7100,
+    "Emote": "Emote_PhoneTalk",
+    "Detail": "讲电话",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 7200,
+    "Emote": "Emote_Phoneshow",
+    "Detail": "展示电话",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 7300,
+    "Emote": "Emote_Dance",
+    "Detail": "跳舞",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 7400,
+    "Emote": "Emote_PhoneOff",
+    "Detail": "挂电话",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 7500,
+    "Emote": "Emote_OpenDoor",
+    "Detail": "开门",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 7600,
+    "Emote": "Emote_Enter",
+    "Detail": "入场",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 7700,
+    "Emote": "Emote_Exit",
+    "Detail": "退场",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 7800,
+    "Emote": "Emote_Turn",
+    "Detail": "转向",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 7900,
+    "Emote": "Emote_Breath",
+    "Detail": "呼吸",
+    "Type": "Mood",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 8000,
+    "Emote": "Emote_LongTalkBreath",
+    "Detail": "长时间说话",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 8100,
+    "Emote": "Emote_Singshow",
+    "Detail": "歌唱秀",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 8200,
+    "Emote": "Emote_Sit",
+    "Detail": "坐下",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 8300,
+    "Emote": "Emote_Standup",
+    "Detail": "站起来",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 8400,
+    "Emote": "Emote_Stretch",
+    "Detail": "拉伸",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 8500,
+    "Emote": "Emote_AllPhoneTalk",
+    "Detail": "完整讲电话",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 8600,
+    "Emote": "Emote_LookScreen",
+    "Detail": "看屏幕",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 8700,
+    "Emote": "Emote_LookBack",
+    "Detail": "回头看",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 8800,
+    "Emote": "Emote_LookDown",
+    "Detail": "向下看",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 8900,
+    "Emote": "Emote_LookUp",
+    "Detail": "向上看",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 9000,
+    "Emote": "Emote_PhoneUse",
+    "Detail": "使用手机",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 10000,
+    "Emote": "Emote_LongIdle",
+    "Detail": "长待机",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 10200,
+    "Emote": "Emote_Check",
+    "Detail": "检查",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 10300,
+    "Emote": "Emote_Fitness",
+    "Detail": "健身",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 10400,
+    "Emote": "Emote_Punch",
+    "Detail": "击拳",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 10500,
+    "Emote": "Emote_PlayGames",
+    "Detail": "玩游戏",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 10600,
+    "Emote": "Emote_TakePhotos",
+    "Detail": "拍照",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 10700,
+    "Emote": "Emote_PlayComputer",
+    "Detail": "玩电脑",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 10800,
+    "Emote": "Emote_LiveBroadcast",
+    "Detail": "直播",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 10900,
+    "Emote": "Emote_GroupPhoto",
+    "Detail": "合照",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 11000,
+    "Emote": "Emote_SettlementInterface",
+    "Detail": "结算界面",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 11100,
+    "Emote": "Emote_Investigate",
+    "Detail": "调查",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 11200,
+    "Emote": "Emote_SpecialEvents",
+    "Detail": "特殊事件",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 11300,
+    "Emote": "Emote_BoardGame",
+    "Detail": "桌游",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 11400,
+    "Emote": "Emote_Relax",
+    "Detail": "休息",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 2,
+    "Emote": "Emote_ShakeHead",
+    "Detail": "摇头晃脑",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 3,
+    "Emote": "Emote_ReportEnd",
+    "Detail": "战斗结束",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 4,
+    "Emote": "Emote_ReportStart",
+    "Detail": "战斗开始",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 5,
+    "Emote": "Emote_Wave",
+    "Detail": "挥手",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 6,
+    "Emote": "Emote_Panic",
+    "Detail": "惊慌",
+    "Type": "Mood",
+    "Sentiment": "Panic"
+  },
+  {
+    "ID": 7,
+    "Emote": "Emote_Rage",
+    "Detail": "愤怒",
+    "Type": "Mood",
+    "Sentiment": "Rage"
+  },
+  {
+    "ID": 11500,
+    "Emote": "Emote_HandOnly",
+    "Detail": "手部挂点",
+    "Type": "Purpose",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 11600,
+    "Emote": "Emote_BaseRoom",
+    "Detail": "地点-基地室",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 11700,
+    "Emote": "Emote_GroupLiveRoom",
+    "Detail": "地点-团播室",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 11800,
+    "Emote": "Emote_Street",
+    "Detail": "地点-街道",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 11900,
+    "Emote": "Emote_Rooftop",
+    "Detail": "地点-天台",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 12000,
+    "Emote": "Emote_Bases",
+    "Detail": "地点-休息室",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 12100,
+    "Emote": "Emote_Hall",
+    "Detail": "地点-客厅",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 12200,
+    "Emote": "Emote_TriggerIdle",
+    "Detail": "触发待机",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 12300,
+    "Emote": "Emote_TriggerIdle_2",
+    "Detail": "触发待机_2",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 12400,
+    "Emote": "Emote_TriggerIdle_3",
+    "Detail": "触发待机_3",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 12500,
+    "Emote": "Emote_RecordingStudio",
+    "Detail": "地点-录音棚",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 12600,
+    "Emote": "Emote_Room",
+    "Detail": "地点-房间",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 12700,
+    "Emote": "Emote_Waitingroom",
+    "Detail": "地点-备战室",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 12800,
+    "Emote": "Emote_fightUi",
+    "Detail": "地点-战前界面",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 12900,
+    "Emote": "Emote_TacticsSpace",
+    "Detail": "地点-战术空间",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 13000,
+    "Emote": "Emote_CounselingRoom",
+    "Detail": "地点-心理咨询室",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 13100,
+    "Emote": "Emote_QihaiRoom",
+    "Detail": "地点-七海房间",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 13200,
+    "Emote": "Emote_XingTongRoom",
+    "Detail": "地点-星瞳房间",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 13300,
+    "Emote": "Emote_PlayingField",
+    "Detail": "地点-赛场",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 13400,
+    "Emote": "Emote_Beach",
+    "Detail": "地点_海滩",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 13500,
+    "Emote": "Emote_2LArea",
+    "Detail": "地点_二楼娱乐区",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 13600,
+    "Emote": "Emote_NaLuLuRoom",
+    "Detail": "地点_Nalulu房间",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 13700,
+    "Emote": "Emote_InterviewRoom",
+    "Detail": "地点_采访间",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 13800,
+    "Emote": "Emote_BaseRoom_2",
+    "Detail": "地点-基地室_2",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 13900,
+    "Emote": "Emote_Sofa",
+    "Detail": "地点-沙发",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 14000,
+    "Emote": "Emote_DongAiLiRoom",
+    "Detail": "地点-东爱璃房间",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 14100,
+    "Emote": "Emote_TaFeiRoom",
+    "Detail": "地点-塔菲房间",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 14200,
+    "Emote": "Emote_ShanBaoRoom",
+    "Detail": "地点-扇宝房间",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 14300,
+    "Emote": "Emote_BaiShenYaoRoom",
+    "Detail": "地点-白神遥房间",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 14400,
+    "Emote": "Emote_TianDouRoom",
+    "Detail": "地点-恬豆房间",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 14500,
+    "Emote": "Emote_XiyunBuilding",
+    "Detail": "地点_禧运楼",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 14600,
+    "Emote": "Emote_Gym",
+    "Detail": "地点_健身房",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 14700,
+    "Emote": "Emote_Library",
+    "Detail": "地点_图书馆阅读区",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 14800,
+    "Emote": "Emote_Rooftop_2",
+    "Detail": "地点-天台_2",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 14900,
+    "Emote": "Emote_BaseRoom_3",
+    "Detail": "地点-基地室_3",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 15000,
+    "Emote": "Emote_GirlGroup",
+    "Detail": "C+B女团本",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 15100,
+    "Emote": "Emote_GirlGroup_2",
+    "Detail": "C+B女团本_2",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 15200,
+    "Emote": "Emote_GirlGroup_3",
+    "Detail": "C+B女团本_3",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 15300,
+    "Emote": "Emote_GirlGroup_4",
+    "Detail": "C+B女团本_4",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 15400,
+    "Emote": "Emote_Hud",
+    "Detail": "主界面",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 15500,
+    "Emote": "Emote_Hud_2",
+    "Detail": "主界面_2",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 15600,
+    "Emote": "Emote_Hud_3",
+    "Detail": "主界面_3",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 15700,
+    "Emote": "Emote_XingTong",
+    "Detail": "星瞳个人",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 15800,
+    "Emote": "Emote_Prologue",
+    "Detail": "序章",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 15900,
+    "Emote": "Emote_Playing",
+    "Detail": "玩法",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 16000,
+    "Emote": "Emote_Sch",
+    "Detail": "养成动画",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 16100,
+    "Emote": "Emote_Sch_2",
+    "Detail": "养成动画_2",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 16300,
+    "Emote": "Emote_Dorm",
+    "Detail": "宿舍",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  },
+  {
+    "ID": 16400,
+    "Emote": "Emote_WinFlr",
+    "Detail": "胜利失败",
+    "Type": "GamePlay",
+    "Sentiment": "Other"
+  }
+]

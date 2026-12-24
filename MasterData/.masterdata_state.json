@@ -1,0 +1,117 @@
+{
+  "updated_at": "2026-12-24 16:55:14",
+  "assets_dir": "/home/rikka/DataTable/VirtualCircle/Assets",
+  "stats": {
+    "tables": {
+      "total_tables": 342,
+      "data_files": 342,
+      "ok": 0,
+      "skip": 342,
+      "fail": 0,
+      "missing": 0,
+      "total_rows": 70850,
+      "enums": 290,
+      "failures": []
+    },
+    "configs": {
+      "assets_dir": "/home/rikka/DataTable/VirtualCircle/Assets/GameCfg",
+      "out_dir": "/home/rikka/DataTable/VirtualCircle/MasterData/Configs",
+      "total": 4910,
+      "success": 0,
+      "failed": 0,
+      "skipped": 13106,
+      "categories": {
+        "BehaviorTree": {
+          "total": 1,
+          "success": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "Buff": {
+          "total": 807,
+          "success": 0,
+          "failed": 0,
+          "skipped": 807
+        },
+        "Cutscene": {
+          "total": 31,
+          "success": 0,
+          "failed": 0,
+          "skipped": 31
+        },
+        "Effect": {
+          "total": 17,
+          "success": 0,
+          "failed": 0,
+          "skipped": 17
+        },
+        "FSM": {
+          "total": 3,
+          "success": 0,
+          "failed": 0,
+          "skipped": 3
+        },
+        "Macro": {
+          "total": 71,
+          "success": 0,
+          "failed": 0,
+          "skipped": 71
+        },
+        "NewbieGuide": {
+          "total": 218,
+          "success": 0,
+          "failed": 0,
+          "skipped": 218
+        },
+        "ResourceMapping": {
+          "total": 1,
+          "success": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "Skill": {
+          "total": 524,
+          "success": 0,
+          "failed": 0,
+          "skipped": 524
+        },
+        "SkillBoard": {
+          "total": 1613,
+          "success": 0,
+          "failed": 0,
+          "skipped": 1613
+        },
+        "Story": {
+          "total": 1521,
+          "success": 0,
+          "failed": 0,
+          "skipped": 1521
+        },
+        "StoryTree": {
+          "total": 4,
+          "success": 0,
+          "failed": 0,
+          "skipped": 4
+        },
+        "Terrain": {
+          "total": 99,
+          "success": 0,
+          "failed": 0,
+          "skipped": 99
+        }
+      },
+      "elapsed_sec": 0.25,
+      "failure_total": 0
+    },
+    "extra_configs": {
+      "out_dir": "/home/rikka/DataTable/VirtualCircle/MasterData/ExtraConfigs",
+      "loose_json": 0,
+      "bin_data_textassets": 0,
+      "bundle_textassets": 0,
+      "scriptable_objects": 0,
+      "skipped_lua": 0,
+      "errors": 0
+    },
+    "lua_rc": 1
+  }
+}

@@ -1,0 +1,2618 @@
+[
+  {
+    "id": 1,
+    "grade": 5,
+    "match_name": "Ryzen 7 9700X",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 2,
+    "grade": 5,
+    "match_name": "Ryzen 9 9950X3D",
+    "base_freq": 4.300000190734863
+  },
+  {
+    "id": 3,
+    "grade": 5,
+    "match_name": "Ryzen 9 9955HX",
+    "base_freq": 2.5
+  },
+  {
+    "id": 4,
+    "grade": 5,
+    "match_name": "Ryzen 9 9955HX3D",
+    "base_freq": 2.5
+  },
+  {
+    "id": 5,
+    "grade": 5,
+    "match_name": "i7-14700HX",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 6,
+    "grade": 5,
+    "match_name": "i7-14700KF",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 7,
+    "grade": 5,
+    "match_name": "i9-13900K",
+    "base_freq": 3.0
+  },
+  {
+    "id": 8,
+    "grade": 4,
+    "match_name": "Ryzen 5 7600X",
+    "base_freq": 4.699999809265137
+  },
+  {
+    "id": 9,
+    "grade": 4,
+    "match_name": "Ryzen 5 9600X",
+    "base_freq": 3.9000000953674316
+  },
+  {
+    "id": 10,
+    "grade": 4,
+    "match_name": "Ryzen 7 7700",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 11,
+    "grade": 4,
+    "match_name": "Ryzen 7 9800X3D",
+    "base_freq": 4.699999809265137
+  },
+  {
+    "id": 12,
+    "grade": 4,
+    "match_name": "Ultra 7 265K",
+    "base_freq": 3.9000000953674316
+  },
+  {
+    "id": 13,
+    "grade": 4,
+    "match_name": "Ultra 7 265KF",
+    "base_freq": 3.9000000953674316
+  },
+  {
+    "id": 14,
+    "grade": 4,
+    "match_name": "i7-13700K",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 15,
+    "grade": 4,
+    "match_name": "i7-14700F",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 16,
+    "grade": 4,
+    "match_name": "i7-14790F",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 17,
+    "grade": 3,
+    "match_name": "Ryzen 5 7600",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 18,
+    "grade": 3,
+    "match_name": "Ryzen 7 7800X3D",
+    "base_freq": 4.199999809265137
+  },
+  {
+    "id": 19,
+    "grade": 3,
+    "match_name": "Ultra 5 245KF",
+    "base_freq": 4.199999809265137
+  },
+  {
+    "id": 20,
+    "grade": 3,
+    "match_name": "i5-14600K",
+    "base_freq": 3.5
+  },
+  {
+    "id": 21,
+    "grade": 3,
+    "match_name": "i5-14600KF",
+    "base_freq": 3.5
+  },
+  {
+    "id": 22,
+    "grade": 3,
+    "match_name": "i7-13700",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 23,
+    "grade": 3,
+    "match_name": "i7-13700F",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 24,
+    "grade": 3,
+    "match_name": "i7-13790F",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 25,
+    "grade": 3,
+    "match_name": "i9-12900KF",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 26,
+    "grade": 2,
+    "match_name": "Ryzen 5 7500F",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 27,
+    "grade": 2,
+    "match_name": "Ryzen 5 7600X3D",
+    "base_freq": 4.099999904632568
+  },
+  {
+    "id": 28,
+    "grade": 2,
+    "match_name": "i5-13600KF",
+    "base_freq": 3.5
+  },
+  {
+    "id": 29,
+    "grade": 2,
+    "match_name": "i7-12700KF",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 30,
+    "grade": 1,
+    "match_name": "E5-2676 v3",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 31,
+    "grade": 1,
+    "match_name": "Ryzen 5 2600",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 32,
+    "grade": 1,
+    "match_name": "Ryzen 5 3600",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 33,
+    "grade": 1,
+    "match_name": "Ryzen 5 5600",
+    "base_freq": 3.5
+  },
+  {
+    "id": 34,
+    "grade": 1,
+    "match_name": "Ryzen 5 5600G",
+    "base_freq": 3.9000000953674316
+  },
+  {
+    "id": 35,
+    "grade": 1,
+    "match_name": "Ryzen 5 5600GT",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 36,
+    "grade": 1,
+    "match_name": "Ryzen 5 5600X",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 37,
+    "grade": 1,
+    "match_name": "Ryzen 5 6600H",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 38,
+    "grade": 1,
+    "match_name": "Ryzen 7 5700X",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 39,
+    "grade": 1,
+    "match_name": "Ryzen 7 5700X3D",
+    "base_freq": 3.0
+  },
+  {
+    "id": 40,
+    "grade": 1,
+    "match_name": "Ryzen 7 7435HS",
+    "base_freq": 3.0999999046325684
+  },
+  {
+    "id": 41,
+    "grade": 1,
+    "match_name": "Ryzen 7 8745H",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 42,
+    "grade": 1,
+    "match_name": "Ryzen 7 H 255",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 43,
+    "grade": 1,
+    "match_name": "Ultra 5 230F",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 44,
+    "grade": 1,
+    "match_name": "i3-12100",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 45,
+    "grade": 1,
+    "match_name": "i3-12100F",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 46,
+    "grade": 1,
+    "match_name": "i5-10400",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 47,
+    "grade": 1,
+    "match_name": "i5-10400F",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 48,
+    "grade": 1,
+    "match_name": "i5-10600KF",
+    "base_freq": 4.099999904632568
+  },
+  {
+    "id": 49,
+    "grade": 1,
+    "match_name": "i5-11400",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 50,
+    "grade": 1,
+    "match_name": "i5-11400F",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 51,
+    "grade": 1,
+    "match_name": "i5-12400",
+    "base_freq": 2.5
+  },
+  {
+    "id": 52,
+    "grade": 1,
+    "match_name": "i5-12400F",
+    "base_freq": 2.5
+  },
+  {
+    "id": 53,
+    "grade": 1,
+    "match_name": "i5-12490F",
+    "base_freq": 3.0
+  },
+  {
+    "id": 54,
+    "grade": 1,
+    "match_name": "i5-12600KF",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 55,
+    "grade": 1,
+    "match_name": "i5-13400",
+    "base_freq": 2.5
+  },
+  {
+    "id": 56,
+    "grade": 1,
+    "match_name": "i5-13400F",
+    "base_freq": 2.5
+  },
+  {
+    "id": 57,
+    "grade": 1,
+    "match_name": "i5-13490F",
+    "base_freq": 2.5
+  },
+  {
+    "id": 58,
+    "grade": 1,
+    "match_name": "i5-14400",
+    "base_freq": 2.5
+  },
+  {
+    "id": 59,
+    "grade": 1,
+    "match_name": "i5-14400F",
+    "base_freq": 2.5
+  },
+  {
+    "id": 60,
+    "grade": 1,
+    "match_name": "i5-14490F",
+    "base_freq": 2.799999952316284
+  },
+  {
+    "id": 61,
+    "grade": 1,
+    "match_name": "i5-4670",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 62,
+    "grade": 1,
+    "match_name": "i5-4690",
+    "base_freq": 3.5
+  },
+  {
+    "id": 63,
+    "grade": 1,
+    "match_name": "i5-7500",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 64,
+    "grade": 1,
+    "match_name": "i5-8400",
+    "base_freq": 2.799999952316284
+  },
+  {
+    "id": 65,
+    "grade": 1,
+    "match_name": "i5-8500",
+    "base_freq": 3.0
+  },
+  {
+    "id": 66,
+    "grade": 1,
+    "match_name": "i5-9400F",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 67,
+    "grade": 1,
+    "match_name": "i7-10700",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 68,
+    "grade": 1,
+    "match_name": "i7-10700F",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 69,
+    "grade": 1,
+    "match_name": "i7-11700",
+    "base_freq": 2.5
+  },
+  {
+    "id": 70,
+    "grade": 1,
+    "match_name": "i7-11700F",
+    "base_freq": 2.5
+  },
+  {
+    "id": 71,
+    "grade": 1,
+    "match_name": "i7-12700",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 72,
+    "grade": 1,
+    "match_name": "i7-12700F",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 73,
+    "grade": 1,
+    "match_name": "i7-4790",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 74,
+    "grade": 1,
+    "match_name": "i7-7700",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 75,
+    "grade": 1,
+    "match_name": "i7-8700",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 76,
+    "grade": 1,
+    "match_name": "i7-9700",
+    "base_freq": 3.0
+  },
+  {
+    "id": 77,
+    "grade": 3,
+    "match_name": "i7-14650HX",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 78,
+    "grade": 1,
+    "match_name": "E5-2673 v3",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 79,
+    "grade": 1,
+    "match_name": "Ryzen 7 5800H",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 80,
+    "grade": 1,
+    "match_name": "i7-13650HX",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 81,
+    "grade": 5,
+    "match_name": "i9-14900HX",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 82,
+    "grade": 1,
+    "match_name": "i7-12700H",
+    "base_freq": 4.699999809265137
+  },
+  {
+    "id": 83,
+    "grade": 1,
+    "match_name": "E3-1231 v3",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 84,
+    "grade": 1,
+    "match_name": "E5-2680 v2",
+    "base_freq": 2.799999952316284
+  },
+  {
+    "id": 85,
+    "grade": 5,
+    "match_name": "Ryzen 9 8945HX",
+    "base_freq": 2.5
+  },
+  {
+    "id": 86,
+    "grade": 1,
+    "match_name": "i7-13620H",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 87,
+    "grade": 1,
+    "match_name": "E5-2696 v3",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 88,
+    "grade": 5,
+    "match_name": "Ryzen 9 7945HX",
+    "base_freq": 2.5
+  },
+  {
+    "id": 89,
+    "grade": 4,
+    "match_name": "Ryzen 9 8940HX",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 90,
+    "grade": 4,
+    "match_name": "i7-13700KF",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 91,
+    "grade": 1,
+    "match_name": "i7-12650H",
+    "base_freq": 2.0
+  },
+  {
+    "id": 92,
+    "grade": 1,
+    "match_name": "Ryzen 7 7735H",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 93,
+    "grade": 1,
+    "match_name": "i7-11800H",
+    "base_freq": 1.899999976158142
+  },
+  {
+    "id": 94,
+    "grade": 4,
+    "match_name": "i9-13900HX",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 95,
+    "grade": 1,
+    "match_name": "i5-12500H",
+    "base_freq": 2.5
+  },
+  {
+    "id": 96,
+    "grade": 4,
+    "match_name": "Ultra 9 275HX",
+    "base_freq": 2.700000047683716
+  },
+  {
+    "id": 97,
+    "grade": 1,
+    "match_name": "Ryzen 7 6800H",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 98,
+    "grade": 1,
+    "match_name": "i5-12450H",
+    "base_freq": 2.0
+  },
+  {
+    "id": 99,
+    "grade": 1,
+    "match_name": "i5-11400H",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 100,
+    "grade": 1,
+    "match_name": "i9-12900H",
+    "base_freq": 2.5
+  },
+  {
+    "id": 101,
+    "grade": 1,
+    "match_name": "Ryzen 7 8845H",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 102,
+    "grade": 2,
+    "match_name": "i7-13700HX",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 103,
+    "grade": 1,
+    "match_name": "i5-13500H",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 104,
+    "grade": 1,
+    "match_name": "i7-13700H",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 105,
+    "grade": 1,
+    "match_name": "Ryzen 7 7435H",
+    "base_freq": 3.0999999046325684
+  },
+  {
+    "id": 106,
+    "grade": 3,
+    "match_name": "Ryzen 7 7745HX",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 107,
+    "grade": 4,
+    "match_name": "Ryzen 9 7940HX",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 108,
+    "grade": 5,
+    "match_name": "i9-13980HX",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 109,
+    "grade": 1,
+    "match_name": "Ryzen 7 4800H",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 110,
+    "grade": 1,
+    "match_name": "E5-2678 v3",
+    "base_freq": 2.5
+  },
+  {
+    "id": 111,
+    "grade": 1,
+    "match_name": "i5-13500HX",
+    "base_freq": 2.5
+  },
+  {
+    "id": 112,
+    "grade": 1,
+    "match_name": "Ryzen 5 5600H",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 113,
+    "grade": 1,
+    "match_name": "i7-9750H",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 114,
+    "grade": 3,
+    "match_name": "Ultra 7 255HX",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 115,
+    "grade": 1,
+    "match_name": "i7-10750H",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 116,
+    "grade": 1,
+    "match_name": "E5-2666 v3",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 117,
+    "grade": 1,
+    "match_name": "i7-12800HX",
+    "base_freq": 2.0
+  },
+  {
+    "id": 118,
+    "grade": 4,
+    "match_name": "Ryzen 9 7845HX",
+    "base_freq": 3.0
+  },
+  {
+    "id": 119,
+    "grade": 1,
+    "match_name": "i5-9300H",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 120,
+    "grade": 1,
+    "match_name": "Ultra 5 125H",
+    "base_freq": 1.2000000476837158
+  },
+  {
+    "id": 121,
+    "grade": 1,
+    "match_name": "i5-11260H",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 122,
+    "grade": 1,
+    "match_name": "i5-10200H",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 123,
+    "grade": 1,
+    "match_name": "Ryzen 5 5500",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 124,
+    "grade": 1,
+    "match_name": "Ryzen 7 H 260",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 125,
+    "grade": 1,
+    "match_name": "i5-13420H",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 126,
+    "grade": 1,
+    "match_name": "E5-2650 v2",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 127,
+    "grade": 1,
+    "match_name": "Ryzen 7 7840H",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 128,
+    "grade": 4,
+    "match_name": "i9-13900H",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 129,
+    "grade": 1,
+    "match_name": "E5-2680 v4",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 130,
+    "grade": 2,
+    "match_name": "Ryzen 9 7940H",
+    "base_freq": 4.0
+  },
+  {
+    "id": 131,
+    "grade": 1,
+    "match_name": "i5-4590",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 132,
+    "grade": 1,
+    "match_name": "Ryzen 5 4600H",
+    "base_freq": 3.0
+  },
+  {
+    "id": 133,
+    "grade": 1,
+    "match_name": "i7-8750H",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 134,
+    "grade": 1,
+    "match_name": "i5-8300H",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 135,
+    "grade": 1,
+    "match_name": "E3-1230 v3",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 136,
+    "grade": 5,
+    "match_name": "i9-14900KF",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 137,
+    "grade": 1,
+    "match_name": "Ryzen 9 5900HX",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 138,
+    "grade": 1,
+    "match_name": "i5-10300H",
+    "base_freq": 2.5
+  },
+  {
+    "id": 139,
+    "grade": 2,
+    "match_name": "i9-12900HX",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 140,
+    "grade": 1,
+    "match_name": "i5-1135G7",
+    "base_freq": 1.5
+  },
+  {
+    "id": 141,
+    "grade": 1,
+    "match_name": "Ultra 5 225H",
+    "base_freq": 1.7000000476837158
+  },
+  {
+    "id": 142,
+    "grade": 1,
+    "match_name": "i7-10875H",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 143,
+    "grade": 1,
+    "match_name": "Ryzen 7 5800X",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 144,
+    "grade": 1,
+    "match_name": "i7-10870H",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 145,
+    "grade": 1,
+    "match_name": "E3-1271 v3",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 146,
+    "grade": 1,
+    "match_name": "i7-9700F",
+    "base_freq": 3.0
+  },
+  {
+    "id": 147,
+    "grade": 1,
+    "match_name": "i5-9600KF",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 148,
+    "grade": 1,
+    "match_name": "E5-2670 v2",
+    "base_freq": 2.5
+  },
+  {
+    "id": 149,
+    "grade": 1,
+    "match_name": "i7-9700K",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 150,
+    "grade": 1,
+    "match_name": "i5-6500",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 151,
+    "grade": 1,
+    "match_name": "i7-7700HQ",
+    "base_freq": 2.799999952316284
+  },
+  {
+    "id": 152,
+    "grade": 1,
+    "match_name": "i5-13450HX",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 153,
+    "grade": 1,
+    "match_name": "i5-14450HX",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 154,
+    "grade": 1,
+    "match_name": "i7-8700K",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 155,
+    "grade": 1,
+    "match_name": "Ryzen 7 3700X",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 156,
+    "grade": 1,
+    "match_name": "Ryzen 9 6900HX",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 157,
+    "grade": 1,
+    "match_name": "i3-9100F",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 158,
+    "grade": 1,
+    "match_name": "i7-11700K",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 159,
+    "grade": 1,
+    "match_name": "Ryzen 7 8845HS",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 160,
+    "grade": 1,
+    "match_name": "i5-4460",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 161,
+    "grade": 1,
+    "match_name": "i3-10105F",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 162,
+    "grade": 1,
+    "match_name": "Ultra 7 155H",
+    "base_freq": 1.399999976158142
+  },
+  {
+    "id": 163,
+    "grade": 2,
+    "match_name": "i7-12700K",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 164,
+    "grade": 5,
+    "match_name": "Ryzen 9 9950X",
+    "base_freq": 4.300000190734863
+  },
+  {
+    "id": 165,
+    "grade": 1,
+    "match_name": "Ryzen 5 5500U",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 166,
+    "grade": 1,
+    "match_name": "i5-1155G7",
+    "base_freq": 2.5
+  },
+  {
+    "id": 167,
+    "grade": 5,
+    "match_name": "i9-14900K",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 168,
+    "grade": 1,
+    "match_name": "i5-7400",
+    "base_freq": 3.0
+  },
+  {
+    "id": 169,
+    "grade": 1,
+    "match_name": "i5-1240P",
+    "base_freq": 1.7000000476837158
+  },
+  {
+    "id": 170,
+    "grade": 1,
+    "match_name": "i5-1340P",
+    "base_freq": 1.850000023841858
+  },
+  {
+    "id": 171,
+    "grade": 1,
+    "match_name": "i5-9400",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 172,
+    "grade": 1,
+    "match_name": "i5-7300HQ",
+    "base_freq": 2.5
+  },
+  {
+    "id": 173,
+    "grade": 1,
+    "match_name": "E5-2699 v4",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 174,
+    "grade": 1,
+    "match_name": "E3-1230 V2",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 175,
+    "grade": 1,
+    "match_name": "i7-10700KF",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 176,
+    "grade": 1,
+    "match_name": "i3-10100F",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 177,
+    "grade": 1,
+    "match_name": "i5-12600K",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 178,
+    "grade": 1,
+    "match_name": "i7-10700K",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 179,
+    "grade": 1,
+    "match_name": "i7-7700K",
+    "base_freq": 4.199999809265137
+  },
+  {
+    "id": 180,
+    "grade": 1,
+    "match_name": "E5-2690 v2",
+    "base_freq": 3.0
+  },
+  {
+    "id": 181,
+    "grade": 5,
+    "match_name": "i7-14700K",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 182,
+    "grade": 1,
+    "match_name": "i3-13100F",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 183,
+    "grade": 1,
+    "match_name": "i5-3470",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 184,
+    "grade": 1,
+    "match_name": "i5-11600KF",
+    "base_freq": 3.9000000953674316
+  },
+  {
+    "id": 185,
+    "grade": 5,
+    "match_name": "i9-13900KF",
+    "base_freq": 3.0
+  },
+  {
+    "id": 186,
+    "grade": 1,
+    "match_name": "Ryzen 7 7840HS",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 187,
+    "grade": 2,
+    "match_name": "i5-13600K",
+    "base_freq": 3.5
+  },
+  {
+    "id": 188,
+    "grade": 1,
+    "match_name": "i7-6700",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 189,
+    "grade": 1,
+    "match_name": "i5-10500",
+    "base_freq": 3.0999999046325684
+  },
+  {
+    "id": 190,
+    "grade": 1,
+    "match_name": "Ryzen 7 8745HS",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 191,
+    "grade": 1,
+    "match_name": "i5-10210U",
+    "base_freq": 1.600000023841858
+  },
+  {
+    "id": 192,
+    "grade": 1,
+    "match_name": "Ryzen 5 3600X",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 193,
+    "grade": 1,
+    "match_name": "i9-9900K",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 194,
+    "grade": 2,
+    "match_name": "Ultra 9 185H",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 195,
+    "grade": 4,
+    "match_name": "Ultra 9 285H",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 196,
+    "grade": 3,
+    "match_name": "i9-12900K",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 197,
+    "grade": 1,
+    "match_name": "i7-6700HQ",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 198,
+    "grade": 5,
+    "match_name": "Ultra 9 285K",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 199,
+    "grade": 2,
+    "match_name": "Ryzen 9 5900X",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 200,
+    "grade": 1,
+    "match_name": "Ryzen 7 5700U",
+    "base_freq": 1.7999999523162842
+  },
+  {
+    "id": 201,
+    "grade": 1,
+    "match_name": "Ryzen 7 5800X3D",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 202,
+    "grade": 1,
+    "match_name": "i5-1035G1",
+    "base_freq": 1.0
+  },
+  {
+    "id": 203,
+    "grade": 1,
+    "match_name": "i3-10100",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 204,
+    "grade": 1,
+    "match_name": "i7-6700K",
+    "base_freq": 4.0
+  },
+  {
+    "id": 205,
+    "grade": 1,
+    "match_name": "Ryzen 5 7535H",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 206,
+    "grade": 1,
+    "match_name": "i5-10500H",
+    "base_freq": 2.5
+  },
+  {
+    "id": 207,
+    "grade": 1,
+    "match_name": "i5-8250U",
+    "base_freq": 1.600000023841858
+  },
+  {
+    "id": 208,
+    "grade": 1,
+    "match_name": "Ryzen 5 2600X",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 209,
+    "grade": 1,
+    "match_name": "i7-11700KF",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 210,
+    "grade": 1,
+    "match_name": "Ryzen 7 7735HS",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 211,
+    "grade": 1,
+    "match_name": "i5-11300H",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 212,
+    "grade": 1,
+    "match_name": "E5-2680 v3",
+    "base_freq": 2.5
+  },
+  {
+    "id": 213,
+    "grade": 1,
+    "match_name": "i7-9700KF",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 214,
+    "grade": 1,
+    "match_name": "i5-6400",
+    "base_freq": 2.700000047683716
+  },
+  {
+    "id": 215,
+    "grade": 1,
+    "match_name": "i7-4770",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 216,
+    "grade": 1,
+    "match_name": "i7-4790K",
+    "base_freq": 4.0
+  },
+  {
+    "id": 217,
+    "grade": 1,
+    "match_name": "i7-1165G7",
+    "base_freq": 2.799999952316284
+  },
+  {
+    "id": 218,
+    "grade": 1,
+    "match_name": "E5-2698B v3",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 219,
+    "grade": 1,
+    "match_name": "Core(TM) 5 220H",
+    "base_freq": 2.700000047683716
+  },
+  {
+    "id": 220,
+    "grade": 1,
+    "match_name": "E5-2689",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 221,
+    "grade": 1,
+    "match_name": "i3-10105",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 222,
+    "grade": 1,
+    "match_name": "i5-12450HX",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 223,
+    "grade": 1,
+    "match_name": "i5-8265U",
+    "base_freq": 1.600000023841858
+  },
+  {
+    "id": 224,
+    "grade": 1,
+    "match_name": "Core(TM) 5 210H",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 225,
+    "grade": 4,
+    "match_name": "Ryzen 7 7700X",
+    "base_freq": 4.5
+  },
+  {
+    "id": 226,
+    "grade": 1,
+    "match_name": "E5-2690 v3",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 227,
+    "grade": 4,
+    "match_name": "i7-14700",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 228,
+    "grade": 1,
+    "match_name": "i9-9900KF",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 229,
+    "grade": 1,
+    "match_name": "E5-2670",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 230,
+    "grade": 1,
+    "match_name": "i5-11320H",
+    "base_freq": 2.5
+  },
+  {
+    "id": 231,
+    "grade": 5,
+    "match_name": "Ryzen 9 7950X",
+    "base_freq": 4.5
+  },
+  {
+    "id": 232,
+    "grade": 5,
+    "match_name": "Ryzen 9 9900X",
+    "base_freq": 4.400000095367432
+  },
+  {
+    "id": 233,
+    "grade": 3,
+    "match_name": "Ultra 5 245K",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 234,
+    "grade": 1,
+    "match_name": "Ryzen AI 7 H 350",
+    "base_freq": 2.0
+  },
+  {
+    "id": 235,
+    "grade": 1,
+    "match_name": "E5-2667 v3",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 236,
+    "grade": 2,
+    "match_name": "Ryzen 9 8945H",
+    "base_freq": 4.0
+  },
+  {
+    "id": 237,
+    "grade": 2,
+    "match_name": "Ultra 7 255H",
+    "base_freq": 2.0
+  },
+  {
+    "id": 238,
+    "grade": 1,
+    "match_name": "Ryzen 7 5700G",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 239,
+    "grade": 1,
+    "match_name": "i5-6300HQ",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 240,
+    "grade": 3,
+    "match_name": "Core(TM) 7 240H",
+    "base_freq": 2.5
+  },
+  {
+    "id": 241,
+    "grade": 1,
+    "match_name": "i5-9300HF",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 242,
+    "grade": 1,
+    "match_name": "Ryzen 5 3500U",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 243,
+    "grade": 2,
+    "match_name": "Ryzen AI 9 HX 370",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 244,
+    "grade": 1,
+    "match_name": "i7-1260P",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 245,
+    "grade": 1,
+    "match_name": "Ryzen 5 5600U",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 246,
+    "grade": 1,
+    "match_name": "i5-4570",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 247,
+    "grade": 3,
+    "match_name": "i9-10900K",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 248,
+    "grade": 1,
+    "match_name": "i7-3770",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 249,
+    "grade": 1,
+    "match_name": "E5-2660 v2",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 250,
+    "grade": 3,
+    "match_name": "i9-10900F",
+    "base_freq": 2.799999952316284
+  },
+  {
+    "id": 251,
+    "grade": 1,
+    "match_name": "E5-2660",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 252,
+    "grade": 3,
+    "match_name": "i9-11900KF",
+    "base_freq": 3.5
+  },
+  {
+    "id": 253,
+    "grade": 1,
+    "match_name": "i5-7200U",
+    "base_freq": 2.5
+  },
+  {
+    "id": 254,
+    "grade": 1,
+    "match_name": "i9-11900H",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 255,
+    "grade": 1,
+    "match_name": "Ryzen 5 4500U",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 256,
+    "grade": 1,
+    "match_name": "i5-1235U",
+    "base_freq": 1.2999999523162842
+  },
+  {
+    "id": 257,
+    "grade": 3,
+    "match_name": "i9-10850K",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 258,
+    "grade": 1,
+    "match_name": "i3-4160",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 259,
+    "grade": 1,
+    "match_name": "Ryzen 7 4800U",
+    "base_freq": 1.7999999523162842
+  },
+  {
+    "id": 260,
+    "grade": 3,
+    "match_name": "Ryzen 9 5950X",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 261,
+    "grade": 1,
+    "match_name": "i5-12500",
+    "base_freq": 3.0
+  },
+  {
+    "id": 262,
+    "grade": 1,
+    "match_name": "i7-11370H",
+    "base_freq": 3.0
+  },
+  {
+    "id": 263,
+    "grade": 1,
+    "match_name": "i7-8550U",
+    "base_freq": 1.7999999523162842
+  },
+  {
+    "id": 264,
+    "grade": 5,
+    "match_name": "Ryzen 9 7900X",
+    "base_freq": 4.699999809265137
+  },
+  {
+    "id": 265,
+    "grade": 5,
+    "match_name": "Ryzen 9 7950X3D",
+    "base_freq": 4.199999809265137
+  },
+  {
+    "id": 266,
+    "grade": 1,
+    "match_name": "i5-14500HX",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 267,
+    "grade": 1,
+    "match_name": "i7-1360P",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 268,
+    "grade": 3,
+    "match_name": "i9-11900K",
+    "base_freq": 3.5
+  },
+  {
+    "id": 269,
+    "grade": 5,
+    "match_name": "Ryzen 9 7900X3D",
+    "base_freq": 4.400000095367432
+  },
+  {
+    "id": 270,
+    "grade": 1,
+    "match_name": "i7-10510U",
+    "base_freq": 1.75
+  },
+  {
+    "id": 271,
+    "grade": 1,
+    "match_name": "Ryzen 5 7640HS",
+    "base_freq": 4.300000190734863
+  },
+  {
+    "id": 272,
+    "grade": 3,
+    "match_name": "i9-12900F",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 273,
+    "grade": 2,
+    "match_name": "i9-11900F",
+    "base_freq": 2.5
+  },
+  {
+    "id": 274,
+    "grade": 1,
+    "match_name": "N95",
+    "base_freq": 0.10000000149011612
+  },
+  {
+    "id": 275,
+    "grade": 1,
+    "match_name": "Ryzen 7 4700U",
+    "base_freq": 2.0
+  },
+  {
+    "id": 276,
+    "grade": 1,
+    "match_name": "i7-12850HX",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 277,
+    "grade": 1,
+    "match_name": "Ryzen 7 5800",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 278,
+    "grade": 1,
+    "match_name": "E5-2697 v3",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 279,
+    "grade": 1,
+    "match_name": "Ryzen 7 7730U",
+    "base_freq": 2.0
+  },
+  {
+    "id": 280,
+    "grade": 1,
+    "match_name": "Ryzen 7 6800HS",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 281,
+    "grade": 2,
+    "match_name": "Ryzen 9 7940HS",
+    "base_freq": 4.0
+  },
+  {
+    "id": 282,
+    "grade": 1,
+    "match_name": "Ryzen 7 2700",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 283,
+    "grade": 1,
+    "match_name": "Ryzen AI 9 H 365",
+    "base_freq": 2.0
+  },
+  {
+    "id": 284,
+    "grade": 1,
+    "match_name": "Ryzen 7 3750H",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 285,
+    "grade": 1,
+    "match_name": "Ryzen 5 4600U",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 286,
+    "grade": 1,
+    "match_name": "i3-9100",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 287,
+    "grade": 1,
+    "match_name": "i5-9500",
+    "base_freq": 3.0
+  },
+  {
+    "id": 288,
+    "grade": 1,
+    "match_name": "i7-11600H",
+    "base_freq": 2.5
+  },
+  {
+    "id": 289,
+    "grade": 1,
+    "match_name": "Ryzen 5 5500GT",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 290,
+    "grade": 1,
+    "match_name": "Ryzen 7 2700X",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 291,
+    "grade": 1,
+    "match_name": "i5-9600K",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 292,
+    "grade": 1,
+    "match_name": "Ryzen 5 7535HS",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 293,
+    "grade": 1,
+    "match_name": "Ryzen 9 3900X",
+    "base_freq": 3.799999952316284
+  },
+  {
+    "id": 294,
+    "grade": 1,
+    "match_name": "i5-13500",
+    "base_freq": 2.5
+  },
+  {
+    "id": 295,
+    "grade": 1,
+    "match_name": "i5-11500",
+    "base_freq": 2.700000047683716
+  },
+  {
+    "id": 296,
+    "grade": 1,
+    "match_name": "Ryzen 5 7530U",
+    "base_freq": 2.0
+  },
+  {
+    "id": 297,
+    "grade": 1,
+    "match_name": "Ryzen 5 1600",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 298,
+    "grade": 1,
+    "match_name": "Ryzen 7 5800U",
+    "base_freq": 1.899999976158142
+  },
+  {
+    "id": 299,
+    "grade": 1,
+    "match_name": "i5-6200U",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 300,
+    "grade": 1,
+    "match_name": "i5-9500F",
+    "base_freq": 3.0
+  },
+  {
+    "id": 301,
+    "grade": 1,
+    "match_name": "Celeron(R) N5095",
+    "base_freq": 2.0
+  },
+  {
+    "id": 302,
+    "grade": 1,
+    "match_name": "Ryzen 7 1700",
+    "base_freq": 3.0
+  },
+  {
+    "id": 303,
+    "grade": 1,
+    "match_name": "Ryzen 7 3800X",
+    "base_freq": 3.9000000953674316
+  },
+  {
+    "id": 304,
+    "grade": 1,
+    "match_name": "Ryzen 5 5625U",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 305,
+    "grade": 1,
+    "match_name": "i5-8600K",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 306,
+    "grade": 1,
+    "match_name": "i7-8565U",
+    "base_freq": 1.7999999523162842
+  },
+  {
+    "id": 307,
+    "grade": 1,
+    "match_name": "Ryzen 9 4900H",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 308,
+    "grade": 1,
+    "match_name": "E5-2450",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 309,
+    "grade": 3,
+    "match_name": "i9-10900KF",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 310,
+    "grade": 1,
+    "match_name": "Ryzen 5 3550H",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 311,
+    "grade": 1,
+    "match_name": "E5-2667 v2",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 312,
+    "grade": 1,
+    "match_name": "Ryzen 5 4500",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 313,
+    "grade": 1,
+    "match_name": "Ryzen 5 7400F",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 314,
+    "grade": 1,
+    "match_name": "i5-3570",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 315,
+    "grade": 1,
+    "match_name": "Ryzen 5 7430U",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 316,
+    "grade": 1,
+    "match_name": "Ryzen 5 1600X",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 317,
+    "grade": 1,
+    "match_name": "i3-13100",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 318,
+    "grade": 1,
+    "match_name": "i7-1065G7",
+    "base_freq": 1.2999999523162842
+  },
+  {
+    "id": 319,
+    "grade": 1,
+    "match_name": "i5-5200U",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 320,
+    "grade": 1,
+    "match_name": "i9-12900HK",
+    "base_freq": 2.5
+  },
+  {
+    "id": 321,
+    "grade": 1,
+    "match_name": "Ryzen 9 5900HS",
+    "base_freq": 3.0
+  },
+  {
+    "id": 322,
+    "grade": 1,
+    "match_name": "E5-2683 v4",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 323,
+    "grade": 1,
+    "match_name": "i5-11600K",
+    "base_freq": 3.9000000953674316
+  },
+  {
+    "id": 324,
+    "grade": 1,
+    "match_name": "i7-1195G7",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 325,
+    "grade": 1,
+    "match_name": "E5-2690",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 326,
+    "grade": 1,
+    "match_name": "Ryzen 5 1400",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 327,
+    "grade": 1,
+    "match_name": "i7-4720HQ",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 328,
+    "grade": 1,
+    "match_name": "Ryzen 5 1500X",
+    "base_freq": 3.5
+  },
+  {
+    "id": 329,
+    "grade": 1,
+    "match_name": "i3-3220",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 330,
+    "grade": 1,
+    "match_name": "i5-1335U",
+    "base_freq": 1.2999999523162842
+  },
+  {
+    "id": 331,
+    "grade": 1,
+    "match_name": "i5-2400",
+    "base_freq": 3.0999999046325684
+  },
+  {
+    "id": 332,
+    "grade": 1,
+    "match_name": "Ryzen 5 8400F",
+    "base_freq": 4.199999809265137
+  },
+  {
+    "id": 333,
+    "grade": 1,
+    "match_name": "i7-1255U",
+    "base_freq": 2.0
+  },
+  {
+    "id": 334,
+    "grade": 1,
+    "match_name": "i3-1115G4",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 335,
+    "grade": 1,
+    "match_name": "Ryzen 7 5825U",
+    "base_freq": 2.0
+  },
+  {
+    "id": 336,
+    "grade": 1,
+    "match_name": "i7-11390H",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 337,
+    "grade": 1,
+    "match_name": "Ryzen 5 2500U",
+    "base_freq": 2.0
+  },
+  {
+    "id": 338,
+    "grade": 1,
+    "match_name": "E5-2680",
+    "base_freq": 2.700000047683716
+  },
+  {
+    "id": 339,
+    "grade": 1,
+    "match_name": "E5-2650",
+    "base_freq": 2.0
+  },
+  {
+    "id": 340,
+    "grade": 1,
+    "match_name": "i7-2600",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 341,
+    "grade": 1,
+    "match_name": "i5-6402P",
+    "base_freq": 2.799999952316284
+  },
+  {
+    "id": 342,
+    "grade": 1,
+    "match_name": "Ryzen 7 7735U",
+    "base_freq": 2.700000047683716
+  },
+  {
+    "id": 343,
+    "grade": 5,
+    "match_name": "i9-13950HX",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 344,
+    "grade": 1,
+    "match_name": "i7-4710MQ",
+    "base_freq": 2.5
+  },
+  {
+    "id": 345,
+    "grade": 1,
+    "match_name": "i9-9980HK",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 346,
+    "grade": 1,
+    "match_name": "Ryzen 3 2200G",
+    "base_freq": 3.5
+  },
+  {
+    "id": 347,
+    "grade": 2,
+    "match_name": "i9-12950HX",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 348,
+    "grade": 2,
+    "match_name": "Ryzen 9 8945HS",
+    "base_freq": 4.0
+  },
+  {
+    "id": 349,
+    "grade": 4,
+    "match_name": "i9-12900KS",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 350,
+    "grade": 1,
+    "match_name": "i7-11850H",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 351,
+    "grade": 1,
+    "match_name": "E3-1230 v5",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 352,
+    "grade": 1,
+    "match_name": "FX(tm)-8300",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 353,
+    "grade": 1,
+    "match_name": "i7-4770K",
+    "base_freq": 3.5
+  },
+  {
+    "id": 354,
+    "grade": 1,
+    "match_name": "i5-4440",
+    "base_freq": 3.0999999046325684
+  },
+  {
+    "id": 355,
+    "grade": 1,
+    "match_name": "E3-1220 V2",
+    "base_freq": 3.0999999046325684
+  },
+  {
+    "id": 356,
+    "grade": 1,
+    "match_name": "i3-10110U",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 357,
+    "grade": 1,
+    "match_name": "i7-1185G7",
+    "base_freq": 3.0
+  },
+  {
+    "id": 358,
+    "grade": 1,
+    "match_name": "i9-9880H",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 359,
+    "grade": 1,
+    "match_name": "E3-1270 v3",
+    "base_freq": 3.5
+  },
+  {
+    "id": 360,
+    "grade": 1,
+    "match_name": "Ryzen 5 3400G",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 361,
+    "grade": 1,
+    "match_name": "i9-11980HK",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 362,
+    "grade": 1,
+    "match_name": "i5-4200H",
+    "base_freq": 2.799999952316284
+  },
+  {
+    "id": 363,
+    "grade": 1,
+    "match_name": "E5-2630 v2",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 364,
+    "grade": 1,
+    "match_name": "i7-9750HF",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 365,
+    "grade": 1,
+    "match_name": "i7-7500U",
+    "base_freq": 2.700000047683716
+  },
+  {
+    "id": 366,
+    "grade": 1,
+    "match_name": "i5-4210U",
+    "base_freq": 2.0
+  },
+  {
+    "id": 367,
+    "grade": 1,
+    "match_name": "i5-3230M",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 368,
+    "grade": 1,
+    "match_name": "i5-4430",
+    "base_freq": 3.0
+  },
+  {
+    "id": 369,
+    "grade": 1,
+    "match_name": "Ryzen 7 1700X",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 370,
+    "grade": 1,
+    "match_name": "E3-1220 v3",
+    "base_freq": 3.0999999046325684
+  },
+  {
+    "id": 371,
+    "grade": 1,
+    "match_name": "Ryzen 7 4800HS",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 372,
+    "grade": 1,
+    "match_name": "E5-2470 v2",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 373,
+    "grade": 1,
+    "match_name": "i5-6600",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 374,
+    "grade": 1,
+    "match_name": "E5-2450 v2",
+    "base_freq": 2.5
+  },
+  {
+    "id": 375,
+    "grade": 1,
+    "match_name": "Ryzen 3 3100",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 376,
+    "grade": 3,
+    "match_name": "i9-10900",
+    "base_freq": 2.799999952316284
+  },
+  {
+    "id": 377,
+    "grade": 4,
+    "match_name": "i9-13900KS",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 378,
+    "grade": 1,
+    "match_name": "E5-1650 v2",
+    "base_freq": 3.200000047683716
+  },
+  {
+    "id": 379,
+    "grade": 1,
+    "match_name": "Ryzen 9 6900HS",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 380,
+    "grade": 1,
+    "match_name": "i5-4210M",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 381,
+    "grade": 1,
+    "match_name": "Ryzen 9 4900HS",
+    "base_freq": 3.0
+  },
+  {
+    "id": 382,
+    "grade": 1,
+    "match_name": "N100",
+    "base_freq": 0.10000000149011612
+  },
+  {
+    "id": 383,
+    "grade": 1,
+    "match_name": "i5-3470S",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 384,
+    "grade": 1,
+    "match_name": "E3-1240 v3",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 385,
+    "grade": 1,
+    "match_name": "i3-1005G1",
+    "base_freq": 1.2000000476837158
+  },
+  {
+    "id": 386,
+    "grade": 1,
+    "match_name": "Ryzen 5 4600G",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 387,
+    "grade": 1,
+    "match_name": "i7-6800K",
+    "base_freq": 3.4000000953674316
+  },
+  {
+    "id": 388,
+    "grade": 1,
+    "match_name": "i5-10600K",
+    "base_freq": 4.099999904632568
+  },
+  {
+    "id": 389,
+    "grade": 1,
+    "match_name": "i5-3210M",
+    "base_freq": 2.5
+  },
+  {
+    "id": 390,
+    "grade": 1,
+    "match_name": "E5-2630",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 391,
+    "grade": 1,
+    "match_name": "i9-8950HK",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 392,
+    "grade": 1,
+    "match_name": "E3-1241 v3",
+    "base_freq": 3.5
+  },
+  {
+    "id": 393,
+    "grade": 1,
+    "match_name": "i7-4710HQ",
+    "base_freq": 2.5
+  },
+  {
+    "id": 394,
+    "grade": 1,
+    "match_name": "E5-2665",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 395,
+    "grade": 1,
+    "match_name": "E5-2670 v3",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 396,
+    "grade": 1,
+    "match_name": "E5-1620 v2",
+    "base_freq": 3.700000047683716
+  },
+  {
+    "id": 397,
+    "grade": 1,
+    "match_name": "i7-6500U",
+    "base_freq": 2.5
+  },
+  {
+    "id": 398,
+    "grade": 1,
+    "match_name": "i5-2500",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 399,
+    "grade": 1,
+    "match_name": "Ryzen 3 3200G",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 400,
+    "grade": 1,
+    "match_name": "Ryzen 3 1200",
+    "base_freq": 3.0999999046325684
+  },
+  {
+    "id": 401,
+    "grade": 1,
+    "match_name": "i5-4210H",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 402,
+    "grade": 1,
+    "match_name": "E3-1226 v3",
+    "base_freq": 3.299999952316284
+  },
+  {
+    "id": 403,
+    "grade": 1,
+    "match_name": "i5-8600",
+    "base_freq": 3.0999999046325684
+  },
+  {
+    "id": 404,
+    "grade": 1,
+    "match_name": "Ryzen 5 2400G",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 405,
+    "grade": 1,
+    "match_name": "i3-8145U",
+    "base_freq": 2.0999999046325684
+  },
+  {
+    "id": 406,
+    "grade": 1,
+    "match_name": "i7-3770K",
+    "base_freq": 3.5
+  },
+  {
+    "id": 407,
+    "grade": 1,
+    "match_name": "Ryzen 7 3700U",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 408,
+    "grade": 1,
+    "match_name": "i5-3450",
+    "base_freq": 3.0999999046325684
+  },
+  {
+    "id": 409,
+    "grade": 5,
+    "match_name": "i9-14900KS",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 410,
+    "grade": 1,
+    "match_name": "E5-2620",
+    "base_freq": 2.0
+  },
+  {
+    "id": 411,
+    "grade": 1,
+    "match_name": "i5-3350P",
+    "base_freq": 3.0999999046325684
+  },
+  {
+    "id": 412,
+    "grade": 1,
+    "match_name": "E5-2643 v2",
+    "base_freq": 3.5
+  },
+  {
+    "id": 413,
+    "grade": 1,
+    "match_name": "i5-4570S",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 414,
+    "grade": 1,
+    "match_name": "i5-4200M",
+    "base_freq": 2.5
+  },
+  {
+    "id": 415,
+    "grade": 1,
+    "match_name": "i5-2320",
+    "base_freq": 3.0
+  },
+  {
+    "id": 416,
+    "grade": 1,
+    "match_name": "i5-6300U",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 417,
+    "grade": 1,
+    "match_name": "i5-4460S",
+    "base_freq": 2.9000000953674316
+  },
+  {
+    "id": 418,
+    "grade": 1,
+    "match_name": "i5-4200U",
+    "base_freq": 1.600000023841858
+  },
+  {
+    "id": 419,
+    "grade": 1,
+    "match_name": "i7-5500U",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 420,
+    "grade": 1,
+    "match_name": "i5-6600K",
+    "base_freq": 3.5
+  },
+  {
+    "id": 421,
+    "grade": 1,
+    "match_name": "i7-4700MQ",
+    "base_freq": 2.4000000953674316
+  },
+  {
+    "id": 422,
+    "grade": 1,
+    "match_name": "i7-3770S",
+    "base_freq": 3.0999999046325684
+  },
+  {
+    "id": 423,
+    "grade": 1,
+    "match_name": "E5-2450L",
+    "base_freq": 1.7999999523162842
+  },
+  {
+    "id": 424,
+    "grade": 1,
+    "match_name": "E5-2640",
+    "base_freq": 2.5
+  },
+  {
+    "id": 425,
+    "grade": 1,
+    "match_name": "i5-2300",
+    "base_freq": 2.799999952316284
+  },
+  {
+    "id": 426,
+    "grade": 1,
+    "match_name": "i5-4690K",
+    "base_freq": 3.5
+  },
+  {
+    "id": 427,
+    "grade": 1,
+    "match_name": "i7-10710U",
+    "base_freq": 1.100000023841858
+  },
+  {
+    "id": 428,
+    "grade": 1,
+    "match_name": "E5-2637 v2",
+    "base_freq": 3.5
+  },
+  {
+    "id": 429,
+    "grade": 1,
+    "match_name": "i5-2450M",
+    "base_freq": 2.5
+  },
+  {
+    "id": 430,
+    "grade": 1,
+    "match_name": "E5-1620",
+    "base_freq": 3.5999999046325684
+  },
+  {
+    "id": 431,
+    "grade": 1,
+    "match_name": "i5-3320M",
+    "base_freq": 2.5999999046325684
+  },
+  {
+    "id": 432,
+    "grade": 1,
+    "match_name": "i5-6400T",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 433,
+    "grade": 1,
+    "match_name": "FX(tm)-6300",
+    "base_freq": 3.5
+  },
+  {
+    "id": 434,
+    "grade": 1,
+    "match_name": "E5-2430",
+    "base_freq": 2.200000047683716
+  },
+  {
+    "id": 435,
+    "grade": 1,
+    "match_name": "i7-3610QM",
+    "base_freq": 2.299999952316284
+  },
+  {
+    "id": 436,
+    "grade": 5,
+    "match_name": "i9-14900",
+    "base_freq": 1.5
+  }
+]

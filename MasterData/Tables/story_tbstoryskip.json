@@ -1,0 +1,5698 @@
+[
+  {
+    "StoryId": 100101,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 5000982,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      },
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 5000983,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      },
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010001,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201000102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010100,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201010002,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010101,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201010104,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010201,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 2010202,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 2010203,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201020314,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010301,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201030111,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010302,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201030202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010303,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201030302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010401,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201040102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010501,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201050102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010601,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201060102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010701,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201070102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010702,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201070204,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010801,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201080105,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010901,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201090116,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2010902,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201090214,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011003,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201100302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011004,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201100402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011005,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201100502,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011006,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201100602,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011007,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201100702,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011101,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201110110,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011201,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201120102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011301,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201130102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011401,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201140102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011402,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201140202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011501,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201150102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011502,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201150202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011601,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201160102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011602,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201160202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011603,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201160302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011701,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201170102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011801,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201180102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011901,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201190102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011902,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201190202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011903,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201190302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011904,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201190402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011905,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201190502,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2011906,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201190602,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012001,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201200105,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012101,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201210105,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012201,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201220107,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012301,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201230102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012401,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201240102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012501,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201250102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012601,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201260102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012602,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201260202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012603,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201260302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012604,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201260402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012605,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201260502,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012606,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201260602,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012701,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201270102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012801,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201280102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2012901,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201290102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013001,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201300103,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013101,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201310102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013102,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201310202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013103,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201310302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013200,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201320002,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013201,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201320103,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013301,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201330102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013401,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201340104,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013501,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201350102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013502,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201350202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013503,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201350302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013601,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201360102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013701,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201370102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013801,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201380111,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2013901,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201390102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014001,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201400104,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014002,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201400202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014003,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201400302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014004,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201400402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014101,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201410107,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014201,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201420102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014202,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201420202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014203,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201420302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014301,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201430110,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014401,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201440102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014402,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201440202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014403,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201440302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014404,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201440402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014501,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201450110,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014502,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201450202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014601,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201460102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014602,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201460202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014701,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201470112,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014801,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201480102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014901,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201490102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014902,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201490202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014903,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201490302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2014904,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201490402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2015000,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201500002,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2015001,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201500102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2015101,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201510103,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2015102,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 201510202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020001,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202000102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020002,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202000202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020003,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202000302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020101,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202010102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020102,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202010202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020103,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202010302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020104,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202010402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020105,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202010502,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020106,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202010602,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020107,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202010702,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020108,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202010802,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020109,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202010902,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020110,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202011002,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020111,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202011103,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020201,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202020102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020202,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202020202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020301,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202030102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020302,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202030202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020303,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202030302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020304,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202030402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020305,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202030502,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020306,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202030603,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020307,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202030702,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020308,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202030802,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020309,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202030902,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020310,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202031002,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020311,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202031102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020312,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202031202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020400,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202040002,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020401,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202040102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020402,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202040202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020403,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202040302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020404,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202040402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020405,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202040502,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020406,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202040602,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020407,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202040702,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020408,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202040802,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020409,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202040902,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020410,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202041002,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020411,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202041102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020412,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202041202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020413,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202041302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020414,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202041402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020500,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202050004,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020501,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202050102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020502,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202050205,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020503,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202050302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020504,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202050402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020601,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202060102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020602,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202060202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020603,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202060303,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020604,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202060403,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020605,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202060502,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020606,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202060602,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020607,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202060702,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020608,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202060802,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020701,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202070102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020702,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202070202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020703,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202070302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020704,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202070402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020705,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202070502,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020706,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202070606,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020800,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202080002,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020801,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202080102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020802,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202080202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020803,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202080302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020804,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202080402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020805,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202080502,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020809,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202080902,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020810,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202081002,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020811,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202081102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020812,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202081202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020813,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202081302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020901,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202090102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020902,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202090202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020903,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202090302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020904,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202090403,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020905,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202090503,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020906,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202090602,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020907,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202090702,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2020908,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202090802,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021000,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202100002,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021001,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202100102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021002,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202100202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021003,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202100302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021004,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202100402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021005,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202100502,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021006,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202100604,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021007,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202100702,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021100,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202110002,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021101,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202110102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021102,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202110202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021103,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202110302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021104,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202110402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021200,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202120002,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021201,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202120102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021202,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202120202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021203,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202120302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021204,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202120402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021205,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202120510,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021206,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202120602,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021207,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202120702,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021208,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202120802,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021301,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202130102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021302,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202130202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021501,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202150102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021502,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202150203,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021503,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202150302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021504,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202150402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021505,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202150502,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021506,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202150602,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021507,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202150702,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 2021508,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 202150802,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1211,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 900040,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1220,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 5010301,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 5010302,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 5010303,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 5010304,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 5010305,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 5010306,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 5010307,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 5010310,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 5010311,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 5010313,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 5010314,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 5010316,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 5001901,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5001902,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5001903,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5001904,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5001905,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5001906,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5001907,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5001908,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5001909,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5001910,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5001911,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5001912,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012701,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012801,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012802,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012806,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012804,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012803,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012808,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012805,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012807,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012811,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012810,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012812,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012809,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5001501,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000931,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000911,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000961,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000981,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000921,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012101,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000971,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000901,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000951,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000941,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012401,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000932,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000912,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000962,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000922,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012102,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000972,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000902,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000952,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000942,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 1500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000933,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000913,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000963,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000923,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012103,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000973,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000903,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000953,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000943,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2000,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000934,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000914,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000964,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000924,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5012104,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000974,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000904,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000954,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 5000944,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationScheduleWatchPanel",
+        "AutoCloseTime": 2500,
+        "Params": []
+      }
+    ]
+  },
+  {
+    "StoryId": 1010601,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 101060101,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1010602,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 101060201,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1010603,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 101060301,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1010604,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 101060401,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1010605,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 101060501,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1010606,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 101060601,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1010607,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 101060701,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1010608,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 101060801,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1010609,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 101060901,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1010610,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 101061001,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1010611,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 101061101,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1010612,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 101061201,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1020610,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1012397,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1012398,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1012399,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1020606,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 7000001,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 700000104,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010101,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701010103,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7000003,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 700000305,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7000006,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 700000601,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010201,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701020103,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010203,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701020303,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010301,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701030103,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010302,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701030203,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010303,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701030303,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010304,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701030403,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010401,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701040103,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010402,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701040203,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010403,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701040303,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010501,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701050104,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010502,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701050202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010601,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701060104,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010602,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701060203,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7000101,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 700010104,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7000201,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 700020104,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7000301,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 700030102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7000401,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 700040102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7000402,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 700040202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7000501,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 700050102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1020601,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1020602,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1020603,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1020604,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1020605,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1020607,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1020608,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1020609,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1020611,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1020612,
+    "SkipType": 0,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionNone",
+        "Param1": 0,
+        "Param2": 0
+      }
+    ]
+  },
+  {
+    "StoryId": 1001501,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1001502,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1001503,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1001504,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1001505,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1001506,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1001507,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1001508,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1001509,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1001510,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1001511,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1001512,
+    "SkipType": 1,
+    "IsShowPopUpPanel": false,
+    "SkipTextId": 0,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "CultivationNightHealingPanel",
+        "AutoCloseTime": -1,
+        "Params": [
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7020203,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 702020302,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7020302,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 702030202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7020402,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 702040202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7020504,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 702050402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7020604,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 702060402,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7020702,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 702070202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 1001101,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 100110102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7010802,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 701080202,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7020201,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 702020102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7020301,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 702030102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7020401,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 702040102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7020501,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 702050102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7020601,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 702060102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  },
+  {
+    "StoryId": 7020701,
+    "SkipType": 0,
+    "IsShowPopUpPanel": true,
+    "SkipTextId": 702070102,
+    "SkipTransition": [
+      {
+        "$type": "cfg.story.CStorySkipTransistionUI",
+        "UIName": "ScreenTransitionPanel",
+        "AutoCloseTime": 0,
+        "Params": [
+          "#000000"
+        ]
+      }
+    ]
+  }
+]

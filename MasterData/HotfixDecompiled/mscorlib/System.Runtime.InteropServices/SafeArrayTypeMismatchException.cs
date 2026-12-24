@@ -1,0 +1,17 @@
+namespace System.Runtime.InteropServices
+{
+	[Serializable]
+	public class SafeArrayTypeMismatchException : SystemException
+	{
+		public SafeArrayTypeMismatchException()
+			: base("Specified array was not of the expected type.")
+		{
+			HResult = -2146233037;
+		}
+
+		protected SafeArrayTypeMismatchException(SerializationInfo info, StreamingContext context)
+			: base(info, context)
+		{
+		}
+	}
+}

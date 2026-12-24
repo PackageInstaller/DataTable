@@ -1,0 +1,30 @@
+namespace ET
+{
+	public enum BattleLogTag
+	{
+		Default,
+		Combo,
+		Perform,
+		Input,
+		ComboDetail,
+		SelectPerform,
+		RegisterPerform,
+		UnRegisterPerform,
+		TryUsePerform,
+		BattlePointTryPerform,
+		PerformDetail,
+		AddToken,
+		UseToken,
+		ClearToken,
+		BattlePointStart,
+		BattlePointEnd,
+		DirectorSkill,
+		Turn,
+		ChangeDef,
+		Skill,
+		Node,
+		Damage,
+		Debug,
+		Error
+	}
+}

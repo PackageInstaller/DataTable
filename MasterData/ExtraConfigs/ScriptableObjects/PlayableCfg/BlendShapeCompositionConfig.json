@@ -1,0 +1,4180 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5679941003875920636
+  },
+  "m_Name": "BlendShapeCompositionConfig",
+  "phonemeCompositions": [
+    {
+      "targetName": "A1",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.1532299965620041
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.878350019454956
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.8982800245285034
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.8982800245285034
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.22920000553131104
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.22920000553131104
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.2979399859905243
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.3476000130176544
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.3476000130176544
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveOuter",
+          "ratio": 0.24044999480247498
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveOuter",
+          "ratio": 0.24044999480247498
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.43759000301361084
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.43759000301361084
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.8408899903297424
+        }
+      ]
+    },
+    {
+      "targetName": "Ao2",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.1532299965620041
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.878350019454956
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.8982800245285034
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.8982800245285034
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.22920000553131104
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.22920000553131104
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.2979399859905243
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.3476000130176544
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.3476000130176544
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveOuter",
+          "ratio": 0.24044999480247498
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveOuter",
+          "ratio": 0.24044999480247498
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.43759000301361084
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.43759000301361084
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.8408899903297424
+        }
+      ]
+    },
+    {
+      "targetName": "Aa3",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.18488000333309174
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.283050000667572
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.283050000667572
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.3221699893474579
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.3221699893474579
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.13561999797821045
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.07355999946594238
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.07355999946594238
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveOuter",
+          "ratio": 0.10542000085115433
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveOuter",
+          "ratio": 0.10542000085115433
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.11971999704837799
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.11971999704837799
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.29109999537467957
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.29109999537467957
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.6027799844741821
+        }
+      ]
+    },
+    {
+      "targetName": "A4",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.4648999869823456
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.23869000375270844
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.8304100036621094
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.8304100036621094
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 0.34228000044822693
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 0.34228000044822693
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.1518000066280365
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.1518000066280365
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveOuter",
+          "ratio": 0.6018400192260742
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveOuter",
+          "ratio": 0.6018400192260742
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.28968000411987305
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.28968000411987305
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.5662199854850769
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.5662199854850769
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.7364299893379211
+        },
+        {
+          "blendShape": "BaseRightCheckPuffUp",
+          "ratio": 0.1296900063753128
+        }
+      ]
+    },
+    {
+      "targetName": "A5",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.9905400276184082
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 0.726069986820221
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 0.726069986820221
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.197160005569458
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.20762999355793
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.20762999355793
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.7134799957275391
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.7134799957275391
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.5579500198364258
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.5579500198364258
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.7898200154304504
+        }
+      ]
+    },
+    {
+      "targetName": "A6",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.4270400106906891
+        },
+        {
+          "blendShape": "BaseTopLipMoveRight",
+          "ratio": 0.18788999319076538
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.10041999816894531
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.10041999816894531
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.4313800036907196
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.37970998883247375
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.37970998883247375
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.3750799894332886
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.3750799894332886
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.24250000715255737
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.24250000715255737
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.9078599810600281
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.9078599810600281
+        },
+        {
+          "blendShape": "BaseLeftMouthCornMoveDown",
+          "ratio": 0.03519999980926514
+        },
+        {
+          "blendShape": "BaseRightMouthCornMoveDown",
+          "ratio": 0.03519999980926514
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.7595300078392029
+        }
+      ]
+    },
+    {
+      "targetName": "E1",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.1452299952507019
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.44255998730659485
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.44255998730659485
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.5835300087928772
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.5835300087928772
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.4645499885082245
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.21453000605106354
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.21453000605106354
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveOuter",
+          "ratio": 0.05468999966979027
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveOuter",
+          "ratio": 0.05468999966979027
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.1353899985551834
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.1353899985551834
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.37237998843193054
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.37237998843193054
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.12129999697208405
+        }
+      ]
+    },
+    {
+      "targetName": "E2",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.2267400026321411
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.00800000037997961
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.700469970703125
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.700469970703125
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.09843000024557114
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.09843000024557114
+        },
+        {
+          "blendShape": "BaseBottomLipMoveUp",
+          "ratio": 0.08397000283002853
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.6045600175857544
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.4816800057888031
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.4816800057888031
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveOuter",
+          "ratio": 0.05463999882340431
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveOuter",
+          "ratio": 0.05463999882340431
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.1353899985551834
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.1353899985551834
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.37237998843193054
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.37237998843193054
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.41260001063346863
+        }
+      ]
+    },
+    {
+      "targetName": "U1",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.4448400139808655
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.15569999814033508
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.15569999814033508
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 0.10707999765872955
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 0.10707999765872955
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.06471999734640121
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveOuter",
+          "ratio": 0.01083999965339899
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveOuter",
+          "ratio": 0.01083999965339899
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.09427999705076218
+        },
+        {
+          "blendShape": "ExprPoutMouth",
+          "ratio": 0.31018000841140747
+        }
+      ]
+    },
+    {
+      "targetName": "U2",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.1647000014781952
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.07724999636411667
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.07724999636411667
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.010990000329911709
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.010990000329911709
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.14337000250816345
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.08788000047206879
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.08788000047206879
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "ExprPoutMouth",
+          "ratio": 0.5120499730110168
+        }
+      ]
+    },
+    {
+      "targetName": "U3",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.17979000508785248
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.08382999897003174
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.08382999897003174
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.010990000329911709
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.010990000329911709
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.14337000250816345
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.08788000047206879
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.08788000047206879
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.07022999972105026
+        },
+        {
+          "blendShape": "ExprPoutMouth",
+          "ratio": 0.5120499730110168
+        }
+      ]
+    },
+    {
+      "targetName": "I1",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.12588000297546387
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.30987000465393066
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.25084999203681946
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.25084999203681946
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.19806000590324402
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.19806000590324402
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.23579999804496765
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.23579999804496765
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.06119000166654587
+        }
+      ]
+    },
+    {
+      "targetName": "I2",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.12588000297546387
+        },
+        {
+          "blendShape": "BaseTopLipMoveRight",
+          "ratio": 0.014840000309050083
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.48622000217437744
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.48622000217437744
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.45100000500679016
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.45100000500679016
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.0185100007802248
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveOuter",
+          "ratio": 0.36559998989105225
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveOuter",
+          "ratio": 0.36559998989105225
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.1300400048494339
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.1300400048494339
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.5989400148391724
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.5989400148391724
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.06119000166654587
+        }
+      ]
+    },
+    {
+      "targetName": "I3",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.3074199855327606
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.7479699850082397
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.7479699850082397
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.43018999695777893
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.43018999695777893
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.005410000216215849
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.10708999633789062
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.10708999633789062
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.4050599932670593
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.4050599932670593
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.08522000163793564
+        }
+      ]
+    },
+    {
+      "targetName": "O",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.2512199878692627
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.5875499844551086
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.6854699850082397
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.6854699850082397
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.35677000880241394
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.35677000880241394
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.1290699988603592
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 0.6249300241470337
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 0.6249300241470337
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.6284300088882446
+        }
+      ]
+    },
+    {
+      "targetName": "UO",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.7731000185012817
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.5302299857139587
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.5302299857139587
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 0.08545000106096268
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 0.08545000106096268
+        },
+        {
+          "blendShape": "BaseBottomLipMoveDown",
+          "ratio": 1.9999999494757503e-05
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.23183000087738037
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.226610004901886
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.226610004901886
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.2492399960756302
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.2492399960756302
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.05917999893426895
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.05917999893426895
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.4379099905490875
+        }
+      ]
+    }
+  ],
+  "closeMouthCompositions": [
+    {
+      "targetName": "Mouth_Smile1",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.1197500005364418
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.6295400261878967
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.18974000215530396
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.18974000215530396
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.14474999904632568
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.14474999904632568
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.22995999455451965
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.22995999455451965
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.3914499878883362
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.3914499878883362
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.9071999788284302
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Smile3",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.041110001504421234
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.28317001461982727
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.8273699879646301
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.8273699879646301
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 0.21850000321865082
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 0.21850000321865082
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.45083001255989075
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.27526000142097473
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.27526000142097473
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.0625
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.0625
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.3095499873161316
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_SmileEvil",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.24500000476837158
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.06119000166654587
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.06119000166654587
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.042569998651742935
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.3470200002193451
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.3470200002193451
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.19144999980926514
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.19144999980926514
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.45511001348495483
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.45511001348495483
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.3305700123310089
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.3305700123310089
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.15639999508857727
+        },
+        {
+          "blendShape": "ExprPoutMouth",
+          "ratio": 0.5558199882507324
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Smile2",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.38552001118659973
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.8138700127601624
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.8138700127601624
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 0.13377000391483307
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 0.13377000391483307
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.21303999423980713
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.2715199887752533
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.2715199887752533
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.9346699714660645
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.9346699714660645
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.733210027217865
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.733210027217865
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.31981000304222107
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Smile4",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.13851000368595123
+        },
+        {
+          "blendShape": "BaseTopLipMoveRight",
+          "ratio": 0.08236999809741974
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.05587000027298927
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.05587000027298927
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.08236999809741974
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.05587000027298927
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.05587000027298927
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.6468300223350525
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.6468300223350525
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.5961700081825256
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.5961700081825256
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Talk1",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.13718000054359436
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.7534199953079224
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.5126199722290039
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.5126199722290039
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 0.19568000733852386
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 0.19568000733852386
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.725380003452301
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.4135099947452545
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.4135099947452545
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.030910000205039978
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.030910000205039978
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.20533999800682068
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.20533999800682068
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.4475800096988678
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.4475800096988678
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.4024899899959564
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Talk2",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.11913000047206879
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.7046399712562561
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.7468400001525879
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.7468400001525879
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.08831000328063965
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.300680011510849
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.300680011510849
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveOuter",
+          "ratio": 0.18919000029563904
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveOuter",
+          "ratio": 0.18919000029563904
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.14244000613689423
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.0566600002348423
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.6255099773406982
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_AngryOpen",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.6156399846076965
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.25519999861717224
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.8865200281143188
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.8865200281143188
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 0.2253500074148178
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 0.2253500074148178
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.4127500057220459
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.3058199882507324
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.3058199882507324
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveOuter",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveOuter",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.5040000081062317
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.504289984703064
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Triangle",
+      "entries": [
+        {
+          "blendShape": "ExprTriangleMouth",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_W",
+      "entries": [
+        {
+          "blendShape": "ExprWMouth",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_UnHappy",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.22142000496387482
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.5519300103187561
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.36127999424934387
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.36127999424934387
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.5519300103187561
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.36127999424934387
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.36127999424934387
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.8957599997520447
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.8957599997520447
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.16646000742912292
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.166470006108284
+        },
+        {
+          "blendShape": "BaseLeftMouthCornMoveUp",
+          "ratio": 0.12946000695228577
+        },
+        {
+          "blendShape": "BaseRightMouthCornMoveUp",
+          "ratio": 0.12946000695228577
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_MOpen",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.35277000069618225
+        },
+        {
+          "blendShape": "BaseTopLipMoveRight",
+          "ratio": 0.5016700029373169
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.19473999738693237
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.19473999738693237
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.6156700253486633
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.6156700253486633
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.17771999537944794
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.7786200046539307
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.7786200046539307
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.3465900123119354
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.3465900123119354
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.11563999950885773
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.11563999950885773
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.4615199863910675
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.4615199863910675
+        },
+        {
+          "blendShape": "BaseLeftMouthCornMoveDown",
+          "ratio": 0.3911600112915039
+        },
+        {
+          "blendShape": "BaseRightMouthCornMoveDown",
+          "ratio": 0.3911600112915039
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.34757000207901
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_M",
+      "entries": [
+        {
+          "blendShape": "ExprMMouth",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Angry",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.09326999634504318
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.9815800189971924
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 0.057760000228881836
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 0.057760000228881836
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.061969999223947525
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.584119975566864
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.584119975566864
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveOuter",
+          "ratio": 0.7424499988555908
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveOuter",
+          "ratio": 0.7424499988555908
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.3781900107860565
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.3781900107860565
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.168380007147789
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.168380007147789
+        },
+        {
+          "blendShape": "BaseLeftMouthCornMoveDown",
+          "ratio": 0.21854999661445618
+        },
+        {
+          "blendShape": "BaseRightMouthCornMoveDown",
+          "ratio": 0.21854999661445618
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.31301000714302063
+        }
+      ]
+    }
+  ],
+  "genericCompositions": [
+    {
+      "targetName": "Brow_Relax",
+      "entries": [
+        {
+          "blendShape": "BaseLeftEyebrowOverallMoveDown",
+          "ratio": 0.15696999430656433
+        },
+        {
+          "blendShape": "BaseRightEyebrowOverallMoveDown",
+          "ratio": 0.15696999430656433
+        },
+        {
+          "blendShape": "BaseLeftEyebrowRelaxed",
+          "ratio": 0.7473099827766418
+        },
+        {
+          "blendShape": "BaseRightEyebrowRelaxed",
+          "ratio": 0.7473099827766418
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTipDown",
+          "ratio": 0.23508000373840332
+        },
+        {
+          "blendShape": "BaseRightEyebrowTipDown",
+          "ratio": 0.23508000373840332
+        },
+        {
+          "blendShape": "BaseLeftEyebrowButtUp",
+          "ratio": 5.999999848427251e-05
+        },
+        {
+          "blendShape": "BaseRightEyebrowButtUp",
+          "ratio": 5.999999848427251e-05
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTailDown",
+          "ratio": 0.13429999351501465
+        },
+        {
+          "blendShape": "BaseRightEyebrowTailDown",
+          "ratio": 0.13429999351501465
+        }
+      ]
+    },
+    {
+      "targetName": "Brow_Gaodi",
+      "entries": [
+        {
+          "blendShape": "BaseLeftEyebrowOverallMoveUp",
+          "ratio": 0.10781999677419662
+        },
+        {
+          "blendShape": "BaseRightEyebrowOverallMoveDown",
+          "ratio": 0.5577600002288818
+        },
+        {
+          "blendShape": "BaseLeftEyebrowOverallMoveInner",
+          "ratio": 0.06689000129699707
+        },
+        {
+          "blendShape": "BaseRightEyebrowFrown",
+          "ratio": 0.13842999935150146
+        },
+        {
+          "blendShape": "BaseRightEyebrowTipUp",
+          "ratio": 0.7486900091171265
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTipDown",
+          "ratio": 0.06829000264406204
+        },
+        {
+          "blendShape": "BaseLeftEyebrowButtUp",
+          "ratio": 0.2094999998807907
+        },
+        {
+          "blendShape": "BaseRightEyebrowTailUp",
+          "ratio": 0.21069000661373138
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTailDown",
+          "ratio": 0.22818000614643097
+        },
+        {
+          "blendShape": "BaseRightEyebrowStretch",
+          "ratio": 0.10662999749183655
+        }
+      ]
+    },
+    {
+      "targetName": "Brow_Gaodi2",
+      "entries": [
+        {
+          "blendShape": "BaseRightEyebrowOverallMoveUp",
+          "ratio": 0.03285999968647957
+        },
+        {
+          "blendShape": "BaseLeftEyebrowOverallMoveDown",
+          "ratio": 0.553849995136261
+        },
+        {
+          "blendShape": "BaseLeftEyebrowFrown",
+          "ratio": 0.2058199942111969
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTipUp",
+          "ratio": 0.8736299872398376
+        },
+        {
+          "blendShape": "BaseRightEyebrowButtUp",
+          "ratio": 0.32225000858306885
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTailUp",
+          "ratio": 0.25183001160621643
+        },
+        {
+          "blendShape": "BaseRightEyebrowTailDown",
+          "ratio": 0.15631000697612762
+        },
+        {
+          "blendShape": "BaseLeftEyebrowStretch",
+          "ratio": 0.20709000527858734
+        }
+      ]
+    },
+    {
+      "targetName": "Brow_Kunrao",
+      "entries": [
+        {
+          "blendShape": "BaseLeftEyebrowOverallMoveDown",
+          "ratio": 0.9998900294303894
+        },
+        {
+          "blendShape": "BaseRightEyebrowOverallMoveDown",
+          "ratio": 0.9998900294303894
+        },
+        {
+          "blendShape": "BaseLeftEyebrowRelaxed",
+          "ratio": 0.8683300018310547
+        },
+        {
+          "blendShape": "BaseRightEyebrowRelaxed",
+          "ratio": 0.8683300018310547
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTipUp",
+          "ratio": 0.5011299848556519
+        },
+        {
+          "blendShape": "BaseRightEyebrowTipUp",
+          "ratio": 0.5011299848556519
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTailUp",
+          "ratio": 0.25064000487327576
+        },
+        {
+          "blendShape": "BaseRightEyebrowTailUp",
+          "ratio": 0.25064000487327576
+        }
+      ]
+    },
+    {
+      "targetName": "Brow_Kunrao2",
+      "entries": [
+        {
+          "blendShape": "BaseLeftEyebrowOverallMoveDown",
+          "ratio": 0.3580299913883209
+        },
+        {
+          "blendShape": "BaseRightEyebrowOverallMoveDown",
+          "ratio": 0.3580299913883209
+        },
+        {
+          "blendShape": "BaseLeftEyebrowFrown",
+          "ratio": 0.19076000154018402
+        },
+        {
+          "blendShape": "BaseRightEyebrowFrown",
+          "ratio": 0.19076000154018402
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTipUp",
+          "ratio": 0.8561199903488159
+        },
+        {
+          "blendShape": "BaseRightEyebrowTipUp",
+          "ratio": 0.8561199903488159
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTailDown",
+          "ratio": 0.17490999400615692
+        },
+        {
+          "blendShape": "BaseRightEyebrowTailDown",
+          "ratio": 0.17490999400615692
+        }
+      ]
+    },
+    {
+      "targetName": "Brow_Angry",
+      "entries": [
+        {
+          "blendShape": "BaseLeftEyebrowOverallMoveUp",
+          "ratio": 0.22043000161647797
+        },
+        {
+          "blendShape": "BaseRightEyebrowOverallMoveUp",
+          "ratio": 0.22043000161647797
+        },
+        {
+          "blendShape": "BaseLeftEyebrowFrown",
+          "ratio": 0.7712299823760986
+        },
+        {
+          "blendShape": "BaseRightEyebrowFrown",
+          "ratio": 0.7712299823760986
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTipDown",
+          "ratio": 0.0773100033402443
+        },
+        {
+          "blendShape": "BaseRightEyebrowTipDown",
+          "ratio": 0.0773100033402443
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTailDown",
+          "ratio": 0.07292000204324722
+        },
+        {
+          "blendShape": "BaseRightEyebrowTailDown",
+          "ratio": 0.07292000204324722
+        },
+        {
+          "blendShape": "BaseLeftEyebrowStretch",
+          "ratio": 0.1794700026512146
+        },
+        {
+          "blendShape": "BaseRightEyebrowStretch",
+          "ratio": 0.1794700026512146
+        }
+      ]
+    },
+    {
+      "targetName": "Brow_Angry2",
+      "entries": [
+        {
+          "blendShape": "BaseLeftEyebrowOverallMoveUp",
+          "ratio": 0.19931000471115112
+        },
+        {
+          "blendShape": "BaseRightEyebrowOverallMoveUp",
+          "ratio": 0.19931000471115112
+        },
+        {
+          "blendShape": "BaseLeftEyebrowFrown",
+          "ratio": 0.9777299761772156
+        },
+        {
+          "blendShape": "BaseRightEyebrowFrown",
+          "ratio": 0.9777299761772156
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTipUp",
+          "ratio": 0.3010300099849701
+        },
+        {
+          "blendShape": "BaseRightEyebrowTipUp",
+          "ratio": 0.3010300099849701
+        },
+        {
+          "blendShape": "BaseLeftEyebrowStretch",
+          "ratio": 0.20660999417304993
+        },
+        {
+          "blendShape": "BaseRightEyebrowStretch",
+          "ratio": 0.20660999417304993
+        }
+      ]
+    },
+    {
+      "targetName": "Brow_Angry3",
+      "entries": [
+        {
+          "blendShape": "BaseLeftEyebrowOverallMoveDown",
+          "ratio": 0.2612900137901306
+        },
+        {
+          "blendShape": "BaseRightEyebrowOverallMoveDown",
+          "ratio": 0.2612900137901306
+        },
+        {
+          "blendShape": "BaseLeftEyebrowFrown",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightEyebrowFrown",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTipUp",
+          "ratio": 0.36586999893188477
+        },
+        {
+          "blendShape": "BaseRightEyebrowTipUp",
+          "ratio": 0.36586999893188477
+        },
+        {
+          "blendShape": "BaseLeftEyebrowButtUp",
+          "ratio": 0.31207001209259033
+        },
+        {
+          "blendShape": "BaseRightEyebrowButtUp",
+          "ratio": 0.31207001209259033
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTailUp",
+          "ratio": 0.3400700092315674
+        },
+        {
+          "blendShape": "BaseRightEyebrowTailUp",
+          "ratio": 0.3400700092315674
+        },
+        {
+          "blendShape": "BaseLeftEyebrowStretch",
+          "ratio": 0.3909899890422821
+        },
+        {
+          "blendShape": "BaseRightEyebrowStretch",
+          "ratio": 0.3909899890422821
+        }
+      ]
+    },
+    {
+      "targetName": "Eye_Close",
+      "entries": [
+        {
+          "blendShape": "BaseLeftInTopEyelidMoveUp",
+          "ratio": 0.4575999975204468
+        },
+        {
+          "blendShape": "BaseRightInTopEyelidMoveUp",
+          "ratio": 0.4575999975204468
+        },
+        {
+          "blendShape": "BaseLeftTopEyelidMoveDown",
+          "ratio": 0.6934900283813477
+        },
+        {
+          "blendShape": "BaseRightTopEyelidMoveDown",
+          "ratio": 0.6934900283813477
+        },
+        {
+          "blendShape": "BaseLeftInButtomEyelidMoveUp",
+          "ratio": 0.4575999975204468
+        },
+        {
+          "blendShape": "BaseRightInButtomEyelidMoveUp",
+          "ratio": 0.4575999975204468
+        },
+        {
+          "blendShape": "BaseLeftButtomEyelidMoveDown",
+          "ratio": 0.35085999965667725
+        },
+        {
+          "blendShape": "BaseRightButtomEyelidMoveDown",
+          "ratio": 0.35085999965667725
+        }
+      ]
+    },
+    {
+      "targetName": "Eye_Open",
+      "entries": [
+        {
+          "blendShape": "BaseLeftInTopEyelidMoveDown",
+          "ratio": 0.031109999865293503
+        },
+        {
+          "blendShape": "BaseRightInTopEyelidMoveDown",
+          "ratio": 0.031109999865293503
+        },
+        {
+          "blendShape": "BaseLeftTopEyelidMoveUp",
+          "ratio": 0.8239399790763855
+        },
+        {
+          "blendShape": "BaseRightTopEyelidMoveUp",
+          "ratio": 0.8239399790763855
+        },
+        {
+          "blendShape": "BaseLeftOutTopEyelidMoveDown",
+          "ratio": 0.1292800009250641
+        },
+        {
+          "blendShape": "BaseRightOutTopEyelidMoveDown",
+          "ratio": 0.1292800009250641
+        },
+        {
+          "blendShape": "BaseLeftButtomEyelidMoveUp",
+          "ratio": 0.050999999046325684
+        },
+        {
+          "blendShape": "BaseRightButtomEyelidMoveUp",
+          "ratio": 0.050999999046325684
+        }
+      ]
+    },
+    {
+      "targetName": "Eye_wink_L",
+      "entries": [
+        {
+          "blendShape": "ExprLeftSmileEyeClose",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Eye_wink_R",
+      "entries": [
+        {
+          "blendShape": "ExprRightSmileEyeClose",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Eye_BanBi",
+      "entries": [
+        {
+          "blendShape": "BaseLeftInTopEyelidMoveUp",
+          "ratio": 0.2719700038433075
+        },
+        {
+          "blendShape": "BaseRightInTopEyelidMoveUp",
+          "ratio": 0.2719700038433075
+        },
+        {
+          "blendShape": "ExprEyelidUpFlatten",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Eye_HuaChi",
+      "entries": [
+        {
+          "blendShape": "ExprAnthomaniacEye",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Eye_Angry",
+      "entries": [
+        {
+          "blendShape": "BaseLeftInTopEyelidMoveDown",
+          "ratio": 0.6741999983787537
+        },
+        {
+          "blendShape": "BaseRightInTopEyelidMoveDown",
+          "ratio": 0.6741999983787537
+        },
+        {
+          "blendShape": "BaseLeftOutTopEyelidMoveDown",
+          "ratio": 0.05875999853014946
+        },
+        {
+          "blendShape": "BaseRightOutTopEyelidMoveDown",
+          "ratio": 0.05875999853014946
+        },
+        {
+          "blendShape": "BaseLeftButtomEyelidMoveUp",
+          "ratio": 0.48985999822616577
+        },
+        {
+          "blendShape": "BaseRightButtomEyelidMoveUp",
+          "ratio": 0.48985999822616577
+        },
+        {
+          "blendShape": "ExprLeftBottomEyelidSqueeze",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "ExprRightBottomEyelidSqueeze",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "ExprAnthomaniacEye",
+          "ratio": 0.04831000044941902
+        }
+      ]
+    },
+    {
+      "targetName": "Eye_JiYa",
+      "entries": [
+        {
+          "blendShape": "BaseLeftInTopEyelidMoveDown",
+          "ratio": 0.13891999423503876
+        },
+        {
+          "blendShape": "BaseRightInTopEyelidMoveDown",
+          "ratio": 0.13891999423503876
+        },
+        {
+          "blendShape": "ExprLeftBottomEyelidSqueeze",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "ExprRightBottomEyelidSqueeze",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Eye_ZhenJing",
+      "entries": [
+        {
+          "blendShape": "BaseLeftInTopEyelidMoveDown",
+          "ratio": 0.05297999829053879
+        },
+        {
+          "blendShape": "BaseRightInTopEyelidMoveDown",
+          "ratio": 0.05297999829053879
+        },
+        {
+          "blendShape": "BaseLeftTopEyelidMoveUp",
+          "ratio": 0.7347099781036377
+        },
+        {
+          "blendShape": "BaseRightTopEyelidMoveUp",
+          "ratio": 0.7347099781036377
+        },
+        {
+          "blendShape": "BaseLeftOutTopEyelidMoveDown",
+          "ratio": 0.25633999705314636
+        },
+        {
+          "blendShape": "BaseRightOutTopEyelidMoveDown",
+          "ratio": 0.25633999705314636
+        },
+        {
+          "blendShape": "BaseLeftButtomEyelidMoveUp",
+          "ratio": 0.2167699933052063
+        },
+        {
+          "blendShape": "BaseRightButtomEyelidMoveUp",
+          "ratio": 0.2167699933052063
+        },
+        {
+          "blendShape": "ExprLeftBottomEyelidSqueeze",
+          "ratio": 0.5441499948501587
+        },
+        {
+          "blendShape": "ExprRightBottomEyelidSqueeze",
+          "ratio": 0.5441499948501587
+        }
+      ]
+    },
+    {
+      "targetName": "Eye_Kong",
+      "entries": [
+        {
+          "blendShape": "ExprEmptyEye",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Smile1",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.1197500005364418
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.6295400261878967
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.18974000215530396
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.18974000215530396
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.14474999904632568
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.14474999904632568
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.22995999455451965
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.22995999455451965
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.3914499878883362
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.3914499878883362
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.9071999788284302
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Smile3",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.041110001504421234
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.28317001461982727
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.8273699879646301
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.8273699879646301
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 0.21850000321865082
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 0.21850000321865082
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.45083001255989075
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.27526000142097473
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.27526000142097473
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.0625
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.0625
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.3095499873161316
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_SmileEvil",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.24500000476837158
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.06119000166654587
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.06119000166654587
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.042569998651742935
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.3470200002193451
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.3470200002193451
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.19144999980926514
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.19144999980926514
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.45511001348495483
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.45511001348495483
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.3305700123310089
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.3305700123310089
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.15639999508857727
+        },
+        {
+          "blendShape": "ExprPoutMouth",
+          "ratio": 0.5558199882507324
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Smile2",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.38552001118659973
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.8138700127601624
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.8138700127601624
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 0.13377000391483307
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 0.13377000391483307
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.21303999423980713
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.2715199887752533
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.2715199887752533
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.9346699714660645
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.9346699714660645
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.733210027217865
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.733210027217865
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.31981000304222107
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Smile4",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.13851000368595123
+        },
+        {
+          "blendShape": "BaseTopLipMoveRight",
+          "ratio": 0.08236999809741974
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.05587000027298927
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.05587000027298927
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.08236999809741974
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.05587000027298927
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.05587000027298927
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.6468300223350525
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.6468300223350525
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.5961700081825256
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.5961700081825256
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Talk1",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.13718000054359436
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.7534199953079224
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.5126199722290039
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.5126199722290039
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 0.19568000733852386
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 0.19568000733852386
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.725380003452301
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.4135099947452545
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.4135099947452545
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.030910000205039978
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.030910000205039978
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.20533999800682068
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.20533999800682068
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.4475800096988678
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.4475800096988678
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.4024899899959564
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Talk2",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.11913000047206879
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.7046399712562561
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.7468400001525879
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.7468400001525879
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.08831000328063965
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.300680011510849
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.300680011510849
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveOuter",
+          "ratio": 0.18919000029563904
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveOuter",
+          "ratio": 0.18919000029563904
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.14244000613689423
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.0566600002348423
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.6255099773406982
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_AngryOpen",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.6156399846076965
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.25519999861717224
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.8865200281143188
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.8865200281143188
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 0.2253500074148178
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 0.2253500074148178
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.4127500057220459
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.3058199882507324
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.3058199882507324
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveOuter",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveOuter",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.5040000081062317
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.504289984703064
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Triangle",
+      "entries": [
+        {
+          "blendShape": "ExprTriangleMouth",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_W",
+      "entries": [
+        {
+          "blendShape": "ExprWMouth",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_M",
+      "entries": [
+        {
+          "blendShape": "ExprMMouth",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_UnHappy",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.22142000496387482
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.5519300103187561
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.36127999424934387
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.36127999424934387
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.5519300103187561
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.36127999424934387
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.36127999424934387
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.8957599997520447
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.8957599997520447
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.16646000742912292
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.166470006108284
+        },
+        {
+          "blendShape": "BaseLeftMouthCornMoveUp",
+          "ratio": 0.12946000695228577
+        },
+        {
+          "blendShape": "BaseRightMouthCornMoveUp",
+          "ratio": 0.12946000695228577
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_MOpen",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.35277000069618225
+        },
+        {
+          "blendShape": "BaseTopLipMoveRight",
+          "ratio": 0.5016700029373169
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.19473999738693237
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.19473999738693237
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.6156700253486633
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.6156700253486633
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.17771999537944794
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.7786200046539307
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.7786200046539307
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.3465900123119354
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.3465900123119354
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.11563999950885773
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.11563999950885773
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.4615199863910675
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.4615199863910675
+        },
+        {
+          "blendShape": "BaseLeftMouthCornMoveDown",
+          "ratio": 0.3911600112915039
+        },
+        {
+          "blendShape": "BaseRightMouthCornMoveDown",
+          "ratio": 0.3911600112915039
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.34757000207901
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_Angry",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.09326999634504318
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.9815800189971924
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveOuter",
+          "ratio": 0.057760000228881836
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveOuter",
+          "ratio": 0.057760000228881836
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.061969999223947525
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.584119975566864
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.584119975566864
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveOuter",
+          "ratio": 0.7424499988555908
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveOuter",
+          "ratio": 0.7424499988555908
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.3781900107860565
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.3781900107860565
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.168380007147789
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.168380007147789
+        },
+        {
+          "blendShape": "BaseLeftMouthCornMoveDown",
+          "ratio": 0.21854999661445618
+        },
+        {
+          "blendShape": "BaseRightMouthCornMoveDown",
+          "ratio": 0.21854999661445618
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.31301000714302063
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_BrowOuterUpRight",
+      "entries": [
+        {
+          "blendShape": "BaseRightEyebrowOverallMoveUp",
+          "ratio": 0.2504900097846985
+        },
+        {
+          "blendShape": "BaseRightEyebrowOverallMoveOuter",
+          "ratio": 0.55485999584198
+        },
+        {
+          "blendShape": "BaseRightEyebrowFrown",
+          "ratio": 0.326090008020401
+        },
+        {
+          "blendShape": "BaseRightEyebrowTipUp",
+          "ratio": 0.10234999656677246
+        },
+        {
+          "blendShape": "BaseRightEyebrowButtUp",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightEyebrowTailUp",
+          "ratio": 0.5451400279998779
+        },
+        {
+          "blendShape": "BaseRightEyebrowStretch",
+          "ratio": 0.122079998254776
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_BrowInnerUp",
+      "entries": [
+        {
+          "blendShape": "BaseLeftEyebrowOverallMoveDown",
+          "ratio": 0.2002899944782257
+        },
+        {
+          "blendShape": "BaseRightEyebrowOverallMoveDown",
+          "ratio": 0.2002899944782257
+        },
+        {
+          "blendShape": "BaseLeftEyebrowRelaxed",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightEyebrowRelaxed",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTipUp",
+          "ratio": 0.5804200172424316
+        },
+        {
+          "blendShape": "BaseRightEyebrowTipUp",
+          "ratio": 0.5804200172424316
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTailUp",
+          "ratio": 0.2686600089073181
+        },
+        {
+          "blendShape": "BaseRightEyebrowTailUp",
+          "ratio": 0.2686600089073181
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_BrowOuterUpLeft",
+      "entries": [
+        {
+          "blendShape": "BaseLeftEyebrowOverallMoveUp",
+          "ratio": 0.28071001172065735
+        },
+        {
+          "blendShape": "BaseLeftEyebrowOverallMoveOuter",
+          "ratio": 0.5507500171661377
+        },
+        {
+          "blendShape": "BaseLeftEyebrowFrown",
+          "ratio": 0.3196899890899658
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTipUp",
+          "ratio": 0.11088000237941742
+        },
+        {
+          "blendShape": "BaseLeftEyebrowButtUp",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTailUp",
+          "ratio": 0.5577999949455261
+        },
+        {
+          "blendShape": "BaseLeftEyebrowStretch",
+          "ratio": 0.026729999110102654
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_BrowDownRight",
+      "entries": [
+        {
+          "blendShape": "BaseRightEyebrowOverallMoveDown",
+          "ratio": 0.14653000235557556
+        },
+        {
+          "blendShape": "BaseRightEyebrowOverallMoveInner",
+          "ratio": 0.16384999454021454
+        },
+        {
+          "blendShape": "BaseRightEyebrowFrown",
+          "ratio": 0.7996699810028076
+        },
+        {
+          "blendShape": "BaseRightEyebrowTipDown",
+          "ratio": 0.16821999847888947
+        },
+        {
+          "blendShape": "BaseRightEyebrowTailDown",
+          "ratio": 0.22925999760627747
+        },
+        {
+          "blendShape": "BaseRightEyebrowStretch",
+          "ratio": 0.28891000151634216
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_BrowDownLeft",
+      "entries": [
+        {
+          "blendShape": "BaseLeftEyebrowOverallMoveDown",
+          "ratio": 0.30379000306129456
+        },
+        {
+          "blendShape": "BaseLeftEyebrowOverallMoveInner",
+          "ratio": 0.17351000010967255
+        },
+        {
+          "blendShape": "BaseLeftEyebrowFrown",
+          "ratio": 0.7353799939155579
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTipDown",
+          "ratio": 0.08630000054836273
+        },
+        {
+          "blendShape": "BaseLeftEyebrowTailDown",
+          "ratio": 0.12161999940872192
+        },
+        {
+          "blendShape": "BaseLeftEyebrowStretch",
+          "ratio": 0.24269999563694
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_Squint_R",
+      "entries": [
+        {
+          "blendShape": "BaseRightInTopEyelidMoveDown",
+          "ratio": 0.5313900113105774
+        },
+        {
+          "blendShape": "BaseRightTopEyelidMoveDown",
+          "ratio": 0.2039400041103363
+        },
+        {
+          "blendShape": "BaseRightOutTopEyelidMoveDown",
+          "ratio": 0.34435001015663147
+        },
+        {
+          "blendShape": "BaseRightButtomEyelidMoveDown",
+          "ratio": 0.18073000013828278
+        },
+        {
+          "blendShape": "ExprRightBottomEyelidSqueeze",
+          "ratio": 0.22711999714374542
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_Squint_L",
+      "entries": [
+        {
+          "blendShape": "BaseLeftInTopEyelidMoveDown",
+          "ratio": 0.42476001381874084
+        },
+        {
+          "blendShape": "BaseLeftTopEyelidMoveDown",
+          "ratio": 0.1704300045967102
+        },
+        {
+          "blendShape": "BaseLeftOutTopEyelidMoveDown",
+          "ratio": 0.22919000685214996
+        },
+        {
+          "blendShape": "BaseLeftButtomEyelidMoveDown",
+          "ratio": 0.23034000396728516
+        },
+        {
+          "blendShape": "ExprLeftBottomEyelidSqueeze",
+          "ratio": 0.2601900100708008
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_wide_R",
+      "entries": [
+        {
+          "blendShape": "BaseRightInTopEyelidMoveDown",
+          "ratio": 0.06235000118613243
+        },
+        {
+          "blendShape": "BaseRightTopEyelidMoveUp",
+          "ratio": 0.6470699906349182
+        },
+        {
+          "blendShape": "BaseRightOutTopEyelidMoveDown",
+          "ratio": 0.29877999424934387
+        },
+        {
+          "blendShape": "BaseRightInTopEyelidMoveUp",
+          "ratio": 0.4483500123023987
+        },
+        {
+          "blendShape": "BaseRightTopEyelidMoveDown",
+          "ratio": 0.6649600267410278
+        },
+        {
+          "blendShape": "BaseRightOutTopEyelidMoveUp",
+          "ratio": 0.09379000216722488
+        },
+        {
+          "blendShape": "BaseRightInButtomEyelidMoveUp",
+          "ratio": 0.414029985666275
+        },
+        {
+          "blendShape": "BaseRightButtomEyelidMoveDown",
+          "ratio": 0.3181900084018707
+        },
+        {
+          "blendShape": "BaseRightOutButtomEyelidMoveDown",
+          "ratio": 0.1501300036907196
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_wide_L",
+      "entries": [
+        {
+          "blendShape": "BaseLeftInTopEyelidMoveDown",
+          "ratio": 0.02339000068604946
+        },
+        {
+          "blendShape": "BaseLeftTopEyelidMoveUp",
+          "ratio": 0.679099977016449
+        },
+        {
+          "blendShape": "BaseLeftOutTopEyelidMoveDown",
+          "ratio": 0.21984000504016876
+        },
+        {
+          "blendShape": "BaseLeftInTopEyelidMoveUp",
+          "ratio": 0.47064998745918274
+        },
+        {
+          "blendShape": "BaseLeftTopEyelidMoveDown",
+          "ratio": 0.6906599998474121
+        },
+        {
+          "blendShape": "BaseLeftOutTopEyelidMoveUp",
+          "ratio": 0.010730000212788582
+        },
+        {
+          "blendShape": "BaseLeftInButtomEyelidMoveUp",
+          "ratio": 0.579200029373169
+        },
+        {
+          "blendShape": "BaseLeftButtomEyelidMoveDown",
+          "ratio": 0.2903999984264374
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthUpperUpRight",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.010730000212788582
+        },
+        {
+          "blendShape": "BaseMouthMoveLeft",
+          "ratio": 0.03506999835371971
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.16068999469280243
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.9052000045776367
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.11759000271558762
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 1.9999999494757503e-05
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthSmileRight",
+      "entries": [
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.47773998975753784
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.08190000057220459
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 0.6262400150299072
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.5148500204086304
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthDimpleRight",
+      "entries": [
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.5578699707984924
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.03240000084042549
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 0.626230001449585
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.23579999804496765
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthFrownRight",
+      "entries": [
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.13131999969482422
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.6935300230979919
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 0.28891998529434204
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthStretchRight",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.011350000277161598
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.17387999594211578
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.07095000147819519
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.011350000277161598
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.026729999110102654
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.19109000265598297
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.3284499943256378
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 0.8665900230407715
+        },
+        {
+          "blendShape": "BaseRightMouthMoveOuter",
+          "ratio": 0.1337299942970276
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthStretchLeft",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveRight",
+          "ratio": 0.06120999902486801
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.07613000273704529
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.06120999902486801
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.07613000273704529
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.28843000531196594
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.05121999979019165
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 0.9289199709892273
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.16493000090122223
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthFrownLeft",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveRight",
+          "ratio": 0.03669999912381172
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.1946299970149994
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.0727899968624115
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.03669999912381172
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.1946299970149994
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.0727899968624115
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.6566299796104431
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.08545000106096268
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthDimpleLeft",
+      "entries": [
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.5063700079917908
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.3291099965572357
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthSmileLeft",
+      "entries": [
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.5064299702644348
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.09229999780654907
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveOuter",
+          "ratio": 0.6376299858093262
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthUpperUpLeft",
+      "entries": [
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.09669999778270721
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.09610000252723694
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 0.9117500185966492
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_JawOpen",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.7731000185012817
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.722790002822876
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.722790002822876
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.10734999924898148
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.10734999924898148
+        },
+        {
+          "blendShape": "BaseBottomLipMoveDown",
+          "ratio": 1.9999999494757503e-05
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.5069199800491333
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.5475500226020813
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.5475500226020813
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.05772000178694725
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.05772000178694725
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.05917999893426895
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.05917999893426895
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.6251199841499329
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthPressRight",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.10888999700546265
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.06402000039815903
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.15298999845981598
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.10888999700546265
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.3216699957847595
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.15298999845981598
+        },
+        {
+          "blendShape": "BaseRightMouthMoveUp",
+          "ratio": 0.20798000693321228
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.2306399941444397
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 0.35903000831604004
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthPressLeft",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.20556999742984772
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.12246999889612198
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.11744999885559082
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.2897000014781952
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.12246999889612198
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.11744999885559082
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveUp",
+          "ratio": 0.32600998878479004
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.005570000037550926
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 0.5039600133895874
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 0.7719600200653076
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_CheekPuff",
+      "entries": [
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseLeftCheckPuffUp",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightCheckPuffUp",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_Lookup_R",
+      "entries": [
+        {
+          "blendShape": "BaseRightInTopEyelidMoveDown",
+          "ratio": 0.16270999610424042
+        },
+        {
+          "blendShape": "BaseRightTopEyelidMoveUp",
+          "ratio": 0.38561001420021057
+        },
+        {
+          "blendShape": "BaseRightOutTopEyelidMoveDown",
+          "ratio": 0.2947799861431122
+        },
+        {
+          "blendShape": "BaseRightButtomEyelidMoveDown",
+          "ratio": 0.05787000060081482
+        },
+        {
+          "blendShape": "BaseRightEyeRotOuter",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightEyeRotInner",
+          "ratio": 0.6598700284957886
+        },
+        {
+          "blendShape": "BaseRightInTopEyelidMoveDown",
+          "ratio": 0.04016999900341034
+        },
+        {
+          "blendShape": "BaseRightTopEyelidMoveDown",
+          "ratio": 0.08420000225305557
+        },
+        {
+          "blendShape": "BaseRightOutTopEyelidMoveUp",
+          "ratio": 0.16303999722003937
+        },
+        {
+          "blendShape": "BaseRightButtomEyelidMoveUp",
+          "ratio": 0.20584000647068024
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_Lookup_L",
+      "entries": [
+        {
+          "blendShape": "BaseLeftInTopEyelidMoveDown",
+          "ratio": 0.06157999858260155
+        },
+        {
+          "blendShape": "BaseLeftTopEyelidMoveUp",
+          "ratio": 0.4829599857330322
+        },
+        {
+          "blendShape": "BaseLeftOutTopEyelidMoveDown",
+          "ratio": 0.2672800123691559
+        },
+        {
+          "blendShape": "BaseLeftButtomEyelidMoveDown",
+          "ratio": 0.034299999475479126
+        },
+        {
+          "blendShape": "BaseLeftEyeRotOuter",
+          "ratio": 0.9114500284194946
+        },
+        {
+          "blendShape": "BaseLeftInTopEyelidMoveDown",
+          "ratio": 0.13098999857902527
+        },
+        {
+          "blendShape": "BaseLeftTopEyelidMoveDown",
+          "ratio": 0.11097999662160873
+        },
+        {
+          "blendShape": "BaseLeftOutTopEyelidMoveUp",
+          "ratio": 0.089819997549057
+        },
+        {
+          "blendShape": "BaseLeftButtomEyelidMoveUp",
+          "ratio": 0.28981998562812805
+        },
+        {
+          "blendShape": "BaseLeftOutButtomEyelidMoveUp",
+          "ratio": 0.09917999804019928
+        },
+        {
+          "blendShape": "BaseLeftEyeRotInner",
+          "ratio": 0.581820011138916
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthFunnel",
+      "entries": [
+        {
+          "blendShape": "BaseMouthMoveUp",
+          "ratio": 0.177729994058609
+        },
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.5218600034713745
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.3322199881076813
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.3322199881076813
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveInner",
+          "ratio": 0.19283999502658844
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveInner",
+          "ratio": 0.19283999502658844
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.46110999584198
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.42423000931739807
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.42423000931739807
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveInner",
+          "ratio": 0.08173000067472458
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveInner",
+          "ratio": 0.08173000067472458
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseJawMoveDown",
+          "ratio": 0.25488999485969543
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthPurseU",
+      "entries": [
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthRollUpper",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveRight",
+          "ratio": 0.07530999928712845
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.11189000308513641
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.11189000308513641
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.11189000308513641
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.11189000308513641
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.05917999893426895
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.05917999893426895
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthRollLower",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveRight",
+          "ratio": 0.07530999928712845
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.11189000308513641
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.11189000308513641
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.11189000308513641
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.11189000308513641
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.05917999893426895
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.05917999893426895
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthLowerDownRight",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.05764999985694885
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.11189000308513641
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.11189000308513641
+        },
+        {
+          "blendShape": "BaseBottomLipMoveDown",
+          "ratio": 1.9999999494757503e-05
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.5069199800491333
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.5475500226020813
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.5475500226020813
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.05917999893426895
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.05917999893426895
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthLowerDownLeft",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.05764999985694885
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.11189000308513641
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.11189000308513641
+        },
+        {
+          "blendShape": "BaseBottomLipMoveDown",
+          "ratio": 1.9999999494757503e-05
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.5069199800491333
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.5475500226020813
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.5475500226020813
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveDown",
+          "ratio": 0.05917999893426895
+        },
+        {
+          "blendShape": "BaseRightMouthMoveDown",
+          "ratio": 0.05917999893426895
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthShrugUpper",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveLeft",
+          "ratio": 0.48146000504493713
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveUp",
+          "ratio": 0.043710000813007355
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveUp",
+          "ratio": 0.043710000813007355
+        },
+        {
+          "blendShape": "BaseBottomLipMoveRight",
+          "ratio": 0.11785999685525894
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveUp",
+          "ratio": 0.11840000003576279
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveUp",
+          "ratio": 0.11840000003576279
+        },
+        {
+          "blendShape": "BaseLeftMouthMoveInner",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightMouthMoveInner",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "ARkit_MouthShrugLower",
+      "entries": [
+        {
+          "blendShape": "BaseTopLipMoveRight",
+          "ratio": 0.009069999679923058
+        },
+        {
+          "blendShape": "BaseLeftTopLipMoveDown",
+          "ratio": 0.10467000305652618
+        },
+        {
+          "blendShape": "BaseRightTopLipMoveDown",
+          "ratio": 0.10467000305652618
+        },
+        {
+          "blendShape": "BaseBottomLipMoveLeft",
+          "ratio": 0.188510000705719
+        },
+        {
+          "blendShape": "BaseLeftBottomLipMoveDown",
+          "ratio": 0.10467000305652618
+        },
+        {
+          "blendShape": "BaseRightBottomLipMoveDown",
+          "ratio": 0.10467000305652618
+        }
+      ]
+    },
+    {
+      "targetName": "Eye_Scale",
+      "entries": [
+        {
+          "blendShape": "BaseLeftEyeScaleDown",
+          "ratio": 1.0
+        },
+        {
+          "blendShape": "BaseRightEyeScaleDown",
+          "ratio": 1.0
+        }
+      ]
+    },
+    {
+      "targetName": "Mouth_WOpen",
+      "entries": []
+    },
+    {
+      "targetName": "ARkit_JawForward",
+      "entries": []
+    },
+    {
+      "targetName": "Eye_LeiMu",
+      "entries": []
+    },
+    {
+      "targetName": "Eye_Flicker",
+      "entries": []
+    },
+    {
+      "targetName": "Eye_HighLightLeft",
+      "entries": []
+    }
+  ],
+  "legacyCharacterSignatureBS": [
+    "Ao2",
+    "Aa3",
+    "I1",
+    "UO",
+    "U1",
+    "Mouth_Smile4",
+    "Mouth_M",
+    "Mouth_W",
+    "Mouth_UnHappy"
+  ],
+  "newCharacterSignatureBS": [
+    "BaseMouthMoveUp",
+    "BaseTopLipMoveLeft",
+    "BaseLeftTopLipMoveUp",
+    "BaseRightBottomLipMoveUp"
+  ],
+  "newCharacterMinHitCount": 3,
+  "targetRendererKeywords": [
+    "Face",
+    "Oral"
+  ]
+}

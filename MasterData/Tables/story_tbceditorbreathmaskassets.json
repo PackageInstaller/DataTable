@@ -1,0 +1,30 @@
+[
+  {
+    "ID": 1,
+    "Header": "呼吸蒙版1",
+    "FileName": "FullBody",
+    "Detail": "全身呼吸",
+    "IsReady": true
+  },
+  {
+    "ID": 2,
+    "Header": "呼吸蒙版2",
+    "FileName": "NoArm",
+    "Detail": "除双臂呼吸",
+    "IsReady": true
+  },
+  {
+    "ID": 3,
+    "Header": "呼吸蒙版3",
+    "FileName": "NoArmAndHand",
+    "Detail": "除双臂和手呼吸",
+    "IsReady": true
+  },
+  {
+    "ID": 4,
+    "Header": "呼吸蒙版4",
+    "FileName": "UpBody",
+    "Detail": "除下半身呼吸",
+    "IsReady": true
+  }
+]

@@ -1,0 +1,17 @@
+global using System;
+global using System.CodeDom.Compiler;
+global using System.Collections.Generic;
+global using System.ComponentModel;
+global using System.Diagnostics;
+global using System.Globalization;
+global using System.Reflection;
+global using System.Runtime.CompilerServices;
+global using System.Runtime.InteropServices;
+global using System.Text.RegularExpressions;
+global using UnityEngine.Animations;
+global using UnityEngine.Audio;
+global using UnityEngine.Events;
+global using UnityEngine.LowLevel;
+global using UnityEngine.Playables;
+global using UnityEngine.PlayerLoop;
+global using UnityEngine.Serialization;

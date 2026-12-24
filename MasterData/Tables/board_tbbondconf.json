@@ -1,0 +1,743 @@
+[
+  {
+    "id": 41000101,
+    "name": "忘我I",
+    "icon": "4000801",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 3,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000801,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000102,
+    "name": "忘我II",
+    "icon": "4000801",
+    "BG": "蓝色羁绊",
+    "Quality": 2,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 3,
+        "TagColor": 0,
+        "Num": 4
+      }
+    ],
+    "pSkillID": 4000802,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000103,
+    "name": "强击I",
+    "icon": "4000901",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 4,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000901,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000104,
+    "name": "强击II",
+    "icon": "4000901",
+    "BG": "蓝色羁绊",
+    "Quality": 2,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 4,
+        "TagColor": 0,
+        "Num": 4
+      }
+    ],
+    "pSkillID": 4000902,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000105,
+    "name": "红温模式",
+    "icon": "4000201",
+    "BG": "红色羁绊",
+    "Quality": 3,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 3,
+        "TagColor": 0,
+        "Num": 8
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 3
+      }
+    ],
+    "pSkillID": 4000203,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000106,
+    "name": "跃跃欲试",
+    "icon": "4000301",
+    "BG": "红色羁绊",
+    "Quality": 3,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 4,
+        "TagColor": 0,
+        "Num": 8
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 3
+      }
+    ],
+    "pSkillID": 4000303,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000201,
+    "name": "灵性I",
+    "icon": "4000701",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 2,
+        "TagColor": 0,
+        "Num": 2
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 1
+      }
+    ],
+    "pSkillID": 4000701,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000202,
+    "name": "忘我I",
+    "icon": "4000801",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 3,
+        "TagColor": 0,
+        "Num": 2
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 1
+      }
+    ],
+    "pSkillID": 4000801,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000203,
+    "name": "坚强I",
+    "icon": "4000601",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 1,
+        "TagColor": 0,
+        "Num": 2
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 1
+      }
+    ],
+    "pSkillID": 4000601,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000204,
+    "name": "强击I",
+    "icon": "4000901",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 4,
+        "TagColor": 0,
+        "Num": 2
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 1
+      }
+    ],
+    "pSkillID": 4000901,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000205,
+    "name": "神来之笔",
+    "icon": "4000501",
+    "BG": "红色羁绊",
+    "Quality": 3,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 1,
+        "TagColor": 0,
+        "Num": 4
+      },
+      {
+        "Tag": 2,
+        "TagColor": 0,
+        "Num": 4
+      },
+      {
+        "Tag": 3,
+        "TagColor": 0,
+        "Num": 4
+      },
+      {
+        "Tag": 4,
+        "TagColor": 0,
+        "Num": 4
+      }
+    ],
+    "pSkillID": 4000503,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000301,
+    "name": "坚强I",
+    "icon": "4000601",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 1,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000601,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000302,
+    "name": "坚强II",
+    "icon": "4000601",
+    "BG": "蓝色羁绊",
+    "Quality": 2,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 1,
+        "TagColor": 0,
+        "Num": 4
+      }
+    ],
+    "pSkillID": 4000602,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000303,
+    "name": "灵性I",
+    "icon": "4000701",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 2,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000701,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000304,
+    "name": "灵性II",
+    "icon": "4000701",
+    "BG": "蓝色羁绊",
+    "Quality": 2,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 2,
+        "TagColor": 0,
+        "Num": 4
+      }
+    ],
+    "pSkillID": 4000702,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000305,
+    "name": "后期战神",
+    "icon": "4000101",
+    "BG": "红色羁绊",
+    "Quality": 3,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 1,
+        "TagColor": 0,
+        "Num": 6
+      },
+      {
+        "Tag": 2,
+        "TagColor": 0,
+        "Num": 6
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 3
+      }
+    ],
+    "pSkillID": 4000103,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000401,
+    "name": "灵性I",
+    "icon": "4000701",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 2,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000701,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000402,
+    "name": "灵性II",
+    "icon": "4000701",
+    "BG": "蓝色羁绊",
+    "Quality": 2,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 2,
+        "TagColor": 0,
+        "Num": 4
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000702,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000403,
+    "name": "忘我I",
+    "icon": "4000801",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 3,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000801,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000404,
+    "name": "忘我II",
+    "icon": "4000801",
+    "BG": "蓝色羁绊",
+    "Quality": 2,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 3,
+        "TagColor": 0,
+        "Num": 4
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000802,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000405,
+    "name": "坚强I",
+    "icon": "4000601",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 1,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000601,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000406,
+    "name": "坚强II",
+    "icon": "4000601",
+    "BG": "蓝色羁绊",
+    "Quality": 2,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 1,
+        "TagColor": 0,
+        "Num": 4
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000602,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000407,
+    "name": "强击I",
+    "icon": "4000901",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 4,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000901,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000408,
+    "name": "强击II",
+    "icon": "4000901",
+    "BG": "蓝色羁绊",
+    "Quality": 2,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 4,
+        "TagColor": 0,
+        "Num": 4
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000902,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000409,
+    "name": "智谋I",
+    "icon": "4000401",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4001001,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 41000410,
+    "name": "智谋II",
+    "icon": "4000401",
+    "BG": "蓝色羁绊",
+    "Quality": 2,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 4
+      }
+    ],
+    "pSkillID": 4001002,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 42000101,
+    "name": "灵性I",
+    "icon": "4000701",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 2,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000701,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 42000102,
+    "name": "灵性II",
+    "icon": "4000701",
+    "BG": "蓝色羁绊",
+    "Quality": 2,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 2,
+        "TagColor": 0,
+        "Num": 4
+      }
+    ],
+    "pSkillID": 4000702,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 42000103,
+    "name": "忘我I",
+    "icon": "4000801",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 3,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000801,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 42000104,
+    "name": "忘我II",
+    "icon": "4000801",
+    "BG": "蓝色羁绊",
+    "Quality": 2,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 3,
+        "TagColor": 0,
+        "Num": 4
+      }
+    ],
+    "pSkillID": 4000802,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 42000105,
+    "name": "坚强I",
+    "icon": "4000601",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 1,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000601,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 42000106,
+    "name": "坚强II",
+    "icon": "4000601",
+    "BG": "蓝色羁绊",
+    "Quality": 2,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 1,
+        "TagColor": 0,
+        "Num": 4
+      }
+    ],
+    "pSkillID": 4000602,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 42000107,
+    "name": "强击I",
+    "icon": "4000901",
+    "BG": "绿色羁绊",
+    "Quality": 1,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 4,
+        "TagColor": 0,
+        "Num": 2
+      }
+    ],
+    "pSkillID": 4000901,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 42000108,
+    "name": "强击II",
+    "icon": "4000901",
+    "BG": "蓝色羁绊",
+    "Quality": 2,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 4,
+        "TagColor": 0,
+        "Num": 4
+      }
+    ],
+    "pSkillID": 4000902,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 42000109,
+    "name": "红温模式",
+    "icon": "4000201",
+    "BG": "红色羁绊",
+    "Quality": 3,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 3,
+        "TagColor": 0,
+        "Num": 8
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 3
+      }
+    ],
+    "pSkillID": 4000203,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 42000110,
+    "name": "跃跃欲试",
+    "icon": "4000301",
+    "BG": "红色羁绊",
+    "Quality": 3,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 4,
+        "TagColor": 0,
+        "Num": 8
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 3
+      }
+    ],
+    "pSkillID": 4000303,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 42000111,
+    "name": "后期战神",
+    "icon": "4000101",
+    "BG": "红色羁绊",
+    "Quality": 3,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 1,
+        "TagColor": 0,
+        "Num": 8
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 3
+      }
+    ],
+    "pSkillID": 4000103,
+    "pSkillLevel": 1
+  },
+  {
+    "id": 42000112,
+    "name": "神来之笔",
+    "icon": "4000501",
+    "BG": "红色羁绊",
+    "Quality": 3,
+    "bGlobal": false,
+    "Condition": [
+      {
+        "Tag": 2,
+        "TagColor": 0,
+        "Num": 8
+      },
+      {
+        "Tag": 2001,
+        "TagColor": 0,
+        "Num": 3
+      }
+    ],
+    "pSkillID": 4000503,
+    "pSkillLevel": 1
+  }
+]

@@ -1,0 +1,6 @@
+public enum FOG_MODE
+{
+	OFF,
+	VOLUMETRIC,
+	VOLUMETRIC_3D
+}

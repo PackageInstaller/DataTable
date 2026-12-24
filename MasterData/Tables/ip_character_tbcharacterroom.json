@@ -1,0 +1,972 @@
+[
+  {
+    "id": 1,
+    "RoomIconName": "CharacterRoom_XingTong",
+    "RoomIconOutlineName": "CharacterRoomOutLine_XingTong",
+    "CharacterDetail": "CharacterRoom_Detail_XingTong",
+    "RoomScene": [
+      {
+        "moment": 2,
+        "scene_id": 200106,
+        "state_id": 1
+      },
+      {
+        "moment": 4,
+        "scene_id": 200106,
+        "state_id": 2
+      }
+    ],
+    "RoomPerformanceList": [
+      {
+        "AnimState": 0,
+        "Path": "Display/Dorm_XT_Live-4020101.prefab"
+      },
+      {
+        "AnimState": 1,
+        "Path": "Display/Dorm_XT_A-4020105.prefab"
+      },
+      {
+        "AnimState": 2,
+        "Path": "Display/Dorm_XT_A-4020103.prefab"
+      },
+      {
+        "AnimState": 3,
+        "Path": "Display/Dorm_XT_A-4020104.prefab"
+      },
+      {
+        "AnimState": 4,
+        "Path": "Display/Dorm_XT_A-4020106.prefab"
+      },
+      {
+        "AnimState": 5,
+        "Path": "Display/Dorm_XT_A-4020107.prefab"
+      },
+      {
+        "AnimState": 6,
+        "Path": "Display/Dorm_XT_B-4020110.prefab"
+      },
+      {
+        "AnimState": 7,
+        "Path": "Display/Dorm_XT_B-4020109.prefab"
+      },
+      {
+        "AnimState": 8,
+        "Path": "Display/Dorm_XT_B-4020111.prefab"
+      },
+      {
+        "AnimState": 9,
+        "Path": "Display/Dorm_XT_B-4020112.prefab"
+      },
+      {
+        "AnimState": 10,
+        "Path": "Display/Dorm_XT_A-4020102.prefab"
+      },
+      {
+        "AnimState": 11,
+        "Path": "Display/Dorm_XT_A-4020108.prefab"
+      }
+    ],
+    "LiveStationTemplateID": 1410000,
+    "AStationTemplateID": 1720000,
+    "ALobbyShowStationTemplateID": 1450000,
+    "AVisitShowStationTemplateID": 2270000,
+    "BStationTemplateID": 1810000,
+    "EmptyStationTemplateID": 1460000,
+    "EmptyCamID": 1460001
+  },
+  {
+    "id": 2,
+    "RoomIconName": "CharacterRoom_QiHai",
+    "RoomIconOutlineName": "CharacterRoomOutLine_QiHai",
+    "CharacterDetail": "CharacterRoom_Detail_QiHai",
+    "RoomScene": [
+      {
+        "moment": 2,
+        "scene_id": 200107,
+        "state_id": 1
+      },
+      {
+        "moment": 4,
+        "scene_id": 200107,
+        "state_id": 2
+      }
+    ],
+    "RoomPerformanceList": [
+      {
+        "AnimState": 0,
+        "Path": "Display/Dorm_QH_Live-4020201.prefab"
+      },
+      {
+        "AnimState": 10,
+        "Path": "Display/Dorm_QH_A-4020202.prefab"
+      },
+      {
+        "AnimState": 2,
+        "Path": "Display/Dorm_QH_A-4020203.prefab"
+      },
+      {
+        "AnimState": 3,
+        "Path": "Display/Dorm_QH_A-4020204.prefab"
+      },
+      {
+        "AnimState": 1,
+        "Path": "Display/Dorm_QH_A-4020205.prefab"
+      },
+      {
+        "AnimState": 4,
+        "Path": "Display/Dorm_QH_A-4020206.prefab"
+      },
+      {
+        "AnimState": 5,
+        "Path": "Display/Dorm_QH_A-4020207.prefab"
+      },
+      {
+        "AnimState": 11,
+        "Path": "Display/Dorm_QH_A-4020208.prefab"
+      },
+      {
+        "AnimState": 7,
+        "Path": "Display/Dorm_QH_B-4020209.prefab"
+      },
+      {
+        "AnimState": 6,
+        "Path": "Display/Dorm_QH_B-4020210.prefab"
+      },
+      {
+        "AnimState": 8,
+        "Path": "Display/Dorm_QH_B-4020211.prefab"
+      },
+      {
+        "AnimState": 9,
+        "Path": "Display/Dorm_QH_B-4020212.prefab"
+      }
+    ],
+    "LiveStationTemplateID": 1410000,
+    "AStationTemplateID": 1510000,
+    "ALobbyShowStationTemplateID": 1520000,
+    "AVisitShowStationTemplateID": 2230000,
+    "BStationTemplateID": 1430000,
+    "EmptyStationTemplateID": 1460000,
+    "EmptyCamID": 1460001
+  },
+  {
+    "id": 3,
+    "RoomIconName": "CharacterRoom_ShanBao",
+    "RoomIconOutlineName": "CharacterRoomOutLine_ShanBao",
+    "CharacterDetail": "CharacterRoom_Detail_ShanBao",
+    "RoomScene": [
+      {
+        "moment": 2,
+        "scene_id": 200119,
+        "state_id": 1
+      },
+      {
+        "moment": 4,
+        "scene_id": 200119,
+        "state_id": 2
+      }
+    ],
+    "RoomPerformanceList": [
+      {
+        "AnimState": 0,
+        "Path": "Display/Dorm_SB_Live-4020301.prefab"
+      },
+      {
+        "AnimState": 10,
+        "Path": "Display/Dorm_SB_A-4020302.prefab"
+      },
+      {
+        "AnimState": 2,
+        "Path": "Display/Dorm_SB_A-4020303.prefab"
+      },
+      {
+        "AnimState": 3,
+        "Path": "Display/Dorm_SB_A-4020304.prefab"
+      },
+      {
+        "AnimState": 1,
+        "Path": "Display/Dorm_SB_A-4020305.prefab"
+      },
+      {
+        "AnimState": 4,
+        "Path": "Display/Dorm_SB_A-4020306.prefab"
+      },
+      {
+        "AnimState": 5,
+        "Path": "Display/Dorm_SB_A-4020307.prefab"
+      },
+      {
+        "AnimState": 11,
+        "Path": "Display/Dorm_SB_A-4020308.prefab"
+      },
+      {
+        "AnimState": 7,
+        "Path": "Display/Dorm_SB_B-4020309.prefab"
+      },
+      {
+        "AnimState": 6,
+        "Path": "Display/Dorm_SB_B-4020310.prefab"
+      },
+      {
+        "AnimState": 8,
+        "Path": "Display/Dorm_SB_B-4020311.prefab"
+      },
+      {
+        "AnimState": 9,
+        "Path": "Display/Dorm_SB_B-4020312.prefab"
+      }
+    ],
+    "LiveStationTemplateID": 1410000,
+    "AStationTemplateID": 1490000,
+    "ALobbyShowStationTemplateID": 1450000,
+    "AVisitShowStationTemplateID": 2240000,
+    "BStationTemplateID": 1500000,
+    "EmptyStationTemplateID": 1460000,
+    "EmptyCamID": 1460001
+  },
+  {
+    "id": 4,
+    "RoomIconName": "CharacterRoom_TianDou",
+    "RoomIconOutlineName": "CharacterRoomOutLine_TianDou",
+    "CharacterDetail": "CharacterRoom_Detail_TianDou",
+    "RoomScene": [
+      {
+        "moment": 2,
+        "scene_id": 200105,
+        "state_id": 1
+      },
+      {
+        "moment": 4,
+        "scene_id": 200105,
+        "state_id": 2
+      }
+    ],
+    "RoomPerformanceList": [
+      {
+        "AnimState": 0,
+        "Path": "Display/Dorm_TD_Live-4020401.prefab"
+      },
+      {
+        "AnimState": 10,
+        "Path": "Display/Dorm_TD_A-4020402.prefab"
+      },
+      {
+        "AnimState": 2,
+        "Path": "Display/Dorm_TD_A-4020403.prefab"
+      },
+      {
+        "AnimState": 3,
+        "Path": "Display/Dorm_TD_A-4020404.prefab"
+      },
+      {
+        "AnimState": 1,
+        "Path": "Display/Dorm_TD_A-4020405.prefab"
+      },
+      {
+        "AnimState": 4,
+        "Path": "Display/Dorm_TD_A-4020406.prefab"
+      },
+      {
+        "AnimState": 5,
+        "Path": "Display/Dorm_TD_A-4020407.prefab"
+      },
+      {
+        "AnimState": 11,
+        "Path": "Display/Dorm_TD_A-4020408.prefab"
+      },
+      {
+        "AnimState": 7,
+        "Path": "Display/Dorm_TD_B-4020409.prefab"
+      },
+      {
+        "AnimState": 6,
+        "Path": "Display/Dorm_TD_B-4020410.prefab"
+      },
+      {
+        "AnimState": 8,
+        "Path": "Display/Dorm_TD_B-4020411.prefab"
+      },
+      {
+        "AnimState": 9,
+        "Path": "Display/Dorm_TD_B-4020412.prefab"
+      }
+    ],
+    "LiveStationTemplateID": 1410000,
+    "AStationTemplateID": 1510000,
+    "ALobbyShowStationTemplateID": 1520000,
+    "AVisitShowStationTemplateID": 1530000,
+    "BStationTemplateID": 1430000,
+    "EmptyStationTemplateID": 1460000,
+    "EmptyCamID": 1460001
+  },
+  {
+    "id": 6,
+    "RoomIconName": "CharacterRoom_NaLuLu",
+    "RoomIconOutlineName": "CharacterRoomOutLine_NaLuLu",
+    "CharacterDetail": "CharacterRoom_Detail_NaLuLu",
+    "RoomScene": [
+      {
+        "moment": 2,
+        "scene_id": 200108,
+        "state_id": 1
+      },
+      {
+        "moment": 4,
+        "scene_id": 200108,
+        "state_id": 2
+      }
+    ],
+    "RoomPerformanceList": [
+      {
+        "AnimState": 0,
+        "Path": "Display/Dorm_NLL_Live-4020601.prefab"
+      },
+      {
+        "AnimState": 10,
+        "Path": "Display/Dorm_NLL_A-4020602.prefab"
+      },
+      {
+        "AnimState": 2,
+        "Path": "Display/Dorm_NLL_A-4020603.prefab"
+      },
+      {
+        "AnimState": 3,
+        "Path": "Display/Dorm_NLL_A-4020604.prefab"
+      },
+      {
+        "AnimState": 1,
+        "Path": "Display/Dorm_NLL_A-4020605.prefab"
+      },
+      {
+        "AnimState": 4,
+        "Path": "Display/Dorm_NLL_A-4020606.prefab"
+      },
+      {
+        "AnimState": 5,
+        "Path": "Display/Dorm_NLL_A-4020607.prefab"
+      },
+      {
+        "AnimState": 11,
+        "Path": "Display/Dorm_NLL_A-4020608.prefab"
+      },
+      {
+        "AnimState": 7,
+        "Path": "Display/Dorm_NLL_B-4020609.prefab"
+      },
+      {
+        "AnimState": 6,
+        "Path": "Display/Dorm_NLL_B-4020610.prefab"
+      },
+      {
+        "AnimState": 8,
+        "Path": "Display/Dorm_NLL_B-4020611.prefab"
+      },
+      {
+        "AnimState": 9,
+        "Path": "Display/Dorm_NLL_B-4020612.prefab"
+      }
+    ],
+    "LiveStationTemplateID": 1410000,
+    "AStationTemplateID": 2150000,
+    "ALobbyShowStationTemplateID": 2160000,
+    "AVisitShowStationTemplateID": 2220000,
+    "BStationTemplateID": 1500000,
+    "EmptyStationTemplateID": 1460000,
+    "EmptyCamID": 1460001
+  },
+  {
+    "id": 7,
+    "RoomIconName": "CharacterRoom_DongAiLi",
+    "RoomIconOutlineName": "CharacterRoomOutLine_DongAiLi",
+    "CharacterDetail": "CharacterRoom_Detail_DongAiLi",
+    "RoomScene": [
+      {
+        "moment": 2,
+        "scene_id": 200104,
+        "state_id": 1
+      },
+      {
+        "moment": 4,
+        "scene_id": 200104,
+        "state_id": 2
+      }
+    ],
+    "RoomPerformanceList": [
+      {
+        "AnimState": 0,
+        "Path": "Display/Dorm_DAL_Live-4020701.prefab"
+      },
+      {
+        "AnimState": 10,
+        "Path": "Display/Dorm_DAL_A-4020702.prefab"
+      },
+      {
+        "AnimState": 2,
+        "Path": "Display/Dorm_DAL_A-4020703.prefab"
+      },
+      {
+        "AnimState": 3,
+        "Path": "Display/Dorm_DAL_A-4020704.prefab"
+      },
+      {
+        "AnimState": 1,
+        "Path": "Display/Dorm_DAL_A-4020705.prefab"
+      },
+      {
+        "AnimState": 4,
+        "Path": "Display/Dorm_DAL_A-4020706.prefab"
+      },
+      {
+        "AnimState": 5,
+        "Path": "Display/Dorm_DAL_A-4020707.prefab"
+      },
+      {
+        "AnimState": 11,
+        "Path": "Display/Dorm_DAL_A-4020708.prefab"
+      },
+      {
+        "AnimState": 7,
+        "Path": "Display/Dorm_DAL_B-4020709.prefab"
+      },
+      {
+        "AnimState": 6,
+        "Path": "Display/Dorm_DAL_B-4020710.prefab"
+      },
+      {
+        "AnimState": 8,
+        "Path": "Display/Dorm_DAL_B-4020711.prefab"
+      },
+      {
+        "AnimState": 9,
+        "Path": "Display/Dorm_DAL_B-4020712.prefab"
+      }
+    ],
+    "LiveStationTemplateID": 1410000,
+    "AStationTemplateID": 1540000,
+    "ALobbyShowStationTemplateID": 1520000,
+    "AVisitShowStationTemplateID": 2210000,
+    "BStationTemplateID": 1430000,
+    "EmptyStationTemplateID": 1460000,
+    "EmptyCamID": 1460001
+  },
+  {
+    "id": 5,
+    "RoomIconName": "CharacterRoom_TaFei",
+    "RoomIconOutlineName": "CharacterRoomOutLine_TaFei",
+    "CharacterDetail": "CharacterRoom_Detail_TaFei",
+    "RoomScene": [
+      {
+        "moment": 2,
+        "scene_id": 200109,
+        "state_id": 1
+      },
+      {
+        "moment": 4,
+        "scene_id": 200109,
+        "state_id": 2
+      }
+    ],
+    "RoomPerformanceList": [
+      {
+        "AnimState": 0,
+        "Path": "Display/Dorm_TF_Live-4020501.prefab"
+      },
+      {
+        "AnimState": 10,
+        "Path": "Display/Dorm_TF_A-4020502.prefab"
+      },
+      {
+        "AnimState": 2,
+        "Path": "Display/Dorm_TF_A-4020503.prefab"
+      },
+      {
+        "AnimState": 3,
+        "Path": "Display/Dorm_TF_A-4020504.prefab"
+      },
+      {
+        "AnimState": 1,
+        "Path": "Display/Dorm_TF_A-4020505.prefab"
+      },
+      {
+        "AnimState": 4,
+        "Path": "Display/Dorm_TF_A-4020506.prefab"
+      },
+      {
+        "AnimState": 5,
+        "Path": "Display/Dorm_TF_A-4020507.prefab"
+      },
+      {
+        "AnimState": 11,
+        "Path": "Display/Dorm_TF_A-4020508.prefab"
+      },
+      {
+        "AnimState": 7,
+        "Path": "Display/Dorm_TF_B-4020509.prefab"
+      },
+      {
+        "AnimState": 6,
+        "Path": "Display/Dorm_TF_B-4020510.prefab"
+      },
+      {
+        "AnimState": 8,
+        "Path": "Display/Dorm_TF_B-4020511.prefab"
+      },
+      {
+        "AnimState": 9,
+        "Path": "Display/Dorm_TF_B-4020512.prefab"
+      }
+    ],
+    "LiveStationTemplateID": 1410000,
+    "AStationTemplateID": 1470000,
+    "ALobbyShowStationTemplateID": 1450000,
+    "AVisitShowStationTemplateID": 2250000,
+    "BStationTemplateID": 1480000,
+    "EmptyStationTemplateID": 1460000,
+    "EmptyCamID": 1460001
+  },
+  {
+    "id": 10,
+    "RoomIconName": "CharacterRoom_BaiShenYao",
+    "RoomIconOutlineName": "CharacterRoomOutLine_BaiShenYao",
+    "CharacterDetail": "CharacterRoom_Detail_BaiShenYao",
+    "RoomScene": [
+      {
+        "moment": 2,
+        "scene_id": 200110,
+        "state_id": 1
+      },
+      {
+        "moment": 4,
+        "scene_id": 200110,
+        "state_id": 2
+      }
+    ],
+    "RoomPerformanceList": [
+      {
+        "AnimState": 0,
+        "Path": "Display/Dorm_BSY_Live-4021001.prefab"
+      },
+      {
+        "AnimState": 10,
+        "Path": "Display/Dorm_BSY_A-4021002.prefab"
+      },
+      {
+        "AnimState": 2,
+        "Path": "Display/Dorm_BSY_A-4021003.prefab"
+      },
+      {
+        "AnimState": 3,
+        "Path": "Display/Dorm_BSY_A-4021004.prefab"
+      },
+      {
+        "AnimState": 1,
+        "Path": "Display/Dorm_BSY_A-4021005.prefab"
+      },
+      {
+        "AnimState": 4,
+        "Path": "Display/Dorm_BSY_A-4021006.prefab"
+      },
+      {
+        "AnimState": 5,
+        "Path": "Display/Dorm_BSY_A-4021007.prefab"
+      },
+      {
+        "AnimState": 11,
+        "Path": "Display/Dorm_BSY_A-4021008.prefab"
+      },
+      {
+        "AnimState": 7,
+        "Path": "Display/Dorm_BSY_B-4021009.prefab"
+      },
+      {
+        "AnimState": 6,
+        "Path": "Display/Dorm_BSY_B-4021010.prefab"
+      },
+      {
+        "AnimState": 8,
+        "Path": "Display/Dorm_BSY_B-4021011.prefab"
+      },
+      {
+        "AnimState": 9,
+        "Path": "Display/Dorm_BSY_B-4021012.prefab"
+      }
+    ],
+    "LiveStationTemplateID": 1410000,
+    "AStationTemplateID": 2180000,
+    "ALobbyShowStationTemplateID": 2190000,
+    "AVisitShowStationTemplateID": 2170000,
+    "BStationTemplateID": 1500000,
+    "EmptyStationTemplateID": 1460000,
+    "EmptyCamID": 1460001
+  },
+  {
+    "id": 11,
+    "RoomIconName": "CharacterRoom_ZaoDaoJi",
+    "RoomIconOutlineName": "CharacterRoomOutLine_ZaoDaoJi",
+    "CharacterDetail": "CharacterRoom_Detail_ZaoDaoJi",
+    "RoomScene": [
+      {
+        "moment": 2,
+        "scene_id": 200122,
+        "state_id": 1
+      },
+      {
+        "moment": 4,
+        "scene_id": 200122,
+        "state_id": 2
+      }
+    ],
+    "RoomPerformanceList": [
+      {
+        "AnimState": 0,
+        "Path": "Display/Dorm_ZDJ_Live-4021101.prefab"
+      },
+      {
+        "AnimState": 10,
+        "Path": "Display/Dorm_ZDJ_A-4021102.prefab"
+      },
+      {
+        "AnimState": 2,
+        "Path": "Display/Dorm_ZDJ_A-4021103.prefab"
+      },
+      {
+        "AnimState": 3,
+        "Path": "Display/Dorm_ZDJ_A-4021104.prefab"
+      },
+      {
+        "AnimState": 1,
+        "Path": "Display/Dorm_ZDJ_A-4021105.prefab"
+      },
+      {
+        "AnimState": 4,
+        "Path": "Display/Dorm_ZDJ_A-4021106.prefab"
+      },
+      {
+        "AnimState": 5,
+        "Path": "Display/Dorm_ZDJ_A-4021107.prefab"
+      },
+      {
+        "AnimState": 11,
+        "Path": "Display/Dorm_ZDJ_A-4021108.prefab"
+      },
+      {
+        "AnimState": 7,
+        "Path": "Display/Dorm_ZDJ_B-4021109.prefab"
+      },
+      {
+        "AnimState": 6,
+        "Path": "Display/Dorm_ZDJ_B-4021110.prefab"
+      },
+      {
+        "AnimState": 8,
+        "Path": "Display/Dorm_ZDJ_B-4021111.prefab"
+      },
+      {
+        "AnimState": 9,
+        "Path": "Display/Dorm_ZDJ_B-4021112.prefab"
+      }
+    ],
+    "LiveStationTemplateID": 1410000,
+    "AStationTemplateID": 1820000,
+    "ALobbyShowStationTemplateID": 1450000,
+    "AVisitShowStationTemplateID": 2290000,
+    "BStationTemplateID": 1500000,
+    "EmptyStationTemplateID": 1460000,
+    "EmptyCamID": 1460001
+  },
+  {
+    "id": 16,
+    "RoomIconName": "CharacterRoom_ZheYuanLuLu",
+    "RoomIconOutlineName": "CharacterRoomOutLine_ZheYuanLuLu",
+    "CharacterDetail": "CharacterRoom_Detail_ZheYuanLuLu",
+    "RoomScene": [
+      {
+        "moment": 2,
+        "scene_id": 200123,
+        "state_id": 1
+      },
+      {
+        "moment": 4,
+        "scene_id": 200123,
+        "state_id": 2
+      }
+    ],
+    "RoomPerformanceList": [
+      {
+        "AnimState": 0,
+        "Path": "Display/Dorm_ZYLL_Live-4021601.prefab"
+      },
+      {
+        "AnimState": 10,
+        "Path": "Display/Dorm_ZYLL_A-4021602.prefab"
+      },
+      {
+        "AnimState": 2,
+        "Path": "Display/Dorm_ZYLL_A-4021603.prefab"
+      },
+      {
+        "AnimState": 3,
+        "Path": "Display/Dorm_ZYLL_A-4021604.prefab"
+      },
+      {
+        "AnimState": 1,
+        "Path": "Display/Dorm_ZYLL_A-4021605.prefab"
+      },
+      {
+        "AnimState": 4,
+        "Path": "Display/Dorm_ZYLL_A-4021606.prefab"
+      },
+      {
+        "AnimState": 5,
+        "Path": "Display/Dorm_ZYLL_A-4021607.prefab"
+      },
+      {
+        "AnimState": 11,
+        "Path": "Display/Dorm_ZYLL_A-4021608.prefab"
+      },
+      {
+        "AnimState": 7,
+        "Path": "Display/Dorm_ZYLL_B-4021609.prefab"
+      },
+      {
+        "AnimState": 6,
+        "Path": "Display/Dorm_ZYLL_B-4021610.prefab"
+      },
+      {
+        "AnimState": 8,
+        "Path": "Display/Dorm_ZYLL_B-4021611.prefab"
+      },
+      {
+        "AnimState": 9,
+        "Path": "Display/Dorm_ZYLL_B-4021612.prefab"
+      }
+    ],
+    "LiveStationTemplateID": 1410000,
+    "AStationTemplateID": 2140000,
+    "ALobbyShowStationTemplateID": 2130000,
+    "AVisitShowStationTemplateID": 2300000,
+    "BStationTemplateID": 1480000,
+    "EmptyStationTemplateID": 1460000,
+    "EmptyCamID": 1460001
+  },
+  {
+    "id": 13,
+    "RoomIconName": "CharacterRoom_XueGao",
+    "RoomIconOutlineName": "CharacterRoomOutLine_XueGao",
+    "CharacterDetail": "CharacterRoom_Detail_XueGao",
+    "RoomScene": [
+      {
+        "moment": 2,
+        "scene_id": 200121,
+        "state_id": 1
+      },
+      {
+        "moment": 4,
+        "scene_id": 200121,
+        "state_id": 2
+      }
+    ],
+    "RoomPerformanceList": [
+      {
+        "AnimState": 0,
+        "Path": "Display/Dorm_XG_Live-4021301.prefab"
+      },
+      {
+        "AnimState": 1,
+        "Path": "Display/Dorm_XG_A-4021305.prefab"
+      },
+      {
+        "AnimState": 2,
+        "Path": "Display/Dorm_XG_A-4021303.prefab"
+      },
+      {
+        "AnimState": 3,
+        "Path": "Display/Dorm_XG_A-4021304.prefab"
+      },
+      {
+        "AnimState": 4,
+        "Path": "Display/Dorm_XG_A-4021306.prefab"
+      },
+      {
+        "AnimState": 5,
+        "Path": "Display/Dorm_XG_A-4021307.prefab"
+      },
+      {
+        "AnimState": 6,
+        "Path": "Display/Dorm_XG_B-4021310.prefab"
+      },
+      {
+        "AnimState": 7,
+        "Path": "Display/Dorm_XG_B-4021309.prefab"
+      },
+      {
+        "AnimState": 8,
+        "Path": "Display/Dorm_XG_B-4021311.prefab"
+      },
+      {
+        "AnimState": 9,
+        "Path": "Display/Dorm_XG_B-4021312.prefab"
+      },
+      {
+        "AnimState": 10,
+        "Path": "Display/Dorm_XG_A-4021302.prefab"
+      },
+      {
+        "AnimState": 11,
+        "Path": "Display/Dorm_XG_A-4021308.prefab"
+      }
+    ],
+    "LiveStationTemplateID": 1410000,
+    "AStationTemplateID": 1830000,
+    "ALobbyShowStationTemplateID": 1450000,
+    "AVisitShowStationTemplateID": 2260000,
+    "BStationTemplateID": 1430000,
+    "EmptyStationTemplateID": 1460000,
+    "EmptyCamID": 1460001
+  },
+  {
+    "id": 14,
+    "RoomIconName": "CharacterRoom_XuanXiaoZhi",
+    "RoomIconOutlineName": "CharacterRoomOutLine_XuanXiaoZhi",
+    "CharacterDetail": "CharacterRoom_Detail_XuanXiaoZhi",
+    "RoomScene": [
+      {
+        "moment": 2,
+        "scene_id": 200120,
+        "state_id": 1
+      },
+      {
+        "moment": 4,
+        "scene_id": 200120,
+        "state_id": 2
+      }
+    ],
+    "RoomPerformanceList": [
+      {
+        "AnimState": 0,
+        "Path": "Display/Dorm_XXZ_Live-4021401.prefab"
+      },
+      {
+        "AnimState": 1,
+        "Path": "Display/Dorm_XXZ_A-4021405.prefab"
+      },
+      {
+        "AnimState": 2,
+        "Path": "Display/Dorm_XXZ_A-4021403.prefab"
+      },
+      {
+        "AnimState": 3,
+        "Path": "Display/Dorm_XXZ_A-4021404.prefab"
+      },
+      {
+        "AnimState": 4,
+        "Path": "Display/Dorm_XXZ_A-4021406.prefab"
+      },
+      {
+        "AnimState": 5,
+        "Path": "Display/Dorm_XXZ_A-4021407.prefab"
+      },
+      {
+        "AnimState": 6,
+        "Path": "Display/Dorm_XXZ_B-4021410.prefab"
+      },
+      {
+        "AnimState": 7,
+        "Path": "Display/Dorm_XXZ_B-4021409.prefab"
+      },
+      {
+        "AnimState": 8,
+        "Path": "Display/Dorm_XXZ_B-4021411.prefab"
+      },
+      {
+        "AnimState": 9,
+        "Path": "Display/Dorm_XXZ_B-4021412.prefab"
+      },
+      {
+        "AnimState": 10,
+        "Path": "Display/Dorm_XXZ_A-4021402.prefab"
+      },
+      {
+        "AnimState": 11,
+        "Path": "Display/Dorm_XXZ_A-4021408.prefab"
+      }
+    ],
+    "LiveStationTemplateID": 1410000,
+    "AStationTemplateID": 1830000,
+    "ALobbyShowStationTemplateID": 1450000,
+    "AVisitShowStationTemplateID": 2280000,
+    "BStationTemplateID": 1430000,
+    "EmptyStationTemplateID": 1460000,
+    "EmptyCamID": 1460001
+  },
+  {
+    "id": 15,
+    "RoomIconName": "CharacterRoom_YiWan",
+    "RoomIconOutlineName": "CharacterRoomOutLine_YiWan",
+    "CharacterDetail": "CharacterRoom_Detail_YiWan",
+    "RoomScene": [
+      {
+        "moment": 2,
+        "scene_id": 200120,
+        "state_id": 1
+      }
+    ],
+    "RoomPerformanceList": [
+      {
+        "AnimState": 0,
+        "Path": "Display/Dorm_YW_Live-4021501.prefab"
+      },
+      {
+        "AnimState": 10,
+        "Path": "Display/Dorm_YW_A-4021502.prefab"
+      },
+      {
+        "AnimState": 2,
+        "Path": "Display/Dorm_YW_A-4021503.prefab"
+      },
+      {
+        "AnimState": 3,
+        "Path": "Display/Dorm_YW_A-4021504.prefab"
+      },
+      {
+        "AnimState": 1,
+        "Path": "Display/Dorm_YW_A-4021505.prefab"
+      },
+      {
+        "AnimState": 4,
+        "Path": "Display/Dorm_YW_A-4021506.prefab"
+      },
+      {
+        "AnimState": 5,
+        "Path": "Display/Dorm_YW_A-4021507.prefab"
+      },
+      {
+        "AnimState": 11,
+        "Path": "Display/Dorm_YW_A-4021508.prefab"
+      },
+      {
+        "AnimState": 7,
+        "Path": "Display/Dorm_YW_B-4021509.prefab"
+      },
+      {
+        "AnimState": 6,
+        "Path": "Display/Dorm_YW_B-4021510.prefab"
+      },
+      {
+        "AnimState": 8,
+        "Path": "Display/Dorm_YW_B-4021511.prefab"
+      },
+      {
+        "AnimState": 9,
+        "Path": "Display/Dorm_YW_B-4021512.prefab"
+      }
+    ],
+    "LiveStationTemplateID": 1410000,
+    "AStationTemplateID": 1840000,
+    "ALobbyShowStationTemplateID": 1520000,
+    "AVisitShowStationTemplateID": 1530000,
+    "BStationTemplateID": 1430000,
+    "EmptyStationTemplateID": 1460000,
+    "EmptyCamID": 1460001
+  }
+]

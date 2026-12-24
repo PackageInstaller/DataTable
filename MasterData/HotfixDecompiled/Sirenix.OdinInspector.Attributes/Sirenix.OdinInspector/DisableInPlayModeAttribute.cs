@@ -1,0 +1,9 @@
+namespace Sirenix.OdinInspector
+{
+	[AttributeUsage(AttributeTargets.All)]
+	[DontApplyToListElements]
+	[Conditional("UNITY_EDITOR")]
+	public class DisableInPlayModeAttribute : Attribute
+	{
+	}
+}

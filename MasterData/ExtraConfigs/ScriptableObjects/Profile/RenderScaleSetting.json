@@ -1,0 +1,166 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7213242478754170414
+  },
+  "m_Name": "RenderScaleSetting",
+  "_platformOverrides": [],
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "renderScaleWithoutSuperResolution": 1.0
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "renderScaleWithoutSuperResolution": 0.800000011920929
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "renderScaleWithoutSuperResolution": 0.699999988079071
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "renderScaleWithoutSuperResolution": 0.6000000238418579
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "renderScaleWithoutSuperResolution": 0.5
+      }
+    }
+  ],
+  "_battlePC": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_battleAndroid": {
+    "followOutOfBattle": 0,
+    "settingPairs": [
+      {
+        "level": 4,
+        "data": {
+          "renderScaleWithoutSuperResolution": 1.0
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "renderScaleWithoutSuperResolution": 1.0
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "renderScaleWithoutSuperResolution": 0.8500000238418579
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "renderScaleWithoutSuperResolution": 0.800000011920929
+        }
+      },
+      {
+        "level": 0,
+        "data": {
+          "renderScaleWithoutSuperResolution": 0.699999988079071
+        }
+      }
+    ]
+  },
+  "_battleIOS": {
+    "followOutOfBattle": 0,
+    "settingPairs": [
+      {
+        "level": 4,
+        "data": {
+          "renderScaleWithoutSuperResolution": 1.0
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "renderScaleWithoutSuperResolution": 1.0
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "renderScaleWithoutSuperResolution": 1.0
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "renderScaleWithoutSuperResolution": 0.800000011920929
+        }
+      },
+      {
+        "level": 0,
+        "data": {
+          "renderScaleWithoutSuperResolution": 0.699999988079071
+        }
+      }
+    ]
+  },
+  "_tabletAndroid": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletIOS": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletBattleAndroid": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletBattleIOS": {
+    "followOutOfBattle": 0,
+    "settingPairs": [
+      {
+        "level": 4,
+        "data": {
+          "renderScaleWithoutSuperResolution": 1.0
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "renderScaleWithoutSuperResolution": 1.0
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "renderScaleWithoutSuperResolution": 1.0
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "renderScaleWithoutSuperResolution": 0.800000011920929
+        }
+      },
+      {
+        "level": 0,
+        "data": {
+          "renderScaleWithoutSuperResolution": 0.699999988079071
+        }
+      }
+    ]
+  }
+}

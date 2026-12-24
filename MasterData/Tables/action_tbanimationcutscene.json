@@ -1,0 +1,4394 @@
+[
+  {
+    "id": 1,
+    "desc": "攻击扔-1-SLE",
+    "boy_prefab": "Boy_Skill_N_Reng1_SLE",
+    "girl_prefab": "Girl_Skill_N_Reng1_SLE",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 2,
+    "desc": "攻击扔-1-SL",
+    "boy_prefab": "Boy_Skill_N_Reng1_SL",
+    "girl_prefab": "Girl_Skill_N_Reng1_SL",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 3,
+    "desc": "攻击扔-1-E",
+    "boy_prefab": "Boy_Skill_N_Reng1_E",
+    "girl_prefab": "Girl_Skill_N_Reng1_E",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": false
+  },
+  {
+    "id": 4,
+    "desc": "攻击扔-2-SLE",
+    "boy_prefab": "Boy_Skill_N_Reng2_SLE",
+    "girl_prefab": "Girl_Skill_N_Reng2_SLE",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 5,
+    "desc": "攻击扔-2-SL",
+    "boy_prefab": "Boy_Skill_N_Reng2_SL",
+    "girl_prefab": "Girl_Skill_N_Reng2_SL",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 6,
+    "desc": "攻击扔-2-E",
+    "boy_prefab": "Boy_Skill_N_Reng2_E",
+    "girl_prefab": "Girl_Skill_N_Reng2_E",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": false
+  },
+  {
+    "id": 7,
+    "desc": "攻击扔-3-SLE",
+    "boy_prefab": "Boy_Skill_N_Reng3_SLE",
+    "girl_prefab": "Girl_Skill_N_Reng3_SLE",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 8,
+    "desc": "攻击扔-3-SL",
+    "boy_prefab": "Boy_Skill_N_Reng3_SL",
+    "girl_prefab": "Girl_Skill_N_Reng3_SL",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 9,
+    "desc": "攻击扔-3-E",
+    "boy_prefab": "Boy_Skill_N_Reng3_E",
+    "girl_prefab": "Girl_Skill_N_Reng3_E",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": false
+  },
+  {
+    "id": 10,
+    "desc": "攻击扔-4-SLE",
+    "boy_prefab": "Boy_Skill_N_Reng4_SLE",
+    "girl_prefab": "Girl_Skill_N_Reng4_SLE",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 11,
+    "desc": "攻击扔-4-SL",
+    "boy_prefab": "Boy_Skill_N_Reng4_SL",
+    "girl_prefab": "Girl_Skill_N_Reng4_SL",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 12,
+    "desc": "攻击扔-4-E",
+    "boy_prefab": "Boy_Skill_N_Reng4_E",
+    "girl_prefab": "Girl_Skill_N_Reng4_E",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": false
+  },
+  {
+    "id": 13,
+    "desc": "攻击扔-5-SLE",
+    "boy_prefab": "Boy_Skill_N_Reng5_SLE",
+    "girl_prefab": "Girl_Skill_N_Reng5_SLE",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 14,
+    "desc": "攻击扔-5-SL",
+    "boy_prefab": "Boy_Skill_N_Reng5_SL",
+    "girl_prefab": "Girl_Skill_N_Reng5_SL",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 15,
+    "desc": "攻击扔-5-E",
+    "boy_prefab": "Boy_Skill_N_Reng5_E",
+    "girl_prefab": "Girl_Skill_N_Reng5_E",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": false
+  },
+  {
+    "id": 16,
+    "desc": "技能-嘲讽-吹笛子",
+    "boy_prefab": "Boy_Skill_N_ChuiDiZi",
+    "girl_prefab": "Girl_Skill_N_ChuiDiZi",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": false
+  },
+  {
+    "id": 501,
+    "desc": "麻痹",
+    "boy_prefab": "Boy_Hurt_N_MaBi",
+    "girl_prefab": "Girl_Hurt_N_MaBi",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 502,
+    "desc": "碰撞向后倒1",
+    "boy_prefab": "Boy_Bump_N_01_B",
+    "girl_prefab": "Girl_Bump_N_01_B",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 503,
+    "desc": "碰撞向后倒2",
+    "boy_prefab": "Boy_Bump_N_02_B",
+    "girl_prefab": "Girl_Bump_N_02_B",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 504,
+    "desc": "碰撞向前倒1",
+    "boy_prefab": "Boy_Bump_N_01_F",
+    "girl_prefab": "Girl_Bump_N_01_F",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 505,
+    "desc": "碰撞向前倒2",
+    "boy_prefab": "Boy_Bump_N_02_F",
+    "girl_prefab": "Girl_Bump_N_02_F",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 506,
+    "desc": "碰撞向左倒1",
+    "boy_prefab": "Boy_Bump_N_01_L",
+    "girl_prefab": "Girl_Bump_N_01_L",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 507,
+    "desc": "碰撞向左倒2",
+    "boy_prefab": "Boy_Bump_N_02_L",
+    "girl_prefab": "Girl_Bump_N_02_L",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 508,
+    "desc": "碰撞向右倒1",
+    "boy_prefab": "Boy_Bump_N_01_R",
+    "girl_prefab": "Girl_Bump_N_01_R",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 509,
+    "desc": "碰撞向右倒2",
+    "boy_prefab": "Boy_Bump_N_02_R",
+    "girl_prefab": "Girl_Bump_N_02_R",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 510,
+    "desc": "碰撞向左后倒1",
+    "boy_prefab": "Boy_Bump_N_01_LB",
+    "girl_prefab": "Girl_Bump_N_01_LB",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 511,
+    "desc": "碰撞向左前倒2",
+    "boy_prefab": "Boy_Bump_N_01_LF",
+    "girl_prefab": "Girl_Bump_N_01_LF",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 512,
+    "desc": "碰撞向右后倒1",
+    "boy_prefab": "Boy_Bump_N_01_RB",
+    "girl_prefab": "Girl_Bump_N_01_RB",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 513,
+    "desc": "碰撞向右前倒2",
+    "boy_prefab": "Boy_Bump_N_01_RF",
+    "girl_prefab": "Girl_Bump_N_01_RF",
+    "break_blend_in": 0.05000000074505806,
+    "hide_equip": false
+  },
+  {
+    "id": 1001,
+    "desc": "工作动画-站着建造SLE (可配置循环时间，到点结束回坐待机)",
+    "boy_prefab": "Boy_StandWork_SLE",
+    "girl_prefab": "Girl_StandWork_SLE",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": false
+  },
+  {
+    "id": 1002,
+    "desc": "工作动画-站着建造SL（不可配置循环时间，一直在该动作）",
+    "boy_prefab": "Boy_StandWork_SL",
+    "girl_prefab": "Girl_StandWork_SL",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": false
+  },
+  {
+    "id": 1003,
+    "desc": "工作动画-站着建造E （用来打断,回待机）",
+    "boy_prefab": "Boy_StandWork_E",
+    "girl_prefab": "Girl_StandWork_E",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": false
+  },
+  {
+    "id": 1004,
+    "desc": "工作动画-蹲着建造SLE",
+    "boy_prefab": "Boy_DunWork_SLE",
+    "girl_prefab": "Girl_DunWork_SLE",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": false
+  },
+  {
+    "id": 1005,
+    "desc": "工作动画-蹲着建造SL",
+    "boy_prefab": "Boy_DunWork_SL",
+    "girl_prefab": "Girl_DunWork_SL",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": false
+  },
+  {
+    "id": 1006,
+    "desc": "工作动画-蹲着建造E",
+    "boy_prefab": "Boy_DunWork_E",
+    "girl_prefab": "Girl_DunWork_E",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": false
+  },
+  {
+    "id": 1007,
+    "desc": "采集交互-双手-站着采集SLE",
+    "boy_prefab": "Boy_Interact_StandGether_SLE",
+    "girl_prefab": "Girl_Interact_StandGether_SLE",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1008,
+    "desc": "采集交互-双手-站着采集SL",
+    "boy_prefab": "Boy_Interact_StandGether_SL",
+    "girl_prefab": "Girl_Interact_StandGether_SL",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1009,
+    "desc": "采集交互-双手-站着采集E",
+    "boy_prefab": "Boy_Interact_StandGether_E",
+    "girl_prefab": "Girl_Interact_StandGether_E",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1010,
+    "desc": "采集交互-双手-蹲着采集SLE",
+    "boy_prefab": "Boy_Interact_CrouchGether_SLE",
+    "girl_prefab": "Girl_Interact_CrouchGether_SLE",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1011,
+    "desc": "采集交互-双手-蹲着采集SL",
+    "boy_prefab": "Boy_Interact_CrouchGether_SL",
+    "girl_prefab": "Girl_Interact_CrouchGether_SL",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1012,
+    "desc": "采集交互-双手-蹲着采集E",
+    "boy_prefab": "Boy_Interact_CrouchGether_E",
+    "girl_prefab": "Girl_Interact_CrouchGether_E",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1013,
+    "desc": "采集交互-单手-站 着向上采集",
+    "boy_prefab": "Boy_Interact_GetherOneHand1_Up",
+    "girl_prefab": "Girl_Interact_GetherOneHand1_Up",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1014,
+    "desc": "采集交互-单手-站 着向前采集",
+    "boy_prefab": "Boy_Interact_GetherOneHand1_Front",
+    "girl_prefab": "Girl_Interact_GetherOneHand1_Front",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1015,
+    "desc": "采集交互-单手-蹲 着向下采集",
+    "boy_prefab": "Boy_Interact_GetherTwoHand1_Down",
+    "girl_prefab": "Girl_Interact_GetherTwoHand1_Down",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1016,
+    "desc": "采集交互-双手-站 着向上采集",
+    "boy_prefab": "Boy_Interact_GetherTwoHand1_Up",
+    "girl_prefab": "Girl_Interact_GetherTwoHand1_Up",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1017,
+    "desc": "采集交互-双手-站 着向前采集",
+    "boy_prefab": "Boy_Interact_GetherTwoHand1_Front",
+    "girl_prefab": "Girl_Interact_GetherTwoHand1_Front",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1018,
+    "desc": "采集交互-双手-蹲 着向下采集",
+    "boy_prefab": "Boy_Interact_GetherTwoHand1_Down",
+    "girl_prefab": "Girl_Interact_GetherTwoHand1_Down",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1019,
+    "desc": "采集交互-双手-蹲 挖掘",
+    "boy_prefab": "Boy_Interact_GetherTwoHand2_Down",
+    "girl_prefab": "Girl_Interact_GetherTwoHand2_Down",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1020,
+    "desc": "采集交互-采集失败1",
+    "boy_prefab": "Boy_Interact_GetherOneHand1_Fail01",
+    "girl_prefab": "Girl_Interact_GetherOneHand1_Fail01",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1021,
+    "desc": "采集交互-采集失败2",
+    "boy_prefab": "Boy_Interact_GetherOneHand1_Fail02",
+    "girl_prefab": "Girl_Interact_GetherOneHand1_Fail02",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1022,
+    "desc": "采集交互-采集失败3",
+    "boy_prefab": "Boy_Interact_GetherOneHand1_Fail03",
+    "girl_prefab": "Girl_Interact_GetherOneHand1_Fail03",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1023,
+    "desc": "采集交互-用手打开箱子",
+    "boy_prefab": "Boy_Interact_OpenBoxHand01",
+    "girl_prefab": "Girl_Interact_OpenBoxHand01",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1024,
+    "desc": "采集交互-用脚打开箱子1",
+    "boy_prefab": "Boy_Interact_OpenBoxLeg01",
+    "girl_prefab": "Girl_Interact_OpenBoxLeg01",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1025,
+    "desc": "采集交互-用脚打开箱子2",
+    "boy_prefab": "Boy_Interact_OpenBoxLeg02",
+    "girl_prefab": "Girl_Interact_OpenBoxLeg02",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 1026,
+    "desc": "工作动画-站着建造-建造失败",
+    "boy_prefab": "Boy_StandWork_Worknoskilled",
+    "girl_prefab": "Boy_StandWork_Worknoskilled",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": false
+  },
+  {
+    "id": 1027,
+    "desc": "工作动画-做饭-成功",
+    "boy_prefab": "Boy_Interact_N_Cook02skilled_01",
+    "girl_prefab": "Boy_Interact_N_Cook02skilled_01",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": false
+  },
+  {
+    "id": 1028,
+    "desc": "工作动画-做饭-失败",
+    "boy_prefab": "Boy_Interact_N_Cook02noskilled_01",
+    "girl_prefab": "Boy_Interact_N_Cook02noskilled_01",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": false
+  },
+  {
+    "id": 1050,
+    "desc": "表演-生气，曝气",
+    "boy_prefab": "Boy_Interact_N_BaoQi",
+    "girl_prefab": "Girl_Interact_N_BaoQi",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1051,
+    "desc": "表演-打喷嚏",
+    "boy_prefab": "Boy_Interact_N_DaPenTi",
+    "girl_prefab": "Girl_Interact_N_DaPenTi",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1052,
+    "desc": "表演-蹲下照顾",
+    "boy_prefab": "Boy_Interact_ZhaoGu",
+    "girl_prefab": "Girl_Interact_ZhaoGu",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1053,
+    "desc": "表演-点赞",
+    "boy_prefab": "Boy_Interact_N_DianZan",
+    "girl_prefab": "Girl_Interact_N_DianZan",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1054,
+    "desc": "表演-飞吻",
+    "boy_prefab": "Boy_Interact_N_FeiWen",
+    "girl_prefab": "Girl_Interact_N_FeiWen",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1055,
+    "desc": "表演-深情飞吻",
+    "boy_prefab": "Boy_Interact_N_ShenQingFeiWen",
+    "girl_prefab": "Girl_Interact_N_ShenQingFeiWen",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1056,
+    "desc": "表演-鼓掌",
+    "boy_prefab": "Boy_Interact_N_GuZhang1",
+    "girl_prefab": "Girl_Interact_N_GuZhang1",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1057,
+    "desc": "表演-鼓掌2",
+    "boy_prefab": "Boy_Interact_N_GuZhang2",
+    "girl_prefab": "Girl_Interact_N_GuZhang2",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1058,
+    "desc": "表演-你好，打招呼，再见",
+    "boy_prefab": "Boy_Interact_N_Hello1",
+    "girl_prefab": "Girl_Interact_N_Hello1",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1059,
+    "desc": "表演-你好2，打招呼，再见",
+    "boy_prefab": "Boy_Interact_N_Hello2",
+    "girl_prefab": "Girl_Interact_N_Hello2",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1060,
+    "desc": "表演-你好3，打招呼，再见",
+    "boy_prefab": "Boy_Interact_N_HI",
+    "girl_prefab": "Girl_Interact_N_HI",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1061,
+    "desc": "表演-欢呼雀跃",
+    "boy_prefab": "Boy_Interact_N_HuanHuQueYue",
+    "girl_prefab": "Girl_Interact_N_HuanHuQueYue",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1062,
+    "desc": "表演-惊讶",
+    "boy_prefab": "Boy_Interact_N_JingYa",
+    "girl_prefab": "Girl_Interact_N_JingYa",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1063,
+    "desc": "表演惊讶2",
+    "boy_prefab": "Boy_Interact_N_JingYa2max",
+    "girl_prefab": "Girl_Interact_N_JingYa2max",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1064,
+    "desc": "表演-拒绝",
+    "boy_prefab": "Boy_Interact_N_JuJue",
+    "girl_prefab": "Girl_Interact_N_JuJue",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1065,
+    "desc": "表演-捧腹大笑",
+    "boy_prefab": "Boy_Interact_N_KaiHuaiDaXiao",
+    "girl_prefab": "Girl_Interact_N_KaiHuaiDaXiao",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1066,
+    "desc": "表演-哭泣",
+    "boy_prefab": "Boy_Interact_N_KuQi",
+    "girl_prefab": "Girl_Interact_N_KuQi",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1067,
+    "desc": "表演=莫名，为什么",
+    "boy_prefab": "Boy_Interact_N_MoMing",
+    "girl_prefab": "Girl_Interact_N_MoMing",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1068,
+    "desc": "表演-抚摸，摸头",
+    "boy_prefab": "Boy_Interact_N_MoMo",
+    "girl_prefab": "Girl_Interact_N_MoMo",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1069,
+    "desc": "表演-扭捏",
+    "boy_prefab": "Boy_Interact_N_NiuNie",
+    "girl_prefab": "Girl_Interact_N_NiuNie",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1070,
+    "desc": "表演-欧耶，太好了",
+    "boy_prefab": "Boy_Interact_N_OhYee",
+    "girl_prefab": "Girl_Interact_N_OhYee",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1071,
+    "desc": "表演-气恼",
+    "boy_prefab": "Boy_Interact_N_QiNao",
+    "girl_prefab": "Girl_Interact_N_QiNao",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1072,
+    "desc": "表演-伸懒腰",
+    "boy_prefab": "Boy_Interact_N_ShenLanYao",
+    "girl_prefab": "Girl_Interact_N_ShenLanYao",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1073,
+    "desc": "表演-四处闲看",
+    "boy_prefab": "Boy_Interact_N_SiChuXianKan",
+    "girl_prefab": "Girl_Interact_N_SiChuXianKan",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1074,
+    "desc": "表演-耸肩",
+    "boy_prefab": "Boy_Interact_N_SongJian",
+    "girl_prefab": "Girl_Interact_N_SongJian",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1075,
+    "desc": "表演-叹气",
+    "boy_prefab": "Boy_Interact_N_TanQi",
+    "girl_prefab": "Girl_Interact_N_TanQi",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1076,
+    "desc": "表演-嘘",
+    "boy_prefab": "Boy_Interact_N_Xu",
+    "girl_prefab": "Girl_Interact_N_Xu",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1077,
+    "desc": "表演-在这",
+    "boy_prefab": "Boy_Interact_N_ZaiZhe",
+    "girl_prefab": "Girl_Interact_N_ZaiZhe",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1078,
+    "desc": "表演-指点",
+    "boy_prefab": "Boy_Interact_N_ZhiDian",
+    "girl_prefab": "Girl_Interact_N_ZhiDian",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1079,
+    "desc": "表演-点头",
+    "boy_prefab": "Boy_Interact_N_DianTou",
+    "girl_prefab": "Girl_Interact_N_DianTou",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1080,
+    "desc": "表演-摇头",
+    "boy_prefab": "Boy_Interact_N_YaouTou",
+    "girl_prefab": "Girl_Interact_N_YaouTou",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1081,
+    "desc": "舞蹈1",
+    "boy_prefab": "Boy_Interact_N_Dance1",
+    "girl_prefab": "Girl_Interact_N_Dance1",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1082,
+    "desc": "舞蹈1SLE",
+    "boy_prefab": "Boy_Interact_N_Dance1SLE",
+    "girl_prefab": "Girl_Interact_N_Dance1SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1083,
+    "desc": "舞蹈1SL",
+    "boy_prefab": "Boy_Interact_N_Dance1SL",
+    "girl_prefab": "Girl_Interact_N_Dance1SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1084,
+    "desc": "舞蹈1E",
+    "boy_prefab": "Boy_Interact_N_Dance1E",
+    "girl_prefab": "Girl_Interact_N_Dance1E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1085,
+    "desc": "舞蹈2",
+    "boy_prefab": "Boy_Interact_N_Dance2",
+    "girl_prefab": "Girl_Interact_N_Dance2",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1086,
+    "desc": "舞蹈3",
+    "boy_prefab": "Boy_Interact_N_Dance3",
+    "girl_prefab": "Girl_Interact_N_Dance3",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1087,
+    "desc": "舞蹈4",
+    "boy_prefab": "Boy_Interact_N_Dance4",
+    "girl_prefab": "Girl_Interact_N_Dance4",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1088,
+    "desc": "舞蹈5",
+    "boy_prefab": "Boy_Interact_N_Dance5",
+    "girl_prefab": "Girl_Interact_N_Dance5",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1089,
+    "desc": "舞蹈6",
+    "boy_prefab": "Boy_Interact_N_Dance6",
+    "girl_prefab": "Girl_Interact_N_Dance6",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1090,
+    "desc": "舞蹈7",
+    "boy_prefab": "Boy_Interact_N_Dance7",
+    "girl_prefab": "Girl_Interact_N_Dance7",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1091,
+    "desc": "舞蹈8",
+    "boy_prefab": "Boy_Interact_N_Dance8",
+    "girl_prefab": "Girl_Interact_N_Dance8",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1092,
+    "desc": "舞蹈9",
+    "boy_prefab": "Boy_Interact_N_Dance9",
+    "girl_prefab": "Girl_Interact_N_Dance9",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1093,
+    "desc": "舞蹈10",
+    "boy_prefab": "Boy_Interact_N_Dance10",
+    "girl_prefab": "Girl_Interact_N_Dance10",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1094,
+    "desc": "舞蹈11",
+    "boy_prefab": "Boy_Interact_N_Dance11",
+    "girl_prefab": "Girl_Interact_N_Dance11",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1095,
+    "desc": "争吵1",
+    "boy_prefab": "Boy_Interact_ZhengChao_01",
+    "girl_prefab": "Girl_Interact_ZhengChao_01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1096,
+    "desc": "争吵2",
+    "boy_prefab": "Boy_Interact_ZhengChao_02",
+    "girl_prefab": "Girl_Interact_ZhengChao_02",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1097,
+    "desc": "抱腿自闭1",
+    "boy_prefab": "Boy_Interact_ZiBi01",
+    "girl_prefab": "Girl_Interact_ZiBi01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1098,
+    "desc": "抱腿自闭2",
+    "boy_prefab": "Boy_Interact_ZiBi02",
+    "girl_prefab": "Girl_Interact_ZiBi02",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1099,
+    "desc": "达咩 摆手",
+    "boy_prefab": "Boy_Interact_N_DaMie",
+    "girl_prefab": "Girl_Interact_N_DaMie",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1100,
+    "desc": "泼水1",
+    "boy_prefab": "Boy_Interact_N_CaiShui",
+    "girl_prefab": "Girl_Interact_N_CaiShui",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1101,
+    "desc": "玩水2",
+    "boy_prefab": "Boy_Interact_N_PoShui",
+    "girl_prefab": "Girl_Interact_N_PoShui",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1500,
+    "desc": "单手给礼物SLE",
+    "boy_prefab": "Boy_Interact_DanShouGiftF01_SLE",
+    "girl_prefab": "Girl_Interact_DanShouGiftF01_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1501,
+    "desc": "单手给礼物SL",
+    "boy_prefab": "Boy_Interact_DanShouGiftF01_SL",
+    "girl_prefab": "Girl_Interact_DanShouGiftF01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1502,
+    "desc": "单手给礼物E",
+    "boy_prefab": "Boy_Interact_DanShouGiftF01_E",
+    "girl_prefab": "Girl_Interact_DanShouGiftF01_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1503,
+    "desc": "双手给礼物SLE",
+    "boy_prefab": "Boy_Interact_DoubleShouGiftF01_SLE",
+    "girl_prefab": "Girl_Interact_DoubleShouGiftF01_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1504,
+    "desc": "双手给礼物SL",
+    "boy_prefab": "Boy_Interact_DoubleShouGiftF01_SL",
+    "girl_prefab": "Girl_Interact_DoubleShouGiftF01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1505,
+    "desc": "双手给礼物E",
+    "boy_prefab": "Boy_Interact_DoubleShouGiftF01_E",
+    "girl_prefab": "Girl_Interact_DoubleShouGiftF01_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1506,
+    "desc": "单手接礼物",
+    "boy_prefab": "Boy_Interact_DanShouJieGiftF01",
+    "girl_prefab": "Girl_Interact_DanShouJieGiftF01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1507,
+    "desc": "双手接礼物",
+    "boy_prefab": "Boy_Interact_DoubleShouJieGiftF01",
+    "girl_prefab": "Girl_Interact_DoubleShouJieGiftF01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1508,
+    "desc": "呕吐",
+    "boy_prefab": "Boy_Interact_OuTu_01",
+    "girl_prefab": "Girl_Interact_OuTu_01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1509,
+    "desc": "表演-玩手机",
+    "boy_prefab": "Boy_Interact_N_WanShouJi",
+    "girl_prefab": "Girl_Interact_N_WanShouJi",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1510,
+    "desc": "表演-玩手机SLE",
+    "boy_prefab": "Boy_Interact_N_WanShouJi_SLE",
+    "girl_prefab": "Girl_Interact_N_WanShouJi_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1511,
+    "desc": "表演-玩手机SL",
+    "boy_prefab": "Boy_Interact_N_WanShouJi_SL",
+    "girl_prefab": "Girl_Interact_N_WanShouJi_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1512,
+    "desc": "表演-玩手机E",
+    "boy_prefab": "Boy_Interact_N_WanShouJi_E",
+    "girl_prefab": "Girl_Interact_N_WanShouJi_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1800,
+    "desc": "双人表演-拥抱-主动A",
+    "boy_prefab": "Boy_Interact_DoubleYongBao_A",
+    "girl_prefab": "Girl_Interact_DoubleYongBao_A",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 1801,
+    "desc": "双人表演-拥抱-被动B",
+    "boy_prefab": "Boy_Interact_DoubleYongBao_B",
+    "girl_prefab": "Girl_Interact_DoubleYongBao_B",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2000,
+    "desc": "玩法-餐厅厨师表现-炒菜SLE",
+    "boy_prefab": "Boy_Interact_Cook_Cooker_ChaoCai_SLE",
+    "girl_prefab": "Girl_Interact_Cook_Cooker_ChaoCai_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2001,
+    "desc": "玩法-餐厅厨师表现-炒菜SL",
+    "boy_prefab": "Boy_Interact_Cook_Cooker_ChaoCai_SL",
+    "girl_prefab": "Girl_Interact_Cook_Cooker_ChaoCai_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2002,
+    "desc": "玩法-餐厅厨师表现-炒菜E",
+    "boy_prefab": "Boy_Interact_Cook_Cooker_ChaoCai_E",
+    "girl_prefab": "Girl_Interact_Cook_Cooker_ChaoCai_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2003,
+    "desc": "玩法-餐厅厨师表现-炒菜技能1L",
+    "boy_prefab": "Boy_Interact_Cook_Cooker_ChaoCai_Skill01",
+    "girl_prefab": "Girl_Interact_Cook_Cooker_ChaoCai_Skill01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2004,
+    "desc": "玩法-餐厅厨师表现-炒菜技能1结束E",
+    "boy_prefab": "Boy_Interact_Cook_Cooker_ChaoCai_Skill01_E",
+    "girl_prefab": "Girl_Interact_Cook_Cooker_ChaoCai_Skill01_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2005,
+    "desc": "玩法-餐厅厨师表现-炒菜技能2L",
+    "boy_prefab": "Boy_Interact_Cook_Cooker_ChaoCai_Skill02",
+    "girl_prefab": "Girl_Interact_Cook_Cooker_ChaoCai_Skill02",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2100,
+    "desc": "坐姿1-待机",
+    "boy_prefab": "Boy_Idle_Chair01_01",
+    "girl_prefab": "Girl_Idle_Chair01_01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2101,
+    "desc": "坐姿1-前-入座",
+    "boy_prefab": "",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2102,
+    "desc": "坐姿1-前-离开",
+    "boy_prefab": "",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2103,
+    "desc": "坐姿1-后-入座（拉椅子）",
+    "boy_prefab": "",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2104,
+    "desc": "坐姿1-后-离开（拉椅子）",
+    "boy_prefab": "",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2105,
+    "desc": "坐姿1-左-入座（拉椅子）",
+    "boy_prefab": "",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2106,
+    "desc": "坐姿1-左-离开（拉椅子）",
+    "boy_prefab": "",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2107,
+    "desc": "坐姿1-右-入座（拉椅子）",
+    "boy_prefab": "",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2108,
+    "desc": "坐姿1-右-离开（拉椅子）",
+    "boy_prefab": "",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2109,
+    "desc": "坐姿1-点餐等餐小动作SLE(可配置循环时间，到点结束回坐待机)",
+    "boy_prefab": "Boy_Interact_Chair01_DianCanDengCan01_SLE",
+    "girl_prefab": "Girl_Interact_Chair01_DianCanDengCan01_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2110,
+    "desc": "坐姿1-点餐等餐小动作SL（不可配置循环时间，一直在该动作）",
+    "boy_prefab": "Boy_Interact_Chair01_DianCanDengCan01_SL",
+    "girl_prefab": "Girl_Interact_Chair01_DianCanDengCan01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2111,
+    "desc": "坐姿1-点餐等餐小动作E（用来打断小动作，回坐待机）",
+    "boy_prefab": "Boy_Interact_Chair01_DianCanDengCan01_E",
+    "girl_prefab": "Girl_Interact_Chair01_DianCanDengCan01_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2112,
+    "desc": "坐姿1-点餐思考小动作SLE",
+    "boy_prefab": "Boy_Interact_Chair01_DianCanSiKao01_SLE",
+    "girl_prefab": "Girl_Interact_Chair01_DianCanSiKao01_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2113,
+    "desc": "坐姿1-点餐思考小动作SL",
+    "boy_prefab": "Boy_Interact_Chair01_DianCanSiKao01_SL",
+    "girl_prefab": "Girl_Interact_Chair01_DianCanSiKao01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2114,
+    "desc": "坐姿1-点餐思考小动作E",
+    "boy_prefab": "Boy_Interact_Chair01_DianCanSiKao01_E",
+    "girl_prefab": "Girl_Interact_Chair01_DianCanSiKao01_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2115,
+    "desc": "坐姿1-筷子吃饭SLE",
+    "boy_prefab": "Boy_Interact_Chair01_EatKuaiZi_SLE",
+    "girl_prefab": "Girl_Interact_Chair01_EatKuaiZi_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2116,
+    "desc": "坐姿1-筷子吃饭SL",
+    "boy_prefab": "Boy_Interact_Chair01_EatKuaiZi_SL",
+    "girl_prefab": "Girl_Interact_Chair01_EatKuaiZi_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2117,
+    "desc": "坐姿1-筷子吃饭E",
+    "boy_prefab": "Boy_Interact_Chair01_EatKuaiZi_E",
+    "girl_prefab": "Girl_Interact_Chair01_EatKuaiZi_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2118,
+    "desc": "坐姿1-筷子吃饭说话1",
+    "boy_prefab": "Boy_Interact_Chair01_EatKuaiZiSpeak01",
+    "girl_prefab": "Girl_Interact_Chair01_EatKuaiZiSpeak01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2119,
+    "desc": "坐姿1-勺子吃饭SLE",
+    "boy_prefab": "Boy_Interact_Chair01_EatShaoZi_SLE",
+    "girl_prefab": "Girl_Interact_Chair01_EatShaoZi_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2120,
+    "desc": "坐姿1-勺子吃饭SL",
+    "boy_prefab": "Boy_Interact_Chair01_EatShaoZi_SL",
+    "girl_prefab": "Girl_Interact_Chair01_EatShaoZi_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2121,
+    "desc": "坐姿1-勺子吃饭E",
+    "boy_prefab": "Boy_Interact_Chair01_EatShaoZi_E",
+    "girl_prefab": "Girl_Interact_Chair01_EatShaoZi_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2122,
+    "desc": "坐姿1-勺子吃饭说话1",
+    "boy_prefab": "Boy_Interact_Chair01_EatShaoZiSpeak01",
+    "girl_prefab": "Girl_Interact_Chair01_EatShaoZiSpeak01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2123,
+    "desc": "坐姿1-喝水SLE",
+    "boy_prefab": "Boy_Interact_Chair01_Drink_SLE",
+    "girl_prefab": "Girl_Interact_Chair01_Drink_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2124,
+    "desc": "坐姿1-喝水SL",
+    "boy_prefab": "Boy_Interact_Chair01_Drink_SL",
+    "girl_prefab": "Girl_Interact_Chair01_Drink_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2125,
+    "desc": "坐姿1-喝水E",
+    "boy_prefab": "Boy_Interact_Chair01_Drink_E",
+    "girl_prefab": "Girl_Interact_Chair01_Drink_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2126,
+    "desc": "坐姿1-喝水说话1",
+    "boy_prefab": "Boy_Interact_Chair01_DrinkSpeak01",
+    "girl_prefab": "Girl_Interact_Chair01_DrinkSpeak01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2127,
+    "desc": "坐姿1-喝水说话2",
+    "boy_prefab": "Boy_Interact_Chair01_DrinkSpeak02",
+    "girl_prefab": "Girl_Interact_Chair01_DrinkSpeak02",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2128,
+    "desc": "坐姿1-开心",
+    "boy_prefab": "Boy_Interact_Chair01_DrinkHappy_01_SL",
+    "girl_prefab": "Girl_Interact_Chair01_DrinkHappy_01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2129,
+    "desc": "坐姿1-不开心",
+    "boy_prefab": "Boy_Interact_Chair01_DrinkSad01",
+    "girl_prefab": "Girl_Interact_Chair01_DrinkSad01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2130,
+    "desc": "坐姿1-上菜反映-好1",
+    "boy_prefab": "Boy_Interact_Chair01_DianCanGood01",
+    "girl_prefab": "Girl_Interact_Chair01_DianCanGood01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2131,
+    "desc": "坐姿1-上菜反映-好2",
+    "boy_prefab": "Boy_Interact_Chair01_DianCanGood02",
+    "girl_prefab": "Girl_Interact_Chair01_DianCanGood02",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2132,
+    "desc": "坐姿1-上菜反映-不好1",
+    "boy_prefab": "Boy_Interact_Chair01_DianCanNotGood01",
+    "girl_prefab": "Girl_Interact_Chair01_DianCanNotGood01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2133,
+    "desc": "坐姿1-上菜反映-不好2",
+    "boy_prefab": "Boy_Interact_Chair01_DianCanNotGood02",
+    "girl_prefab": "Girl_Interact_Chair01_DianCanNotGood02",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2134,
+    "desc": "坐姿-喝水-点头",
+    "boy_prefab": "Boy_Interact_Chair01_DrinkDiTou01",
+    "girl_prefab": "Girl_Interact_Chair01_DrinkDiTou01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2135,
+    "desc": "坐姿-喝水-开心",
+    "boy_prefab": "Boy_Interact_Chair01_DrinkHappy02",
+    "girl_prefab": "Girl_Interact_Chair01_DrinkHappy02",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2136,
+    "desc": "坐姿-喝水-大笑",
+    "boy_prefab": "Boy_Interact_Chair01_DrinkLaugh01",
+    "girl_prefab": "Girl_Interact_Chair01_DrinkLaugh01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2137,
+    "desc": "坐姿-喝水-悲伤",
+    "boy_prefab": "Boy_Interact_Chair01_DrinkSad02",
+    "girl_prefab": "Girl_Interact_Chair01_DrinkSad02",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2138,
+    "desc": "坐姿-喝水-微笑",
+    "boy_prefab": "Boy_Interact_Chair01_DrinkSmall01",
+    "girl_prefab": "Girl_Interact_Chair01_DrinkSmall01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2200,
+    "desc": "玩法-洗澡-闻着臭",
+    "boy_prefab": "Boy_WanFa_chouchou_01",
+    "girl_prefab": "Girl_WanFa_chouchou_01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2201,
+    "desc": "玩法-洗澡-用肥皂洗澡",
+    "boy_prefab": "Boy_WanFa_XiZao_01",
+    "girl_prefab": "Girl_WanFa_XiZao_01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2202,
+    "desc": "争吵1SLE（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao01_SLE",
+    "girl_prefab": "Girl_Interact_ZhengChao01_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2203,
+    "desc": "争吵1SL（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao01_SL",
+    "girl_prefab": "Girl_Interact_ZhengChao01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2204,
+    "desc": "争吵1E（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao01_E",
+    "girl_prefab": "Girl_Interact_ZhengChao01_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2205,
+    "desc": "争吵1 吵架1（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao01_Speak1",
+    "girl_prefab": "Girl_Interact_ZhengChao01_Speak1",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2206,
+    "desc": "争吵1 吵架2（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao01_Speak2",
+    "girl_prefab": "Girl_Interact_ZhengChao01_Speak2",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2207,
+    "desc": "争吵1 吵架3（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao01_Speak3",
+    "girl_prefab": "Girl_Interact_ZhengChao01_Speak3",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2208,
+    "desc": "争吵2SLE（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao02_SLE",
+    "girl_prefab": "Girl_Interact_ZhengChao02_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2209,
+    "desc": "争吵2SL（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao02_SL",
+    "girl_prefab": "Girl_Interact_ZhengChao02_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2210,
+    "desc": "争吵2E（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao02_E",
+    "girl_prefab": "Girl_Interact_ZhengChao02_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2211,
+    "desc": "争吵2 吵架1（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao02_Speak1",
+    "girl_prefab": "Girl_Interact_ZhengChao02_Speak1",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2212,
+    "desc": "争吵2 吵架2（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao02_Speak2",
+    "girl_prefab": "Girl_Interact_ZhengChao02_Speak2",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2213,
+    "desc": "争吵2 吵架3（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao02_Speak3",
+    "girl_prefab": "Girl_Interact_ZhengChao02_Speak3",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2214,
+    "desc": "争吵3 我不听SLE（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao03_SLE",
+    "girl_prefab": "Girl_Interact_ZhengChao03_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2215,
+    "desc": "争吵3 我不听SL（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao03_SL",
+    "girl_prefab": "Girl_Interact_ZhengChao03_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2216,
+    "desc": "争吵3 我不听E（带表情）",
+    "boy_prefab": "Boy_Interact_ZhengChao03_E",
+    "girl_prefab": "Girl_Interact_ZhengChao03_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2220,
+    "desc": "上课-回答错误",
+    "boy_prefab": "Boy_Sit_ShangKeAnswerFail_01",
+    "girl_prefab": "Girl_Sit_ShangKeAnswerFail_01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2221,
+    "desc": "上课-回答正确",
+    "boy_prefab": "Boy_Sit_ShangKeAnswerRight_01",
+    "girl_prefab": "Girl_Sit_ShangKeAnswerRight_01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2222,
+    "desc": "上课-上课打瞌睡1 SLE",
+    "boy_prefab": "Boy_Sit_ShangKeDaKeShui01_SLE",
+    "girl_prefab": "Girl_Sit_ShangKeDaKeShui01_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2223,
+    "desc": "上课-上课打瞌睡1 SL",
+    "boy_prefab": "Boy_Sit_ShangKeDaKeShui01_SL",
+    "girl_prefab": "Girl_Sit_ShangKeDaKeShui01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2224,
+    "desc": "上课-上课打瞌睡1 E",
+    "boy_prefab": "Boy_Sit_ShangKeDaKeShui01_E",
+    "girl_prefab": "Girl_Sit_ShangKeDaKeShui01_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2225,
+    "desc": "上课-上课打瞌睡2 SLE",
+    "boy_prefab": "Boy_Sit_ShangKeDaKeShui02_SLE",
+    "girl_prefab": "Girl_Sit_ShangKeDaKeShui02_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2226,
+    "desc": "上课-上课打瞌睡2 SL",
+    "boy_prefab": "Boy_Sit_ShangKeDaKeShui02_SL",
+    "girl_prefab": "Girl_Sit_ShangKeDaKeShui02_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2227,
+    "desc": "上课-上课打瞌睡2 E",
+    "boy_prefab": "Boy_Sit_ShangKeDaKeShui02_E",
+    "girl_prefab": "Girl_Sit_ShangKeDaKeShui02_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2228,
+    "desc": "上课-恍然大悟1",
+    "boy_prefab": "Boy_Sit_ShangKeHuangRanDaWu_01",
+    "girl_prefab": "Girl_Sit_ShangKeHuangRanDaWu_01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2229,
+    "desc": "上课-恍然大悟2",
+    "boy_prefab": "Boy_Sit_ShangKeHuangRanDaWu_02",
+    "girl_prefab": "Girl_Sit_ShangKeHuangRanDaWu_02",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2230,
+    "desc": "上课-恍然大悟3",
+    "boy_prefab": "Boy_Sit_ShangKeHuangRanDaWu_03",
+    "girl_prefab": "Girl_Sit_ShangKeHuangRanDaWu_03",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2231,
+    "desc": "上课-上课被打中左",
+    "boy_prefab": "Boy_Sit_ShangKeHurtL_01",
+    "girl_prefab": "Girl_Sit_ShangKeHurtL_01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2232,
+    "desc": "上课-上课被打中右",
+    "boy_prefab": "Boy_Sit_ShangKeHurtR_01",
+    "girl_prefab": "Girl_Sit_ShangKeHurtR_01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2233,
+    "desc": "上课-举手1 SLE",
+    "boy_prefab": "Boy_Sit_ShangKeJuShou01_SLE",
+    "girl_prefab": "Girl_Sit_ShangKeJuShou01_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2234,
+    "desc": "上课-举手1 SL",
+    "boy_prefab": "Boy_Sit_ShangKeJuShou01_SL",
+    "girl_prefab": "Girl_Sit_ShangKeJuShou01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 2235,
+    "desc": "上课-举手1 E",
+    "boy_prefab": "Boy_Sit_ShangKeJuShou01_E",
+    "girl_prefab": "Girl_Sit_ShangKeJuShou01_E",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2236,
+    "desc": "上课-举手2 SLE",
+    "boy_prefab": "Boy_Sit_ShangKeJuShou02_SLE",
+    "girl_prefab": "Girl_Sit_ShangKeJuShou02_SLE",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2237,
+    "desc": "上课-举手2 SL",
+    "boy_prefab": "Boy_Sit_ShangKeJuShou02_SL",
+    "girl_prefab": "Girl_Sit_ShangKeJuShou02_SL",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2238,
+    "desc": "上课-举手2 E",
+    "boy_prefab": "Boy_Sit_ShangKeJuShou02_E",
+    "girl_prefab": "Girl_Sit_ShangKeJuShou02_E",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2239,
+    "desc": "上课-挠头",
+    "boy_prefab": "Boy_Sit_ShangKeNaoTou_01",
+    "girl_prefab": "Girl_Sit_ShangKeNaoTou_01",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2240,
+    "desc": "上课-打哈欠",
+    "boy_prefab": "Boy_Sit_ShangKeDaHaQian_01",
+    "girl_prefab": "Girl_Sit_ShangKeDaHaQian_01",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2241,
+    "desc": "上课-扔纸条左",
+    "boy_prefab": "Boy_Sit_ShangKeRengZhiTiaoL_01",
+    "girl_prefab": "Girl_Sit_ShangKeRengZhiTiaoL_01",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2242,
+    "desc": "上课-扔纸条右",
+    "boy_prefab": "Boy_Sit_ShangKeRengZhiTiaoR_01",
+    "girl_prefab": "Girl_Sit_ShangKeRengZhiTiaoR_01",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2243,
+    "desc": "上课-痛苦",
+    "boy_prefab": "Boy_Sit_ShangKeTongKu_01",
+    "girl_prefab": "Girl_Sit_ShangKeTongKu_01",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2244,
+    "desc": "上课-玩手机 SLE",
+    "boy_prefab": "Boy_Sit_ShangKeWanShouJi_SLE",
+    "girl_prefab": "Girl_Sit_ShangKeWanShouJi_SLE",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2245,
+    "desc": "上课-玩手机 SL",
+    "boy_prefab": "Boy_Sit_ShangKeWanShouJi_SL",
+    "girl_prefab": "Girl_Sit_ShangKeWanShouJi_SL",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2246,
+    "desc": "上课-玩手机 E",
+    "boy_prefab": "Boy_Sit_ShangKeWanShouJi_E",
+    "girl_prefab": "Girl_Sit_ShangKeWanShouJi_E",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2247,
+    "desc": "上课-扔粉笔 前",
+    "boy_prefab": "Boy_WanFa_ShangKeRengFenBi01_F",
+    "girl_prefab": "Girl_WanFa_ShangKeRengFenBi01_F",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2248,
+    "desc": "上课-扔粉笔 左",
+    "boy_prefab": "Boy_WanFa_ShangKeRengFenBi01_L",
+    "girl_prefab": "Girl_WanFa_ShangKeRengFenBi01_L",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2249,
+    "desc": "上课-扔粉笔 右",
+    "boy_prefab": "Boy_WanFa_ShangKeRengFenBi01_R",
+    "girl_prefab": "Girl_WanFa_ShangKeRengFenBi01_R",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2250,
+    "desc": "上课-指导 左",
+    "boy_prefab": "Boy_WanFa_ShangKeZhiDao_01",
+    "girl_prefab": "Girl_WanFa_ShangKeZhiDao_01",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2251,
+    "desc": "上课-指导 右",
+    "boy_prefab": "Boy_WanFa_ShangKeZhiDao_02",
+    "girl_prefab": "Girl_WanFa_ShangKeZhiDao_02",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2252,
+    "desc": "上课-指向 前",
+    "boy_prefab": "Boy_WanFa_ShangKeZhiXiangF_01",
+    "girl_prefab": "Girl_WanFa_ShangKeZhiXiangF_01",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2253,
+    "desc": "上课-指向 思考 前",
+    "boy_prefab": "Boy_WanFa_ShangKeZhiXiangF_02",
+    "girl_prefab": "Girl_WanFa_ShangKeZhiXiangF_02",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2254,
+    "desc": "上课-指向 左",
+    "boy_prefab": "Boy_WanFa_ShangKeZhiXiangL_01",
+    "girl_prefab": "Girl_WanFa_ShangKeZhiXiangL_01",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2255,
+    "desc": "上课-指向 思考 左",
+    "boy_prefab": "Boy_WanFa_ShangKeZhiXiangL_02",
+    "girl_prefab": "Girl_WanFa_ShangKeZhiXiangL_02",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2256,
+    "desc": "上课-指向 右",
+    "boy_prefab": "Boy_WanFa_ShangKeZhiXiangR_01",
+    "girl_prefab": "Girl_WanFa_ShangKeZhiXiangR_01",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2257,
+    "desc": "上课-指向 思考 右",
+    "boy_prefab": "Boy_WanFa_ShangKeZhiXiangR_02",
+    "girl_prefab": "Girl_WanFa_ShangKeZhiXiangR_02",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2258,
+    "desc": "上课-指导SLE",
+    "boy_prefab": "Boy_WanFa_ShangKeZhiDao01_SLE",
+    "girl_prefab": "Girl_WanFa_ShangKeZhiDao01_SLE",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2259,
+    "desc": "上课-指导SL",
+    "boy_prefab": "Boy_WanFa_ShangKeZhiDao01_SL",
+    "girl_prefab": "Girl_WanFa_ShangKeZhiDao01_SL",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2260,
+    "desc": "上课-指导E",
+    "boy_prefab": "Boy_WanFa_ShangKeZhiDao01_E",
+    "girl_prefab": "Girl_WanFa_ShangKeZhiDao01_E",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2270,
+    "desc": "打滑倒地 SLE",
+    "boy_prefab": "Boy_Interact_DaoDi01_SLE",
+    "girl_prefab": "Girl_Interact_DaoDi01_SLE",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2271,
+    "desc": "打滑倒地 SL",
+    "boy_prefab": "Boy_Interact_DaoDi01_SL",
+    "girl_prefab": "Girl_Interact_DaoDi01_SL",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2272,
+    "desc": "打滑倒地 E",
+    "boy_prefab": "Boy_Interact_DaoDi01_E",
+    "girl_prefab": "Girl_Interact_DaoDi01_E",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2273,
+    "desc": "坐在地上 SLE",
+    "boy_prefab": "Boy_Interact_SitGround01_SLE",
+    "girl_prefab": "Girl_Interact_SitGround01_SLE",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2274,
+    "desc": "坐在地上 SL",
+    "boy_prefab": "Boy_Interact_SitGround01_SL",
+    "girl_prefab": "Girl_Interact_SitGround01_SL",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2275,
+    "desc": "坐在地上 E",
+    "boy_prefab": "Boy_Interact_SitGround01_E",
+    "girl_prefab": "Girl_Interact_SitGround01_E",
+    "break_blend_in": 0.20000000298023224,
+    "hide_equip": true
+  },
+  {
+    "id": 2276,
+    "desc": "拍照姿态1A位置 SL（带表情）",
+    "boy_prefab": "Boy_Interact_PhotoPOSE_A01_SL",
+    "girl_prefab": "Girl_Interact_PhotoPOSE_A01_SL",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 2277,
+    "desc": "拍照姿态1A位置 E（带表情）",
+    "boy_prefab": "Boy_Interact_PhotoPOSE_A01_E",
+    "girl_prefab": "Girl_Interact_PhotoPOSE_A01_E",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 2278,
+    "desc": "拍照姿态1B位置 SL（带表情）",
+    "boy_prefab": "Boy_Interact_PhotoPOSE_B01_SL",
+    "girl_prefab": "Girl_Interact_PhotoPOSE_B01_SL",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 2279,
+    "desc": "拍照姿态1B位置 E（带表情）",
+    "boy_prefab": "Boy_Interact_PhotoPOSE_B01_E",
+    "girl_prefab": "Girl_Interact_PhotoPOSE_B01_E",
+    "break_blend_in": 0.10000000149011612,
+    "hide_equip": true
+  },
+  {
+    "id": 6101,
+    "desc": "拿出道具",
+    "boy_prefab": "Boy_Interact_Tool1_Start",
+    "girl_prefab": "Girl_Interact_Tool1_Start",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6102,
+    "desc": "收回道具",
+    "boy_prefab": "Boy_Interact_Tool1_End",
+    "girl_prefab": "Girl_Interact_Tool1_End",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6103,
+    "desc": "切换道具",
+    "boy_prefab": "Boy_Interact_Tool1_ChangeWeapon",
+    "girl_prefab": "Girl_Interact_Tool1_ChangeWeapon",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6104,
+    "desc": "state-手持斧子",
+    "boy_prefab": "Boy_Interact_Tool1Axe_Start",
+    "girl_prefab": "Girl_Interact_Tool1Axe_Start",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6105,
+    "desc": "state-放下斧子",
+    "boy_prefab": "Boy_Interact_Tool1Axe_End",
+    "girl_prefab": "Girl_Interact_Tool1Axe_End",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6106,
+    "desc": "斧子攻击1",
+    "boy_prefab": "Boy_Interact_Tool1Axe_Attack01",
+    "girl_prefab": "Girl_Interact_Tool1Axe_Attack01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6107,
+    "desc": "斧子攻击2",
+    "boy_prefab": "Boy_Interact_Tool1Axe_Attack02",
+    "girl_prefab": "Girl_Interact_Tool1Axe_Attack02",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6108,
+    "desc": "斧子攻击3",
+    "boy_prefab": "Boy_Interact_Tool1Axe_Attack03",
+    "girl_prefab": "Girl_Interact_Tool1Axe_Attack03",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6109,
+    "desc": "斧子攻击失败1",
+    "boy_prefab": "Boy_Interact_Tool1Axe_AttackFail01_Root",
+    "girl_prefab": "Girl_Interact_Tool1Axe_AttackFail01_Root",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6110,
+    "desc": "斧子攻击失败2",
+    "boy_prefab": "Boy_Interact_Tool1Axe_AttackFail02_Root",
+    "girl_prefab": "Girl_Interact_Tool1Axe_AttackFail02_Root",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6111,
+    "desc": "镰刀攻击1",
+    "boy_prefab": "Boy_Interact_Tool1Sickle_Attack01",
+    "girl_prefab": "Girl_Interact_Tool1Sickle_Attack01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6201,
+    "desc": "拿出道具",
+    "boy_prefab": "Boy_Interact_Tool2_Start",
+    "girl_prefab": "Girl_Interact_Tool2_Start",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6202,
+    "desc": "收回道具",
+    "boy_prefab": "Boy_Interact_Tool2_End",
+    "girl_prefab": "Girl_Interact_Tool2_End",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6203,
+    "desc": "切换道具",
+    "boy_prefab": "Boy_Interact_Tool2_ChangeWeapon",
+    "girl_prefab": "Girl_Interact_Tool2_ChangeWeapon",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6204,
+    "desc": "浇水壶-浇水1",
+    "boy_prefab": "Boy_Interact_Tool2Kettle_Attack01",
+    "girl_prefab": "Girl_Interact_Tool2Kettle_Attack01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6205,
+    "desc": "浇水壶-浇水2",
+    "boy_prefab": "Boy_Interact_Tool2Kettle_Attack02",
+    "girl_prefab": "Girl_Interact_Tool2Kettle_Attack02",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6206,
+    "desc": "种子袋-播种1",
+    "boy_prefab": "Boy_Interact_Tool2Seed_Attack01",
+    "girl_prefab": "Girl_Interact_Tool2Seed_Attack01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6207,
+    "desc": "种子袋-播种2",
+    "boy_prefab": "Boy_Interact_Tool2Seed_Attack02",
+    "girl_prefab": "Girl_Interact_Tool2Seed_Attack02",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6208,
+    "desc": "种子袋-播种3",
+    "boy_prefab": "Boy_Interact_Tool2Seed_Attack03",
+    "girl_prefab": "Girl_Interact_Tool2Seed_Attack03",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6301,
+    "desc": "拿出道具",
+    "boy_prefab": "Boy_Interact_Tool3_Start",
+    "girl_prefab": "Girl_Interact_Tool3_Start",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6302,
+    "desc": "收回道具",
+    "boy_prefab": "Boy_Interact_Tool3_End",
+    "girl_prefab": "Girl_Interact_Tool3_End",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6303,
+    "desc": "切换道具",
+    "boy_prefab": "Boy_Interact_Tool3_ChangeWeapon",
+    "girl_prefab": "Girl_Interact_Tool3_ChangeWeapon",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6304,
+    "desc": "锄头-SLE",
+    "boy_prefab": "Boy_Interact_Tool3Chisel_SLE",
+    "girl_prefab": "Girl_Interact_Tool3Chisel_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6305,
+    "desc": "锄头-SL",
+    "boy_prefab": "Boy_Interact_Tool3Chisel_SL",
+    "girl_prefab": "Girl_Interact_Tool3Chisel_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6306,
+    "desc": "锄头-E",
+    "boy_prefab": "Boy_Interact_Tool3Chisel_E",
+    "girl_prefab": "Girl_Interact_Tool3Chisel_E",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6307,
+    "desc": "锄头-攻击1",
+    "boy_prefab": "Boy_Interact_Tool3Chisel_Attack01",
+    "girl_prefab": "Girl_Interact_Tool3Chisel_Attack01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6308,
+    "desc": "锄头-攻击2",
+    "boy_prefab": "Boy_Interact_Tool3Chisel_Attack02",
+    "girl_prefab": "Girl_Interact_Tool3Chisel_Attack02",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6309,
+    "desc": "锄头-攻击3",
+    "boy_prefab": "Boy_Interact_Tool3Chisel_Attack03",
+    "girl_prefab": "Girl_Interact_Tool3Chisel_Attack03",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6310,
+    "desc": "锄头-攻击4",
+    "boy_prefab": "Boy_Interact_Tool3Chisel_Attack04",
+    "girl_prefab": "Girl_Interact_Tool3Chisel_Attack04",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6311,
+    "desc": "锄头-攻击弹刀1",
+    "boy_prefab": "Boy_Interact_Tool3Chisel_AttackFail01_Root",
+    "girl_prefab": "Girl_Interact_Tool3Chisel_AttackFail01_Root",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6312,
+    "desc": "锄头-攻击弹刀2",
+    "boy_prefab": "Boy_Interact_Tool3Chisel_AttackFail02_Root",
+    "girl_prefab": "Girl_Interact_Tool3Chisel_AttackFail02_Root",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6401,
+    "desc": "拿出道具",
+    "boy_prefab": "Boy_Interact_Tool4_Start",
+    "girl_prefab": "Girl_Interact_Tool4_Start",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6402,
+    "desc": "收回道具",
+    "boy_prefab": "Boy_Interact_Tool4_End",
+    "girl_prefab": "Girl_Interact_Tool4_End",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6403,
+    "desc": "切换道具",
+    "boy_prefab": "Boy_Interact_Tool4_ChangeWeapon",
+    "girl_prefab": "Girl_Interact_Tool4_ChangeWeapon",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6501,
+    "desc": "服务员-端起盘子",
+    "boy_prefab": "Boy_Interact_Tool5CookWaiter_Up",
+    "girl_prefab": "Girl_Interact_Tool5CookWaiter_Up",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6502,
+    "desc": "服务员-放下盘子",
+    "boy_prefab": "Boy_Interact_Tool5CookWaiter_Down",
+    "girl_prefab": "Girl_Interact_Tool5CookWaiter_Down",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6601,
+    "desc": "拿出道具",
+    "boy_prefab": "Boy_Interact_Tool6_Start",
+    "girl_prefab": "Girl_Interact_Tool6_Start",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6602,
+    "desc": "收回道具",
+    "boy_prefab": "Boy_Interact_Tool6_end",
+    "girl_prefab": "Girl_Interact_Tool6_end",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6603,
+    "desc": "切换道具",
+    "boy_prefab": "Boy_Interact_Tool6_ChangeWeapon",
+    "girl_prefab": "Girl_Interact_Tool6_ChangeWeapon",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6604,
+    "desc": "大摆锤-攻击1开始蓄力",
+    "boy_prefab": "Boy_DaBaiChui_Tool6_Skill01_Start",
+    "girl_prefab": "Girl_DaBaiChui_Tool6_Skill01_Start",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6605,
+    "desc": "大摆锤-攻击1开始",
+    "boy_prefab": "Boy_DaBaiChui_Tool6_Skill01_Start2_Root",
+    "girl_prefab": "Girl_DaBaiChui_Tool6_Skill01_Start2_Root",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6606,
+    "desc": "大摆锤-攻击1循环",
+    "boy_prefab": "Boy_DaBaiChui_Tool6_Skill01_Loop",
+    "girl_prefab": "Girl_DaBaiChui_Tool6_Skill01_Loop",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6607,
+    "desc": "大摆锤-攻击1结束",
+    "boy_prefab": "Boy_DaBaiChui_Tool6_Skill01_End_Root",
+    "girl_prefab": "Girl_DaBaiChui_Tool6_Skill01_End_Root",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6701,
+    "desc": "拿出道具",
+    "boy_prefab": "Boy_Interact_Tool7_Start",
+    "girl_prefab": "Girl_Interact_Tool7_Start",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6702,
+    "desc": "收回道具",
+    "boy_prefab": "Boy_Interact_Tool7_End",
+    "girl_prefab": "Girl_Interact_Tool7_End",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6703,
+    "desc": "切换道具",
+    "boy_prefab": "Boy_Interact_Tool7_ChangeWeapon",
+    "girl_prefab": "Girl_Interact_Tool7_ChangeWeapon",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6704,
+    "desc": "捕虫网-被击倒SLE",
+    "boy_prefab": "Boy_Interact_Tool7BuChongWang_HitDownSLE",
+    "girl_prefab": "Girl_Interact_Tool7BuChongWang_HitDownSLE",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6705,
+    "desc": "捕虫网-被击倒SL",
+    "boy_prefab": "Boy_Interact_Tool7BuChongWang_HitDownSL",
+    "girl_prefab": "Girl_Interact_Tool7BuChongWang_HitDownSL",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6706,
+    "desc": "捕虫网-被击倒E",
+    "boy_prefab": "Boy_Interact_Tool7BuChongWang_HitDownE",
+    "girl_prefab": "Girl_Interact_Tool7BuChongWang_HitDownE",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6707,
+    "desc": "捕虫网-待机SLE",
+    "boy_prefab": "Boy_Interact_Tool7BuChongWang_SLE",
+    "girl_prefab": "Girl_Interact_Tool7BuChongWang_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6708,
+    "desc": "捕虫网-待机SL",
+    "boy_prefab": "Boy_Interact_Tool7BuChongWang_SL",
+    "girl_prefab": "Girl_Interact_Tool7BuChongWang_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6709,
+    "desc": "捕虫网-待机E",
+    "boy_prefab": "Boy_Interact_Tool7BuChongWang_E",
+    "girl_prefab": "Girl_Interact_Tool7BuChongWang_E",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6710,
+    "desc": "捕虫网-攻击1",
+    "boy_prefab": "Boy_Interact_Tool7BuChongWang_Attack01",
+    "girl_prefab": "Girl_Interact_Tool7BuChongWang_Attack01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6711,
+    "desc": "捕虫网-攻击2",
+    "boy_prefab": "Boy_Interact_Tool7BuChongWang_Attack02",
+    "girl_prefab": "Girl_Interact_Tool7BuChongWang_Attack02",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6712,
+    "desc": "捕虫网-攻击3",
+    "boy_prefab": "Boy_Interact_Tool7BuChongWang_Attack03",
+    "girl_prefab": "Girl_Interact_Tool7BuChongWang_Attack03",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6801,
+    "desc": "拿出道具",
+    "boy_prefab": "Boy_Interact_Tool8_Start",
+    "girl_prefab": "Girl_Interact_Tool8_Start",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6802,
+    "desc": "收回道具",
+    "boy_prefab": "Boy_Interact_Tool8_end",
+    "girl_prefab": "Girl_Interact_Tool8_end",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6803,
+    "desc": "切换道具",
+    "boy_prefab": "Boy_Interact_Tool8_ChangeWeapon",
+    "girl_prefab": "Girl_Interact_Tool8_ChangeWeapon",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 6804,
+    "desc": "电锯攻击1",
+    "boy_prefab": "Boy_Attack_Tool8Saw_01",
+    "girl_prefab": "Girl_Attack_Tool8Saw_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 10000,
+    "desc": "站立对话待机",
+    "boy_prefab": "Boy_Stand_01",
+    "girl_prefab": "Girl_Stand_01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10001,
+    "desc": "向左看SLE",
+    "boy_prefab": "Boy_Stand_HeadLookL_SLE",
+    "girl_prefab": "Girl_Stand_HeadLookL_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10002,
+    "desc": "向左看SL",
+    "boy_prefab": "Boy_Stand_HeadLookL_SL",
+    "girl_prefab": "Girl_Stand_HeadLookL_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10003,
+    "desc": "向左看E",
+    "boy_prefab": "Boy_Stand_HeadLookL_E",
+    "girl_prefab": "Girl_Stand_HeadLookL_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10004,
+    "desc": "向右看-进入+退出",
+    "boy_prefab": "Boy_Stand_HeadLookR_SLE",
+    "girl_prefab": "Girl_Stand_HeadLookR_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10005,
+    "desc": "向右看-进入",
+    "boy_prefab": "Boy_Stand_HeadLookR_SL",
+    "girl_prefab": "Girl_Stand_HeadLookR_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10006,
+    "desc": "向右看进入-退出",
+    "boy_prefab": "Boy_Stand_HeadLookR_E",
+    "girl_prefab": "Girl_Stand_HeadLookR_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10007,
+    "desc": "左手说话-进入+退出",
+    "boy_prefab": "Boy_Stand_Speak_Hand01_SLE",
+    "girl_prefab": "Girl_Stand_Speak_Hand01_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10008,
+    "desc": "左手说话-进入",
+    "boy_prefab": "Boy_Stand_Speak_Hand01_SL",
+    "girl_prefab": "Girl_Stand_Speak_Hand01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10009,
+    "desc": "左手说话-退出",
+    "boy_prefab": "Boy_Stand_Speak_Hand01_E",
+    "girl_prefab": "Girl_Stand_Speak_Hand01_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10010,
+    "desc": "右手说话-进入+退出",
+    "boy_prefab": "Boy_Stand_Speak_Hand02_SLE",
+    "girl_prefab": "Girl_Stand_Speak_Hand02_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10011,
+    "desc": "右手说话-进入",
+    "boy_prefab": "Boy_Stand_Speak_Hand02_SL",
+    "girl_prefab": "Girl_Stand_Speak_Hand02_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10012,
+    "desc": "右手说话-退出",
+    "boy_prefab": "Boy_Stand_Speak_Hand02_E",
+    "girl_prefab": "Girl_Stand_Speak_Hand02_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10013,
+    "desc": "双手说话-进入+退出",
+    "boy_prefab": "Boy_Stand_Speak_Hand03_SLE",
+    "girl_prefab": "Girl_Stand_Speak_Hand03_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10014,
+    "desc": "双手说话-进入",
+    "boy_prefab": "Boy_Stand_Speak_Hand03_SL",
+    "girl_prefab": "Girl_Stand_Speak_Hand03_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10015,
+    "desc": "双手说话-退出",
+    "boy_prefab": "Boy_Stand_Speak_Hand03_E",
+    "girl_prefab": "Girl_Stand_Speak_Hand03_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10016,
+    "desc": "点头说话1-循环",
+    "boy_prefab": "Boy_Stand_Speak_DianTou01",
+    "girl_prefab": "Girl_Stand_Speak_DianTou01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10017,
+    "desc": "点头说话2-循环",
+    "boy_prefab": "Boy_Stand_Speak_DianTou02",
+    "girl_prefab": "Girl_Stand_Speak_DianTou02",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10018,
+    "desc": "摇头",
+    "boy_prefab": "Boy_Stand_Speak_YaoTou01",
+    "girl_prefab": "Girl_Stand_Speak_YaoTou01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10019,
+    "desc": "说话4",
+    "boy_prefab": "Boy_Stand_Speak_Hand04",
+    "girl_prefab": "Girl_Stand_Speak_Hand04",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10020,
+    "desc": "说话5",
+    "boy_prefab": "Boy_Stand_Speak_Hand05",
+    "girl_prefab": "Girl_Stand_Speak_Hand05",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10021,
+    "desc": "说话6",
+    "boy_prefab": "Boy_Stand_Speak_Hand06",
+    "girl_prefab": "Girl_Stand_Speak_Hand06",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10022,
+    "desc": "说话7",
+    "boy_prefab": "Boy_Stand_Speak_Hand07",
+    "girl_prefab": "Girl_Stand_Speak_Hand07",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10101,
+    "desc": "叉腰待机-进入退出",
+    "boy_prefab": "Boy_ChaYaoIdle_SLE",
+    "girl_prefab": "Girl_ChaYaoIdle_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10102,
+    "desc": "叉腰待机-进入",
+    "boy_prefab": "Boy_ChaYaoIdle_SL",
+    "girl_prefab": "Girl_ChaYaoIdle_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10103,
+    "desc": "叉腰待机-退出",
+    "boy_prefab": "Boy_ChaYaoIdle_E",
+    "girl_prefab": "Girl_ChaYaoIdle_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10104,
+    "desc": "叉腰待机-说话1",
+    "boy_prefab": "Boy_ChaYao_Speak_DianTou01",
+    "girl_prefab": "Girl_ChaYao_Speak_DianTou01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10105,
+    "desc": "叉腰待机-说话2",
+    "boy_prefab": "Boy_ChaYao_Speak_DianTou02",
+    "girl_prefab": "Girl_ChaYao_Speak_DianTou02",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10106,
+    "desc": "叉腰待机-摇头",
+    "boy_prefab": "Boy_ChaYao_Speak_YaoTou01",
+    "girl_prefab": "Girl_ChaYao_Speak_YaoTou01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10107,
+    "desc": "叉腰疑问",
+    "boy_prefab": "Boy_ChaYao_Interact_YiWen01",
+    "girl_prefab": "Girl_ChaYao_Interact_YiWen01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10201,
+    "desc": "叉腰待机-单手说话-101进入退出102",
+    "boy_prefab": "Boy_ChaYao_Speak_Hand01_SLE",
+    "girl_prefab": "Girl_ChaYao_Speak_Hand01_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10202,
+    "desc": "叉腰待机-单手说话-101进入102",
+    "boy_prefab": "Boy_ChaYao_Speak_Hand01_SL",
+    "girl_prefab": "Girl_ChaYao_Speak_Hand01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10203,
+    "desc": "叉腰待机-单手说话-102退出至101",
+    "boy_prefab": "Boy_ChaYao_Speak_Hand01_E",
+    "girl_prefab": "Girl_ChaYao_Speak_Hand01_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10301,
+    "desc": "报臂待机-进入退出",
+    "boy_prefab": "Boy_BaoBiIdle_SLE",
+    "girl_prefab": "Girl_BaoBiIdle_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10302,
+    "desc": "报臂待机-进入",
+    "boy_prefab": "Boy_BaoBiIdle_SL",
+    "girl_prefab": "Girl_BaoBiIdle_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10303,
+    "desc": "报臂待机-退出",
+    "boy_prefab": "Boy_BaoBiIdle_E",
+    "girl_prefab": "Girl_BaoBiIdle_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10304,
+    "desc": "报臂说话点头",
+    "boy_prefab": "Boy_BaoBi_Speak_DianTou01",
+    "girl_prefab": "Girl_BaoBi_Speak_DianTou01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10305,
+    "desc": "报臂摇头",
+    "boy_prefab": "Boy_BaoBi_Speak_YaoTou01",
+    "girl_prefab": "Girl_BaoBi_Speak_YaoTou01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10306,
+    "desc": "报臂沉思待机-进入退出",
+    "boy_prefab": "Boy_BaoBi_ChenSi_SLE",
+    "girl_prefab": "Girl_BaoBi_ChenSi_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10307,
+    "desc": "报臂沉思待机-进入",
+    "boy_prefab": "Boy_BaoBi_ChenSi_SL",
+    "girl_prefab": "Girl_BaoBi_ChenSi_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10308,
+    "desc": "报臂沉思待机-退出",
+    "boy_prefab": "Boy_BaoBi_ChenSi_E",
+    "girl_prefab": "Girl_BaoBi_ChenSi_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10500,
+    "desc": "PCG搓澡-傲娇-睡神SL",
+    "boy_prefab": "Boy_Interact_PCGWorkCuoZao_AoJiao01_SL",
+    "girl_prefab": "Boy_Interact_PCGWorkCuoZao_AoJiao01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10501,
+    "desc": "PCG搓澡-刚正-大小姐SL",
+    "boy_prefab": "Boy_Interact_PCGWorkCuoZao_GangZheng01_SL",
+    "girl_prefab": "Boy_Interact_PCGWorkCuoZao_GangZheng01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10502,
+    "desc": "PCG搓澡-流氓1-睡神SL",
+    "boy_prefab": "Boy_Interact_PCGWorkCuoZao_LiuMang01_SL",
+    "girl_prefab": "Boy_Interact_PCGWorkCuoZao_LiuMang01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10503,
+    "desc": "PCG搓澡-流氓2-睡神SL",
+    "boy_prefab": "Boy_Interact_PCGWorkCuoZao_LiuMang02_SL",
+    "girl_prefab": "Boy_Interact_PCGWorkCuoZao_LiuMang02_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10504,
+    "desc": "PCG搓澡-绿茶1-宇宙意志SL",
+    "boy_prefab": "Boy_Interact_PCGWorkCuoZao_LvCha01_SL",
+    "girl_prefab": "Boy_Interact_PCGWorkCuoZao_LvCha01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10505,
+    "desc": "PCG搓澡-绿茶2-宇宙意志SL",
+    "boy_prefab": "Boy_Interact_PCGWorkCuoZao_LvCha02_SL",
+    "girl_prefab": "Boy_Interact_PCGWorkCuoZao_LvCha02_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10506,
+    "desc": "PCG搓澡-害羞-SL",
+    "boy_prefab": "Boy_Interact_PCGWorkCuoZaoB_HaiXiu_SL",
+    "girl_prefab": "Boy_Interact_PCGWorkCuoZaoB_HaiXiu_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10507,
+    "desc": "PCG搓澡-生气-SL",
+    "boy_prefab": "Boy_Interact_PCGWorkCuoZaoB_Sad_SL",
+    "girl_prefab": "Boy_Interact_PCGWorkCuoZaoB_Sad_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10520,
+    "desc": "PCG坐姿-傲娇-大小姐",
+    "boy_prefab": "Boy_Sit_PCGWorkSpeak_AoJiao01_SL",
+    "girl_prefab": "Boy_Sit_PCGWorkSpeak_AoJiao01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10521,
+    "desc": "PCG坐姿-流氓-睡神",
+    "boy_prefab": "Boy_Sit_PCGWorkSpeak_LiuMang01_SL",
+    "girl_prefab": "Boy_Sit_PCGWorkSpeak_LiuMang01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10522,
+    "desc": "PCG坐姿-表演02",
+    "boy_prefab": "Boy_Sit_PCGWorkSpeak_Show02_SL",
+    "girl_prefab": "Boy_Sit_PCGWorkSpeak_Show02_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10523,
+    "desc": "PCG坐姿-表演03",
+    "boy_prefab": "Boy_Sit_PCGWorkSpeak_Show03_SL",
+    "girl_prefab": "Boy_Sit_PCGWorkSpeak_Show03_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10524,
+    "desc": "PCG坐姿-表演05A",
+    "boy_prefab": "Boy_Sit_PCGWorkSpeak_Show05_A",
+    "girl_prefab": "Boy_Sit_PCGWorkSpeak_Show05_A",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10525,
+    "desc": "PCG坐姿-表演05B-SL",
+    "boy_prefab": "Boy_Sit_PCGWorkSpeak_Show05_B_SL",
+    "girl_prefab": "Boy_Sit_PCGWorkSpeak_Show05_B_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10540,
+    "desc": "PCG站姿-发神经-01",
+    "boy_prefab": "Boy_Interact_PCGWorkActor_FaShenJing01_SL",
+    "girl_prefab": "Boy_Interact_PCGWorkActor_FaShenJing01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10541,
+    "desc": "PCG站姿-发神经-02",
+    "boy_prefab": "Boy_Interact_PCGWorkActor_FaShenJing02_SL",
+    "girl_prefab": "Boy_Interact_PCGWorkActor_FaShenJing02_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10542,
+    "desc": "PCG站姿-流氓-睡神",
+    "boy_prefab": "Boy_Interact_PCGWorkActor_LiuMang01_SL",
+    "girl_prefab": "Girl_Interact_PCGWorkActor_LiuMang01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10543,
+    "desc": "PCG站姿-表演01A",
+    "boy_prefab": "Boy_Interact_PCGWorkActor_Show01A_SL",
+    "girl_prefab": "Boy_Interact_PCGWorkActor_Show01A_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10544,
+    "desc": "PCG站姿-表演01B",
+    "boy_prefab": "Boy_Interact_PCGWorkActor_Show01B_SL",
+    "girl_prefab": "Boy_Interact_PCGWorkActor_Show01B_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10545,
+    "desc": "PCG站姿-表演02A",
+    "boy_prefab": "Boy_Interact_PCGWorkActor_Show02A_SL",
+    "girl_prefab": "Boy_Interact_PCGWorkActor_Show02A_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10546,
+    "desc": "PCG站姿-表演02B",
+    "boy_prefab": "Boy_Interact_PCGWorkActor_Show02B_SL",
+    "girl_prefab": "Boy_Interact_PCGWorkActor_Show02B_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10547,
+    "desc": "PCG站姿-优雅-宇宙意志",
+    "boy_prefab": "Boy_Interact_PCGWorkActor_YouYa01_SL",
+    "girl_prefab": "Girl_Interact_PCGWorkActor_YouYa01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10560,
+    "desc": "搓澡-举毛巾转圈",
+    "boy_prefab": "Boy_Sit_CuoZaoA_CuoZaoAll",
+    "girl_prefab": "Girl_Sit_CuoZaoA_CuoZaoAll",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10561,
+    "desc": "搓澡-举毛巾上",
+    "boy_prefab": "Boy_Sit_CuoZaoA_CuoZaoup",
+    "girl_prefab": "Girl_Sit_CuoZaoA_CuoZaoup",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10562,
+    "desc": "搓澡-举毛巾下",
+    "boy_prefab": "Boy_Sit_CuoZaoA_CuoZaodown",
+    "girl_prefab": "Girl_Sit_CuoZaoA_CuoZaodown",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10563,
+    "desc": "搓澡-举毛巾左",
+    "boy_prefab": "Boy_Sit_CuoZaoA_CuoZaoleft",
+    "girl_prefab": "Girl_Sit_CuoZaoA_CuoZaoleft",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10564,
+    "desc": "搓澡-举毛巾右",
+    "boy_prefab": "Boy_Sit_CuoZaoA_CuoZaoRight",
+    "girl_prefab": "Girl_Sit_CuoZaoA_CuoZaoRight",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10565,
+    "desc": "搓澡-举毛巾待机",
+    "boy_prefab": "Boy_Sit_CuoZaoA_Idle01",
+    "girl_prefab": "Girl_Sit_CuoZaoA_Idle01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10566,
+    "desc": "搓澡-进入举毛巾待机",
+    "boy_prefab": "Boy_Sit_CuoZaoA_SL",
+    "girl_prefab": "Girl_Sit_CuoZaoA_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10567,
+    "desc": "被搓澡-搓搓反馈",
+    "boy_prefab": "Boy_Sit_CuoZaoB_Idle01",
+    "girl_prefab": "Girl_Sit_CuoZaoB_Idle01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10568,
+    "desc": "被搓澡-被搓开心",
+    "boy_prefab": "Boy_Sit_CuoZaoB_ShakeHappy01",
+    "girl_prefab": "Girl_Sit_CuoZaoB_ShakeHappy01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10569,
+    "desc": "被搓澡-被搓生气",
+    "boy_prefab": "Boy_Sit_CuoZaoB_Sad",
+    "girl_prefab": "Girl_Sit_CuoZaoB_Sad",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10570,
+    "desc": "被搓澡-被搓害羞",
+    "boy_prefab": "Boy_Sit_CuoZaoB_HaiXiu",
+    "girl_prefab": "Girl_Sit_CuoZaoB_HaiXiu",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10571,
+    "desc": "PCG-睡觉相关-傲娇A表现",
+    "boy_prefab": "Boy_Interact_PCGWorkSleep_AoJiao01A_SL",
+    "girl_prefab": "Girl_Interact_PCGWorkSleep_AoJiao01A_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10572,
+    "desc": "PCG-睡觉相关-傲娇B表现",
+    "boy_prefab": "Boy_Interact_PCGWorkSleep_AoJiao01B_SL",
+    "girl_prefab": "Girl_Interact_PCGWorkSleep_AoJiao01B_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10573,
+    "desc": "PCG-睡觉相关-流氓B表现",
+    "boy_prefab": "Boy_Interact_PCGWorkSleep_LiuMang01_B_SL",
+    "girl_prefab": "Girl_Interact_PCGWorkSleep_LiuMang01_B_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10574,
+    "desc": "PCG-睡觉相关-绿茶A表现",
+    "boy_prefab": "Boy_Interact_PCGWorkSleep_LvCha01A_SL",
+    "girl_prefab": "Girl_Interact_PCGWorkSleep_LvCha01A_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 10575,
+    "desc": "PCG-睡觉相关-绿茶B表现",
+    "boy_prefab": "Boy_Interact_PCGWorkSleep_LvCha01B_SL",
+    "girl_prefab": "Girl_Interact_PCGWorkSleep_LvCha01B_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 20000,
+    "desc": "蹲伏待机",
+    "boy_prefab": "Boy_Idle_Crouch_01",
+    "girl_prefab": "Girl_Idle_Crouch_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20001,
+    "desc": "蹲伏走路",
+    "boy_prefab": "Boy_Move_Crouch_Walk_01",
+    "girl_prefab": "Girl_Move_Crouch_Walk_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20002,
+    "desc": "站立待机1",
+    "boy_prefab": "Boy_Stand_01",
+    "girl_prefab": "Girl_Stand_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20003,
+    "desc": "站立待机2",
+    "boy_prefab": "Boy_Stand_02",
+    "girl_prefab": "Girl_Stand_02",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20004,
+    "desc": "报臂沉思待机",
+    "boy_prefab": "Boy_BaoBi_ChenSi",
+    "girl_prefab": "Girl_BaoBi_ChenSi",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20005,
+    "desc": "报臂待机",
+    "boy_prefab": "Boy_BaoBiIdle",
+    "girl_prefab": "Girl_BaoBiIdle",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20006,
+    "desc": "叉腰待机",
+    "boy_prefab": "Boy_ChaYaoIdle",
+    "girl_prefab": "Girl_ChaYaoIdle",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20007,
+    "desc": "剧情-十字架待机",
+    "boy_prefab": "Boy_Idle_JQ_ShiZiJia01",
+    "girl_prefab": "Girl_Idle_JQ_ShiZiJia01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20008,
+    "desc": "游泳待机",
+    "boy_prefab": "Boy_Idle_Swim_01",
+    "girl_prefab": "Girl_Idle_Swim_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20009,
+    "desc": "游泳移动走",
+    "boy_prefab": "Boy_Move_Swim_Walk_01",
+    "girl_prefab": "Girl_Move_Swim_Walk_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20010,
+    "desc": "手持工具1",
+    "boy_prefab": "Boy_Idle_Tool1_01",
+    "girl_prefab": "Girl_Idle_Tool1_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20011,
+    "desc": "手持工具1走路",
+    "boy_prefab": "Boy_Move_Tool1_Walk",
+    "girl_prefab": "Girl_Move_Tool1_Walk",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20012,
+    "desc": "手持工具1跑步",
+    "boy_prefab": "Boy_Move_Tool1_Run",
+    "girl_prefab": "Girl_Move_Tool1_Run",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20013,
+    "desc": "工具2待机",
+    "boy_prefab": "Boy_Idle_Tool2_01",
+    "girl_prefab": "Girl_Idle_Tool2_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20014,
+    "desc": "工具3待机",
+    "boy_prefab": "Boy_Idle_Tool3_01",
+    "girl_prefab": "Girl_Idle_Tool3_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20015,
+    "desc": "工具3走路",
+    "boy_prefab": "Boy_Move_Tool3_Walk",
+    "girl_prefab": "Girl_Move_Tool3_Walk",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20016,
+    "desc": "工具3跑步",
+    "boy_prefab": "Boy_Move_Tool3_Run",
+    "girl_prefab": "Girl_Move_Tool3_Run",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20017,
+    "desc": "工具4待机",
+    "boy_prefab": "Boy_Idle_Tool4_01",
+    "girl_prefab": "Girl_Idle_Tool4_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20018,
+    "desc": "工具4走路",
+    "boy_prefab": "Boy_Move_Tool4_Walk_01",
+    "girl_prefab": "Girl_Move_Tool4_Walk_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20019,
+    "desc": "工具5待机",
+    "boy_prefab": "Boy_Idle_Tool5_01",
+    "girl_prefab": "Girl_Idle_Tool5_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20020,
+    "desc": "工具5走路",
+    "boy_prefab": "Boy_Move_Tool5_Walk",
+    "girl_prefab": "Girl_Move_Tool5_Walk",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20021,
+    "desc": "工具5跑步",
+    "boy_prefab": "Boy_Move_Tool5_Run",
+    "girl_prefab": "Girl_Move_Tool5_Run",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20022,
+    "desc": "工具5冲刺",
+    "boy_prefab": "Boy_Move_Tool5_Dash",
+    "girl_prefab": "Girl_Move_Tool5_Dash",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20023,
+    "desc": "工具6待机",
+    "boy_prefab": "Boy_Idle_Too6_01",
+    "girl_prefab": "Girl_Idle_Too6_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20024,
+    "desc": "工具6走路",
+    "boy_prefab": "Boy_Move_Tool6_Run",
+    "girl_prefab": "Girl_Move_Tool6_Run",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20025,
+    "desc": "工具7待机",
+    "boy_prefab": "Boy_Idle_Tool7_01",
+    "girl_prefab": "Girl_Idle_Tool7_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20026,
+    "desc": "工具7走路",
+    "boy_prefab": "Boy_Move_Tool7_Run",
+    "girl_prefab": "Girl_Move_Tool7_Run",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20027,
+    "desc": "工具8待机",
+    "boy_prefab": "Boy_Idle_Tool8_01",
+    "girl_prefab": "Girl_Idle_Tool8_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20028,
+    "desc": "工具8走路",
+    "boy_prefab": "Boy_Move_Tool8_Walk_01",
+    "girl_prefab": "Girl_Move_Tool8_Walk_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20029,
+    "desc": "工具8电锯待机",
+    "boy_prefab": "Boy_Idle_Tool8Saw_01",
+    "girl_prefab": "Girl_Idle_Tool8Saw_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20030,
+    "desc": "倒地躺地上待机",
+    "boy_prefab": "Boy_Idle_DaoDi01",
+    "girl_prefab": "Girl_Idle_DaoDi01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20031,
+    "desc": "椅子坐姿1待机",
+    "boy_prefab": "Boy_Idle_Chair01_01",
+    "girl_prefab": "Girl_Idle_Chair01_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20032,
+    "desc": "大大咧咧/生气走路",
+    "boy_prefab": "Boy_Move_Guest_Walk01",
+    "girl_prefab": "Girl_Move_Guest_Walk01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20033,
+    "desc": "沮丧垂头待机",
+    "boy_prefab": "Boy_Idle_Guest_02",
+    "girl_prefab": "Girl_Idle_Guest_02",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20034,
+    "desc": "沮丧垂头走路",
+    "boy_prefab": "Boy_Move_Guest_Walk02",
+    "girl_prefab": "Girl_Move_Guest_Walk02",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20035,
+    "desc": "开心走路",
+    "boy_prefab": "Boy_Move_Walk_Happy01",
+    "girl_prefab": "Girl_Move_Walk_Happy01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20036,
+    "desc": "躺病床上待机",
+    "boy_prefab": "Boy_Move_Health_Sleep",
+    "girl_prefab": "Girl_Move_Health_Sleep",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20037,
+    "desc": "受伤待机1",
+    "boy_prefab": "Boy_Idle_ShouShang_01",
+    "girl_prefab": "Girl_Idle_ShouShang_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20038,
+    "desc": "受伤待机2",
+    "boy_prefab": "Boy_Idle_ShouShang_02",
+    "girl_prefab": "Girl_Idle_ShouShang_02",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20039,
+    "desc": "受伤走路",
+    "boy_prefab": "Boy_Move_Walk_ShouShang01",
+    "girl_prefab": "Girl_Move_Walk_ShouShang01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20040,
+    "desc": "坐在地上待机",
+    "boy_prefab": "Boy_Idle_SitGround01",
+    "girl_prefab": "Girl_Idle_SitGround01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20041,
+    "desc": "躺着待机",
+    "boy_prefab": "Boy_Idle_Tang01",
+    "girl_prefab": "Girl_Idle_Tang01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20042,
+    "desc": "玩法小动物-被抱着A待机",
+    "boy_prefab": "Boy_Idle_XiaoDongWu_IdleA",
+    "girl_prefab": "Girl_Idle_XiaoDongWu_IdleA",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20043,
+    "desc": "玩法小动物-被抱着A走路",
+    "boy_prefab": "Boy_Move_XiaoDongWu_WalkA",
+    "girl_prefab": "Girl_Move_XiaoDongWu_WalkA",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20044,
+    "desc": "玩法小动物-被抱着B待机",
+    "boy_prefab": "Boy_Idle_XiaoDongWu_IdleB",
+    "girl_prefab": "Girl_Idle_XiaoDongWu_IdleB",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20045,
+    "desc": "玩法小动物-被抱着B走路",
+    "boy_prefab": "Boy_Move_XiaoDongWu_WalkB",
+    "girl_prefab": "Girl_Move_XiaoDongWu_WalkB",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20046,
+    "desc": "丧尸待机",
+    "boy_prefab": "Boy_Idle_WanfaZombie_01",
+    "girl_prefab": "Girl_Idle_WanfaZombie_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20047,
+    "desc": "丧尸走路",
+    "boy_prefab": "Boy_Move_WanfaZombie_Walk_01",
+    "girl_prefab": "Girl_Move_WanfaZombie_Walk_01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20048,
+    "desc": "躺着待机头朝上-SLE",
+    "boy_prefab": "Boy_WanFa_Tang01_SLE",
+    "girl_prefab": "Girl_WanFa_Tang01_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20049,
+    "desc": "躺着待机头朝上-SL",
+    "boy_prefab": "Boy_WanFa_Tang01_SL",
+    "girl_prefab": "Girl_WanFa_Tang01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20050,
+    "desc": "躺着待机头朝上-E",
+    "boy_prefab": "Boy_WanFa_Tang01_E",
+    "girl_prefab": "Girl_WanFa_Tang01_E",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20051,
+    "desc": "躺着待机头朝左-SLE",
+    "boy_prefab": "Boy_WanFa_Tang01L_SLE",
+    "girl_prefab": "Girl_WanFa_Tang01L_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20052,
+    "desc": "躺着待机头朝左-SL",
+    "boy_prefab": "Boy_WanFa_Tang01L_SL",
+    "girl_prefab": "Girl_WanFa_Tang01L_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20053,
+    "desc": "躺着待机头朝左-E",
+    "boy_prefab": "Boy_WanFa_Tang01L_E",
+    "girl_prefab": "Girl_WanFa_Tang01L_E",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20054,
+    "desc": "躺着待机头朝右-SLE",
+    "boy_prefab": "Boy_WanFa_Tang01R_SLE",
+    "girl_prefab": "Girl_WanFa_Tang01R_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20055,
+    "desc": "躺着待机头朝右-SL",
+    "boy_prefab": "Boy_WanFa_Tang01R_SL",
+    "girl_prefab": "Girl_WanFa_Tang01R_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 20056,
+    "desc": "躺着待机头朝右-E",
+    "boy_prefab": "Boy_WanFa_Tang01R_E",
+    "girl_prefab": "Girl_WanFa_Tang01R_E",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 30000,
+    "desc": "大小姐表演-傲娇SLE",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_AoJiao_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30001,
+    "desc": "大小姐表演-傲娇SL",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_AoJiao_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30002,
+    "desc": "大小姐表演-傲娇E",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_AoJiao_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30003,
+    "desc": "大小姐表演-藏便当SLE",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_CangBianDang_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30004,
+    "desc": "大小姐表演-藏便当SL",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_CangBianDang_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30005,
+    "desc": "大小姐表演-藏便当E",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_CangBianDang_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30006,
+    "desc": "大小姐表演-打伞SLE",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_DaSan_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30007,
+    "desc": "大小姐表演-打伞SL",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_DaSan_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30008,
+    "desc": "大小姐表演-打伞E",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_DaSan_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30009,
+    "desc": "大小姐表演-掉链子1",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_Diaolianzi1",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30010,
+    "desc": "大小姐表演-掉链子2",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_Diaolianzi2",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30011,
+    "desc": "大小姐表演-敷面膜",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_FuMianMo",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30012,
+    "desc": "大小姐表演-花痴SLE",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_HuaChi_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30013,
+    "desc": "大小姐表演-花痴SL",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_HuaChi_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30014,
+    "desc": "大小姐表演-花痴E",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_HuaChi_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30015,
+    "desc": "大小姐表演-浇水失败",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_JiaoShuiShiBai",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30016,
+    "desc": "大小姐表演-下午茶SLE",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_XiaWuCha_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30017,
+    "desc": "大小姐表演-下午茶SL",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_XiaWuCha_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30018,
+    "desc": "大小姐表演-下午茶E",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_XiaWuCha_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30019,
+    "desc": "大小姐表演-占卜成功",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_ZhanBuChengGong",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30020,
+    "desc": "大小姐表演-占卜失败",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_ZhanBuShiBai",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30021,
+    "desc": "大小姐表演-整理裙子",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_ZhengLiQunZi",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30022,
+    "desc": "大小姐表演-整理手套",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_ZhengLiShouTao",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30023,
+    "desc": "大小姐说话1",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_Speak01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30024,
+    "desc": "大小姐说话2",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_Speak03",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30025,
+    "desc": "大小姐说话3",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_Speak03",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30026,
+    "desc": "大小姐说话4",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_Speak04",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30027,
+    "desc": "大小姐说话5点头",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_SpeakDianTou_01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30028,
+    "desc": "大小姐说话6摇头",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Interact_N_SpeakYaoTou",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30029,
+    "desc": "大小姐特殊吃饭",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_DaXiaoJie_Sit_N_SpeicalEat01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30050,
+    "desc": "宇宙意志表演-爱心云",
+    "boy_prefab": "RNPC_YuZhouYiZhi_Interact_N_AiXinYun01",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30051,
+    "desc": "宇宙意志表演-摸猫",
+    "boy_prefab": "RNPC_YuZhouYiZhi_Interact_N_MoWeiBoCat01",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30052,
+    "desc": "宇宙意志表演-玩云",
+    "boy_prefab": "RNPC_YuZhouYiZhi_Interact_N_WanYun01",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30053,
+    "desc": "宇宙意志表演-小黄书",
+    "boy_prefab": "RNPC_YuZhouYiZhi_Interact_N_XiaoHuangShu01",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30054,
+    "desc": "宇宙意志表演-歪头思考",
+    "boy_prefab": "RNPC_YuZhouYiZhi_Interact_N_WaiTouSiKao01",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30055,
+    "desc": "宇宙意志表演-说话1",
+    "boy_prefab": "RNPC_YuZhouYiZhi_Interact_N_Speak01",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30056,
+    "desc": "宇宙意志表演-说话2",
+    "boy_prefab": "RNPC_YuZhouYiZhi_Interact_N_Speak02",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30057,
+    "desc": "宇宙意志表演-说话点头",
+    "boy_prefab": "RNPC_YuZhouYiZhi_Interact_N_SpeakDianTou",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30058,
+    "desc": "宇宙意志表演-说话摇头1",
+    "boy_prefab": "RNPC_YuZhouYiZhi_Interact_N_SpeakYaoTou1",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30059,
+    "desc": "宇宙意志表演-说话摇头2",
+    "boy_prefab": "RNPC_YuZhouYiZhi_Interact_N_SpeakYaoTou2",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30060,
+    "desc": "宇宙意志表演-召唤",
+    "boy_prefab": "RNPC_YuZhouYiZhi_Interact_N_ZhaoHuan01",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30061,
+    "desc": "宇宙意志表演-特殊睡觉-逗弄玩家",
+    "boy_prefab": "RNPC_YuZhouYiZhi_Interact_Sleep_SpeicalSleep01",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30062,
+    "desc": "主角-宇宙意志-特殊睡觉-被逗弄",
+    "boy_prefab": "Boy_Sleep_YuZhouYiZhi_SpeicalSleep01",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30063,
+    "desc": "宇宙意志表演-躺着诱惑左",
+    "boy_prefab": "Boy_Interact_Sleep_YouHuo01_L",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30064,
+    "desc": "宇宙意志表演-躺着诱惑右",
+    "boy_prefab": "Boy_Interact_Sleep_YouHuo01_R",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30100,
+    "desc": "睡神表演-惊醒鼻涕泡",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Interact_N_JingXingBiTiPao",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30101,
+    "desc": "睡神表演-抠鼻屎",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Interact_N_KouBiShi",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30102,
+    "desc": "睡神表演-强制交互 睡觉",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Interact_N_ShuiShenGoToSleep",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30103,
+    "desc": "睡神表演-死鱼眼",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Interact_N_SiYuYan",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30104,
+    "desc": "睡神表演-偷懒睡觉SLE",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Interact_N_Sleep01_SLE",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30105,
+    "desc": "睡神表演-偷懒睡觉SL",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Interact_N_Sleep01_SL",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30106,
+    "desc": "睡神表演-偷懒睡觉E",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Interact_N_Sleep01_E",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30107,
+    "desc": "睡神说话-1-报臂说话",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Interact_N_Speak01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30108,
+    "desc": "睡神说话-2-掏耳朵",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Interact_N_Speak02",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30109,
+    "desc": "睡神说话-3-竖中指",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Interact_N_Speak03",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30110,
+    "desc": "睡神说话-4-拉到-不耐烦",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Interact_N_Speak04",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30111,
+    "desc": "睡神说话-点头",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Interact_N_SpeakDianTou",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30112,
+    "desc": "睡神说话-摇头",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Interact_N_SpeakYaoTou",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30113,
+    "desc": "睡神特殊吃饭-抢饭",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Sit_N_SpeicalEat01",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30114,
+    "desc": "男女主角被抢饭",
+    "boy_prefab": "Boy_Sit_ShuiShen_SpeicalEat01",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30115,
+    "desc": "睡神强交互-犯困骑到主角身上",
+    "boy_prefab": "",
+    "girl_prefab": "RNPC_ShuiShen_Interact_N_ShuiShenGoToSleep",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 30116,
+    "desc": "男女主角被强行骑上去",
+    "boy_prefab": "Boy_Interact_NPC_ShuiShenGoToSleepM",
+    "girl_prefab": "Girl_Interact_NPC_ShuiShenGoToSleepF",
+    "break_blend_in": 0.0,
+    "hide_equip": true
+  },
+  {
+    "id": 40000,
+    "desc": "大鹅-攻击农作物",
+    "boy_prefab": "Animal_Goose01@AttackPlant",
+    "girl_prefab": "Animal_Goose01@AttackPlant",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40001,
+    "desc": "大鹅-死亡",
+    "boy_prefab": "Animal_Goose01@Death",
+    "girl_prefab": "Animal_Goose01@Death",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40002,
+    "desc": "大鹅-吃东西1",
+    "boy_prefab": "Animal_Goose01@EatFood",
+    "girl_prefab": "Animal_Goose01@EatFood",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40003,
+    "desc": "大鹅-攻击1",
+    "boy_prefab": "Animal_Goose01@Fight_Attack01",
+    "girl_prefab": "Animal_Goose01@Fight_Attack01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40004,
+    "desc": "大鹅-攻击2",
+    "boy_prefab": "Animal_Goose01@Fight_Attack02",
+    "girl_prefab": "Animal_Goose01@Fight_Attack02",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40005,
+    "desc": "大鹅-攻击3",
+    "boy_prefab": "Animal_Goose01@Fight_Attack03",
+    "girl_prefab": "Animal_Goose01@Fight_Attack03",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40006,
+    "desc": "大鹅-跑步冲刺攻击4",
+    "boy_prefab": "Animal_Goose01@Fight_DashAttack04",
+    "girl_prefab": "Animal_Goose01@Fight_DashAttack04",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40007,
+    "desc": "大鹅-受击1",
+    "boy_prefab": "Animal_Goose01@Hurt01",
+    "girl_prefab": "Animal_Goose01@Hurt01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40008,
+    "desc": "大鹅-受击2",
+    "boy_prefab": "Animal_Goose01@Hurt02",
+    "girl_prefab": "Animal_Goose01@Hurt02",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40009,
+    "desc": "大鹅-受击3",
+    "boy_prefab": "Animal_Goose01@Hurt03",
+    "girl_prefab": "Animal_Goose01@Hurt03",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40010,
+    "desc": "大鹅-待机A",
+    "boy_prefab": "Animal_Goose01@Idle_A",
+    "girl_prefab": "Animal_Goose01@Idle_A",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40011,
+    "desc": "大鹅-待机A到B",
+    "boy_prefab": "Animal_Goose01@Idle_A_ToIdle_B",
+    "girl_prefab": "Animal_Goose01@Idle_A_ToIdle_B",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40012,
+    "desc": "大鹅-待机A到D",
+    "boy_prefab": "Animal_Goose01@Idle_A_ToIdle_D",
+    "girl_prefab": "Animal_Goose01@Idle_A_ToIdle_D",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40013,
+    "desc": "大鹅-待机A休闲待机2",
+    "boy_prefab": "Animal_Goose01@Idle_A_Wait02",
+    "girl_prefab": "Animal_Goose01@Idle_A_Wait02",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40014,
+    "desc": "大鹅-待机A休闲待机3",
+    "boy_prefab": "Animal_Goose01@Idle_A_Wait03",
+    "girl_prefab": "Animal_Goose01@Idle_A_Wait03",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40015,
+    "desc": "大鹅-待机B",
+    "boy_prefab": "Animal_Goose01@Idle_B",
+    "girl_prefab": "Animal_Goose01@Idle_B",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40016,
+    "desc": "大鹅-待机B到A",
+    "boy_prefab": "Animal_Goose01@Idle_B_ToIdle_A",
+    "girl_prefab": "Animal_Goose01@Idle_B_ToIdle_A",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40017,
+    "desc": "大鹅-待机B休闲待机1",
+    "boy_prefab": "Animal_Goose01@Idle_B_Wait01",
+    "girl_prefab": "Animal_Goose01@Idle_B_Wait01",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40018,
+    "desc": "大鹅-待机B休闲待机1",
+    "boy_prefab": "Animal_Goose01@Idle_B_Wait02",
+    "girl_prefab": "Animal_Goose01@Idle_B_Wait02",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40019,
+    "desc": "大鹅-待机B休闲待机1",
+    "boy_prefab": "Animal_Goose01@Idle_B_Wait03",
+    "girl_prefab": "Animal_Goose01@Idle_B_Wait03",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40020,
+    "desc": "大鹅-待机C",
+    "boy_prefab": "Animal_Goose01@Idle_C",
+    "girl_prefab": "Animal_Goose01@Idle_C",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40021,
+    "desc": "大鹅-待机D",
+    "boy_prefab": "Animal_Goose01@Idle_D",
+    "girl_prefab": "Animal_Goose01@Idle_D",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40022,
+    "desc": "大鹅-待机D到A",
+    "boy_prefab": "Animal_Goose01@Idle_D_ToIdle_A",
+    "girl_prefab": "Animal_Goose01@Idle_D_ToIdle_A",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40023,
+    "desc": "大鹅-待机A交互动作",
+    "boy_prefab": "Animal_Goose01@Interact_Idle_A_JiaoHu",
+    "girl_prefab": "Animal_Goose01@Interact_Idle_A_JiaoHu",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40024,
+    "desc": "大鹅-待机C失败1",
+    "boy_prefab": "Animal_Goose01@Interact_Idle_C_Fail1",
+    "girl_prefab": "Animal_Goose01@Interact_Idle_C_Fail1",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40025,
+    "desc": "大鹅-待机C失败2",
+    "boy_prefab": "Animal_Goose01@Interact_Idle_C_Fail2",
+    "girl_prefab": "Animal_Goose01@Interact_Idle_C_Fail2",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40026,
+    "desc": "大鹅-待机C成功",
+    "boy_prefab": "Animal_Goose01@Interact_Idle_C_Succesed",
+    "girl_prefab": "Animal_Goose01@Interact_Idle_C_Succesed",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40027,
+    "desc": "大鹅-移动-冲刺",
+    "boy_prefab": "Animal_Goose01@Move_Dash",
+    "girl_prefab": "Animal_Goose01@Move_Dash",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40028,
+    "desc": "大鹅-移动-冲刺2",
+    "boy_prefab": "Animal_Goose01@Move_Dash2",
+    "girl_prefab": "Animal_Goose01@Move_Dash2",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40029,
+    "desc": "大鹅-移动-冲刺3",
+    "boy_prefab": "Animal_Goose01@Move_Dash3",
+    "girl_prefab": "Animal_Goose01@Move_Dash3",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40030,
+    "desc": "大鹅-冲刺受伤",
+    "boy_prefab": "Animal_Goose01@Move_DashHurt",
+    "girl_prefab": "Animal_Goose01@Move_DashHurt",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40031,
+    "desc": "大鹅-冲刺停止",
+    "boy_prefab": "Animal_Goose01@Move_DashStop",
+    "girl_prefab": "Animal_Goose01@Move_DashStop",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40032,
+    "desc": "大鹅-跑步",
+    "boy_prefab": "Animal_Goose01@Move_Run",
+    "girl_prefab": "Animal_Goose01@Move_Run",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40033,
+    "desc": "大鹅-跑步停止",
+    "boy_prefab": "Animal_Goose01@Move_RunStop",
+    "girl_prefab": "Animal_Goose01@Move_RunStop",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40034,
+    "desc": "大鹅-走路",
+    "boy_prefab": "Animal_Goose01@Move_Walk",
+    "girl_prefab": "Animal_Goose01@Move_Walk",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40035,
+    "desc": "大鹅-走路停止",
+    "boy_prefab": "Animal_Goose01@Move_WalkStop",
+    "girl_prefab": "Animal_Goose01@Move_WalkStop",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40036,
+    "desc": "大鹅-悲伤移动",
+    "boy_prefab": "Animal_Goose01@Move_Walk_Sad",
+    "girl_prefab": "Animal_Goose01@Move_Walk_Sad",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40037,
+    "desc": "大鹅03-被跳跃抖动",
+    "boy_prefab": "Duck03_LandShake",
+    "girl_prefab": "Duck03_LandShake",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40038,
+    "desc": "女男-女1-跳跃入座",
+    "boy_prefab": "",
+    "girl_prefab": "Duck03FM_JumptoDuck_F1",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40039,
+    "desc": "女男-男2-跳跃入座",
+    "boy_prefab": "Duck03FM_JumptoDuck_M2",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40040,
+    "desc": "女女-女1-跳跃入座",
+    "boy_prefab": "",
+    "girl_prefab": "Duck03FF_JumptoDuck_F1",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40041,
+    "desc": "女女-女2-跳跃入座",
+    "boy_prefab": "",
+    "girl_prefab": "Duck03FF_JumptoDuck_F2",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40042,
+    "desc": "男女-男1-跳跃入座",
+    "boy_prefab": "",
+    "girl_prefab": "Duck03MM_JumptoDuck_F1",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40043,
+    "desc": "男女-女2-跳跃入座",
+    "boy_prefab": "",
+    "girl_prefab": "Duck03MM_JumptoDuck_F2",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40044,
+    "desc": "男男-男1-跳跃入座",
+    "boy_prefab": "",
+    "girl_prefab": "Duck03MM_JumptoDuck_F1",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 40045,
+    "desc": "男男-男2-跳跃入座",
+    "boy_prefab": "Duck03MM_JumptoDuck_M2",
+    "girl_prefab": "",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 90000,
+    "desc": "剧情01-大小姐交互-",
+    "boy_prefab": "CG/JQ01M_F",
+    "girl_prefab": "CG/JQ01F_F",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 90001,
+    "desc": "剧情01-宇宙意志交互",
+    "boy_prefab": "CG/JQ01M_M",
+    "girl_prefab": "CG/JQ01F_M",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 90002,
+    "desc": "剧情02-大小姐交互",
+    "boy_prefab": "CG/JQ02M_F",
+    "girl_prefab": "CG/JQ02F_F",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 90003,
+    "desc": "剧情02-宇宙意志交互",
+    "boy_prefab": "CG/JQ02M_M",
+    "girl_prefab": "CG/JQ02F_M",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 90004,
+    "desc": "剧情03-睡神做饭交互-成功",
+    "boy_prefab": "CG/JQ03vfx_1",
+    "girl_prefab": "CG/JQ03vfx_1",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 90005,
+    "desc": "剧情03-睡神做饭交互-失败",
+    "boy_prefab": "CG/JQ03vfx_2",
+    "girl_prefab": "CG/JQ03vfx_2",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 90006,
+    "desc": "剧情04-宇宙意志畜牧-失败",
+    "boy_prefab": "CG/JQ04vfx_1",
+    "girl_prefab": "CG/JQ04vfx_1",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 90007,
+    "desc": "剧情04-宇宙意志畜牧-成功",
+    "boy_prefab": "CG/JQ04vfx_2",
+    "girl_prefab": "CG/JQ04vfx_2",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  },
+  {
+    "id": 90008,
+    "desc": "剧情04-宇宙意志畜牧-大鹅升级",
+    "boy_prefab": "CG/JQ04vfx_3",
+    "girl_prefab": "CG/JQ04vfx_3",
+    "break_blend_in": 0.0,
+    "hide_equip": false
+  }
+]

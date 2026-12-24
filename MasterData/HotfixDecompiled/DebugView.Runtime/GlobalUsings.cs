@@ -1,0 +1,14 @@
+global using System.CodeDom.Compiler;
+global using System.Collections.Generic;
+global using System.ComponentModel;
+global using System.Diagnostics;
+global using System.Reflection;
+global using System.Runtime.CompilerServices;
+global using System.Text;
+global using FrameSync.Extension;
+global using Unity.Profiling;
+global using UnityEngine;
+global using UnityEngine.InputSystem;
+global using UnityEngine.Rendering;
+global using UnityEngine.Rendering.Universal;
+global using VGame.Mono.Graphics;

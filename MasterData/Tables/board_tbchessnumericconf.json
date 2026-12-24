@@ -1,0 +1,219 @@
+[
+  {
+    "tag": 0,
+    "name": "空",
+    "NumericId": 0,
+    "NumericPart": 1,
+    "Desc": "空"
+  },
+  {
+    "tag": 1,
+    "name": "闪避值",
+    "NumericId": 111,
+    "NumericPart": 2,
+    "Desc": "[[闪避值]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 2,
+    "name": "格挡值",
+    "NumericId": 113,
+    "NumericPart": 2,
+    "Desc": "[[格挡值]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 3,
+    "name": "会心值",
+    "NumericId": 109,
+    "NumericPart": 2,
+    "Desc": "[[会心值]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 4,
+    "name": "破招值",
+    "NumericId": 115,
+    "NumericPart": 2,
+    "Desc": "[[破招值]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 5,
+    "name": "固定攻击力",
+    "NumericId": 8,
+    "NumericPart": 2,
+    "Desc": "[[攻击力]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 6,
+    "name": "固定防御力",
+    "NumericId": 13,
+    "NumericPart": 2,
+    "Desc": "[[防御力]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 7,
+    "name": "固定生命值",
+    "NumericId": 12,
+    "NumericPart": 2,
+    "Desc": "[[抗压]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 8,
+    "name": "攻击",
+    "NumericId": 8,
+    "NumericPart": 3,
+    "Desc": "[[攻击]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 9,
+    "name": "防御",
+    "NumericId": 13,
+    "NumericPart": 3,
+    "Desc": "[[防御]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 10,
+    "name": "抗压",
+    "NumericId": 12,
+    "NumericPart": 3,
+    "Desc": "[[抗压]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 11,
+    "name": "治疗效果",
+    "NumericId": 121,
+    "NumericPart": 2,
+    "Desc": "[[治疗效果]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 12,
+    "name": "防御穿透",
+    "NumericId": 90,
+    "NumericPart": 2,
+    "Desc": "[[防御穿透]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 13,
+    "name": "积极",
+    "NumericId": 87,
+    "NumericPart": 2,
+    "Desc": "[[积极]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 14,
+    "name": "协同",
+    "NumericId": 91,
+    "NumericPart": 2,
+    "Desc": "[[协同]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 15,
+    "name": "驻场加成",
+    "NumericId": 102,
+    "NumericPart": 2,
+    "Desc": "[[驻场加成]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 16,
+    "name": "连携加成",
+    "NumericId": 103,
+    "NumericPart": 2,
+    "Desc": "[[连携加成]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 17,
+    "name": "优势修正",
+    "NumericId": 179,
+    "NumericPart": 2,
+    "Desc": "[[克制加成]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 18,
+    "name": "劣势修正",
+    "NumericId": 182,
+    "NumericPart": 2,
+    "Desc": "[[被克制削弱]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 19,
+    "name": "后台百分比减伤",
+    "NumericId": 230,
+    "NumericPart": 2,
+    "Desc": "[[后台减伤]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 20,
+    "name": "驻场减伤",
+    "NumericId": 161,
+    "NumericPart": 2,
+    "Desc": "[[驻场减伤]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 21,
+    "name": "闪避值百分比",
+    "NumericId": 111,
+    "NumericPart": 3,
+    "Desc": "[[闪避值]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 22,
+    "name": "格挡值百分比",
+    "NumericId": 113,
+    "NumericPart": 3,
+    "Desc": "[[格挡值]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 23,
+    "name": "会心值百分比",
+    "NumericId": 109,
+    "NumericPart": 3,
+    "Desc": "[[会心值]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 24,
+    "name": "破招值百分比",
+    "NumericId": 115,
+    "NumericPart": 3,
+    "Desc": "[[破招值]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 25,
+    "name": "百分比增伤",
+    "NumericId": 27,
+    "NumericPart": 2,
+    "Desc": "[[百分比增伤]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 26,
+    "name": "固定增伤",
+    "NumericId": 163,
+    "NumericPart": 2,
+    "Desc": "[[固定增伤]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 27,
+    "name": "固定减伤",
+    "NumericId": 162,
+    "NumericPart": 2,
+    "Desc": "[[固定减伤]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 28,
+    "name": "协同",
+    "NumericId": 89,
+    "NumericPart": 2,
+    "Desc": "[[协同]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 29,
+    "name": "抗压穿透",
+    "NumericId": 122,
+    "NumericPart": 2,
+    "Desc": "[[抗压穿透]]增加<蓝>[[{0}]]<End>"
+  },
+  {
+    "tag": 30,
+    "name": "同接减伤",
+    "NumericId": 260,
+    "NumericPart": 2,
+    "Desc": "[[同接减伤]]增加<蓝>[[{0}]]<End>"
+  }
+]

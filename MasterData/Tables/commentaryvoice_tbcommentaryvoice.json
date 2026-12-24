@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1001,
+    "CommentaryVoiceMatchConditionList": [
+      {
+        "round": 1,
+        "selfTeamCheckType": 2,
+        "enemyTeamCheckType": 2,
+        "selfTeam": [],
+        "enemyTeam": [],
+        "weight": 100,
+        "advantageWwiseEventName": "vo_battlecommentary_200001_CH_JIESHUO",
+        "disadvantageWwiseEventName": "vo_battlecommentary_200001_CH_JIESHUO",
+        "balanceWwiseEventName": "vo_battlecommentary_200001_CH_JIESHUO"
+      },
+      {
+        "round": 2,
+        "selfTeamCheckType": 2,
+        "enemyTeamCheckType": 2,
+        "selfTeam": [],
+        "enemyTeam": [],
+        "weight": 50,
+        "advantageWwiseEventName": "vo_battlecommentary_200002_CH_JIESHUO",
+        "disadvantageWwiseEventName": "vo_battlecommentary_200002_CH_JIESHUO",
+        "balanceWwiseEventName": "vo_battlecommentary_200002_CH_JIESHUO"
+      }
+    ]
+  },
+  {
+    "id": 1002,
+    "CommentaryVoiceMatchConditionList": [
+      {
+        "round": 1,
+        "selfTeamCheckType": 0,
+        "enemyTeamCheckType": 0,
+        "selfTeam": [
+          90003001
+        ],
+        "enemyTeam": [],
+        "weight": 50,
+        "advantageWwiseEventName": "Play_dialog_interface_char_xingtong_chill",
+        "disadvantageWwiseEventName": "Play_dialog_interface_char_xingtong_chill",
+        "balanceWwiseEventName": ""
+      },
+      {
+        "round": 2,
+        "selfTeamCheckType": 0,
+        "enemyTeamCheckType": 0,
+        "selfTeam": [
+          90003001,
+          -1,
+          -1
+        ],
+        "enemyTeam": [
+          90006001,
+          90008001
+        ],
+        "weight": 30,
+        "advantageWwiseEventName": "Play_dialog_interface_char_xingtong_chill",
+        "disadvantageWwiseEventName": "Play_dialog_interface_char_xingtong_chill",
+        "balanceWwiseEventName": ""
+      }
+    ]
+  }
+]

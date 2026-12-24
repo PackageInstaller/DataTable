@@ -1,0 +1,237 @@
+[
+  {
+    "ID": 100001,
+    "ComboSelectorGroup": [
+      {
+        "MaxCombo": 1,
+        "RandWeight": 0,
+        "condition_list": [
+          {
+            "$type": "cfg.script.CT_CompareNumeric",
+            "Invert": false,
+            "Nid": 20,
+            "CmpType": 0,
+            "Value": 1.0,
+            "IsTeam": true,
+            "IsEnemy": false
+          }
+        ]
+      },
+      {
+        "MaxCombo": 2,
+        "RandWeight": 0,
+        "condition_list": [
+          {
+            "$type": "cfg.script.CT_CompareNumeric",
+            "Invert": false,
+            "Nid": 20,
+            "CmpType": 0,
+            "Value": 2.0,
+            "IsTeam": true,
+            "IsEnemy": false
+          }
+        ]
+      },
+      {
+        "MaxCombo": 3,
+        "RandWeight": 0,
+        "condition_list": [
+          {
+            "$type": "cfg.script.CT_CompareNumeric",
+            "Invert": false,
+            "Nid": 20,
+            "CmpType": 0,
+            "Value": 3.0,
+            "IsTeam": true,
+            "IsEnemy": false
+          }
+        ]
+      },
+      {
+        "MaxCombo": 4,
+        "RandWeight": 0,
+        "condition_list": [
+          {
+            "$type": "cfg.script.CT_CompareNumeric",
+            "Invert": false,
+            "Nid": 20,
+            "CmpType": 1,
+            "Value": 3.0,
+            "IsTeam": true,
+            "IsEnemy": false
+          }
+        ]
+      },
+      {
+        "MaxCombo": 2,
+        "RandWeight": 50,
+        "condition_list": [
+          {
+            "$type": "cfg.script.CT_CompareNumeric",
+            "Invert": false,
+            "Nid": 20,
+            "CmpType": 1,
+            "Value": 1.0,
+            "IsTeam": true,
+            "IsEnemy": false
+          },
+          {
+            "$type": "cfg.script.CT_CheckRound",
+            "Invert": false,
+            "CheckType": 0,
+            "CmpType": 2,
+            "RoundNum": 3
+          }
+        ]
+      },
+      {
+        "MaxCombo": 3,
+        "RandWeight": 100,
+        "condition_list": [
+          {
+            "$type": "cfg.script.CT_CompareNumeric",
+            "Invert": false,
+            "Nid": 20,
+            "CmpType": 0,
+            "Value": 3.0,
+            "IsTeam": true,
+            "IsEnemy": false
+          }
+        ]
+      },
+      {
+        "MaxCombo": 3,
+        "RandWeight": 100,
+        "condition_list": [
+          {
+            "$type": "cfg.script.CT_CompareNumeric",
+            "Invert": false,
+            "Nid": 20,
+            "CmpType": 1,
+            "Value": 4.0,
+            "IsTeam": true,
+            "IsEnemy": false
+          }
+        ]
+      },
+      {
+        "MaxCombo": 4,
+        "RandWeight": 100,
+        "condition_list": [
+          {
+            "$type": "cfg.script.CT_CompareNumeric",
+            "Invert": false,
+            "Nid": 20,
+            "CmpType": 0,
+            "Value": 4.0,
+            "IsTeam": true,
+            "IsEnemy": false
+          }
+        ]
+      },
+      {
+        "MaxCombo": 4,
+        "RandWeight": 100,
+        "condition_list": [
+          {
+            "$type": "cfg.script.CT_CompareNumeric",
+            "Invert": false,
+            "Nid": 20,
+            "CmpType": 1,
+            "Value": 5.0,
+            "IsTeam": true,
+            "IsEnemy": false
+          }
+        ]
+      },
+      {
+        "MaxCombo": 5,
+        "RandWeight": 100,
+        "condition_list": [
+          {
+            "$type": "cfg.script.CT_CompareNumeric",
+            "Invert": false,
+            "Nid": 20,
+            "CmpType": 0,
+            "Value": 5.0,
+            "IsTeam": true,
+            "IsEnemy": false
+          },
+          {
+            "$type": "cfg.script.CT_CheckRound",
+            "Invert": false,
+            "CheckType": 0,
+            "CmpType": 1,
+            "RoundNum": 2
+          }
+        ]
+      },
+      {
+        "MaxCombo": 5,
+        "RandWeight": 100,
+        "condition_list": [
+          {
+            "$type": "cfg.script.CT_CompareNumeric",
+            "Invert": false,
+            "Nid": 20,
+            "CmpType": 1,
+            "Value": 6.0,
+            "IsTeam": true,
+            "IsEnemy": false
+          },
+          {
+            "$type": "cfg.script.CT_CheckRound",
+            "Invert": false,
+            "CheckType": 0,
+            "CmpType": 1,
+            "RoundNum": 2
+          }
+        ]
+      },
+      {
+        "MaxCombo": 6,
+        "RandWeight": 50,
+        "condition_list": [
+          {
+            "$type": "cfg.script.CT_CompareNumeric",
+            "Invert": false,
+            "Nid": 20,
+            "CmpType": 0,
+            "Value": 6.0,
+            "IsTeam": true,
+            "IsEnemy": false
+          },
+          {
+            "$type": "cfg.script.CT_CheckRound",
+            "Invert": false,
+            "CheckType": 0,
+            "CmpType": 1,
+            "RoundNum": 3
+          }
+        ]
+      },
+      {
+        "MaxCombo": 6,
+        "RandWeight": 50,
+        "condition_list": [
+          {
+            "$type": "cfg.script.CT_CompareNumeric",
+            "Invert": false,
+            "Nid": 20,
+            "CmpType": 1,
+            "Value": 7.0,
+            "IsTeam": true,
+            "IsEnemy": false
+          },
+          {
+            "$type": "cfg.script.CT_CheckRound",
+            "Invert": false,
+            "CheckType": 0,
+            "CmpType": 1,
+            "RoundNum": 3
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,4524 @@
+[
+  {
+    "anim_id": 1,
+    "anim_name": "普通待机",
+    "addressable_key": "Idle_Loop",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2,
+    "anim_name": "普通待机表演1",
+    "addressable_key": "Idle_Action_01",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 3,
+    "anim_name": "普通待机表演2",
+    "addressable_key": "Idle_Action_02",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 4,
+    "anim_name": "移动-起跑",
+    "addressable_key": "Move_Run_Start",
+    "MainTag": 710001,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 5,
+    "anim_name": "移动-跑循环",
+    "addressable_key": "Move_Run_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 6,
+    "anim_name": "移动-跑停",
+    "addressable_key": "Move_Run_End",
+    "MainTag": 710001,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 7,
+    "anim_name": "移动-折返跑",
+    "addressable_key": "Move_Run_Turn",
+    "MainTag": 710001,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 8,
+    "anim_name": "战斗待机",
+    "addressable_key": "FIdle_Loop",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 9,
+    "anim_name": "战斗到通用待机",
+    "addressable_key": "FIdleToIdle",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 10,
+    "anim_name": "战斗挑衅接待机",
+    "addressable_key": "FIdle_Action_01",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 11,
+    "anim_name": "待机循环2",
+    "addressable_key": "Idle02_Loop",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 12,
+    "anim_name": "待机表演1",
+    "addressable_key": "Idle_Action_03",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 13,
+    "anim_name": "待机表演2",
+    "addressable_key": "Idle_Action_04",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 14,
+    "anim_name": "待机表演3",
+    "addressable_key": "Idle_Action_05",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 15,
+    "anim_name": "战斗挑衅接待机2",
+    "addressable_key": "FIdle_Action_02",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 16,
+    "anim_name": "战斗挑衅接待机3",
+    "addressable_key": "FIdle_Action_03",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 17,
+    "anim_name": "待机表演3",
+    "addressable_key": "Idle03_Loop",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 18,
+    "anim_name": "待机表演4",
+    "addressable_key": "Idle04_Loop",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 19,
+    "anim_name": "待机表演5",
+    "addressable_key": "Idle05_Loop",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 20,
+    "anim_name": "待机表演6",
+    "addressable_key": "Idle06_Loop",
+    "MainTag": 710000,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 100,
+    "anim_name": "轻受击--后上（后仰）",
+    "addressable_key": "HitL_BackUp_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 101,
+    "anim_name": "轻受击--后下（弯腰）",
+    "addressable_key": "HitL_BackDown_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 110,
+    "anim_name": "轻受击--后左1",
+    "addressable_key": "HitL_BackLeft_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 111,
+    "anim_name": "轻受击--后左2",
+    "addressable_key": "HitL_BackLeft_02",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 120,
+    "anim_name": "轻受击--后右1",
+    "addressable_key": "HitL_BackRight_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 121,
+    "anim_name": "轻受击--后右2",
+    "addressable_key": "HitL_BackRight_02",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 130,
+    "anim_name": "轻受击--前上（前仰）",
+    "addressable_key": "HitL_FrontUp_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 131,
+    "anim_name": "轻受击--前下（弯腰）",
+    "addressable_key": "HitL_FrontDown_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 150,
+    "anim_name": "重受击--后上（后仰）",
+    "addressable_key": "HitH_BackDown_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 151,
+    "anim_name": "重受击--后下（弯腰）",
+    "addressable_key": "HitH_BackUp_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 160,
+    "anim_name": "重受击--后左1",
+    "addressable_key": "HitH_BackLeft_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 161,
+    "anim_name": "重受击--后左2",
+    "addressable_key": "HitH_BackLeft_02",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 170,
+    "anim_name": "重受击--后右1",
+    "addressable_key": "HitH_BackRight_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 171,
+    "anim_name": "重受击--后右2",
+    "addressable_key": "HitH_BackRight_02",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 180,
+    "anim_name": "重受击--前上（前仰）",
+    "addressable_key": "HitH_FrontDown_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 181,
+    "anim_name": "重受击--前下（弯腰）",
+    "addressable_key": "HitH_FrontUp_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 190,
+    "anim_name": "击退晕眩-开始",
+    "addressable_key": "HitStun_Start",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 191,
+    "anim_name": "击退晕眩-循环",
+    "addressable_key": "HitStun_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 192,
+    "anim_name": "击退晕眩-结束",
+    "addressable_key": "HitStun_End",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 193,
+    "anim_name": "击退跪地-开始",
+    "addressable_key": "HitKneelDown_Start",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 194,
+    "anim_name": "击退跪地-循环",
+    "addressable_key": "HitKneelDown_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 195,
+    "anim_name": "击退跪地-结束",
+    "addressable_key": "HitKneelDown_End",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 200,
+    "anim_name": "击飞-后-开始(面朝上)",
+    "addressable_key": "HitFlyBack01_Start",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 201,
+    "anim_name": "击飞-后-循环(面朝上)",
+    "addressable_key": "HitFlyBack01_Loop",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 202,
+    "anim_name": "击飞-后-结束(面朝上)",
+    "addressable_key": "HitFlyBack01_End",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 203,
+    "anim_name": "击飞-浮空受击-后(面朝上)",
+    "addressable_key": "HitFlyBack01_FlyHit_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 204,
+    "anim_name": "击飞-后-倒地待机(面朝上)",
+    "addressable_key": "HitFlyBack01_Ground_Loop",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 205,
+    "anim_name": "击飞-后-倒地受击(面朝上)",
+    "addressable_key": "HitFlyBack01_GroundHit_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 206,
+    "anim_name": "倒地起身-后fast(面朝上)",
+    "addressable_key": "HitFlyBack01_GetUp_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 207,
+    "anim_name": "倒地起身-后slow(面朝上)",
+    "addressable_key": "HitFlyBack01_GetUp_02",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 210,
+    "anim_name": "击飞-前-开始",
+    "addressable_key": "HitFlyFront01_Start",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 211,
+    "anim_name": "击飞-前-循环",
+    "addressable_key": "HitFlyFront01_Loop",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 212,
+    "anim_name": "击飞-前-结束(面朝下)",
+    "addressable_key": "HitFlyFront01_End",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 213,
+    "anim_name": "击飞-前-空中受击1",
+    "addressable_key": "HitFlyFront01_FlyHit_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 214,
+    "anim_name": "击飞-前-倒地待机(面朝下)",
+    "addressable_key": "HitFlyFront01_Ground_Loop",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 215,
+    "anim_name": "击飞-前-倒地受击(面朝下)",
+    "addressable_key": "HitFlyFront01_GroundHit_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 216,
+    "anim_name": "倒地起身-前fast(面朝下)",
+    "addressable_key": "HitFlyFront01_GetUp_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 217,
+    "anim_name": "倒地起身-前slow(面朝下)",
+    "addressable_key": "HitFlyFront01_GetUp_02",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 220,
+    "anim_name": "浮空受身-后-空中",
+    "addressable_key": "HitFlyLand_Back_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 221,
+    "anim_name": "浮空受身-后-地面",
+    "addressable_key": "HitFlyLand_Back_02",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 230,
+    "anim_name": "浮空受身-前-空中",
+    "addressable_key": "HitFlyLand_Front_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 240,
+    "anim_name": "击飞曲线1-后-开始",
+    "addressable_key": "HitFly01_Start",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 241,
+    "anim_name": "击飞曲线1-后-上升循环",
+    "addressable_key": "HitFly01_Up_Loop",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 242,
+    "anim_name": "击飞曲线1-后-速度0",
+    "addressable_key": "HitFly01_Turn",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 243,
+    "anim_name": "击飞曲线1-后-下落循环",
+    "addressable_key": "HitFly01_Failling_Loop",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 244,
+    "anim_name": "击飞曲线1-后-结束起身",
+    "addressable_key": "HitFly01_End",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 245,
+    "anim_name": "击飞曲线2-后-开始",
+    "addressable_key": "HitFly02_Start",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 246,
+    "anim_name": "击飞曲线2-后-上升循环",
+    "addressable_key": "HitFly02_Up_Loop",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 247,
+    "anim_name": "击飞曲线2-后-速度0",
+    "addressable_key": "HitFly02_Turn",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 248,
+    "anim_name": "击飞曲线3-后-开始",
+    "addressable_key": "HitFly03_Start",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 249,
+    "anim_name": "击飞曲线3-后-上升循环",
+    "addressable_key": "HitFly03_Up_Loop",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 250,
+    "anim_name": "击飞曲线3-后-速度0",
+    "addressable_key": "HitFly03_Turn",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 251,
+    "anim_name": "击飞曲线4-后-开始",
+    "addressable_key": "HitFly04_Start",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 252,
+    "anim_name": "击飞曲线4-后-上升循环",
+    "addressable_key": "HitFly04_Up_Loop",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 253,
+    "anim_name": "击飞曲线4-后-速度0",
+    "addressable_key": "HitFly04_Turn",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 301,
+    "anim_name": "原地格挡-轻-上",
+    "addressable_key": "HitGeDangL_01_Up",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 302,
+    "anim_name": "原地格挡-轻-中",
+    "addressable_key": "HitGeDangL_01_Middle",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 305,
+    "anim_name": "原地格挡-轻-下",
+    "addressable_key": "HitGeDangL_01_Down",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 303,
+    "anim_name": "原地格挡-重-上",
+    "addressable_key": "HitGeDangH_01_Up",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 304,
+    "anim_name": "原地格挡-重-中",
+    "addressable_key": "HitGeDangH_01_Middle",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 306,
+    "anim_name": "原地格挡-重-下",
+    "addressable_key": "HitGeDangH_01_Down",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 308,
+    "anim_name": "攻击格挡左1",
+    "addressable_key": "HitGeDangAttackL_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 309,
+    "anim_name": "攻击格挡右1",
+    "addressable_key": "HitGeDangAttackR_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 310,
+    "anim_name": "攻击格挡上1",
+    "addressable_key": "HitGeDangAttackU_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 311,
+    "anim_name": "攻击格挡下1",
+    "addressable_key": "HitGeDangAttackD_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 312,
+    "anim_name": "攻击格挡上2",
+    "addressable_key": "HitGeDangAttackU_02",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 313,
+    "anim_name": "攻击格挡下2",
+    "addressable_key": "HitGeDangAttackD_02",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 400,
+    "anim_name": "小距离冲刺1-前",
+    "addressable_key": "EvadeL_Front_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 401,
+    "anim_name": "小闪避1-后",
+    "addressable_key": "EvadeL_Back_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 402,
+    "anim_name": "小闪避1-左",
+    "addressable_key": "EvadeL_Left_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 403,
+    "anim_name": "小闪避1-右",
+    "addressable_key": "EvadeL_Right_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 404,
+    "anim_name": "小距离冲刺1-前",
+    "addressable_key": "EvadeL_Front_02",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 405,
+    "anim_name": "小闪避2-后",
+    "addressable_key": "EvadeL_Back_02",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 406,
+    "anim_name": "小闪避2-左",
+    "addressable_key": "EvadeL_Left_02",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 407,
+    "anim_name": "小闪避2-右",
+    "addressable_key": "EvadeL_Right_02",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 410,
+    "anim_name": "大冲刺1-前",
+    "addressable_key": "EvadeH_Front_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 411,
+    "anim_name": "大闪避1-后",
+    "addressable_key": "EvadeH_Back_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 412,
+    "anim_name": "大闪避1-左",
+    "addressable_key": "EvadeH_Left_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 413,
+    "anim_name": "大闪避1-右",
+    "addressable_key": "EvadeH_Right_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 414,
+    "anim_name": "大冲刺2-前",
+    "addressable_key": "EvadeH_Front_02",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 415,
+    "anim_name": "大闪避2-后",
+    "addressable_key": "EvadeH_Back_02",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 416,
+    "anim_name": "大闪避2-左",
+    "addressable_key": "EvadeH_Left_02",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 417,
+    "anim_name": "大闪避2-右",
+    "addressable_key": "EvadeH_Right_02",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 420,
+    "anim_name": "大闪避-前跳1",
+    "addressable_key": "EvadeJumpF_01",
+    "MainTag": 710003,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 422,
+    "anim_name": "大闪避-前跳2",
+    "addressable_key": "EvadeJumpF_02",
+    "MainTag": 710003,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 421,
+    "anim_name": "大闪避-前跳攻击",
+    "addressable_key": "JumpFAttack_01",
+    "MainTag": 710003,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 430,
+    "anim_name": "大闪避-后跳1",
+    "addressable_key": "EvadeJumpB_01",
+    "MainTag": 710003,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 432,
+    "anim_name": "大闪避-后跳2",
+    "addressable_key": "EvadeJumpB_02",
+    "MainTag": 710003,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 431,
+    "anim_name": "大闪避-后跳攻击",
+    "addressable_key": "JumpBAttack_01",
+    "MainTag": 710003,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 510,
+    "anim_name": "僵持1A横左-右-开始1",
+    "addressable_key": "KnifeLoopLR_01_L_Start",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 511,
+    "anim_name": "僵持1A横左-右-循环1",
+    "addressable_key": "KnifeLoopLR_01_L_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 512,
+    "anim_name": "僵持1A横左-右-结束1",
+    "addressable_key": "KnifeLoopLR_01_L_End",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 513,
+    "anim_name": "僵持1A横左-右-开始2",
+    "addressable_key": "KnifeLoopLR_02_L_Start",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 514,
+    "anim_name": "僵持1A横左-右-循环2",
+    "addressable_key": "KnifeLoopLR_02_L_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 515,
+    "anim_name": "僵持1A横左-右-结束2",
+    "addressable_key": "KnifeLoopLR_02_L_End",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 520,
+    "anim_name": "僵持1A横右-左-开始1",
+    "addressable_key": "KnifeLoopLR_01_R_Start",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 521,
+    "anim_name": "僵持1A横右-左-循环1",
+    "addressable_key": "KnifeLoopLR_01_R_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 522,
+    "anim_name": "僵持1A横右-左-结束1",
+    "addressable_key": "KnifeLoopLR_01_R_End",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 523,
+    "anim_name": "僵持1A横右-左-开始2",
+    "addressable_key": "KnifeLoopLR_02_R_Start",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 524,
+    "anim_name": "僵持1A横右-左-循环2",
+    "addressable_key": "KnifeLoopLR_02_R_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 525,
+    "anim_name": "僵持1A横右-左-结束2",
+    "addressable_key": "KnifeLoopLR_02_R_End",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 530,
+    "anim_name": "僵持2A下至上-开始1",
+    "addressable_key": "KnifeLoopUD_01_D_Start",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 531,
+    "anim_name": "僵持2A下至上-循环1",
+    "addressable_key": "KnifeLoopUD_01_D_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 532,
+    "anim_name": "僵持2A下至上-结束1",
+    "addressable_key": "KnifeLoopUD_01_D_End",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 533,
+    "anim_name": "僵持2A下至上-开始2",
+    "addressable_key": "KnifeLoopUD_02_D_Start",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 534,
+    "anim_name": "僵持2A下至上-循环2",
+    "addressable_key": "KnifeLoopUD_02_D_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 535,
+    "anim_name": "僵持2A下至上-结束2",
+    "addressable_key": "KnifeLoopUD_02_D_End",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 540,
+    "anim_name": "僵持3A下至上-开始1",
+    "addressable_key": "KnifeLoopUD_01_U_Start",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 541,
+    "anim_name": "僵持3A下至上-循环1",
+    "addressable_key": "KnifeLoopUD_01_U_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 542,
+    "anim_name": "僵持3A下至上-结束1",
+    "addressable_key": "KnifeLoopUD_01_U_End",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 543,
+    "anim_name": "僵持3A下至上-开始2",
+    "addressable_key": "KnifeLoopUD_02_U_Start",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 544,
+    "anim_name": "僵持3A下至上-循环2",
+    "addressable_key": "KnifeLoopUD_02_U_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 545,
+    "anim_name": "僵持3A下至上-结束2",
+    "addressable_key": "KnifeLoopUD_02_U_End",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 546,
+    "anim_name": "僵持推拉僵持A位置",
+    "addressable_key": "KnifeLoop03_A",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 547,
+    "anim_name": "僵持推拉僵持B位置",
+    "addressable_key": "KnifeLoop03_B",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 600,
+    "anim_name": "普攻1-1-攻击段",
+    "addressable_key": "Attack01_01",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 602,
+    "anim_name": "普攻1-2-攻击段",
+    "addressable_key": "Attack01_02",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 604,
+    "anim_name": "普攻1-3-攻击段",
+    "addressable_key": "Attack01_03",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 607,
+    "anim_name": "普攻1-4-攻击段",
+    "addressable_key": "Attack01_04",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 608,
+    "anim_name": "普攻1-4-攻击段",
+    "addressable_key": "Attack01_04_End",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 609,
+    "anim_name": "普攻1-5-攻击段",
+    "addressable_key": "Attack01_05",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 611,
+    "anim_name": "普攻1-6-攻击段",
+    "addressable_key": "Attack01_06",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 613,
+    "anim_name": "普攻1-7-攻击段",
+    "addressable_key": "Attack01_07",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 615,
+    "anim_name": "普攻1-7-攻击段",
+    "addressable_key": "Attack01_08",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 617,
+    "anim_name": "普攻1-7-攻击段",
+    "addressable_key": "Attack01_09",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 620,
+    "anim_name": "普攻2-1-攻击段",
+    "addressable_key": "Attack02_01",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 622,
+    "anim_name": "普攻2-2-攻击段",
+    "addressable_key": "Attack02_02",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 624,
+    "anim_name": "普攻2-3-攻击段",
+    "addressable_key": "Attack02_03",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 625,
+    "anim_name": "普攻2-3-攻击段",
+    "addressable_key": "Attack02_03_End",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 626,
+    "anim_name": "普攻2-4-攻击段",
+    "addressable_key": "Attack02_04",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 628,
+    "anim_name": "普攻2-5-攻击段",
+    "addressable_key": "Attack02_05",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 630,
+    "anim_name": "普攻2-6-攻击段",
+    "addressable_key": "Attack02_06",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 632,
+    "anim_name": "普攻2-7-攻击段",
+    "addressable_key": "Attack02_07",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 634,
+    "anim_name": "普攻3-1-攻击段",
+    "addressable_key": "Attack03_01",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 635,
+    "anim_name": "普攻3-2-攻击段",
+    "addressable_key": "Attack03_02",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 636,
+    "anim_name": "普攻3-3-攻击段",
+    "addressable_key": "Attack03_03",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 637,
+    "anim_name": "普攻3-4-攻击段",
+    "addressable_key": "Attack03_04",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 638,
+    "anim_name": "普攻3-5-攻击段",
+    "addressable_key": "Attack03_05",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 639,
+    "anim_name": "普攻3-6-攻击段",
+    "addressable_key": "Attack03_06",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 640,
+    "anim_name": "连击6",
+    "addressable_key": "Attack06",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 641,
+    "anim_name": "连击7",
+    "addressable_key": "Attack07",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 642,
+    "anim_name": "连击8",
+    "addressable_key": "Attack08",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 643,
+    "anim_name": "连击9",
+    "addressable_key": "Attack09",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 644,
+    "anim_name": "连击10",
+    "addressable_key": "Attack10",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 645,
+    "anim_name": "连击11",
+    "addressable_key": "Attack11",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 646,
+    "anim_name": "连击12",
+    "addressable_key": "Attack12",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 647,
+    "anim_name": "连击13",
+    "addressable_key": "Attack13",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 648,
+    "anim_name": "连击14",
+    "addressable_key": "Attack14",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 649,
+    "anim_name": "连击15",
+    "addressable_key": "Attack15",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 650,
+    "anim_name": "连击16",
+    "addressable_key": "Attack16",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 651,
+    "anim_name": "连击17",
+    "addressable_key": "Attack17",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 652,
+    "anim_name": "连击18",
+    "addressable_key": "Attack18",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 653,
+    "anim_name": "连击19",
+    "addressable_key": "Attack19",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 654,
+    "anim_name": "连击20",
+    "addressable_key": "Attack20",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 655,
+    "anim_name": "连击21",
+    "addressable_key": "Attack21",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 656,
+    "anim_name": "连击22",
+    "addressable_key": "Attack22",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 657,
+    "anim_name": "连击23",
+    "addressable_key": "Attack23",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 658,
+    "anim_name": "连击24",
+    "addressable_key": "Attack24",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 659,
+    "anim_name": "连击25",
+    "addressable_key": "Attack25",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 660,
+    "anim_name": "单击4-左to左(pose)-1",
+    "addressable_key": "Attack04_LL_01",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 661,
+    "anim_name": "单击4-左to左(pose)-2",
+    "addressable_key": "Attack04_LL_02",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 662,
+    "anim_name": "单击4-左to左(pose)-3",
+    "addressable_key": "Attack04_LL_03",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 663,
+    "anim_name": "单击4-左to左(pose)-4",
+    "addressable_key": "Attack04_LL_04",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 664,
+    "anim_name": "单击4-左to左(pose)-5",
+    "addressable_key": "Attack04_LL_05",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 665,
+    "anim_name": "单击4-左to右(pose)-1",
+    "addressable_key": "Attack04_LR_01",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 666,
+    "anim_name": "单击4-左to右(pose)-2",
+    "addressable_key": "Attack04_LR_02",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 667,
+    "anim_name": "单击4-左to右(pose)-3",
+    "addressable_key": "Attack04_LR_03",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 668,
+    "anim_name": "单击4-左to右(pose)-4",
+    "addressable_key": "Attack04_LR_04",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 669,
+    "anim_name": "单击4-左to右(pose)-5",
+    "addressable_key": "Attack04_LR_05",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 705,
+    "anim_name": "单击4-左to右(pose)-6",
+    "addressable_key": "Attack04_LR_06",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 709,
+    "anim_name": "单击4-左to右(pose)-7",
+    "addressable_key": "Attack04_LR_07",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 670,
+    "anim_name": "单击4-左to中(pose)-1",
+    "addressable_key": "Attack04_LM_01",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 671,
+    "anim_name": "单击4-左to中(pose)-2",
+    "addressable_key": "Attack04_LM_02",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 672,
+    "anim_name": "单击4-左to中(pose)-3",
+    "addressable_key": "Attack04_LM_03",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 673,
+    "anim_name": "单击4-左to中(pose)-4",
+    "addressable_key": "Attack04_LM_04",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 674,
+    "anim_name": "单击4-左to中(pose)-5",
+    "addressable_key": "Attack04_LM_05",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 675,
+    "anim_name": "单击4-右to左(pose)-1",
+    "addressable_key": "Attack04_RL_01",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 676,
+    "anim_name": "单击4-右to左(pose)-2",
+    "addressable_key": "Attack04_RL_02",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 677,
+    "anim_name": "单击4-右to左(pose)-3",
+    "addressable_key": "Attack04_RL_03",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 678,
+    "anim_name": "单击4-右to左(pose)-4",
+    "addressable_key": "Attack04_RL_04",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 679,
+    "anim_name": "单击4-右to左(pose)-5",
+    "addressable_key": "Attack04_RL_05",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 706,
+    "anim_name": "单击4-右to左(pose)-6",
+    "addressable_key": "Attack04_RL_06",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 707,
+    "anim_name": "单击4-右to左(pose)-7",
+    "addressable_key": "Attack04_RL_07",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 708,
+    "anim_name": "单击4-右to左(pose)-8",
+    "addressable_key": "Attack04_RL_08",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 680,
+    "anim_name": "单击4-右to右(pose)-1",
+    "addressable_key": "Attack04_RR_01",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 681,
+    "anim_name": "单击4-右to右(pose)-2",
+    "addressable_key": "Attack04_RR_02",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 682,
+    "anim_name": "单击4-右to右(pose)-3",
+    "addressable_key": "Attack04_RR_03",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 683,
+    "anim_name": "单击4-右to右(pose)-4",
+    "addressable_key": "Attack04_RR_04",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 684,
+    "anim_name": "单击4-右to右(pose)-5",
+    "addressable_key": "Attack04_RR_05",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 685,
+    "anim_name": "单击4-右to中(pose)-1",
+    "addressable_key": "Attack04_RM_01",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 686,
+    "anim_name": "单击4-右to中(pose)-2",
+    "addressable_key": "Attack04_RM_02",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 687,
+    "anim_name": "单击4-右to中(pose)-3",
+    "addressable_key": "Attack04_RM_03",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 688,
+    "anim_name": "单击4-右to中(pose)-4",
+    "addressable_key": "Attack04_RM_04",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 689,
+    "anim_name": "单击4-右to中(pose)-5",
+    "addressable_key": "Attack04_RM_05",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 690,
+    "anim_name": "单击4-前to左(pose)-1",
+    "addressable_key": "Attack04_ML_01",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 691,
+    "anim_name": "单击4-前to左(pose)-2",
+    "addressable_key": "Attack04_ML_02",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 692,
+    "anim_name": "单击4-前to左(pose)-3",
+    "addressable_key": "Attack04_ML_03",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 693,
+    "anim_name": "单击4-前to左(pose)-4",
+    "addressable_key": "Attack04_ML_04",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 694,
+    "anim_name": "单击4-前to左(pose)-5",
+    "addressable_key": "Attack04_ML_05",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 695,
+    "anim_name": "单击4-前to右(pose)-1",
+    "addressable_key": "Attack04_MR_01",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 696,
+    "anim_name": "单击4-前to右(pose)-2",
+    "addressable_key": "Attack04_MR_02",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 697,
+    "anim_name": "单击4-前to右(pose)-3",
+    "addressable_key": "Attack04_MR_03",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 698,
+    "anim_name": "单击4-前to右(pose)-4",
+    "addressable_key": "Attack04_MR_04",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 699,
+    "anim_name": "单击4-前to右(pose)-5",
+    "addressable_key": "Attack04_MR_05",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 700,
+    "anim_name": "单击4-前to中(pose)-1",
+    "addressable_key": "Attack04_MM_01",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 701,
+    "anim_name": "单击4-前to中(pose)-2",
+    "addressable_key": "Attack04_MM_02",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 702,
+    "anim_name": "单击4-前to中(pose)-3",
+    "addressable_key": "Attack04_MM_03",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 703,
+    "anim_name": "单击4-前to中(pose)-4",
+    "addressable_key": "Attack04_MM_04",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 704,
+    "anim_name": "单击4-前to中(pose)-5",
+    "addressable_key": "Attack04_MM_05",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 710,
+    "anim_name": "单击4-前to中(pose)-6",
+    "addressable_key": "Attack04_MM_06",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 711,
+    "anim_name": "单击4-前to中(pose)-7",
+    "addressable_key": "Attack04_MM_07",
+    "MainTag": 710002,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 759,
+    "anim_name": "技能1-01-远程攻击",
+    "addressable_key": "Skill01_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 757,
+    "anim_name": "技能1-02-远程攻击",
+    "addressable_key": "Skill01_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 758,
+    "anim_name": "技能1-03-远程攻击",
+    "addressable_key": "Skill01_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 750,
+    "anim_name": "技能1-1-开始-远程攻击",
+    "addressable_key": "Skill01_01_Start",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 751,
+    "anim_name": "技能1-1-循环-远程攻击",
+    "addressable_key": "Skill01_01_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 752,
+    "anim_name": "技能1-1-结束-远程攻击",
+    "addressable_key": "Skill01_01_End",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 753,
+    "anim_name": "技能1-2-开始-远程攻击",
+    "addressable_key": "Skill01_02_Start",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 754,
+    "anim_name": "技能1-2-循环-远程攻击",
+    "addressable_key": "Skill01_02_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 755,
+    "anim_name": "技能1-2-结束-远程攻击",
+    "addressable_key": "Skill01_02_End",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 760,
+    "anim_name": "技能2-01-特写爆发攻击",
+    "addressable_key": "Skill02_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 761,
+    "anim_name": "技能2-02-特写爆发攻击",
+    "addressable_key": "Skill02_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 762,
+    "anim_name": "技能2-03-特写爆发攻击",
+    "addressable_key": "Skill02_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 763,
+    "anim_name": "技能2-1-开始-特写爆发攻击",
+    "addressable_key": "Skill02_01_Start",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 764,
+    "anim_name": "技能2-1-循环-特写爆发攻击",
+    "addressable_key": "Skill02_01_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 765,
+    "anim_name": "技能2-1-结束-特写爆发攻击",
+    "addressable_key": "Skill02_01_End",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 776,
+    "anim_name": "技能2-2-开始-特写爆发攻击",
+    "addressable_key": "Skill02_02_Start",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 777,
+    "anim_name": "技能2-2-循环-特写爆发攻击",
+    "addressable_key": "Skill02_02_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 778,
+    "anim_name": "技能2-2-结束-特写爆发攻击",
+    "addressable_key": "Skill02_02_End",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 766,
+    "anim_name": "技能3-01-冲刺攻击",
+    "addressable_key": "Skill03_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 767,
+    "anim_name": "技能3-02-冲刺攻击",
+    "addressable_key": "Skill03_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 768,
+    "anim_name": "技能3-03-冲刺攻击",
+    "addressable_key": "Skill03_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 770,
+    "anim_name": "技能3-1-开始-冲刺攻击",
+    "addressable_key": "Skill03_01_Start",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 771,
+    "anim_name": "技能3-1-循环-冲刺攻击",
+    "addressable_key": "Skill03_01_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 772,
+    "anim_name": "技能3-1-结束-冲刺攻击",
+    "addressable_key": "Skill03_01_End",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 773,
+    "anim_name": "技能3-2-开始-冲刺攻击",
+    "addressable_key": "Skill03_02_Start",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 774,
+    "anim_name": "技能3-2-循环-冲刺攻击",
+    "addressable_key": "Skill03_02_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 775,
+    "anim_name": "技能3-2-结束-冲刺攻击",
+    "addressable_key": "Skill03_02_End",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 779,
+    "anim_name": "技能4-01-必杀演出-预备",
+    "addressable_key": "Skill04_01_Pre",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 780,
+    "anim_name": "技能4-01-必杀演出",
+    "addressable_key": "Skill04_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 781,
+    "anim_name": "技能4-02-必杀演出",
+    "addressable_key": "Skill04_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 783,
+    "anim_name": "技能4-02-必杀演出",
+    "addressable_key": "Skill04_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 782,
+    "anim_name": "技能4-03-必杀演出",
+    "addressable_key": "Skill04_04",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 784,
+    "anim_name": "技能4-05-必杀演出",
+    "addressable_key": "Skill04_05",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 788,
+    "anim_name": "技能4-06-必杀演出",
+    "addressable_key": "Skill04_06",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 785,
+    "anim_name": "技能5-01-判定追加技能",
+    "addressable_key": "Skill05_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 786,
+    "anim_name": "技能5-02-判定追加技能",
+    "addressable_key": "Skill05_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 787,
+    "anim_name": "技能5-03-判定追加技能",
+    "addressable_key": "Skill05_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 790,
+    "anim_name": "技能6-01-强交互",
+    "addressable_key": "Skill06_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 791,
+    "anim_name": "技能6-02-强交互",
+    "addressable_key": "Skill06_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 792,
+    "anim_name": "技能6-03-强交互",
+    "addressable_key": "Skill06_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 795,
+    "anim_name": "技能7-01连携技能",
+    "addressable_key": "Skill07_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 796,
+    "anim_name": "技能7-02连携技能",
+    "addressable_key": "Skill07_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 797,
+    "anim_name": "技能7-03连携技能",
+    "addressable_key": "Skill07_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 840,
+    "anim_name": "技能8-01变身爆发技能",
+    "addressable_key": "Skill08_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 841,
+    "anim_name": "技能8-02变身爆发技能",
+    "addressable_key": "Skill08_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 842,
+    "anim_name": "技能8-03变身爆发技能",
+    "addressable_key": "Skill08_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 843,
+    "anim_name": "技能9-01",
+    "addressable_key": "Skill09_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 844,
+    "anim_name": "技能9-02",
+    "addressable_key": "Skill09_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 845,
+    "anim_name": "技能9-03",
+    "addressable_key": "Skill09_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 846,
+    "anim_name": "技能9-02-end",
+    "addressable_key": "Skill09_02_End",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 860,
+    "anim_name": "无镜头反击",
+    "addressable_key": "Counter_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 861,
+    "anim_name": "技能10-召唤",
+    "addressable_key": "Call_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 862,
+    "anim_name": "无镜头反击2",
+    "addressable_key": "Counter_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 800,
+    "anim_name": "重武器-普攻-左前上-左前下1",
+    "addressable_key": "Attack05_LFU_LFD_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 801,
+    "anim_name": "重武器-普攻-左前上-左前下2",
+    "addressable_key": "Attack05_LFU_LFD_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 802,
+    "anim_name": "重武器-普攻-左前上-左前下3",
+    "addressable_key": "Attack05_LFU_LFD_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 803,
+    "anim_name": "重武器-普攻-左前上-左下1",
+    "addressable_key": "Attack05_LFU_LB_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 804,
+    "anim_name": "重武器-普攻-左前上-左下2",
+    "addressable_key": "Attack05_LFU_LB_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 805,
+    "anim_name": "重武器-普攻-左前上-左下3",
+    "addressable_key": "Attack05_LFU_LB_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 806,
+    "anim_name": "重武器-普攻-左前上-右下1",
+    "addressable_key": "Attack05_LFU_RB_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 807,
+    "anim_name": "重武器-普攻-左前上-右下2",
+    "addressable_key": "Attack05_LFU_RB_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 808,
+    "anim_name": "重武器-普攻-左前上-右下3",
+    "addressable_key": "Attack05_LFU_RB_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 809,
+    "anim_name": "重武器-普攻-左前下-左前下1",
+    "addressable_key": "Attack05_LFD_LFU_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 810,
+    "anim_name": "重武器-普攻-左前下-左前下2",
+    "addressable_key": "Attack05_LFD_LFU_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 811,
+    "anim_name": "重武器-普攻-左前下-左前下3",
+    "addressable_key": "Attack05_LFD_LFU_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 812,
+    "anim_name": "重武器-普攻-左前下-右后1",
+    "addressable_key": "Attack05_LFD_RB_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 813,
+    "anim_name": "重武器-普攻-左前下-右后2",
+    "addressable_key": "Attack05_LFD_RB_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 814,
+    "anim_name": "重武器-普攻-左前下-右后3",
+    "addressable_key": "Attack05_LFD_RB_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 815,
+    "anim_name": "重武器-普攻-左前下-左后1",
+    "addressable_key": "Attack05_LFD_LB_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 816,
+    "anim_name": "重武器-普攻-左前下-左后2",
+    "addressable_key": "Attack05_LFD_LB_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 817,
+    "anim_name": "重武器-普攻-左前下-左后3",
+    "addressable_key": "Attack05_LFD_LB_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 818,
+    "anim_name": "重武器-普攻-左后-左前下1",
+    "addressable_key": "Attack05_LB_LFD_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 819,
+    "anim_name": "重武器-普攻-左后-左前下2",
+    "addressable_key": "Attack05_LB_LFD_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 820,
+    "anim_name": "重武器-普攻-左后-左前下3",
+    "addressable_key": "Attack05_LB_LFD_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 821,
+    "anim_name": "重武器-普攻-左后-左前上1",
+    "addressable_key": "Attack05_LB_LFU_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 822,
+    "anim_name": "重武器-普攻-左后-左前上2",
+    "addressable_key": "Attack05_LB_LFU_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 823,
+    "anim_name": "重武器-普攻-左后-左前上3",
+    "addressable_key": "Attack05_LB_LFU_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 824,
+    "anim_name": "重武器-普攻-左后-右后1",
+    "addressable_key": "Attack05_LB_RB_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 825,
+    "anim_name": "重武器-普攻-左后-右后2",
+    "addressable_key": "Attack05_LB_RB_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 826,
+    "anim_name": "重武器-普攻-左后-右后3",
+    "addressable_key": "Attack05_LB_RB_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 827,
+    "anim_name": "重武器-普攻-右后-左后1",
+    "addressable_key": "Attack05_RB_LB_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 828,
+    "anim_name": "重武器-普攻-右后-左后2",
+    "addressable_key": "Attack05_RB_LB_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 829,
+    "anim_name": "重武器-普攻-右后-左后3",
+    "addressable_key": "Attack05_RB_LB_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 830,
+    "anim_name": "重武器-普攻-右后-右后1",
+    "addressable_key": "Attack05_RB_RB_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 831,
+    "anim_name": "重武器-普攻-右后-右后2",
+    "addressable_key": "Attack05_RB_RF_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 832,
+    "anim_name": "重武器-普攻-右后-右后3",
+    "addressable_key": "Attack05_RB_RF_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 833,
+    "anim_name": "重武器-普攻-右后-左前上1",
+    "addressable_key": "Attack05_RB_LFU_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 834,
+    "anim_name": "重武器-普攻-右后-左前上2",
+    "addressable_key": "Attack05_RB_LFU_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 835,
+    "anim_name": "重武器-普攻-右后-左前上3",
+    "addressable_key": "Attack05_RB_LFU_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 836,
+    "anim_name": "重武器-普攻-右后-左前下1",
+    "addressable_key": "Attack05_RB_LFD_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 837,
+    "anim_name": "重武器-普攻-右后-左前下2",
+    "addressable_key": "Attack05_RB_LFD_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 838,
+    "anim_name": "重武器-普攻-右后-左前下3",
+    "addressable_key": "Attack05_RB_LFD_03",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 920,
+    "anim_name": "战斗中入场",
+    "addressable_key": "RolesIn01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 930,
+    "anim_name": "切人出场1",
+    "addressable_key": "RolesSupport01_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 931,
+    "anim_name": "切人出场2",
+    "addressable_key": "RolesSupport01_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 940,
+    "anim_name": "援助出场-无攻击",
+    "addressable_key": "RolesSwitch01_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 950,
+    "anim_name": "退场-无攻击",
+    "addressable_key": "RoleBack01_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 1000,
+    "anim_name": "定制受击-星瞳-必杀演出-1-等待",
+    "addressable_key": "Hurt_XTSkill04_01_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 1001,
+    "anim_name": "定制受击-星瞳-连击受击",
+    "addressable_key": "Hurt_XTAttack_09",
+    "MainTag": 710005,
+    "related_character": "XingTong_10000000",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 1002,
+    "anim_name": "定制受击-扇宝-投技1",
+    "addressable_key": "Hurt_SBSkill06_01",
+    "MainTag": 710005,
+    "related_character": "ShanBao_10200000",
+    "is_common": true,
+    "ignore_common_character": [
+      "TaFei_10600000"
+    ]
+  },
+  {
+    "anim_id": 1003,
+    "anim_name": "定制受击-扇宝-投技2",
+    "addressable_key": "Hurt_SBSkill06_02",
+    "MainTag": 710005,
+    "related_character": "ShanBao_10200000",
+    "is_common": true,
+    "ignore_common_character": [
+      "TaFei_10600000"
+    ]
+  },
+  {
+    "anim_id": 1998,
+    "anim_name": "0-序章表演战前",
+    "addressable_key": "Perform_00_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 1999,
+    "anim_name": "入场前女团故事PV用表演",
+    "addressable_key": "GameReady0_00",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2000,
+    "anim_name": "入场前动态",
+    "addressable_key": "GameReady0_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2001,
+    "anim_name": "入场前PV用表演循环pose",
+    "addressable_key": "GameReady0_01_Loop",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2002,
+    "anim_name": "入场A-1-动态",
+    "addressable_key": "GameReadyA1_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2003,
+    "anim_name": "入场A-1-pose循环",
+    "addressable_key": "GameReadyA1_01_Loop",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2004,
+    "anim_name": "入场A-2-动态",
+    "addressable_key": "GameReadyA2_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2005,
+    "anim_name": "入场2A-pose循环",
+    "addressable_key": "GameReadyA2_01_Loop",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2006,
+    "anim_name": "入场A1转A2",
+    "addressable_key": "GameReadyA1ToA2_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2007,
+    "anim_name": "入场A2转A1",
+    "addressable_key": "GameReadyA2ToA1_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2008,
+    "anim_name": "入场A2转A3",
+    "addressable_key": "GameReadyA2ToA3_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2037,
+    "anim_name": "入场A2转A4",
+    "addressable_key": "Move_Run_Start",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2009,
+    "anim_name": "入场A3转A2",
+    "addressable_key": "GameReadyA3ToA2_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2010,
+    "anim_name": "入场A-3-动态1",
+    "addressable_key": "GameReadyA3_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2011,
+    "anim_name": "入场A-3-动态2",
+    "addressable_key": "GameReadyA3_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2012,
+    "anim_name": "入场3A-pose循环",
+    "addressable_key": "GameReadyA3_01_Loop",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2013,
+    "anim_name": "入场4左冲刺",
+    "addressable_key": "GameReady4L_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2014,
+    "anim_name": "入场4右冲刺",
+    "addressable_key": "GameReady4R_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2015,
+    "anim_name": "入场B-1-动态",
+    "addressable_key": "GameReadyB1_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2016,
+    "anim_name": "入场B-1-pose循环",
+    "addressable_key": "GameReadyB1_01_Loop",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2017,
+    "anim_name": "入场B-2-动态",
+    "addressable_key": "GameReadyB2_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2018,
+    "anim_name": "入场2B-pose循环",
+    "addressable_key": "GameReadyB2_01_Loop",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2019,
+    "anim_name": "入场B2转B3",
+    "addressable_key": "GameReadyB2ToB3_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2020,
+    "anim_name": "入场B3转B2",
+    "addressable_key": "GameReadyB3ToB2_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2021,
+    "anim_name": "入场B-3-动态1",
+    "addressable_key": "GameReadyB3_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2022,
+    "anim_name": "入场B-3-动态2",
+    "addressable_key": "GameReadyB3_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2023,
+    "anim_name": "入场3B-pose循环",
+    "addressable_key": "GameReadyB3_01_Loop",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2024,
+    "anim_name": "入场B1转B2",
+    "addressable_key": "GameReadyB1ToB2_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2025,
+    "anim_name": "入场B2转B1",
+    "addressable_key": "GameReadyB2ToB1_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2026,
+    "anim_name": "入场C-1-动态",
+    "addressable_key": "GameReadyC1_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2027,
+    "anim_name": "入场C-1-pose循环",
+    "addressable_key": "GameReadyC1_01_Loop",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2028,
+    "anim_name": "入场C-2-动态",
+    "addressable_key": "GameReadyC2_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2029,
+    "anim_name": "入场2C-pose循环",
+    "addressable_key": "GameReadyC2_01_Loop",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2030,
+    "anim_name": "入场C2转C3",
+    "addressable_key": "GameReadyC2ToC3_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2031,
+    "anim_name": "入场C3转C2",
+    "addressable_key": "GameReadyC3ToC2_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2032,
+    "anim_name": "入场C-3-动态1",
+    "addressable_key": "GameReadyC3_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2033,
+    "anim_name": "入场C-3-动态2",
+    "addressable_key": "GameReadyC3_02",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2034,
+    "anim_name": "入场3C-pose循环",
+    "addressable_key": "GameReadyC3_01_Loop",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2035,
+    "anim_name": "入场C1转C2",
+    "addressable_key": "GameReadyC1ToC2_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2036,
+    "anim_name": "入场C2转C1",
+    "addressable_key": "GameReadyC2ToC1_01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2038,
+    "anim_name": "战斗结算-失败表演",
+    "addressable_key": "GameEndFail01",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2039,
+    "anim_name": "战斗结算-失败表演循环",
+    "addressable_key": "GameEndFail01_Loop",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2040,
+    "anim_name": "武结算-败方气口",
+    "addressable_key": "GameEnd_KillEnd_Loser",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 440,
+    "anim_name": "七海定制_闪避-后（前-左）",
+    "addressable_key": "EvadeBack_ML_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 441,
+    "anim_name": "七海定制_闪避-后 （前-右）",
+    "addressable_key": "EvadeBack_MR_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 442,
+    "anim_name": "七海定制_闪避-后 （右-前）",
+    "addressable_key": "EvadeBack_RM_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 443,
+    "anim_name": "七海定制_闪避-后 （右-左）",
+    "addressable_key": "EvadeBack_RL_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 444,
+    "anim_name": "七海定制_闪避-后 （左-前）",
+    "addressable_key": "EvadeBack_LM_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 445,
+    "anim_name": "七海定制_闪避-后 （左右）",
+    "addressable_key": "EvadeBack_LR_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 446,
+    "anim_name": "七海定制_闪避-左 （前-左）",
+    "addressable_key": "EvadeLeft_ML_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 447,
+    "anim_name": "七海定制_闪避-左 （前-右）",
+    "addressable_key": "EvadeLeft_MR_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 448,
+    "anim_name": "七海定制_闪避-左 （右-前）",
+    "addressable_key": "EvadeLeft_RM_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 449,
+    "anim_name": "七海定制_闪避-左（右-左）",
+    "addressable_key": "EvadeLeft_RL_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 450,
+    "anim_name": "七海定制_闪避-左 （左-前）",
+    "addressable_key": "EvadeLeft_LM_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 451,
+    "anim_name": "七海定制_闪避-左 （左右）",
+    "addressable_key": "EvadeLeft_LR_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 452,
+    "anim_name": "七海定制_闪避-右（前-左）",
+    "addressable_key": "EvadeRight_ML_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 453,
+    "anim_name": "七海定制_闪避-右 （前-右）",
+    "addressable_key": "EvadeRight_MR_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 454,
+    "anim_name": "七海定制_闪避-右 （右-前）",
+    "addressable_key": "EvadeRight_RM_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 455,
+    "anim_name": "七海定制_闪避-右 （右-左）",
+    "addressable_key": "EvadeRight_RL_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 456,
+    "anim_name": "七海定制_闪避-右 （左-前）",
+    "addressable_key": "EvadeRight_LM_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 457,
+    "anim_name": "七海定制_闪避-右 （左右）",
+    "addressable_key": "EvadeRight_LR_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 458,
+    "anim_name": "七海定制_闪避-前（前-左）",
+    "addressable_key": "EvadeFront_ML_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 459,
+    "anim_name": "七海定制_闪避-前 （前-右）",
+    "addressable_key": "EvadeFront_MR_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 460,
+    "anim_name": "七海定制_闪避-前 （右-前）",
+    "addressable_key": "EvadeFront_RM_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 461,
+    "anim_name": "七海定制_闪避-前 （右-左）",
+    "addressable_key": "EvadeFront_RL_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 462,
+    "anim_name": "七海定制_闪避-前 （左-前）",
+    "addressable_key": "EvadeFront_LM_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 463,
+    "anim_name": "七海定制_闪避-前 （左右）",
+    "addressable_key": "EvadeFront_LR_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 467,
+    "anim_name": "点数胜利融合动画",
+    "addressable_key": "Blend_DianShuWin_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 850,
+    "anim_name": "七海定制技能02-冲刺攻击-右后-左前",
+    "addressable_key": "Skill02_RB_LF",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 851,
+    "anim_name": "七海定制技能02-冲刺攻击-左前-左后",
+    "addressable_key": "Skill02_LF_LB",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 852,
+    "anim_name": "七海定制技能02-冲刺攻击-左后-右后",
+    "addressable_key": "Skill02_LB_RB",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 853,
+    "anim_name": "七海定制技能01-冲刺攻击-右后-左前",
+    "addressable_key": "Skill01_RB_LF",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 854,
+    "anim_name": "七海定制技能01-冲刺攻击-左前-左后",
+    "addressable_key": "Skill01_LF_LB",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 855,
+    "anim_name": "七海定制技能01-冲刺攻击-左后-右后",
+    "addressable_key": "Skill01_LB_RB",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2100,
+    "anim_name": "切换连携-攻击气口-星瞳切七海",
+    "addressable_key": "Act_A_2100",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2101,
+    "anim_name": "切换连携-攻击气口-七海切恬豆",
+    "addressable_key": "Act_A_2101",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2200,
+    "anim_name": "切换连携-破防气口-星瞳切七海",
+    "addressable_key": "Act_A_2200",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2201,
+    "anim_name": "切换连携-破防气口-七海切恬豆",
+    "addressable_key": "Act_A_2201",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2300,
+    "anim_name": "切换连携-防御气口-扇宝切星瞳",
+    "addressable_key": "Act_A_2300",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2301,
+    "anim_name": "切换连携-防御气口-恬豆切扇宝",
+    "addressable_key": "Act_A_2301",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2500,
+    "anim_name": "反击-格挡气口-星瞳",
+    "addressable_key": "Act_A_2500",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2501,
+    "anim_name": "反击-格挡气口-星瞳",
+    "addressable_key": "Act_A_2501",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2502,
+    "anim_name": "反击-格挡气口-七海",
+    "addressable_key": "Act_A_2502",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2503,
+    "anim_name": "反击-格挡气口-东爱璃",
+    "addressable_key": "Act_A_2503",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2504,
+    "anim_name": "反击-格挡气口-雫lulu",
+    "addressable_key": "Act_A_2504",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2600,
+    "anim_name": "羁绊配合-僵持缠刀-星瞳vs星瞳",
+    "addressable_key": "Act_A_2600",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2601,
+    "anim_name": "羁绊配合-僵持缠刀-星瞳vs星瞳",
+    "addressable_key": "Act_B_2601",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2602,
+    "anim_name": "羁绊配合-僵持缠刀-七海vs扇宝",
+    "addressable_key": "Act_A_2602",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2700,
+    "anim_name": "入场气口-棒棒糖落下无镜头",
+    "addressable_key": "Act_A_2700",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2701,
+    "anim_name": "入场气口-雫lulu援助技能",
+    "addressable_key": "Act_A_2701",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2800,
+    "anim_name": "PV入场气口-雫lulu抬头",
+    "addressable_key": "Act_A_2800",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2801,
+    "anim_name": "PV入场气口-棒棒糖落下",
+    "addressable_key": "Act_A_2801",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2802,
+    "anim_name": "PV入场气口-棒棒糖落地震飞两人",
+    "addressable_key": "Act_A_2802",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2803,
+    "anim_name": "PV入场气口-雫lulu正反打",
+    "addressable_key": "Act_A_2803",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2804,
+    "anim_name": "PV入场气口-东爱璃正反打",
+    "addressable_key": "Act_A_2804",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2805,
+    "anim_name": "PV入场气口-塔菲入场表演",
+    "addressable_key": "Act_A_2805",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2806,
+    "anim_name": "PV恬豆偷袭星瞳-星瞳被击飞",
+    "addressable_key": "Act_A_2806",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2807,
+    "anim_name": "PV恬豆偷袭星瞳-恬豆偷笑",
+    "addressable_key": "Act_A_2807",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2808,
+    "anim_name": "PV恬豆偷袭星瞳-东爱璃击掌并嘲讽",
+    "addressable_key": "Act_A_2808",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2809,
+    "anim_name": "PV气口-雫lulu惊喜",
+    "addressable_key": "Act_A_2809",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2810,
+    "anim_name": "PV气口-东爱璃站稳",
+    "addressable_key": "Act_A_2810",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2811,
+    "anim_name": "PV气口-塔菲落到东爱璃背后",
+    "addressable_key": "Act_A_2811",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2812,
+    "anim_name": "PV气口-东爱璃眼部特写",
+    "addressable_key": "Act_A_2812",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2813,
+    "anim_name": "PV气口-东爱璃被拍飞",
+    "addressable_key": "Act_A_2813",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2814,
+    "anim_name": "PV气口-塔菲亮相登场",
+    "addressable_key": "Act_A_2814",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2815,
+    "anim_name": "PV气口-东爱璃不服前冲",
+    "addressable_key": "Act_A_2815",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2816,
+    "anim_name": "PV气口-东爱璃奔向塔菲",
+    "addressable_key": "Act_A_2816",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2817,
+    "anim_name": "PV气口-塔菲变脸炮反击",
+    "addressable_key": "Act_A_2817",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2818,
+    "anim_name": "PV气口-塔菲本体抬手",
+    "addressable_key": "Act_A_2818",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2819,
+    "anim_name": "PV气口-塔菲木偶抬手",
+    "addressable_key": "Act_A_2819",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2820,
+    "anim_name": "PV气口-塔菲终结环绕",
+    "addressable_key": "Act_A_2820",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2821,
+    "anim_name": "PV气口-塔菲终结观众席1",
+    "addressable_key": "Act_A_2821",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2822,
+    "anim_name": "PV气口-塔菲终结观众席2",
+    "addressable_key": "Act_A_2822",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2823,
+    "anim_name": "PV气口-塔菲终结观众席全景",
+    "addressable_key": "Act_A_2823",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2824,
+    "anim_name": "PV气口-塔菲终结最终一击",
+    "addressable_key": "Act_A_2824",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2825,
+    "anim_name": "PV气口-东爱璃被终结击飞",
+    "addressable_key": "Act_A_2825",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2826,
+    "anim_name": "PV气口-东爱璃被终结击飞后半身特写",
+    "addressable_key": "Act_A_2826",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2827,
+    "anim_name": "PV气口-塔菲亮相后准备战斗",
+    "addressable_key": "Act_A_2827",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2828,
+    "anim_name": "PV气口-反打塔菲体型巨大",
+    "addressable_key": "Act_A_2828",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2829,
+    "anim_name": "PV气口-东爱璃起身退场",
+    "addressable_key": "Act_A_2829",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2830,
+    "anim_name": "剧情气口-星瞳破防美德",
+    "addressable_key": "Act_A_2830",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2831,
+    "anim_name": "剧情气口-塔菲破防美德",
+    "addressable_key": "Act_A_2831",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2832,
+    "anim_name": "剧情气口-七海破防美德",
+    "addressable_key": "Act_A_2832",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2833,
+    "anim_name": "剧情气口-雫lulu破防美德",
+    "addressable_key": "Act_A_2833",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2834,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2834",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2835,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2835",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2836,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2836",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2837,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2837",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2838,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2838",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2839,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2839",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2840,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2840",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2841,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2841",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2842,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2842",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2843,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2843",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2844,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2844",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2845,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2845",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2846,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2846",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2847,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2847",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2848,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2848",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2849,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2849",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2850,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2850",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2851,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2851",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2852,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2852",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2853,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2853",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2854,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2854",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2855,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2855",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2856,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2856",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2857,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2857",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2858,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2858",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2859,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2859",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2860,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2860",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2861,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2861",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2862,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2862",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2863,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2863",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2864,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2864",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2865,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2865",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2866,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2866",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2867,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2867",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2868,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2868",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2869,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2869",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2870,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2870",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 2871,
+    "anim_name": "剧情气口-女团本②占位",
+    "addressable_key": "Act_A_2871",
+    "MainTag": 710004,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 46001,
+    "anim_name": "七海僵持下至上start",
+    "addressable_key": "KnifeLoopUD_01_D_Start",
+    "MainTag": 710007,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 46002,
+    "anim_name": "七海僵持下至上loop",
+    "addressable_key": "KnifeLoopUD_01_D_Loop",
+    "MainTag": 720015,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 900104,
+    "anim_name": "通用破防-下破防&默认破防",
+    "addressable_key": "HitH_BackUp_01",
+    "MainTag": 710005,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 904021,
+    "anim_name": "通用退场-空中退场",
+    "addressable_key": "EvadeJumpB_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 904022,
+    "anim_name": "通用退场-侧方退场",
+    "addressable_key": "EvadeH_Back_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 904023,
+    "anim_name": "通用退场-向后退场",
+    "addressable_key": "EvadeL_Back_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 904024,
+    "anim_name": "通用退场-假装退场",
+    "addressable_key": "EvadeL_Back_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  },
+  {
+    "anim_id": 902031,
+    "anim_name": "通用僵持-大前冲",
+    "addressable_key": "EvadeH_Front_01",
+    "MainTag": 710006,
+    "related_character": "",
+    "is_common": false,
+    "ignore_common_character": []
+  }
+]

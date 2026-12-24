@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "id": 100105,
+  "audios": [
+    {
+      "pos": {
+        "x": -27.874000549316406,
+        "y": 12.932999610900879,
+        "z": 29.402999877929688
+      },
+      "rotation": {
+        "x": 0.0088020209223032,
+        "y": 0.00864972174167633,
+        "z": 0.00864972174167633,
+        "w": 0.9998865127563477
+      },
+      "soundBank": "amb_scene_inside",
+      "soundEvent": "Play_amb_scene_inside_restarea",
+      "triggerType": 0,
+      "loopEnabled": true,
+      "loopCount": 0,
+      "loopDelayMs": 0,
+      "stopOnSceneLeave": true,
+      "stopFadeTimeMs": -1,
+      "fadeCurveType": 4,
+      "clickColliderCenter": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "clickColliderSize": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    }
+  ]
+}

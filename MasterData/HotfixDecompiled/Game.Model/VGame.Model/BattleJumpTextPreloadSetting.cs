@@ -1,0 +1,53 @@
+namespace VGame.Model
+{
+	public static class BattleJumpTextPreloadSetting
+	{
+		public static Dictionary<string, int> PreloadResCountDic = new Dictionary<string, int>
+		{
+			{
+				"VGameUI/BattleJumpText/Prefabs/BattleJumpTextItem_BlockDamage_New.prefab",
+				3
+			},
+			{
+				"VGameUI/BattleJumpText/Prefabs/BattleJumpTextItem_BuffGain_New.prefab",
+				3
+			},
+			{
+				"VGameUI/BattleJumpText/Prefabs/BattleJumpTextItem_CriticalDamage_New.prefab",
+				3
+			},
+			{
+				"VGameUI/BattleJumpText/Prefabs/BattleJumpTextItem_DirectDamage_New.prefab",
+				3
+			},
+			{
+				"VGameUI/BattleJumpText/Prefabs/BattleJumpTextItem_Dodged_New.prefab",
+				3
+			},
+			{
+				"VGameUI/BattleJumpText/Prefabs/BattleJumpTextItem_NumericalGainAP_New.prefab",
+				3
+			},
+			{
+				"VGameUI/BattleJumpText/Prefabs/BattleJumpTextItem_NumericalGainCRP_New.prefab",
+				3
+			},
+			{
+				"VGameUI/BattleJumpText/Prefabs/BattleJumpTextItem_NumericalGainHP_New.prefab",
+				3
+			},
+			{
+				"VGameUI/BattleJumpText/Prefabs/BattleJumpTextItem_PerfectBlocked_New.prefab",
+				3
+			},
+			{
+				"VGameUI/BattleJumpText/Prefabs/BattleJumpTextItem_StrikeDamage_New.prefab",
+				3
+			},
+			{
+				"VGameUI/BattleJumpText/Prefabs/BattleJumpTextItem_SureHitDamage_New.prefab",
+				3
+			}
+		};
+	}
+}

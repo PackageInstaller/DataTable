@@ -1,0 +1,258 @@
+[
+  {
+    "CharacterID": 10005000,
+    "Controller": "Controller/JieSuo/JieSuo_XingTong/AC_JieSuo_XingTong_10005000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 90003001,
+    "Controller": "Controller/JieSuo/JieSuo_XingTong/AC_JieSuo_XingTong_10000000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 10105000,
+    "Controller": "Controller/JieSuo/JieSuo_QiHai/AC_JieSuo_QiHai_10105000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 90004001,
+    "Controller": "Controller/JieSuo/JieSuo_QiHai/AC_JieSuo_QiHai_10100000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 10205000,
+    "Controller": "Controller/JieSuo/JieSuo_ShanBao/AC_JieSuo_ShanBao_10205001.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 90005001,
+    "Controller": "Controller/JieSuo/JieSuo_ShanBao/AC_JieSuo_ShanBao_10200000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 10305000,
+    "Controller": "Controller/JieSuo/JieSuo_TianDou/AC_JieSuo_TianDou_10305000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 90006001,
+    "Controller": "Controller/JieSuo/JieSuo_TianDou/AC_JieSuo_TianDou_10300000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 10405000,
+    "Controller": "Controller/JieSuo/JieSuo_NaLuLu/AC_JieSuo_NaLuLu_10405000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 90007001,
+    "Controller": "Controller/JieSuo/JieSuo_NaLuLu/AC_JieSuo_NaLuLu_10400000.overrideController",
+    "Attachments": [
+      {
+        "CharacterID": 10400001,
+        "Controller": "Controller/JieSuo/JieSuo_NaLuLu/AC_JieSuo_NaLuLu_10400000_YaXian_10400001.overrideController"
+      }
+    ],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 10505000,
+    "Controller": "Controller/JieSuo/JieSuo_DongAiLi/AC_JieSuo_DongAiLi_10505000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 90008001,
+    "Controller": "Controller/JieSuo/JieSuo_DongAiLi/AC_JieSuo_DongAiLi_10500000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 10605000,
+    "Controller": "Controller/JieSuo/JieSuo_TaFei/AC_JieSuo_TaFei_10605000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [
+      "Mesh_Lod0/Mesh_Puppet",
+      "Mesh_Lod1/Mesh_Puppet"
+    ],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 90009001,
+    "Controller": "Controller/JieSuo/JieSuo_TaFei/AC_JieSuo_TaFei_10600000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 11005000,
+    "Controller": "Controller/JieSuo/JieSuo_BaiShenYao/AC_JieSuo_BaiShenYao_11005000.overrideController",
+    "Attachments": [
+      {
+        "CharacterID": 51177,
+        "Controller": "Controller/JieSuo/JieSuo_BaiShenYao/AC_JieSuo_BaiShenYao_11005000_Seal_51177.overrideController"
+      }
+    ],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 90013001,
+    "Controller": "Controller/JieSuo/JieSuo_BaiShenYao/AC_JieSuo_BaiShenYao_11000000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 10705000,
+    "Controller": "Controller/JieSuo/JieSuo_ZheYuanLuLu/AC_JieSuo_ZheYuanLuLu_10705001.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 90010001,
+    "Controller": "Controller/JieSuo/JieSuo_ZheYuanLuLu/AC_JieSuo_ZheYuanLuLu_10700000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 10905000,
+    "Controller": "Controller/JieSuo/JieSuo_ZaoDaoJi/AC_JieSuo_ZaoDaoJi_10905001.overrideController",
+    "Attachments": [
+      {
+        "CharacterID": 51040,
+        "Controller": "Controller/JieSuo/JieSuo_ZaoDaoJi/AC_JieSuo_ZaoDaoJi_10905001_Phone_51040.overrideController"
+      }
+    ],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 90012001,
+    "Controller": "Controller/JieSuo/JieSuo_ZaoDaoJi/AC_JieSuo_ZaoDaoJi_10900000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": [
+      "Mesh_Lod0/Mesh_Body03",
+      "Mesh_Lod0/Mesh_BodyHorn",
+      "Mesh_Lod1/Mesh_Body03",
+      "Mesh_Lod1/Mesh_BodyHorn"
+    ]
+  },
+  {
+    "CharacterID": 10805000,
+    "Controller": "Controller/JieSuo/JieSuo_XueGao/AC_JieSuo_XueGao_10805001.overrideController",
+    "Attachments": [
+      {
+        "CharacterID": 50011,
+        "Controller": "Controller/JieSuo/JieSuo_XueGao/AC_JieSuo_XueGao_10805001_LceLolly_50011.overrideController"
+      }
+    ],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 90011001,
+    "Controller": "Controller/JieSuo/JieSuo_XueGao/AC_JieSuo_XueGao_10800000.overrideController",
+    "Attachments": [
+      {
+        "CharacterID": 50016,
+        "Controller": "Controller/JieSuo/JieSuo_XueGao/AC_JieSuo_XueGao_10800000_QiZi_50016.overrideController"
+      }
+    ],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 11505000,
+    "Controller": "Controller/JieSuo/JieSuo_XuanXiaoZhi/AC_JieSuo_XuanXiaoZhi_11505000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 90018001,
+    "Controller": "Controller/JieSuo/JieSuo_XuanXiaoZhi/AC_JieSuo_XuanXiaoZhi_11500000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 11605000,
+    "Controller": "Controller/JieSuo/JieSuo_YiWan/AC_JieSuo_YiWan_11605000.overrideController",
+    "Attachments": [
+      {
+        "CharacterID": 50027,
+        "Controller": "Controller/JieSuo/JieSuo_YiWan/AC_JieSuo_YiWan_11605000_DrinkCanYW_50027.overrideController"
+      }
+    ],
+    "ShowNodes": [],
+    "HideNodes": []
+  },
+  {
+    "CharacterID": 90019001,
+    "Controller": "Controller/JieSuo/JieSuo_YiWan/AC_JieSuo_YiWan_11600000.overrideController",
+    "Attachments": [],
+    "ShowNodes": [
+      "Mesh_Lod0/Mesh_Hair",
+      "Mesh_Lod0/Mesh_Ribbon_Stage1",
+      "Mesh_Lod0/Mesh_BodyExtend_Stage1",
+      "Mesh_Lod0/Mesh_Body02",
+      "Mesh_Lod1/Mesh_Hair",
+      "Mesh_Lod1/Mesh_Ribbon_Stage1",
+      "Mesh_Lod1/Mesh_BodyExtend_Stage1",
+      "Mesh_Lod1/Mesh_Body02"
+    ],
+    "HideNodes": [
+      "Mesh_Lod0/Mesh_Ribbon_Stage2",
+      "Mesh_Lod0/Mesh_Body02_Stage2_VFX",
+      "Mesh_Lod0/Mesh_Ribbon_Stage2_VFX",
+      "Mesh_Lod0/Mesh_Body_Fire01_Stage2_VFX",
+      "Mesh_Lod0/Mesh_Body_Fire02_Stage2_VFX",
+      "Mesh_Lod0/Mesh_Body_Fire03_Stage2_VFX",
+      "Mesh_Lod0/Mesh_Body_Fire04_Stage2_VFX",
+      "Mesh_Lod0/Mesh_Body_Fire05_Stage2_VFX",
+      "Mesh_Lod0/Mesh_Body_Fire06_Stage2_VFX",
+      "Mesh_Lod0/Mesh_Body_Fire07_Stage2_VFX",
+      "Mesh_Lod0/Mesh_Body_Fire08_Stage2_VFX",
+      "Mesh_Lod0/Mesh_Body01_Stage2",
+      "Mesh_Lod0/Mesh_HeadExtend_Stage2",
+      "Mesh_Lod1/Mesh_Ribbon_Stage2",
+      "Mesh_Lod1/Mesh_Body02_Stage2_VFX",
+      "Mesh_Lod1/Mesh_Ribbon_Stage2_VFX",
+      "Mesh_Lod1/Mesh_Body_Fire01_Stage2_VFX",
+      "Mesh_Lod1/Mesh_Body_Fire02_Stage2_VFX",
+      "Mesh_Lod1/Mesh_Body_Fire03_Stage2_VFX",
+      "Mesh_Lod1/Mesh_Body_Fire04_Stage2_VFX",
+      "Mesh_Lod1/Mesh_Body_Fire05_Stage2_VFX",
+      "Mesh_Lod1/Mesh_Body_Fire06_Stage2_VFX",
+      "Mesh_Lod1/Mesh_Body_Fire07_Stage2_VFX",
+      "Mesh_Lod1/Mesh_Body_Fire08_Stage2_VFX",
+      "Mesh_Lod1/Mesh_Body01_Stage2",
+      "Mesh_Lod1/Mesh_HeadExtend_Stage2"
+    ]
+  }
+]

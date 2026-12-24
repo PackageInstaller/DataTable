@@ -1,0 +1,35 @@
+namespace VGame.Battle.Model
+{
+	public enum InputActionName
+	{
+		Move,
+		Look,
+		Jump,
+		CamLockYaw,
+		CamLockPitch,
+		DDown,
+		DUp,
+		DLeft,
+		DRight,
+		Interact,
+		Interact2,
+		Interact3,
+		Interact4,
+		Start,
+		R2,
+		L2,
+		R1,
+		L1,
+		Quick_1,
+		Quick_2,
+		Quick_3,
+		Quick_4,
+		Quick_5,
+		Quick_6,
+		Quick_7,
+		Quick_8,
+		Quick_9,
+		Quick_0,
+		Terminal
+	}
+}

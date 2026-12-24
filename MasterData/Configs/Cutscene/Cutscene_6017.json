@@ -1,0 +1,252 @@
+{
+  "groups": [
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": null,
+        "timelineName": null,
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "enterTime": 1.3833333253860474,
+          "enterFrame": 83,
+          "duration": 5.966667175292969,
+          "addressablePath": "Effects/Eff_DongAiLi_10500000_Cutscene_6017_01.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10500000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 4.566666603088379,
+          "enterFrame": 274,
+          "duration": 2.7833337783813477,
+          "addressablePath": "Effects/Eff_DongAiLi_10500000_Cutscene_6017_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Spine",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10500000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 4.483333110809326,
+          "enterFrame": 269,
+          "duration": 2.8666670322418213,
+          "addressablePath": "Effects/Eff_DongAiLi_10500000_Cutscene_6017_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Spine",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10500000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 5.7833333015441895,
+          "enterFrame": 347,
+          "duration": 1.566667079925537,
+          "addressablePath": "Effects/Eff_DongAiLi_10500000_Cutscene_6017_04.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Spine",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10500000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 3.1500000953674316,
+          "enterFrame": 189,
+          "duration": 4.200000286102295,
+          "addressablePath": "Effects/Eff_DongAiLi_10500000_Cutscene_6017_05.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10500000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 4.733333110809326,
+          "enterFrame": 284,
+          "duration": 2.6166670322418213,
+          "addressablePath": "Effects/Eff_DongAiLi_10500000_Cutscene_6017_06.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10500000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 1.9833333492279053,
+          "enterFrame": 119,
+          "duration": 5.3666672706604,
+          "addressablePath": "Effects/Eff_DongAiLi_10500000_Cutscene_6017_07.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": true,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10500000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 3.883333444595337,
+          "enterFrame": 233,
+          "duration": 3.4666669368743896,
+          "addressablePath": "Effects/Eff_DongAiLi_10500000_Cutscene_6017_09.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10500000,
+          "effectOwnerType": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "version": "1.0",
+  "name": "auto_battle3",
+  "description": "",
+  "createdAt": "2026-06-25T11:13:48",
+  "durationSeconds": 79.37808,
+  "startScene": "IndexBuild",
+  "totalEvents": 13,
+  "events": [
+    {
+      "t": 0.0,
+      "scene": "IndexBuild",
+      "channel": "UGUI",
+      "type": "UIPointerEvent",
+      "data": {
+        "action": "ui_meta",
+        "target": "__meta__",
+        "w": 1033,
+        "h": 782,
+        "dpi": 144.0,
+        "orient": "Portrait",
+        "safeX": 0,
+        "safeY": 0,
+        "safeW": 1033,
+        "safeH": 782,
+        "platform": "WindowsEditor",
+        "timeScale": 1.0
+      }
+    },
+    {
+      "t": 2.19988441,
+      "scene": "IndexBuild",
+      "channel": "UGUI",
+      "type": "UIPointerEvent",
+      "data": {
+        "action": "ui_click",
+        "target": "Index/Global/YIUIRoot/YIUILayerRoot/Layer0-Top/GMEntryPanel(Clone)/OpenGMPanelBtn",
+        "vx": 0.0221,
+        "vy": 0.4504,
+        "sx": 0.0221,
+        "sy": 0.4504,
+        "text": "GM",
+        "comps": "Button"
+      }
+    },
+    {
+      "t": 4.625498,
+      "scene": "IndexBuild",
+      "channel": "UGUI",
+      "type": "UIPointerEvent",
+      "data": {
+        "action": "ui_click",
+        "target": "Index/Global/YIUIRoot/YIUILayerRoot/Layer0-Top/GMPanel(Clone)/TabsBar/LoopScrollVertical/Content/GMTabButtonItem(Clone)[4]",
+        "vx": 0.2464,
+        "vy": 0.4867,
+        "sx": 0.2464,
+        "sy": 0.4867,
+        "text": "战斗",
+        "comps": "UIEventBindClick"
+      }
+    },
+    {
+      "t": 8.622198,
+      "scene": "IndexBuild",
+      "channel": "UGUI",
+      "type": "UIPointerEvent",
+      "data": {
+        "action": "ui_click",
+        "target": "Index/Global/YIUIRoot/YIUILayerRoot/Layer0-Top/GMPanel(Clone)/AllViewParent/GMConfigFuncViewParent/GMConfigFuncView/LoopScrollVerticalGroup/Content/GMFuncButtonItem(Clone)[5]",
+        "vx": 0.3207,
+        "vy": 0.6626,
+        "sx": 0.3207,
+        "sy": 0.6626,
+        "text": "打开调试用 PVE 战斗界面",
+        "comps": "UIEventBindClick"
+      }
+    },
+    {
+      "t": 9.872141,
+      "scene": "IndexBuild",
+      "channel": "UGUI",
+      "type": "UIPointerEvent",
+      "data": {
+        "action": "ui_click",
+        "target": "Index/Global/YIUIRoot/YIUILayerRoot/Layer0-Top/DebugPVEBattlePanel(Clone)/UI_DebugPVEBattle/Container_Enemy/Dropdown_Enemy",
+        "vx": 0.4703,
+        "vy": 0.586,
+        "sx": 0.4703,
+        "sy": 0.586,
+        "text": "PV_Self",
+        "comps": "TMP_Dropdown"
+      }
+    },
+    {
+      "t": 11.1003323,
+      "scene": "IndexBuild",
+      "channel": "UGUI",
+      "type": "UIPointerEvent",
+      "data": {
+        "action": "ui_click",
+        "target": "Index/Global/YIUIRoot/YIUILayerRoot/Layer0-Top/DebugPVEBattlePanel(Clone)/UI_DebugPVEBattle/Container_Enemy/Dropdown_Enemy/Dropdown List/Viewport/Content/Item 1: PV_Enemy",
+        "vx": 0.4721,
+        "vy": 0.4681,
+        "sx": 0.4721,
+        "sy": 0.4681,
+        "text": "PV_Enemy",
+        "comps": "Toggle"
+      }
+    },
+    {
+      "t": 13.7476177,
+      "scene": "IndexBuild",
+      "channel": "UGUI",
+      "type": "UIPointerEvent",
+      "data": {
+        "action": "ui_click",
+        "target": "Index/Global/YIUIRoot/YIUILayerRoot/Layer0-Top/DebugPVEBattlePanel(Clone)/UI_DebugPVEBattle/Button_Start",
+        "vx": 0.5095,
+        "vy": 0.2814,
+        "sx": 0.5095,
+        "sy": 0.2814,
+        "text": "切换场景 开始战斗",
+        "comps": "UIEventBindClick"
+      }
+    },
+    {
+      "t": 15.7818508,
+      "scene": "IndexBuild",
+      "channel": "UGUI",
+      "type": "UIPointerEvent",
+      "data": {
+        "action": "ui_click",
+        "target": "Index/Global/YIUIRoot/YIUILayerRoot/Layer0-Top/GMPanel(Clone)/BtnClose",
+        "vx": 0.818,
+        "vy": 0.3443,
+        "sx": 0.818,
+        "sy": 0.3443,
+        "comps": "UIEventBindClick"
+      }
+    },
+    {
+      "t": 43.4862442,
+      "scene": "IndexBuild",
+      "channel": "UGUI",
+      "type": "UIPointerEvent",
+      "data": {
+        "action": "ui_click",
+        "target": "Index/Global/YIUIRoot/YIUILayerRoot/Layer0-Top/LoadingAnimationPanel(Clone)/BGPanel/BGPanel02/center01/center_01/center_progress/UI_Center_Progress_Effect/UI_Add_Effect_02",
+        "vx": 0.8311,
+        "vy": 0.4828,
+        "sx": 0.8311,
+        "sy": 0.4828
+      }
+    },
+    {
+      "t": 68.90572,
+      "scene": "IndexBuild",
+      "channel": "UGUI",
+      "type": "UIPointerEvent",
+      "data": {
+        "action": "ui_click",
+        "target": "Index/Global/YIUIRoot/YIUILayerRoot/Layer0-Top/GMEntryPanel(Clone)/OpenGMPanelBtn",
+        "vx": 0.0293,
+        "vy": 0.4592,
+        "sx": 0.0293,
+        "sy": 0.4592,
+        "text": "GM",
+        "comps": "Button"
+      }
+    },
+    {
+      "t": 71.24408,
+      "scene": "IndexBuild",
+      "channel": "UGUI",
+      "type": "UIPointerEvent",
+      "data": {
+        "action": "ui_click",
+        "target": "Index/Global/YIUIRoot/YIUILayerRoot/Layer0-Top/GMPanel(Clone)/TabsBar/LoopScrollVertical/Content/GMTabButtonItem(Clone)[4]",
+        "vx": 0.2446,
+        "vy": 0.4838,
+        "sx": 0.2446,
+        "sy": 0.4838,
+        "text": "战斗",
+        "comps": "UIEventBindClick"
+      }
+    },
+    {
+      "t": 73.10603,
+      "scene": "IndexBuild",
+      "channel": "UGUI",
+      "type": "UIPointerEvent",
+      "data": {
+        "action": "ui_click",
+        "target": "Index/Global/YIUIRoot/YIUILayerRoot/Layer0-Top/GMPanel(Clone)/AllViewParent/GMConfigFuncViewParent/GMConfigFuncView/LoopScrollVerticalGroup/Content/GMFuncButtonItem(Clone)[0]",
+        "vx": 0.3113,
+        "vy": 0.7598,
+        "sx": 0.3113,
+        "sy": 0.7598,
+        "text": "TriggerAI",
+        "comps": "UIEventBindClick"
+      }
+    },
+    {
+      "t": 74.879715,
+      "scene": "IndexBuild",
+      "channel": "UGUI",
+      "type": "UIPointerEvent",
+      "data": {
+        "action": "ui_click",
+        "target": "Index/Global/YIUIRoot/YIUILayerRoot/Layer0-Top/GMPanel(Clone)/BtnClose",
+        "vx": 0.8973,
+        "vy": 0.3512,
+        "sx": 0.8973,
+        "sy": 0.3512,
+        "comps": "UIEventBindClick"
+      }
+    }
+  ]
+}

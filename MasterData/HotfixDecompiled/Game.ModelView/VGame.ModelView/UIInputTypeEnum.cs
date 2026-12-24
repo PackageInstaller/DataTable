@@ -1,0 +1,29 @@
+namespace VGame.ModelView
+{
+	[ViewScript]
+	public enum UIInputTypeEnum
+	{
+		Left,
+		Right,
+		Up,
+		Down,
+		L1,
+		R1,
+		L2,
+		R2,
+		Confirm,
+		Cancel,
+		Triangle,
+		Square,
+		Start,
+		Navigate,
+		StickMoveLeft,
+		StickMoveRight,
+		StickMoveUp,
+		StickMoveDown,
+		DPadLeft,
+		DPadRight,
+		DPadUp,
+		DPadDown
+	}
+}

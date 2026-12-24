@@ -1,0 +1,1322 @@
+[
+  {
+    "Id": 1020302,
+    "OptionList": [
+      {
+        "OptionID": 102030201,
+        "Content": "小恶魔",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030201,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030202,
+        "Content": "地雷病娇",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030202,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030203,
+        "Content": "王子系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030203,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030204,
+        "Content": "电波系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030204,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030205,
+        "Content": "风情御姐",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030205,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030206,
+        "Content": "母性光辉",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030206,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030207,
+        "Content": "天然系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030207,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030208,
+        "Content": "损友系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030208,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030209,
+        "Content": "阴暗宅女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030209,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030210,
+        "Content": "元气少女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030210,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030211,
+        "Content": "纯真星瞳",
+        "Probability": 2000,
+        "IsAlwaysTrigger": true,
+        "StoryConditionList": [
+          {
+            "$type": "cfg.LogicCondition.ConditionVtuberUnlockRP",
+            "IpID": 1,
+            "MustUnlockRP": true
+          }
+        ],
+        "StoryVarID": 102030211,
+        "Icon": "Conversation/icon_rp_yellow_1.png"
+      }
+    ]
+  },
+  {
+    "Id": 1020303,
+    "OptionList": [
+      {
+        "OptionID": 102030301,
+        "Content": "小恶魔",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030301,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030302,
+        "Content": "地雷病娇",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030302,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030303,
+        "Content": "王子系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030303,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030304,
+        "Content": "电波系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030304,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030305,
+        "Content": "风情御姐",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030305,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030306,
+        "Content": "母性光辉",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030306,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030307,
+        "Content": "天然系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030307,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030308,
+        "Content": "损友系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030308,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030309,
+        "Content": "阴暗宅女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030309,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030310,
+        "Content": "元气少女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030310,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030311,
+        "Content": "Animate girl",
+        "Probability": 2000,
+        "IsAlwaysTrigger": true,
+        "StoryConditionList": [
+          {
+            "$type": "cfg.LogicCondition.ConditionVtuberUnlockRP",
+            "IpID": 2,
+            "MustUnlockRP": true
+          }
+        ],
+        "StoryVarID": 102030311,
+        "Icon": "Conversation/icon_rp_yellow_1.png"
+      }
+    ]
+  },
+  {
+    "Id": 1020304,
+    "OptionList": [
+      {
+        "OptionID": 102030401,
+        "Content": "小恶魔",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030401,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030402,
+        "Content": "地雷病娇",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030402,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030403,
+        "Content": "王子系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030403,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030404,
+        "Content": "电波系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030404,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030405,
+        "Content": "风情御姐",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030405,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030406,
+        "Content": "母性光辉",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030406,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030407,
+        "Content": "天然系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030407,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030408,
+        "Content": "损友系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030408,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030409,
+        "Content": "阴暗宅女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030409,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030410,
+        "Content": "元气少女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030410,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030411,
+        "Content": "外卖姐姐",
+        "Probability": 2000,
+        "IsAlwaysTrigger": true,
+        "StoryConditionList": [
+          {
+            "$type": "cfg.LogicCondition.ConditionVtuberUnlockRP",
+            "IpID": 3,
+            "MustUnlockRP": true
+          }
+        ],
+        "StoryVarID": 102030411,
+        "Icon": "Conversation/icon_rp_yellow_1.png"
+      }
+    ]
+  },
+  {
+    "Id": 1020305,
+    "OptionList": [
+      {
+        "OptionID": 102030501,
+        "Content": "小恶魔",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030501,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030502,
+        "Content": "地雷病娇",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030502,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030503,
+        "Content": "王子系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030503,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030504,
+        "Content": "电波系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030504,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030505,
+        "Content": "风情御姐",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030505,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030506,
+        "Content": "母性光辉",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030506,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030507,
+        "Content": "天然系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030507,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030508,
+        "Content": "损友系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030508,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030509,
+        "Content": "阴暗宅女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030509,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030510,
+        "Content": "元气少女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030510,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030511,
+        "Content": "小厨娘",
+        "Probability": 2000,
+        "IsAlwaysTrigger": true,
+        "StoryConditionList": [
+          {
+            "$type": "cfg.LogicCondition.ConditionVtuberUnlockRP",
+            "IpID": 4,
+            "MustUnlockRP": true
+          }
+        ],
+        "StoryVarID": 102030511,
+        "Icon": "Conversation/icon_rp_yellow_1.png"
+      }
+    ]
+  },
+  {
+    "Id": 1020306,
+    "OptionList": [
+      {
+        "OptionID": 102030601,
+        "Content": "小恶魔",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030601,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030602,
+        "Content": "地雷病娇",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030602,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030603,
+        "Content": "王子系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030603,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030604,
+        "Content": "电波系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030604,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030605,
+        "Content": "风情御姐",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030605,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030606,
+        "Content": "母性光辉",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030606,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030607,
+        "Content": "天然系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030607,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030608,
+        "Content": "损友系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030608,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030609,
+        "Content": "阴暗宅女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030609,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030610,
+        "Content": "元气少女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030610,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030611,
+        "Content": "游戏高手",
+        "Probability": 2000,
+        "IsAlwaysTrigger": true,
+        "StoryConditionList": [
+          {
+            "$type": "cfg.LogicCondition.ConditionVtuberUnlockRP",
+            "IpID": 5,
+            "MustUnlockRP": true
+          }
+        ],
+        "StoryVarID": 102030611,
+        "Icon": "Conversation/icon_rp_yellow_1.png"
+      }
+    ]
+  },
+  {
+    "Id": 1020307,
+    "OptionList": [
+      {
+        "OptionID": 102030701,
+        "Content": "小恶魔",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030701,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030702,
+        "Content": "地雷病娇",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030702,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030703,
+        "Content": "王子系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030703,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030704,
+        "Content": "电波系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030704,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030705,
+        "Content": "风情御姐",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030705,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030706,
+        "Content": "母性光辉",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030706,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030707,
+        "Content": "天然系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030707,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030708,
+        "Content": "损友系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030708,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030709,
+        "Content": "阴暗宅女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030709,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030710,
+        "Content": "元气少女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030710,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030711,
+        "Content": "讨口子",
+        "Probability": 2000,
+        "IsAlwaysTrigger": true,
+        "StoryConditionList": [
+          {
+            "$type": "cfg.LogicCondition.ConditionVtuberUnlockRP",
+            "IpID": 6,
+            "MustUnlockRP": true
+          }
+        ],
+        "StoryVarID": 102030711,
+        "Icon": "Conversation/icon_rp_yellow_1.png"
+      }
+    ]
+  },
+  {
+    "Id": 1020308,
+    "OptionList": [
+      {
+        "OptionID": 102030801,
+        "Content": "小恶魔",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030801,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030802,
+        "Content": "地雷病娇",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030802,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030803,
+        "Content": "王子系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030803,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030804,
+        "Content": "电波系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030804,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030805,
+        "Content": "风情御姐",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030805,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030806,
+        "Content": "母性光辉",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030806,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030807,
+        "Content": "天然系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030807,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030808,
+        "Content": "损友系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030808,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030809,
+        "Content": "阴暗宅女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030809,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030810,
+        "Content": "元气少女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030810,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030811,
+        "Content": "做饭毒王",
+        "Probability": 2000,
+        "IsAlwaysTrigger": true,
+        "StoryConditionList": [
+          {
+            "$type": "cfg.LogicCondition.ConditionVtuberUnlockRP",
+            "IpID": 7,
+            "MustUnlockRP": true
+          }
+        ],
+        "StoryVarID": 102030811,
+        "Icon": "Conversation/icon_rp_yellow_1.png"
+      }
+    ]
+  },
+  {
+    "Id": 1020310,
+    "OptionList": [
+      {
+        "OptionID": 102031001,
+        "Content": "小恶魔",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031001,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031002,
+        "Content": "地雷病娇",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031002,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031003,
+        "Content": "王子系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031003,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031004,
+        "Content": "电波系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031004,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031005,
+        "Content": "风情御姐",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031005,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031006,
+        "Content": "母性光辉",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031006,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031007,
+        "Content": "天然系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031007,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031008,
+        "Content": "损友系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031008,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031009,
+        "Content": "阴暗宅女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031009,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031010,
+        "Content": "元气少女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031010,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031011,
+        "Content": "歌叽",
+        "Probability": 2000,
+        "IsAlwaysTrigger": true,
+        "StoryConditionList": [
+          {
+            "$type": "cfg.LogicCondition.ConditionVtuberUnlockRP",
+            "IpID": 11,
+            "MustUnlockRP": true
+          }
+        ],
+        "StoryVarID": 102031011,
+        "Icon": "Conversation/icon_rp_yellow_1.png"
+      }
+    ]
+  },
+  {
+    "Id": 1020311,
+    "OptionList": [
+      {
+        "OptionID": 102031101,
+        "Content": "小恶魔",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031101,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031102,
+        "Content": "地雷病娇",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031102,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031103,
+        "Content": "王子系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031103,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031104,
+        "Content": "电波系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031104,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031105,
+        "Content": "风情御姐",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031105,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031106,
+        "Content": "母性光辉",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031106,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031107,
+        "Content": "天然系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031107,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031108,
+        "Content": "损友系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031108,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031109,
+        "Content": "阴暗宅女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031109,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031110,
+        "Content": "元气少女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031110,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031111,
+        "Content": "无围棋约",
+        "Probability": 2000,
+        "IsAlwaysTrigger": true,
+        "StoryConditionList": [
+          {
+            "$type": "cfg.LogicCondition.ConditionVtuberUnlockRP",
+            "IpID": 13,
+            "MustUnlockRP": true
+          }
+        ],
+        "StoryVarID": 102031111,
+        "Icon": "Conversation/icon_rp_yellow_1.png"
+      }
+    ]
+  },
+  {
+    "Id": 1020312,
+    "OptionList": [
+      {
+        "OptionID": 102031201,
+        "Content": "小恶魔",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031201,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031202,
+        "Content": "地雷病娇",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031202,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031203,
+        "Content": "王子系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031203,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031204,
+        "Content": "电波系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031204,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031205,
+        "Content": "风情御姐",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031205,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031206,
+        "Content": "母性光辉",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031206,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031207,
+        "Content": "天然系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031207,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031208,
+        "Content": "损友系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031208,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031209,
+        "Content": "阴暗宅女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031209,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031210,
+        "Content": "元气少女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031210,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031211,
+        "Content": "股神",
+        "Probability": 2000,
+        "IsAlwaysTrigger": true,
+        "StoryConditionList": [
+          {
+            "$type": "cfg.LogicCondition.ConditionVtuberUnlockRP",
+            "IpID": 14,
+            "MustUnlockRP": true
+          }
+        ],
+        "StoryVarID": 102031211,
+        "Icon": "Conversation/icon_rp_yellow_1.png"
+      }
+    ]
+  },
+  {
+    "Id": 1020313,
+    "OptionList": [
+      {
+        "OptionID": 102031301,
+        "Content": "小恶魔",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031301,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031302,
+        "Content": "地雷病娇",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031302,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031303,
+        "Content": "王子系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031303,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031304,
+        "Content": "电波系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031304,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031305,
+        "Content": "风情御姐",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031305,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031306,
+        "Content": "母性光辉",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031306,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031307,
+        "Content": "天然系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031307,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031308,
+        "Content": "损友系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031308,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031309,
+        "Content": "阴暗宅女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031309,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031310,
+        "Content": "元气少女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102031310,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102031311,
+        "Content": "大哥！",
+        "Probability": 2000,
+        "IsAlwaysTrigger": true,
+        "StoryConditionList": [
+          {
+            "$type": "cfg.LogicCondition.ConditionVtuberUnlockRP",
+            "IpID": 16,
+            "MustUnlockRP": true
+          }
+        ],
+        "StoryVarID": 102031311,
+        "Icon": "Conversation/icon_rp_yellow_1.png"
+      }
+    ]
+  },
+  {
+    "Id": 1020309,
+    "OptionList": [
+      {
+        "OptionID": 102030901,
+        "Content": "小恶魔",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030901,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030902,
+        "Content": "地雷病娇",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030902,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030903,
+        "Content": "王子系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030903,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030904,
+        "Content": "电波系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030904,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030905,
+        "Content": "风情御姐",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030905,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030906,
+        "Content": "母性光辉",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030906,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030907,
+        "Content": "天然系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030907,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030908,
+        "Content": "损友系",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030908,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030909,
+        "Content": "阴暗宅女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030909,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030910,
+        "Content": "元气少女",
+        "Probability": 2000,
+        "IsAlwaysTrigger": false,
+        "StoryConditionList": [],
+        "StoryVarID": 102030910,
+        "Icon": ""
+      },
+      {
+        "OptionID": 102030911,
+        "Content": "路痴",
+        "Probability": 2000,
+        "IsAlwaysTrigger": true,
+        "StoryConditionList": [
+          {
+            "$type": "cfg.LogicCondition.ConditionVtuberUnlockRP",
+            "IpID": 10,
+            "MustUnlockRP": true
+          }
+        ],
+        "StoryVarID": 102030911,
+        "Icon": "Conversation/icon_rp_yellow_1.png"
+      }
+    ]
+  }
+]

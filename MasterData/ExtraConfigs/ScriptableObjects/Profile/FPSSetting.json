@@ -1,0 +1,257 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7150642004588226621
+  },
+  "m_Name": "FPSSetting",
+  "_platformOverrides": [],
+  "_settingPairs": [
+    {
+      "level": 0,
+      "data": {
+        "enable": 1,
+        "fps": 30
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "enable": 1,
+        "fps": 30
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "enable": 1,
+        "fps": 30
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "enable": 1,
+        "fps": 60
+      }
+    },
+    {
+      "level": 4,
+      "data": {
+        "enable": 1,
+        "fps": 90
+      }
+    },
+    {
+      "level": 5,
+      "data": {
+        "enable": 1,
+        "fps": 120
+      }
+    }
+  ],
+  "_battlePC": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_battleAndroid": {
+    "followOutOfBattle": 0,
+    "settingPairs": [
+      {
+        "level": 0,
+        "data": {
+          "enable": 1,
+          "fps": 30
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "enable": 1,
+          "fps": 40
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "enable": 1,
+          "fps": 60
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "enable": 1,
+          "fps": 60
+        }
+      },
+      {
+        "level": 4,
+        "data": {
+          "enable": 1,
+          "fps": 90
+        }
+      },
+      {
+        "level": 5,
+        "data": {
+          "enable": 1,
+          "fps": 120
+        }
+      }
+    ]
+  },
+  "_battleIOS": {
+    "followOutOfBattle": 0,
+    "settingPairs": [
+      {
+        "level": 0,
+        "data": {
+          "enable": 1,
+          "fps": 40
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "enable": 1,
+          "fps": 60
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "enable": 1,
+          "fps": 60
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "enable": 1,
+          "fps": 60
+        }
+      },
+      {
+        "level": 4,
+        "data": {
+          "enable": 1,
+          "fps": 90
+        }
+      },
+      {
+        "level": 5,
+        "data": {
+          "enable": 1,
+          "fps": 120
+        }
+      }
+    ]
+  },
+  "_tabletAndroid": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletIOS": {
+    "followOutOfBattle": 1,
+    "settingPairs": [
+      {
+        "level": 0,
+        "data": {
+          "enable": 1,
+          "fps": 30
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "enable": 1,
+          "fps": 40
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "enable": 1,
+          "fps": 45
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "enable": 1,
+          "fps": 60
+        }
+      },
+      {
+        "level": 4,
+        "data": {
+          "enable": 1,
+          "fps": 90
+        }
+      },
+      {
+        "level": 5,
+        "data": {
+          "enable": 1,
+          "fps": 120
+        }
+      }
+    ]
+  },
+  "_tabletBattleAndroid": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletBattleIOS": {
+    "followOutOfBattle": 1,
+    "settingPairs": [
+      {
+        "level": 0,
+        "data": {
+          "enable": 1,
+          "fps": 40
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "enable": 1,
+          "fps": 60
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "enable": 1,
+          "fps": 60
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "enable": 1,
+          "fps": 60
+        }
+      },
+      {
+        "level": 4,
+        "data": {
+          "enable": 1,
+          "fps": 90
+        }
+      },
+      {
+        "level": 5,
+        "data": {
+          "enable": 1,
+          "fps": 120
+        }
+      }
+    ]
+  }
+}

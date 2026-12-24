@@ -1,0 +1,1347 @@
+[
+  {
+    "ID": 90001,
+    "Type": 0,
+    "Name": 300311,
+    "Desc": 300716,
+    "Visiable": 0,
+    "Order": 99,
+    "Duration": 6,
+    "Board": [
+      13001,
+      13002,
+      12004,
+      13003
+    ],
+    "UnlockBoard": [
+      12004
+    ],
+    "AllowChessCard": [
+      1202090109,
+      1202090122,
+      1202090135,
+      1202090145,
+      1202090110,
+      1202090123,
+      1202090133,
+      1202090146,
+      1202090105,
+      1202090117,
+      1202090129,
+      1202090141,
+      1202090107,
+      1202090131,
+      1202090104,
+      1202090136,
+      1202090119,
+      1202090143,
+      1202090100,
+      1202090125,
+      1202090103,
+      1202090140,
+      1202090116,
+      1202090138,
+      1202090114,
+      1202090127
+    ],
+    "CostItemID": 1002000001,
+    "PowerCost": 40,
+    "FlavorStoryText": 700002,
+    "ScriptUnlockTaskList": [],
+    "ScriptUnlockTaskID": 0,
+    "AchievementList": [],
+    "ScriptResultList": [
+      {
+        "ScriptResultID": 9000101,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1012201,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 9000102,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1001401,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 9000103,
+        "ResultType": 0,
+        "Priority": 1,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionAheadPass"
+        },
+        "LogicID": 1012201,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      }
+    ],
+    "ScriptSettleWinImageList": [],
+    "ScriptSettleLoseImage": "",
+    "ScriptCardPic": "养成",
+    "TeamPresetID": 0,
+    "GrandSlamDanceSameLeaderCnt": 0,
+    "GrandSlamDanceSameTeamCnt": 0,
+    "MemoryCardScriptID": [],
+    "MaxMemoryCardNum": 0,
+    "ScriptCommissionUnlockTaskList": [],
+    "SelectInstanceBg": "选本背景_养成本1",
+    "CalendarBg": "日历背景_养成本1",
+    "PreviewBoard": [
+      12004,
+      13001
+    ]
+  },
+  {
+    "ID": 10001,
+    "Type": 0,
+    "Name": 599907,
+    "Desc": 300716,
+    "Visiable": 0,
+    "Order": 99,
+    "Duration": 15,
+    "Board": [
+      13001,
+      13002,
+      12004
+    ],
+    "UnlockBoard": [
+      12004
+    ],
+    "AllowChessCard": [
+      1202090109,
+      1202090121,
+      1202090133,
+      1202090145,
+      1202090105,
+      1202090106,
+      1202090107,
+      1202090108,
+      1202090117,
+      1202090118,
+      1202090119,
+      1202090120,
+      1202090129,
+      1202090130,
+      1202090131,
+      1202090132,
+      1202090141,
+      1202090142,
+      1202090143,
+      1202090144,
+      1202090100,
+      1202090101,
+      1202090102,
+      1202090112,
+      1202090113,
+      1202090114,
+      1202090124,
+      1202090125,
+      1202090126,
+      1202090136,
+      1202090137,
+      1202090138,
+      1202090127,
+      1202090128,
+      1202090139,
+      1202090140
+    ],
+    "CostItemID": 1002000001,
+    "PowerCost": 20,
+    "FlavorStoryText": 700001,
+    "ScriptUnlockTaskList": [],
+    "ScriptUnlockTaskID": 0,
+    "AchievementList": [],
+    "ScriptResultList": [
+      {
+        "ScriptResultID": 1000101,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1012201,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 1000102,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1012211,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 1000103,
+        "ResultType": 0,
+        "Priority": 2,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionRelationBestCharacter",
+          "IpID": 1
+        },
+        "LogicID": 1012211,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 1000104,
+        "ResultType": 0,
+        "Priority": 2,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionRelationBestCharacter",
+          "IpID": 1
+        },
+        "LogicID": 1012201,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 1000105,
+        "ResultType": 0,
+        "Priority": 1,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionAheadPass"
+        },
+        "LogicID": 1012201,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      }
+    ],
+    "ScriptSettleWinImageList": [],
+    "ScriptSettleLoseImage": "",
+    "ScriptCardPic": "养成",
+    "TeamPresetID": 0,
+    "GrandSlamDanceSameLeaderCnt": 0,
+    "GrandSlamDanceSameTeamCnt": 0,
+    "MemoryCardScriptID": [],
+    "MaxMemoryCardNum": 0,
+    "ScriptCommissionUnlockTaskList": [],
+    "SelectInstanceBg": "选本背景_养成本1",
+    "CalendarBg": "日历背景_养成本1",
+    "PreviewBoard": []
+  },
+  {
+    "ID": 10002,
+    "Type": 0,
+    "Name": 500039,
+    "Desc": 300716,
+    "Visiable": 1,
+    "Order": 1,
+    "Duration": 15,
+    "Board": [
+      13001,
+      12004,
+      13003
+    ],
+    "UnlockBoard": [
+      12004
+    ],
+    "AllowChessCard": [
+      1202090109,
+      1202090122,
+      1202090135,
+      1202090145,
+      1202090110,
+      1202090123,
+      1202090133,
+      1202090146,
+      1202090105,
+      1202090117,
+      1202090129,
+      1202090141,
+      1202090107,
+      1202090131,
+      1202090104,
+      1202090136,
+      1202090119,
+      1202090143,
+      1202090100,
+      1202090125,
+      1202090103,
+      1202090140,
+      1202090116,
+      1202090138,
+      1202090114,
+      1202090127
+    ],
+    "CostItemID": 1002000001,
+    "PowerCost": 40,
+    "FlavorStoryText": 700002,
+    "ScriptUnlockTaskList": [],
+    "ScriptUnlockTaskID": 0,
+    "AchievementList": [
+      110010,
+      130301
+    ],
+    "ScriptResultList": [
+      {
+        "ScriptResultID": 1000201,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1012201,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 1000202,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1012211,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 1000203,
+        "ResultType": 0,
+        "Priority": 1,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionAheadPass"
+        },
+        "LogicID": 10122011,
+        "ItemId": 1101000003,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 10
+      }
+    ],
+    "ScriptSettleWinImageList": [],
+    "ScriptSettleLoseImage": "",
+    "ScriptCardPic": "副本小图_养成本1",
+    "TeamPresetID": 0,
+    "GrandSlamDanceSameLeaderCnt": 0,
+    "GrandSlamDanceSameTeamCnt": 0,
+    "MemoryCardScriptID": [],
+    "MaxMemoryCardNum": 0,
+    "ScriptCommissionUnlockTaskList": [
+      {
+        "TaskID": 1,
+        "TaskCondition": {
+          "$type": "cfg.CommonCondition.CompleteDifficultyScript",
+          "ScriptID": 10002,
+          "FinishNum": 1,
+          "Difficulty": 6
+        },
+        "TextID": 300758
+      }
+    ],
+    "SelectInstanceBg": "选本背景_养成本1",
+    "CalendarBg": "日历背景_养成本1",
+    "PreviewBoard": [
+      12004,
+      13001
+    ]
+  },
+  {
+    "ID": 10003,
+    "Type": 0,
+    "Name": 500061,
+    "Desc": 300717,
+    "Visiable": 1,
+    "Order": 2,
+    "Duration": 15,
+    "Board": [
+      13002,
+      12004,
+      13003,
+      13004
+    ],
+    "UnlockBoard": [
+      12004
+    ],
+    "AllowChessCard": [
+      1202090109,
+      1202090122,
+      1202090135,
+      1202090145,
+      1202090111,
+      1202090121,
+      1202090134,
+      1202090147,
+      1202090106,
+      1202090118,
+      1202090130,
+      1202090142,
+      1202090108,
+      1202090144,
+      1202090102,
+      1202090137,
+      1202090120,
+      1202090132,
+      1202090101,
+      1202090128,
+      1202090112,
+      1202090115,
+      1202090113,
+      1202090139,
+      1202090126,
+      1202090124
+    ],
+    "CostItemID": 1002000001,
+    "PowerCost": 40,
+    "FlavorStoryText": 700004,
+    "ScriptUnlockTaskList": [
+      {
+        "TaskID": 1,
+        "TaskCondition": {
+          "$type": "cfg.CommonCondition.InquiryStoryProgress",
+          "ScriptID": 10002,
+          "InquiryStoryFinishNum": 6
+        },
+        "TextID": 500060
+      }
+    ],
+    "ScriptUnlockTaskID": 20000012,
+    "AchievementList": [
+      130101,
+      130302
+    ],
+    "ScriptResultList": [
+      {
+        "ScriptResultID": 1000301,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1021501,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 1000302,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1021502,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 1000303,
+        "ResultType": 0,
+        "Priority": 1,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionAheadPass"
+        },
+        "LogicID": 10122011,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      }
+    ],
+    "ScriptSettleWinImageList": [],
+    "ScriptSettleLoseImage": "",
+    "ScriptCardPic": "副本小图_养成本2",
+    "TeamPresetID": 0,
+    "GrandSlamDanceSameLeaderCnt": 0,
+    "GrandSlamDanceSameTeamCnt": 0,
+    "MemoryCardScriptID": [],
+    "MaxMemoryCardNum": 0,
+    "ScriptCommissionUnlockTaskList": [
+      {
+        "TaskID": 1,
+        "TaskCondition": {
+          "$type": "cfg.CommonCondition.CompleteDifficultyScript",
+          "ScriptID": 10003,
+          "FinishNum": 1,
+          "Difficulty": 6
+        },
+        "TextID": 300759
+      }
+    ],
+    "SelectInstanceBg": "选本背景_养成本2",
+    "CalendarBg": "日历背景_养成本2",
+    "PreviewBoard": [
+      12004,
+      13002,
+      13004
+    ]
+  },
+  {
+    "ID": 10004,
+    "Type": 0,
+    "Name": 500062,
+    "Desc": 300718,
+    "Visiable": 1,
+    "Order": 3,
+    "Duration": 0,
+    "Board": [],
+    "UnlockBoard": [],
+    "AllowChessCard": [],
+    "CostItemID": 1002000001,
+    "PowerCost": 40,
+    "FlavorStoryText": 0,
+    "ScriptUnlockTaskList": [
+      {
+        "TaskID": 1,
+        "TaskCondition": {
+          "$type": "cfg.CommonCondition.InquiryStoryProgress",
+          "ScriptID": 10003,
+          "InquiryStoryFinishNum": 6
+        },
+        "TextID": 500060
+      }
+    ],
+    "ScriptUnlockTaskID": 20000014,
+    "AchievementList": [],
+    "ScriptResultList": [
+      {
+        "ScriptResultID": 1000401,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1012201,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 1000402,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1012211,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 1000403,
+        "ResultType": 0,
+        "Priority": 1,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionAheadPass"
+        },
+        "LogicID": 1012201,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      }
+    ],
+    "ScriptSettleWinImageList": [],
+    "ScriptSettleLoseImage": "",
+    "ScriptCardPic": "锁定1",
+    "TeamPresetID": 0,
+    "GrandSlamDanceSameLeaderCnt": 0,
+    "GrandSlamDanceSameTeamCnt": 0,
+    "MemoryCardScriptID": [],
+    "MaxMemoryCardNum": 0,
+    "ScriptCommissionUnlockTaskList": [],
+    "SelectInstanceBg": "选本背景_养成本1",
+    "CalendarBg": "日历背景_养成本1",
+    "PreviewBoard": []
+  },
+  {
+    "ID": 10005,
+    "Type": 0,
+    "Name": 500063,
+    "Desc": 300719,
+    "Visiable": 1,
+    "Order": 4,
+    "Duration": 0,
+    "Board": [],
+    "UnlockBoard": [],
+    "AllowChessCard": [],
+    "CostItemID": 1002000001,
+    "PowerCost": 40,
+    "FlavorStoryText": 0,
+    "ScriptUnlockTaskList": [
+      {
+        "TaskID": 1,
+        "TaskCondition": {
+          "$type": "cfg.CommonCondition.InquiryStoryProgress",
+          "ScriptID": 10004,
+          "InquiryStoryFinishNum": 6
+        },
+        "TextID": 500060
+      }
+    ],
+    "ScriptUnlockTaskID": 20000016,
+    "AchievementList": [],
+    "ScriptResultList": [
+      {
+        "ScriptResultID": 1000501,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1012201,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 1000502,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1012211,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 1000503,
+        "ResultType": 0,
+        "Priority": 1,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionAheadPass"
+        },
+        "LogicID": 1012201,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      }
+    ],
+    "ScriptSettleWinImageList": [],
+    "ScriptSettleLoseImage": "",
+    "ScriptCardPic": "锁定1",
+    "TeamPresetID": 0,
+    "GrandSlamDanceSameLeaderCnt": 0,
+    "GrandSlamDanceSameTeamCnt": 0,
+    "MemoryCardScriptID": [],
+    "MaxMemoryCardNum": 0,
+    "ScriptCommissionUnlockTaskList": [],
+    "SelectInstanceBg": "选本背景_养成本1",
+    "CalendarBg": "日历背景_养成本1",
+    "PreviewBoard": []
+  },
+  {
+    "ID": 50001,
+    "Type": 1,
+    "Name": 500040,
+    "Desc": 300720,
+    "Visiable": 1,
+    "Order": 1,
+    "Duration": 15,
+    "Board": [
+      13001,
+      12004,
+      13003
+    ],
+    "UnlockBoard": [
+      12004,
+      13001
+    ],
+    "AllowChessCard": [
+      1202090109,
+      1202090122,
+      1202090135,
+      1202090145,
+      1202090110,
+      1202090123,
+      1202090133,
+      1202090146,
+      1202090105,
+      1202090117,
+      1202090129,
+      1202090141,
+      1202090107,
+      1202090131,
+      1202090104,
+      1202090136,
+      1202090119,
+      1202090143,
+      1202090100,
+      1202090125,
+      1202090103,
+      1202090140,
+      1202090116,
+      1202090138,
+      1202090114,
+      1202090127
+    ],
+    "CostItemID": 1002000001,
+    "PowerCost": 40,
+    "FlavorStoryText": 700003,
+    "ScriptUnlockTaskList": [
+      {
+        "TaskID": 1,
+        "TaskCondition": {
+          "$type": "cfg.CommonCondition.InquiryStoryProgress",
+          "ScriptID": 10002,
+          "InquiryStoryFinishNum": 3
+        },
+        "TextID": 500093
+      }
+    ],
+    "ScriptUnlockTaskID": 20000011,
+    "AchievementList": [
+      110020,
+      130401
+    ],
+    "ScriptResultList": [
+      {
+        "ScriptResultID": 5000101,
+        "ResultType": 0,
+        "Priority": 1,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionRelationBestCharacter",
+          "IpID": 1
+        },
+        "LogicID": 2015101,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 5000102,
+        "ResultType": 0,
+        "Priority": 2,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionRelationBestCharacter",
+          "IpID": 2
+        },
+        "LogicID": 2015101,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 5000103,
+        "ResultType": 0,
+        "Priority": 3,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionRelationBestCharacter",
+          "IpID": 6
+        },
+        "LogicID": 2015101,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 5000104,
+        "ResultType": 0,
+        "Priority": 4,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionRelationBestCharacter",
+          "IpID": 5
+        },
+        "LogicID": 2015101,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 5000105,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 2015102,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      }
+    ],
+    "ScriptSettleWinImageList": [
+      {
+        "IPID": 1,
+        "WinImage": "女团本星瞳胜利"
+      },
+      {
+        "IPID": 2,
+        "WinImage": "女团本七海胜利"
+      },
+      {
+        "IPID": 6,
+        "WinImage": "女团本露露胜利"
+      },
+      {
+        "IPID": 5,
+        "WinImage": "女团本塔菲胜利"
+      }
+    ],
+    "ScriptSettleLoseImage": "女团本失败",
+    "ScriptCardPic": "副本小图_女团本1",
+    "TeamPresetID": 9999,
+    "GrandSlamDanceSameLeaderCnt": 0,
+    "GrandSlamDanceSameTeamCnt": 0,
+    "MemoryCardScriptID": [],
+    "MaxMemoryCardNum": 0,
+    "ScriptCommissionUnlockTaskList": [],
+    "SelectInstanceBg": "选本背景_女团本1",
+    "CalendarBg": "日历背景_女团本1",
+    "PreviewBoard": [
+      12004,
+      13001
+    ]
+  },
+  {
+    "ID": 50002,
+    "Type": 1,
+    "Name": 500064,
+    "Desc": 300721,
+    "Visiable": 1,
+    "Order": 2,
+    "Duration": 15,
+    "Board": [
+      13002,
+      12004,
+      13003,
+      13004
+    ],
+    "UnlockBoard": [
+      12004,
+      13002,
+      13004
+    ],
+    "AllowChessCard": [
+      1202090109,
+      1202090122,
+      1202090135,
+      1202090145,
+      1202090111,
+      1202090121,
+      1202090134,
+      1202090147,
+      1202090106,
+      1202090118,
+      1202090130,
+      1202090142,
+      1202090108,
+      1202090144,
+      1202090102,
+      1202090137,
+      1202090120,
+      1202090132,
+      1202090101,
+      1202090128,
+      1202090112,
+      1202090115,
+      1202090113,
+      1202090139,
+      1202090126,
+      1202090124
+    ],
+    "CostItemID": 1002000001,
+    "PowerCost": 40,
+    "FlavorStoryText": 700005,
+    "ScriptUnlockTaskList": [
+      {
+        "TaskID": 1,
+        "TaskCondition": {
+          "$type": "cfg.CommonCondition.InquiryStoryProgress",
+          "ScriptID": 10003,
+          "InquiryStoryFinishNum": 8
+        },
+        "TextID": 500060
+      }
+    ],
+    "ScriptUnlockTaskID": 20000013,
+    "AchievementList": [
+      130402
+    ],
+    "ScriptResultList": [
+      {
+        "ScriptResultID": 5000201,
+        "ResultType": 0,
+        "Priority": 1,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 2021507,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 5000206,
+        "ResultType": 0,
+        "Priority": 1,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionFailed"
+        },
+        "LogicID": 2021509,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 5000207,
+        "ResultType": 0,
+        "Priority": 2,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 5001501,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 5000202,
+        "ResultType": 0,
+        "Priority": 3,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionFailed"
+        },
+        "LogicID": 2020312,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 5000203,
+        "ResultType": 0,
+        "Priority": 4,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionFailed"
+        },
+        "LogicID": 2020607,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 5000204,
+        "ResultType": 0,
+        "Priority": 5,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionFailed"
+        },
+        "LogicID": 2020907,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 5000205,
+        "ResultType": 0,
+        "Priority": 6,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionFailed"
+        },
+        "LogicID": 2021208,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      }
+    ],
+    "ScriptSettleWinImageList": [],
+    "ScriptSettleLoseImage": "",
+    "ScriptCardPic": "副本小图_女团本2",
+    "TeamPresetID": 0,
+    "GrandSlamDanceSameLeaderCnt": 0,
+    "GrandSlamDanceSameTeamCnt": 0,
+    "MemoryCardScriptID": [],
+    "MaxMemoryCardNum": 0,
+    "ScriptCommissionUnlockTaskList": [],
+    "SelectInstanceBg": "选本背景_女团本2",
+    "CalendarBg": "日历背景_女团本2",
+    "PreviewBoard": [
+      12004,
+      13002,
+      13004
+    ]
+  },
+  {
+    "ID": 50003,
+    "Type": 1,
+    "Name": 500065,
+    "Desc": 300722,
+    "Visiable": 1,
+    "Order": 3,
+    "Duration": 0,
+    "Board": [],
+    "UnlockBoard": [],
+    "AllowChessCard": [],
+    "CostItemID": 1002000001,
+    "PowerCost": 40,
+    "FlavorStoryText": 0,
+    "ScriptUnlockTaskList": [
+      {
+        "TaskID": 1,
+        "TaskCondition": {
+          "$type": "cfg.CommonCondition.InquiryStoryProgress",
+          "ScriptID": 10004,
+          "InquiryStoryFinishNum": 8
+        },
+        "TextID": 500060
+      }
+    ],
+    "ScriptUnlockTaskID": 20000015,
+    "AchievementList": [],
+    "ScriptResultList": [
+      {
+        "ScriptResultID": 5000301,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1012201,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 5000302,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1012211,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      }
+    ],
+    "ScriptSettleWinImageList": [],
+    "ScriptSettleLoseImage": "",
+    "ScriptCardPic": "",
+    "TeamPresetID": 0,
+    "GrandSlamDanceSameLeaderCnt": 0,
+    "GrandSlamDanceSameTeamCnt": 0,
+    "MemoryCardScriptID": [],
+    "MaxMemoryCardNum": 0,
+    "ScriptCommissionUnlockTaskList": [],
+    "SelectInstanceBg": "选本背景_女团",
+    "CalendarBg": "日历背景_女团本1",
+    "PreviewBoard": []
+  },
+  {
+    "ID": 50004,
+    "Type": 1,
+    "Name": 500066,
+    "Desc": 300723,
+    "Visiable": 1,
+    "Order": 4,
+    "Duration": 0,
+    "Board": [],
+    "UnlockBoard": [],
+    "AllowChessCard": [],
+    "CostItemID": 1002000001,
+    "PowerCost": 40,
+    "FlavorStoryText": 0,
+    "ScriptUnlockTaskList": [
+      {
+        "TaskID": 1,
+        "TaskCondition": {
+          "$type": "cfg.CommonCondition.InquiryStoryProgress",
+          "ScriptID": 10005,
+          "InquiryStoryFinishNum": 8
+        },
+        "TextID": 500060
+      }
+    ],
+    "ScriptUnlockTaskID": 20000017,
+    "AchievementList": [],
+    "ScriptResultList": [
+      {
+        "ScriptResultID": 5000401,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1012201,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 5000402,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 1012211,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      }
+    ],
+    "ScriptSettleWinImageList": [],
+    "ScriptSettleLoseImage": "",
+    "ScriptCardPic": "",
+    "TeamPresetID": 0,
+    "GrandSlamDanceSameLeaderCnt": 0,
+    "GrandSlamDanceSameTeamCnt": 0,
+    "MemoryCardScriptID": [],
+    "MaxMemoryCardNum": 0,
+    "ScriptCommissionUnlockTaskList": [],
+    "SelectInstanceBg": "选本背景_女团",
+    "CalendarBg": "日历背景_女团本1",
+    "PreviewBoard": []
+  },
+  {
+    "ID": 20001,
+    "Type": 2,
+    "Name": 599907,
+    "Desc": 300724,
+    "Visiable": 1,
+    "Order": 1,
+    "Duration": 20,
+    "Board": [
+      13001,
+      13002,
+      13003,
+      12004,
+      13004
+    ],
+    "UnlockBoard": [
+      12004
+    ],
+    "AllowChessCard": [
+      1202090148,
+      1202090149,
+      1202090100,
+      1202090101,
+      1202090102,
+      1202090103,
+      1202090104,
+      1202090105,
+      1202090106,
+      1202090107,
+      1202090108,
+      1202090109,
+      1202090110,
+      1202090111,
+      1202090150,
+      1202090151,
+      1202090112,
+      1202090113,
+      1202090114,
+      1202090115,
+      1202090116,
+      1202090117,
+      1202090118,
+      1202090119,
+      1202090120,
+      1202090121,
+      1202090122,
+      1202090123,
+      1202090152,
+      1202090153,
+      1202090124,
+      1202090125,
+      1202090126,
+      1202090127,
+      1202090128,
+      1202090129,
+      1202090130,
+      1202090131,
+      1202090132,
+      1202090133,
+      1202090134,
+      1202090135,
+      1202090154,
+      1202090155,
+      1202090136,
+      1202090137,
+      1202090138,
+      1202090139,
+      1202090140,
+      1202090141,
+      1202090142,
+      1202090143,
+      1202090144,
+      1202090145,
+      1202090146,
+      1202090147
+    ],
+    "CostItemID": 1002000001,
+    "PowerCost": 40,
+    "FlavorStoryText": 700006,
+    "ScriptUnlockTaskList": [],
+    "ScriptUnlockTaskID": 20000018,
+    "AchievementList": [
+      130201
+    ],
+    "ScriptResultList": [
+      {
+        "ScriptResultID": 2000101,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 3001,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 2000102,
+        "ResultType": 0,
+        "Priority": 9,
+        "PassType": 1,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionAheadPass"
+        },
+        "LogicID": 10122011,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 2000103,
+        "ResultType": 0,
+        "Priority": 10,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "LogicID": 3002,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      },
+      {
+        "ScriptResultID": 2000104,
+        "ResultType": 0,
+        "Priority": 9,
+        "PassType": 2,
+        "ResultCondition": {
+          "$type": "cfg.LogicCondition.ConditionFailed"
+        },
+        "LogicID": 3003,
+        "ItemId": 0,
+        "IpId": 0,
+        "TagDesc": 0,
+        "ItemCount": 0
+      }
+    ],
+    "ScriptSettleWinImageList": [],
+    "ScriptSettleLoseImage": "",
+    "ScriptCardPic": "副本小图_大满贯",
+    "TeamPresetID": 0,
+    "GrandSlamDanceSameLeaderCnt": 3,
+    "GrandSlamDanceSameTeamCnt": 3,
+    "MemoryCardScriptID": [
+      10002,
+      10003,
+      10004
+    ],
+    "MaxMemoryCardNum": 4,
+    "ScriptCommissionUnlockTaskList": [],
+    "SelectInstanceBg": "选本背景_大满贯",
+    "CalendarBg": "日历背景_大满贯",
+    "PreviewBoard": [
+      12004,
+      13001,
+      13002,
+      13004
+    ]
+  }
+]

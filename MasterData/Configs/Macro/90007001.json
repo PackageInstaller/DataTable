@@ -1,0 +1,117 @@
+{
+  "name": "雫lulu - 设置牙仙跟随",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroInputNode",
+        "_UID": "04b380eb-69ab-4e9a-9e0e-620b8f8416c8",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "inputDefinitions": [
+          {
+            "_ID": "df5c8d86-aabf-4488-b988-90a87fd71ad1",
+            "_name": "In",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          },
+          {
+            "_ID": "bb5208cb-86cd-4395-83ca-250e3f9578ab",
+            "_name": "跟随",
+            "_type": {
+              "_baseInfo": "VGame.Framework.EPuppetFollowMode",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "VGame.UniScript.Impl.TS_SimpleTaskEx",
+        "_UID": "e7e37983-4c58-4489-b3e4-4170a20b578f",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": {
+          "key": "Def"
+        },
+        "actionTask": {
+          "$type": "VGame.UniScript.Impl.AT_SetPuppetFollow",
+          "_isUserDisabled": false,
+          "key": "Def",
+          "mode": 1
+        },
+        "nodeIndex": 0
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroOutputNode",
+        "_UID": "b8e74ee5-ab02-4ba2-81a4-29eadfe24582",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "outputDefinitions": [
+          {
+            "_ID": "5a88cd95-17df-44e7-ab62-651db5e8c457",
+            "_name": "Out",
+            "_type": {
+              "_baseInfo": "UniScript.FlowCanvas.Flow",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.OwnerVariable",
+        "_UID": "9060eada-44a8-4925-9a6e-df1dfad6399a",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": null
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "df5c8d86-aabf-4488-b988-90a87fd71ad1",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<VGame.Battle.Model.EPuppetFollowMode>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "bb5208cb-86cd-4395-83ca-250e3f9578ab",
+        "_targetPortID": "mode",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "Out",
+        "_targetPortID": "5a88cd95-17df-44e7-ab62-651db5e8c457",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<Game.Base.UniScript.IUniAgent>",
+        "sourceNodeID": 3,
+        "_sourcePortID": "Value",
+        "_targetPortID": "Owner",
+        "targetNodeID": 1
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 90007001,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

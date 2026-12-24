@@ -1,0 +1,30 @@
+namespace cfg.action
+{
+	public enum EActionType
+	{
+		None,
+		Idle,
+		Run,
+		NormalAttack,
+		Hurt,
+		Stiff,
+		Float,
+		Lie,
+		GetUp,
+		Dodge,
+		Parry,
+		Sprint,
+		PerformAttack,
+		PerformHurt,
+		Dead,
+		ChangeAtkNew,
+		ChangeAtkOld,
+		ChangeDefNew,
+		ChangeDefOld,
+		BreakDefense,
+		ForceChange,
+		SwordPlay,
+		Host,
+		CrushHurt
+	}
+}

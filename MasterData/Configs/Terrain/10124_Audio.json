@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "id": 10124,
+  "audios": [
+    {
+      "pos": {
+        "x": 3.571000099182129,
+        "y": -2.7860000133514404,
+        "z": -9.871000289916992
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "soundBank": "amb_scene_inside",
+      "soundEvent": "Play_amb_scene_inside_restaurant_inside",
+      "triggerType": 0,
+      "loopEnabled": true,
+      "loopCount": 0,
+      "loopDelayMs": 0,
+      "stopOnSceneLeave": true,
+      "stopFadeTimeMs": -1,
+      "fadeCurveType": 4,
+      "clickColliderCenter": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "clickColliderSize": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    }
+  ]
+}

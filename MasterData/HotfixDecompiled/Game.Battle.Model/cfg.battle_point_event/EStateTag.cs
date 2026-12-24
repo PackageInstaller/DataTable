@@ -1,0 +1,37 @@
+namespace cfg.battle_point_event
+{
+	public enum EStateTag
+	{
+		Default,
+		PerformAttack,
+		CounterAttack,
+		BeginCircle,
+		DefenderRecovery,
+		HitFly,
+		BackHit,
+		Hurt,
+		Stun,
+		Rage,
+		QuickSwitch,
+		BDodge,
+		BFarDodge,
+		BJumpDodge,
+		FJumpDodge,
+		LDodge,
+		LFarDodge,
+		RDodge,
+		RFarDodge,
+		BreakDefence,
+		GroundBlock,
+		BlockRecovery,
+		SOLORound,
+		XTPursuit,
+		ComboATag1,
+		ComboATag2,
+		BreakDefenceDelay,
+		FlyBlock,
+		GPRoundBeginTag,
+		Recovery,
+		CanCounter
+	}
+}

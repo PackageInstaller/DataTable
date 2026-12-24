@@ -1,0 +1,612 @@
+{
+  "root": [
+    {
+      "assemblyName": "Sirenix.Serialization",
+      "nameSpace": "Sirenix.Serialization",
+      "className": "UnitySerializationInitializer",
+      "methodName": "InitializeRuntime",
+      "loadTypes": 1,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Sirenix.Serialization",
+      "nameSpace": "Sirenix.Serialization.Utilities",
+      "className": "UnityVersion",
+      "methodName": "EnsureLoaded",
+      "loadTypes": 1,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Sirenix.Utilities",
+      "nameSpace": "Sirenix.Utilities",
+      "className": "UnityVersion",
+      "methodName": "EnsureLoaded",
+      "loadTypes": 1,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Assembly-CSharp",
+      "nameSpace": "UPRProfiler",
+      "className": "PackageLoad",
+      "methodName": "OnStartGame",
+      "loadTypes": 3,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Cinemachine",
+      "nameSpace": "Cinemachine",
+      "className": "CinemachineStoryboard",
+      "methodName": "InitializeModule",
+      "loadTypes": 0,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Cinemachine",
+      "nameSpace": "Cinemachine",
+      "className": "CinemachineCore",
+      "methodName": "InitializeModule",
+      "loadTypes": 0,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Cinemachine",
+      "nameSpace": "Cinemachine",
+      "className": "UpdateTracker",
+      "methodName": "InitializeModule",
+      "loadTypes": 0,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Cinemachine",
+      "nameSpace": "Cinemachine",
+      "className": "CinemachineImpulseManager",
+      "methodName": "InitializeModule",
+      "loadTypes": 0,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Cinemachine",
+      "nameSpace": "Cinemachine.PostFX",
+      "className": "CinemachinePostProcessing",
+      "methodName": "InitializeModule",
+      "loadTypes": 0,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Cinemachine",
+      "nameSpace": "Cinemachine.PostFX",
+      "className": "CinemachineVolumeSettings",
+      "methodName": "InitializeModule",
+      "loadTypes": 0,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "com.nomnom.raycast-visualization",
+      "nameSpace": "Nomnom.RaycastVisualization",
+      "className": "VisualPhysics",
+      "methodName": "OnLoad",
+      "loadTypes": 1,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "com.vgame.autoperf.Runtime",
+      "nameSpace": "VGame.AutoPerf",
+      "className": "AutoPerfBootReflection",
+      "methodName": "ResetCache",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "com.vgame.autoperf.Runtime",
+      "nameSpace": "VGame.AutoPerf",
+      "className": "CutscenePerfController",
+      "methodName": "ResetPoolObjectReflectionCache",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "com.vgame.autoperf.Runtime",
+      "nameSpace": "VGame.AutoPerf.PrefabProfiler",
+      "className": "HotfixDllLoader",
+      "methodName": "ResetState",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "com.vgame.autotest.Runtime",
+      "nameSpace": "VGame.AutoTest",
+      "className": "AutoTestBootListener",
+      "methodName": "Arm",
+      "loadTypes": 0,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "com.vgame.autotest.Runtime",
+      "nameSpace": "VGame.AutoTest",
+      "className": "CommandLineTrigger",
+      "methodName": "Initialize",
+      "loadTypes": 0,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "com.vgame.autotest.Runtime",
+      "nameSpace": "VGame.AutoTest.Testing",
+      "className": "VirtualInputState",
+      "methodName": "DomainReloadReset",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "CriMw.CriWare.AV1.Runtime",
+      "nameSpace": "CriWare",
+      "className": "CriManaAV1",
+      "methodName": "RegisterAV1DecoderSetup",
+      "loadTypes": 2,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "CriMw.CriWare.Vp9.Runtime",
+      "nameSpace": "CriWare",
+      "className": "CriManaVp9",
+      "methodName": "RegisterVp9DecoderSetup",
+      "loadTypes": 2,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "endel.nativewebsocket",
+      "nameSpace": "",
+      "className": "MainThreadUtil",
+      "methodName": "Setup",
+      "loadTypes": 1,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.Base",
+      "nameSpace": "Game.Base.UniScript.CanvasCore.Services",
+      "className": "Threader",
+      "methodName": "InitPlayer",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.Core",
+      "nameSpace": "ET",
+      "className": "ThreadBoundary",
+      "methodName": "CaptureMainThread",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.FunctionView",
+      "nameSpace": "VGame.FunctionView",
+      "className": "ClientEntryViewEvent",
+      "methodName": "InitOnLoad",
+      "loadTypes": 0,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.Index",
+      "nameSpace": "Index",
+      "className": "ClientBridge",
+      "methodName": "PrepareRuntimeRendering",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.ModelView",
+      "nameSpace": "StoryFlowSequencer",
+      "className": "StoryFlowSequencerProjectConfigBootstrap",
+      "methodName": "RegisterRuntimeDelegates",
+      "loadTypes": 1,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.ModelView",
+      "nameSpace": "StoryFlowSequencer",
+      "className": "StoryFlowCutsceneContinuityBridge",
+      "methodName": "ResetRuntimeState",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.ModelView",
+      "nameSpace": "StoryFlowSequencer",
+      "className": "StoryFlowSceneAnchorIntegration",
+      "methodName": "InitializeOnLoadRuntime",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.ModelView",
+      "nameSpace": "StoryFlowSequencer",
+      "className": "StoryFlowCameraManager",
+      "methodName": "RegisterCharacterSceneQueries",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.ModelView",
+      "nameSpace": "StoryFlowSequencer",
+      "className": "StoryFlowCharacterManager",
+      "methodName": "RegisterCharacterSceneQueries",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.ModelView",
+      "nameSpace": "StoryFlowSequencer",
+      "className": "StoryFlowSceneManager",
+      "methodName": "RecoverInstanceAfterDomainReload",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.ModelView",
+      "nameSpace": "StoryFlowSequencer",
+      "className": "StoryFlowSubmissionSourceRegistry",
+      "methodName": "ResetOnLoad",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.ModelView",
+      "nameSpace": "VGame.ModelView.Profile.PlatformPerformance",
+      "className": "ResolutionModule",
+      "methodName": "RegisterHooks",
+      "loadTypes": 1,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.Mono",
+      "nameSpace": "VGame.Mono",
+      "className": "StorageSpaceManager",
+      "methodName": "Initialize",
+      "loadTypes": 0,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.Mono",
+      "nameSpace": "VGame.Mono.VFX",
+      "className": "EffectCharCounter",
+      "methodName": "ResetActiveCount",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.Mono",
+      "nameSpace": "VGame.Mono.Graphics",
+      "className": "UIAnimationAssistant",
+      "methodName": "PrewarmRuntimeMaterialPoolOnStartup",
+      "loadTypes": 1,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.Mono",
+      "nameSpace": "VGame.Mono.MagCloth",
+      "className": "MagClothColliderRouter",
+      "methodName": "ResetStaticState",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.Mono",
+      "nameSpace": "",
+      "className": "__JobReflectionRegistrationOutput__917679212",
+      "methodName": "EarlyInit",
+      "loadTypes": 2,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.RenderCore.Extends",
+      "nameSpace": "",
+      "className": "__JobReflectionRegistrationOutput__351137194",
+      "methodName": "EarlyInit",
+      "loadTypes": 2,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.RenderCore.Runtime",
+      "nameSpace": "VGame",
+      "className": "ScenePropBrightnessManager",
+      "methodName": "ResetStatics",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.RenderCore.Runtime",
+      "nameSpace": "VGame.RenderCore",
+      "className": "RenderAssetLoader",
+      "methodName": "ResetStatics",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.RenderCore.Runtime",
+      "nameSpace": "VGame.RenderCore",
+      "className": "SoftwareOcclusionManager",
+      "methodName": "ResetStatics",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.RenderCore.Runtime",
+      "nameSpace": "VGame.RenderCore",
+      "className": "SoftwareOcclusionStatisticsOverlay",
+      "methodName": "ResetStatics",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.RenderCore.Runtime",
+      "nameSpace": "VGame.RenderCore.DynamicSmear",
+      "className": "DynamicSmearRuntime",
+      "methodName": "UninstallLoop",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.RenderCore.Runtime",
+      "nameSpace": "VGame.Rendering",
+      "className": "SeparateUIFeature",
+      "methodName": "ResetRuntimeState",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.RenderCore.Runtime",
+      "nameSpace": "",
+      "className": "__JobReflectionRegistrationOutput__2768998805",
+      "methodName": "EarlyInit",
+      "loadTypes": 2,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.TranslucentImage",
+      "nameSpace": "",
+      "className": "__JobReflectionRegistrationOutput__3469572975",
+      "methodName": "EarlyInit",
+      "loadTypes": 2,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Game.UI.Function",
+      "nameSpace": "VGame.YIUI",
+      "className": "NewbieGuideLayerBlockRegistrar",
+      "methodName": "Register",
+      "loadTypes": 1,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "MagicaClothV2",
+      "nameSpace": "MagicaCloth2",
+      "className": "MagicaManager",
+      "methodName": "Initialize",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "MagicaClothV2",
+      "nameSpace": "",
+      "className": "__JobReflectionRegistrationOutput__2449277688",
+      "methodName": "EarlyInit",
+      "loadTypes": 2,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "MLMExtensions",
+      "nameSpace": "",
+      "className": "__JobReflectionRegistrationOutput__140018645",
+      "methodName": "EarlyInit",
+      "loadTypes": 2,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Obfuz.Runtime",
+      "nameSpace": "Obfuz",
+      "className": "ObfuzRuntimeInitialization",
+      "methodName": "Initialize",
+      "loadTypes": 2,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Patch",
+      "nameSpace": "Patch",
+      "className": "VGameAkSoundEngineInitialization",
+      "methodName": "Install",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "spine-unity",
+      "nameSpace": "Spine.Unity.AttachmentTools",
+      "className": "AtlasUtilities",
+      "methodName": "Init",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "StompyRobot",
+      "nameSpace": "",
+      "className": "SROptions",
+      "methodName": "OnStartup",
+      "loadTypes": 0,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "StompyRobot.SRDebugger",
+      "nameSpace": "SRDebugger",
+      "className": "AutoInitialize",
+      "methodName": "OnLoadBeforeScene",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "StompyRobot.SRDebugger",
+      "nameSpace": "SRDebugger",
+      "className": "AutoInitialize",
+      "methodName": "OnLoad",
+      "loadTypes": 0,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "StompyRobot.SRF",
+      "nameSpace": "SRF",
+      "className": "Hierarchy",
+      "methodName": "RuntimeInitialize",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "UIEffect",
+      "nameSpace": "Coffee.UIEffects",
+      "className": "GraphicConnector",
+      "methodName": "Init",
+      "loadTypes": 1,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "uLipSync.Runtime",
+      "nameSpace": "",
+      "className": "__JobReflectionRegistrationOutput__340481661",
+      "methodName": "EarlyInit",
+      "loadTypes": 2,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "uLipSync.Runtime",
+      "nameSpace": "",
+      "className": "$BurstDirectCallInitializer",
+      "methodName": "Initialize",
+      "loadTypes": 2,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "Unity.Burst",
+      "nameSpace": "",
+      "className": "$BurstDirectCallInitializer",
+      "methodName": "Initialize",
+      "loadTypes": 2,
+      "isUnityClass": true
+    },
+    {
+      "assemblyName": "Unity.Collections",
+      "nameSpace": "",
+      "className": "__JobReflectionRegistrationOutput__3117285284",
+      "methodName": "EarlyInit",
+      "loadTypes": 2,
+      "isUnityClass": true
+    },
+    {
+      "assemblyName": "Unity.Collections",
+      "nameSpace": "",
+      "className": "$BurstDirectCallInitializer",
+      "methodName": "Initialize",
+      "loadTypes": 2,
+      "isUnityClass": true
+    },
+    {
+      "assemblyName": "Unity.InputSystem",
+      "nameSpace": "UnityEngine.InputSystem",
+      "className": "InputSystem",
+      "methodName": "RunInitializeInPlayer",
+      "loadTypes": 4,
+      "isUnityClass": true
+    },
+    {
+      "assemblyName": "Unity.InputSystem",
+      "nameSpace": "UnityEngine.InputSystem",
+      "className": "InputSystem",
+      "methodName": "RunInitialUpdate",
+      "loadTypes": 1,
+      "isUnityClass": true
+    },
+    {
+      "assemblyName": "Unity.MemoryProfiler",
+      "nameSpace": "Unity.MemoryProfiler",
+      "className": "MetadataInjector",
+      "methodName": "PlayerInitMetadata",
+      "loadTypes": 3,
+      "isUnityClass": true
+    },
+    {
+      "assemblyName": "Unity.RemoteFileExplorer",
+      "nameSpace": "RemoteFileExplorer",
+      "className": "Robot",
+      "methodName": "InitRemoteFileExplorer",
+      "loadTypes": 0,
+      "isUnityClass": true
+    },
+    {
+      "assemblyName": "Unity.RenderPipelines.Core.Runtime",
+      "nameSpace": "UnityEngine.Experimental.Rendering",
+      "className": "XRSystem",
+      "methodName": "XRSystemInit",
+      "loadTypes": 3,
+      "isUnityClass": true
+    },
+    {
+      "assemblyName": "Unity.RenderPipelines.Core.Runtime",
+      "nameSpace": "UnityEngine.Rendering",
+      "className": "DebugUpdater",
+      "methodName": "RuntimeInit",
+      "loadTypes": 0,
+      "isUnityClass": true
+    },
+    {
+      "assemblyName": "Unity.RenderPipelines.Universal.Runtime",
+      "nameSpace": "UnityEngine.Rendering.Universal",
+      "className": "SGSR2Upscaler",
+      "methodName": "AutoRegister",
+      "loadTypes": 4,
+      "isUnityClass": true
+    },
+    {
+      "assemblyName": "Unity.RenderPipelines.Universal.Runtime",
+      "nameSpace": "",
+      "className": "__JobReflectionRegistrationOutput__1049251907",
+      "methodName": "EarlyInit",
+      "loadTypes": 2,
+      "isUnityClass": true
+    },
+    {
+      "assemblyName": "Unity.ResourceManager",
+      "nameSpace": "UnityEngine.ResourceManagement.ResourceProviders",
+      "className": "AssetBundleProvider",
+      "methodName": "Init",
+      "loadTypes": 4,
+      "isUnityClass": true
+    },
+    {
+      "assemblyName": "Unity.Splines",
+      "nameSpace": "",
+      "className": "__JobReflectionRegistrationOutput__1148283785",
+      "methodName": "EarlyInit",
+      "loadTypes": 2,
+      "isUnityClass": true
+    },
+    {
+      "assemblyName": "VivoGameSDK.Runtime",
+      "nameSpace": "VivoSdkAsset",
+      "className": "VivoGameSdkLauncher",
+      "methodName": "ResetStatics",
+      "loadTypes": 4,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "VivoGameSDK.Runtime",
+      "nameSpace": "Plugins.vivoGameSDK.Runtime",
+      "className": "VGReverseVelocityConverter",
+      "methodName": "AutoInitialize",
+      "loadTypes": 0,
+      "isUnityClass": false
+    },
+    {
+      "assemblyName": "YIUIFramework",
+      "nameSpace": "YIUIFramework",
+      "className": "AutoListPool",
+      "methodName": "OnLoad",
+      "loadTypes": 1,
+      "isUnityClass": false
+    }
+  ]
+}

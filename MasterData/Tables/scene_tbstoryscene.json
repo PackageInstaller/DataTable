@@ -1,0 +1,752 @@
+[
+  {
+    "id": 100,
+    "scene_reskey": "Scenes/InBattle/101_Bases_Demo/101_baseroom_3state_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/Bases_env/bases_env_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "无特殊光照"
+  },
+  {
+    "id": 100101,
+    "scene_reskey": "Scenes/InBattle/101_Bases_Demo/101_baseroom_3state_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/Bases_env/bases_env_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "带A转C光照"
+  },
+  {
+    "id": 100105,
+    "scene_reskey": "Scenes/InBattle/113_RestArea/113_RestArea_night_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/RestArea_night/RestArea_night_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "二楼休息室"
+  },
+  {
+    "id": 100110,
+    "scene_reskey": "Scenes/InBattle/109_DrawingRoom/109_DrawingRoom_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/109_DrawingRoom/109_DrawingRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "照片墙"
+  },
+  {
+    "id": 100112,
+    "scene_reskey": "Scenes/InBattle/101_Bases_Demo/101_baseroom_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/Bases_env/101_Bases_Demo_All_Variant_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "完整基地一楼"
+  },
+  {
+    "id": 100115,
+    "scene_reskey": "Scenes/InBattle/121_PressRoom/121_PressRoom_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/121_PressRoom/121_PressRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "采访间"
+  },
+  {
+    "id": 100131,
+    "scene_reskey": "Scenes/InBattle/121_PressRoom/121_PressRoom_V02_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/121_PressRoom/121_PressRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "采访间-胜利结算单独版"
+  },
+  {
+    "id": 100132,
+    "scene_reskey": "Scenes/InBattle/101_Bases_Demo/101_baseroom_3state_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/Bases_env/101_Bases_Demo_All_Variant_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "完整基地一楼-玩法单独版"
+  },
+  {
+    "id": 100142,
+    "scene_reskey": "Scenes/InBattle/118_PsychologicalRoom/118_PsychologicalRoom_2000301_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/118_PsychologicalRoom_V02_pack/118_PsychologicalRoom_V02_pack_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "心理咨询室_2000301用"
+  },
+  {
+    "id": 100143,
+    "scene_reskey": "Scenes/InBattle/117_Library/117_Library_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/117_Library/117_Library_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "图书馆A类"
+  },
+  {
+    "id": 100144,
+    "scene_reskey": "Scenes/InBattle/103_WaitingRoom/waitingroom_env_v03_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/103_WaitingRoom/103_WaitingRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "备战室（序章专用，别混用）"
+  },
+  {
+    "id": 100145,
+    "scene_reskey": "Scenes/InBattle/121_PressRoom/121_PressRoom_V03_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/121_PressRoom/121_PressRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "采访间A类"
+  },
+  {
+    "id": 100146,
+    "scene_reskey": "Scenes/InBattle/108_Rooftop/108_Rooftop_Night_v02_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/108_roomtop_Night/108_roomtop_Night_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "夜晚天台2"
+  },
+  {
+    "id": 100147,
+    "scene_reskey": "Scenes/InBattle/117_Library/117_Library_2010702_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/117_Library/117_Library_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "图书馆_2010702"
+  },
+  {
+    "id": 100148,
+    "scene_reskey": "Scenes/InBattle/103_WaitingRoom/WaitingRoom_v02_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/103_WaitingRoom/103_WaitingRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "赛后危机"
+  },
+  {
+    "id": 100149,
+    "scene_reskey": "Scenes/InBattle/103_WaitingRoom/103_WaitingRoom_1012_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/103_WaitingRoom/103_WaitingRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "1012"
+  },
+  {
+    "id": 100150,
+    "scene_reskey": "Scenes/InBattle/118_PsychologicalRoom/118_PsychologicalRoom_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/118_PsychologicalRoom_V02_pack/118_PsychologicalRoom_V02_pack_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "心理咨询室_2010702"
+  },
+  {
+    "id": 100151,
+    "scene_reskey": "Scenes/InBattle/111_Street/111_Street_Day_v02_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/111_Street_Day/111_Street_Day_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "白天街道v02"
+  },
+  {
+    "id": 10101,
+    "scene_reskey": "Scenes/InBattle/101_Bases_Demo/101_baseroom_system_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/Bases_env/101_Bases_Demo_All_Variant_picker.prefab",
+      "CEditor/SceneColliders/101_baseroom_collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "基地门口-四人待机"
+  },
+  {
+    "id": 10103,
+    "scene_reskey": "Scenes/InBattle/101_Bases_Demo/101_baseroom_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/Bases_env/101_Bases_Demo_All_Variant_picker.prefab",
+      "CEditor/SceneColliders/101_baseroom_collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "基地-文戏主场景"
+  },
+  {
+    "id": 10104,
+    "scene_reskey": "Scenes/InBattle/101_Bases_Demo/101_baseroom_offline_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/Bases_env/bases_env_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "基地-离线A场景"
+  },
+  {
+    "id": 10105,
+    "scene_reskey": "Scenes/InBattle/103_WaitingRoom/103_WaitingRoom_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/103_WaitingRoom/103_WaitingRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】战备室"
+  },
+  {
+    "id": 10106,
+    "scene_reskey": "Scenes/InBattle/106_Kitchen/106_Kitchen_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/106_Kitchen/106_Kitchen_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】厨房"
+  },
+  {
+    "id": 10108,
+    "scene_reskey": "Scenes/InBattle/108_Rooftop/108_rooftop_system_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/108_roomtop/108_roomtop_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】天台"
+  },
+  {
+    "id": 10109,
+    "scene_reskey": "Scenes/InBattle/108_Rooftop/108_rooftop_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/108_roomtop/108_roomtop_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】天台"
+  },
+  {
+    "id": 10111,
+    "scene_reskey": "Scenes/InBattle/111_Street/111_street_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/111_Street_Day/111_Street_Day_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】街景-文戏"
+  },
+  {
+    "id": 10114,
+    "scene_reskey": "Scenes/InBattle/111_Street/111_street_system_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/111_Street_Day/111_Street_Day_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】街景"
+  },
+  {
+    "id": 10112,
+    "scene_reskey": "Scenes/InBattle/112_TrainingRoom/112_TrainingRoom_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/TrainingRoom/TrainingRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】训练区"
+  },
+  {
+    "id": 10113,
+    "scene_reskey": "Scenes/InBattle/113_RestArea/113_RestArea_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/RestArea_night/RestArea_night_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】二楼休息室"
+  },
+  {
+    "id": 10123,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Qihai_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/123_GeneralRoom/123_GeneralRoom_picker.prefab",
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】七海卧室"
+  },
+  {
+    "id": 10115,
+    "scene_reskey": "Scenes/InBattle/115_FitnessRoom/115_FitnessRoom_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/115_FitnessRoom/115_FitnessRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】健身房"
+  },
+  {
+    "id": 10116,
+    "scene_reskey": "Scenes/InBattle/116_Restaurant/116_Restaurant_inside_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/116_Rsstaurant_inside/116_Restaurant_inside_pack_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】餐厅内部-文戏"
+  },
+  {
+    "id": 10124,
+    "scene_reskey": "Scenes/InBattle/116_Restaurant/116_Restaurant_inside_system_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/116_Rsstaurant_inside/116_Restaurant_inside_pack_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】餐厅内部-系统"
+  },
+  {
+    "id": 10117,
+    "scene_reskey": "Scenes/InBattle/117_Library/117_Library_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/117_Library/117_Library_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】图书馆-文戏"
+  },
+  {
+    "id": 10125,
+    "scene_reskey": "Scenes/InBattle/117_Library/117_Library_system_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/117_Library/117_Library_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】图书馆-系统"
+  },
+  {
+    "id": 10118,
+    "scene_reskey": "Scenes/InBattle/118_PsychologicalRoom/118_PsychologicalRoom_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/118_PsychologicalRoom_V02_pack/118_PsychologicalRoom_V02_pack_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】心理咨询室"
+  },
+  {
+    "id": 10119,
+    "scene_reskey": "Scenes/InBattle/119_Beach/119_Beach_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/119_Beach/119_Beach_pack_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】海滩"
+  },
+  {
+    "id": 10120,
+    "scene_reskey": "Scenes/InBattle/120_RecordingStudio/120_RecordingStudio_system_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/120_RecordingStudio/120_RecordingStudio_day_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】录音室"
+  },
+  {
+    "id": 10121,
+    "scene_reskey": "Scenes/InBattle/121_PressRoom/121_PressRoom_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/121_PressRoom/121_PressRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】采访间"
+  },
+  {
+    "id": 10122,
+    "scene_reskey": "Scenes/InBattle/122_ConferenceRoom/122_ConferenceRoom_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/122_ConferenceRoom/122_ConferenceRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】会议室-文戏"
+  },
+  {
+    "id": 10126,
+    "scene_reskey": "Scenes/InBattle/122_ConferenceRoom/122_ConferenceRoom_offline_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/122_ConferenceRoom/122_ConferenceRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】会议室-离线A"
+  },
+  {
+    "id": 10127,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Tafei_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/123_GeneralRoom/123_GeneralRoom_picker.prefab",
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】卧室-塔菲"
+  },
+  {
+    "id": 10128,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Nalulu_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/123_GeneralRoom/123_GeneralRoom_picker.prefab",
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】卧室-LULU"
+  },
+  {
+    "id": 10129,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Xingtong_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/123_GeneralRoom/123_GeneralRoom_picker.prefab",
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】卧室-星瞳"
+  },
+  {
+    "id": 10136,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Tiandou_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/123_GeneralRoom/123_GeneralRoom_picker.prefab",
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】卧室-恬豆"
+  },
+  {
+    "id": 10137,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Dongaili_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/123_GeneralRoom/123_GeneralRoom_picker.prefab",
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】卧室-东爱璃"
+  },
+  {
+    "id": 10144,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Baishenyao_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/123_GeneralRoom/123_GeneralRoom_picker.prefab",
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】卧室-白神遥"
+  },
+  {
+    "id": 10130,
+    "scene_reskey": "Scenes/InBattle/130_WailingWall/130_WailingWall_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/130_WailingWall/130_WailingWall_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】涂鸦墙-文戏"
+  },
+  {
+    "id": 10145,
+    "scene_reskey": "Scenes/InBattle/130_WailingWall/130_WailingWall_system_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/130_WailingWall/130_WailingWall_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】涂鸦墙"
+  },
+  {
+    "id": 10132,
+    "scene_reskey": "Scenes/InBattle/132_FactoryGate/132_FactoryGate_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/132_FactoryGate/132_FactoryGate_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】工厂大门"
+  },
+  {
+    "id": 10133,
+    "scene_reskey": "Scenes/InBattle/133_FactoryPlatform/133_FactoryPlatform_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/133_FactoryPlatform/133_FactoryPlatform_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】工厂平台-文戏"
+  },
+  {
+    "id": 10134,
+    "scene_reskey": "Scenes/InBattle/134_FactoryInterior/134_Factorylnterior_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/134_FactoryInterior/134_FactoryInterior_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】厂房内景"
+  },
+  {
+    "id": 10135,
+    "scene_reskey": "Scenes/InBattle/135_VenueInterior/135_VenueInterior_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/135_VenueInterior/135_VenueInterior_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】场馆内景"
+  },
+  {
+    "id": 10139,
+    "scene_reskey": "Scenes/InBattle/139_Block/139_Block_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/139_Block/139_Block_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】街区"
+  },
+  {
+    "id": 10157,
+    "scene_reskey": "Scenes/InBattle/139_Block/139_Block_system_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/139_Block/139_Block_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】街区-养成系统"
+  },
+  {
+    "id": 10140,
+    "scene_reskey": "Scenes/InBattle/140_ward/140_Ward_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/140_ward/140_ward_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】病房"
+  },
+  {
+    "id": 10141,
+    "scene_reskey": "Scenes/InBattle/141_Track/141_Track_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/141_Track/141_Track_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】林中铁轨"
+  },
+  {
+    "id": 10142,
+    "scene_reskey": "Scenes/InBattle/142_Doorway/142_Doorway_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/142_Doorway/142_Doorway_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】基地门口"
+  },
+  {
+    "id": 10146,
+    "scene_reskey": "Scenes/InBattle/142_Doorway/142_Doorway_system_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/142_Doorway/142_Doorway_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】基地门口-系统"
+  },
+  {
+    "id": 10147,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_ZaoDaoJi_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/123_GeneralRoom/123_GeneralRoom_picker.prefab",
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】卧室-早稻叽"
+  },
+  {
+    "id": 10148,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_XueGao_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/123_GeneralRoom/123_GeneralRoom_picker.prefab",
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】卧室-雪糕"
+  },
+  {
+    "id": 10149,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_XuanXiaoZhi_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/123_GeneralRoom/123_GeneralRoom_picker.prefab",
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】卧室-宣小纸"
+  },
+  {
+    "id": 10150,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_ZheYuanLuLu_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/123_GeneralRoom/123_GeneralRoom_picker.prefab",
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】卧室-折原露露"
+  },
+  {
+    "id": 10151,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_Shanbao_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/123_GeneralRoom/123_GeneralRoom_picker.prefab",
+      "CEditor/SceneColliders/123_GeneralRoom_Collider.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】卧室-扇宝"
+  },
+  {
+    "id": 10131,
+    "scene_reskey": "Scenes/InBattle/131_SeasideRoad/131_SeasideRoad_seasand_strory_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/131_SeasideRoad_seasand/131_SeasideRoad_seasand_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】海滩公路"
+  },
+  {
+    "id": 10143,
+    "scene_reskey": "Scenes/InBattle/143_WishingTree/143_WishingTree_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/143_WishingTree/143_WishingTree_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】许愿树"
+  },
+  {
+    "id": 10152,
+    "scene_reskey": "Scenes/InBattle/131_SeasideRoad/131_SeasideRoad_tunnel_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/131_SeasideRoad_tunnel/131_SeasideRoad_tunnel_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】海滩隧道"
+  },
+  {
+    "id": 10110,
+    "scene_reskey": "Scenes/InBattle/110_GroupLiveRoom/110_GroupLiveRoom_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/110_GroupLiveRoom/110_GroupLiveRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】团播区"
+  },
+  {
+    "id": 10138,
+    "scene_reskey": "Scenes/InBattle/138_Furnacedoorway/138_Furnacedoorway_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/138_Furnacedoorway/138_Furnacedoorway_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】熔炉门口"
+  },
+  {
+    "id": 10153,
+    "scene_reskey": "Scenes/InBattle/115_FitnessRoom/115_FitnessRoom_system_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/115_FitnessRoom/115_FitnessRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】健身房-系统"
+  },
+  {
+    "id": 10154,
+    "scene_reskey": "Scenes/InBattle/116_Restaurant/116_Restaurant_outside_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/116_Restaurant_outside/116_Restaurant_outside_pack_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】餐厅室外-文戏"
+  },
+  {
+    "id": 80101,
+    "scene_reskey": "Scenes/Battle/204_XGChessboard/204_XGChessboard_bundle.prefab",
+    "additive_scene_reskeys": [],
+    "isDestoryImmediately": false,
+    "comment": "【新】雪糕结算-竹林"
+  },
+  {
+    "id": 10155,
+    "scene_reskey": "Scenes/InBattle/132_FactoryGate/132_FactoryGate_system_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/132_FactoryGate/132_FactoryGate_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】工厂大门-养成系统"
+  },
+  {
+    "id": 10156,
+    "scene_reskey": "Scenes/InBattle/133_FactoryPlatform/133_FactoryPlatform_system_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/133_FactoryPlatform/133_FactoryPlatform_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】工厂平台-养成系统"
+  },
+  {
+    "id": 10158,
+    "scene_reskey": "Scenes/InBattle/134_FactoryInterior/134_Factorylnterior_system_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/134_FactoryInterior/134_FactoryInterior_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】厂房内景-养成系统"
+  },
+  {
+    "id": 10159,
+    "scene_reskey": "Scenes/InBattle/123_GeneralRoom/123_GeneralRoom_XueGao_story_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/123_GeneralRoom/123_GeneralRoom_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】卧室-凌乱雪糕房间"
+  },
+  {
+    "id": 10160,
+    "scene_reskey": "Scenes/InBattle/101_Bases_Demo/101_baseroom_atoc_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/Bases_env/101_Bases_Demo_All_Variant_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】基地-A转C专用"
+  },
+  {
+    "id": 10161,
+    "scene_reskey": "Scenes/InBattle/101_Bases_Demo/101_baseroom_story_old_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/Bases_env/101_Bases_Demo_All_Variant_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】基地-老A转C专用"
+  },
+  {
+    "id": 10162,
+    "scene_reskey": "Scenes/InBattle/101_Bases_Demo/101_baseroom_story_new_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/Bases_env/101_Bases_Demo_All_Variant_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】基地-新A转C专用"
+  },
+  {
+    "id": 10163,
+    "scene_reskey": "Scenes/InBattle/138_Furnacedoorway/138_Furnacedoorway_system_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/138_Furnacedoorway/138_Furnacedoorway_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】熔炉门口-养成系统"
+  },
+  {
+    "id": 10164,
+    "scene_reskey": "Scenes/InBattle/101_Bases_Demo/101_Bases_Demo_living01_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/Bases_env/101_Bases_Demo_All_Variant_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】基地-客厅living01"
+  },
+  {
+    "id": 10165,
+    "scene_reskey": "Scenes/InBattle/118_PsychologicalRoom/118_PsychologicalRoom_story_7010304_bundle.prefab",
+    "additive_scene_reskeys": [
+      "Scenes/Story/118_PsychologicalRoom_V02_pack/118_PsychologicalRoom_V02_pack_picker.prefab"
+    ],
+    "isDestoryImmediately": false,
+    "comment": "【新】调查任务心理咨询室"
+  }
+]

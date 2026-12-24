@@ -1,0 +1,67 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6960688480961759279
+  },
+  "m_Name": "StShake_Story_03",
+  "PositionNoise": [
+    {
+      "X": {
+        "Frequency": 0.30000001192092896,
+        "Amplitude": 0.05000000074505806,
+        "Constant": 1
+      },
+      "Y": {
+        "Frequency": 0.4000000059604645,
+        "Amplitude": 0.05000000074505806,
+        "Constant": 1
+      },
+      "Z": {
+        "Frequency": 0.2199999988079071,
+        "Amplitude": 0.05000000074505806,
+        "Constant": 1
+      }
+    }
+  ],
+  "OrientationNoise": [
+    {
+      "X": {
+        "Frequency": 1.0,
+        "Amplitude": 1.0,
+        "Constant": 1
+      },
+      "Y": {
+        "Frequency": 0.0,
+        "Amplitude": 0.0,
+        "Constant": 0
+      },
+      "Z": {
+        "Frequency": 1.0,
+        "Amplitude": 1.0,
+        "Constant": 1
+      }
+    },
+    {
+      "X": {
+        "Frequency": 0.0,
+        "Amplitude": 0.0,
+        "Constant": 0
+      },
+      "Y": {
+        "Frequency": 0.0,
+        "Amplitude": 0.0,
+        "Constant": 0
+      },
+      "Z": {
+        "Frequency": 0.0,
+        "Amplitude": 0.0,
+        "Constant": 0
+      }
+    }
+  ]
+}

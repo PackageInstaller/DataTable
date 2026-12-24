@@ -1,0 +1,13 @@
+global using System;
+global using System.CodeDom.Compiler;
+global using System.Collections.Generic;
+global using System.ComponentModel;
+global using System.Diagnostics;
+global using System.Reflection;
+global using System.Runtime.CompilerServices;
+global using IFix;
+global using IFix.Core;
+global using UnityEngine;
+global using UnityEngine.Events;
+global using UnityEngine.UI;
+global using UnityEngine.UI.ProceduralImage;

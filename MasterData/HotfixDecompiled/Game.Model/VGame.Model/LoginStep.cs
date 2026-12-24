@@ -1,0 +1,39 @@
+namespace VGame.Model
+{
+	public enum LoginStep
+	{
+		None,
+		GameStart,
+		InkLoadingEnd,
+		InkStart,
+		InkMovie1End,
+		InkJoystick,
+		InkAttack,
+		InkEnd,
+		InkMovie2End,
+		AppCheckStart,
+		AppCheckEnd,
+		AppUpdateStart,
+		AppUpdateEnd,
+		ResCheckStart,
+		ResCheckEnd,
+		ResUpdateStart,
+		ResUpdateEnd,
+		MSDKLoginStart,
+		MSDKLoginEnd,
+		ZoneLoginEnd,
+		CGCreateRoleStart,
+		CreateRoleStart,
+		SelectRoleStart,
+		SelectRoleEnd,
+		CDNInitEnd,
+		ILInitEnd,
+		FirstBattleStart,
+		FirstBattleEnd,
+		SecondBattleStart,
+		SecondBattleEnd,
+		CGStart,
+		LuRenJiaBattleStart,
+		LuRenJiaBattleEnd
+	}
+}

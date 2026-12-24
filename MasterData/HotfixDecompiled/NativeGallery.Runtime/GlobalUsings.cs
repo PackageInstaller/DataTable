@@ -1,0 +1,13 @@
+global using System;
+global using System.CodeDom.Compiler;
+global using System.ComponentModel;
+global using System.Diagnostics;
+global using System.Globalization;
+global using System.IO;
+global using System.Reflection;
+global using System.Runtime.CompilerServices;
+global using System.Threading.Tasks;
+global using NativeGalleryNamespace;
+global using UnityEngine;
+global using UnityEngine.Networking;
+global using UnityEngine.Scripting;

@@ -1,0 +1,192 @@
+namespace Vcm.Protocol
+{
+	public sealed class ZoneStreamerMyidolGetReq : IMessage<ZoneStreamerMyidolGetReq>, IMessage, IEquatable<ZoneStreamerMyidolGetReq>, IDeepCloneable<ZoneStreamerMyidolGetReq>, IBufferMessage, IMsg
+	{
+		private static readonly MessageParser<ZoneStreamerMyidolGetReq> _parser = new MessageParser<ZoneStreamerMyidolGetReq>(() => new ZoneStreamerMyidolGetReq());
+
+		private UnknownFieldSet _unknownFields;
+
+		[DebuggerNonUserCode]
+		public static MessageParser<ZoneStreamerMyidolGetReq> Parser => _parser;
+
+		[DebuggerNonUserCode]
+		public static MessageDescriptor Descriptor => ((FileDescriptor)(ModuleMyidolReflection.Descriptor)).MessageTypes[11];
+
+		[DebuggerNonUserCode]
+		MessageDescriptor IMessage.Descriptor => ZoneStreamerMyidolGetReq.Descriptor;
+
+		[DebuggerNonUserCode]
+		public ZoneStreamerMyidolGetReq()
+		{
+		}
+
+		[DebuggerNonUserCode]
+		public ZoneStreamerMyidolGetReq(ZoneStreamerMyidolGetReq other)
+			: this()
+		{
+			_unknownFields = UnknownFieldSet.Clone((UnknownFieldSet)(other._unknownFields));
+		}
+
+		[DebuggerNonUserCode]
+		public ZoneStreamerMyidolGetReq Clone()
+		{
+			return new ZoneStreamerMyidolGetReq(this);
+		}
+
+		[DebuggerNonUserCode]
+		public override bool Equals(object other)
+		{
+			return ((ZoneStreamerMyidolGetReq)(this)).Equals((ZoneStreamerMyidolGetReq)(other as ZoneStreamerMyidolGetReq));
+		}
+
+		[DebuggerNonUserCode]
+		public bool Equals(ZoneStreamerMyidolGetReq other)
+		{
+			int num = ((other != null) ? 0 : 3);
+			while (true)
+			{
+				switch (num)
+				{
+				case 0:
+					num = ((other != this) ? 2 : 1);
+					break;
+				default:
+					return (byte)(0) != 0;
+				case 1:
+					return (byte)ExprUtility.Xor((-2097817526), (-2097817525)) != 0;
+				case 2:
+					return object.Equals(_unknownFields, other._unknownFields);
+				}
+			}
+		}
+
+		[DebuggerNonUserCode]
+		public override int GetHashCode()
+		{
+			int num = 1;
+			int num2 = default;
+			while (true)
+			{
+				switch (num)
+				{
+				case 0:
+					num2 ^= _unknownFields.GetHashCode();
+					break;
+				default:
+					num2 = 1;
+					if (_unknownFields != null)
+					{
+						goto IL_0044;
+					}
+					break;
+				}
+				break;
+				IL_0044:
+				num = 0;
+			}
+			return num2;
+		}
+
+		[DebuggerNonUserCode]
+		public override string ToString()
+		{
+			return JsonFormatter.ToDiagnosticString((IMessage)(this));
+		}
+
+		[DebuggerNonUserCode]
+		public void WriteTo(CodedOutputStream output)
+		{
+			((CodedOutputStream)(output)).WriteRawMessage((IMessage)(this));
+		}
+
+		[DebuggerNonUserCode]
+		unsafe void IBufferMessage.InternalWriteTo(ref WriteContext output)
+		{
+			int num = 1;
+			while (true)
+			{
+				switch (num)
+				{
+				case 0:
+					((UnknownFieldSet)(_unknownFields)).WriteTo(ref output);
+					return;
+				}
+				if (_unknownFields != null)
+				{
+					num = 0;
+					continue;
+				}
+				return;
+			}
+		}
+
+		[DebuggerNonUserCode]
+		public int CalculateSize()
+		{
+			int num = 1;
+			int num2 = default;
+			while (true)
+			{
+				switch (num)
+				{
+				default:
+					num2 = ExprUtility.Multiply((-1691519837), (0));
+					if (_unknownFields != null)
+					{
+						goto IL_005b;
+					}
+					break;
+				case 0:
+					num2 = ExprUtility.Add((num2), (((UnknownFieldSet)(_unknownFields)).CalculateSize()));
+					break;
+				}
+				break;
+				IL_005b:
+				num = 0;
+			}
+			return num2;
+		}
+
+		[DebuggerNonUserCode]
+		public void MergeFrom(ZoneStreamerMyidolGetReq other)
+		{
+			if (other != null)
+			{
+				switch (0)
+				{
+				}
+				_unknownFields = UnknownFieldSet.MergeFrom((UnknownFieldSet)(_unknownFields), (UnknownFieldSet)(other._unknownFields));
+			}
+		}
+
+		[DebuggerNonUserCode]
+		public void MergeFrom(CodedInputStream input)
+		{
+			((CodedInputStream)(input)).ReadRawMessage((IMessage)(this));
+		}
+
+		[DebuggerNonUserCode]
+		unsafe void IBufferMessage.InternalMergeFrom(ref ParseContext input)
+		{
+			while (true)
+			{
+				int num = 1;
+				while (true)
+				{
+					switch (num)
+					{
+					case 1:
+						if (((ParseContext*)((nint)System.Runtime.CompilerServices.Unsafe.AsPointer(ref input)))->ReadTag() != 0)
+						{
+							num = 0;
+							continue;
+						}
+						return;
+					}
+					break;
+				}
+				_unknownFields = UnknownFieldSet.MergeFieldFrom((UnknownFieldSet)(_unknownFields), ref input);
+			}
+		}
+	}
+}

@@ -1,0 +1,32 @@
+namespace Cfg.Attackcombo
+{
+	public enum EChangeExitType
+	{
+		[OriginalName("EChangeExitType_Nan")]
+		Nan,
+		[OriginalName("EChangeExitType_Air")]
+		Air,
+		[OriginalName("EChangeExitType_Side")]
+		Side,
+		[OriginalName("EChangeExitType_Behind")]
+		Behind,
+		[OriginalName("EChangeExitType_Fake")]
+		Fake,
+		[OriginalName("EChangeExitType_PushBack")]
+		PushBack,
+		[OriginalName("EChangeExitType_StoryBackA")]
+		StoryBackA,
+		[OriginalName("EChangeExitType_StoryBackB")]
+		StoryBackB,
+		[OriginalName("EChangeExitType_StoryBackC")]
+		StoryBackC,
+		[OriginalName("EChangeExitType_ZYLLAoyi")]
+		Zyllaoyi,
+		[OriginalName("EChangeExitType_BSYSummon")]
+		Bsysummon,
+		[OriginalName("EChangeExitType_FakeBig")]
+		FakeBig,
+		[OriginalName("EChangeExitType_Max")]
+		Max
+	}
+}

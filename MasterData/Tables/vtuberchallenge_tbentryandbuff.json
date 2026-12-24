@@ -1,0 +1,632 @@
+[
+  {
+    "ID": 1,
+    "Name": "主播挑战赛测试·全队攻击",
+    "Desc": "仅供测试，我方全队攻击力增加100。",
+    "FeatureId": 3000001,
+    "Difficulty": 1,
+    "CellBuffType": 10001,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000101,
+    "Name": "捷豹闭嘴！",
+    "Desc": "雪糕每次成功格挡后，下一次主动招式的伤害提高200%。该效果不叠加，使用后失效。",
+    "FeatureId": 3000101,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000102,
+    "Name": "你被辞退了！",
+    "Desc": "爆点效果影响的爆点分数翻倍。",
+    "FeatureId": 3000102,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000103,
+    "Name": "菲之领域",
+    "Desc": "塔菲在1号位时，会获得攻击力和抗压上限加成。将2、3号位队友的基础攻击力相加，取总和的25%作为塔菲的攻击力加成。抗压上限加成也按同样的方式计算，取两名队友基础抗压上限总和的25%。",
+    "FeatureId": 3000103,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000104,
+    "Name": "兄弟别冲了呀",
+    "Desc": "lulu首次上场时，抗压恢复至上限，本回合普通攻击的伤害提高200%。此次恢复不触发其他恢复效果。",
+    "FeatureId": 3000104,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000105,
+    "Name": "五八怎么不是三十五了",
+    "Desc": "白神遥每次施放主动招式时，有35%的概率使该次招式伤害提高400%。",
+    "FeatureId": 3000105,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000106,
+    "Name": "爱不爱脆鲨",
+    "Desc": "七海每次普通攻击后，都会对同一个目标再造成一次伤害，数值等于这次普通攻击实际造成的总伤害。这段追加伤害不会触发其他追加伤害效果。",
+    "FeatureId": 3000106,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000107,
+    "Name": "你们都欺负我！",
+    "Desc": "恬豆受到敌方招式伤害后，下一次招式的伤害提高100%。该效果不叠加，在该次招式结束后移除。",
+    "FeatureId": 3000107,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000108,
+    "Name": "我有牙了",
+    "Desc": "东爱璃的普通攻击伤害提高100%。",
+    "FeatureId": 3000108,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000109,
+    "Name": "薅叽毛了哟",
+    "Desc": "早稻叽放在芯盒正中央时，攻击力提高200%。如果放在其他位置，只要不贴边，攻击力就会提高100%。",
+    "FeatureId": 3000109,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000110,
+    "Name": "你才是ShanBao！",
+    "Desc": "扇宝与2名队友相邻时，扇宝和这2名队友的普通攻击伤害提高200%。",
+    "FeatureId": 3000110,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000111,
+    "Name": "我是奶龙",
+    "Desc": "每回合开始时，如果宣小纸在1号位，我方每名角色都会恢复相当于自身抗压上限20%的抗压。当前抗压为0的角色无法获得这次恢复。这次恢复不会触发其他恢复效果。",
+    "FeatureId": 3000111,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000112,
+    "Name": "超管giegie",
+    "Desc": "本场伊万受到的伤害降低20%。",
+    "FeatureId": 3000112,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000113,
+    "Name": "嚓，大哥！",
+    "Desc": "芯盒四角每放置1张心得卡，折原露露造成的伤害提升50%，最多提升200%。",
+    "FeatureId": 3000113,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000114,
+    "Name": "又是娜娜米",
+    "Desc": "同时与星瞳和七海相邻的心得卡，星数提升至该卡的上限。",
+    "FeatureId": 3000114,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000115,
+    "Name": "来根雪糕七七八",
+    "Desc": "每回合开始时，若宣小纸位于1号位，雪糕的积极提高500%，持续至本回合结束。",
+    "FeatureId": 3000115,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000116,
+    "Name": "扣我吧",
+    "Desc": "伊万或扇宝位于2、3号位时，该角色造成的伤害提高200%。",
+    "FeatureId": 3000116,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000117,
+    "Name": "你说的是中文吗",
+    "Desc": "每回合，塔菲和lulu第一次使用主动招式时，都能在招式结算后为我方队伍增加0.5行动值。两人各算1次。",
+    "FeatureId": 3000117,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000118,
+    "Name": "前辈好",
+    "Desc": "与恬豆或七海相邻的心得卡增加5星。若一张卡同时与两人相邻，也只增加5星。",
+    "FeatureId": 3000118,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000119,
+    "Name": "断不了情根",
+    "Desc": "东爱璃换到1号位时，折原露露会回满连携值。折原露露换到1号位时，东爱璃也会回满连携值。两人共用每回合1次的触发机会。这次恢复不会触发其他恢复效果。",
+    "FeatureId": 3000119,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000120,
+    "Name": "我有大平胸",
+    "Desc": "早稻叽和折原露露每回合第一次普通攻击后，都会将自己的格挡、闪避、会心和破招提高到这四项中的最高值。两人分别按触发时各自的属性计算，加成持续到本回合结束。",
+    "FeatureId": 3000120,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000121,
+    "Name": "婚后生活",
+    "Desc": "雪糕位于2、3号位时，造成的伤害提高50%。星瞳每次主动招式结算后，雪糕的连携值恢复至上限，最多触发3次。",
+    "FeatureId": 3000121,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000122,
+    "Name": "小纸不白火",
+    "Desc": "每回合开始时，如果宣小纸或东爱璃在1号位，她在本回合造成的伤害就会提高75%。两人各有1次机会，用过后本场不再触发。",
+    "FeatureId": 3000122,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000123,
+    "Name": "我们是扇豹",
+    "Desc": "扇宝或白神遥在1号位成功格挡后，若另一人位于2、3号位且未退场，则另一人的连携值恢复至上限。每回合双方合计限一次。",
+    "FeatureId": 3000123,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000124,
+    "Name": "你行你上",
+    "Desc": "本场我方1号位角色造成的伤害提高60%。",
+    "FeatureId": 3000124,
+    "Difficulty": -5,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000125,
+    "Name": "我不好说",
+    "Desc": "本场我方唯一角色每次造成的伤害随机变为原值的80%～200%；每次伤害独立取值。",
+    "FeatureId": 3000125,
+    "Difficulty": -10,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000126,
+    "Name": "超级加倍",
+    "Desc": "全部标记格都已解锁时，本场我方全队的格挡、闪避、会心、破招均提高100%。",
+    "FeatureId": 3000126,
+    "Difficulty": -10,
+    "CellBuffType": 40026,
+    "RegionIconTag": "<重点色2>"
+  },
+  {
+    "ID": 3000127,
+    "Name": "全体起立",
+    "Desc": "本场敌方全队的会心提高100%，会心造成的伤害提高50%。",
+    "FeatureId": 3000127,
+    "Difficulty": 15,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000128,
+    "Name": "不烧心",
+    "Desc": "本场我方全队的积极降低40%。",
+    "FeatureId": 3000128,
+    "Difficulty": 20,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000129,
+    "Name": "这集魔了",
+    "Desc": "我方1号位角色普通攻击结束时，谁在敌方1号位，谁的下一次普通攻击伤害就会提高50%。该效果不能叠加，本回合结束时失效。",
+    "FeatureId": 3000129,
+    "Difficulty": 15,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000130,
+    "Name": "拿来吧你",
+    "Desc": "每回合开始时，我方1号位角色暂时失去自身基础攻击力的30%，敌方1号位角色获得等量的攻击力。该效果不能叠加，回合结束时失效。",
+    "FeatureId": 3000130,
+    "Difficulty": 15,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000131,
+    "Name": "你能秒杀我",
+    "Desc": "第1回合，我方全队受到的伤害降低70%。回合结束后失效。",
+    "FeatureId": 3000131,
+    "Difficulty": -5,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000132,
+    "Name": "不关我事",
+    "Desc": "每回合开始时，我方每名未退场角色恢复自身连携上限20%的连携值，不超过上限。",
+    "FeatureId": 3000132,
+    "Difficulty": -5,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000133,
+    "Name": "要来力",
+    "Desc": "每回合结束时，我方2、3号位未退场的角色各恢复抗压。基础恢复量为各自抗压上限的10%，受恢复量修正影响，最多恢复至抗压上限。",
+    "FeatureId": 3000133,
+    "Difficulty": -5,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000134,
+    "Name": "太带派了",
+    "Desc": "本场我方全队攻击力提高60%，受到的伤害提高20%。",
+    "FeatureId": 3000134,
+    "Difficulty": -5,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000135,
+    "Name": "啊对对对",
+    "Desc": "本场敌方2、3号位角色造成的伤害提高80%。",
+    "FeatureId": 3000135,
+    "Difficulty": 15,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000136,
+    "Name": "我也要死吗",
+    "Desc": "我方任一角色退场时，其余未退场队友各损失自身当前抗压的15%。每次退场只触发1次。",
+    "FeatureId": 3000136,
+    "Difficulty": 15,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000137,
+    "Name": "我要验牌",
+    "Desc": "芯盒中心得卡每有一种不同的主属性类型，我方全队格挡、闪避、会心、破招均提高10%，最多提高40%。",
+    "FeatureId": 3000137,
+    "Difficulty": -5,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000138,
+    "Name": "有感觉吗",
+    "Desc": "本场我方角色当前抗压低于自身上限50%时，受到的伤害降低35%；恢复至50%及以上时失效。",
+    "FeatureId": 3000138,
+    "Difficulty": -5,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000139,
+    "Name": "你忍忍呗",
+    "Desc": "本场我方角色受到治疗时，抗压恢复量降低50%。",
+    "FeatureId": 3000139,
+    "Difficulty": 15,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000140,
+    "Name": "懂你意思",
+    "Desc": "我方角色成功格挡后，自身本回合下一次普通攻击的伤害提高50%。该效果不叠加，在该次普通攻击结束后移除。",
+    "FeatureId": 3000140,
+    "Difficulty": -5,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000141,
+    "Name": "看看你的",
+    "Desc": "每回合开始时，我方1号位角色获得攻击力加成，数值等于此时敌方1号位角色基础攻击力的30%。该加成不能叠加，回合结束时失效。",
+    "FeatureId": 3000141,
+    "Difficulty": -5,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000142,
+    "Name": "这集神了",
+    "Desc": "第3回合，我方全队造成的伤害提高100%。回合结束后失效。",
+    "FeatureId": 3000142,
+    "Difficulty": -5,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000143,
+    "Name": "黑子说话",
+    "Desc": "本场我方角色受到会心伤害后，自身攻击力提高50%，持续至本回合结束，不叠加。",
+    "FeatureId": 3000143,
+    "Difficulty": -5,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000144,
+    "Name": "还真是",
+    "Desc": "我方角色受到攻击伤害时，向攻击者反弹实际所受伤害的20%。反弹伤害不会再次触发反弹。",
+    "FeatureId": 3000144,
+    "Difficulty": -5,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000145,
+    "Name": "那很好了",
+    "Desc": "每回合结束时，我方未退场角色各恢复抗压。基础恢复量为各自抗压上限的8%，受恢复量修正影响，最多恢复至抗压上限。",
+    "FeatureId": 3000145,
+    "Difficulty": -5,
+    "CellBuffType": 0,
+    "RegionIconTag": ""
+  },
+  {
+    "ID": 3000146,
+    "Name": "心乱了",
+    "Desc": "本场战斗中，指定区域内的心得卡为相邻的我方角色提供的属性加成减半，特性效果不变。活动区域标记仍按芯盒原有规则加星，属性加成按构筑结算后的星数计算。",
+    "FeatureId": 3000146,
+    "Difficulty": 15,
+    "CellBuffType": 40046,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000147,
+    "Name": "看力竭了",
+    "Desc": "本场指定区域内的我方角色受到的伤害提高25%。",
+    "FeatureId": 3000147,
+    "Difficulty": 15,
+    "CellBuffType": 40047,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000148,
+    "Name": "我不明白",
+    "Desc": "指定区域内的心得卡等级达到5级时，与这张卡相邻的我方角色每回合首次主动招式的伤害降低50%。即使同时与多张符合条件的心得卡相邻，同一角色也只计算一次。",
+    "FeatureId": 3000148,
+    "Difficulty": 15,
+    "CellBuffType": 40048,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000149,
+    "Name": "逗逗你的",
+    "Desc": "指定区域内每存在一种下列类型的心得卡，敌方全队对应的属性提高30%。\n闪避卡提高闪避，破招卡提高破招，会心卡提高会心，格挡卡提高格挡。",
+    "FeatureId": 3000149,
+    "Difficulty": 20,
+    "CellBuffType": 40049,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000150,
+    "Name": "俺不中咧",
+    "Desc": "指定区域内有角色时，本场我方全队造成的伤害降低25%。",
+    "FeatureId": 3000150,
+    "Difficulty": 10,
+    "CellBuffType": 40050,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000151,
+    "Name": "已黑化",
+    "Desc": "指定区域内有未解锁的格子时，本场敌方全队的攻击力提高40%。",
+    "FeatureId": 3000151,
+    "Difficulty": 15,
+    "CellBuffType": 40051,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000152,
+    "Name": "哥哥在吗",
+    "Desc": "指定区域内有角色时，本场我方全队的破招降低35%。",
+    "FeatureId": 3000152,
+    "Difficulty": 10,
+    "CellBuffType": 40052,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000153,
+    "Name": "你先别急",
+    "Desc": "指定区域内有角色时，本场我方意志最高的角色攻击力降低30%。",
+    "FeatureId": 3000153,
+    "Difficulty": 10,
+    "CellBuffType": 40053,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000154,
+    "Name": "白子闭嘴",
+    "Desc": "如果芯盒中有意志达到500的我方角色，该角色每次成功格挡后，敌方1号位角色都会恢复相当于自身抗压上限5%的抗压。每名符合条件的我方角色每场最多触发5次。",
+    "FeatureId": 3000154,
+    "Difficulty": 20,
+    "CellBuffType": 40054,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000155,
+    "Name": "我已急哭",
+    "Desc": "芯盒中逻辑达到500的我方角色每次成功闪避后，敌方队伍都会获得0.25行动值。每名符合条件的我方角色每场最多触发4次。",
+    "FeatureId": 3000155,
+    "Difficulty": 20,
+    "CellBuffType": 40055,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000157,
+    "Name": "贴贴",
+    "Desc": "芯盒中感知达到500的我方角色每次破招后，自己受到的伤害会提高25%，持续到本回合结束。该效果不能叠加，每名符合条件的我方角色每场最多触发5次。",
+    "FeatureId": 3000157,
+    "Difficulty": 20,
+    "CellBuffType": 40057,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000158,
+    "Name": "他真的我哭死",
+    "Desc": "我方角色被敌人直接命中时，敌方1号位角色的攻击力提高10%。每名敌方角色最多叠加3层，即使换到2、3号位也会保留加成，直到本回合结束。",
+    "FeatureId": 3000158,
+    "Difficulty": 20,
+    "CellBuffType": 40058,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000159,
+    "Name": "燃起来了",
+    "Desc": "我方角色每次触发会心后，自身受到的伤害提高10%，持续至本回合结束，最多叠加3层。",
+    "FeatureId": 3000159,
+    "Difficulty": 20,
+    "CellBuffType": 40059,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000160,
+    "Name": "点了",
+    "Desc": "指定区域内的我方角色如果抗压低于自身上限的30%，受到的伤害就会提高30%。",
+    "FeatureId": 3000160,
+    "Difficulty": 10,
+    "CellBuffType": 40060,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000161,
+    "Name": "何意味",
+    "Desc": "战斗开始时，分别比较指定区域内每名我方角色的格挡、闪避、会心和破招。每人最高的那项属性在本场降低30%。如果有多项并列最高，这几项都会降低30%。",
+    "FeatureId": 3000161,
+    "Difficulty": 10,
+    "CellBuffType": 40061,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000162,
+    "Name": "恨海情天",
+    "Desc": "指定区域内的我方角色攻击敌人时，如果敌人的抗压低于其自身上限的30%，本次伤害就会提高30%。",
+    "FeatureId": 3000162,
+    "Difficulty": -5,
+    "CellBuffType": 40062,
+    "RegionIconTag": "<重点色2>"
+  },
+  {
+    "ID": 3000163,
+    "Name": "那我问你",
+    "Desc": "指定区域内的我方角色每次闪避后，下一次招式的伤害提高30%。该效果不叠加，在该次招式结束后移除。",
+    "FeatureId": 3000163,
+    "Difficulty": -5,
+    "CellBuffType": 40063,
+    "RegionIconTag": "<重点色2>"
+  },
+  {
+    "ID": 3000164,
+    "Name": "取关了",
+    "Desc": "本场指定区域内的我方角色位于2、3号位时，造成的伤害降低35%。",
+    "FeatureId": 3000164,
+    "Difficulty": 10,
+    "CellBuffType": 40064,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000165,
+    "Name": "蚌埠住了",
+    "Desc": "本场指定区域内的我方角色格挡降低40%。",
+    "FeatureId": 3000165,
+    "Difficulty": 10,
+    "CellBuffType": 40065,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000166,
+    "Name": "活到头了",
+    "Desc": "指定区域内的我方角色被敌方攻击直接命中后，此时敌方1号位角色恢复抗压，基础恢复量为其自身抗压上限的3%。",
+    "FeatureId": 3000166,
+    "Difficulty": 10,
+    "CellBuffType": 40066,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000167,
+    "Name": "我重生了",
+    "Desc": "本场战斗中，我方第一个抗压降至0的角色会在退场前恢复相当于自身抗压上限30%的抗压，继续战斗。这次不会触发退场效果。全队只能触发1次。如果同一次伤害让多名角色的抗压降至0，按正常结算顺序决定谁能恢复。",
+    "FeatureId": 3000167,
+    "Difficulty": -5,
+    "CellBuffType": 40067,
+    "RegionIconTag": "<重点色2>"
+  },
+  {
+    "ID": 3000168,
+    "Name": "不像演的",
+    "Desc": "指定区域内的每名我方角色每回合首次普通攻击的伤害提高60%。",
+    "FeatureId": 3000168,
+    "Difficulty": -5,
+    "CellBuffType": 40068,
+    "RegionIconTag": "<重点色2>"
+  },
+  {
+    "ID": 3000169,
+    "Name": "很难的啦",
+    "Desc": "指定区域内有心得卡时，本场敌方全队的抗压上限提高30%。",
+    "FeatureId": 3000169,
+    "Difficulty": 20,
+    "CellBuffType": 40069,
+    "RegionIconTag": "<重点色4>"
+  },
+  {
+    "ID": 3000170,
+    "Name": "尊嘟假嘟",
+    "Desc": "每回合开始时，区域内每名我方角色都会随机提高一项对抗属性，可能是格挡、闪避、会心或破招。每人单独随机，选中的属性提高150%，持续到本回合结束。",
+    "FeatureId": 3000170,
+    "Difficulty": -10,
+    "CellBuffType": 40070,
+    "RegionIconTag": "<重点色3>"
+  }
+]

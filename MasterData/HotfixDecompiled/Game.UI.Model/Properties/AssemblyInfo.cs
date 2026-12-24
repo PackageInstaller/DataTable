@@ -1,0 +1,5 @@
+[assembly: CompilationRelaxations(8)]
+[assembly: RuntimeCompatibility(WrapNonExceptionThrows = true)]
+[assembly: Debuggable(DebuggableAttribute.DebuggingModes.IgnoreSymbolStoreSequencePoints)]
+[assembly: AssemblyMetadata("BattleTrace", "inject")]
+[assembly: AssemblyVersion("0.0.0.0")]

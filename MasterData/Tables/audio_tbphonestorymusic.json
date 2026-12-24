@@ -1,0 +1,86 @@
+[
+  {
+    "StoryID": 7010104,
+    "NodeUID": 4773451063358163735,
+    "AudioList": [
+      {
+        "BankName": "music_101",
+        "EventName": "",
+        "StateGroupName": "music_101",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "StoryID": 7010204,
+    "NodeUID": 5209809246735856764,
+    "AudioList": [
+      {
+        "BankName": "music_101",
+        "EventName": "",
+        "StateGroupName": "music_101",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "StoryID": 7010305,
+    "NodeUID": 5006792718547558231,
+    "AudioList": [
+      {
+        "BankName": "music_101",
+        "EventName": "",
+        "StateGroupName": "music_101",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "StoryID": 7010404,
+    "NodeUID": 4957669221488033209,
+    "AudioList": [
+      {
+        "BankName": "music_101",
+        "EventName": "",
+        "StateGroupName": "music_101",
+        "StateName": "none",
+        "StateGroupCheck": false,
+        "StateGroupEvent": ""
+      }
+    ]
+  },
+  {
+    "StoryID": 7010405,
+    "NodeUID": 4613532270964180730,
+    "AudioList": [
+      {
+        "BankName": "music_101",
+        "EventName": "",
+        "StateGroupName": "music_101",
+        "StateName": "music_101_story_investigatecom_01",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_101"
+      }
+    ]
+  },
+  {
+    "StoryID": 7010603,
+    "NodeUID": 5120536418985588093,
+    "AudioList": [
+      {
+        "BankName": "music_101",
+        "EventName": "",
+        "StateGroupName": "music_101",
+        "StateName": "music_101_story_investigatecom_03",
+        "StateGroupCheck": true,
+        "StateGroupEvent": "play_music_101"
+      }
+    ]
+  }
+]

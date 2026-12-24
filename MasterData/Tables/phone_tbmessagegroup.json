@@ -1,0 +1,760 @@
+[
+  {
+    "GroupID": 10001,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 2,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "哈哈哈，我是七海"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 1,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "哈哈哈，我是星瞳"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 10002,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 2,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.ImageMessageData",
+          "Image": "Textures/CultivationStoryBoard/GreenTurtle_2.png"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 1,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.ImageMessageData",
+          "Image": "Textures/CultivationStoryBoard/GreenTurtle_5.png"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 10003,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 2,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.EmojiMessageData",
+          "EmojiID": 10000000
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 1,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.EmojiMessageData",
+          "EmojiID": 10000001
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 10004,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 2,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.LinkMessageData",
+          "LinkImagePath": "Textures/Phone/news.png",
+          "TitleId": 201120301,
+          "ContentId": 201120302,
+          "ShareSourceID": 201120303,
+          "ShareSourceImagePath": "Textures/Phone/huiwen.png",
+          "LinkPreviewImg": "",
+          "LinkLoadTime": 1000
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 1,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.LinkMessageData",
+          "LinkImagePath": "Textures/Phone/huiwen.png",
+          "TitleId": 201120302,
+          "ContentId": 201120303,
+          "ShareSourceID": 201120301,
+          "ShareSourceImagePath": "Textures/Phone/news.png",
+          "LinkPreviewImg": "",
+          "LinkLoadTime": 1000
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 10005,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 2,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.LeaveGroupMessageData",
+          "SystemMessageID": 100001
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 1,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.LeaveGroupMessageData",
+          "SystemMessageID": 100002
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 10006,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 2,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.JoinGroupMessageData",
+          "SystemMessageID": 100001,
+          "JoinMessageID": 100003
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 1,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.JoinGroupMessageData",
+          "SystemMessageID": 100002,
+          "JoinMessageID": 100004
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 10007,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 2,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.RenameGroupMemberMessageData",
+          "SystemMessageID": 100001,
+          "RenameID": 10001
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 1,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.RenameGroupMemberMessageData",
+          "SystemMessageID": 100002,
+          "RenameID": 10002
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 10008,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 2,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.SystemMessageData",
+          "SystemMessageID": 100001
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 1,
+          "ShowOrder": 0
+        },
+        "Value": {
+          "$type": "cfg.Phone.SystemMessageData",
+          "SystemMessageID": 100002
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100050201,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "发现个好玩的事。"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100050202,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.ImageMessageData",
+          "Image": "Textures/CultivationStoryBoard/GreenTurtle_2.png"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100050203,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "红红火火恍恍惚惚哈哈哈哈"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100050204,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "红红火火恍恍惚惚哈哈哈哈"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100050205,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "哪有人会犯这种低级错误的"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100050206,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "离谱"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100050207,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "离谱"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100050208,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "你们看过我们队的芯盒吗？"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100050209,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "一会儿看"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100050210,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "一会儿看"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100070001,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "昨天报纸上那个离谱领队你们还记得吗？"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100070002,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 1,
+          "ShowOrder": 2
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "怎么了？"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 2,
+          "ShowOrder": 2
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "怎么了？"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 3,
+          "ShowOrder": 2
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "怎么了？"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 4,
+          "ShowOrder": 2
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "怎么了？"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 5,
+          "ShowOrder": 2
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "怎么了喵"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 6,
+          "ShowOrder": 2
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "怎么了？"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 7,
+          "ShowOrder": 2
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "怎么了？"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 10,
+          "ShowOrder": 2
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "怎么了？"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 11,
+          "ShowOrder": 2
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "怎么了？"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 13,
+          "ShowOrder": 2
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "怎么了？"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 14,
+          "ShowOrder": 2
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "怎么了？"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 16,
+          "ShowOrder": 2
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "怎么了？"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100070003,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 1,
+          "ShowOrder": 1
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "我感觉我们领队特别像那个人"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 2,
+          "ShowOrder": 1
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "我感觉我们领队特别像那个人"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 3,
+          "ShowOrder": 1
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "我感觉我们领队特别像那个人"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 4,
+          "ShowOrder": 1
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "我感觉我们领队特别像那个人"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 5,
+          "ShowOrder": 1
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "塔菲感觉领队特别像那个人"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 6,
+          "ShowOrder": 1
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "我感觉我们领队特别像那个人"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 7,
+          "ShowOrder": 1
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "我感觉我们领队特别像那个人"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 10,
+          "ShowOrder": 1
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "我感觉我们领队特别像那个人"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 11,
+          "ShowOrder": 1
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "我感觉我们领队特别像那个人"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 13,
+          "ShowOrder": 1
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "我感觉我们领队特别像那个人"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 14,
+          "ShowOrder": 1
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "我感觉我们领队特别像那个人"
+        }
+      },
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionCharacterShowPos",
+          "IpID": 16,
+          "ShowOrder": 1
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "我感觉我们领队特别像那个人"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100070004,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "好像是"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100070005,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "现在领队还没有达成所有参赛条件"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100070006,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "心得卡也没买"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100070007,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "心得卡特性也没堆起来"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100070008,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "和报纸上那个打码的领队照片也像"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100070009,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "确实"
+        }
+      }
+    ]
+  },
+  {
+    "GroupID": 100070010,
+    "MessageList": [
+      {
+        "MessageCondition": {
+          "$type": "cfg.LogicCondition.ConditionNone"
+        },
+        "Value": {
+          "$type": "cfg.Phone.TextMessageData",
+          "Content": "谁把领队拉进我们的小群里来了！"
+        }
+      }
+    ]
+  }
+]

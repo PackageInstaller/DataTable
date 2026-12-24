@@ -1,0 +1,109 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4858397147719785158
+  },
+  "m_Name": "VGameGhostEffectConfigs",
+  "EffectCfgDict": {
+    "m_Keys": [
+      "Eff_Ghost_Hit_Body",
+      "33",
+      "Eff_Ghost_Default_Body",
+      "Eff_common_EvadeL_Back_02",
+      "Eff_common_EvadeL_Back_01",
+      "Eff_common_EvadeL_Back_03"
+    ],
+    "m_Values": [
+      {
+        "ModifyPropertyDict": {
+          "m_Keys": [],
+          "m_Values": []
+        }
+      },
+      {
+        "ModifyPropertyDict": {
+          "m_Keys": [
+            "_Color",
+            "_VFXFresnelRange",
+            "_VFXColorInt"
+          ],
+          "m_Values": [
+            3,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "ModifyPropertyDict": {
+          "m_Keys": [
+            "_Color"
+          ],
+          "m_Values": [
+            3
+          ]
+        }
+      },
+      {
+        "ModifyPropertyDict": {
+          "m_Keys": [
+            "_AlphaCtrl"
+          ],
+          "m_Values": [
+            1
+          ]
+        }
+      },
+      {
+        "ModifyPropertyDict": {
+          "m_Keys": [
+            "_AlphaCtrl"
+          ],
+          "m_Values": [
+            1
+          ]
+        }
+      },
+      {
+        "ModifyPropertyDict": {
+          "m_Keys": [
+            "_AlphaCtrl"
+          ],
+          "m_Values": [
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "EffectMatList": [
+    "VGame_Effect_Ghost_New",
+    "VGame_Effect_Ghost_BeHit",
+    "New Material",
+    "VGame_Effect_Ghost_Canying 1",
+    "VGame_Effect_Ghost_Canying",
+    "VGame_Effect_Ghost_Canying2",
+    "VGame_Effect_Ghost_Canying_01",
+    "VGame_Effect_Ghost_XuanXiaoZhi_2"
+  ],
+  "EffectTimelineList": [
+    "Eff_Ghost_Default_Body",
+    "Eff_Ghost_Hit_Body",
+    "33",
+    "Eff_Ghost_Default_Body 1",
+    "Eff_common_EvadeL_Back_02",
+    "GameObject",
+    "Eff_common_EvadeL_Back_02 1",
+    "Eff_common_EvadeL_Back_New",
+    "Eff_common_EvadeL_Back_01",
+    "Eff_common_EvadeL_Back_03"
+  ],
+  "EffectParticleList": [
+    "Eff_common_EvadeL_Back_02"
+  ]
+}

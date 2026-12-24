@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "id": 100110,
+  "audios": [
+    {
+      "pos": {
+        "x": -4.570000171661377,
+        "y": 1.774999976158142,
+        "z": 3.7639999389648438
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "soundBank": "amb_scene_inside",
+      "soundEvent": "Play_amb_scene_inside_drawingroom",
+      "triggerType": 0,
+      "loopEnabled": true,
+      "loopCount": 0,
+      "loopDelayMs": 0,
+      "stopOnSceneLeave": true,
+      "stopFadeTimeMs": -1,
+      "fadeCurveType": 4,
+      "clickColliderCenter": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "clickColliderSize": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    }
+  ]
+}

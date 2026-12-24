@@ -1,0 +1,538 @@
+[
+  {
+    "ID": 1,
+    "ActID": 1000010,
+    "IPID": 1,
+    "RepelIdlePerform": true,
+    "RepelPersonalPerform": false,
+    "BitSet": 1,
+    "Priority": 10,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010101,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "星瞳-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CFunsCardJudge",
+        "IPID": 1
+      }
+    ]
+  },
+  {
+    "ID": 2,
+    "ActID": 1000010,
+    "IPID": 1,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 1,
+    "Priority": 1,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010101,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "星瞳-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CIpUnlockJudge",
+        "IPID": 1
+      },
+      {
+        "$type": "cfg.MainInterface.CCurActNoneComplete"
+      }
+    ]
+  },
+  {
+    "ID": 3,
+    "ActID": 1000010,
+    "IPID": 2,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 2,
+    "Priority": 10,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010102,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "七海-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CFunsCardJudge",
+        "IPID": 2
+      }
+    ]
+  },
+  {
+    "ID": 4,
+    "ActID": 1000010,
+    "IPID": 2,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 2,
+    "Priority": 1,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010102,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "七海-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CIpUnlockJudge",
+        "IPID": 2
+      },
+      {
+        "$type": "cfg.MainInterface.CCurActNoneComplete"
+      }
+    ]
+  },
+  {
+    "ID": 5,
+    "ActID": 1000010,
+    "IPID": 3,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 3,
+    "Priority": 10,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010103,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "扇宝-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CFunsCardJudge",
+        "IPID": 3
+      }
+    ]
+  },
+  {
+    "ID": 6,
+    "ActID": 1000010,
+    "IPID": 3,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 3,
+    "Priority": 1,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010103,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "扇宝-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CIpUnlockJudge",
+        "IPID": 3
+      },
+      {
+        "$type": "cfg.MainInterface.CCurActNoneComplete"
+      }
+    ]
+  },
+  {
+    "ID": 7,
+    "ActID": 1000010,
+    "IPID": 4,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 4,
+    "Priority": 10,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010104,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "恬豆-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CFunsCardJudge",
+        "IPID": 4
+      }
+    ]
+  },
+  {
+    "ID": 8,
+    "ActID": 1000010,
+    "IPID": 4,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 4,
+    "Priority": 1,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010104,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "恬豆-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CIpUnlockJudge",
+        "IPID": 4
+      },
+      {
+        "$type": "cfg.MainInterface.CCurActNoneComplete"
+      }
+    ]
+  },
+  {
+    "ID": 9,
+    "ActID": 1000010,
+    "IPID": 6,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 5,
+    "Priority": 10,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010106,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "雫るる-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CFunsCardJudge",
+        "IPID": 6
+      }
+    ]
+  },
+  {
+    "ID": 10,
+    "ActID": 1000010,
+    "IPID": 6,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 5,
+    "Priority": 1,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010106,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "雫るる-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CIpUnlockJudge",
+        "IPID": 6
+      },
+      {
+        "$type": "cfg.MainInterface.CCurActNoneComplete"
+      }
+    ]
+  },
+  {
+    "ID": 11,
+    "ActID": 1000010,
+    "IPID": 7,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 6,
+    "Priority": 10,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010107,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "东爱璃-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CFunsCardJudge",
+        "IPID": 7
+      }
+    ]
+  },
+  {
+    "ID": 12,
+    "ActID": 1000010,
+    "IPID": 7,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 6,
+    "Priority": 1,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010107,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "东爱璃-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CIpUnlockJudge",
+        "IPID": 7
+      },
+      {
+        "$type": "cfg.MainInterface.CCurActNoneComplete"
+      }
+    ]
+  },
+  {
+    "ID": 13,
+    "ActID": 1000010,
+    "IPID": 5,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 7,
+    "Priority": 10,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010105,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "塔菲-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CFunsCardJudge",
+        "IPID": 5
+      }
+    ]
+  },
+  {
+    "ID": 14,
+    "ActID": 1000010,
+    "IPID": 5,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 7,
+    "Priority": 1,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010105,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "塔菲-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CIpUnlockJudge",
+        "IPID": 5
+      },
+      {
+        "$type": "cfg.MainInterface.CCurActNoneComplete"
+      }
+    ]
+  },
+  {
+    "ID": 15,
+    "ActID": 1000010,
+    "IPID": 10,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 8,
+    "Priority": 10,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010108,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "白神遥-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CFunsCardJudge",
+        "IPID": 10
+      }
+    ]
+  },
+  {
+    "ID": 16,
+    "ActID": 1000010,
+    "IPID": 10,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 8,
+    "Priority": 1,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010108,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "白神遥-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CIpUnlockJudge",
+        "IPID": 10
+      },
+      {
+        "$type": "cfg.MainInterface.CCurActNoneComplete"
+      }
+    ]
+  },
+  {
+    "ID": 17,
+    "ActID": 1000010,
+    "IPID": 11,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 9,
+    "Priority": 10,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010109,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "早稻叽-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CFunsCardJudge",
+        "IPID": 11
+      }
+    ]
+  },
+  {
+    "ID": 18,
+    "ActID": 1000010,
+    "IPID": 11,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 9,
+    "Priority": 1,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010109,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "早稻叽-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CIpUnlockJudge",
+        "IPID": 11
+      },
+      {
+        "$type": "cfg.MainInterface.CCurActNoneComplete"
+      }
+    ]
+  },
+  {
+    "ID": 19,
+    "ActID": 1000010,
+    "IPID": 16,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 10,
+    "Priority": 10,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010112,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "折原露露-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CFunsCardJudge",
+        "IPID": 16
+      }
+    ]
+  },
+  {
+    "ID": 20,
+    "ActID": 1000010,
+    "IPID": 16,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 10,
+    "Priority": 1,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010112,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "折原露露-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CIpUnlockJudge",
+        "IPID": 16
+      },
+      {
+        "$type": "cfg.MainInterface.CCurActNoneComplete"
+      }
+    ]
+  },
+  {
+    "ID": 21,
+    "ActID": 1000010,
+    "IPID": 13,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 11,
+    "Priority": 10,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010110,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "雪糕-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CFunsCardJudge",
+        "IPID": 13
+      }
+    ]
+  },
+  {
+    "ID": 22,
+    "ActID": 1000010,
+    "IPID": 13,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 11,
+    "Priority": 1,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010110,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "雪糕-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CIpUnlockJudge",
+        "IPID": 13
+      },
+      {
+        "$type": "cfg.MainInterface.CCurActNoneComplete"
+      }
+    ]
+  },
+  {
+    "ID": 23,
+    "ActID": 1000010,
+    "IPID": 14,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 12,
+    "Priority": 10,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010111,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "宣小纸-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CFunsCardJudge",
+        "IPID": 14
+      }
+    ]
+  },
+  {
+    "ID": 24,
+    "ActID": 1000010,
+    "IPID": 14,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 12,
+    "Priority": 1,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010111,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "宣小纸-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CIpUnlockJudge",
+        "IPID": 14
+      },
+      {
+        "$type": "cfg.MainInterface.CCurActNoneComplete"
+      }
+    ]
+  },
+  {
+    "ID": 25,
+    "ActID": 1000010,
+    "IPID": 15,
+    "RepelIdlePerform": false,
+    "RepelPersonalPerform": false,
+    "BitSet": 13,
+    "Priority": 10,
+    "PerformanceID": 0,
+    "AvatarPerformLogicID": 10011,
+    "AvatarTransitionLogicID": 9010113,
+    "StoryLogicId": 0,
+    "AvatarGuideIcon": "伊万-文头像",
+    "JudgeList": [
+      {
+        "$type": "cfg.MainInterface.CFunsCardJudge",
+        "IPID": 15
+      }
+    ]
+  }
+]

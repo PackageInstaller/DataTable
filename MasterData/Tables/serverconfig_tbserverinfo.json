@@ -1,0 +1,1760 @@
+[
+  {
+    "ID": 1,
+    "Type": 0,
+    "Url": "tcp://9.134.132.134:8082",
+    "ZoneList": [
+      {
+        "ZoneID": 11011,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 11012,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21011,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21012,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "DEV-0服【主干实时更新】",
+    "Description": ""
+  },
+  {
+    "ID": 2,
+    "Type": 0,
+    "Url": "tcp://9.134.132.134:9082",
+    "ZoneList": [
+      {
+        "ZoneID": 11021,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 11022,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21021,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21022,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "DEV-1服【主干每日全量更新】",
+    "Description": ""
+  },
+  {
+    "ID": 3,
+    "Type": 0,
+    "Url": "tcp://9.134.132.134:10082",
+    "ZoneList": [
+      {
+        "ZoneID": 11031,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 11032,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21031,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21032,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "DEV-2服【主干每周全量更新】",
+    "Description": ""
+  },
+  {
+    "ID": 4,
+    "Type": 0,
+    "Url": "tcp://9.134.132.134:11082",
+    "ZoneList": [
+      {
+        "ZoneID": 11041,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 11042,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21041,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21042,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "DEV-3服【剧情编辑器专用】",
+    "Description": ""
+  },
+  {
+    "ID": 5,
+    "Type": 0,
+    "Url": "tcp://9.134.132.134:12082",
+    "ZoneList": [
+      {
+        "ZoneID": 11051,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 11052,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21051,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21052,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "DEV-4服【鸿蒙开发专用】",
+    "Description": ""
+  },
+  {
+    "ID": 6,
+    "Type": 0,
+    "Url": "tcp://9.134.132.134:13082",
+    "ZoneList": [
+      {
+        "ZoneID": 11061,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 11062,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21061,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21062,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "DEV-5【release_cbt2实时更新】",
+    "Description": ""
+  },
+  {
+    "ID": 7,
+    "Type": 0,
+    "Url": "tcp://9.134.132.134:14082",
+    "ZoneList": [
+      {
+        "ZoneID": 11071,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 11072,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21071,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21072,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "DEV-6【release_cbt2每日全量更新】",
+    "Description": ""
+  },
+  {
+    "ID": 8,
+    "Type": 0,
+    "Url": "tcp://9.134.132.134:15082",
+    "ZoneList": [
+      {
+        "ZoneID": 11081,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 11082,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21081,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21082,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "DEV-7【release_cbt2每周全量更新】",
+    "Description": ""
+  },
+  {
+    "ID": 9,
+    "Type": 0,
+    "Url": "tcp://9.134.132.134:16082",
+    "ZoneList": [
+      {
+        "ZoneID": 11091,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 11092,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21091,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21092,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "DEV-8",
+    "Description": ""
+  },
+  {
+    "ID": 10,
+    "Type": 0,
+    "Url": "tcp://9.134.132.134:17082",
+    "ZoneList": [
+      {
+        "ZoneID": 11101,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 11102,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21101,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 21102,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "DEV-9",
+    "Description": ""
+  },
+  {
+    "ID": 1001,
+    "Type": 2,
+    "Url": "tcp://9.134.80.4:8082",
+    "ZoneList": [
+      {
+        "ZoneID": 10011,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 10012,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20011,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20012,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "ethaneli个人开发环境",
+    "Description": ""
+  },
+  {
+    "ID": 1002,
+    "Type": 2,
+    "Url": "tcp://9.135.154.144:8082",
+    "ZoneList": [
+      {
+        "ZoneID": 10021,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 10022,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20021,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20022,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "brooksronli个人开发环境",
+    "Description": ""
+  },
+  {
+    "ID": 1003,
+    "Type": 2,
+    "Url": "tcp://21.6.85.197:8082",
+    "ZoneList": [
+      {
+        "ZoneID": 10081,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 10082,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20081,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20082,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "ralfchang个人开发环境",
+    "Description": ""
+  },
+  {
+    "ID": 1004,
+    "Type": 2,
+    "Url": "tcp://21.91.241.192:8082",
+    "ZoneList": [
+      {
+        "ZoneID": 10041,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 10042,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20041,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20042,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "wangyibing个人开发环境",
+    "Description": ""
+  },
+  {
+    "ID": 1006,
+    "Type": 2,
+    "Url": "tcp://21.91.241.192:10082",
+    "ZoneList": [
+      {
+        "ZoneID": 10061,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 10062,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20061,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20062,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "wuyiliang个人开发环境",
+    "Description": ""
+  },
+  {
+    "ID": 1007,
+    "Type": 2,
+    "Url": "tcp://9.135.145.244:8082",
+    "ZoneList": [
+      {
+        "ZoneID": 10071,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 10072,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20071,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20072,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "josephawang个人开发环境",
+    "Description": ""
+  },
+  {
+    "ID": 1005,
+    "Type": 2,
+    "Url": "tcp://21.91.241.192:9082",
+    "ZoneList": [
+      {
+        "ZoneID": 10051,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 10052,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20051,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20052,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "zhanghuahua个人开发环境",
+    "Description": ""
+  },
+  {
+    "ID": 1009,
+    "Type": 2,
+    "Url": "tcp://21.214.48.30:8082",
+    "ZoneList": [
+      {
+        "ZoneID": 10091,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 10092,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20091,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20092,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "quicwang个人开发环境",
+    "Description": ""
+  },
+  {
+    "ID": 1010,
+    "Type": 2,
+    "Url": "tcp://21.130.222.170:8082",
+    "ZoneList": [
+      {
+        "ZoneID": 10101,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 10102,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20101,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 20102,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "xuebeiren个人开发环境",
+    "Description": ""
+  },
+  {
+    "ID": 2001,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10000",
+    "ZoneList": [
+      {
+        "ZoneID": 12011,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12012,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22011,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22012,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-0服【主干实时更新】",
+    "Description": ""
+  },
+  {
+    "ID": 2002,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10001",
+    "ZoneList": [
+      {
+        "ZoneID": 12021,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12022,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22021,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22022,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-1服【主干每日全量更新】",
+    "Description": ""
+  },
+  {
+    "ID": 2003,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10002",
+    "ZoneList": [
+      {
+        "ZoneID": 12031,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12032,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22031,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22032,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 1203,
+    "Name": "IDC-2服【主干每周全量更新】",
+    "Description": ""
+  },
+  {
+    "ID": 2004,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10003",
+    "ZoneList": [
+      {
+        "ZoneID": 12041,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12042,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22041,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22042,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-3服-Trunk服",
+    "Description": ""
+  },
+  {
+    "ID": 2005,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10004",
+    "ZoneList": [
+      {
+        "ZoneID": 12051,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12052,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22051,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22052,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-4服-Trunk服",
+    "Description": ""
+  },
+  {
+    "ID": 2006,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10005",
+    "ZoneList": [
+      {
+        "ZoneID": 12061,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12062,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22061,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22062,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-5服【release_cbt2实时更新】",
+    "Description": ""
+  },
+  {
+    "ID": 2007,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10006",
+    "ZoneList": [
+      {
+        "ZoneID": 12071,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12072,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22071,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22072,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-6服【release_cbt2每日全量更新】",
+    "Description": ""
+  },
+  {
+    "ID": 2008,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10007",
+    "ZoneList": [
+      {
+        "ZoneID": 12081,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12082,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22081,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22082,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-7服【release_cbt2每周全量更新】",
+    "Description": ""
+  },
+  {
+    "ID": 2011,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10010",
+    "ZoneList": [
+      {
+        "ZoneID": 12111,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12112,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22111,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22112,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 1211,
+    "Name": "IDC-10服-cbt2专用服",
+    "Description": ""
+  },
+  {
+    "ID": 2012,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10011",
+    "ZoneList": [
+      {
+        "ZoneID": 12121,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12122,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22121,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22122,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 1212,
+    "Name": "IDC-11服-测试专用服",
+    "Description": ""
+  },
+  {
+    "ID": 2013,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10012",
+    "ZoneList": [
+      {
+        "ZoneID": 12131,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12132,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22131,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22132,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 1213,
+    "Name": "IDC-12服-测试专用服",
+    "Description": ""
+  },
+  {
+    "ID": 2014,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10013",
+    "ZoneList": [
+      {
+        "ZoneID": 12141,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12142,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22141,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22142,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-13服-测试专用服",
+    "Description": ""
+  },
+  {
+    "ID": 2015,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10014",
+    "ZoneList": [
+      {
+        "ZoneID": 12151,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12152,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22151,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22152,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-14服-测试专用服",
+    "Description": ""
+  },
+  {
+    "ID": 2021,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10020",
+    "ZoneList": [
+      {
+        "ZoneID": 12211,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12212,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22211,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22212,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-20服-策划专用服",
+    "Description": ""
+  },
+  {
+    "ID": 2022,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10021",
+    "ZoneList": [
+      {
+        "ZoneID": 12221,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12222,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22221,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22222,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-21服-策划专用服",
+    "Description": ""
+  },
+  {
+    "ID": 2023,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10022",
+    "ZoneList": [
+      {
+        "ZoneID": 12231,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12232,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22231,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22232,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-22服-策划专用服",
+    "Description": ""
+  },
+  {
+    "ID": 2024,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10023",
+    "ZoneList": [
+      {
+        "ZoneID": 12241,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12242,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22241,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22242,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-23服-策划专用服",
+    "Description": ""
+  },
+  {
+    "ID": 2025,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10024",
+    "ZoneList": [
+      {
+        "ZoneID": 12251,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12252,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22251,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22252,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-24服-策划专用服",
+    "Description": ""
+  },
+  {
+    "ID": 2031,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10030",
+    "ZoneList": [
+      {
+        "ZoneID": 12311,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12312,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22311,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22312,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-30服-后台专用服",
+    "Description": ""
+  },
+  {
+    "ID": 2032,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10031",
+    "ZoneList": [
+      {
+        "ZoneID": 12321,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12322,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22321,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22322,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-31服-后台专用服",
+    "Description": ""
+  },
+  {
+    "ID": 2033,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10032",
+    "ZoneList": [
+      {
+        "ZoneID": 12331,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12332,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22331,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22332,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-32服-后台专用服",
+    "Description": ""
+  },
+  {
+    "ID": 2034,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10033",
+    "ZoneList": [
+      {
+        "ZoneID": 12341,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12342,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22341,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22342,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-33服-后台专用服",
+    "Description": ""
+  },
+  {
+    "ID": 2035,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10034",
+    "ZoneList": [
+      {
+        "ZoneID": 12351,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 12352,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22351,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 22352,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "IDC-34服-后台专用服",
+    "Description": ""
+  },
+  {
+    "ID": 3001,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:30001",
+    "ZoneList": [
+      {
+        "ZoneID": 13011,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 13012,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 23011,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 23012,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "版署服(IDC)",
+    "Description": ""
+  },
+  {
+    "ID": 3002,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:30011",
+    "ZoneList": [
+      {
+        "ZoneID": 13021,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 13022,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 23021,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 23022,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "提审服(IDC)",
+    "Description": ""
+  },
+  {
+    "ID": 3011,
+    "Type": 1,
+    "Url": "tcp://test.xh.qq.com:10035",
+    "ZoneList": [
+      {
+        "ZoneID": 13111,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 13222,
+        "Name": "微信二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 23111,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 23112,
+        "Name": "手Q二区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "BW试玩服(IDC)",
+    "Description": ""
+  },
+  {
+    "ID": 4001,
+    "Type": 1,
+    "Url": "tcp://stress.xh.qq.com:12001",
+    "ZoneList": [
+      {
+        "ZoneID": 14001,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 24001,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "压测服(IDC)",
+    "Description": "连接地址是dir地址"
+  },
+  {
+    "ID": 5001,
+    "Type": 1,
+    "Url": "tcp://pre.xh.qq.com:8062",
+    "ZoneList": [
+      {
+        "ZoneID": 15001,
+        "Name": "微信一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      },
+      {
+        "ZoneID": 25001,
+        "Name": "手Q一区",
+        "Status": 0,
+        "RecommendType": 0,
+        "ShowTips": 0
+      }
+    ],
+    "ZoneAreaID": 0,
+    "Name": "预发布服(IDC)",
+    "Description": "连接地址是dir地址"
+  }
+]

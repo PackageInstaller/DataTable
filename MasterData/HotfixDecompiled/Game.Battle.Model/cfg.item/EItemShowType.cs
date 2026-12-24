@@ -1,0 +1,18 @@
+namespace cfg.item
+{
+	public enum EItemShowType
+	{
+		MISC,
+		CONSUMABLE,
+		PACKAGE,
+		SKIN,
+		VTYPE,
+		PROTOCOLCARD,
+		SUPPPROTOCOL,
+		CURRENCY,
+		REFLECTIONCARD,
+		VTYPE_STYLE,
+		DORM_REWARD,
+		GLORY_BADGE
+	}
+}

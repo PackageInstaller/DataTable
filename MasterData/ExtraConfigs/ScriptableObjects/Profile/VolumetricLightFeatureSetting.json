@@ -1,0 +1,85 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7590939166435755483
+  },
+  "m_Name": "VolumetricLightFeatureSetting",
+  "_platformOverrides": [],
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "enable": 1,
+        "scale": 1.0,
+        "forceRGBA32": 0,
+        "stepCount": 0,
+        "enableDepthTex": 1,
+        "quality": 0,
+        "enableNoise": 1,
+        "enableBlur": 1,
+        "enableTime": 1
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "enable": 1,
+        "scale": 0.699999988079071,
+        "forceRGBA32": 0,
+        "stepCount": 0,
+        "enableDepthTex": 1,
+        "quality": 0,
+        "enableNoise": 1,
+        "enableBlur": 1,
+        "enableTime": 1
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "enable": 1,
+        "scale": 0.699999988079071,
+        "forceRGBA32": 0,
+        "stepCount": 1,
+        "enableDepthTex": 1,
+        "quality": 0,
+        "enableNoise": 1,
+        "enableBlur": 1,
+        "enableTime": 1
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "enable": 1,
+        "scale": 0.550000011920929,
+        "forceRGBA32": 1,
+        "stepCount": 2,
+        "enableDepthTex": 1,
+        "quality": 1,
+        "enableNoise": 1,
+        "enableBlur": 1,
+        "enableTime": 1
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "enable": 0,
+        "scale": 0.550000011920929,
+        "forceRGBA32": 1,
+        "stepCount": 2,
+        "enableDepthTex": 0,
+        "quality": 1,
+        "enableNoise": 0,
+        "enableBlur": 0,
+        "enableTime": 0
+      }
+    }
+  ]
+}

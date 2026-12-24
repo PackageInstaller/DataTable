@@ -1,0 +1,36 @@
+namespace cfg.Achievement
+{
+	public enum EBattleSubKey
+	{
+		None,
+		SevenKill,
+		Shoryuken,
+		ContinueAP,
+		DispelCnt,
+		QiShaCnt,
+		PoJunCnt,
+		XinZhiYuanCnt,
+		ShaZhiHaiCnt,
+		TieBiCnt,
+		BaShuaiCnt,
+		DiYaCnt,
+		WuYaCnt,
+		ZhiGaoZhiTaCnt,
+		BuMieZhiTaCnt,
+		TanLanZhiZuiHeal,
+		DaiDuoZhiZuiCnt,
+		YiShenRuJuCnt,
+		YunChouWeiWoCnt,
+		JieDouShiCnt,
+		ShengEnCnt,
+		WangDaoCnt,
+		ZhanDouCnt,
+		NaiDouHeal,
+		ShaZiQianBeiCnt,
+		XinYunBaoBaoCnt,
+		BuMieZhiZhiCnt,
+		ChongFengZhiQiCnt,
+		DaChanJiZiCnt,
+		HaoDaGeCnt
+	}
+}

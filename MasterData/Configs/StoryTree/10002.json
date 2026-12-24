@@ -1,0 +1,365 @@
+{
+  "name": "养成本第一章",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "VGame.ModelView.StoryTreeStartNode",
+        "_UID": "6b793c22-1586-4522-abd1-768d725faef5",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryRefNode",
+        "_UID": "32c0855b-113a-4a1d-b8a2-9a3cd311cb78",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "storyId": 1001101,
+        "StoryLevel": 1,
+        "_portCount": 1,
+        "IsImportant": false,
+        "ForceHorizontalAlign": false,
+        "AlignParentStoryId": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryRefNode",
+        "_UID": "ac28c13d-c567-40cc-b645-eb9e53febc29",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "storyId": 7010101,
+        "StoryLevel": 2,
+        "_portCount": 1,
+        "IsImportant": false,
+        "ForceHorizontalAlign": false,
+        "AlignParentStoryId": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryRefNode",
+        "_UID": "6a315bba-26cb-48e7-93d6-50c031a0226b",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": null,
+        "storyId": 7010103,
+        "StoryLevel": 3,
+        "_portCount": 1,
+        "IsImportant": false,
+        "ForceHorizontalAlign": false,
+        "AlignParentStoryId": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryRefNode",
+        "_UID": "d0c15dcc-d72e-4245-a30e-95b42047cd1d",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "_inputPortValues": null,
+        "storyId": 7010201,
+        "StoryLevel": 4,
+        "_portCount": 1,
+        "IsImportant": false,
+        "ForceHorizontalAlign": false,
+        "AlignParentStoryId": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryRefNode",
+        "_UID": "489b4b38-0b75-43b6-b700-12fbb251e2c0",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 5,
+        "_inputPortValues": null,
+        "storyId": 7010203,
+        "StoryLevel": 5,
+        "_portCount": 1,
+        "IsImportant": false,
+        "ForceHorizontalAlign": false,
+        "AlignParentStoryId": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryRefNode",
+        "_UID": "b542769c-b56e-40b1-b317-ee0f5e29f8dc",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 6,
+        "_inputPortValues": null,
+        "storyId": 7010302,
+        "StoryLevel": 6,
+        "_portCount": 1,
+        "IsImportant": false,
+        "ForceHorizontalAlign": false,
+        "AlignParentStoryId": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryRefNode",
+        "_UID": "c7bc6b16-381b-4a1d-b617-c8040be49c5c",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 7,
+        "_inputPortValues": null,
+        "storyId": 7010303,
+        "StoryLevel": 7,
+        "_portCount": 1,
+        "IsImportant": false,
+        "ForceHorizontalAlign": false,
+        "AlignParentStoryId": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryRefNode",
+        "_UID": "be7dd54a-c071-4323-b534-d1c6d84c3f58",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 8,
+        "_inputPortValues": null,
+        "storyId": 7010304,
+        "StoryLevel": 8,
+        "_portCount": 1,
+        "IsImportant": false,
+        "ForceHorizontalAlign": false,
+        "AlignParentStoryId": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryRefNode",
+        "_UID": "defbd93d-3ea0-4ed8-acfe-8597bc15a7a1",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 9,
+        "_inputPortValues": null,
+        "storyId": 7010402,
+        "StoryLevel": 9,
+        "_portCount": 1,
+        "IsImportant": false,
+        "ForceHorizontalAlign": false,
+        "AlignParentStoryId": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryRefNode",
+        "_UID": "0c7aca14-18be-4053-a575-ae9d0458c563",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 10,
+        "_inputPortValues": null,
+        "storyId": 7010403,
+        "StoryLevel": 10,
+        "_portCount": 1,
+        "IsImportant": false,
+        "ForceHorizontalAlign": false,
+        "AlignParentStoryId": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryRefNode",
+        "_UID": "0ae6128b-1901-4a5d-a350-6710e14e0756",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 11,
+        "_inputPortValues": null,
+        "storyId": 7010501,
+        "StoryLevel": 11,
+        "_portCount": 1,
+        "IsImportant": false,
+        "ForceHorizontalAlign": false,
+        "AlignParentStoryId": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryRefNode",
+        "_UID": "397ef347-caa6-4e62-952b-a310d4248877",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 12,
+        "_inputPortValues": null,
+        "storyId": 7010502,
+        "StoryLevel": 12,
+        "_portCount": 1,
+        "IsImportant": false,
+        "ForceHorizontalAlign": false,
+        "AlignParentStoryId": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryRefNode",
+        "_UID": "ee1368fc-8830-4681-be4c-d2a8eddebf92",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 13,
+        "_inputPortValues": null,
+        "storyId": 7010601,
+        "StoryLevel": 13,
+        "_portCount": 1,
+        "IsImportant": false,
+        "ForceHorizontalAlign": false,
+        "AlignParentStoryId": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryRefNode",
+        "_UID": "62cceccd-8761-426c-8392-98525a888068",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 14,
+        "_inputPortValues": null,
+        "storyId": 7010602,
+        "StoryLevel": 14,
+        "_portCount": 1,
+        "IsImportant": false,
+        "ForceHorizontalAlign": false,
+        "AlignParentStoryId": 0,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.ModelView.StoryTreeEndNode",
+        "_UID": "ddc1ffcf-86dc-4fec-8f3d-96ef4691e71a",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 15,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Out",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 3,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 4,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 5
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 5,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 6
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 6,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 7
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 7,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 8
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 8,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 9
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 9,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 10
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 10,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 11
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 11,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 12
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 12,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 13
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 13,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 14
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 14,
+        "_sourcePortID": "0",
+        "_targetPortID": "In",
+        "targetNodeID": 15
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 10002,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

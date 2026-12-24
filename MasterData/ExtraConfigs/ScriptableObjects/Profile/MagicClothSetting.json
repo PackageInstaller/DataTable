@@ -1,0 +1,211 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2328881011247807794
+  },
+  "m_Name": "MagicClothSetting",
+  "_platformOverrides": [],
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "enable": 1,
+        "simulationFrequency": 120,
+        "maxSimulationCountPerFrame": 4
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "enable": 1,
+        "simulationFrequency": 90,
+        "maxSimulationCountPerFrame": 3
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "enable": 1,
+        "simulationFrequency": 60,
+        "maxSimulationCountPerFrame": 3
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "enable": 1,
+        "simulationFrequency": 45,
+        "maxSimulationCountPerFrame": 2
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "enable": 0,
+        "simulationFrequency": 30,
+        "maxSimulationCountPerFrame": 1
+      }
+    }
+  ],
+  "_battlePC": {
+    "followOutOfBattle": 0,
+    "settingPairs": [
+      {
+        "level": 4,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 120,
+          "maxSimulationCountPerFrame": 4
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 90,
+          "maxSimulationCountPerFrame": 3
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 60,
+          "maxSimulationCountPerFrame": 3
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 45,
+          "maxSimulationCountPerFrame": 2
+        }
+      },
+      {
+        "level": 0,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 30,
+          "maxSimulationCountPerFrame": 1
+        }
+      }
+    ]
+  },
+  "_battleAndroid": {
+    "followOutOfBattle": 0,
+    "settingPairs": [
+      {
+        "level": 4,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 120,
+          "maxSimulationCountPerFrame": 4
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 90,
+          "maxSimulationCountPerFrame": 3
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 60,
+          "maxSimulationCountPerFrame": 3
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 45,
+          "maxSimulationCountPerFrame": 2
+        }
+      },
+      {
+        "level": 0,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 30,
+          "maxSimulationCountPerFrame": 1
+        }
+      }
+    ]
+  },
+  "_battleIOS": {
+    "followOutOfBattle": 0,
+    "settingPairs": [
+      {
+        "level": 4,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 120,
+          "maxSimulationCountPerFrame": 4
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 90,
+          "maxSimulationCountPerFrame": 3
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 60,
+          "maxSimulationCountPerFrame": 3
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 45,
+          "maxSimulationCountPerFrame": 2
+        }
+      },
+      {
+        "level": 0,
+        "data": {
+          "enable": 0,
+          "simulationFrequency": 30,
+          "maxSimulationCountPerFrame": 1
+        }
+      }
+    ]
+  },
+  "_tabletAndroid": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletIOS": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletBattleAndroid": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletBattleIOS": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "data": {
+    "enable": 1,
+    "simulationFrequency": 90,
+    "maxSimulationCountPerFrame": 3
+  }
+}

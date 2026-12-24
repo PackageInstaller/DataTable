@@ -1,0 +1,1567 @@
+[
+  {
+    "IP": 15,
+    "Cam": "Couple_In_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system",
+        "StateName": "music_common_system_charshow_001",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_couple_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 15,
+    "Cam": "Story_In_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wen",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 15,
+    "Cam": "Story_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 15,
+    "Cam": "Battle_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 15,
+    "Cam": "Battle_Loop_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wu",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 15,
+    "Cam": "Battle_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 3,
+    "Cam": "Couple_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_couple_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system",
+        "StateName": "music_common_system_charshow_001",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 3,
+    "Cam": "Story_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wen",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_shanbao_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 3,
+    "Cam": "Story_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 3,
+    "Cam": "Battle_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wu",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_shanbao_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 3,
+    "Cam": "Battle_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 10,
+    "Cam": "Couple_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_couple_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system",
+        "StateName": "music_common_system_charshow_001",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 10,
+    "Cam": "Story_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wen",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_baishenyao_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 10,
+    "Cam": "Story_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 10,
+    "Cam": "Battle_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wu",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_baishenyao_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 10,
+    "Cam": "Battle_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 7,
+    "Cam": "Couple_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_couple_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system",
+        "StateName": "music_common_system_charshow_001",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 7,
+    "Cam": "Story_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wen",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_dongaili_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 7,
+    "Cam": "Story_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 7,
+    "Cam": "Battle_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wu",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_dongaili_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 7,
+    "Cam": "Battle_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 6,
+    "Cam": "Couple_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_couple_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system",
+        "StateName": "music_common_system_charshow_001",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 6,
+    "Cam": "Story_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wen",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_nalulu_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 6,
+    "Cam": "Story_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 6,
+    "Cam": "Battle_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wu",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_nalulu_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 6,
+    "Cam": "Battle_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 2,
+    "Cam": "Couple_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_couple_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system",
+        "StateName": "music_common_system_charshow_001",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 2,
+    "Cam": "Story_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wen",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_qihai_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 2,
+    "Cam": "Story_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 2,
+    "Cam": "Battle_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wu",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_qihai_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 2,
+    "Cam": "Battle_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 5,
+    "Cam": "Couple_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_couple_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system",
+        "StateName": "music_common_system_charshow_001",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 5,
+    "Cam": "Story_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wen",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_tafei_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 5,
+    "Cam": "Story_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 5,
+    "Cam": "Battle_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wu",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_tafei_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 5,
+    "Cam": "Battle_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 4,
+    "Cam": "Couple_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_couple_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system",
+        "StateName": "music_common_system_charshow_001",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 4,
+    "Cam": "Story_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wen",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_tiandou_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 4,
+    "Cam": "Story_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 4,
+    "Cam": "Battle_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wu",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_tiandou_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 4,
+    "Cam": "Battle_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 1,
+    "Cam": "Couple_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_couple_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": true
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system",
+        "StateName": "music_common_system_charshow_001",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 1,
+    "Cam": "Story_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wen",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_xingtong_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 1,
+    "Cam": "Story_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 1,
+    "Cam": "Battle_In_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wu",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_vo_system_xingtong_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 1,
+    "Cam": "Battle_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 14,
+    "Cam": "Couple_In_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system",
+        "StateName": "music_common_system_charshow_001",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_couple_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 14,
+    "Cam": "Story_In_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wen",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Voice",
+        "EventName": "Play_vo_system_xuanxiaozhi_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 14,
+    "Cam": "Story_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 14,
+    "Cam": "Battle_In_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wu",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Voice",
+        "EventName": "Play_vo_system_xuanxiaozhi_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 14,
+    "Cam": "Battle_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 13,
+    "Cam": "Couple_In_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system",
+        "StateName": "music_common_system_charshow_001",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_couple_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 13,
+    "Cam": "Story_In_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wen",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Voice",
+        "EventName": "Play_vo_system_xuegao_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 13,
+    "Cam": "Story_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 13,
+    "Cam": "Battle_In_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wu",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Voice",
+        "EventName": "Play_vo_system_xuegao_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 13,
+    "Cam": "Battle_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 11,
+    "Cam": "Couple_In_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system",
+        "StateName": "music_common_system_charshow_001",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_couple_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 11,
+    "Cam": "Story_In_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wen",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Voice",
+        "EventName": "Play_vo_system_zaodaoji_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 11,
+    "Cam": "Story_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 11,
+    "Cam": "Battle_In_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wu",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Voice",
+        "EventName": "Play_vo_system_zaodaoji_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 11,
+    "Cam": "Battle_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 16,
+    "Cam": "Couple_In_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system",
+        "StateName": "music_common_system_charshow_001",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_couple_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 16,
+    "Cam": "Story_In_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wen",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Voice",
+        "EventName": "Play_vo_system_zheyuanlulu_story_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 16,
+    "Cam": "Story_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_story_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 16,
+    "Cam": "Battle_In_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_wu",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Voice",
+        "EventName": "Play_vo_system_zheyuanlulu_battle_in",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  },
+  {
+    "IP": 16,
+    "Cam": "Battle_Out_Cam",
+    "AudioList": [
+      {
+        "Type": "State",
+        "EventName": "",
+        "StateGroup": "music_common_system_charshow_001",
+        "StateName": "music_common_system_charshow_001_norm",
+        "StopOnLeave": false
+      },
+      {
+        "Type": "Sfx",
+        "EventName": "Play_object_system_char_common_show_battle_out",
+        "StateGroup": "",
+        "StateName": "",
+        "StopOnLeave": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+namespace UnityEngine
+{
+	[NativeHeader("PlatformDependent/iPhonePlayer/IOSScriptBindings.h")]
+	internal sealed class UnhandledExceptionHandler
+	{
+		[RequiredByNativeCode]
+		private static void RegisterUECatcher()
+		{
+			AppDomain.CurrentDomain.UnhandledException += (object sender, UnhandledExceptionEventArgs e) =>
+			{
+				Debug.LogException(e.ExceptionObject as Exception);
+			};
+		}
+	}
+}

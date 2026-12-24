@@ -1,0 +1,62 @@
+[
+  {
+    "LoadingPanelName": "CommonLoadingPanel",
+    "IgnoreHideWait": 0,
+    "IgnoreMinTimeWait": 0,
+    "MinWaitTime": 500
+  },
+  {
+    "LoadingPanelName": "PVPLoadingPanel",
+    "IgnoreHideWait": 0,
+    "IgnoreMinTimeWait": 0,
+    "MinWaitTime": 300
+  },
+  {
+    "LoadingPanelName": "LoadingAnimationPanel",
+    "IgnoreHideWait": 0,
+    "IgnoreMinTimeWait": 0,
+    "MinWaitTime": 2000
+  },
+  {
+    "LoadingPanelName": "SystemErrorPanel",
+    "IgnoreHideWait": 0,
+    "IgnoreMinTimeWait": 0,
+    "MinWaitTime": 4000
+  },
+  {
+    "LoadingPanelName": "BlackScreenLoadingPanel",
+    "IgnoreHideWait": 0,
+    "IgnoreMinTimeWait": 1,
+    "MinWaitTime": 0
+  },
+  {
+    "LoadingPanelName": "ScheduleTransitionPanel",
+    "IgnoreHideWait": 1,
+    "IgnoreMinTimeWait": 1,
+    "MinWaitTime": 0
+  },
+  {
+    "LoadingPanelName": "CultivationDayEntryPanel",
+    "IgnoreHideWait": 0,
+    "IgnoreMinTimeWait": 0,
+    "MinWaitTime": 2000
+  },
+  {
+    "LoadingPanelName": "DayNightSwitchPanel",
+    "IgnoreHideWait": 1,
+    "IgnoreMinTimeWait": 0,
+    "MinWaitTime": 2000
+  },
+  {
+    "LoadingPanelName": "DayNightLoadingPanel",
+    "IgnoreHideWait": 0,
+    "IgnoreMinTimeWait": 0,
+    "MinWaitTime": 500
+  },
+  {
+    "LoadingPanelName": "WhiteScreenLoadingPanel",
+    "IgnoreHideWait": 0,
+    "IgnoreMinTimeWait": 1,
+    "MinWaitTime": 0
+  }
+]

@@ -1,0 +1,1742 @@
+[
+  {
+    "id": 1,
+    "desc": "",
+    "dungeonId": [
+      10
+    ],
+    "priority": 999,
+    "bCanRepeat": true,
+    "selfTeam": [
+      90003001,
+      90007001,
+      90009001
+    ],
+    "enemyTeam": [
+      90006001,
+      90008001
+    ],
+    "fileName": "PV2_NewScript",
+    "condition_list": []
+  },
+  {
+    "id": 2,
+    "desc": "序章第一回合",
+    "dungeonId": [
+      999999
+    ],
+    "priority": 999,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90004001,
+      90003001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chapter0_R1_New",
+    "condition_list": []
+  },
+  {
+    "id": 3,
+    "desc": "序章第2回合",
+    "dungeonId": [
+      999999
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90004001,
+      90003001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chapter0_R2_New_Qihai",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": false,
+        "RoundNum": 2
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "desc": "序章第2回合",
+    "dungeonId": [
+      999999
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90003001,
+      90004001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chapter0_R2_New_XingTong",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": false,
+        "RoundNum": 2
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "desc": "女团故事—PV2—恬豆连携击飞星瞳",
+    "dungeonId": [
+      200002,
+      200003,
+      200004,
+      200005,
+      200006
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90003001
+    ],
+    "enemyTeam": [
+      90008001,
+      90006001
+    ],
+    "fileName": "Chap1_TD_Assist_DAL_Break_XT",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareTeamMemberNumericByVType",
+        "Invert": false,
+        "Nid": 197,
+        "CmpType": 0,
+        "Value": 1.0,
+        "VTypeID": 90006001,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "desc": "女团故事—PV2—nalulu砍飞恬豆的球",
+    "dungeonId": [
+      200002,
+      200003,
+      200004,
+      200005,
+      200006
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90007001
+    ],
+    "enemyTeam": [
+      90008001,
+      90006001
+    ],
+    "fileName": "Chap1_NLL_Counter_TD_Assist",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareTeamMemberNumericByVType",
+        "Invert": false,
+        "Nid": 100,
+        "CmpType": 3,
+        "Value": 1.0,
+        "VTypeID": 90006001,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "desc": "女团故事1——七海斩杀——场上",
+    "dungeonId": [
+      200007
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90004001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap1_QH_Force_End_Game_1",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareTeamMemberNumericByVType",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 5,
+        "Value": 0.14999999990686774,
+        "VTypeID": 90004001,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "desc": "女团故事1——美德——星瞳",
+    "dungeonId": [
+      200009
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90003001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap1_XT_Break",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareTeamMemberNumericByVType",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 0,
+        "Value": 0.0,
+        "VTypeID": 90003001,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "desc": "女团故事1——美德——七海",
+    "dungeonId": [
+      200009
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90004001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap1_QH_Break",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareTeamMemberNumericByVType",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 0,
+        "Value": 0.0,
+        "VTypeID": 90004001,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "desc": "女团故事1——美德——塔菲",
+    "dungeonId": [
+      200009
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90009001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap1_TF_Break",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareTeamMemberNumericByVType",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 0,
+        "Value": 0.0,
+        "VTypeID": 90009001,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "desc": "女团故事1——美德——nalulu",
+    "dungeonId": [
+      200009
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90007001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap1_NLL_Break",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareTeamMemberNumericByVType",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 0,
+        "Value": 0.0,
+        "VTypeID": 90007001,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "desc": "女团故事2—week1—扇宝上勾拳",
+    "dungeonId": [
+      200010
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90005001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_ShanBao_Cut1",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckEnemyCurMemberConfigID",
+        "Invert": true,
+        "ConfigID": [
+          90009001
+        ]
+      },
+      {
+        "$type": "cfg.script.CT_CheckEventState",
+        "Invert": false,
+        "State": [
+          7
+        ],
+        "BEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "desc": "女团故事2—week5—扇宝抓投塔菲",
+    "dungeonId": [
+      200014
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90005001
+    ],
+    "enemyTeam": [
+      90009001
+    ],
+    "fileName": "Chap2_ShanBao_Cut2",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckEventState",
+        "Invert": false,
+        "State": [
+          7
+        ],
+        "BEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "desc": "女团故事2—week5——雪糕1",
+    "dungeonId": [
+      200010
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90011001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_XG_Cut1",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 80,
+        "CmpType": 0,
+        "Value": 100.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "desc": "女团故事2—week5——雪糕2",
+    "dungeonId": [
+      200010
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90011001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_XG_Cut2",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 80,
+        "CmpType": 0,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "desc": "女团故事2—week5——雪糕3",
+    "dungeonId": [
+      200014
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90011001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_XG_Cut3",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 80,
+        "CmpType": 0,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "desc": "女团故事2—week1—折原露露愣神",
+    "dungeonId": [
+      200010
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90010001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_ZYLL_Cut1",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "desc": "女团故事2—week5—折扇早被七杀",
+    "dungeonId": [
+      200014
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90010001,
+      90012001,
+      90005001
+    ],
+    "enemyTeam": [
+      90003001
+    ],
+    "fileName": "Chap2_ZYLL_Cut2",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckRound",
+        "Invert": false,
+        "CheckType": 0,
+        "CmpType": 0,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "desc": "女团故事2—week5—折扇雪被七杀",
+    "dungeonId": [
+      200014
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90010001,
+      90011001,
+      90005001
+    ],
+    "enemyTeam": [
+      90003001
+    ],
+    "fileName": "Chap2_ZYLL_Cut2_B",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckRound",
+        "Invert": false,
+        "CheckType": 0,
+        "CmpType": 0,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "desc": "女团故事2—week5—折早雪被七杀",
+    "dungeonId": [
+      200014
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90010001,
+      90012001,
+      90011001
+    ],
+    "enemyTeam": [
+      90003001
+    ],
+    "fileName": "Chap2_ZYLL_Cut2_C",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckRound",
+        "Invert": false,
+        "CheckType": 0,
+        "CmpType": 0,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "desc": "女团故事2—week1—早稻叽1",
+    "dungeonId": [
+      200010
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90012001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_ZDJ_Cut1",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 80,
+        "CmpType": 2,
+        "Value": 17.5999999998603,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckState",
+        "Invert": false,
+        "Target": 0,
+        "StateList": [
+          10
+        ]
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 20,
+        "CmpType": 2,
+        "Value": 3.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckEnemyCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": [
+          90004001
+        ]
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "desc": "女团故事2—week1—早稻叽1",
+    "dungeonId": [
+      200010
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90012001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_ZDJ_Cut1",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 80,
+        "CmpType": 2,
+        "Value": 17.5999999998603,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckState",
+        "Invert": false,
+        "Target": 0,
+        "StateList": [
+          21
+        ]
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 20,
+        "CmpType": 2,
+        "Value": 3.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckEnemyCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": [
+          90004001
+        ]
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "desc": "女团故事2—week1—早稻叽1",
+    "dungeonId": [
+      200010
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90012001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_ZDJ_Cut1",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 80,
+        "CmpType": 2,
+        "Value": 17.5999999998603,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckState",
+        "Invert": false,
+        "Target": 0,
+        "StateList": [
+          9
+        ]
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 20,
+        "CmpType": 2,
+        "Value": 3.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckEnemyCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": [
+          90004001
+        ]
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "desc": "女团故事2—week1—早稻叽1",
+    "dungeonId": [
+      200010
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90012001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_ZDJ_Cut1_B",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 80,
+        "CmpType": 2,
+        "Value": 17.5999999998603,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckState",
+        "Invert": false,
+        "Target": 0,
+        "StateList": [
+          10
+        ]
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 20,
+        "CmpType": 2,
+        "Value": 3.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckEnemyCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": [
+          90003001
+        ]
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "desc": "女团故事2—week1—早稻叽1",
+    "dungeonId": [
+      200010
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90012001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_ZDJ_Cut1_B",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 80,
+        "CmpType": 2,
+        "Value": 17.5999999998603,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckState",
+        "Invert": false,
+        "Target": 0,
+        "StateList": [
+          21
+        ]
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 20,
+        "CmpType": 2,
+        "Value": 3.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckEnemyCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": [
+          90003001
+        ]
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "desc": "女团故事2—week1—早稻叽1",
+    "dungeonId": [
+      200010
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90012001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_ZDJ_Cut1_B",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 80,
+        "CmpType": 2,
+        "Value": 17.5999999998603,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckState",
+        "Invert": false,
+        "Target": 0,
+        "StateList": [
+          9
+        ]
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 20,
+        "CmpType": 2,
+        "Value": 3.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckEnemyCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": [
+          90003001
+        ]
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "desc": "女团故事2—week1—早稻叽1",
+    "dungeonId": [
+      200010
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90012001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_ZDJ_Cut1_C",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 80,
+        "CmpType": 2,
+        "Value": 17.5999999998603,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckState",
+        "Invert": false,
+        "Target": 0,
+        "StateList": [
+          10
+        ]
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 20,
+        "CmpType": 2,
+        "Value": 3.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckEnemyCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": [
+          90007001
+        ]
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "desc": "女团故事2—week1—早稻叽1",
+    "dungeonId": [
+      200010
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90012001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_ZDJ_Cut1_C",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 80,
+        "CmpType": 2,
+        "Value": 17.5999999998603,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckState",
+        "Invert": false,
+        "Target": 0,
+        "StateList": [
+          21
+        ]
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 20,
+        "CmpType": 2,
+        "Value": 3.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckEnemyCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": [
+          90007001
+        ]
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "desc": "女团故事2—week1—早稻叽1",
+    "dungeonId": [
+      200010
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90012001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_ZDJ_Cut1_C",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 80,
+        "CmpType": 2,
+        "Value": 17.5999999998603,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckState",
+        "Invert": false,
+        "Target": 0,
+        "StateList": [
+          9
+        ]
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 20,
+        "CmpType": 2,
+        "Value": 3.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      },
+      {
+        "$type": "cfg.script.CT_CheckEnemyCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": [
+          90007001
+        ]
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "desc": "女团故事2—week5—早稻叽2",
+    "dungeonId": [
+      200014
+    ],
+    "priority": 998,
+    "bCanRepeat": false,
+    "selfTeam": [
+      90012001,
+      90010001
+    ],
+    "enemyTeam": [],
+    "fileName": "Chap2_ZDJ_Cut2",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckRound",
+        "Invert": false,
+        "CheckType": 0,
+        "CmpType": 0,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckState",
+        "Invert": false,
+        "Target": 0,
+        "StateList": [
+          10
+        ]
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 1,
+        "Value": 0.0,
+        "IsTeam": true,
+        "IsEnemy": true
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 1
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 2
+      },
+      {
+        "$type": "cfg.script.CT_CheckRoundStart",
+        "Invert": true,
+        "RoundNum": 3
+      },
+      {
+        "$type": "cfg.script.CT_CheckExecutant",
+        "Invert": false
+      }
+    ]
+  }
+]

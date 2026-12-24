@@ -1,0 +1,17 @@
+global using System;
+global using System.Collections;
+global using System.Diagnostics;
+global using System.Globalization;
+global using System.IO;
+global using System.Reflection;
+global using System.Runtime.CompilerServices;
+global using System.Runtime.Serialization;
+global using System.Security.Cryptography;
+global using System.Text;
+global using System.Text.RegularExpressions;
+global using System.Threading;
+global using ICSharpCode.SharpZipLib.Checksums;
+global using ICSharpCode.SharpZipLib.Core;
+global using ICSharpCode.SharpZipLib.Encryption;
+global using ICSharpCode.SharpZipLib.Zip.Compression;
+global using ICSharpCode.SharpZipLib.Zip.Compression.Streams;

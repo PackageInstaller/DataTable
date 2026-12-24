@@ -1,0 +1,8611 @@
+[
+  {
+    "ID": 100001,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 4,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200001
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100002,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 3,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200002
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100003,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100004,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 9,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 90001
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200093
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100023,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 10,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200003
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100025,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200005
+    ],
+    "EffectIDList": [
+      100399
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100026,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 5,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200006
+    ],
+    "EffectIDList": [
+      100400
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100027,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200007
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100028,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200008
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100029,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200009
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100030,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200010
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100031,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200011
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100032,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200012
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100033,
+    "NameTextID": 400227,
+    "DescriptionTextID": 400228,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200053
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100034,
+    "NameTextID": 400229,
+    "DescriptionTextID": 400230,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200054
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100035,
+    "NameTextID": 400231,
+    "DescriptionTextID": 400232,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200055
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100036,
+    "NameTextID": 400233,
+    "DescriptionTextID": 400234,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200056
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100037,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100195
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100038,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 4,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200057
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100039,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 4,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200058
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100040,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200059
+    ],
+    "EffectIDList": [
+      100196
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100041,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 9999,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100197
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100042,
+    "NameTextID": 400244,
+    "DescriptionTextID": 400245,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200064",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100043,
+    "NameTextID": 400246,
+    "DescriptionTextID": 400247,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200154",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 0
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      500146
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100044,
+    "NameTextID": 400250,
+    "DescriptionTextID": 400251,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100198
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100045,
+    "NameTextID": 400252,
+    "DescriptionTextID": 400253,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100199
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100046,
+    "NameTextID": 400254,
+    "DescriptionTextID": 400255,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100200
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100047,
+    "NameTextID": 400256,
+    "DescriptionTextID": 400257,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200071",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100201,
+      100202
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100048,
+    "NameTextID": 400382,
+    "DescriptionTextID": 400383,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200071",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 90001
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200075
+    ],
+    "EffectIDList": [
+      100361,
+      100371
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100049,
+    "NameTextID": 400384,
+    "DescriptionTextID": 400385,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200064",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 90001
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200076
+    ],
+    "EffectIDList": [
+      100372,
+      100373
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100050,
+    "NameTextID": 400508,
+    "DescriptionTextID": 400509,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_300019",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 90001
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200097
+    ],
+    "EffectIDList": [
+      100372,
+      100373
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100051,
+    "NameTextID": 400536,
+    "DescriptionTextID": 400537,
+    "Invisible": 1,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100052,
+    "NameTextID": 400541,
+    "DescriptionTextID": 400541,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200100
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100053,
+    "NameTextID": 400542,
+    "DescriptionTextID": 400542,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200101
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100054,
+    "NameTextID": 400543,
+    "DescriptionTextID": 400543,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200102
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100055,
+    "NameTextID": 400544,
+    "DescriptionTextID": 400544,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200103
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100056,
+    "NameTextID": 400545,
+    "DescriptionTextID": 400545,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200104
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100057,
+    "NameTextID": 400546,
+    "DescriptionTextID": 400546,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200105
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100058,
+    "NameTextID": 400547,
+    "DescriptionTextID": 400547,
+    "Invisible": 1,
+    "Duration": 3,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200106
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100059,
+    "NameTextID": 400548,
+    "DescriptionTextID": 400548,
+    "Invisible": 1,
+    "Duration": 3,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 10003
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200107
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100060,
+    "NameTextID": 400557,
+    "DescriptionTextID": 400558,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200111
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 100061,
+    "NameTextID": 400559,
+    "DescriptionTextID": 400560,
+    "Invisible": 1,
+    "Duration": 2,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 199998,
+    "NameTextID": 400540,
+    "DescriptionTextID": 400540,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_199999",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200099
+    ],
+    "EffectIDList": [
+      100003
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 199999,
+    "NameTextID": 400190,
+    "DescriptionTextID": 400191,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_199999",
+    "DefaultUnlock": 0,
+    "ActionPriority": 10,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200013
+    ],
+    "EffectIDList": [
+      100002,
+      100423
+    ],
+    "StatusTagList": [
+      12,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200020,
+    "NameTextID": 400028,
+    "DescriptionTextID": 400098,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200020",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 1
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100004,
+      100005
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200021,
+    "NameTextID": 400029,
+    "DescriptionTextID": 400099,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200021",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 1
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100009,
+      100010
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200022,
+    "NameTextID": 400030,
+    "DescriptionTextID": 400100,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200022",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 1
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100014,
+      100015
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200023,
+    "NameTextID": 400031,
+    "DescriptionTextID": 400101,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200023",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 1
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100019
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200024,
+    "NameTextID": 400032,
+    "DescriptionTextID": 400102,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200024",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 1
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100023,
+      100024
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200025,
+    "NameTextID": 400033,
+    "DescriptionTextID": 400103,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200025",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 1
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100029,
+      100030
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200026,
+    "NameTextID": 400034,
+    "DescriptionTextID": 400104,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200026",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 1
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100034,
+      100266
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200027,
+    "NameTextID": 400035,
+    "DescriptionTextID": 400105,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200027",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 1
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100036,
+      100037
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200028,
+    "NameTextID": 400036,
+    "DescriptionTextID": 400106,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200028",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 1
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200014
+    ],
+    "EffectIDList": [
+      100041,
+      100042,
+      100043,
+      100343
+    ],
+    "StatusTagList": [
+      9,
+      3
+    ]
+  },
+  {
+    "ID": 200029,
+    "NameTextID": 400037,
+    "DescriptionTextID": 400107,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200029",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 1
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200015
+    ],
+    "EffectIDList": [
+      100044,
+      100045,
+      100046
+    ],
+    "StatusTagList": [
+      10,
+      4,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200030,
+    "NameTextID": 400038,
+    "DescriptionTextID": 400108,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200030",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 2
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200016
+    ],
+    "EffectIDList": [
+      100047,
+      100048,
+      100049,
+      100344
+    ],
+    "StatusTagList": [
+      9,
+      3
+    ]
+  },
+  {
+    "ID": 200031,
+    "NameTextID": 400039,
+    "DescriptionTextID": 400109,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200031",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 2
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200017
+    ],
+    "EffectIDList": [
+      100050,
+      100051,
+      100052
+    ],
+    "StatusTagList": [
+      10,
+      4,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200032,
+    "NameTextID": 400040,
+    "DescriptionTextID": 400110,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200032",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 5
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200018
+    ],
+    "EffectIDList": [
+      100053,
+      100054
+    ],
+    "StatusTagList": [
+      9,
+      3
+    ]
+  },
+  {
+    "ID": 200033,
+    "NameTextID": 400041,
+    "DescriptionTextID": 400111,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200033",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 5
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200019
+    ],
+    "EffectIDList": [
+      100055,
+      100056
+    ],
+    "StatusTagList": [
+      10,
+      4,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200034,
+    "NameTextID": 400042,
+    "DescriptionTextID": 400112,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200034",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 6
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200020
+    ],
+    "EffectIDList": [
+      100057,
+      100058,
+      100059
+    ],
+    "StatusTagList": [
+      9,
+      3
+    ]
+  },
+  {
+    "ID": 200035,
+    "NameTextID": 400043,
+    "DescriptionTextID": 400113,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200035",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 6
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200021
+    ],
+    "EffectIDList": [
+      100060,
+      100061
+    ],
+    "StatusTagList": [
+      10,
+      4,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200036,
+    "NameTextID": 400044,
+    "DescriptionTextID": 400114,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200036",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 10
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200022
+    ],
+    "EffectIDList": [
+      100062,
+      100063,
+      100064,
+      100345
+    ],
+    "StatusTagList": [
+      9,
+      3
+    ]
+  },
+  {
+    "ID": 200037,
+    "NameTextID": 400045,
+    "DescriptionTextID": 400115,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200037",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 10
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200023
+    ],
+    "EffectIDList": [
+      100065,
+      100066
+    ],
+    "StatusTagList": [
+      10,
+      4,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200038,
+    "NameTextID": 400046,
+    "DescriptionTextID": 400116,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200038",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 4
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200024
+    ],
+    "EffectIDList": [
+      100067,
+      100068
+    ],
+    "StatusTagList": [
+      9,
+      3
+    ]
+  },
+  {
+    "ID": 200039,
+    "NameTextID": 400047,
+    "DescriptionTextID": 400117,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200039",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 4
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200025
+    ],
+    "EffectIDList": [
+      100069,
+      100070
+    ],
+    "StatusTagList": [
+      10,
+      4,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200040,
+    "NameTextID": 400048,
+    "DescriptionTextID": 400118,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200040",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 3
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200026
+    ],
+    "EffectIDList": [
+      100071,
+      100072
+    ],
+    "StatusTagList": [
+      9,
+      3
+    ]
+  },
+  {
+    "ID": 200041,
+    "NameTextID": 400049,
+    "DescriptionTextID": 400119,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200041",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 3
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200027
+    ],
+    "EffectIDList": [
+      100073,
+      100074
+    ],
+    "StatusTagList": [
+      10,
+      4,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200042,
+    "NameTextID": 400050,
+    "DescriptionTextID": 400120,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200042",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 7
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200028
+    ],
+    "EffectIDList": [
+      100075,
+      100076
+    ],
+    "StatusTagList": [
+      9,
+      3
+    ]
+  },
+  {
+    "ID": 200043,
+    "NameTextID": 400051,
+    "DescriptionTextID": 400121,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200043",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 7
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200029
+    ],
+    "EffectIDList": [
+      100080,
+      100081,
+      100082
+    ],
+    "StatusTagList": [
+      10,
+      4,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200044,
+    "NameTextID": 400052,
+    "DescriptionTextID": 400122,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200044",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100083
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200045,
+    "NameTextID": 400053,
+    "DescriptionTextID": 400123,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200045",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200030
+    ],
+    "EffectIDList": [
+      100084
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200046,
+    "NameTextID": 400054,
+    "DescriptionTextID": 400124,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200046",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200031
+    ],
+    "EffectIDList": [
+      100085
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200047,
+    "NameTextID": 400055,
+    "DescriptionTextID": 400125,
+    "Invisible": 0,
+    "Duration": 4,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200047",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100086,
+      100364,
+      100365
+    ],
+    "StatusTagList": [
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200048,
+    "NameTextID": 400056,
+    "DescriptionTextID": 400126,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200048",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200032
+    ],
+    "EffectIDList": [
+      100087
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200049,
+    "NameTextID": 400057,
+    "DescriptionTextID": 400127,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200049",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200050,
+    "NameTextID": 400058,
+    "DescriptionTextID": 400128,
+    "Invisible": 0,
+    "Duration": 4,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200050",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100089,
+      100090
+    ],
+    "StatusTagList": [
+      13,
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200051,
+    "NameTextID": 400059,
+    "DescriptionTextID": 400129,
+    "Invisible": 0,
+    "Duration": 6,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200051",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100091
+    ],
+    "StatusTagList": [
+      13,
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200052,
+    "NameTextID": 400060,
+    "DescriptionTextID": 400130,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200052",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200033
+    ],
+    "EffectIDList": [
+      100094
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200053,
+    "NameTextID": 400061,
+    "DescriptionTextID": 400131,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200053",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200034
+    ],
+    "EffectIDList": [
+      100095
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200054,
+    "NameTextID": 400062,
+    "DescriptionTextID": 400132,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200054",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200035
+    ],
+    "EffectIDList": [
+      100096
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200055,
+    "NameTextID": 400063,
+    "DescriptionTextID": 400133,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200055",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200036
+    ],
+    "EffectIDList": [
+      100097
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200056,
+    "NameTextID": 400064,
+    "DescriptionTextID": 400134,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200056",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200037
+    ],
+    "EffectIDList": [
+      100098
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200057,
+    "NameTextID": 400065,
+    "DescriptionTextID": 400135,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200057",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200038
+    ],
+    "EffectIDList": [
+      100099
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200058,
+    "NameTextID": 400066,
+    "DescriptionTextID": 400136,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200058",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200039
+    ],
+    "EffectIDList": [
+      100100
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200059,
+    "NameTextID": 400067,
+    "DescriptionTextID": 400137,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200059",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200040
+    ],
+    "EffectIDList": [
+      100101
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200060,
+    "NameTextID": 400068,
+    "DescriptionTextID": 400138,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200060",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100102,
+      100103
+    ],
+    "StatusTagList": [
+      9,
+      3
+    ]
+  },
+  {
+    "ID": 200061,
+    "NameTextID": 400069,
+    "DescriptionTextID": 400139,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100104
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200062,
+    "NameTextID": 400070,
+    "DescriptionTextID": 400140,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200062",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100105
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200063,
+    "NameTextID": 400071,
+    "DescriptionTextID": 400141,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200063",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100106
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200064,
+    "NameTextID": 400072,
+    "DescriptionTextID": 400142,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200064",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100107,
+      100108
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200065,
+    "NameTextID": 400073,
+    "DescriptionTextID": 400143,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200065",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100109,
+      100110,
+      100111,
+      100112
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200066,
+    "NameTextID": 400074,
+    "DescriptionTextID": 400144,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200066",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100113
+    ],
+    "StatusTagList": [
+      9,
+      3
+    ]
+  },
+  {
+    "ID": 200067,
+    "NameTextID": 400075,
+    "DescriptionTextID": 400145,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200067",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100114
+    ],
+    "StatusTagList": [
+      9,
+      3
+    ]
+  },
+  {
+    "ID": 200068,
+    "NameTextID": 400076,
+    "DescriptionTextID": 400146,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200068",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100115,
+      100116
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200069,
+    "NameTextID": 400077,
+    "DescriptionTextID": 400147,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200069",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 10002
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200041
+    ],
+    "EffectIDList": [
+      100117
+    ],
+    "StatusTagList": [
+      9,
+      3
+    ]
+  },
+  {
+    "ID": 200070,
+    "NameTextID": 400078,
+    "DescriptionTextID": 400148,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200070",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 10002
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100118
+    ],
+    "StatusTagList": [
+      9,
+      3
+    ]
+  },
+  {
+    "ID": 200071,
+    "NameTextID": 400079,
+    "DescriptionTextID": 400149,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200071",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 10002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200042
+    ],
+    "EffectIDList": [
+      100119,
+      100120,
+      100121,
+      100122
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200072,
+    "NameTextID": 400080,
+    "DescriptionTextID": 400150,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200072",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100123
+    ],
+    "StatusTagList": [
+      9,
+      3
+    ]
+  },
+  {
+    "ID": 200073,
+    "NameTextID": 400081,
+    "DescriptionTextID": 400151,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200073",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200043
+    ],
+    "EffectIDList": [
+      100203,
+      100204
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200074,
+    "NameTextID": 400082,
+    "DescriptionTextID": 400152,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200074",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200044
+    ],
+    "EffectIDList": [
+      100205,
+      100206
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200075,
+    "NameTextID": 400083,
+    "DescriptionTextID": 400153,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200075",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200045
+    ],
+    "EffectIDList": [
+      100207,
+      100208
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200076,
+    "NameTextID": 400084,
+    "DescriptionTextID": 400154,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200076",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200046
+    ],
+    "EffectIDList": [
+      100209,
+      100210
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200077,
+    "NameTextID": 400085,
+    "DescriptionTextID": 400155,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200077",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200047
+    ],
+    "EffectIDList": [
+      100211,
+      100212
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200078,
+    "NameTextID": 400086,
+    "DescriptionTextID": 400156,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200078",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200048
+    ],
+    "EffectIDList": [
+      100213,
+      100214
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200079,
+    "NameTextID": 400087,
+    "DescriptionTextID": 400157,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200079",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200049
+    ],
+    "EffectIDList": [
+      100215,
+      100216
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200080,
+    "NameTextID": 400088,
+    "DescriptionTextID": 400158,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200080",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200050
+    ],
+    "EffectIDList": [
+      100217,
+      100218
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200081,
+    "NameTextID": 400089,
+    "DescriptionTextID": 400159,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200081",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200051
+    ],
+    "EffectIDList": [
+      100219,
+      100220
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200082,
+    "NameTextID": 400090,
+    "DescriptionTextID": 400160,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200082",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterInit",
+      "CharacterId": 1
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100133
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 200083,
+    "NameTextID": 400091,
+    "DescriptionTextID": 400161,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200083",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterInit",
+      "CharacterId": 2
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100134,
+      100135
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 200084,
+    "NameTextID": 400092,
+    "DescriptionTextID": 400162,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200084",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterInit",
+      "CharacterId": 5
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100136
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 200085,
+    "NameTextID": 400093,
+    "DescriptionTextID": 400163,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200085",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterInit",
+      "CharacterId": 6
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100137,
+      100138
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 200086,
+    "NameTextID": 400094,
+    "DescriptionTextID": 400164,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200086",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterInit",
+      "CharacterId": 10
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100139,
+      100140,
+      100249
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 200087,
+    "NameTextID": 400095,
+    "DescriptionTextID": 400165,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200087",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterInit",
+      "CharacterId": 4
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100141,
+      100142
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 200088,
+    "NameTextID": 400096,
+    "DescriptionTextID": 400166,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200088",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterInit",
+      "CharacterId": 3
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 200089,
+    "NameTextID": 400097,
+    "DescriptionTextID": 400167,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200089",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterInit",
+      "CharacterId": 7
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100143,
+      100144
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 200090,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 20,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200091,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 20,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50001
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200092,
+    "NameTextID": 400386,
+    "DescriptionTextID": 400387,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200088",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200077
+    ],
+    "EffectIDList": [
+      100250,
+      100251
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200093,
+    "NameTextID": 400549,
+    "DescriptionTextID": 400550,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200062",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100401
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200094,
+    "NameTextID": 400551,
+    "DescriptionTextID": 400552,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200058",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100402
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200095,
+    "NameTextID": 400553,
+    "DescriptionTextID": 400554,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200069",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200110
+    ],
+    "EffectIDList": [
+      100405,
+      100406
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200096,
+    "NameTextID": 400555,
+    "DescriptionTextID": 400556,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200108
+    ],
+    "EffectIDList": [
+      100407
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200100,
+    "NameTextID": 400258,
+    "DescriptionTextID": 400259,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200124",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 1
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100253,
+      100254
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200101,
+    "NameTextID": 400260,
+    "DescriptionTextID": 400261,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200124",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 2
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100269,
+      100270
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200102,
+    "NameTextID": 400262,
+    "DescriptionTextID": 400263,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200124",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 3
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100271
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200103,
+    "NameTextID": 400264,
+    "DescriptionTextID": 400265,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200127",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 1
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100272,
+      100273,
+      100274
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200104,
+    "NameTextID": 400266,
+    "DescriptionTextID": 400267,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200127",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 2
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100278,
+      100279,
+      100280
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200105,
+    "NameTextID": 400268,
+    "DescriptionTextID": 400269,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200127",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 3
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100284,
+      100285
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200106,
+    "NameTextID": 400270,
+    "DescriptionTextID": 400271,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200128",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 1
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100286,
+      100287,
+      100288,
+      100289
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200107,
+    "NameTextID": 400272,
+    "DescriptionTextID": 400273,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200128",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 2
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100290,
+      100291,
+      100292,
+      100293
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200108,
+    "NameTextID": 400274,
+    "DescriptionTextID": 400275,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200128",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 3
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100294,
+      100295
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200109,
+    "NameTextID": 400276,
+    "DescriptionTextID": 400277,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200129",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 1
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100296,
+      100297,
+      100300,
+      100366
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200110,
+    "NameTextID": 400278,
+    "DescriptionTextID": 400279,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200129",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 2
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100302,
+      100303,
+      100306,
+      100367
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200111,
+    "NameTextID": 400280,
+    "DescriptionTextID": 400281,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200129",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 3
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100308,
+      100309
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 200112,
+    "NameTextID": 400282,
+    "DescriptionTextID": 400283,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200130",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 11
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200080
+    ],
+    "EffectIDList": [
+      100311,
+      100312,
+      100335
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200113,
+    "NameTextID": 400284,
+    "DescriptionTextID": 400285,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200131",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 11
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200088
+    ],
+    "EffectIDList": [
+      100316,
+      100336
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200114,
+    "NameTextID": 400286,
+    "DescriptionTextID": 400287,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200132",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 13
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200081
+    ],
+    "EffectIDList": [
+      100317,
+      100337
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200115,
+    "NameTextID": 400288,
+    "DescriptionTextID": 400289,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200133",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 13
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200082,
+      200083
+    ],
+    "EffectIDList": [
+      100318,
+      100338
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200116,
+    "NameTextID": 400290,
+    "DescriptionTextID": 400291,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200134",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 16
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200084,
+      200089
+    ],
+    "EffectIDList": [
+      100319,
+      100339
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200117,
+    "NameTextID": 400292,
+    "DescriptionTextID": 400293,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200135",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 16
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200085
+    ],
+    "EffectIDList": [
+      100320,
+      100340
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200118,
+    "NameTextID": 400294,
+    "DescriptionTextID": 400295,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200136",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 14
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200086
+    ],
+    "EffectIDList": [
+      100321,
+      100322,
+      100341
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200119,
+    "NameTextID": 400296,
+    "DescriptionTextID": 400297,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200137",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterExclusive",
+      "CharacterId": 14
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200087
+    ],
+    "EffectIDList": [
+      100323,
+      100342
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 200120,
+    "NameTextID": 400298,
+    "DescriptionTextID": 400299,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200090",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200060
+    ],
+    "EffectIDList": [
+      100255
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200121,
+    "NameTextID": 400300,
+    "DescriptionTextID": 400301,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200091",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100256
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200122,
+    "NameTextID": 400302,
+    "DescriptionTextID": 400303,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200092",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100257
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200123,
+    "NameTextID": 400304,
+    "DescriptionTextID": 400305,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200093",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200062
+    ],
+    "EffectIDList": [
+      100352
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200124,
+    "NameTextID": 400306,
+    "DescriptionTextID": 400307,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200094",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200074
+    ],
+    "EffectIDList": [
+      100247,
+      100353
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200125,
+    "NameTextID": 400308,
+    "DescriptionTextID": 400309,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200095",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200063
+    ],
+    "EffectIDList": [
+      100258
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200126,
+    "NameTextID": 400310,
+    "DescriptionTextID": 400311,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200096",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100346
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200127,
+    "NameTextID": 400312,
+    "DescriptionTextID": 400313,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200098",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100259
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200128,
+    "NameTextID": 400314,
+    "DescriptionTextID": 400315,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200097",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100347
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200129,
+    "NameTextID": 400316,
+    "DescriptionTextID": 400317,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200099",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200061
+    ],
+    "EffectIDList": [
+      100260
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200130,
+    "NameTextID": 400318,
+    "DescriptionTextID": 400319,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200099",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100261
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200131,
+    "NameTextID": 400320,
+    "DescriptionTextID": 400321,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200099",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200072
+    ],
+    "EffectIDList": [
+      100245,
+      100262
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200132,
+    "NameTextID": 400322,
+    "DescriptionTextID": 400323,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200099",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200073
+    ],
+    "EffectIDList": [
+      100246,
+      100263
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200133,
+    "NameTextID": 400324,
+    "DescriptionTextID": 400325,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200100",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100350,
+      100351
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200134,
+    "NameTextID": 400326,
+    "DescriptionTextID": 400327,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200101",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100264,
+      100265
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200135,
+    "NameTextID": 400328,
+    "DescriptionTextID": 400329,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200138",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterInit",
+      "CharacterId": 11
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100325,
+      100324
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 200136,
+    "NameTextID": 400330,
+    "DescriptionTextID": 400331,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200139",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterInit",
+      "CharacterId": 13
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100328,
+      100329,
+      100326
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 200137,
+    "NameTextID": 400332,
+    "DescriptionTextID": 400333,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200140",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterInit",
+      "CharacterId": 16
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100348,
+      100349,
+      100332
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 200138,
+    "NameTextID": 400334,
+    "DescriptionTextID": 400335,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200141",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterInit",
+      "CharacterId": 14
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100333,
+      100334
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 200139,
+    "NameTextID": 400336,
+    "DescriptionTextID": 400337,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200142",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200064
+    ],
+    "EffectIDList": [
+      100221,
+      100222
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200140,
+    "NameTextID": 400338,
+    "DescriptionTextID": 400339,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200143",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200065
+    ],
+    "EffectIDList": [
+      100223,
+      100224
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200141,
+    "NameTextID": 400340,
+    "DescriptionTextID": 400341,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200144",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200066
+    ],
+    "EffectIDList": [
+      100225,
+      100226
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200142,
+    "NameTextID": 400342,
+    "DescriptionTextID": 400343,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200145",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200067
+    ],
+    "EffectIDList": [
+      100227,
+      100228
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200143,
+    "NameTextID": 400344,
+    "DescriptionTextID": 400345,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200146",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200068
+    ],
+    "EffectIDList": [
+      100229,
+      100230
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200144,
+    "NameTextID": 400346,
+    "DescriptionTextID": 400347,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200147",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200069
+    ],
+    "EffectIDList": [
+      100231,
+      100232
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200145,
+    "NameTextID": 400348,
+    "DescriptionTextID": 400349,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200148",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeCharacterRelation"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200070
+    ],
+    "EffectIDList": [
+      100233,
+      100234
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 200146,
+    "NameTextID": 400380,
+    "DescriptionTextID": 400381,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200063",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100248
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200147,
+    "NameTextID": 400388,
+    "DescriptionTextID": 400389,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200125",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200078
+    ],
+    "EffectIDList": [
+      100252
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200148,
+    "NameTextID": 400390,
+    "DescriptionTextID": 400391,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200149,
+    "NameTextID": 400392,
+    "DescriptionTextID": 400393,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200126",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100310
+    ],
+    "StatusTagList": [
+      10
+    ]
+  },
+  {
+    "ID": 200150,
+    "NameTextID": 400404,
+    "DescriptionTextID": 400405,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100275
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200151,
+    "NameTextID": 400406,
+    "DescriptionTextID": 400407,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100276
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200152,
+    "NameTextID": 400408,
+    "DescriptionTextID": 400409,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100277
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200153,
+    "NameTextID": 400410,
+    "DescriptionTextID": 400411,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100281
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200154,
+    "NameTextID": 400412,
+    "DescriptionTextID": 400413,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100282
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200155,
+    "NameTextID": 400414,
+    "DescriptionTextID": 400415,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100283
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200156,
+    "NameTextID": 400416,
+    "DescriptionTextID": 400417,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100313
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200157,
+    "NameTextID": 400418,
+    "DescriptionTextID": 400419,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100314
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200158,
+    "NameTextID": 400420,
+    "DescriptionTextID": 400421,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100315
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200159,
+    "NameTextID": 400497,
+    "DescriptionTextID": 400498,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200063",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100363
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200160,
+    "NameTextID": 400504,
+    "DescriptionTextID": 400505,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200059",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200095
+    ],
+    "EffectIDList": [
+      100248
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200161,
+    "NameTextID": 400534,
+    "DescriptionTextID": 400535,
+    "Invisible": 1,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100398
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 200162,
+    "NameTextID": 400326,
+    "DescriptionTextID": 400561,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200101",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100264
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 210020,
+    "NameTextID": 400196,
+    "DescriptionTextID": 400174,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200020",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 2
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100006,
+      100007
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 210021,
+    "NameTextID": 400198,
+    "DescriptionTextID": 400176,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200021",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 2
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100011,
+      100012
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 210022,
+    "NameTextID": 400200,
+    "DescriptionTextID": 400178,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200022",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 2
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100016,
+      100017
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 210023,
+    "NameTextID": 400202,
+    "DescriptionTextID": 400180,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200023",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 2
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100020,
+      100021
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 210024,
+    "NameTextID": 400204,
+    "DescriptionTextID": 400182,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200024",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 2
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100025,
+      100026
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 210025,
+    "NameTextID": 400206,
+    "DescriptionTextID": 400184,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200025",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 2
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100031,
+      100032
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 210026,
+    "NameTextID": 400208,
+    "DescriptionTextID": 400186,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200026",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 2
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100035,
+      100267
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 210027,
+    "NameTextID": 400210,
+    "DescriptionTextID": 400188,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200027",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 2
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100038,
+      100037
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 220020,
+    "NameTextID": 400197,
+    "DescriptionTextID": 400175,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200020",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 3
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100008
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 220021,
+    "NameTextID": 400199,
+    "DescriptionTextID": 400177,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200021",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 3
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100013
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 220022,
+    "NameTextID": 400201,
+    "DescriptionTextID": 400179,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200022",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 3
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100018
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 220023,
+    "NameTextID": 400203,
+    "DescriptionTextID": 400181,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200023",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 3
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100022
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 220024,
+    "NameTextID": 400205,
+    "DescriptionTextID": 400183,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200024",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 3
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100027,
+      100028
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 220025,
+    "NameTextID": 400207,
+    "DescriptionTextID": 400185,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200025",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 3
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100033
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 220026,
+    "NameTextID": 400209,
+    "DescriptionTextID": 400187,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200026",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 3
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100268
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 220027,
+    "NameTextID": 400211,
+    "DescriptionTextID": 400189,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200027",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeLeader",
+      "Level": 3
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100040
+    ],
+    "StatusTagList": [
+      1
+    ]
+  },
+  {
+    "ID": 300001,
+    "NameTextID": 400459,
+    "DescriptionTextID": 400460,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200151",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100145,
+      100146
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300002,
+    "NameTextID": 400459,
+    "DescriptionTextID": 400461,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200151",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100148,
+      100149
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300003,
+    "NameTextID": 400459,
+    "DescriptionTextID": 400462,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200151",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100151,
+      100152
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300004,
+    "NameTextID": 400459,
+    "DescriptionTextID": 400463,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200151",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100154
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300005,
+    "NameTextID": 400459,
+    "DescriptionTextID": 400464,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200151",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100156
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300006,
+    "NameTextID": 400459,
+    "DescriptionTextID": 400465,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200151",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100158
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300007,
+    "NameTextID": 400466,
+    "DescriptionTextID": 400467,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200152",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100160,
+      100161,
+      100162
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300008,
+    "NameTextID": 400466,
+    "DescriptionTextID": 400468,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200152",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100164,
+      100165,
+      100166
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300009,
+    "NameTextID": 400466,
+    "DescriptionTextID": 400469,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200152",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100168,
+      100169,
+      100170
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300010,
+    "NameTextID": 400466,
+    "DescriptionTextID": 400470,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200152",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100172
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300011,
+    "NameTextID": 400466,
+    "DescriptionTextID": 400471,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200152",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100174
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300012,
+    "NameTextID": 400466,
+    "DescriptionTextID": 400472,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200152",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100176
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300013,
+    "NameTextID": 400473,
+    "DescriptionTextID": 400474,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200153",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100178
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300014,
+    "NameTextID": 400473,
+    "DescriptionTextID": 400475,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200153",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100180
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300015,
+    "NameTextID": 400473,
+    "DescriptionTextID": 400476,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200153",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100182
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300019,
+    "NameTextID": 400192,
+    "DescriptionTextID": 400193,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_300019",
+    "DefaultUnlock": 0,
+    "ActionPriority": 10,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100184,
+      100185
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 300020,
+    "NameTextID": 400194,
+    "DescriptionTextID": 400195,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_300020",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100186
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300021,
+    "NameTextID": 400218,
+    "DescriptionTextID": 400219,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200155",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100190
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 300022,
+    "NameTextID": 400218,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200155",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300023,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300024,
+    "NameTextID": 400220,
+    "DescriptionTextID": 400221,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200070",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100191,
+      100192
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 300025,
+    "NameTextID": 400222,
+    "DescriptionTextID": 400223,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200070",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100193,
+      100194
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 300026,
+    "NameTextID": 400350,
+    "DescriptionTextID": 400360,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200102",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100414,
+      100415,
+      100237
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300027,
+    "NameTextID": 400350,
+    "DescriptionTextID": 400361,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200102",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100416,
+      100417,
+      100238
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300028,
+    "NameTextID": 400350,
+    "DescriptionTextID": 400362,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200102",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100418,
+      100419
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300029,
+    "NameTextID": 400350,
+    "DescriptionTextID": 400363,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200102",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100420,
+      100421,
+      100239
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300030,
+    "NameTextID": 400350,
+    "DescriptionTextID": 400364,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200102",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100235,
+      100236,
+      100240
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300031,
+    "NameTextID": 400351,
+    "DescriptionTextID": 400360,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200103",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100414,
+      100415,
+      100237
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300032,
+    "NameTextID": 400351,
+    "DescriptionTextID": 400361,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200103",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100416,
+      100417,
+      100238
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300033,
+    "NameTextID": 400351,
+    "DescriptionTextID": 400362,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200103",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100418,
+      100419
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300034,
+    "NameTextID": 400351,
+    "DescriptionTextID": 400363,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200103",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100420,
+      100421,
+      100239
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300035,
+    "NameTextID": 400351,
+    "DescriptionTextID": 400364,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200103",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100235,
+      100236,
+      100240
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300036,
+    "NameTextID": 400352,
+    "DescriptionTextID": 400360,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200104",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100414,
+      100415,
+      100237
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300037,
+    "NameTextID": 400352,
+    "DescriptionTextID": 400361,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200104",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100416,
+      100417,
+      100238
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300038,
+    "NameTextID": 400352,
+    "DescriptionTextID": 400362,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200104",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100418,
+      100419
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300039,
+    "NameTextID": 400352,
+    "DescriptionTextID": 400363,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200104",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100420,
+      100421,
+      100239
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300040,
+    "NameTextID": 400352,
+    "DescriptionTextID": 400364,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200104",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100235,
+      100236,
+      100240
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300041,
+    "NameTextID": 400353,
+    "DescriptionTextID": 400360,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200105",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100414,
+      100415,
+      100237
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300042,
+    "NameTextID": 400353,
+    "DescriptionTextID": 400361,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200105",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100416,
+      100417,
+      100238
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300043,
+    "NameTextID": 400353,
+    "DescriptionTextID": 400362,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200105",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100418,
+      100419
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300044,
+    "NameTextID": 400353,
+    "DescriptionTextID": 400363,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200105",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100420,
+      100421,
+      100239
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300045,
+    "NameTextID": 400353,
+    "DescriptionTextID": 400364,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200105",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100235,
+      100236,
+      100240
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300046,
+    "NameTextID": 400354,
+    "DescriptionTextID": 400360,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200106",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100414,
+      100415,
+      100237
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300047,
+    "NameTextID": 400354,
+    "DescriptionTextID": 400361,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200106",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100416,
+      100417,
+      100238
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300048,
+    "NameTextID": 400354,
+    "DescriptionTextID": 400362,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200106",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100418,
+      100419
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300049,
+    "NameTextID": 400354,
+    "DescriptionTextID": 400363,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200106",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100420,
+      100421,
+      100239
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300050,
+    "NameTextID": 400354,
+    "DescriptionTextID": 400364,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200106",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100235,
+      100236,
+      100240
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300051,
+    "NameTextID": 400355,
+    "DescriptionTextID": 400360,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200107",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100414,
+      100415,
+      100237
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300052,
+    "NameTextID": 400355,
+    "DescriptionTextID": 400361,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200107",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100416,
+      100417,
+      100238
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300053,
+    "NameTextID": 400355,
+    "DescriptionTextID": 400362,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200107",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100418,
+      100419
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300054,
+    "NameTextID": 400355,
+    "DescriptionTextID": 400363,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200107",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100420,
+      100421,
+      100239
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300055,
+    "NameTextID": 400355,
+    "DescriptionTextID": 400364,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200107",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100235,
+      100236,
+      100240
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300056,
+    "NameTextID": 400356,
+    "DescriptionTextID": 400360,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200108",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100414,
+      100415,
+      100237
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300057,
+    "NameTextID": 400356,
+    "DescriptionTextID": 400361,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200108",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100416,
+      100417,
+      100238
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300058,
+    "NameTextID": 400356,
+    "DescriptionTextID": 400362,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200108",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100418,
+      100419
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300059,
+    "NameTextID": 400356,
+    "DescriptionTextID": 400363,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200108",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100420,
+      100421,
+      100239
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300060,
+    "NameTextID": 400356,
+    "DescriptionTextID": 400364,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200108",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100235,
+      100236,
+      100240
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300061,
+    "NameTextID": 400357,
+    "DescriptionTextID": 400360,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200109",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100414,
+      100415,
+      100237
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300062,
+    "NameTextID": 400357,
+    "DescriptionTextID": 400361,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200109",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100416,
+      100417,
+      100238
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300063,
+    "NameTextID": 400357,
+    "DescriptionTextID": 400362,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200109",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100418,
+      100419
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300064,
+    "NameTextID": 400357,
+    "DescriptionTextID": 400363,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200109",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100420,
+      100421,
+      100239
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300065,
+    "NameTextID": 400357,
+    "DescriptionTextID": 400364,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200109",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100235,
+      100236,
+      100240
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300066,
+    "NameTextID": 400358,
+    "DescriptionTextID": 400360,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200110",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100414,
+      100415,
+      100237
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300067,
+    "NameTextID": 400358,
+    "DescriptionTextID": 400361,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200110",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100416,
+      100417,
+      100238
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300068,
+    "NameTextID": 400358,
+    "DescriptionTextID": 400362,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200110",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100418,
+      100419
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300069,
+    "NameTextID": 400358,
+    "DescriptionTextID": 400363,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200110",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100420,
+      100421,
+      100239
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300070,
+    "NameTextID": 400358,
+    "DescriptionTextID": 400364,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200110",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100235,
+      100236,
+      100240
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300071,
+    "NameTextID": 400359,
+    "DescriptionTextID": 400360,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200111",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100414,
+      100415,
+      100237
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300072,
+    "NameTextID": 400359,
+    "DescriptionTextID": 400361,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200111",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100416,
+      100417,
+      100238
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300073,
+    "NameTextID": 400359,
+    "DescriptionTextID": 400362,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200111",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100418,
+      100419
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300074,
+    "NameTextID": 400359,
+    "DescriptionTextID": 400363,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200111",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100420,
+      100421,
+      100239
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300075,
+    "NameTextID": 400359,
+    "DescriptionTextID": 400364,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200111",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100235,
+      100236,
+      100240
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300076,
+    "NameTextID": 400365,
+    "DescriptionTextID": 400377,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200112",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100241,
+      100242,
+      100243,
+      100422
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300077,
+    "NameTextID": 400366,
+    "DescriptionTextID": 400377,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200113",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100241,
+      100242,
+      100243,
+      100422
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300078,
+    "NameTextID": 400367,
+    "DescriptionTextID": 400377,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200114",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100241,
+      100242,
+      100243,
+      100422
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300079,
+    "NameTextID": 400368,
+    "DescriptionTextID": 400377,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200115",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100241,
+      100242,
+      100243,
+      100422
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300080,
+    "NameTextID": 400369,
+    "DescriptionTextID": 400377,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200116",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100241,
+      100242,
+      100243,
+      100422
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300081,
+    "NameTextID": 400370,
+    "DescriptionTextID": 400377,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200117",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100241,
+      100242,
+      100243,
+      100422
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300082,
+    "NameTextID": 400371,
+    "DescriptionTextID": 400377,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200118",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100241,
+      100242,
+      100243,
+      100422
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300083,
+    "NameTextID": 400372,
+    "DescriptionTextID": 400377,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200119",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100241,
+      100242,
+      100243,
+      100422
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300084,
+    "NameTextID": 400373,
+    "DescriptionTextID": 400377,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200120",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100241,
+      100242,
+      100243,
+      100422
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300085,
+    "NameTextID": 400374,
+    "DescriptionTextID": 400377,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200121",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100241,
+      100242,
+      100243,
+      100422
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300086,
+    "NameTextID": 400375,
+    "DescriptionTextID": 400377,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200122",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100241,
+      100242,
+      100243,
+      100422
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300087,
+    "NameTextID": 400376,
+    "DescriptionTextID": 400377,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200123",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100241,
+      100242,
+      100243,
+      100422
+    ],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300088,
+    "NameTextID": 400378,
+    "DescriptionTextID": 400379,
+    "Invisible": 1,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 10003
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200071
+    ],
+    "EffectIDList": [
+      100244
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 300089,
+    "NameTextID": 400500,
+    "DescriptionTextID": 400501,
+    "Invisible": 1,
+    "Duration": 3,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 10003
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 300090,
+    "NameTextID": 400562,
+    "DescriptionTextID": 400563,
+    "Invisible": 1,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 10003
+    },
+    "BuffType": 3,
+    "TriggerIDList": [],
+    "EffectIDList": [],
+    "StatusTagList": [
+      14
+    ]
+  },
+  {
+    "ID": 400001,
+    "NameTextID": 400502,
+    "DescriptionTextID": 400503,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200094
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400002,
+    "NameTextID": 400564,
+    "DescriptionTextID": 400565,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200112
+    ],
+    "EffectIDList": [
+      100424
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400003,
+    "NameTextID": 400566,
+    "DescriptionTextID": 400567,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200113
+    ],
+    "EffectIDList": [
+      100425
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400004,
+    "NameTextID": 400568,
+    "DescriptionTextID": 400569,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200114
+    ],
+    "EffectIDList": [
+      100426
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400005,
+    "NameTextID": 400570,
+    "DescriptionTextID": 400571,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200115
+    ],
+    "EffectIDList": [
+      100427
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400006,
+    "NameTextID": 400572,
+    "DescriptionTextID": 400573,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200116
+    ],
+    "EffectIDList": [
+      100428
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400007,
+    "NameTextID": 400574,
+    "DescriptionTextID": 400575,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200117
+    ],
+    "EffectIDList": [
+      100429
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400011,
+    "NameTextID": 400582,
+    "DescriptionTextID": 400583,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400012,
+    "NameTextID": 400584,
+    "DescriptionTextID": 400585,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100434
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400013,
+    "NameTextID": 400586,
+    "DescriptionTextID": 400587,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100435
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400014,
+    "NameTextID": 400588,
+    "DescriptionTextID": 400589,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100436
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400015,
+    "NameTextID": 400590,
+    "DescriptionTextID": 400591,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100437
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400016,
+    "NameTextID": 400592,
+    "DescriptionTextID": 400593,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400017,
+    "NameTextID": 400594,
+    "DescriptionTextID": 400595,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433,
+      100434
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400018,
+    "NameTextID": 400596,
+    "DescriptionTextID": 400597,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433,
+      100435
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400019,
+    "NameTextID": 400598,
+    "DescriptionTextID": 400599,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433,
+      100436
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400020,
+    "NameTextID": 400600,
+    "DescriptionTextID": 400601,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433,
+      100437
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400021,
+    "NameTextID": 400602,
+    "DescriptionTextID": 400603,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433,
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400022,
+    "NameTextID": 400604,
+    "DescriptionTextID": 400605,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100434,
+      100435
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400023,
+    "NameTextID": 400606,
+    "DescriptionTextID": 400607,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100434,
+      100436
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400024,
+    "NameTextID": 400608,
+    "DescriptionTextID": 400609,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100434,
+      100437
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400025,
+    "NameTextID": 400610,
+    "DescriptionTextID": 400611,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100434,
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400026,
+    "NameTextID": 400612,
+    "DescriptionTextID": 400613,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100435,
+      100436
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400027,
+    "NameTextID": 400614,
+    "DescriptionTextID": 400615,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100435,
+      100437
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400028,
+    "NameTextID": 400616,
+    "DescriptionTextID": 400617,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100435,
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400029,
+    "NameTextID": 400618,
+    "DescriptionTextID": 400619,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100436,
+      100437
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400030,
+    "NameTextID": 400620,
+    "DescriptionTextID": 400621,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100436,
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400031,
+    "NameTextID": 400622,
+    "DescriptionTextID": 400623,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100437,
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400032,
+    "NameTextID": 400624,
+    "DescriptionTextID": 400625,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433,
+      100434,
+      100435
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400033,
+    "NameTextID": 400626,
+    "DescriptionTextID": 400627,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433,
+      100434,
+      100436
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400034,
+    "NameTextID": 400628,
+    "DescriptionTextID": 400629,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433,
+      100434,
+      100437
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400035,
+    "NameTextID": 400630,
+    "DescriptionTextID": 400631,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433,
+      100434,
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400036,
+    "NameTextID": 400632,
+    "DescriptionTextID": 400633,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433,
+      100435,
+      100436
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400037,
+    "NameTextID": 400634,
+    "DescriptionTextID": 400635,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433,
+      100435,
+      100437
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400038,
+    "NameTextID": 400636,
+    "DescriptionTextID": 400637,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433,
+      100435,
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400039,
+    "NameTextID": 400638,
+    "DescriptionTextID": 400639,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433,
+      100436,
+      100437
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400040,
+    "NameTextID": 400640,
+    "DescriptionTextID": 400641,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100433,
+      100436,
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400041,
+    "NameTextID": 400642,
+    "DescriptionTextID": 400643,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100434,
+      100435,
+      100436
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400042,
+    "NameTextID": 400644,
+    "DescriptionTextID": 400645,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100434,
+      100435,
+      100437
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400043,
+    "NameTextID": 400646,
+    "DescriptionTextID": 400647,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100434,
+      100435,
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400044,
+    "NameTextID": 400648,
+    "DescriptionTextID": 400649,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100434,
+      100436,
+      100437
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400045,
+    "NameTextID": 400650,
+    "DescriptionTextID": 400651,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100434,
+      100436,
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400046,
+    "NameTextID": 400652,
+    "DescriptionTextID": 400653,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100434,
+      100437,
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400047,
+    "NameTextID": 400654,
+    "DescriptionTextID": 400655,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100435,
+      100436,
+      100437
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400048,
+    "NameTextID": 400656,
+    "DescriptionTextID": 400657,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100435,
+      100436,
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400049,
+    "NameTextID": 400658,
+    "DescriptionTextID": 400659,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100435,
+      100437,
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400050,
+    "NameTextID": 400660,
+    "DescriptionTextID": 400661,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100436,
+      100437,
+      100438
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400051,
+    "NameTextID": 400662,
+    "DescriptionTextID": 400663,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200121
+    ],
+    "EffectIDList": [
+      100430
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400052,
+    "NameTextID": 400664,
+    "DescriptionTextID": 400665,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200122
+    ],
+    "EffectIDList": [
+      100431
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 400053,
+    "NameTextID": 400666,
+    "DescriptionTextID": 400667,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200061",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [
+      200123
+    ],
+    "EffectIDList": [
+      100432
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 502101,
+    "NameTextID": 400009,
+    "DescriptionTextID": 400010,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test1",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [
+      200052
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 999999,
+    "NameTextID": 400172,
+    "DescriptionTextID": 400173,
+    "Invisible": 0,
+    "Duration": 99,
+    "DurationInvisible": 1,
+    "Icon": "Statu_52006",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeMemoryCardEffect"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [],
+    "StatusTagList": []
+  },
+  {
+    "ID": 2000281,
+    "NameTextID": 400510,
+    "DescriptionTextID": 400511,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200028",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200124
+    ],
+    "EffectIDList": [
+      100375
+    ],
+    "StatusTagList": [
+      8
+    ]
+  },
+  {
+    "ID": 2000301,
+    "NameTextID": 400512,
+    "DescriptionTextID": 400513,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200030",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200125
+    ],
+    "EffectIDList": [
+      100377
+    ],
+    "StatusTagList": [
+      8
+    ]
+  },
+  {
+    "ID": 2000321,
+    "NameTextID": 400514,
+    "DescriptionTextID": 400515,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200032",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200126
+    ],
+    "EffectIDList": [
+      100379
+    ],
+    "StatusTagList": [
+      8
+    ]
+  },
+  {
+    "ID": 2000351,
+    "NameTextID": 400516,
+    "DescriptionTextID": 400517,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200035",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200133
+    ],
+    "EffectIDList": [
+      100381
+    ],
+    "StatusTagList": [
+      8
+    ]
+  },
+  {
+    "ID": 2000361,
+    "NameTextID": 400532,
+    "DescriptionTextID": 400533,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200036",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200127
+    ],
+    "EffectIDList": [
+      100397
+    ],
+    "StatusTagList": [
+      8
+    ]
+  },
+  {
+    "ID": 2000381,
+    "NameTextID": 400518,
+    "DescriptionTextID": 400519,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200038",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200128
+    ],
+    "EffectIDList": [
+      100383
+    ],
+    "StatusTagList": [
+      8
+    ]
+  },
+  {
+    "ID": 2000401,
+    "NameTextID": 400520,
+    "DescriptionTextID": 400521,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200040",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200129
+    ],
+    "EffectIDList": [
+      100385
+    ],
+    "StatusTagList": [
+      8
+    ]
+  },
+  {
+    "ID": 2000421,
+    "NameTextID": 400212,
+    "DescriptionTextID": 400215,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200042",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100077
+    ],
+    "StatusTagList": [
+      8,
+      3
+    ]
+  },
+  {
+    "ID": 2000422,
+    "NameTextID": 400213,
+    "DescriptionTextID": 400216,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200042",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100078
+    ],
+    "StatusTagList": [
+      8,
+      3
+    ]
+  },
+  {
+    "ID": 2000423,
+    "NameTextID": 400214,
+    "DescriptionTextID": 400217,
+    "Invisible": 0,
+    "Duration": 20,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200042",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100079
+    ],
+    "StatusTagList": [
+      8,
+      3
+    ]
+  },
+  {
+    "ID": 2000424,
+    "NameTextID": 400530,
+    "DescriptionTextID": 400531,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200042",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200130
+    ],
+    "EffectIDList": [
+      100395
+    ],
+    "StatusTagList": [
+      8
+    ]
+  },
+  {
+    "ID": 2000511,
+    "NameTextID": 400059,
+    "DescriptionTextID": 400129,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200051",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100092
+    ],
+    "StatusTagList": [
+      8
+    ]
+  },
+  {
+    "ID": 2000512,
+    "NameTextID": 400059,
+    "DescriptionTextID": 400129,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200051",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100093
+    ],
+    "StatusTagList": [
+      8
+    ]
+  },
+  {
+    "ID": 2001121,
+    "NameTextID": 400522,
+    "DescriptionTextID": 400523,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200130",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200131
+    ],
+    "EffectIDList": [
+      100387
+    ],
+    "StatusTagList": [
+      8
+    ]
+  },
+  {
+    "ID": 2001151,
+    "NameTextID": 400524,
+    "DescriptionTextID": 400525,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200133",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200134
+    ],
+    "EffectIDList": [
+      100389
+    ],
+    "StatusTagList": [
+      8
+    ]
+  },
+  {
+    "ID": 2001171,
+    "NameTextID": 400526,
+    "DescriptionTextID": 400527,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200135",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200135
+    ],
+    "EffectIDList": [
+      100391
+    ],
+    "StatusTagList": [
+      8
+    ]
+  },
+  {
+    "ID": 2001181,
+    "NameTextID": 400528,
+    "DescriptionTextID": 400529,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_200136",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200132
+    ],
+    "EffectIDList": [
+      100393
+    ],
+    "StatusTagList": [
+      8
+    ]
+  },
+  {
+    "ID": 3000201,
+    "NameTextID": 400194,
+    "DescriptionTextID": 400195,
+    "Invisible": 0,
+    "Duration": 2,
+    "DurationInvisible": 0,
+    "Icon": "Statu_300020",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 2,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100187,
+      100188,
+      100189
+    ],
+    "StatusTagList": [
+      4,
+      10,
+      11,
+      15
+    ]
+  },
+  {
+    "ID": 3000202,
+    "NameTextID": 400451,
+    "DescriptionTextID": 400452,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200152",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100354,
+      100355
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 3000203,
+    "NameTextID": 400453,
+    "DescriptionTextID": 400454,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200152",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100356,
+      100408
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 3000204,
+    "NameTextID": 400455,
+    "DescriptionTextID": 400456,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200152",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100357,
+      100409
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 3000205,
+    "NameTextID": 400457,
+    "DescriptionTextID": 400458,
+    "Invisible": 0,
+    "Duration": 3,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200152",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100358,
+      100410
+    ],
+    "StatusTagList": [
+      9
+    ]
+  },
+  {
+    "ID": 3000207,
+    "NameTextID": 400480,
+    "DescriptionTextID": 400481,
+    "Invisible": 0,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200057",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      100360
+    ],
+    "StatusTagList": [
+      3,
+      9
+    ]
+  },
+  {
+    "ID": 3000208,
+    "NameTextID": 400483,
+    "DescriptionTextID": 400484,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 1,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200092
+    ],
+    "EffectIDList": [
+      100362
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 3000209,
+    "NameTextID": 400485,
+    "DescriptionTextID": 400486,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      500475,
+      500476
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 3000210,
+    "NameTextID": 400487,
+    "DescriptionTextID": 400488,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      500478,
+      100411
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 3000211,
+    "NameTextID": 400489,
+    "DescriptionTextID": 400490,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      500479,
+      100412
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 3000212,
+    "NameTextID": 400491,
+    "DescriptionTextID": 400492,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      500480,
+      100413
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 3000213,
+    "NameTextID": 400493,
+    "DescriptionTextID": 400494,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      500469,
+      500470
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 3000214,
+    "NameTextID": 400495,
+    "DescriptionTextID": 400496,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 1,
+    "TriggerIDList": [],
+    "EffectIDList": [
+      500472,
+      500473
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 3000215,
+    "NameTextID": 400506,
+    "DescriptionTextID": 400507,
+    "Invisible": 1,
+    "Duration": 1,
+    "DurationInvisible": 0,
+    "Icon": "Statu_200063",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeScriptExclusive",
+      "ScriptId": 50002
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200096
+    ],
+    "EffectIDList": [
+      100370
+    ],
+    "StatusTagList": []
+  },
+  {
+    "ID": 3000216,
+    "NameTextID": 400538,
+    "DescriptionTextID": 400539,
+    "Invisible": 1,
+    "Duration": 99,
+    "DurationInvisible": 0,
+    "Icon": "Statu_Test2",
+    "DefaultUnlock": 0,
+    "ActionPriority": 2,
+    "StatusType": {
+      "$type": "cfg.Cultivation.CultivateStatusTypeNormal"
+    },
+    "BuffType": 3,
+    "TriggerIDList": [
+      200098
+    ],
+    "EffectIDList": [],
+    "StatusTagList": []
+  }
+]

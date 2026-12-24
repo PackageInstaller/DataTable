@@ -1,0 +1,127 @@
+namespace Vcm.Protocol
+{
+	public static class ModuleStoryArchiveReflection
+	{
+		private static FileDescriptor descriptor;
+
+		public static FileDescriptor Descriptor => descriptor;
+
+		static ModuleStoryArchiveReflection()
+		{
+			string[] array = new string[28];
+			array[ExprUtility.Multiply((-1691519837), (0))] = "Cidtb2R1bGVfcHJvdG8vbW9kdWxlX3N0b3J5X2FyY2hpdmUucHJvdG8SDHZj";
+			array[1] = "bS5wcm90b2NvbBoRY29tbW9uX2RhdGEucHJvdG8iNAojWm9uZVN0b3J5QXJj";
+			array[2] = "aGl2ZVNjcmlwdFVubG9ja0luZm9SZXESDQoFaXBfaWQYASABKAUiQwocU3Rv";
+			array[3] = "cnlBcmNoaXZlU2NyaXB0VW5sb2NrSXRlbRIRCglzY3JpcHRfaWQYASABKAUS";
+			array[4] = "EAoIdW5sb2NrZWQYAiABKAgimAEKJFpvbmVTdG9yeUFyY2hpdmVTY3JpcHRV";
+			array[5] = "bmxvY2tJbmZvUmVzcBInCghyZXRfaW5mbxgBIAEoCzIVLnZjbS5wcm90b2Nv";
+			array[6] = "bC5SZXRJbmZvEg0KBWlwX2lkGAIgASgFEjgKBGxpc3QYAyADKAsyKi52Y20u";
+			array[7] = "cHJvdG9jb2wuU3RvcnlBcmNoaXZlU2NyaXB0VW5sb2NrSXRlbSJPCh9ab25l";
+			array[8] = "U3RvcnlBcmNoaXZlUGxvdFByb2dyZXNzUmVxEg4KBm1vZHVsZRgBIAEoBRIN";
+			array[9] = "CgVwYXJhMRgCIAEoBRINCgVwYXJhMhgDIAEoBSLAAQogWm9uZVN0b3J5QXJj";
+			array[ExprUtility.Add((-201418147), (201418157))] = "aGl2ZVBsb3RQcm9ncmVzc1Jlc3ASJwoIcmV0X2luZm8YASABKAsyFS52Y20u";
+			array[ExprUtility.Multiply((-1698596379), (-1555418321))] = "cHJvdG9jb2wuUmV0SW5mbxI2CgRpbmZvGAIgASgLMigudmNtLnByb3RvY29s";
+			array[12] = "LlpvbmVTdG9yeUFyY2hpdmVNb2R1bGVJbmZvEjsKDnZpZGVvX2tleV9pbmZv";
+			array[13] = "GAMgASgLMiMudmNtLnByb3RvY29sLlZpZGVvU2VjcmV0S2V5SW5mb01zZyIw";
+			array[14] = "Ch1ab25lU3RvcnlBcmNoaXZlVGFza1Jld2FyZFJlcRIPCgd0YXNrX2lkGAEg";
+			array[0x7FE0CA88 ^ 2145438343] = "ASgFIqABCh5ab25lU3RvcnlBcmNoaXZlVGFza1Jld2FyZFJlc3ASJwoIcmV0";
+			array[16] = "X2luZm8YASABKAsyFS52Y20ucHJvdG9jb2wuUmV0SW5mbxIPCgd0YXNrX2lk";
+			array[17] = "GAIgASgFEi8KDGF3YXJkX25vdGlmeRgDIAEoCzIZLnZjbS5wcm90b2NvbC5B";
+			array[18] = "d2FyZE5vdGlmeRITCgt0YXNrX3N0YXR1cxgEIAEoBSJMCiJab25lU3RvcnlB";
+			array[ExprUtility.Add((-603827156), (603827175))] = "cmNoaXZlU2F2ZVN0b3J5RGV0YWlsUmVxEhAKCHN0b3J5X2lkGAEgASgFEhQK";
+			array[20] = "DHN0b3J5X2RldGFpbBgCIAEoDCJOCiNab25lU3RvcnlBcmNoaXZlU2F2ZVN0";
+			array[21] = "b3J5RGV0YWlsUmVzcBInCghyZXRfaW5mbxgBIAEoCzIVLnZjbS5wcm90b2Nv";
+			array[ExprUtility.Multiply((-1705688535), (-2088206810))] = "bC5SZXRJbmZvIjYKIlpvbmVTdG9yeUFyY2hpdmVMb2FkU3RvcnlEZXRhaWxS";
+			array[23] = "ZXESEAoIc3RvcnlfaWQYASABKAUiswEKI1pvbmVTdG9yeUFyY2hpdmVMb2Fk";
+			array[24] = "U3RvcnlEZXRhaWxSZXNwEicKCHJldF9pbmZvGAEgASgLMhUudmNtLnByb3Rv";
+			array[25] = "Y29sLlJldEluZm8SEAoIc3RvcnlfaWQYAiABKAUSFAoMc3RvcnlfZGV0YWls";
+			array[ExprUtility.Add((2138361805), (-2138361779))] = "GAMgASgMEjsKDnZpZGVvX2tleV9pbmZvGAQgASgLMiMudmNtLnByb3RvY29s";
+			array[0x663CB294 ^ 1715253903] = "LlZpZGVvU2VjcmV0S2V5SW5mb01zZ2IGcHJvdG8z";
+			byte[] array2 = Convert.FromBase64String(string.Concat(array));
+			FileDescriptor[] array3 = new FileDescriptor[ExprUtility.Xor((-2097817526), (-2097817525))];
+			array3[0] = CommonDataReflection.Descriptor;
+			GeneratedClrTypeInfo[] array4 = new GeneratedClrTypeInfo[11];
+			int num = ExprUtility.Multiply((-1691519837), (0));
+			Type typeFromHandle = typeof(ZoneStoryArchiveScriptUnlockInfoReq);
+			MessageParser<ZoneStoryArchiveScriptUnlockInfoReq> parser = ZoneStoryArchiveScriptUnlockInfoReq.Parser;
+			string[] array5 = new string[1];
+			array5[0] = "IpId";
+			array4[num] = new GeneratedClrTypeInfo(typeFromHandle, parser, array5, null, null, null, null);
+			int num2 = 1;
+			Type typeFromHandle2 = typeof(StoryArchiveScriptUnlockItem);
+			MessageParser<StoryArchiveScriptUnlockItem> parser2 = StoryArchiveScriptUnlockItem.Parser;
+			string[] array6 = new string[2];
+			array6[ExprUtility.Multiply((-1691519837), (0))] = "ScriptId";
+			array6[ExprUtility.Xor((-2097817526), (-2097817525))] = "Unlocked";
+			array4[num2] = new GeneratedClrTypeInfo(typeFromHandle2, parser2, array6, null, null, null, null);
+			int num3 = 2;
+			Type typeFromHandle3 = typeof(ZoneStoryArchiveScriptUnlockInfoResp);
+			MessageParser<ZoneStoryArchiveScriptUnlockInfoResp> parser3 = ZoneStoryArchiveScriptUnlockInfoResp.Parser;
+			string[] array7 = new string[3];
+			array7[0] = "RetInfo";
+			array7[1] = "IpId";
+			array7[2] = "List";
+			array4[num3] = new GeneratedClrTypeInfo(typeFromHandle3, parser3, array7, null, null, null, null);
+			int num4 = 3;
+			Type typeFromHandle4 = typeof(ZoneStoryArchivePlotProgressReq);
+			MessageParser<ZoneStoryArchivePlotProgressReq> parser4 = ZoneStoryArchivePlotProgressReq.Parser;
+			string[] array8 = new string[3];
+			array8[0] = "Module";
+			array8[ExprUtility.Xor((-2097817526), (-2097817525))] = "Para1";
+			array8[2] = "Para2";
+			array4[num4] = new GeneratedClrTypeInfo(typeFromHandle4, parser4, array8, null, null, null, null);
+			int num5 = 4;
+			Type typeFromHandle5 = typeof(ZoneStoryArchivePlotProgressResp);
+			MessageParser<ZoneStoryArchivePlotProgressResp> parser5 = ZoneStoryArchivePlotProgressResp.Parser;
+			string[] array9 = new string[3];
+			array9[ExprUtility.Multiply((-1691519837), (0))] = "RetInfo";
+			array9[1] = "Info";
+			array9[2] = "VideoKeyInfo";
+			array4[num5] = new GeneratedClrTypeInfo(typeFromHandle5, parser5, array9, null, null, null, null);
+			int num6 = 5;
+			Type typeFromHandle6 = typeof(ZoneStoryArchiveTaskRewardReq);
+			MessageParser<ZoneStoryArchiveTaskRewardReq> parser6 = ZoneStoryArchiveTaskRewardReq.Parser;
+			string[] array10 = new string[1];
+			array10[0] = "TaskId";
+			array4[num6] = new GeneratedClrTypeInfo(typeFromHandle6, parser6, array10, null, null, null, null);
+			int num7 = 6;
+			Type typeFromHandle7 = typeof(ZoneStoryArchiveTaskRewardResp);
+			MessageParser<ZoneStoryArchiveTaskRewardResp> parser7 = ZoneStoryArchiveTaskRewardResp.Parser;
+			string[] array11 = new string[ExprUtility.Add((2018297415), (-2018297411))];
+			array11[0] = "RetInfo";
+			array11[1] = "TaskId";
+			array11[2] = "AwardNotify";
+			array11[3] = "TaskStatus";
+			array4[num7] = new GeneratedClrTypeInfo(typeFromHandle7, parser7, array11, null, null, null, null);
+			int num8 = 7;
+			Type typeFromHandle8 = typeof(ZoneStoryArchiveSaveStoryDetailReq);
+			MessageParser<ZoneStoryArchiveSaveStoryDetailReq> parser8 = ZoneStoryArchiveSaveStoryDetailReq.Parser;
+			string[] array12 = new string[2];
+			array12[ExprUtility.Multiply((-1691519837), (0))] = "StoryId";
+			array12[ExprUtility.Xor((-2097817526), (-2097817525))] = "StoryDetail";
+			array4[num8] = new GeneratedClrTypeInfo(typeFromHandle8, parser8, array12, null, null, null, null);
+			int num9 = 8;
+			Type typeFromHandle9 = typeof(ZoneStoryArchiveSaveStoryDetailResp);
+			MessageParser<ZoneStoryArchiveSaveStoryDetailResp> parser9 = ZoneStoryArchiveSaveStoryDetailResp.Parser;
+			string[] array13 = new string[ExprUtility.Xor((-2097817526), (-2097817525))];
+			array13[0] = "RetInfo";
+			array4[num9] = new GeneratedClrTypeInfo(typeFromHandle9, parser9, array13, null, null, null, null);
+			int num10 = 9;
+			Type typeFromHandle10 = typeof(ZoneStoryArchiveLoadStoryDetailReq);
+			MessageParser<ZoneStoryArchiveLoadStoryDetailReq> parser10 = ZoneStoryArchiveLoadStoryDetailReq.Parser;
+			string[] array14 = new string[1];
+			array14[ExprUtility.Multiply((-1691519837), (0))] = "StoryId";
+			array4[num10] = new GeneratedClrTypeInfo(typeFromHandle10, parser10, array14, null, null, null, null);
+			int num11 = 10;
+			Type typeFromHandle11 = typeof(ZoneStoryArchiveLoadStoryDetailResp);
+			MessageParser<ZoneStoryArchiveLoadStoryDetailResp> parser11 = ZoneStoryArchiveLoadStoryDetailResp.Parser;
+			string[] array15 = new string[4];
+			array15[0] = "RetInfo";
+			array15[1] = "StoryId";
+			array15[2] = "StoryDetail";
+			array15[3] = "VideoKeyInfo";
+			array4[num11] = new GeneratedClrTypeInfo(typeFromHandle11, parser11, array15, null, null, null, null);
+			descriptor = FileDescriptor.FromGeneratedCode((array2), (array3), (GeneratedClrTypeInfo)(new GeneratedClrTypeInfo(null, null, array4)));
+		}
+	}
+}

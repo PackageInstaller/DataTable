@@ -1,0 +1,10 @@
+global using System;
+global using System.Buffers;
+global using System.Diagnostics;
+global using System.Globalization;
+global using System.Numerics.Hashing;
+global using System.Reflection;
+global using System.Resources;
+global using System.Runtime.CompilerServices;
+global using System.Runtime.InteropServices;
+global using System.Text;

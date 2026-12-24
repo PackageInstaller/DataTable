@@ -1,0 +1,1094 @@
+[
+  {
+    "id": 0,
+    "name": "无爆点",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 0
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 0
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 0
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "name": "默认爆点组",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8000101
+      },
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8000201
+      },
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8000301
+      },
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8000401
+      },
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8000501
+      },
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8000601
+      },
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002401
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8000701
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8000801
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8000901
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001001
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001101
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001201
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001301
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001401
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001501
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001601
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001801
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001901
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8002001
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8002101
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8002201
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8000801
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8000501
+      }
+    ]
+  },
+  {
+    "id": 300001,
+    "name": "教练考核_01",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002201
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001101
+      }
+    ]
+  },
+  {
+    "id": 300002,
+    "name": "教练考核_02",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002101
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001601
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001701
+      }
+    ]
+  },
+  {
+    "id": 300003,
+    "name": "教练考核_03",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001301
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001401
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8002201
+      }
+    ]
+  },
+  {
+    "id": 300004,
+    "name": "教练考核_04",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001701
+      }
+    ]
+  },
+  {
+    "id": 300005,
+    "name": "教练考核_05",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8000401
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8002001
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8002401
+      }
+    ]
+  },
+  {
+    "id": 300006,
+    "name": "教练考核_06",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001201
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8002201
+      }
+    ]
+  },
+  {
+    "id": 300007,
+    "name": "教练考核_07",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002101
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001101
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001001
+      }
+    ]
+  },
+  {
+    "id": 300008,
+    "name": "教练考核_08",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001601
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001401
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8000701
+      }
+    ]
+  },
+  {
+    "id": 300009,
+    "name": "教练考核_09",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8000401
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8002401
+      }
+    ]
+  },
+  {
+    "id": 300010,
+    "name": "教练考核_10",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002101
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8000201
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8000601
+      }
+    ]
+  },
+  {
+    "id": 300011,
+    "name": "教练考核_11",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8000701
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001101
+      }
+    ]
+  },
+  {
+    "id": 300012,
+    "name": "教练考核_12",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002201
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001201
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001401
+      }
+    ]
+  },
+  {
+    "id": 300013,
+    "name": "教练考核_13",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8002101
+      }
+    ]
+  },
+  {
+    "id": 300014,
+    "name": "教练考核_14",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8000101
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8000501
+      }
+    ]
+  },
+  {
+    "id": 300015,
+    "name": "教练考核_15",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002101
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001601
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001901
+      }
+    ]
+  },
+  {
+    "id": 300016,
+    "name": "教练考核_16",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001001
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8002001
+      }
+    ]
+  },
+  {
+    "id": 300017,
+    "name": "教练考核_17",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001201
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8002201
+      }
+    ]
+  },
+  {
+    "id": 300018,
+    "name": "教练考核_18",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002101
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001401
+      }
+    ]
+  },
+  {
+    "id": 300019,
+    "name": "教练考核_19",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001601
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8002001
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8000701
+      }
+    ]
+  },
+  {
+    "id": 300020,
+    "name": "教练考核_20",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002101
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001201
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001601
+      }
+    ]
+  },
+  {
+    "id": 300021,
+    "name": "教练考核_21",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8000401
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001101
+      }
+    ]
+  },
+  {
+    "id": 300022,
+    "name": "教练考核_22",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8000301
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001401
+      }
+    ]
+  },
+  {
+    "id": 300023,
+    "name": "教练考核_23",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001601
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8000101
+      }
+    ]
+  },
+  {
+    "id": 300024,
+    "name": "教练考核_24",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001601
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8000201
+      }
+    ]
+  },
+  {
+    "id": 300025,
+    "name": "教练考核_25",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001201
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001601
+      }
+    ]
+  },
+  {
+    "id": 300026,
+    "name": "教练考核_26",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001401
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8002201
+      }
+    ]
+  },
+  {
+    "id": 300027,
+    "name": "教练考核_27",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8002201
+      }
+    ]
+  },
+  {
+    "id": 300028,
+    "name": "教练考核_28",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002201
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001401
+      }
+    ]
+  },
+  {
+    "id": 300029,
+    "name": "教练考核_29",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8000701
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001101
+      }
+    ]
+  },
+  {
+    "id": 300030,
+    "name": "教练考核_30",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002101
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8000101
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001101
+      }
+    ]
+  },
+  {
+    "id": 300031,
+    "name": "教练考核_31",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002101
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8002401
+      }
+    ]
+  },
+  {
+    "id": 300032,
+    "name": "教练考核_32",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8000801
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001401
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001101
+      }
+    ]
+  },
+  {
+    "id": 300033,
+    "name": "教练考核_33",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001101
+      }
+    ]
+  },
+  {
+    "id": 300034,
+    "name": "教练考核_34",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001601
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001401
+      }
+    ]
+  },
+  {
+    "id": 300035,
+    "name": "教练考核_35",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002101
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8000701
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8000201
+      }
+    ]
+  },
+  {
+    "id": 110065,
+    "name": "星瞳BOSS队",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002101
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8000301
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001101
+      }
+    ]
+  },
+  {
+    "id": 110066,
+    "name": "星瞳闪避队",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002201
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001001
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001101
+      }
+    ]
+  },
+  {
+    "id": 110067,
+    "name": "星瞳加血队",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8002301
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8000101
+      }
+    ]
+  },
+  {
+    "id": 110068,
+    "name": "星瞳创意队",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8002101
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001201
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001101
+      }
+    ]
+  },
+  {
+    "id": 110069,
+    "name": "星瞳概率队",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001601
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8000701
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001401
+      }
+    ]
+  },
+  {
+    "id": 110070,
+    "name": "星瞳token队",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8002101
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8000401
+      }
+    ]
+  },
+  {
+    "id": 110071,
+    "name": "星瞳坦克队",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001301
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001601
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001701
+      }
+    ]
+  },
+  {
+    "id": 110072,
+    "name": "星瞳轮换队",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001401
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001101
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Main2_team5_1",
+    "data": [
+      {
+        "round": 1,
+        "weight": 100,
+        "passiveId": 8001701
+      },
+      {
+        "round": 2,
+        "weight": 100,
+        "passiveId": 8001601
+      },
+      {
+        "round": 3,
+        "weight": 100,
+        "passiveId": 8001401
+      }
+    ]
+  }
+]

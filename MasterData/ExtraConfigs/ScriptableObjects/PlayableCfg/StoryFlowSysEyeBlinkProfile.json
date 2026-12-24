@@ -1,0 +1,92 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2200357600602811905
+  },
+  "m_Name": "StoryFlowSysEyeBlinkProfile",
+  "eyeClosureCoefficients": [
+    {
+      "bsName": "ARkit_Wide_L",
+      "leftCoefficient": 0.014596200548112392,
+      "rightCoefficient": 0.0
+    },
+    {
+      "bsName": "ARkit_Wide_R",
+      "leftCoefficient": 0.0,
+      "rightCoefficient": 0.01264007668942213
+    },
+    {
+      "bsName": "Eye_HuaChi",
+      "leftCoefficient": 0.6071234941482544,
+      "rightCoefficient": 0.6075454950332642
+    },
+    {
+      "bsName": "Eye_Open",
+      "leftCoefficient": -0.13437286019325256,
+      "rightCoefficient": -0.13305911421775818
+    },
+    {
+      "bsName": "Eye_Wink_L",
+      "leftCoefficient": 0.4938437044620514,
+      "rightCoefficient": 0.0
+    },
+    {
+      "bsName": "ARkit_Squint_R",
+      "leftCoefficient": 0.0,
+      "rightCoefficient": 0.05324455350637436
+    },
+    {
+      "bsName": "Eye_BanBi",
+      "leftCoefficient": 0.2175513207912445,
+      "rightCoefficient": 0.2520500123500824
+    },
+    {
+      "bsName": "Eye_Wink_R",
+      "leftCoefficient": 0.0,
+      "rightCoefficient": 0.4937683641910553
+    },
+    {
+      "bsName": "Eye_Kong",
+      "leftCoefficient": 0.10249187797307968,
+      "rightCoefficient": 0.10249490290880203
+    },
+    {
+      "bsName": "Eye_Angry",
+      "leftCoefficient": 0.17100362479686737,
+      "rightCoefficient": 0.17176581919193268
+    },
+    {
+      "bsName": "Eye_Close",
+      "leftCoefficient": 0.7593134641647339,
+      "rightCoefficient": 0.7592809200286865
+    },
+    {
+      "bsName": "ARkit_Blink_L",
+      "leftCoefficient": 0.7592836618423462,
+      "rightCoefficient": 0.0
+    },
+    {
+      "bsName": "ARkit_Squint_L",
+      "leftCoefficient": 0.047301724553108215,
+      "rightCoefficient": 0.0
+    },
+    {
+      "bsName": "ARkit_Blink_R",
+      "leftCoefficient": 0.0,
+      "rightCoefficient": 0.7591872811317444
+    }
+  ],
+  "minCloseEyeJudgeValue": 40.0,
+  "eventBlinkSpeed": 0.800000011920929,
+  "eventBlinkSpeedRandomStrength": 0.20000000298023224,
+  "eventBlinkCloseDuration": 0.0,
+  "eventBlinkCloseDurationRandomStrength": 0.10000000149011612,
+  "closureReferenceShapeName": "Eye_Close",
+  "closureLeftProbeShapeName": "ARkit_Blink_L",
+  "closureRightProbeShapeName": "ARkit_Blink_R"
+}

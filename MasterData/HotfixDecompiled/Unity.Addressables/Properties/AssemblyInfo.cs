@@ -1,0 +1,8 @@
+[assembly: InternalsVisibleTo("Unity.Addressables.Tests")]
+[assembly: AssemblyCompany("Unity Technologies")]
+[assembly: Debuggable(DebuggableAttribute.DebuggingModes.IgnoreSymbolStoreSequencePoints)]
+[assembly: RuntimeCompatibility(WrapNonExceptionThrows = true)]
+[assembly: CompilationRelaxations(8)]
+[assembly: InternalsVisibleTo("Unity.Addressables.Samples.Tests")]
+[assembly: InternalsVisibleTo("Unity.Addressables.Android")]
+[assembly: AssemblyVersion("0.0.0.0")]

@@ -1,0 +1,226 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7832558846744871884
+  },
+  "m_Name": "AOFusionFeatureSetting",
+  "_platformOverrides": [],
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "enable": 1,
+        "donwsample": 0,
+        "gtaoUseTemporalFilter": 0,
+        "gtaoQuality": 3
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "enable": 1,
+        "donwsample": 0,
+        "gtaoUseTemporalFilter": 1,
+        "gtaoQuality": 2
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "enable": 1,
+        "donwsample": 1,
+        "gtaoUseTemporalFilter": 1,
+        "gtaoQuality": 1
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "enable": 0,
+        "donwsample": 0,
+        "gtaoUseTemporalFilter": 1,
+        "gtaoQuality": 0
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "enable": 0,
+        "donwsample": 0,
+        "gtaoUseTemporalFilter": 0,
+        "gtaoQuality": 0
+      }
+    }
+  ],
+  "_battlePC": {
+    "followOutOfBattle": 0,
+    "settingPairs": [
+      {
+        "level": 4,
+        "data": {
+          "enable": 0,
+          "donwsample": 0,
+          "gtaoUseTemporalFilter": 0,
+          "gtaoQuality": 3
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "enable": 0,
+          "donwsample": 0,
+          "gtaoUseTemporalFilter": 1,
+          "gtaoQuality": 2
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "enable": 0,
+          "donwsample": 1,
+          "gtaoUseTemporalFilter": 1,
+          "gtaoQuality": 1
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "enable": 0,
+          "donwsample": 0,
+          "gtaoUseTemporalFilter": 1,
+          "gtaoQuality": 0
+        }
+      },
+      {
+        "level": 0,
+        "data": {
+          "enable": 0,
+          "donwsample": 0,
+          "gtaoUseTemporalFilter": 0,
+          "gtaoQuality": 0
+        }
+      }
+    ]
+  },
+  "_battleAndroid": {
+    "followOutOfBattle": 0,
+    "settingPairs": [
+      {
+        "level": 4,
+        "data": {
+          "enable": 0,
+          "donwsample": 0,
+          "gtaoUseTemporalFilter": 0,
+          "gtaoQuality": 3
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "enable": 0,
+          "donwsample": 0,
+          "gtaoUseTemporalFilter": 1,
+          "gtaoQuality": 2
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "enable": 0,
+          "donwsample": 1,
+          "gtaoUseTemporalFilter": 1,
+          "gtaoQuality": 1
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "enable": 0,
+          "donwsample": 0,
+          "gtaoUseTemporalFilter": 1,
+          "gtaoQuality": 0
+        }
+      },
+      {
+        "level": 0,
+        "data": {
+          "enable": 0,
+          "donwsample": 0,
+          "gtaoUseTemporalFilter": 0,
+          "gtaoQuality": 0
+        }
+      }
+    ]
+  },
+  "_battleIOS": {
+    "followOutOfBattle": 0,
+    "settingPairs": [
+      {
+        "level": 4,
+        "data": {
+          "enable": 0,
+          "donwsample": 0,
+          "gtaoUseTemporalFilter": 0,
+          "gtaoQuality": 3
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "enable": 0,
+          "donwsample": 0,
+          "gtaoUseTemporalFilter": 1,
+          "gtaoQuality": 2
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "enable": 0,
+          "donwsample": 1,
+          "gtaoUseTemporalFilter": 1,
+          "gtaoQuality": 1
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "enable": 0,
+          "donwsample": 0,
+          "gtaoUseTemporalFilter": 1,
+          "gtaoQuality": 0
+        }
+      },
+      {
+        "level": 0,
+        "data": {
+          "enable": 0,
+          "donwsample": 0,
+          "gtaoUseTemporalFilter": 0,
+          "gtaoQuality": 0
+        }
+      }
+    ]
+  },
+  "_tabletAndroid": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletIOS": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletBattleAndroid": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletBattleIOS": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  }
+}

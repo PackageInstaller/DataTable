@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "id": 10152,
+  "audios": [
+    {
+      "pos": {
+        "x": 211.55209350585938,
+        "y": 3.2049999237060547,
+        "z": -95.83863830566406
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "soundBank": "amb_scene_outside",
+      "soundEvent": "Play_amb_scene_outside_seasideroad_tunnel",
+      "triggerType": 0,
+      "loopEnabled": true,
+      "loopCount": 0,
+      "loopDelayMs": 0,
+      "stopOnSceneLeave": true,
+      "stopFadeTimeMs": -1,
+      "fadeCurveType": 4,
+      "clickColliderCenter": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "clickColliderSize": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    }
+  ]
+}

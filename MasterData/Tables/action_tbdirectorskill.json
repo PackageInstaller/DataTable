@@ -1,0 +1,49 @@
+[
+  {
+    "ID": 4,
+    "evt_tag": [
+      1004
+    ],
+    "condition_list": [],
+    "SkillID": 9000999,
+    "Priority": 0
+  },
+  {
+    "ID": 6,
+    "evt_tag": [
+      1018
+    ],
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckSpChapterTurnNum",
+        "Invert": false,
+        "Num": 4
+      },
+      {
+        "$type": "cfg.script.CT_CheckSpChapter",
+        "Invert": true,
+        "SpChapterID": -1
+      }
+    ],
+    "SkillID": 9000998,
+    "Priority": 0
+  },
+  {
+    "ID": 5,
+    "evt_tag": [
+      1020
+    ],
+    "condition_list": [],
+    "SkillID": 9000995,
+    "Priority": 0
+  },
+  {
+    "ID": 1,
+    "evt_tag": [
+      1001
+    ],
+    "condition_list": [],
+    "SkillID": 0,
+    "Priority": 0
+  }
+]

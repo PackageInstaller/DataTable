@@ -1,0 +1,38 @@
+[
+  {
+    "cutsceneName": "Cutscene_1010",
+    "WwiseClipInfoList": [
+      {
+        "TimelineFrame": 0,
+        "AudioList": [
+          {
+            "BankName": "music_201",
+            "EventName": "",
+            "StateGroupName": "music_201",
+            "StateName": "music_201_story_cutscene1010_1time",
+            "StateGroupCheck": true,
+            "StateGroupEvent": "play_music_201"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cutsceneName": "Cutscene_1012",
+    "WwiseClipInfoList": [
+      {
+        "TimelineFrame": 0,
+        "AudioList": [
+          {
+            "BankName": "music_201",
+            "EventName": "",
+            "StateGroupName": "music_201",
+            "StateName": "music_201_story_cutscene1012_1time",
+            "StateGroupCheck": true,
+            "StateGroupEvent": "play_music_201"
+          }
+        ]
+      }
+    ]
+  }
+]

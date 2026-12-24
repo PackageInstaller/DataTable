@@ -1,0 +1,582 @@
+{
+  "targetID": "Common",
+  "colliderCount": 16,
+  "list": [
+    {
+      "type": "Capsule",
+      "path": "Root/Bip01_Pelvis/Bip01_L_Thigh/Magica Capsule Collider (Bip01_L_Thigh) 1",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.041999999433755875,
+        "y": 0.03999999910593033,
+        "z": 0.35100001096725464
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": -0.014000000432133675,
+        "y": 0.0,
+        "z": 0.006000000052154064
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 0,
+      "reverseDirection": false,
+      "radiusSeparation": true,
+      "alignedOnCenter": false
+    },
+    {
+      "type": "Capsule",
+      "path": "Root/Bip01_Pelvis/Bip01_R_Thigh/Magica Capsule Collider (Bip01_R_Thigh) 1",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.041999999433755875,
+        "y": 0.03999999910593033,
+        "z": 0.35100001096725464
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": -0.014000000432133675,
+        "y": 0.0,
+        "z": -0.006000000052154064
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 0,
+      "reverseDirection": false,
+      "radiusSeparation": true,
+      "alignedOnCenter": false
+    },
+    {
+      "type": "Capsule",
+      "path": "Root/Bip01_Pelvis/Bip01_Spine/Bip01_Spine1/Bip01_Spine2/Bip01_L_Clavicle/Bip01_L_UpperArm/Bip01_L_Forearm/Magica Capsule Collider (Bip01_L_Forearm) 1",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.04800000041723251,
+        "y": 0.06599999964237213,
+        "z": 0.23000000417232513
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 0,
+      "reverseDirection": false,
+      "radiusSeparation": true,
+      "alignedOnCenter": false
+    },
+    {
+      "type": "Capsule",
+      "path": "Root/Bip01_Pelvis/Bip01_Spine/Bip01_Spine1/Bip01_Spine2/Bip01_L_Clavicle/Bip01_L_UpperArm/Magica Capsule Collider (Bip01_L_UpperArm) 1",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.04399999976158142,
+        "y": 0.04399999976158142,
+        "z": 0.25999999046325684
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": 0.0,
+        "y": -0.009700000286102295,
+        "z": 0.0
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 0,
+      "reverseDirection": false,
+      "radiusSeparation": false,
+      "alignedOnCenter": false
+    },
+    {
+      "type": "Sphere",
+      "path": "Root/Bip01_Pelvis/Bip01_Spine/Bip01_Spine1/Bip01_Spine2/Bip01_Neck/Bip01_Head/Magica Sphere Collider (Bip01_Head) 1",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.05900000035762787,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": -0.045899998396635056,
+        "y": 0.036400001496076584,
+        "z": 0.0
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 0,
+      "reverseDirection": false,
+      "radiusSeparation": false,
+      "alignedOnCenter": false
+    },
+    {
+      "type": "Capsule",
+      "path": "Root/Bip01_Pelvis/Bip01_Spine/Bip01_Spine1/Bip01_Spine2/Bip01_Neck/Magica Capsule Collider (Bip01_Neck) 1",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.027000000700354576,
+        "y": 0.027000000700354576,
+        "z": 0.10000000149011612
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": -0.03799999877810478,
+        "y": 0.004900000058114529,
+        "z": 0.0
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 0,
+      "reverseDirection": false,
+      "radiusSeparation": false,
+      "alignedOnCenter": true
+    },
+    {
+      "type": "Capsule",
+      "path": "Root/Bip01_Pelvis/Bip01_Spine/Bip01_Spine1/Bip01_Spine2/Bip01_R_Clavicle/Bip01_R_UpperArm/Bip01_R_Forearm/Magica Capsule Collider (Bip01_R_Forearm) 1",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.04800000041723251,
+        "y": 0.06599999964237213,
+        "z": 0.23000000417232513
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 0,
+      "reverseDirection": false,
+      "radiusSeparation": true,
+      "alignedOnCenter": false
+    },
+    {
+      "type": "Capsule",
+      "path": "Root/Bip01_Pelvis/Bip01_Spine/Bip01_Spine1/Bip01_Spine2/Bip01_R_Clavicle/Bip01_R_UpperArm/Magica Capsule Collider (Bip01_R_UpperArm) 1",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.04399999976158142,
+        "y": 0.04399999976158142,
+        "z": 0.25999999046325684
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": 0.0,
+        "y": -0.009700000286102295,
+        "z": 0.0
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 0,
+      "reverseDirection": false,
+      "radiusSeparation": false,
+      "alignedOnCenter": false
+    },
+    {
+      "type": "Capsule",
+      "path": "Root/Bip01_Pelvis/Bip01_Spine/Bip01_Spine1/Bip01_Spine2/Magica Capsule Collider (Bip01_Spine2) 1",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.07699999958276749,
+        "y": 0.07699999958276749,
+        "z": 0.28999999165534973
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 0,
+      "reverseDirection": false,
+      "radiusSeparation": false,
+      "alignedOnCenter": true
+    },
+    {
+      "type": "Capsule",
+      "path": "Root/Bip01_Pelvis/Bip01_Spine/Bip01_Spine1/Bip01_Spine2/Magica Capsule Collider (Bip01_Spine2) 2",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.05000000074505806,
+        "y": 0.05000000074505806,
+        "z": 0.23000000417232513
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": -0.09920000284910202,
+        "y": -0.030700000002980232,
+        "z": 0.0
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 2,
+      "reverseDirection": false,
+      "radiusSeparation": false,
+      "alignedOnCenter": true
+    },
+    {
+      "type": "Capsule",
+      "path": "Root/Bip01_Pelvis/Bip01_Spine/Bip01_Spine1/Magica Capsule Collider (Bip01_Spine1) 1",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.07900000363588333,
+        "y": 0.07900000363588333,
+        "z": 0.23999999463558197
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": 0.0430000014603138,
+        "y": -0.008999999612569809,
+        "z": 0.003000000026077032
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 2,
+      "reverseDirection": false,
+      "radiusSeparation": false,
+      "alignedOnCenter": true
+    },
+    {
+      "type": "Capsule",
+      "path": "Root/Bip01_Pelvis/Bip01_Spine/Bip01_Spine1/Magica Capsule Collider (Bip01_Spine1) 2",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.09300000220537186,
+        "y": 0.09300000220537186,
+        "z": 0.2800000011920929
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": 0.11500000208616257,
+        "y": -0.017000000923871994,
+        "z": 0.0
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 2,
+      "reverseDirection": false,
+      "radiusSeparation": false,
+      "alignedOnCenter": true
+    },
+    {
+      "type": "Capsule",
+      "path": "Root/Bip01_Pelvis/Bip01_Spine/Magica Capsule Collider (Bip01_Spine) 1",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.07100000232458115,
+        "y": 0.07100000232458115,
+        "z": 0.19499999284744263
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": -0.025200000032782555,
+        "y": -0.0071000000461936,
+        "z": 0.0
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 2,
+      "reverseDirection": false,
+      "radiusSeparation": false,
+      "alignedOnCenter": true
+    },
+    {
+      "type": "Capsule",
+      "path": "Root/Bip01_Pelvis/Magica Capsule Collider (Bip01_Pelvis) 1",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.06700000166893005,
+        "y": 0.06700000166893005,
+        "z": 0.20200000703334808
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": 0.013000000268220901,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 2,
+      "reverseDirection": false,
+      "radiusSeparation": false,
+      "alignedOnCenter": true
+    },
+    {
+      "type": "Capsule",
+      "path": "Root/Bip01_Pelvis/Magica Capsule Collider (Bip01_Pelvis) 2",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.07699999958276749,
+        "y": 0.07699999958276749,
+        "z": 0.23100000619888306
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": 0.042399998754262924,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 2,
+      "reverseDirection": false,
+      "radiusSeparation": false,
+      "alignedOnCenter": true
+    },
+    {
+      "type": "Plane",
+      "path": "Root/Magica Plane Collider (Root) 1",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "size": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "symmetryMode": 0,
+      "symmetryTargetPath": "",
+      "localPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "localRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "localScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "direction": 0,
+      "reverseDirection": false,
+      "radiusSeparation": false,
+      "alignedOnCenter": false
+    }
+  ]
+}

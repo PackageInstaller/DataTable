@@ -1,0 +1,3437 @@
+{
+  "name": "气口-PV2nalulu恬豆东爱璃",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+        "_UID": "770a2c0a-f32f-429f-b68d-268b86c789a9",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.SwitchBonusSceneId",
+        "_UID": "fabb0e32-c605-4734-b752-50d2b01e376f",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "comparisonOutputs": [
+          98000002
+        ],
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.GS_PlayTimeline",
+        "_UID": "4f11cc23-d8b5-4937-80f4-38f04475b822",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "_inputPortValues": null,
+        "AssetType": 0,
+        "SubSkillIndex": 3,
+        "_persistentId": 0,
+        "enableEffectJsonOverride": false,
+        "effectJson": null,
+        "MTimeline": {
+          "Id": 0,
+          "_defaultWrapMode": 0,
+          "_defaultStopMode": 0,
+          "_playbackSpeed": 4294967296,
+          "groups": [
+            {
+              "$type": "Game.Base.UniScript.TL.DirectorGroup",
+              "_tracks": [
+                {
+                  "$type": "Game.Base.UniScript.TL.DirectorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": -266608321,
+                  "_id": 1,
+                  "_name": null,
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": []
+                }
+              ],
+              "_isCollapsed": false,
+              "_active": true,
+              "_isLocked": false,
+              "_uid": 1089460384
+            },
+            {
+              "$type": "Game.Base.UniScript.TL.ActorGroup",
+              "_tracks": [
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": -1818499748,
+                  "_id": 1,
+                  "_name": "动画 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_PlayAnimation",
+                      "_id": 1,
+                      "_startTime": 71584216,
+                      "_enable": true,
+                      "_uid": 361815853,
+                      "overrideBlend": false,
+                      "_blendIn": 644245120,
+                      "startCutFrame": 0,
+                      "endCutFrame": 20,
+                      "_animationClipConfigId": 2504,
+                      "playEffect": true,
+                      "autoScaleTimeline": false,
+                      "useSpecialModel": false,
+                      "useCulling": true,
+                      "_animationClipConfigId_enemy": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_PlayAnimation",
+                      "_id": 2,
+                      "_startTime": 16106448600,
+                      "_enable": true,
+                      "_uid": -2043484321,
+                      "overrideBlend": false,
+                      "_blendIn": 644245120,
+                      "startCutFrame": 0,
+                      "endCutFrame": 0,
+                      "_animationClipConfigId": 410,
+                      "playEffect": false,
+                      "autoScaleTimeline": false,
+                      "useSpecialModel": false,
+                      "useCulling": true,
+                      "_animationClipConfigId_enemy": 0
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": 824701330,
+                  "_id": 10,
+                  "_name": "技能Pose Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_SkillPoseRange",
+                      "_id": 1,
+                      "_startTime": 16106448600,
+                      "_enable": true,
+                      "_uid": 1731149415,
+                      "_length": 26987249432,
+                      "poseDirection": 2
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": {
+                    "_isUserDisabled": false,
+                    "Invert": false,
+                    "checkMode": 0,
+                    "conditions": []
+                  },
+                  "_uid": 233850165,
+                  "_id": 3,
+                  "_name": "通用Clip Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_UniAttackEnd",
+                      "_id": 1,
+                      "_startTime": 16178032816,
+                      "_enable": true,
+                      "_uid": -135185442,
+                      "_length": 26915665216,
+                      "delaySwitchCameraDelayFrames": 23,
+                      "moveBreakDelayFrames": 25,
+                      "disableDelayCamera": false,
+                      "ignorePoseVkey": false,
+                      "roundEndFrames": 20,
+                      "bMoveSkill": true,
+                      "bSeparateBattleEnd": false,
+                      "killEndFrames": 8,
+                      "timeOutFrames": 8
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": -1481442185,
+                  "_id": 18,
+                  "_name": "动画相机 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_CameraAnimation",
+                      "_id": 1,
+                      "_startTime": 71584216,
+                      "_enable": true,
+                      "_uid": 506628874,
+                      "_camAnimeCruveKey_enemy": null,
+                      "_length": 16034864384,
+                      "_camAnimeCruveKey": "NaLuLu_10400000_Act_A_2504_Cam01_CAC.Asset",
+                      "type": 0,
+                      "modifiedTargetTransform": true,
+                      "bExitOnStop": true,
+                      "bChangeBlendIn": true,
+                      "blendInStyle": 1,
+                      "blendInTime": 0.5,
+                      "bSetNextCam": true,
+                      "NextCamConf": {
+                        "Type": 0,
+                        "CameraPosType": 0,
+                        "bLockPriority": false,
+                        "priority": 10,
+                        "bChangeMinLen": false,
+                        "minLen": 0.0,
+                        "bChangeMinAngle": false,
+                        "minAngle": 0.0,
+                        "bChangeFollowOffset": false,
+                        "followOffset": {
+                          "x": 1.0,
+                          "y": 0.20000000298023224,
+                          "z": -0.5
+                        },
+                        "bChangeDamping": false,
+                        "damping": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeDutch": false,
+                        "dutch": 0.0,
+                        "bChangeTrackObjOffset": false,
+                        "trackObjOffset": {
+                          "x": 0.0,
+                          "y": 0.0,
+                          "z": 0.0
+                        },
+                        "bChangeScreenX": false,
+                        "screenX": 0.0,
+                        "bChangeSoftZoneWidth": false,
+                        "SoftZoneWidth": 0.0,
+                        "bChangeFOV": false,
+                        "fovMin": 0.0,
+                        "fovMax": 0.0,
+                        "bChangeBlend": true,
+                        "blendStyle": 1,
+                        "blendTime": 0.20000000298023224,
+                        "bForceExitAnimCam": false
+                      },
+                      "bIsPvpOpening": false,
+                      "startCutFrame": 0,
+                      "ignoreMidpointLookAtHeight": false,
+                      "midpointYOffset": 0.0,
+                      "reverseMidpointSide": false
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": -330746096,
+                  "_id": 17,
+                  "_name": "脚本 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 1,
+                      "_startTime": 3221289720,
+                      "_enable": false,
+                      "_uid": 178968750,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_RadialBlur",
+                          "_isUserDisabled": false,
+                          "radialBlurEnable": true,
+                          "radialBlurIntensityEnable": true,
+                          "radialBlurCenterEnable": false,
+                          "radialBlurSampleCountEnable": false,
+                          "radialBlurCharacterMaskEnable": true,
+                          "radialBlurIntensity": 2.0,
+                          "radialBlurCenter": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "radialBlurSampleCount": 16,
+                          "duration": 0.5,
+                          "curve": 1
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": -1853234604,
+                  "_id": 19,
+                  "_name": "脚本 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": -1930756957,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_InputPuppetKey",
+                          "_isUserDisabled": false,
+                          "key": "Def",
+                          "vKey": 314
+                        },
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_SwitchUI",
+                          "_isUserDisabled": false,
+                          "bOpen": false,
+                          "noPlayAnimation": false
+                        },
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_SwitchTeamInfoDetailEntrancePanel",
+                          "_isUserDisabled": false,
+                          "bOpen": false
+                        },
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_ShowUI",
+                          "_isUserDisabled": false,
+                          "panelType": null
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 3,
+                      "_startTime": 15676943304,
+                      "_enable": true,
+                      "_uid": -37006977,
+                      "actionList": [
+                        {
+                          "$type": "cfg.script.AT_FirePointEvent",
+                          "_isUserDisabled": false,
+                          "EvtID": 30005,
+                          "IsTeamEvent": false,
+                          "IsEnemyEvent": false
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 5,
+                      "_startTime": 3865547664,
+                      "_enable": false,
+                      "_uid": -1636719932,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_PlayEffect",
+                          "_isUserDisabled": false,
+                          "res": "Effects/Eff_Yaxian_10400001_Act_A_2504_Chopping_01.prefab",
+                          "mode": 1,
+                          "pointID": 1,
+                          "pos": {
+                            "x": -2036716416,
+                            "y": 1417339264,
+                            "z": 4294967296
+                          },
+                          "rot": {
+                            "x": 94042603520,
+                            "y": -139749638144,
+                            "z": -74363060224
+                          },
+                          "follow": false,
+                          "effectKey": null,
+                          "scale": {
+                            "x": 4294967296,
+                            "y": 4294967296,
+                            "z": 4294967296
+                          },
+                          "lockYPos": false,
+                          "lockRot": false,
+                          "needPause": false,
+                          "effectId": 0,
+                          "useEffectId": false,
+                          "treatTargetYAsGround": false
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 7,
+                      "_startTime": 3364458152,
+                      "_enable": false,
+                      "_uid": -1121676533,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_PlayEffect",
+                          "_isUserDisabled": false,
+                          "res": "Effects/Eff_TianDou_10300000_General_Chopping_01.prefab",
+                          "mode": 1,
+                          "pointID": 1,
+                          "pos": {
+                            "x": 0,
+                            "y": 6442450944,
+                            "z": 4294967296
+                          },
+                          "rot": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                          },
+                          "follow": true,
+                          "effectKey": null,
+                          "scale": {
+                            "x": 8589934592,
+                            "y": 8589934592,
+                            "z": 8589934592
+                          },
+                          "lockYPos": false,
+                          "lockRot": false,
+                          "needPause": false,
+                          "effectId": 0,
+                          "useEffectId": false,
+                          "treatTargetYAsGround": false
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 8,
+                      "_startTime": 3937131880,
+                      "_enable": false,
+                      "_uid": 453064723,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_PlayEffect",
+                          "_isUserDisabled": false,
+                          "res": "Effects/Eff_TianDou_10300000_General_Chopping_01.prefab",
+                          "mode": 1,
+                          "pointID": 1,
+                          "pos": {
+                            "x": 0,
+                            "y": 6442450944,
+                            "z": 4294967296
+                          },
+                          "rot": {
+                            "x": 386547056640,
+                            "y": 0,
+                            "z": 0
+                          },
+                          "follow": true,
+                          "effectKey": null,
+                          "scale": {
+                            "x": 8589934592,
+                            "y": 8589934592,
+                            "z": 8589934592
+                          },
+                          "lockYPos": false,
+                          "lockRot": false,
+                          "needPause": false,
+                          "effectId": 0,
+                          "useEffectId": false,
+                          "treatTargetYAsGround": false
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 9,
+                      "_startTime": 3221289720,
+                      "_enable": false,
+                      "_uid": 891580249,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_PlayEffect",
+                          "_isUserDisabled": false,
+                          "res": "Effects/Eff_TianDou_10300000_General_Chopping_01.prefab",
+                          "mode": 1,
+                          "pointID": 1,
+                          "pos": {
+                            "x": 0,
+                            "y": 6442450944,
+                            "z": 4294967296
+                          },
+                          "rot": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                          },
+                          "follow": true,
+                          "effectKey": null,
+                          "scale": {
+                            "x": 8589934592,
+                            "y": 8589934592,
+                            "z": 8589934592
+                          },
+                          "lockYPos": false,
+                          "lockRot": false,
+                          "needPause": false,
+                          "effectId": 0,
+                          "useEffectId": false,
+                          "treatTargetYAsGround": false
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 10,
+                      "_startTime": 14674764280,
+                      "_enable": true,
+                      "_uid": -1601578952,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_FoundFlash",
+                          "_isUserDisabled": false,
+                          "flashTargetType": 1,
+                          "ignoreTargetRotation": false,
+                          "offsetPos": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 51539607552
+                          },
+                          "offsetEuler": {
+                            "x": 0,
+                            "y": 773094113280,
+                            "z": 0
+                          }
+                        }
+                      ],
+                      "conditions": null,
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 11,
+                      "_startTime": 16106448600,
+                      "_enable": true,
+                      "_uid": -775163624,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_CloseUI",
+                          "_isUserDisabled": false,
+                          "panelType": "ScreenMaskPanel"
+                        },
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_SwitchTeamInfoDetailEntrancePanel",
+                          "_isUserDisabled": false,
+                          "bOpen": true
+                        },
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_SwitchUI",
+                          "_isUserDisabled": false,
+                          "bOpen": true,
+                          "noPlayAnimation": false
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": 1323158426,
+                  "_id": 20,
+                  "_name": null,
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_OnKeyTemplateInput",
+                      "_id": 1,
+                      "_startTime": 16178032816,
+                      "_enable": true,
+                      "Once": true,
+                      "fireEventName": null,
+                      "_length": 4294967296,
+                      "Name": null,
+                      "_uid": -1565582738,
+                      "checkMode": 1,
+                      "vkeyTemplateID": 1
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 2,
+                      "_startTime": 6227826792,
+                      "_enable": false,
+                      "_uid": 1804892586,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_PlayEffect",
+                          "_isUserDisabled": false,
+                          "res": "Effects/Eff_TianDou_10300000_Attack06_02_Blast.prefab",
+                          "mode": 1,
+                          "pointID": 1,
+                          "pos": {
+                            "x": 0,
+                            "y": 2147483648,
+                            "z": 4294967296
+                          },
+                          "rot": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                          },
+                          "follow": true,
+                          "effectKey": null,
+                          "scale": {
+                            "x": 4294967296,
+                            "y": 4294967296,
+                            "z": 4294967296
+                          },
+                          "lockYPos": false,
+                          "lockRot": false,
+                          "needPause": false,
+                          "effectId": 0,
+                          "useEffectId": false,
+                          "treatTargetYAsGround": false
+                        }
+                      ],
+                      "conditions": [],
+                      "checkMode": 0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 3,
+                      "_startTime": 429505296,
+                      "_enable": false,
+                      "_uid": 632929828,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_SetExecutant",
+                          "_isUserDisabled": false,
+                          "bOther": false
+                        }
+                      ],
+                      "conditions": null,
+                      "checkMode": 0
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": -1906170371,
+                  "_id": 34,
+                  "_name": "脚本 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_BatchScripts",
+                      "_id": 1,
+                      "_startTime": 3221289720,
+                      "_enable": true,
+                      "_uid": 1208373651,
+                      "actionList": [
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_DestroyAllBattleItem",
+                          "_isUserDisabled": false
+                        },
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_EffectEvent",
+                          "_isUserDisabled": false,
+                          "effectKey": "ATK04qiu_Trail",
+                          "eventName": null,
+                          "delEffect": true,
+                          "checkUnit": false,
+                          "stopGhost": false
+                        },
+                        {
+                          "$type": "VGame.UniScript.Impl.AT_EffectEvent",
+                          "_isUserDisabled": false,
+                          "effectKey": "ATK04qiu",
+                          "eventName": null,
+                          "delEffect": true,
+                          "checkUnit": false,
+                          "stopGhost": false
+                        }
+                      ],
+                      "conditions": null,
+                      "checkMode": 0
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": 589184868,
+                  "_id": 22,
+                  "_name": "Root Motion Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_RootMotion",
+                      "_id": 1,
+                      "_startTime": 16106448600,
+                      "_enable": true,
+                      "_uid": 1859976222,
+                      "_length": 25770317760,
+                      "rootMotionAssetKey": "NaLuLu_10400000_EvadeH_Front_01",
+                      "startCutFrame": 0,
+                      "motionWarping": false,
+                      "motionWarppingData": {
+                        "startTime": 0,
+                        "endTime": 9223372036854775806,
+                        "updateTargetPoint": true,
+                        "forceAlign": false,
+                        "percentToEnemy": 4294967296,
+                        "offset": {
+                          "x": 0,
+                          "y": 0,
+                          "z": -4294967296
+                        },
+                        "wrapCondition": {
+                          "$type": "VGame.UniScript.Impl.CT_CheckInDodge",
+                          "_isUserDisabled": false,
+                          "Invert": false,
+                          "isEnemy": true,
+                          "value": false
+                        }
+                      },
+                      "humanScale": 4294967296,
+                      "animId": 410,
+                      "rootScale": 4294967296,
+                      "enableCustom": false,
+                      "applyInWarp": false
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_RootMotion",
+                      "_id": 2,
+                      "_startTime": 71584216,
+                      "_enable": true,
+                      "_uid": -498478817,
+                      "_length": 16034864384,
+                      "rootMotionAssetKey": "NaLuLu_10400000_Act_A_2504",
+                      "startCutFrame": 0,
+                      "motionWarping": false,
+                      "motionWarppingData": {
+                        "startTime": 0,
+                        "endTime": 9223372036854775806,
+                        "updateTargetPoint": true,
+                        "forceAlign": false,
+                        "percentToEnemy": 4294967296,
+                        "offset": {
+                          "x": 0,
+                          "y": 0,
+                          "z": -4294967296
+                        },
+                        "wrapCondition": {
+                          "$type": "VGame.UniScript.Impl.CT_CheckInDodge",
+                          "_isUserDisabled": false,
+                          "Invert": false,
+                          "isEnemy": true,
+                          "value": false
+                        }
+                      },
+                      "humanScale": 4294967296,
+                      "animId": 2504,
+                      "rootScale": 4294967296,
+                      "enableCustom": false,
+                      "applyInWarp": false
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": -75297988,
+                  "_id": 35,
+                  "_name": null,
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_CantBreak",
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": -798460785,
+                      "_length": 17752885568,
+                      "enableEffect": false,
+                      "enableFreeze": false,
+                      "enableHitPower": false,
+                      "battlePoint": 7,
+                      "attackResult": 3
+                    }
+                  ]
+                },
+                {
+                  "$type": "Game.Base.UniScript.TL.ActorActionTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": 988367516,
+                  "_id": 36,
+                  "_name": null,
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_PauseEnemy",
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": 922823990,
+                      "_length": 4294967296
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_Immediately",
+                      "_id": 2,
+                      "_startTime": 6728916304,
+                      "_enable": true,
+                      "Once": true,
+                      "fireEventName": null,
+                      "_length": 0,
+                      "Name": null,
+                      "_uid": 1363756855
+                    }
+                  ]
+                },
+                {
+                  "$type": "VGame.UniScript.Impl.WwiseTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": 1038007717,
+                  "_id": 29,
+                  "_name": null,
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_WwiseEvent",
+                      "_id": 1,
+                      "_startTime": 3364458152,
+                      "_enable": true,
+                      "_uid": -976387620,
+                      "soundId": 0,
+                      "_soundBank": "char_nalulu_90007001.bnk",
+                      "_soundEvent": "Play_char_nalulu_90007001_core_atk_impact_collision_1A_1",
+                      "follow": false,
+                      "needStopWhenClipEnd": false,
+                      "needStopWhenTimelineEnd": true,
+                      "fadeoutTime": 2000,
+                      "fadeoutCurveId": -1,
+                      "_length": 4295052960,
+                      "volumeDb": 0.0,
+                      "pan": 0.0
+                    },
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_WwiseEvent",
+                      "_id": 2,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": -1525563615,
+                      "soundId": 0,
+                      "_soundBank": "Chinese/vo_battle_yaxian_70007001.bnk",
+                      "_soundEvent": "Play_vo_battle_yaxian_70007001_pv2_huhe_01",
+                      "follow": false,
+                      "needStopWhenClipEnd": false,
+                      "needStopWhenTimelineEnd": true,
+                      "fadeoutTime": 2000,
+                      "fadeoutCurveId": -1,
+                      "_length": 2219110696,
+                      "volumeDb": 0.0,
+                      "pan": 0.0
+                    }
+                  ]
+                },
+                {
+                  "$type": "VGame.UniScript.Impl.WwiseSoundTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": -1975548389,
+                  "_id": 30,
+                  "_name": null,
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_WwiseWeaponType",
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": 698332705,
+                      "weaponType": 24,
+                      "_length": 41876766360
+                    }
+                  ]
+                },
+                {
+                  "$type": "VGame.ModelView.UniScript.Timeline.CharacterLightTimelineTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": 1659963316,
+                  "_id": 37,
+                  "_name": "灯光 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_CharacterLight",
+                      "interpolation": 3,
+                      "_blendOut": 0,
+                      "_blendIn": 0,
+                      "_animationData": {
+                        "_animatedParameters": [
+                          {
+                            "_serializedData": "{\"parameterName\":\"DiffuseBiasBias\",\"declaringTypeName\":\"VGame.Mono.Graphics.CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.3222190141677856,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.519279956817627,
+                                    "m_Value": 0.014999999664723873,
+                                    "m_InTangent": 0.13202370703220367,
+                                    "m_OutTangent": 0.13202370703220367,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.5955619812011719,
+                                    "m_Value": 0.06599999964237213,
+                                    "m_InTangent": 0.43042150139808655,
+                                    "m_OutTangent": 0.43042150139808655,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.7671960592269897,
+                                    "m_Value": 0.0989999994635582,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.3881850242614746,
+                                    "m_Value": 0.0989999994635582,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.515321969985962,
+                                    "m_Value": 0.00800000037997961,
+                                    "m_InTangent": 0.05505913123488426,
+                                    "m_OutTangent": 0.05505913123488426,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.6170310974121094,
+                                    "m_Value": 0.09200000017881393,
+                                    "m_InTangent": 0.1638658046722412,
+                                    "m_OutTangent": 0.1638658046722412,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.693312883377075,
+                                    "m_Value": 0.05400000140070915,
+                                    "m_InTangent": -0.6030272841453552,
+                                    "m_OutTangent": -0.6030272841453552,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.7695939540863037,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": -0.7079017162322998,
+                                    "m_OutTangent": -0.7079017162322998,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 10,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"FullDisableSelfShadow\",\"declaringTypeName\":\"VGame.Mono.Graphics.CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"localLightColor\",\"declaringTypeName\":\"VGame.Mono.Graphics.CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.05064006894826889,
+                                    "m_Value": 1.0040199756622314,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.733407974243164,
+                                    "m_Value": 1.0040199756622314,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.0834150314331055,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 4,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.05064006894826889,
+                                    "m_Value": 1.0319089889526367,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.733407974243164,
+                                    "m_Value": 1.0319089889526367,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.0834150314331055,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 4,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.05064006894826889,
+                                    "m_Value": 1.0653760433197021,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.733407974243164,
+                                    "m_Value": 1.0653760433197021,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.0834150314331055,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 4,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.05064006894826889,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.733407974243164,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.0834150314331055,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 4,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"localShadowColor\",\"declaringTypeName\":\"VGame.Mono.Graphics.CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.05064006894826889,
+                                    "m_Value": 0.8980392217636108,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.733407974243164,
+                                    "m_Value": 0.8980392217636108,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.0834150314331055,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 4,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.05064006894826889,
+                                    "m_Value": 0.8666666746139526,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.733407974243164,
+                                    "m_Value": 0.8666666746139526,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.0834150314331055,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 4,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.05064006894826889,
+                                    "m_Value": 0.9411764740943909,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.733407974243164,
+                                    "m_Value": 0.9411764740943909,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.0834150314331055,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 4,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.05064006894826889,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.733407974243164,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.0834150314331055,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 4,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"MainLightDir\",\"declaringTypeName\":\"VGame.Mono.Graphics.CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 11.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.800015926361084,
+                                    "m_Value": 11.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.8166828751564026,
+                                    "m_Value": 20.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.2291430234909058,
+                                    "m_Value": 20.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.3623509407043457,
+                                    "m_Value": 20.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.5863820314407349,
+                                    "m_Value": 20.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.866703987121582,
+                                    "m_Value": 11.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.396794080734253,
+                                    "m_Value": 11.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.600071907043457,
+                                    "m_Value": 11.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.6667399406433105,
+                                    "m_Value": 11.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.7834091186523438,
+                                    "m_Value": 11.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.900078058242798,
+                                    "m_Value": 11.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 12,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 305.9700012207031,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.800015926361084,
+                                    "m_Value": 305.9700012207031,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.8166828751564026,
+                                    "m_Value": 296.7099914550781,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.2291430234909058,
+                                    "m_Value": 296.7099914550781,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.3623509407043457,
+                                    "m_Value": 305.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.5863820314407349,
+                                    "m_Value": 300.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.866703987121582,
+                                    "m_Value": 310.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.396794080734253,
+                                    "m_Value": 310.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.600071907043457,
+                                    "m_Value": 290.0,
+                                    "m_InTangent": -120.08899688720703,
+                                    "m_OutTangent": -120.08899688720703,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.6667399406433105,
+                                    "m_Value": 290.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.7834091186523438,
+                                    "m_Value": 280.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.900078058242798,
+                                    "m_Value": 325.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 12,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.800015926361084,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.8166828751564026,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.2291430234909058,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.3623509407043457,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.5863820314407349,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.866703987121582,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.396794080734253,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.600071907043457,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.6667399406433105,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.7834091186523438,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 3.900078058242798,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 12,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"MaintainCharacterLightDarkSeparation\",\"declaringTypeName\":\"VGame.Mono.Graphics.CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"RimThreshold\",\"declaringTypeName\":\"VGame.Mono.Graphics.CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 0.023000000044703484,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.7833489775657654,
+                                    "m_Value": 0.023000000044703484,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.8166828751564026,
+                                    "m_Value": 0.02500000037252903,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 3,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"RimWidth\",\"declaringTypeName\":\"VGame.Mono.Graphics.CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 0.007000000216066837,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.7833489775657654,
+                                    "m_Value": 0.007000000216066837,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.8166829943656921,
+                                    "m_Value": 0.011478450149297714,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 3,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"Use360SDF\",\"declaringTypeName\":\"VGame.Mono.Graphics.CharMaterialController\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          }
+                        ]
+                      },
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": 513056980,
+                      "_length": 20258333128,
+                      "outlineColorMeshes": [],
+                      "outlineColorChannels": [],
+                      "overlayIgnoreMeshes": [],
+                      "overlayIgnoreChannels": [],
+                      "useMaterialOutlineColor": false
+                    }
+                  ],
+                  "bChangeBybEnemy": false,
+                  "bEnableColorCard": false
+                },
+                {
+                  "$type": "VGame.ModelView.UniScript.Timeline.PointLightTimelineTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": -243420900,
+                  "_id": 31,
+                  "_name": "灯光 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_PointLight",
+                      "interpolation": 3,
+                      "_blendOut": 0,
+                      "_blendIn": 0,
+                      "_animationData": {
+                        "_animatedParameters": [
+                          {
+                            "_serializedData": "{\"parameterName\":\"AddLightInt\",\"declaringTypeName\":\"UnityEngine.Rendering.Universal.UniversalAdditionalLightData\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"AddLightRimInt\",\"declaringTypeName\":\"UnityEngine.Rendering.Universal.UniversalAdditionalLightData\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"color\",\"declaringTypeName\":\"UnityEngine.Light\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"cullingMask\",\"declaringTypeName\":\"UnityEngine.Light\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 256.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 256.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"intensity\",\"declaringTypeName\":\"UnityEngine.Light\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 0.6940299272537231,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.6166790127754211,
+                                    "m_Value": 0.6940299272537231,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 0.8256047964096069,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 3,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"localPosition\",\"declaringTypeName\":\"UnityEngine.Transform\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 0.718999981880188,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.4000279903411865,
+                                    "m_Value": 0.718999981880188,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.616698980331421,
+                                    "m_Value": 0.9110000133514404,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 3,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.2899999618530273,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.4000279903411865,
+                                    "m_Value": 1.2899999618530273,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.616698980331421,
+                                    "m_Value": 1.0360000133514404,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 3,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": -0.4740000069141388,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.4000279903411865,
+                                    "m_Value": -0.4740000069141388,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.616698980331421,
+                                    "m_Value": 0.2980000078678131,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 3,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"range\",\"declaringTypeName\":\"UnityEngine.Light\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 5.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 1,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          }
+                        ]
+                      },
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": 647760341,
+                      "_length": 20258333128
+                    }
+                  ],
+                  "bChangeBybEnemy": false,
+                  "InitDataConfig": null,
+                  "bKeepLightOnExit": false
+                },
+                {
+                  "$type": "VGame.ModelView.UniScript.Timeline.PointLightTimelineTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": 1172126742,
+                  "_id": 32,
+                  "_name": "灯光 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_PointLight",
+                      "interpolation": 3,
+                      "_blendOut": 0,
+                      "_blendIn": 0,
+                      "_animationData": {
+                        "_animatedParameters": [
+                          {
+                            "_serializedData": "{\"parameterName\":\"AddLightInt\",\"declaringTypeName\":\"UnityEngine.Rendering.Universal.UniversalAdditionalLightData\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"AddLightRimInt\",\"declaringTypeName\":\"UnityEngine.Rendering.Universal.UniversalAdditionalLightData\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"color\",\"declaringTypeName\":\"UnityEngine.Light\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.36667400598526,
+                                    "m_Value": 0.5808326005935669,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 1,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.36667400598526,
+                                    "m_Value": 0.4588235914707184,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 1,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.36667400598526,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 1,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.36667400598526,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 1,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"cullingMask\",\"declaringTypeName\":\"UnityEngine.Light\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 256.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 256.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"intensity\",\"declaringTypeName\":\"UnityEngine.Light\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.3761833906173706,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.133355975151062,
+                                    "m_Value": 0.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"localPosition\",\"declaringTypeName\":\"UnityEngine.Transform\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 0.718999981880188,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.4000279903411865,
+                                    "m_Value": 0.718999981880188,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.616698980331421,
+                                    "m_Value": 0.9110000133514404,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 3,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.2899999618530273,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.4000279903411865,
+                                    "m_Value": 1.2899999618530273,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.616698980331421,
+                                    "m_Value": 1.0360000133514404,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 3,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": -0.4740000069141388,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.4000279903411865,
+                                    "m_Value": -0.4740000069141388,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 1.616698980331421,
+                                    "m_Value": 0.2980000078678131,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 3,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"range\",\"declaringTypeName\":\"UnityEngine.Light\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 5.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 1,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          }
+                        ]
+                      },
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": 612436377,
+                      "_length": 20258333128
+                    }
+                  ],
+                  "bChangeBybEnemy": false,
+                  "InitDataConfig": null,
+                  "bKeepLightOnExit": false
+                },
+                {
+                  "$type": "VGame.UniScript.Impl.DirectorLightTimelineTrack",
+                  "bConditionTrigger": false,
+                  "bOnlyCheckOwner": false,
+                  "evt": null,
+                  "bEvtTrigger": false,
+                  "_condition": null,
+                  "_uid": 1212577509,
+                  "_id": 33,
+                  "_name": "灯光 Track",
+                  "_active": true,
+                  "_isLocked": false,
+                  "_serializeActionClips": [
+                    {
+                      "$type": "VGame.UniScript.Impl.CLIP_DirectorLight",
+                      "interpolation": 3,
+                      "_blendOut": 0,
+                      "_blendIn": 0,
+                      "_animationData": {
+                        "_animatedParameters": [
+                          {
+                            "_serializedData": "{\"parameterName\":\"GlobalTint\",\"declaringTypeName\":\"VGame.BattleSceneHelper\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [],
+                                "length": 0,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [],
+                                "length": 0,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [],
+                                "length": 0,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [],
+                                "length": 0,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"LightIntensity\",\"declaringTypeName\":\"VGame.BattleSceneHelper\",\"transformHierarchyPath\":\"\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [],
+                                "length": 0,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"localPosition\",\"declaringTypeName\":\"UnityEngine.Transform\",\"transformHierarchyPath\":\"\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [],
+                                "length": 0,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [],
+                                "length": 0,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [],
+                                "length": 0,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"aperture\",\"declaringTypeName\":\"VGame.Mono.VFX.GlobalVolumeControllerBattle\",\"transformHierarchyPath\":\"Lighting/Global Volume\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 2.200000047683716,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 7.000140190124512,
+                                    "m_Value": 2.200000047683716,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"apertureEnable\",\"declaringTypeName\":\"VGame.Mono.VFX.GlobalVolumeControllerBattle\",\"transformHierarchyPath\":\"Lighting/Global Volume\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"dofEnable\",\"declaringTypeName\":\"VGame.Mono.VFX.GlobalVolumeControllerBattle\",\"transformHierarchyPath\":\"Lighting/Global Volume\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"dofModeEnable\",\"declaringTypeName\":\"VGame.Mono.VFX.GlobalVolumeControllerBattle\",\"transformHierarchyPath\":\"Lighting/Global Volume\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"focalLength\",\"declaringTypeName\":\"VGame.Mono.VFX.GlobalVolumeControllerBattle\",\"transformHierarchyPath\":\"Lighting/Global Volume\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 19.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 19.0,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"focalLengthEnable\",\"declaringTypeName\":\"VGame.Mono.VFX.GlobalVolumeControllerBattle\",\"transformHierarchyPath\":\"Lighting/Global Volume\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"focusDistance\",\"declaringTypeName\":\"VGame.Mono.VFX.GlobalVolumeControllerBattle\",\"transformHierarchyPath\":\"Lighting/Global Volume\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 0.5699999928474426,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 0.5699999928474426,
+                                    "m_InTangent": 0.0,
+                                    "m_OutTangent": 0.0,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"focusDistanceEnable\",\"declaringTypeName\":\"VGame.Mono.VFX.GlobalVolumeControllerBattle\",\"transformHierarchyPath\":\"Lighting/Global Volume\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"highQualityBloomIntensity\",\"declaringTypeName\":\"VGame.Mono.VFX.GlobalVolumeControllerBattle\",\"transformHierarchyPath\":\"Lighting/Global Volume\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [],
+                                "length": 0,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"isIgnoreCharacter\",\"declaringTypeName\":\"VGame.Mono.VFX.GlobalVolumeControllerBattle\",\"transformHierarchyPath\":\"Lighting/Global Volume\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"isIgnoreCharacterEnable\",\"declaringTypeName\":\"VGame.Mono.VFX.GlobalVolumeControllerBattle\",\"transformHierarchyPath\":\"Lighting/Global Volume\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [
+                                  {
+                                    "m_Time": 0.0,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  },
+                                  {
+                                    "m_Time": 4.716761112213135,
+                                    "m_Value": 1.0,
+                                    "m_InTangent": Infinity,
+                                    "m_OutTangent": Infinity,
+                                    "m_WeightedMode": 0,
+                                    "m_InWeight": 0.0,
+                                    "m_OutWeight": 0.0
+                                  }
+                                ],
+                                "length": 2,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"lumaScale\",\"declaringTypeName\":\"VGame.Mono.VFX.GlobalVolumeControllerBattle\",\"transformHierarchyPath\":\"Lighting/Global Volume\",\"parameterType\":2}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [],
+                                "length": 0,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          },
+                          {
+                            "_serializedData": "{\"parameterName\":\"localPosition\",\"declaringTypeName\":\"UnityEngine.Transform\",\"transformHierarchyPath\":\"MainEnvironment/bd/plane_1\",\"parameterType\":1}",
+                            "_isDisabled": false,
+                            "_curves": [
+                              {
+                                "keys": [],
+                                "length": 0,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [],
+                                "length": 0,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              },
+                              {
+                                "keys": [],
+                                "length": 0,
+                                "preWrapMode": 8,
+                                "postWrapMode": 8
+                              }
+                            ],
+                            "_scriptExpression": null
+                          }
+                        ]
+                      },
+                      "_id": 1,
+                      "_startTime": 0,
+                      "_enable": true,
+                      "_uid": -1161134780,
+                      "_length": 20258333128
+                    }
+                  ],
+                  "bChangeBybEnemy": false
+                }
+              ],
+              "_isCollapsed": false,
+              "_active": true,
+              "_isLocked": false,
+              "_uid": -680868409,
+              "_name": null,
+              "Id": 1,
+              "_actor": {
+                "$type": "VGame.Battle.Model.SerializableUnit",
+                "configId": 90007001
+              },
+              "_referenceMode": 0,
+              "_initialCoordinates": 0,
+              "_initialLocalPosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "_initialLocalRotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "_displayVirtualMeshGizmo": true,
+              "_bEnemy": false,
+              "_bGeneral": false,
+              "_teamIdx": 0
+            }
+          ],
+          "_length": 41876766360
+        },
+        "nodeIndex": -1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+        "_UID": "44a9402c-c963-4e39-b842-6294c0f97ab5",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 3,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.GS_ClearMana",
+        "_UID": "29b0e345-cb5d-456e-bca9-a25560741084",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 4,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      },
+      {
+        "$type": "VGame.UniScript.Impl.GS_GetEnemy",
+        "_UID": "7d413d39-d8f9-4ef2-9e3b-2f202b8a162c",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 5,
+        "_inputPortValues": null,
+        "nodeIndex": -1
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 0,
+        "_sourcePortID": "Once",
+        "_targetPortID": "In",
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 1,
+        "_sourcePortID": "98000002",
+        "_targetPortID": "In",
+        "targetNodeID": 2
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "end",
+        "_targetPortID": "In",
+        "targetNodeID": 3
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+        "sourceNodeID": 2,
+        "_sourcePortID": "1_36_2_trigger",
+        "_targetPortID": "In",
+        "targetNodeID": 4
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<ET.Entity>",
+        "sourceNodeID": 5,
+        "_sourcePortID": "Enemy2",
+        "_targetPortID": "清空目标",
+        "targetNodeID": 4
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {
+        "self": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+          "_name": "self",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": {
+            "InstanceId": 0,
+            "IsDisposed": false,
+            "Parent": null,
+            "Domain": null,
+            "RootScene": null,
+            "Children": null,
+            "Components": null,
+            "localScale": null,
+            "editorPause": false,
+            "_bHost": false,
+            "LogicId": 0,
+            "bLogicActive": false,
+            "bSetLogicActive": false,
+            "ConfigId": 0,
+            "AgainstWinPriority": false,
+            "EffectSuppressed": false,
+            "Config": null,
+            "Id": 0,
+            "Identifier": null,
+            "Type": 0,
+            "TeamCode": 0,
+            "Style": 0,
+            "RootUnit": null,
+            "FollowUnit": null,
+            "Position_NoCheck": null,
+            "lastDistance": 0,
+            "Position": null,
+            "LockX": false,
+            "LockZ": false,
+            "Forward": null,
+            "Rotation": null,
+            "LocalScale": null,
+            "Group": 0,
+            "EditorPause": false,
+            "BattlePause": false,
+            "Pause": false,
+            "Freeze": false,
+            "PauseOrFreeze": false,
+            "WillFreeze": false,
+            "WillFreezeFrames": 0,
+            "InForceTick": false,
+            "bHost": false,
+            "FreezeFrames": 0
+          },
+          "_propertyPath": null
+        },
+        "Target": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+          "_name": "Target",
+          "_isPublic": false,
+          "isReadonly": true,
+          "isSkillID": false,
+          "_value": {
+            "InstanceId": 0,
+            "IsDisposed": false,
+            "Parent": null,
+            "Domain": null,
+            "RootScene": null,
+            "Children": null,
+            "Components": null,
+            "localScale": null,
+            "editorPause": false,
+            "_bHost": false,
+            "LogicId": 0,
+            "bLogicActive": false,
+            "bSetLogicActive": false,
+            "ConfigId": 0,
+            "AgainstWinPriority": false,
+            "EffectSuppressed": false,
+            "Config": null,
+            "Id": 0,
+            "Identifier": null,
+            "Type": 0,
+            "TeamCode": 0,
+            "Style": 0,
+            "RootUnit": null,
+            "FollowUnit": null,
+            "Position_NoCheck": null,
+            "lastDistance": 0,
+            "Position": null,
+            "LockX": false,
+            "LockZ": false,
+            "Forward": null,
+            "Rotation": null,
+            "LocalScale": null,
+            "Group": 0,
+            "EditorPause": false,
+            "BattlePause": false,
+            "Pause": false,
+            "Freeze": false,
+            "PauseOrFreeze": false,
+            "WillFreeze": false,
+            "WillFreezeFrames": 0,
+            "InForceTick": false,
+            "bHost": false,
+            "FreezeFrames": 0
+          },
+          "_propertyPath": null
+        }
+      }
+    },
+    "_derivedData": null
+  },
+  "_graphId": 98000002,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

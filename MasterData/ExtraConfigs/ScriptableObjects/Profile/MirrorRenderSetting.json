@@ -1,0 +1,629 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1575700976403966730
+  },
+  "m_Name": "MirrorRenderSetting",
+  "_platformOverrides": [
+    {
+      "level": 4,
+      "path": "characterConfig.skipOutlineAndEye",
+      "enabled": 0,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 4,
+      "path": "sceneConfig.skipOutlineAndEye",
+      "enabled": 0,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 4,
+      "path": "sceneConfig.ignoreForceFullResolution",
+      "enabled": 0,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 4,
+      "path": "characterConfig.ignoreForceFullResolution",
+      "enabled": 0,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 3,
+      "path": "sceneConfig.skipOutlineAndEye",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 3,
+      "path": "sceneConfig.ignoreForceFullResolution",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 3,
+      "path": "characterConfig.skipOutlineAndEye",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 3,
+      "path": "characterConfig.ignoreForceFullResolution",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 2,
+      "path": "sceneConfig.skipOutlineAndEye",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 2,
+      "path": "sceneConfig.ignoreForceFullResolution",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 2,
+      "path": "characterConfig.skipOutlineAndEye",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 2,
+      "path": "characterConfig.ignoreForceFullResolution",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 1,
+      "path": "sceneConfig.skipOutlineAndEye",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 1,
+      "path": "sceneConfig.ignoreForceFullResolution",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 1,
+      "path": "characterConfig.skipOutlineAndEye",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 1,
+      "path": "characterConfig.ignoreForceFullResolution",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 0,
+      "path": "sceneConfig.skipOutlineAndEye",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 0,
+      "path": "sceneConfig.ignoreForceFullResolution",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 0,
+      "path": "characterConfig.skipOutlineAndEye",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    },
+    {
+      "level": 0,
+      "path": "characterConfig.ignoreForceFullResolution",
+      "enabled": 1,
+      "android": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "ios": {
+        "enabled": 1,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 1
+      },
+      "pc": {
+        "enabled": 0,
+        "floatValue": 0.0,
+        "intValue": 0,
+        "boolValue": 0
+      }
+    }
+  ],
+  "data": {
+    "enable": 0,
+    "sceneConfig": {
+      "enable": 1,
+      "simplePass": 0,
+      "layer": {
+        "m_Bits": 0
+      },
+      "renderScale": 0.5,
+      "skipOutlineAndEye": 0,
+      "ignoreForceFullResolution": 0
+    },
+    "characterConfig": {
+      "enable": 1,
+      "simplePass": 0,
+      "layer": {
+        "m_Bits": 0
+      },
+      "renderScale": 0.5,
+      "skipOutlineAndEye": 0,
+      "ignoreForceFullResolution": 0
+    }
+  },
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "enable": 1,
+        "sceneConfig": {
+          "enable": 1,
+          "simplePass": 0,
+          "layer": {
+            "m_Bits": 307900123
+          },
+          "renderScale": 1.0,
+          "skipOutlineAndEye": 0,
+          "ignoreForceFullResolution": 0
+        },
+        "characterConfig": {
+          "enable": 1,
+          "simplePass": 0,
+          "layer": {
+            "m_Bits": 4352
+          },
+          "renderScale": 1.0,
+          "skipOutlineAndEye": 0,
+          "ignoreForceFullResolution": 0
+        }
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "enable": 1,
+        "sceneConfig": {
+          "enable": 1,
+          "simplePass": 0,
+          "layer": {
+            "m_Bits": 307900123
+          },
+          "renderScale": 0.5,
+          "skipOutlineAndEye": 0,
+          "ignoreForceFullResolution": 0
+        },
+        "characterConfig": {
+          "enable": 1,
+          "simplePass": 0,
+          "layer": {
+            "m_Bits": 4352
+          },
+          "renderScale": 0.5,
+          "skipOutlineAndEye": 0,
+          "ignoreForceFullResolution": 0
+        }
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "enable": 1,
+        "sceneConfig": {
+          "enable": 1,
+          "simplePass": 0,
+          "layer": {
+            "m_Bits": 307900123
+          },
+          "renderScale": 0.5,
+          "skipOutlineAndEye": 0,
+          "ignoreForceFullResolution": 0
+        },
+        "characterConfig": {
+          "enable": 1,
+          "simplePass": 0,
+          "layer": {
+            "m_Bits": 4352
+          },
+          "renderScale": 0.5,
+          "skipOutlineAndEye": 0,
+          "ignoreForceFullResolution": 0
+        }
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "enable": 1,
+        "sceneConfig": {
+          "enable": 1,
+          "simplePass": 0,
+          "layer": {
+            "m_Bits": 307900123
+          },
+          "renderScale": 0.5,
+          "skipOutlineAndEye": 0,
+          "ignoreForceFullResolution": 0
+        },
+        "characterConfig": {
+          "enable": 0,
+          "simplePass": 0,
+          "layer": {
+            "m_Bits": 4352
+          },
+          "renderScale": 0.25,
+          "skipOutlineAndEye": 0,
+          "ignoreForceFullResolution": 0
+        }
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "enable": 0,
+        "sceneConfig": {
+          "enable": 0,
+          "simplePass": 0,
+          "layer": {
+            "m_Bits": 307900123
+          },
+          "renderScale": 0.4000000059604645,
+          "skipOutlineAndEye": 0,
+          "ignoreForceFullResolution": 0
+        },
+        "characterConfig": {
+          "enable": 0,
+          "simplePass": 0,
+          "layer": {
+            "m_Bits": 4352
+          },
+          "renderScale": 0.25,
+          "skipOutlineAndEye": 0,
+          "ignoreForceFullResolution": 0
+        }
+      }
+    }
+  ]
+}

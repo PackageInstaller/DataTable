@@ -1,0 +1,56 @@
+{
+  "generated_from": "Hotfix DllPack Game.Battle.Model.dll (CDPH metadata, 0.1.32.5 / cures 0.2.33.337)",
+  "note": "仅列出 AOT cs dump 中不存在、但热更 DllPack 中新增的 Luban 表；由 VirtualCircleTable.export_all_tables 自动合并。",
+  "tables": [
+    {
+      "assembly": "Game.Battle.Model",
+      "file": "item_tbitemtypename.bytes",
+      "table_class": "cfg.item.TbItemTypeName",
+      "row_class": "cfg.item.CItemTypeName",
+      "namespace": "cfg.item",
+      "row_base": "Bright.Config.BeanBase",
+      "fields": [
+        {
+          "name": "__show_type",
+          "type": "int",
+          "luban_name": "show_type",
+          "signature": "06 11 bb 38"
+        },
+        {
+          "name": "__textid",
+          "type": "int",
+          "luban_name": "textid",
+          "signature": "06 08"
+        }
+      ]
+    },
+    {
+      "assembly": "Game.Battle.Model",
+      "file": "story_tbcrossstagepreloadstory.bytes",
+      "table_class": "cfg.story.TbCrossStagePreloadStory",
+      "row_class": "cfg.story.CrossStagePreloadStory",
+      "namespace": "cfg.story",
+      "row_base": "Bright.Config.BeanBase",
+      "fields": [
+        {
+          "name": "__PreloadTriggerId",
+          "type": "int",
+          "luban_name": "PreloadTriggerId",
+          "signature": "06 08"
+        },
+        {
+          "name": "__PreloadStoryId",
+          "type": "int",
+          "luban_name": "PreloadStoryId",
+          "signature": "06 08"
+        },
+        {
+          "name": "__CrossStage",
+          "type": "bool",
+          "luban_name": "CrossStage",
+          "signature": "06 02"
+        }
+      ]
+    }
+  ]
+}

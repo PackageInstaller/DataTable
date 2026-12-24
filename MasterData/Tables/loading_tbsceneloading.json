@@ -1,0 +1,1210 @@
+[
+  {
+    "LoadingID": 1,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 1,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 0,
+    "UIPath": "LoadingAnimationPanel"
+  },
+  {
+    "LoadingID": 2,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 10,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 0,
+    "UIPath": "LoadingAnimationPanel"
+  },
+  {
+    "LoadingID": 3,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 13,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 0,
+    "UIPath": "LoadingAnimationPanel"
+  },
+  {
+    "LoadingID": 4,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 14,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 0,
+    "UIPath": "LoadingAnimationPanel"
+  },
+  {
+    "LoadingID": 5,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 21,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 0,
+    "UIPath": "LoadingAnimationPanel"
+  },
+  {
+    "LoadingID": 6,
+    "PreGameSceneID": 4,
+    "NextGameSceneID": 11,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 0,
+    "UIPath": "CommonLoadingPanel"
+  },
+  {
+    "LoadingID": 7,
+    "PreGameSceneID": 1,
+    "NextGameSceneID": 11,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 0,
+    "UIPath": "CommonLoadingPanel"
+  },
+  {
+    "LoadingID": 8,
+    "PreGameSceneID": 10,
+    "NextGameSceneID": 11,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 0,
+    "UIPath": "CommonLoadingPanel"
+  },
+  {
+    "LoadingID": 9,
+    "PreGameSceneID": 13,
+    "NextGameSceneID": 11,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 0,
+    "UIPath": "SystemErrorPanel"
+  },
+  {
+    "LoadingID": 10,
+    "PreGameSceneID": 14,
+    "NextGameSceneID": 11,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 0,
+    "UIPath": "CommonLoadingPanel"
+  },
+  {
+    "LoadingID": 11,
+    "PreGameSceneID": 21,
+    "NextGameSceneID": 11,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 0,
+    "UIPath": "CommonLoadingPanel"
+  },
+  {
+    "LoadingID": 12,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 999999,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 0,
+    "UIPath": "LoadingAnimationPanel"
+  },
+  {
+    "LoadingID": 13,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 12,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 0,
+    "UIPath": "LoadingAnimationPanel"
+  },
+  {
+    "LoadingID": 14,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800001,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 15,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800002,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 16,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800003,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 17,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800006,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 18,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800007,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 19,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800008,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 20,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800011,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 21,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800012,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 22,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800013,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 23,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800016,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 24,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800017,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 25,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800018,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 26,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800021,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 27,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800022,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 28,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800023,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 29,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800026,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 30,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800027,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 31,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800028,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 32,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800031,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 33,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800032,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 34,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800033,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 35,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800036,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 36,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800037,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 37,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800038,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 38,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800041,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 39,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800042,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 40,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800043,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 41,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800046,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 42,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800047,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 43,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800048,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 44,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800101,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 45,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800102,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 46,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800103,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 47,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800106,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 48,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800107,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 49,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800108,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 50,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800111,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 51,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800112,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 52,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800113,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 53,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800116,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 54,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800117,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 55,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800118,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 56,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800121,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 57,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800122,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 58,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800123,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 59,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800126,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 60,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800127,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 61,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800128,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 62,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800131,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 63,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800132,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 64,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800133,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 65,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800136,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 66,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800137,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 67,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800138,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 68,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800141,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 69,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800142,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 70,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800143,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 71,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800146,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 72,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800147,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 73,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800148,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 74,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800151,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 75,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800152,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 76,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800153,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 77,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800154,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 78,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800155,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 79,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800156,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 80,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800157,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 81,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800158,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 82,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 800159,
+    "NextDungeonID": 0,
+    "UIPath": "NightBattleExitLoadingPanel"
+  },
+  {
+    "LoadingID": 83,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800001,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 84,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800002,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 85,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800003,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 86,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800006,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 87,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800007,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 88,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800008,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 89,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800011,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 90,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800012,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 91,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800013,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 92,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800016,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 93,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800017,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 94,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800018,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 95,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800021,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 96,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800022,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 97,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800023,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 98,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800026,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 99,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800027,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 100,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800028,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 101,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800031,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 102,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800032,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 103,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800033,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 104,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800036,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 105,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800037,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 106,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800038,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 107,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800041,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 108,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800042,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 109,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800043,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 110,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800046,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 111,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800047,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 112,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800048,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 113,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800101,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 114,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800102,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 115,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800103,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 116,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800106,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 117,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800107,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 118,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800108,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 119,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800111,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 120,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800112,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 121,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800113,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 122,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800116,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 123,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800117,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 124,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800118,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 125,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800121,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 126,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800122,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 127,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800123,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 128,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800126,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 129,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800127,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 130,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800128,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 131,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800131,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 132,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800132,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 133,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800133,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 134,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800136,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 135,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800137,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 136,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800138,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 137,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800141,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 138,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800142,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 139,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800143,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 140,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800146,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 141,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800147,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 142,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800148,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 143,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800151,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 144,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800152,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 145,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800153,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 146,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800154,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 147,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800155,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 148,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800156,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 149,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800157,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 150,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800158,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  },
+  {
+    "LoadingID": 151,
+    "PreGameSceneID": 0,
+    "NextGameSceneID": 0,
+    "PrevDungeonID": 0,
+    "NextDungeonID": 800159,
+    "UIPath": "NightBattleEnterLoadingPanel"
+  }
+]

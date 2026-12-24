@@ -1,0 +1,54 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1796412990327997073
+  },
+  "m_Name": "SSRRSetting",
+  "_platformOverrides": [],
+  "data": {
+    "enable": 0,
+    "quality": 0
+  },
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "enable": 1,
+        "quality": 35
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "enable": 1,
+        "quality": 30
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "enable": 1,
+        "quality": 20
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "enable": 1,
+        "quality": 10
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "enable": 0,
+        "quality": 10
+      }
+    }
+  ]
+}

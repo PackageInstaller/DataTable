@@ -1,0 +1,1516 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1599388616755543130
+  },
+  "m_Name": "PerformancePlatformConfig",
+  "PC_Configs": [
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 3,
+            "URPLevel": 0,
+            "MSAALevel": 1,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 0,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    },
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 2,
+            "URPLevel": 0,
+            "MSAALevel": 4,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 1,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    },
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 1,
+            "URPLevel": 0,
+            "MSAALevel": 4,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 1,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    },
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 1,
+            "URPLevel": 0,
+            "MSAALevel": 4,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 1,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    },
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 1,
+            "URPLevel": 0,
+            "MSAALevel": 4,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 1,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    }
+  ],
+  "Android_Configs": [
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 3,
+            "URPLevel": 3,
+            "MSAALevel": 1,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 0,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    },
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 2,
+            "URPLevel": 3,
+            "MSAALevel": 4,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 1,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    },
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 1,
+            "URPLevel": 2,
+            "MSAALevel": 4,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 1,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    },
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 1,
+            "URPLevel": 1,
+            "MSAALevel": 4,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 1,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    },
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 1,
+            "URPLevel": 1,
+            "MSAALevel": 4,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 1,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    }
+  ],
+  "IOS_Configs": [
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 3,
+            "URPLevel": 3,
+            "MSAALevel": 1,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 0,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    },
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 2,
+            "URPLevel": 3,
+            "MSAALevel": 4,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 1,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    },
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 1,
+            "URPLevel": 2,
+            "MSAALevel": 4,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 1,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    },
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 1,
+            "URPLevel": 1,
+            "MSAALevel": 4,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 1,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    },
+    {
+      "Configs": {
+        "m_keys": [
+          "Default"
+        ],
+        "m_values": [
+          {
+            "UpsamplerLevel": 0,
+            "RenderScale": 1.0,
+            "BloomLevel": 1,
+            "URPLevel": 1,
+            "MSAALevel": 4,
+            "PostProcessingEnable": 1,
+            "HBAOEnable": 0,
+            "SSAOEnable": 0,
+            "UIBlurEnable": 1,
+            "PlanarReflectionEnable": 1,
+            "CharMaskRenderFeatureEnable": 1
+          }
+        ]
+      }
+    }
+  ],
+  "PC_Level_Configs": [
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          4,
+          4,
+          6,
+          4,
+          4,
+          3,
+          3,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4,
+          4,
+          3,
+          2,
+          0,
+          4,
+          3,
+          0,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          1,
+          1,
+          1,
+          1,
+          4,
+          1,
+          4,
+          4,
+          6,
+          4,
+          4,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          4,
+          4,
+          3,
+          2,
+          0,
+          4,
+          3,
+          0,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          2,
+          2,
+          2,
+          2,
+          4,
+          2,
+          4,
+          4,
+          6,
+          4,
+          4,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          4,
+          4,
+          3,
+          2,
+          0,
+          4,
+          3,
+          0,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          3,
+          3,
+          3,
+          3,
+          4,
+          3,
+          4,
+          4,
+          6,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          4,
+          4,
+          3,
+          2,
+          0,
+          4,
+          3,
+          0,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          6,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          4,
+          4,
+          3,
+          2,
+          0,
+          4,
+          3,
+          0,
+          5,
+          3
+        ]
+      }
+    }
+  ],
+  "Android_Level_Configs": [
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          0,
+          1,
+          1,
+          1,
+          3,
+          0,
+          1,
+          4,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          0,
+          2,
+          1,
+          2,
+          2,
+          0,
+          2,
+          4,
+          6,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0,
+          1,
+          3,
+          0,
+          1,
+          2,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          0,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          4,
+          6,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          0,
+          2,
+          3,
+          1,
+          2,
+          2,
+          1,
+          0,
+          0,
+          2,
+          0,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          0,
+          4,
+          2,
+          3,
+          2,
+          4,
+          3,
+          4,
+          6,
+          2,
+          3,
+          3,
+          2,
+          3,
+          3,
+          2,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          3,
+          0,
+          2,
+          2
+        ]
+      }
+    }
+  ],
+  "IOS_Level_Configs": [
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          4,
+          6,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          4,
+          6,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0,
+          1,
+          3,
+          0,
+          1,
+          2,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          3,
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          4,
+          6,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          0,
+          2,
+          3,
+          1,
+          2,
+          2,
+          1,
+          0,
+          0,
+          2,
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "GTAO",
+          "PerObjectShadowFeature",
+          "VolumetricLightFeature",
+          "VolumetricFogFeature",
+          "EffectOffTheScreenFeature",
+          "CapsuleAORenderFeature",
+          "RenderScale",
+          "UpSamplingLevel",
+          "SuperResolution",
+          "Resolution",
+          "MagicCloth",
+          "MirrorRender",
+          "CSM",
+          "URPLevel",
+          "HighQualityBloom",
+          "SSRR",
+          "PerObjectShadow",
+          "VolumetricLight",
+          "VolumetricFog",
+          "LightShaft",
+          "AOFusion",
+          "DynamicSmear",
+          "VRS",
+          "DepthOfField",
+          "ShaderLOD",
+          "CharFaceLod",
+          "FPS",
+          "AdditionalLight"
+        ],
+        "m_values": [
+          3,
+          4,
+          2,
+          3,
+          2,
+          4,
+          3,
+          4,
+          6,
+          2,
+          3,
+          3,
+          2,
+          3,
+          3,
+          2,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          3,
+          0,
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "Android_Tablet_Level_Override_Configs": [
+    {
+      "FeatureConfigs": {
+        "m_keys": [],
+        "m_values": []
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [],
+        "m_values": []
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "FPS",
+          "Resolution"
+        ],
+        "m_values": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "FPS",
+          "Resolution",
+          "RenderScale"
+        ],
+        "m_values": [
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "FPS",
+          "Resolution"
+        ],
+        "m_values": [
+          3,
+          3
+        ]
+      }
+    }
+  ],
+  "IOS_Tablet_Level_Override_Configs": [
+    {
+      "FeatureConfigs": {
+        "m_keys": [],
+        "m_values": []
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [],
+        "m_values": []
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "FPS",
+          "Resolution"
+        ],
+        "m_values": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "Resolution",
+          "RenderScale",
+          "FPS"
+        ],
+        "m_values": [
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "FeatureConfigs": {
+        "m_keys": [
+          "Resolution",
+          "FPS"
+        ],
+        "m_values": [
+          3,
+          3
+        ]
+      }
+    }
+  ],
+  "CustomSettings": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -3643168152369770996
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2305659010120580009
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9051350931225680171
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4855936774835737660
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7858683130272158935
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3843757225705225105
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7075627695777938371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2276557882254957232
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5083990235265069136
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6930155422383755674
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1458808828867799010
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3960353414736639535
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1819332032575799077
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5152299493606723289
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4081511987487323196
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2670856898029356168
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2317634242034155799
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1735816194586668618
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7675274955840142596
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8453280534729521757
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5729747720073772151
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7930751029405784184
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6762837517096772307
+    }
+  ]
+}

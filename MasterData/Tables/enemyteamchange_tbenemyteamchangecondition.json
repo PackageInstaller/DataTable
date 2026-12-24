@@ -1,0 +1,708 @@
+[
+  {
+    "id": 10001,
+    "name": "无条件",
+    "condition_list": []
+  },
+  {
+    "id": 10002,
+    "name": "Test1",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90006001
+      }
+    ]
+  },
+  {
+    "id": 10003,
+    "name": "Test2",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90005001
+      }
+    ]
+  },
+  {
+    "id": 10004,
+    "name": "抗压值满",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 3,
+        "Value": 1.0,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 10005,
+    "name": "抗压值高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 10006,
+    "name": "抗压值低",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 5,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 10007,
+    "name": "抗压值0",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 3,
+        "Value": 0.0,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 10008,
+    "name": "队伍血量满",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 3,
+        "Value": 1.0,
+        "IsTeam": true,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 10009,
+    "name": "队伍血量高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 4,
+        "Value": 0.5999999998603016,
+        "IsTeam": true,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 10011,
+    "name": "队伍血量低",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 1,
+        "CmpType": 5,
+        "Value": 0.39999999990686774,
+        "IsTeam": true,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 10012,
+    "name": "格挡高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareTwoNumeric",
+        "Invert": false,
+        "CmpType": 1,
+        "Nid1": 114,
+        "IsTeam1": false,
+        "IsEnemy1": false,
+        "Nid2": 110,
+        "IsTeam2": false,
+        "IsEnemy2": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareTwoNumeric",
+        "Invert": false,
+        "CmpType": 1,
+        "Nid1": 114,
+        "IsTeam1": false,
+        "IsEnemy1": false,
+        "Nid2": 112,
+        "IsTeam2": false,
+        "IsEnemy2": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareTwoNumeric",
+        "Invert": false,
+        "CmpType": 1,
+        "Nid1": 114,
+        "IsTeam1": false,
+        "IsEnemy1": false,
+        "Nid2": 116,
+        "IsTeam2": false,
+        "IsEnemy2": false
+      }
+    ]
+  },
+  {
+    "id": 10013,
+    "name": "闪避高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareTwoNumeric",
+        "Invert": false,
+        "CmpType": 1,
+        "Nid1": 112,
+        "IsTeam1": false,
+        "IsEnemy1": false,
+        "Nid2": 110,
+        "IsTeam2": false,
+        "IsEnemy2": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareTwoNumeric",
+        "Invert": false,
+        "CmpType": 1,
+        "Nid1": 112,
+        "IsTeam1": false,
+        "IsEnemy1": false,
+        "Nid2": 114,
+        "IsTeam2": false,
+        "IsEnemy2": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareTwoNumeric",
+        "Invert": false,
+        "CmpType": 1,
+        "Nid1": 112,
+        "IsTeam1": false,
+        "IsEnemy1": false,
+        "Nid2": 116,
+        "IsTeam2": false,
+        "IsEnemy2": false
+      }
+    ]
+  },
+  {
+    "id": 10014,
+    "name": "会心高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareTwoNumeric",
+        "Invert": false,
+        "CmpType": 1,
+        "Nid1": 110,
+        "IsTeam1": false,
+        "IsEnemy1": false,
+        "Nid2": 112,
+        "IsTeam2": false,
+        "IsEnemy2": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareTwoNumeric",
+        "Invert": false,
+        "CmpType": 1,
+        "Nid1": 110,
+        "IsTeam1": false,
+        "IsEnemy1": false,
+        "Nid2": 114,
+        "IsTeam2": false,
+        "IsEnemy2": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareTwoNumeric",
+        "Invert": false,
+        "CmpType": 1,
+        "Nid1": 110,
+        "IsTeam1": false,
+        "IsEnemy1": false,
+        "Nid2": 116,
+        "IsTeam2": false,
+        "IsEnemy2": false
+      }
+    ]
+  },
+  {
+    "id": 10015,
+    "name": "破招高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareTwoNumeric",
+        "Invert": false,
+        "CmpType": 1,
+        "Nid1": 116,
+        "IsTeam1": false,
+        "IsEnemy1": false,
+        "Nid2": 110,
+        "IsTeam2": false,
+        "IsEnemy2": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareTwoNumeric",
+        "Invert": false,
+        "CmpType": 1,
+        "Nid1": 116,
+        "IsTeam1": false,
+        "IsEnemy1": false,
+        "Nid2": 112,
+        "IsTeam2": false,
+        "IsEnemy2": false
+      },
+      {
+        "$type": "cfg.script.CT_CompareTwoNumeric",
+        "Invert": false,
+        "CmpType": 1,
+        "Nid1": 116,
+        "IsTeam1": false,
+        "IsEnemy1": false,
+        "Nid2": 114,
+        "IsTeam2": false,
+        "IsEnemy2": false
+      }
+    ]
+  },
+  {
+    "id": 11003,
+    "name": "星瞳出场",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90003001
+      }
+    ]
+  },
+  {
+    "id": 11004,
+    "name": "七海出场",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90004001
+      }
+    ]
+  },
+  {
+    "id": 11005,
+    "name": "扇宝出场",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90005001
+      }
+    ]
+  },
+  {
+    "id": 11006,
+    "name": "恬豆出场",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90006001
+      }
+    ]
+  },
+  {
+    "id": 11007,
+    "name": "雫露露出场",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90007001
+      }
+    ]
+  },
+  {
+    "id": 11008,
+    "name": "东爱璃出场",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90008001
+      }
+    ]
+  },
+  {
+    "id": 11009,
+    "name": "塔菲出场",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90009001
+      }
+    ]
+  },
+  {
+    "id": 11010,
+    "name": "折原露露出场",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90010001
+      }
+    ]
+  },
+  {
+    "id": 11011,
+    "name": "雪糕出场",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90011001
+      }
+    ]
+  },
+  {
+    "id": 11012,
+    "name": "早稻叽出场",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90012001
+      }
+    ]
+  },
+  {
+    "id": 11013,
+    "name": "白神遥出场",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90013001
+      }
+    ]
+  },
+  {
+    "id": 11018,
+    "name": "宣小纸出场",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90018001
+      }
+    ]
+  },
+  {
+    "id": 11019,
+    "name": "伊万出场",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90019001
+      }
+    ]
+  },
+  {
+    "id": 11103,
+    "name": "星瞳血量高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90003001
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 11104,
+    "name": "七海血量高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90004001
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 11105,
+    "name": "扇宝血量高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90005001
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 11106,
+    "name": "恬豆血量高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90006001
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 11107,
+    "name": "雫露露血量高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90007001
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 11108,
+    "name": "东爱璃血量高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90008001
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 11109,
+    "name": "塔菲血量高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90009001
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 11110,
+    "name": "折原露露血量高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90010001
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 11111,
+    "name": "雪糕血量高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90011001
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 11112,
+    "name": "早稻叽血量高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90012001
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 11113,
+    "name": "白神遥血量高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90013001
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 11118,
+    "name": "宣小纸血量高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90018001
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 11119,
+    "name": "伊万血量高",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CheckCurMemberConfigID",
+        "Invert": false,
+        "ConfigID": 90019001
+      },
+      {
+        "$type": "cfg.script.CT_CompareNumeric",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "IsTeam": false,
+        "IsEnemy": false
+      }
+    ]
+  },
+  {
+    "id": 11120,
+    "name": "白神遥test",
+    "condition_list": [
+      {
+        "$type": "cfg.script.CT_CompareTeamMemberNumericByVType",
+        "Invert": false,
+        "Nid": 2,
+        "CmpType": 4,
+        "Value": 0.2999999998137355,
+        "VTypeID": 90013001,
+        "IsEnemy": false
+      }
+    ]
+  }
+]

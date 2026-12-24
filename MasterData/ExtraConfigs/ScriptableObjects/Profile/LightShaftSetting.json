@@ -1,0 +1,50 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1641320665355580989
+  },
+  "m_Name": "LightShaftSetting",
+  "_platformOverrides": [],
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "enable": 1,
+        "sampleQuality": 2
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "enable": 1,
+        "sampleQuality": 1
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "enable": 1,
+        "sampleQuality": 1
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "enable": 1,
+        "sampleQuality": 0
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "enable": 0,
+        "sampleQuality": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": 2,
+  "desc": null,
+  "sceneFeatures": [
+    1,
+    2
+  ],
+  "sceneRoundFeatures": [],
+  "sceneRoundFeatureRandList": [
+    []
+  ],
+  "scatteringInfo": {
+    "playerScatteringInfos": [
+      {
+        "id": 1,
+        "pos": {
+          "x": 25769803776,
+          "y": 0,
+          "z": 0
+        },
+        "hidden": false,
+        "rotation": {
+          "x": 0,
+          "y": 1400785920,
+          "z": 0,
+          "w": -4060116224
+        },
+        "group": 1
+      },
+      {
+        "id": 1,
+        "pos": {
+          "x": 25769803776,
+          "y": 0,
+          "z": 0
+        },
+        "hidden": false,
+        "rotation": {
+          "x": 0,
+          "y": 4054831616,
+          "z": 0,
+          "w": 1416010496
+        },
+        "group": 2
+      },
+      {
+        "id": 90001001,
+        "pos": {
+          "x": 22548578304,
+          "y": 0,
+          "z": -2147483648
+        },
+        "hidden": false,
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 4294967296
+        },
+        "group": 2
+      }
+    ],
+    "npcScatteringInfos": [],
+    "siteScatteringInfos": []
+  }
+}

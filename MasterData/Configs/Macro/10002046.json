@@ -1,0 +1,61 @@
+{
+  "name": "通用 - 获取IP角色Enum",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroInputNode",
+        "_UID": "f9f59bfd-0a70-4ef7-bf3d-2000a3c1d868",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "_inputPortValues": null,
+        "inputDefinitions": [
+          {
+            "_ID": "08258b03-9cda-401b-9320-d8d8b762de74",
+            "_name": "IPCharacterEnum Input",
+            "_type": {
+              "_baseInfo": "cfg.ip_character.IPCharacterEnum",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.Macros.MacroOutputNode",
+        "_UID": "10525140-3c11-4037-ae52-8d15a5e686fe",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "_inputPortValues": null,
+        "outputDefinitions": [
+          {
+            "_ID": "2b3bf8cc-22a9-4114-87e7-e76a0c302b2a",
+            "_name": "IPCharacterEnum Output",
+            "_type": {
+              "_baseInfo": "cfg.ip_character.IPCharacterEnum",
+              "_baseInfoId": 0
+            }
+          }
+        ]
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<cfg.ip_character.IPCharacterEnum>",
+        "sourceNodeID": 0,
+        "_sourcePortID": "08258b03-9cda-401b-9320-d8d8b762de74",
+        "_targetPortID": "2b3bf8cc-22a9-4114-87e7-e76a0c302b2a",
+        "targetNodeID": 1
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 10002046,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

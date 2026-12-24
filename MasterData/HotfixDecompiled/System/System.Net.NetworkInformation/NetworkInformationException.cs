@@ -1,0 +1,18 @@
+namespace System.Net.NetworkInformation
+{
+	[Serializable]
+	public class NetworkInformationException : Win32Exception
+	{
+		public override int ErrorCode => NativeErrorCode;
+
+		public NetworkInformationException()
+			: base(Marshal.GetLastWin32Error())
+		{
+		}
+
+		protected NetworkInformationException(SerializationInfo serializationInfo, StreamingContext streamingContext)
+			: base(serializationInfo, streamingContext)
+		{
+		}
+	}
+}

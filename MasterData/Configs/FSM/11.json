@@ -1,0 +1,447 @@
+{
+  "name": "元件状态机",
+  "_graphSource": {
+    "_nodes": [
+      {
+        "$type": "VGame.UniScript.Impl.FlowScriptState",
+        "_UID": "c466ca4b-16a9-4daa-a358-186cdfd8aef8",
+        "_name": "普攻",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 0,
+        "tag": 3,
+        "_variablesMap": null,
+        "_flowScript": {
+          "name": null,
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "a56f0b4f-2b89-4d30-a671-5af76e62ad40",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "VGame.UniScript.Impl.GS_TryUseSkill",
+                "_UID": "a3590cda-517a-4955-82cb-d52668bc982c",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "VariableDic": {},
+                "InFSM": true,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.Finish",
+                "_UID": "30c0ceaf-ca63-4090-9407-a648156533f9",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": null,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "VGame.UniScript.Impl.TS_GetSkillIDByActionType",
+                "_UID": "385730e9-cc77-4651-9ea3-baa033634e9b",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 3,
+                "_inputPortValues": {
+                  "actionType": 3
+                },
+                "nodeIndex": -1
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 1,
+                "_sourcePortID": "end",
+                "_targetPortID": "In",
+                "targetNodeID": 2
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+                "sourceNodeID": 3,
+                "_sourcePortID": "技能ID",
+                "_targetPortID": "skill",
+                "targetNodeID": 1
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {
+                "Target": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+                  "_name": "Target",
+                  "_isPublic": false,
+                  "isReadonly": true,
+                  "isSkillID": false,
+                  "_value": {
+                    "InstanceId": 0,
+                    "IsDisposed": false,
+                    "Parent": null,
+                    "Domain": null,
+                    "RootScene": null,
+                    "Children": null,
+                    "Components": null,
+                    "localScale": null,
+                    "editorPause": false,
+                    "_bHost": false,
+                    "LogicId": 0,
+                    "bLogicActive": false,
+                    "bSetLogicActive": false,
+                    "ConfigId": 0,
+                    "AgainstWinPriority": false,
+                    "EffectSuppressed": false,
+                    "Config": null,
+                    "Id": 0,
+                    "Identifier": null,
+                    "Type": 0,
+                    "TeamCode": 0,
+                    "Style": 0,
+                    "RootUnit": null,
+                    "FollowUnit": null,
+                    "Position_NoCheck": null,
+                    "lastDistance": 0,
+                    "Position": null,
+                    "LockX": false,
+                    "LockZ": false,
+                    "Forward": null,
+                    "Rotation": null,
+                    "LocalScale": null,
+                    "Group": 0,
+                    "EditorPause": false,
+                    "BattlePause": false,
+                    "Pause": false,
+                    "Freeze": false,
+                    "PauseOrFreeze": false,
+                    "WillFreeze": false,
+                    "WillFreezeFrames": 0,
+                    "InForceTick": false,
+                    "bHost": false,
+                    "FreezeFrames": 0
+                  },
+                  "_propertyPath": null
+                },
+                "self": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+                  "_name": "self",
+                  "_isPublic": false,
+                  "isReadonly": true,
+                  "isSkillID": false,
+                  "_value": {
+                    "InstanceId": 0,
+                    "IsDisposed": false,
+                    "Parent": null,
+                    "Domain": null,
+                    "RootScene": null,
+                    "Children": null,
+                    "Components": null,
+                    "localScale": null,
+                    "editorPause": false,
+                    "_bHost": false,
+                    "LogicId": 0,
+                    "bLogicActive": false,
+                    "bSetLogicActive": false,
+                    "ConfigId": 0,
+                    "AgainstWinPriority": false,
+                    "EffectSuppressed": false,
+                    "Config": null,
+                    "Id": 0,
+                    "Identifier": null,
+                    "Type": 0,
+                    "TeamCode": 0,
+                    "Style": 0,
+                    "RootUnit": null,
+                    "FollowUnit": null,
+                    "Position_NoCheck": null,
+                    "lastDistance": 0,
+                    "Position": null,
+                    "LockX": false,
+                    "LockZ": false,
+                    "Forward": null,
+                    "Rotation": null,
+                    "LocalScale": null,
+                    "Group": 0,
+                    "EditorPause": false,
+                    "BattlePause": false,
+                    "Pause": false,
+                    "Freeze": false,
+                    "PauseOrFreeze": false,
+                    "WillFreeze": false,
+                    "WillFreezeFrames": 0,
+                    "InForceTick": false,
+                    "bHost": false,
+                    "FreezeFrames": 0
+                  },
+                  "_propertyPath": null
+                }
+              }
+            },
+            "_derivedData": null
+          },
+          "_graphId": 0,
+          "_graphCurIndex": 0,
+          "_nodeCurIndex": 0
+        }
+      },
+      {
+        "$type": "VGame.UniScript.Impl.FlowScriptState",
+        "_UID": "ddc25baa-0f2f-42c2-acdc-53f77125b28b",
+        "_name": "Dead",
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 1,
+        "tag": 14,
+        "_variablesMap": null,
+        "_flowScript": {
+          "name": null,
+          "_graphSource": {
+            "_nodes": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.Nodes.StartEvent",
+                "_UID": "268a639a-609f-4892-86ee-ce093b4b1649",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 0,
+                "_inputPortValues": null,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "VGame.UniScript.Impl.GS_TryUseSkill",
+                "_UID": "c1deb0b0-bfa5-4407-b241-356dac4cf545",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 1,
+                "_inputPortValues": null,
+                "VariableDic": {},
+                "InFSM": true,
+                "nodeIndex": -1
+              },
+              {
+                "$type": "VGame.UniScript.Impl.TS_GetSkillIDByActionType",
+                "_UID": "edc630d5-a586-400a-9fad-a48f3ff3b7e1",
+                "_name": null,
+                "_grouptag": "",
+                "_tag": null,
+                "_ID": 2,
+                "_inputPortValues": {
+                  "actionType": 14
+                },
+                "nodeIndex": -1
+              }
+            ],
+            "_connections": [
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+                "sourceNodeID": 0,
+                "_sourcePortID": "Once",
+                "_targetPortID": "In",
+                "targetNodeID": 1
+              },
+              {
+                "$type": "Game.Base.UniScript.FlowCanvas.BinderConnection<System.Int32>",
+                "sourceNodeID": 2,
+                "_sourcePortID": "技能ID",
+                "_targetPortID": "skill",
+                "targetNodeID": 1
+              }
+            ],
+            "_localBlackboard": {
+              "_variables": {
+                "Target": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+                  "_name": "Target",
+                  "_isPublic": false,
+                  "isReadonly": true,
+                  "isSkillID": false,
+                  "_value": {
+                    "InstanceId": 0,
+                    "IsDisposed": false,
+                    "Parent": null,
+                    "Domain": null,
+                    "RootScene": null,
+                    "Children": null,
+                    "Components": null,
+                    "localScale": null,
+                    "editorPause": false,
+                    "_bHost": false,
+                    "LogicId": 0,
+                    "bLogicActive": false,
+                    "bSetLogicActive": false,
+                    "ConfigId": 0,
+                    "AgainstWinPriority": false,
+                    "EffectSuppressed": false,
+                    "Config": null,
+                    "Id": 0,
+                    "Identifier": null,
+                    "Type": 0,
+                    "TeamCode": 0,
+                    "Style": 0,
+                    "RootUnit": null,
+                    "FollowUnit": null,
+                    "Position_NoCheck": null,
+                    "lastDistance": 0,
+                    "Position": null,
+                    "LockX": false,
+                    "LockZ": false,
+                    "Forward": null,
+                    "Rotation": null,
+                    "LocalScale": null,
+                    "Group": 0,
+                    "EditorPause": false,
+                    "BattlePause": false,
+                    "Pause": false,
+                    "Freeze": false,
+                    "PauseOrFreeze": false,
+                    "WillFreeze": false,
+                    "WillFreezeFrames": 0,
+                    "InForceTick": false,
+                    "bHost": false,
+                    "FreezeFrames": 0
+                  },
+                  "_propertyPath": null
+                },
+                "self": {
+                  "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable<VGame.Battle.Model.Unit>",
+                  "_name": "self",
+                  "_isPublic": false,
+                  "isReadonly": true,
+                  "isSkillID": false,
+                  "_value": {
+                    "InstanceId": 0,
+                    "IsDisposed": false,
+                    "Parent": null,
+                    "Domain": null,
+                    "RootScene": null,
+                    "Children": null,
+                    "Components": null,
+                    "localScale": null,
+                    "editorPause": false,
+                    "_bHost": false,
+                    "LogicId": 0,
+                    "bLogicActive": false,
+                    "bSetLogicActive": false,
+                    "ConfigId": 0,
+                    "AgainstWinPriority": false,
+                    "EffectSuppressed": false,
+                    "Config": null,
+                    "Id": 0,
+                    "Identifier": null,
+                    "Type": 0,
+                    "TeamCode": 0,
+                    "Style": 0,
+                    "RootUnit": null,
+                    "FollowUnit": null,
+                    "Position_NoCheck": null,
+                    "lastDistance": 0,
+                    "Position": null,
+                    "LockX": false,
+                    "LockZ": false,
+                    "Forward": null,
+                    "Rotation": null,
+                    "LocalScale": null,
+                    "Group": 0,
+                    "EditorPause": false,
+                    "BattlePause": false,
+                    "Pause": false,
+                    "Freeze": false,
+                    "PauseOrFreeze": false,
+                    "WillFreeze": false,
+                    "WillFreezeFrames": 0,
+                    "InForceTick": false,
+                    "bHost": false,
+                    "FreezeFrames": 0
+                  },
+                  "_propertyPath": null
+                }
+              }
+            },
+            "_derivedData": null
+          },
+          "_graphId": 1,
+          "_graphCurIndex": 0,
+          "_nodeCurIndex": 0
+        }
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.AnyState",
+        "_UID": "6e2c2c13-a695-46ec-9b15-8449aaaaea49",
+        "_name": null,
+        "_grouptag": "",
+        "_tag": null,
+        "_ID": 2,
+        "tag": 0,
+        "dontRetriggerStates": false,
+        "ExclusionStatus": []
+      }
+    ],
+    "_connections": [
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.FSMConnection",
+        "sourceNodeID": 0,
+        "_transitionEvaluation": 0,
+        "_transitionCallMode": 0,
+        "_condition": null,
+        "targetNodeID": 1
+      },
+      {
+        "$type": "Game.Base.UniScript.FlowCanvas.FSMConnection",
+        "sourceNodeID": 2,
+        "_transitionEvaluation": 0,
+        "_transitionCallMode": 0,
+        "_condition": {
+          "$type": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.ConditionList",
+          "_isUserDisabled": false,
+          "Invert": false,
+          "checkMode": 1,
+          "conditions": [
+            {
+              "$type": "VGame.UniScript.Impl.CT_CheckFSMEvent",
+              "_isUserDisabled": false,
+              "Invert": false,
+              "Key": "DeadGround"
+            },
+            {
+              "$type": "VGame.UniScript.Impl.CT_CheckFSMEvent",
+              "_isUserDisabled": false,
+              "Invert": false,
+              "Key": "DeadBlock"
+            },
+            {
+              "$type": "VGame.UniScript.Impl.CT_CheckFSMEvent",
+              "_isUserDisabled": false,
+              "Invert": false,
+              "Key": "DeadHit"
+            }
+          ]
+        },
+        "targetNodeID": 1
+      }
+    ],
+    "_localBlackboard": {
+      "_variables": {}
+    },
+    "_derivedData": null
+  },
+  "_graphId": 11,
+  "_graphCurIndex": 0,
+  "_nodeCurIndex": 0
+}

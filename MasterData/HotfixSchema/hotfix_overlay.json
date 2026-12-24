@@ -1,0 +1,397 @@
+{
+ "diffs": [
+  {
+   "assembly": "Game.Base",
+   "full_name": "Game.Base.UniScript.FlowCanvas.BinderConnection",
+   "hotfix_base": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.Connection",
+   "cs_bases": "BinderConnection, IGenericScript, IMemoryPackable<BinderConnection<T>>",
+   "hotfix_only": [
+    {
+     "name": "_sourcePortID",
+     "order": -40,
+     "include": true,
+     "sig_blob": 18193
+    },
+    {
+     "name": "_targetPortID",
+     "order": -39,
+     "include": true,
+     "sig_blob": 18193
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Base",
+   "full_name": "Game.Base.UniScript.FlowCanvas.Nodes.ConditionTaskWrapper",
+   "hotfix_base": "Game.Base.UniScript.FlowCanvas.Nodes.FlowControlNode",
+   "cs_bases": "ConditionTaskWrapper, IMemoryPackable<ConditionTaskWrapper<T>>",
+   "hotfix_only": [],
+   "cs_only": [
+    {
+     "name": "_ConditionTask",
+     "order": 0,
+     "include": false,
+     "type": "T",
+     "kind": "field"
+    }
+   ],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Base",
+   "full_name": "Game.Base.UniScript.FlowCanvas.Nodes.SimpleTaskWrapper",
+   "hotfix_base": "Game.Base.UniScript.FlowCanvas.Nodes.FlowControlNode",
+   "cs_bases": "SimpleTaskWrapper, IMemoryPackable<SimpleTaskWrapper<T>>",
+   "hotfix_only": [],
+   "cs_only": [
+    {
+     "name": "_SimpleTask",
+     "order": 0,
+     "include": false,
+     "type": "T",
+     "kind": "field"
+    }
+   ],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Base",
+   "full_name": "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper",
+   "hotfix_base": "Game.Base.UniScript.FlowCanvas.FlowNode",
+   "cs_bases": "SimplexNodeWrapper, IMemoryPackable<SimplexNodeWrapper<T>>",
+   "hotfix_only": [
+    {
+     "name": "nodeIndex",
+     "order": 98,
+     "include": false,
+     "sig_blob": 18465
+    }
+   ],
+   "cs_only": [
+    {
+     "name": "_simplexNode",
+     "order": 0,
+     "include": true,
+     "type": "T",
+     "kind": "field"
+    }
+   ],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Base",
+   "full_name": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.ConditionTask",
+   "hotfix_base": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.Task",
+   "cs_bases": "ConditionTask",
+   "hotfix_only": [
+    {
+     "name": "Invert",
+     "order": -10,
+     "include": false,
+     "sig_blob": 17947
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Base",
+   "full_name": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.BBParameter",
+   "hotfix_base": "System.Object",
+   "cs_bases": "BBParameter, IMemoryPackable<BBParameter<T>>",
+   "hotfix_only": [
+    {
+     "name": "_name",
+     "order": -20,
+     "include": false,
+     "sig_blob": 18193
+    },
+    {
+     "name": "_targetVariableID",
+     "order": -19,
+     "include": false,
+     "sig_blob": 18193
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Base",
+   "full_name": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.Variable",
+   "hotfix_base": "System.Object",
+   "cs_bases": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.Variable, IGenericScript",
+   "hotfix_only": [
+    {
+     "name": "_name",
+     "order": -20,
+     "include": false,
+     "sig_blob": 18193
+    },
+    {
+     "name": "_isPublic",
+     "order": -19,
+     "include": false,
+     "sig_blob": 17947
+    },
+    {
+     "name": "_debugBoundValue",
+     "order": -18,
+     "include": false,
+     "sig_blob": 17947
+    },
+    {
+     "name": "isReadonly",
+     "order": -17,
+     "include": false,
+     "sig_blob": 17947
+    },
+    {
+     "name": "isSkillID",
+     "order": -16,
+     "include": false,
+     "sig_blob": 17947
+    }
+   ],
+   "cs_only": [
+    {
+     "name": "_propertyPath",
+     "order": -9,
+     "include": true,
+     "type": "string",
+     "kind": "field"
+    }
+   ],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Battle.Model",
+   "full_name": "cfg.script.AT_AddTeamHpByBoardStar",
+   "hotfix_base": "cfg.script.CActionTask",
+   "cs_bases": "cfg.script.CActionTask, IMemoryPackable<cfg.script.AT_AddTeamHpByBoardStar>",
+   "hotfix_only": [
+    {
+     "name": "StartStar",
+     "order": 2,
+     "include": false,
+     "sig_blob": 213291
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Battle.Model",
+   "full_name": "cfg.script.AT_FeatureAddStarInterval",
+   "hotfix_base": "cfg.script.CActionTask",
+   "cs_bases": "cfg.script.CActionTask, IMemoryPackable<cfg.script.AT_FeatureAddStarInterval>",
+   "hotfix_only": [
+    {
+     "name": "MaxAddStar",
+     "order": 8,
+     "include": false,
+     "sig_blob": 213291
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Battle.Model",
+   "full_name": "VGame.UniScript.Impl.TS_TriggerAgainst",
+   "hotfix_base": "Game.Base.UniScript.CanvasCore.ATargetScriptBase",
+   "cs_bases": "ATargetScriptBase, IMemoryPackable<TS_TriggerAgainst>",
+   "hotfix_only": [
+    {
+     "name": "performType",
+     "order": 1,
+     "include": true,
+     "sig_blob": 374418
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Battle.Model",
+   "full_name": "VGame.UniScript.Impl.TS_TriggerSkillPerform",
+   "hotfix_base": "Game.Base.UniScript.CanvasCore.ATargetScriptBase",
+   "cs_bases": "ATargetScriptBase, IMemoryPackable<TS_TriggerSkillPerform>",
+   "hotfix_only": [
+    {
+     "name": "bSkipSkillUseCount",
+     "order": 5,
+     "include": false,
+     "sig_blob": 212755
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Battle.Model",
+   "full_name": "VGame.UniScript.Impl.CLIP_PlayAnimation",
+   "hotfix_base": "Game.Base.UniScript.TL.ActionClip",
+   "cs_bases": "Game.Base.UniScript.TL.ActionClip, IResourceMapping, IMemoryPackable<CLIP_PlayAnimation>",
+   "hotfix_only": [
+    {
+     "name": "_animationClipConfigId_enemy",
+     "order": 9,
+     "include": true,
+     "sig_blob": 213291
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.Battle.Model",
+   "full_name": "VGame.Battle.Model.DungeonRecord",
+   "hotfix_base": "System.Object",
+   "cs_bases": "IMemoryPackable<VGame.Battle.Model.DungeonRecord>",
+   "hotfix_only": [
+    {
+     "name": "patchHash",
+     "order": 15,
+     "include": false,
+     "sig_blob": 237518
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.ModelView",
+   "full_name": "VGame.UniScript.Impl.AT_MoveWorldToBattleCenter",
+   "hotfix_base": "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.SimpleTask",
+   "cs_bases": "SimpleTask, IMemoryPackable<AT_MoveWorldToBattleCenter>",
+   "hotfix_only": [
+    {
+     "name": "useSkillOwnerAsCenter",
+     "order": 0,
+     "include": false,
+     "sig_blob": 27785
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.ModelView",
+   "full_name": "VGame.UniScript.Impl.CLIP_CameraAnimation",
+   "hotfix_base": "Game.Base.UniScript.TL.ActionClip",
+   "cs_bases": "Game.Base.UniScript.TL.ActionClip, IResourceMapping, IMemoryPackable<CLIP_CameraAnimation>",
+   "hotfix_only": [
+    {
+     "name": "_camAnimeCruveKey_enemy",
+     "order": -1,
+     "include": false,
+     "sig_blob": 27339
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  },
+  {
+   "assembly": "Game.ModelView",
+   "full_name": "VGame.ModelView.LongSubtitleNode",
+   "hotfix_base": "VGame.Model.TriggerNode",
+   "cs_bases": "TriggerNode, ICutToNodeBase, IResCollector, IMemoryPackable<LongSubtitleNode>",
+   "hotfix_only": [
+    {
+     "name": "ChangeTxtColor",
+     "order": 25,
+     "include": false,
+     "sig_blob": 27785
+    }
+   ],
+   "cs_only": [],
+   "changed": []
+  }
+ ],
+ "new_memorypackable": [
+  "DerivedSerializationData",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.BBParameter`1",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.CheckVariable`1",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.ListContainsElement`1",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.MemoryPackableVariable`1",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.NodeReference`1",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.NonMemoryPackableVariable`1",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.TryGetValue`1",
+  "Game.Base.UniScript.CanvasCore.NodeCanvas.Framework.Variable`1",
+  "Game.Base.UniScript.FlowCanvas.BinderConnection`1",
+  "Game.Base.UniScript.FlowCanvas.FSMNodeNested`1",
+  "Game.Base.UniScript.FlowCanvas.FSMStateNested`1",
+  "Game.Base.UniScript.FlowCanvas.FlowNodeNested`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.AddDictionaryItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.AddListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.Cache`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.Cast`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.ClearList`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.ConditionTaskWrapper`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.Contain`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.ConvertToList`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.DictionaryContainsKey`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.EnumToInt`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.ForEachStep`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.ForEach`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetDictionaryItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetFirstListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetLastListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetListCount`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetListItemIndex`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetRandomListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.GetVariable`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.Identity`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.InsertListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.IntToEnum`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.RelayValueInput`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.RelayValueOutput`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.RemoveDictionaryKey`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.RemoveListItemAt`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.RemoveListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnBool`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnEnum`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnInt`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SelectOnString`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SelectRange`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SetListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SetVariable`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.ShuffleList`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SimpleTaskWrapper`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SimplexNodeWrapper`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.SwapListItem`1",
+  "Game.Base.UniScript.FlowCanvas.Nodes.TryGetValue`1",
+  "Game.Base.UniScript.NodeCanvas.BehaviourTrees.BTNodeNested`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.AddElementToDictionary`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.AddElementToList`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.GetDictionaryElement`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.GetIndexOfElement`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.InsertElementToList`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.PickListElement`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.PickRandomListElement`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.RemoveElementFromList`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.SetListElement`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Actions.SetVariable`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Conditions.Blackboard.Dictionaries.TryGetValue`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Conditions.CheckVariable`1",
+  "Game.Base.UniScript.NodeCanvas.Tasks.Conditions.ListContainsElement`1",
+  "STypeValue",
+  "VGame.Battle.Model.FE_Event`1",
+  "VGame.Battle.Model.TG_Event`1",
+  "VGame.ModelView.NewbieGuide.GuideBattleTacticCounterCondNode",
+  "VGame.UniScript.Impl.AT_SetGraphVariable`1",
+  "VGame.UniScript.Impl.AT_TriggerNewbieGuide",
+  "VGame.UniScript.Impl.CLIP_OnTriggerEvent`1",
+  "VGame.UniScript.Impl.CT_CompareGraphVariable`1",
+  "VGame.UniScript.Impl.GS_IsFakeScript",
+  "VGame.UniScript.Impl.GS_RecordSkillUse",
+  "VGame.UniScript.Impl.TS_GetTargetSkillVar`1",
+  "VGame.UniScript.Impl.TS_GetUnitBlackboard`1",
+  "VGame.UniScript.Impl.TS_SetUnitBlackboard`1",
+  "cfg.script.AT_AddStarByCharacterRange"
+ ]
+}

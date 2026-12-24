@@ -1,0 +1,572 @@
+[
+  {
+    "id": 60001,
+    "vTypeID": 90003001,
+    "Sounds": [
+      {
+        "event": "Play_char_xingtong_90003001_hurt_strike_weapon_1A_1",
+        "bank": "char_xingtong_90003001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60001,
+    "vTypeID": 90004001,
+    "Sounds": [
+      {
+        "event": "Play_char_qihai_90004001_hurt_strike_weapon_1A_1",
+        "bank": "char_qihai_90004001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60001,
+    "vTypeID": 90005001,
+    "Sounds": [
+      {
+        "event": "Play_char_shanbao_90005001_hurt_strike_weapon_XA_1",
+        "bank": "char_shanbao_90005001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60001,
+    "vTypeID": 90006001,
+    "Sounds": [
+      {
+        "event": "Play_char_tiandou_90006001_hurt_strike_weapon_1A_1",
+        "bank": "char_tiandou_90006001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60001,
+    "vTypeID": 90007001,
+    "Sounds": [
+      {
+        "event": "Play_char_nalulu_90007001_hurt_strike_weapon_1A_1",
+        "bank": "char_nalulu_90007001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60001,
+    "vTypeID": 90008001,
+    "Sounds": [
+      {
+        "event": "Play_char_dongaili_90008001_hurt_strike_weapon_1A_1",
+        "bank": "char_dongaili_90008001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60001,
+    "vTypeID": 90009001,
+    "Sounds": [
+      {
+        "event": "Play_char_tafei_90009001_hurt_strike_weapon_2A_1",
+        "bank": "char_tafei_90009001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60001,
+    "vTypeID": 90011001,
+    "Sounds": [
+      {
+        "event": "Play_char_xuegao_90011001_hurt_strike_weapon_1A_1",
+        "bank": "char_xuegao_90011001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60001,
+    "vTypeID": 90012001,
+    "Sounds": [
+      {
+        "event": "Play_char_zaodaoji_90012001_hurt_strike_weapon_1A_1",
+        "bank": "char_zaodaoji_90012001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60001,
+    "vTypeID": 90013001,
+    "Sounds": [
+      {
+        "event": "Play_char_baishenyao_90013001_hurt_strike_weapon_1A_1",
+        "bank": "char_baishenyao_90010001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60001,
+    "vTypeID": 90018001,
+    "Sounds": [
+      {
+        "event": "Play_char_xuanxiaozhi_90018001_hurt_strike_weapon_1A_1",
+        "bank": "char_xuanxiaozhi_90015001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60001,
+    "vTypeID": 90019001,
+    "Sounds": [
+      {
+        "event": "Play_char_yiwan_90019001_hurt_strike_weapon_1A_1",
+        "bank": "char_yiwan_90019001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60001,
+    "vTypeID": 90010001,
+    "Sounds": [
+      {
+        "event": "Play_char_zheyuanlulu_90010001_hurt_strike_weapon_1A_1",
+        "bank": "char_zheyuanlulu_90010001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60002,
+    "vTypeID": 90003001,
+    "Sounds": [
+      {
+        "event": "Play_char_xingtong_90003001_core_atk_whoosh_norm_1A_3",
+        "bank": "char_xingtong_90003001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60002,
+    "vTypeID": 90004001,
+    "Sounds": [
+      {
+        "event": "Play_char_qihai_90004001_core_atk_whoosh_norm_1A_3",
+        "bank": "char_qihai_90004001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60002,
+    "vTypeID": 90005001,
+    "Sounds": [
+      {
+        "event": "Play_char_shanbao_90005001_core_atk_start_XA_3",
+        "bank": "char_shanbao_90005001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60002,
+    "vTypeID": 90006001,
+    "Sounds": [
+      {
+        "event": "Play_char_tiandou_90006001_core_atk_whoosh_norm_1A_3",
+        "bank": "char_tiandou_90006001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60002,
+    "vTypeID": 90007001,
+    "Sounds": [
+      {
+        "event": "Play_char_nalulu_90007001_core_atk_whoosh_spec_1A_3",
+        "bank": "char_nalulu_90007001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60002,
+    "vTypeID": 90008001,
+    "Sounds": [
+      {
+        "event": "Play_char_dongaili_90008001_core_atk_whoosh_norm_1A_3",
+        "bank": "char_dongaili_90008001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60002,
+    "vTypeID": 90009001,
+    "Sounds": [
+      {
+        "event": "Play_char_tafei_90009001_core_atk_whoosh_norm_XA_3",
+        "bank": "char_tafei_90009001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60002,
+    "vTypeID": 90010001,
+    "Sounds": [
+      {
+        "event": "Play_char_zheyuanlulu_90010001_core_atk_start_1A_3",
+        "bank": "char_zheyuanlulu_90010001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60002,
+    "vTypeID": 90011001,
+    "Sounds": [
+      {
+        "event": "Play_char_xuegao_90011001_core_atk_whoosh_norm_XA_3",
+        "bank": "char_xuegao_90011001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60002,
+    "vTypeID": 90012001,
+    "Sounds": [
+      {
+        "event": "Play_char_zaodaoji_90012001_core_atk_whoosh_norm_1A_3",
+        "bank": "char_zaodaoji_90012001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60002,
+    "vTypeID": 90013001,
+    "Sounds": [
+      {
+        "event": "Play_char_baishenyao_90013001_core_atk_whoosh_norm_1A_3",
+        "bank": "char_baishenyao_90010001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60002,
+    "vTypeID": 90018001,
+    "Sounds": [
+      {
+        "event": "Play_char_xuanxiaozhi_90018001_core_atk_start_XA_3",
+        "bank": "char_xuanxiaozhi_90015001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60002,
+    "vTypeID": 90019001,
+    "Sounds": [
+      {
+        "event": "Play_char_yiwan_90019001_core_atk_whoosh_norm_1A_3",
+        "bank": "char_yiwan_90019001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60003,
+    "vTypeID": 90003001,
+    "Sounds": [
+      {
+        "event": "Play_char_xingtong_90003001_core_atk_whoosh_norm_1A_5",
+        "bank": "char_xingtong_90003001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60003,
+    "vTypeID": 90004001,
+    "Sounds": [
+      {
+        "event": "Play_char_qihai_90004001_core_atk_whoosh_norm_1A_5",
+        "bank": "char_qihai_90004001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60003,
+    "vTypeID": 90005001,
+    "Sounds": [
+      {
+        "event": "Play_char_shanbao_90005001_core_atk_start_XA_5",
+        "bank": "char_shanbao_90005001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60003,
+    "vTypeID": 90007001,
+    "Sounds": [
+      {
+        "event": "Play_char_nalulu_90007001_core_atk_whoosh_spec_1A_5",
+        "bank": "char_nalulu_90007001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60003,
+    "vTypeID": 90008001,
+    "Sounds": [
+      {
+        "event": "Play_char_dongaili_90008001_core_atk_whoosh_norm_1A_5",
+        "bank": "char_dongaili_90008001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60003,
+    "vTypeID": 90009001,
+    "Sounds": [
+      {
+        "event": "Play_char_tafei_90009001_core_atk_whoosh_norm_XA_5",
+        "bank": "char_tafei_90009001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60003,
+    "vTypeID": 90010001,
+    "Sounds": [
+      {
+        "event": "Play_char_zheyuanlulu_90010001_core_atk_start_1A_5",
+        "bank": "char_zheyuanlulu_90010001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60003,
+    "vTypeID": 90011001,
+    "Sounds": [
+      {
+        "event": "Play_char_xuegao_90011001_core_atk_whoosh_norm_XA_5",
+        "bank": "char_xuegao_90011001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60003,
+    "vTypeID": 90012001,
+    "Sounds": [
+      {
+        "event": "Play_char_zaodaoji_90012001_core_atk_whoosh_norm_1A_5",
+        "bank": "char_zaodaoji_90012001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60003,
+    "vTypeID": 90013001,
+    "Sounds": [
+      {
+        "event": "Play_char_baishenyao_90013001_core_atk_whoosh_norm_1A_5",
+        "bank": "char_baishenyao_90010001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60003,
+    "vTypeID": 90018001,
+    "Sounds": [
+      {
+        "event": "Play_char_xuanxiaozhi_90018001_core_atk_start_XA_5",
+        "bank": "char_xuanxiaozhi_90015001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  },
+  {
+    "id": 60003,
+    "vTypeID": 90019001,
+    "Sounds": [
+      {
+        "event": "Play_char_yiwan_90019001_core_atk_whoosh_norm_1A_5",
+        "bank": "char_yiwan_90019001.bnk",
+        "event_type": 1,
+        "follow_type": 1,
+        "stop_fade_time": 9999,
+        "stop_fade_curve": 0,
+        "play_cd": 0
+      }
+    ]
+  }
+]

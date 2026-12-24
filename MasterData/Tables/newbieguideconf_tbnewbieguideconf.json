@@ -1,0 +1,1421 @@
+[
+  {
+    "GuideId": 3015,
+    "BitSet": 26,
+    "Desc": "纯标志",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3016,
+    "BitSet": 27,
+    "Desc": "纯标志",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3017,
+    "BitSet": 28,
+    "Desc": "纯标志",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3018,
+    "BitSet": 29,
+    "Desc": "纯标志",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3019,
+    "BitSet": 30,
+    "Desc": "纯标志",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 1022,
+    "BitSet": 47,
+    "Desc": "女团本换队长",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000001,
+    "BitSet": 38,
+    "Desc": "我推新手引导-系统解锁",
+    "Priority": 65,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "LobbyPanel",
+        "UIPkgName": "Lobby"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000002,
+    "BitSet": 39,
+    "Desc": "我推新手引导1-拍脸图+强制关注",
+    "Priority": 9,
+    "MutexGroup": 101,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "MyIdolPanel",
+        "UIPkgName": "MyIdol"
+      },
+      {
+        "$type": "cfg.NewbieGuideConf.GuideFinishedTrigger",
+        "GuideId": 1000001
+      }
+    ]
+  },
+  {
+    "GuideId": 1000003,
+    "BitSet": 40,
+    "Desc": "我推新手引导2-强制引导打开粉丝牌",
+    "Priority": 8,
+    "MutexGroup": 101,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "MyIdolPanel",
+        "UIPkgName": "MyIdol"
+      },
+      {
+        "$type": "cfg.NewbieGuideConf.UICloseTweenFinishedTrigger",
+        "PanelOrViewName": "MyIdolFollowPanel",
+        "UIPkgName": "MyIdolFollow"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000004,
+    "BitSet": 41,
+    "Desc": "我推新手引导3-强制关注投票",
+    "Priority": 7,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "MyIdolPanel",
+        "UIPkgName": "MyIdol"
+      },
+      {
+        "$type": "cfg.NewbieGuideConf.UICloseTweenFinishedTrigger",
+        "PanelOrViewName": "MyIdolMedalPanel",
+        "UIPkgName": "MyIdolMedal"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000005,
+    "BitSet": 39,
+    "Desc": "主播版-我推新手引导-拍脸图",
+    "Priority": 6,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "MyIdolPanel",
+        "UIPkgName": "MyIdol"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000101,
+    "BitSet": 2,
+    "Desc": "解锁解锁心得卡继承的下一次进入主界面",
+    "Priority": 70,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "LobbyPanel",
+        "UIPkgName": "Lobby"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000102,
+    "BitSet": 3,
+    "Desc": "成就领取里程碑奖励",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "AchievementPanel",
+        "UIPkgName": "Achievement"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000103,
+    "BitSet": 4,
+    "Desc": "协议解锁",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "LobbyPanel",
+        "UIPkgName": "Lobby"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000061,
+    "BitSet": 42,
+    "Desc": "Day2-白天 日历解锁",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "CultivationMainPanel",
+        "UIPkgName": "CultivationMain"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000001,
+    "BitSet": 43,
+    "Desc": "Day1 白天安排至出门",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3007002,
+    "BitSet": 44,
+    "Desc": "协议技能解锁-主界面到装备全流程",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "RubbingAssistPanel",
+        "UIPkgName": "RubbingAssist"
+      }
+    ]
+  },
+  {
+    "GuideId": 3003201,
+    "BitSet": 45,
+    "Desc": "协议解锁后第一章养成本进本-点协议卡槽",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2200011,
+    "BitSet": 46,
+    "Desc": "引导进宿舍",
+    "Priority": 100,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "LobbyPanel",
+        "UIPkgName": "Lobby"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000091,
+    "BitSet": 48,
+    "Desc": "Day3 比赛日介绍",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000021,
+    "BitSet": 49,
+    "Desc": "解锁芯盒+弹窗",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000041,
+    "BitSet": 50,
+    "Desc": "显示联系",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000101,
+    "BitSet": 51,
+    "Desc": "Day4-白天赛点介绍",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000071,
+    "BitSet": 52,
+    "Desc": "Day2 直播安排",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000131,
+    "BitSet": 53,
+    "Desc": "解锁休息按钮",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000031,
+    "BitSet": 54,
+    "Desc": "芯盒强制引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideFinishedTrigger",
+        "GuideId": 2000021
+      }
+    ]
+  },
+  {
+    "GuideId": 2000121,
+    "BitSet": 55,
+    "Desc": "Day4白天结算界面关注压力",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3001001,
+    "BitSet": 56,
+    "Desc": "主界面考核解锁导挑战界面",
+    "Priority": 60,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 5000400,
+    "BitSet": 57,
+    "Desc": "首次进入时空杯介绍房间/切磋/天平赛",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "PVPMainEntrancePanel",
+        "UIPkgName": "PVPMainEntrance"
+      }
+    ]
+  },
+  {
+    "GuideId": 5000401,
+    "BitSet": 58,
+    "Desc": "首次创建邀请赛房间强引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "PeakTeamEditorPanel",
+        "UIPkgName": "PeakTeamEditor"
+      }
+    ]
+  },
+  {
+    "GuideId": 5000403,
+    "BitSet": 60,
+    "Desc": "首次进入天平赛比赛流程拍脸+选VType",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "PVPSelectCharacterPanel",
+        "UIPkgName": "PVPSelectCharacter"
+      }
+    ]
+  },
+  {
+    "GuideId": 5000404,
+    "BitSet": 61,
+    "Desc": "角色和小队信息",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideFinishedTrigger",
+        "GuideId": 5000403
+      }
+    ]
+  },
+  {
+    "GuideId": 5000405,
+    "BitSet": 62,
+    "Desc": "首次进入芯盒选卡查看心得卡",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "SelectCoreBoxPanel",
+        "UIPkgName": "SelectCoreBox"
+      }
+    ]
+  },
+  {
+    "GuideId": 5000406,
+    "BitSet": 63,
+    "Desc": "首次进入新商店",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 5000407,
+    "BitSet": 64,
+    "Desc": "首次进入比赛主界面拍脸+关注+开始匹配气泡",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "PVPTreasureChestPanel",
+        "UIPkgName": "PVPTreasureChest"
+      }
+    ]
+  },
+  {
+    "GuideId": 5000410,
+    "BitSet": 67,
+    "Desc": "首次进入巅峰赛玩法选队说明",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "PeakTeamEditorPanel",
+        "UIPkgName": "PeakTeamEditor"
+      }
+    ]
+  },
+  {
+    "GuideId": 3011001,
+    "BitSet": 68,
+    "Desc": "玩家完成指定某副本由成长之路第一次进入参赛记录页面",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3011002,
+    "BitSet": 69,
+    "Desc": "当玩家选择的某张参赛记录首次耐久低于20时",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3009001,
+    "BitSet": 70,
+    "Desc": "荣耀回忆功能解锁时开启引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "LobbyPanel",
+        "UIPkgName": "Lobby"
+      }
+    ]
+  },
+  {
+    "GuideId": 3009003,
+    "BitSet": 71,
+    "Desc": "荣耀回忆功能新手引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3009002,
+    "BitSet": 72,
+    "Desc": "荣耀回忆进入勋章界面引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "TeamBadgeView",
+        "UIPkgName": "GloryMemory"
+      }
+    ]
+  },
+  {
+    "GuideId": 3010001,
+    "BitSet": 73,
+    "Desc": "荣耀回忆结算引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3010002,
+    "BitSet": 74,
+    "Desc": "获得第二张荣耀回忆时结算引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000051,
+    "BitSet": 80,
+    "Desc": "Day1 夜晚引导疗愈",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideFinishedTrigger",
+        "GuideId": 2000032
+      }
+    ]
+  },
+  {
+    "GuideId": 2000111,
+    "BitSet": 81,
+    "Desc": "Day4-白天天气状态引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000081,
+    "BitSet": 82,
+    "Desc": "Day2-夜晚芯盒装心得卡",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3003001,
+    "BitSet": 83,
+    "Desc": "首次养成本进本全流程引导",
+    "Priority": 99,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "LobbyPanel",
+        "UIPkgName": "Lobby"
+      }
+    ]
+  },
+  {
+    "GuideId": 3004001,
+    "BitSet": 85,
+    "Desc": "首次女团本引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3004002,
+    "BitSet": 87,
+    "Desc": "女团本拍脸图引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3004003,
+    "BitSet": 139,
+    "Desc": "女团本1解锁时-章节解锁-无跳转",
+    "Priority": 55,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "LobbyPanel",
+        "UIPkgName": "Lobby"
+      }
+    ]
+  },
+  {
+    "GuideId": 3004004,
+    "BitSet": 140,
+    "Desc": "养成本2解锁时-章节解锁-有跳转",
+    "Priority": 54,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "LobbyPanel",
+        "UIPkgName": "Lobby"
+      }
+    ]
+  },
+  {
+    "GuideId": 3004005,
+    "BitSet": 141,
+    "Desc": "女团本2解锁时-章节解锁-有跳转",
+    "Priority": 53,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "LobbyPanel",
+        "UIPkgName": "Lobby"
+      }
+    ]
+  },
+  {
+    "GuideId": 3005001,
+    "BitSet": 86,
+    "Desc": "首次大满贯引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "LobbyPanel",
+        "UIPkgName": "Lobby"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000011,
+    "BitSet": 88,
+    "Desc": "Day1出门前选择同行角色",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideFinishedTrigger",
+        "GuideId": 2000001
+      }
+    ]
+  },
+  {
+    "GuideId": 2000141,
+    "BitSet": 89,
+    "Desc": "Day5 出门引导调查",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3003101,
+    "BitSet": 90,
+    "Desc": "第一章养成本第二次进本-中继空间引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3003102,
+    "BitSet": 91,
+    "Desc": "第一章养成本第二次进本-难度与出发引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000092,
+    "BitSet": 92,
+    "Desc": "Day3比赛日强制引导进入商店",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideFinishedTrigger",
+        "GuideId": 2000091
+      }
+    ]
+  },
+  {
+    "GuideId": 2200001,
+    "BitSet": 93,
+    "Desc": "心得卡记录新手引导",
+    "Priority": 90,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "LobbyPanel",
+        "UIPkgName": "Lobby"
+      }
+    ]
+  },
+  {
+    "GuideId": 3003202,
+    "BitSet": 94,
+    "Desc": "协议选择界面拍脸图",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3003203,
+    "BitSet": 95,
+    "Desc": "副本准备协议选择-选卡确认",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3007003,
+    "BitSet": 96,
+    "Desc": "副本准备协议页签关注协议技能",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3008001,
+    "BitSet": 97,
+    "Desc": "无体力也可挑战拍脸图",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000093,
+    "BitSet": 98,
+    "Desc": "强制引导退出芯盒",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideFinishedTrigger",
+        "GuideId": 2000095
+      }
+    ]
+  },
+  {
+    "GuideId": 2000094,
+    "BitSet": 99,
+    "Desc": "强制引导前往比赛",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideFinishedTrigger",
+        "GuideId": 2000093
+      }
+    ]
+  },
+  {
+    "GuideId": 1112,
+    "BitSet": 100,
+    "Desc": "时空杯功能解锁时开启引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "LobbyPanel",
+        "UIPkgName": "Lobby"
+      }
+    ]
+  },
+  {
+    "GuideId": 3002001,
+    "BitSet": 101,
+    "Desc": "星图介绍",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3002101,
+    "BitSet": 102,
+    "Desc": "星图引导点击角色去命运突破",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2200021,
+    "BitSet": 104,
+    "Desc": "10002剧本关注联赛评分",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2200031,
+    "BitSet": 105,
+    "Desc": "10002剧本心得升级新手引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2200041,
+    "BitSet": 106,
+    "Desc": "10003剧本介绍RP",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 7000001,
+    "BitSet": 107,
+    "Desc": "开场拼刀拍脸图",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 7000002,
+    "BitSet": 108,
+    "Desc": "拼刀失败与胜负规则",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 7000003,
+    "BitSet": 109,
+    "Desc": "招式触发",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 7000004,
+    "BitSet": 110,
+    "Desc": "连携与对抗属性",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 7000005,
+    "BitSet": 111,
+    "Desc": "战术空间整体功能介绍",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 7000006,
+    "BitSet": 112,
+    "Desc": "角色更换与比分",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 7000007,
+    "BitSet": 113,
+    "Desc": "拼刀胜利特性强化",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 7000008,
+    "BitSet": 114,
+    "Desc": "第三天战前准备",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000201,
+    "BitSet": 116,
+    "Desc": "协议卡-奇迹杯",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000202,
+    "BitSet": 117,
+    "Desc": "协议卡-全员大会",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000203,
+    "BitSet": 118,
+    "Desc": "协议卡-我Free了",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000204,
+    "BitSet": 119,
+    "Desc": "协议卡-约会",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000206,
+    "BitSet": 121,
+    "Desc": "协议卡-压力大睡过头",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000207,
+    "BitSet": 122,
+    "Desc": "协议卡-好好吃饭",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000208,
+    "BitSet": 123,
+    "Desc": "协议卡-雇佣兵",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000209,
+    "BitSet": 124,
+    "Desc": "协议卡-龙场悟道",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3006001,
+    "BitSet": 125,
+    "Desc": "大厅-赛事委托解锁",
+    "Priority": 59,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "LobbyPanel",
+        "UIPkgName": "Lobby"
+      }
+    ]
+  },
+  {
+    "GuideId": 3006002,
+    "BitSet": 126,
+    "Desc": "选本-赛事委托入口",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000032,
+    "BitSet": 127,
+    "Desc": "剧情-疗愈选人前串联剧情",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideFinishedTrigger",
+        "GuideId": 2000031
+      }
+    ]
+  },
+  {
+    "GuideId": 2000151,
+    "BitSet": 128,
+    "Desc": "结算参数记录引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "CultivationSettlement_ScreenShowView",
+        "UIPkgName": "CultivationSettlement"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000060,
+    "BitSet": 129,
+    "Desc": "W1D2（Day2）队长气泡",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3003301,
+    "BitSet": 131,
+    "Desc": "大厅-挑战等级解锁功能解锁面板",
+    "Priority": 80,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "LobbyPanel",
+        "UIPkgName": "Lobby"
+      }
+    ]
+  },
+  {
+    "GuideId": 3003302,
+    "BitSet": 132,
+    "Desc": "第一章养成本挑战等级引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000132,
+    "BitSet": 133,
+    "Desc": "养成调查新手引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2200002,
+    "BitSet": 134,
+    "Desc": "心得记录新手引导2",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3005002,
+    "BitSet": 135,
+    "Desc": "大满贯参赛记录引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3012001,
+    "BitSet": 136,
+    "Desc": "浏览中继空间拍脸引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "ReflectionCardBagSelectPanel",
+        "UIPkgName": "ReflectionCardBagSelect"
+      }
+    ]
+  },
+  {
+    "GuideId": 3002002,
+    "BitSet": 137,
+    "Desc": "星图解锁银钥匙介绍",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3002003,
+    "BitSet": 138,
+    "Desc": "星图解锁金钥匙介绍",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 7000009,
+    "BitSet": 142,
+    "Desc": "策略克制提示",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 7000010,
+    "BitSet": 143,
+    "Desc": "策略克制生效",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 7000011,
+    "BitSet": 144,
+    "Desc": "无情报提示",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3013001,
+    "BitSet": 145,
+    "Desc": "完成传奇的序幕调查任务04解锁芯盒三角进攻后，下次进养成本打开芯盒的时候触发",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000142,
+    "BitSet": 156,
+    "Desc": "Day5 出门引导调查第二段",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 6001001,
+    "BitSet": 157,
+    "Desc": "第一次养成失败提升指南弹窗",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3001002,
+    "BitSet": 158,
+    "Desc": "教练考核引导进入挑战界面",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "PVETeamEditorPanel",
+        "UIPkgName": "PVETeamEditor"
+      }
+    ]
+  },
+  {
+    "GuideId": 3014001,
+    "BitSet": 160,
+    "Desc": "10002首次打开心得商店重置芯盒引导",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 3003204,
+    "BitSet": 161,
+    "Desc": "协议-第一章养成本协议解锁后进本 第二步",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.UIOpenTweenFinishedTrigger",
+        "PanelOrViewName": "AssistSkillView",
+        "UIPkgName": "DungeonPrep"
+      }
+    ]
+  },
+  {
+    "GuideId": 1000210,
+    "BitSet": 162,
+    "Desc": "协议卡效果LiveMemmerCount生效时4人待机",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideNotifyTrigger"
+      }
+    ]
+  },
+  {
+    "GuideId": 2000095,
+    "BitSet": 163,
+    "Desc": "Day3比赛日介绍商店介绍特性",
+    "Priority": 0,
+    "MutexGroup": 0,
+    "TriggerList": [
+      {
+        "$type": "cfg.NewbieGuideConf.GuideFinishedTrigger",
+        "GuideId": 2000092
+      }
+    ]
+  }
+]

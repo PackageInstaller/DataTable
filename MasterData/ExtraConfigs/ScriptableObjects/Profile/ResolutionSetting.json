@@ -1,0 +1,141 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -995684847762569296
+  },
+  "m_Name": "ResolutionSetting",
+  "_platformOverrides": [],
+  "_tabletAndroid": {
+    "followOutOfBattle": 1,
+    "settingPairs": []
+  },
+  "_tabletIOS": {
+    "followOutOfBattle": 0,
+    "settingPairs": [
+      {
+        "level": 6,
+        "data": {
+          "enable": 1,
+          "mode": 2,
+          "quality": 0
+        }
+      },
+      {
+        "level": 5,
+        "data": {
+          "enable": 1,
+          "mode": 2,
+          "quality": 12
+        }
+      },
+      {
+        "level": 4,
+        "data": {
+          "enable": 1,
+          "mode": 2,
+          "quality": 11
+        }
+      },
+      {
+        "level": 3,
+        "data": {
+          "enable": 1,
+          "mode": 2,
+          "quality": 10
+        }
+      },
+      {
+        "level": 2,
+        "data": {
+          "enable": 1,
+          "mode": 2,
+          "quality": 9
+        }
+      },
+      {
+        "level": 1,
+        "data": {
+          "enable": 1,
+          "mode": 2,
+          "quality": 8
+        }
+      },
+      {
+        "level": 0,
+        "data": {
+          "enable": 1,
+          "mode": 2,
+          "quality": 7
+        }
+      }
+    ]
+  },
+  "data": {
+    "enable": 0,
+    "mode": 0,
+    "quality": 0
+  },
+  "_settingPairs": [
+    {
+      "level": 6,
+      "data": {
+        "enable": 1,
+        "mode": 0,
+        "quality": 0
+      }
+    },
+    {
+      "level": 5,
+      "data": {
+        "enable": 1,
+        "mode": 0,
+        "quality": 12
+      }
+    },
+    {
+      "level": 4,
+      "data": {
+        "enable": 1,
+        "mode": 0,
+        "quality": 11
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "enable": 1,
+        "mode": 0,
+        "quality": 10
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "enable": 1,
+        "mode": 0,
+        "quality": 9
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "enable": 1,
+        "mode": 0,
+        "quality": 8
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "enable": 1,
+        "mode": 0,
+        "quality": 7
+      }
+    }
+  ]
+}

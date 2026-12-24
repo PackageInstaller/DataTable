@@ -1,0 +1,38 @@
+namespace Cfg.Cultivation
+{
+	public enum StatusTagType
+	{
+		[OriginalName("StatusTagType_NotTag")]
+		NotTag,
+		[OriginalName("StatusTagType_CaptainSkills")]
+		CaptainSkills,
+		[OriginalName("StatusTagType_SpecialState")]
+		SpecialState,
+		[OriginalName("StatusTagType_CopyableBuff")]
+		CopyableBuff,
+		[OriginalName("StatusTagType_CopyableDebuff")]
+		CopyableDebuff,
+		[OriginalName("StatusTagType_StoryOnly")]
+		StoryOnly,
+		[OriginalName("StatusTagType_CharBond")]
+		CharBond,
+		[OriginalName("StatusTagType_CharStart")]
+		CharStart,
+		[OriginalName("StatusTagType_Helper")]
+		Helper,
+		[OriginalName("StatusTagType_ExtendableBuff")]
+		ExtendableBuff,
+		[OriginalName("StatusTagType_ExtendableDebuff")]
+		ExtendableDebuff,
+		[OriginalName("StatusTagType_DeletableDebuff")]
+		DeletableDebuff,
+		[OriginalName("StatusTagType_GeneralOverPressure")]
+		GeneralOverPressure,
+		[OriginalName("StatusTagType_OPhelper")]
+		Ophelper,
+		[OriginalName("StatusTagType_RP")]
+		Rp,
+		[OriginalName("StatusTagType_ZaodaojiTriggerDebuff")]
+		ZaodaojiTriggerDebuff
+	}
+}

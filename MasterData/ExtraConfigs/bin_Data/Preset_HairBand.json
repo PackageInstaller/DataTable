@@ -1,0 +1,434 @@
+{
+  "clothType": 1,
+  "paintMode": 0,
+  "paintMaps": [],
+  "paintMapUvChannel": 0,
+  "rootBones": [],
+  "connectionMode": 0,
+  "rotationalInterpolation": 0.5,
+  "rootRotation": 0.5,
+  "updateMode": 10,
+  "animationPoseRatio": 0.25,
+  "blendWeight": 1.0,
+  "normalAxis": 1,
+  "normalAlignmentSetting": {
+    "alignmentMode": 0,
+    "adjustmentTransform": {
+      "instanceID": 0
+    }
+  },
+  "cullingSettings": {
+    "cameraCullingMode": 20,
+    "cameraCullingMethod": 0,
+    "cameraCullingRenderers": [],
+    "distanceCullingLength": {
+      "value": 30.0,
+      "use": false
+    },
+    "distanceCullingFadeRatio": 0.2,
+    "distanceCullingReferenceObject": {
+      "instanceID": 0
+    }
+  },
+  "gravity": 4.0,
+  "gravityDirection": {
+    "x": 0.0,
+    "y": -1.0,
+    "z": 0.0
+  },
+  "gravityFalloff": 0.3,
+  "stablizationTimeAfterReset": 0.1,
+  "damping": {
+    "value": 0.05,
+    "useCurve": true,
+    "curve": {
+      "serializedVersion": "2",
+      "m_Curve": [
+        {
+          "serializedVersion": "3",
+          "time": 0.0,
+          "value": 1.0,
+          "inSlope": -0.5,
+          "outSlope": -0.5,
+          "tangentMode": 34,
+          "weightedMode": 0,
+          "inWeight": 0.0,
+          "outWeight": 0.33333334
+        },
+        {
+          "serializedVersion": "3",
+          "time": 1.0,
+          "value": 0.5,
+          "inSlope": -0.5,
+          "outSlope": -0.5,
+          "tangentMode": 34,
+          "weightedMode": 0,
+          "inWeight": 0.33333334,
+          "outWeight": 0.0
+        }
+      ],
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 4
+    }
+  },
+  "radius": {
+    "value": 0.018,
+    "useCurve": false,
+    "curve": {
+      "serializedVersion": "2",
+      "m_Curve": [
+        {
+          "serializedVersion": "3",
+          "time": 0.0,
+          "value": 1.0,
+          "inSlope": 0.0,
+          "outSlope": 0.0,
+          "tangentMode": 0,
+          "weightedMode": 0,
+          "inWeight": 0.0,
+          "outWeight": 0.0
+        },
+        {
+          "serializedVersion": "3",
+          "time": 1.0,
+          "value": 1.0,
+          "inSlope": 0.0,
+          "outSlope": 0.0,
+          "tangentMode": 0,
+          "weightedMode": 0,
+          "inWeight": 0.0,
+          "outWeight": 0.0
+        }
+      ],
+      "m_PreInfinity": 2,
+      "m_PostInfinity": 2,
+      "m_RotationOrder": 4
+    }
+  },
+  "inertiaConstraint": {
+    "anchor": {
+      "instanceID": 0
+    },
+    "anchorInertia": 0.0,
+    "worldInertia": 0.7,
+    "movementInertiaSmoothing": 0.5,
+    "movementSpeedLimit": {
+      "value": 4.5,
+      "use": true
+    },
+    "rotationSpeedLimit": {
+      "value": 600.0,
+      "use": true
+    },
+    "localInertia": 0.9,
+    "localMovementSpeedLimit": {
+      "value": 3.0,
+      "use": true
+    },
+    "localRotationSpeedLimit": {
+      "value": 360.0,
+      "use": true
+    },
+    "depthInertia": 0.3,
+    "centrifualAcceleration": 0.1,
+    "particleSpeedLimit": {
+      "value": 3.0,
+      "use": true
+    },
+    "teleportMode": 1,
+    "teleportDistance": 0.5,
+    "teleportRotation": 90.0
+  },
+  "tetherConstraint": {
+    "distanceCompression": 0.4
+  },
+  "distanceConstraint": {
+    "stiffness": {
+      "value": 1.0,
+      "useCurve": false,
+      "curve": {
+        "serializedVersion": "2",
+        "m_Curve": [
+          {
+            "serializedVersion": "3",
+            "time": 0.0,
+            "value": 1.0,
+            "inSlope": -0.3,
+            "outSlope": -0.3,
+            "tangentMode": 34,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.33333334
+          },
+          {
+            "serializedVersion": "3",
+            "time": 1.0,
+            "value": 0.7,
+            "inSlope": -0.3,
+            "outSlope": -0.3,
+            "tangentMode": 34,
+            "weightedMode": 0,
+            "inWeight": 0.33333334,
+            "outWeight": 0.0
+          }
+        ],
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+      }
+    }
+  },
+  "triangleBendingConstraint": {
+    "stiffness": 0.3
+  },
+  "angleRestorationConstraint": {
+    "useAngleRestoration": true,
+    "stiffness": {
+      "value": 0.4,
+      "useCurve": true,
+      "curve": {
+        "serializedVersion": "2",
+        "m_Curve": [
+          {
+            "serializedVersion": "3",
+            "time": 0.0,
+            "value": 1.0,
+            "inSlope": -0.75,
+            "outSlope": -0.75,
+            "tangentMode": 34,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.33333334
+          },
+          {
+            "serializedVersion": "3",
+            "time": 1.0,
+            "value": 0.25,
+            "inSlope": -0.75,
+            "outSlope": -0.75,
+            "tangentMode": 34,
+            "weightedMode": 0,
+            "inWeight": 0.33333334,
+            "outWeight": 0.0
+          }
+        ],
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+      }
+    },
+    "velocityAttenuation": 0.65,
+    "gravityFalloff": 0.3
+  },
+  "angleLimitConstraint": {
+    "useAngleLimit": true,
+    "limitAngle": {
+      "value": 45.0,
+      "useCurve": true,
+      "curve": {
+        "serializedVersion": "2",
+        "m_Curve": [
+          {
+            "serializedVersion": "3",
+            "time": 0.0,
+            "value": 0.3,
+            "inSlope": 0.7,
+            "outSlope": 0.7,
+            "tangentMode": 34,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.33333334
+          },
+          {
+            "serializedVersion": "3",
+            "time": 1.0,
+            "value": 1.0,
+            "inSlope": 0.7,
+            "outSlope": 0.7,
+            "tangentMode": 34,
+            "weightedMode": 0,
+            "inWeight": 0.33333334,
+            "outWeight": 0.0
+          }
+        ],
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+      }
+    },
+    "stiffness": 0.75
+  },
+  "motionConstraint": {
+    "useMaxDistance": true,
+    "maxDistance": {
+      "value": 0.2,
+      "useCurve": true,
+      "curve": {
+        "serializedVersion": "2",
+        "m_Curve": [
+          {
+            "serializedVersion": "3",
+            "time": 0.0,
+            "value": 0.0,
+            "inSlope": 1.0,
+            "outSlope": 1.0,
+            "tangentMode": 34,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.33333334
+          },
+          {
+            "serializedVersion": "3",
+            "time": 1.0,
+            "value": 1.0,
+            "inSlope": 1.0,
+            "outSlope": 1.0,
+            "tangentMode": 34,
+            "weightedMode": 0,
+            "inWeight": 0.33333334,
+            "outWeight": 0.0
+          }
+        ],
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+      }
+    },
+    "useBackstop": false,
+    "backstopRadius": 10.0,
+    "backstopDistance": {
+      "value": 0.0,
+      "useCurve": false,
+      "curve": {
+        "serializedVersion": "2",
+        "m_Curve": [
+          {
+            "serializedVersion": "3",
+            "time": 0.0,
+            "value": 1.0,
+            "inSlope": 0.0,
+            "outSlope": 0.0,
+            "tangentMode": 0,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.0
+          },
+          {
+            "serializedVersion": "3",
+            "time": 1.0,
+            "value": 1.0,
+            "inSlope": 0.0,
+            "outSlope": 0.0,
+            "tangentMode": 0,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.0
+          }
+        ],
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+      }
+    },
+    "stiffness": 1.0
+  },
+  "colliderCollisionConstraint": {
+    "mode": 1,
+    "friction": 0.05,
+    "limitDistance": {
+      "value": 0.05,
+      "useCurve": false,
+      "curve": {
+        "serializedVersion": "2",
+        "m_Curve": [
+          {
+            "serializedVersion": "3",
+            "time": 0.0,
+            "value": 1.0,
+            "inSlope": 0.0,
+            "outSlope": 0.0,
+            "tangentMode": 0,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.0
+          },
+          {
+            "serializedVersion": "3",
+            "time": 1.0,
+            "value": 1.0,
+            "inSlope": 0.0,
+            "outSlope": 0.0,
+            "tangentMode": 0,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.0
+          }
+        ],
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+      }
+    },
+    "colliderList": [],
+    "collisionBones": []
+  },
+  "selfCollisionConstraint": {
+    "selfMode": 0,
+    "syncMode": 0,
+    "syncPartner": {
+      "instanceID": 0
+    },
+    "surfaceThickness": {
+      "value": 0.005,
+      "useCurve": false,
+      "curve": {
+        "serializedVersion": "2",
+        "m_Curve": [
+          {
+            "serializedVersion": "3",
+            "time": 0.0,
+            "value": 0.5,
+            "inSlope": 0.5,
+            "outSlope": 0.5,
+            "tangentMode": 0,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.0
+          },
+          {
+            "serializedVersion": "3",
+            "time": 1.0,
+            "value": 1.0,
+            "inSlope": 0.5,
+            "outSlope": 0.5,
+            "tangentMode": 0,
+            "weightedMode": 0,
+            "inWeight": 0.0,
+            "outWeight": 0.0
+          }
+        ],
+        "m_PreInfinity": 2,
+        "m_PostInfinity": 2,
+        "m_RotationOrder": 4
+      }
+    },
+    "clothMass": 0.0
+  },
+  "wind": {
+    "influence": 0.25,
+    "frequency": 0.9,
+    "turbulence": 0.3,
+    "blend": 0.7,
+    "synchronization": 0.7,
+    "depthWeight": 0.0,
+    "movingWind": 0.0
+  },
+  "springConstraint": {
+    "useSpring": true,
+    "springPower": 0.04,
+    "limitDistance": 0.1,
+    "normalLimitRatio": 1.0,
+    "springNoise": 0.0
+  }
+}

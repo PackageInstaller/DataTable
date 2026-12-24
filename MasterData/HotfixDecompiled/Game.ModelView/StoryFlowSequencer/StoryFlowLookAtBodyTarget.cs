@@ -1,0 +1,30 @@
+namespace StoryFlowSequencer
+{
+	public enum StoryFlowLookAtBodyTarget
+	{
+		[InspectorName("头部")]
+		Head,
+		[InspectorName("胸部")]
+		Chest,
+		[InspectorName("腰部")]
+		Waist,
+		[InspectorName("髋部")]
+		Hip,
+		[InspectorName("右臂")]
+		RightArm,
+		[InspectorName("左臂")]
+		LeftArm,
+		[InspectorName("右手")]
+		RightHand,
+		[InspectorName("左手")]
+		LeftHand,
+		[InspectorName("右腿")]
+		RightLeg,
+		[InspectorName("左腿")]
+		LeftLeg,
+		[InspectorName("右脚")]
+		RightFoot,
+		[InspectorName("左脚")]
+		LeftFoot
+	}
+}

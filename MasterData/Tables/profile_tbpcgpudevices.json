@@ -1,0 +1,2198 @@
+[
+  {
+    "id": 1,
+    "grade": 5,
+    "match_name": "AMD Radeon RX 7700 XT",
+    "vram_mb": 12288
+  },
+  {
+    "id": 2,
+    "grade": 5,
+    "match_name": "AMD Radeon RX 7800 XT",
+    "vram_mb": 16384
+  },
+  {
+    "id": 3,
+    "grade": 5,
+    "match_name": "AMD Radeon RX 7900 XTX",
+    "vram_mb": 24576
+  },
+  {
+    "id": 4,
+    "grade": 5,
+    "match_name": "AMD Radeon RX 9070 XT",
+    "vram_mb": 16384
+  },
+  {
+    "id": 5,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 3080",
+    "vram_mb": 12288
+  },
+  {
+    "id": 6,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 4070 SUPER",
+    "vram_mb": 12288
+  },
+  {
+    "id": 7,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 4070 Ti",
+    "vram_mb": 12288
+  },
+  {
+    "id": 8,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "vram_mb": 16384
+  },
+  {
+    "id": 9,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 4080",
+    "vram_mb": 16384
+  },
+  {
+    "id": 10,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 4080 SUPER",
+    "vram_mb": 16384
+  },
+  {
+    "id": 11,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 4090",
+    "vram_mb": 24576
+  },
+  {
+    "id": 12,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 5070 Ti",
+    "vram_mb": 16384
+  },
+  {
+    "id": 13,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 5080",
+    "vram_mb": 16384
+  },
+  {
+    "id": 14,
+    "grade": 4,
+    "match_name": "AMD Radeon RX 9070 GRE",
+    "vram_mb": 12288
+  },
+  {
+    "id": 15,
+    "grade": 4,
+    "match_name": "NVIDIA GeForce RTX 3070 Ti",
+    "vram_mb": 8192
+  },
+  {
+    "id": 16,
+    "grade": 4,
+    "match_name": "NVIDIA GeForce RTX 4070",
+    "vram_mb": 12288
+  },
+  {
+    "id": 17,
+    "grade": 4,
+    "match_name": "NVIDIA GeForce RTX 5060 Ti",
+    "vram_mb": 16384
+  },
+  {
+    "id": 18,
+    "grade": 4,
+    "match_name": "NVIDIA GeForce RTX 5070",
+    "vram_mb": 12288
+  },
+  {
+    "id": 19,
+    "grade": 3,
+    "match_name": "AMD Radeon RX 7650 GRE",
+    "vram_mb": 8192
+  },
+  {
+    "id": 20,
+    "grade": 3,
+    "match_name": "AMD Radeon RX 9060 XT",
+    "vram_mb": 16384
+  },
+  {
+    "id": 21,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce RTX 3060 Ti",
+    "vram_mb": 8192
+  },
+  {
+    "id": 22,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce RTX 3070",
+    "vram_mb": 8192
+  },
+  {
+    "id": 23,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce RTX 4060",
+    "vram_mb": 8192
+  },
+  {
+    "id": 24,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce RTX 4060 Ti",
+    "vram_mb": 16384
+  },
+  {
+    "id": 25,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "vram_mb": 8192
+  },
+  {
+    "id": 26,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce RTX 5060",
+    "vram_mb": 8192
+  },
+  {
+    "id": 27,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "vram_mb": 8192
+  },
+  {
+    "id": 28,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "vram_mb": 12288
+  },
+  {
+    "id": 29,
+    "grade": 2,
+    "match_name": "AMD Radeon RX 5700 XT",
+    "vram_mb": 8192
+  },
+  {
+    "id": 30,
+    "grade": 2,
+    "match_name": "AMD Radeon RX 6650 XT",
+    "vram_mb": 8192
+  },
+  {
+    "id": 31,
+    "grade": 2,
+    "match_name": "AMD Radeon RX 6750 GRE 10GB",
+    "vram_mb": 10240
+  },
+  {
+    "id": 32,
+    "grade": 2,
+    "match_name": "AMD Radeon RX 6750 GRE 12GB",
+    "vram_mb": 12288
+  },
+  {
+    "id": 33,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX 3050",
+    "vram_mb": 8192
+  },
+  {
+    "id": 34,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX 3060",
+    "vram_mb": 16384
+  },
+  {
+    "id": 35,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "vram_mb": 6144
+  },
+  {
+    "id": 36,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_mb": 8192
+  },
+  {
+    "id": 37,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX 5050",
+    "vram_mb": 8192
+  },
+  {
+    "id": 38,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "vram_mb": 8192
+  },
+  {
+    "id": 39,
+    "grade": 1,
+    "match_name": "AMD Radeon 780M Graphics",
+    "vram_mb": 0
+  },
+  {
+    "id": 40,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 580 2048SP",
+    "vram_mb": 8192
+  },
+  {
+    "id": 41,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 6500 XT",
+    "vram_mb": 8192
+  },
+  {
+    "id": 42,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 6600",
+    "vram_mb": 8192
+  },
+  {
+    "id": 43,
+    "grade": 1,
+    "match_name": "AMD Radeon RX590 GME",
+    "vram_mb": 8192
+  },
+  {
+    "id": 44,
+    "grade": 1,
+    "match_name": "AMD Radeon(TM) 780M",
+    "vram_mb": 0
+  },
+  {
+    "id": 45,
+    "grade": 1,
+    "match_name": "AMD Radeon(TM) Graphics",
+    "vram_mb": 0
+  },
+  {
+    "id": 46,
+    "grade": 1,
+    "match_name": "Intel(R) UHD Graphics 630",
+    "vram_mb": 0
+  },
+  {
+    "id": 47,
+    "grade": 1,
+    "match_name": "Intel(R) UHD Graphics 730",
+    "vram_mb": 0
+  },
+  {
+    "id": 48,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 1030",
+    "vram_mb": 2048
+  },
+  {
+    "id": 49,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 730",
+    "vram_mb": 2048
+  },
+  {
+    "id": 50,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1050",
+    "vram_mb": 2048
+  },
+  {
+    "id": 51,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1050 Ti",
+    "vram_mb": 4096
+  },
+  {
+    "id": 52,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1060 3GB",
+    "vram_mb": 3072
+  },
+  {
+    "id": 53,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1060 5GB",
+    "vram_mb": 5120
+  },
+  {
+    "id": 54,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1060 6GB",
+    "vram_mb": 6144
+  },
+  {
+    "id": 55,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1650",
+    "vram_mb": 4096
+  },
+  {
+    "id": 56,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1660",
+    "vram_mb": 6144
+  },
+  {
+    "id": 57,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1660 SUPER",
+    "vram_mb": 6144
+  },
+  {
+    "id": 58,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1660 Ti",
+    "vram_mb": 6144
+  },
+  {
+    "id": 59,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 645",
+    "vram_mb": 1024
+  },
+  {
+    "id": 60,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 750",
+    "vram_mb": 1024
+  },
+  {
+    "id": 61,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 750 Ti",
+    "vram_mb": 2048
+  },
+  {
+    "id": 62,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 2060",
+    "vram_mb": 12288
+  },
+  {
+    "id": 63,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 2060 SUPER",
+    "vram_mb": 8192
+  },
+  {
+    "id": 64,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 2070",
+    "vram_mb": 8192
+  },
+  {
+    "id": 65,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "vram_mb": 6144
+  },
+  {
+    "id": 66,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "vram_mb": 6144
+  },
+  {
+    "id": 67,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "vram_mb": 4096
+  },
+  {
+    "id": 68,
+    "grade": 1,
+    "match_name": "Intel(R) Iris(R) Xe Graphics",
+    "vram_mb": 0
+  },
+  {
+    "id": 69,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 960",
+    "vram_mb": 2048
+  },
+  {
+    "id": 70,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1650 TI",
+    "vram_mb": 4096
+  },
+  {
+    "id": 71,
+    "grade": 1,
+    "match_name": "Intel(R) UHD Graphics",
+    "vram_mb": 0
+  },
+  {
+    "id": 72,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1070",
+    "vram_mb": 8192
+  },
+  {
+    "id": 73,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "vram_mb": 8192
+  },
+  {
+    "id": 74,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX 2070 SUPER",
+    "vram_mb": 8192
+  },
+  {
+    "id": 75,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 950",
+    "vram_mb": 2048
+  },
+  {
+    "id": 76,
+    "grade": 1,
+    "match_name": "Intel(R) Arc(TM) Graphics",
+    "vram_mb": 0
+  },
+  {
+    "id": 77,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+    "vram_mb": 8192
+  },
+  {
+    "id": 78,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+    "vram_mb": 8192
+  },
+  {
+    "id": 79,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 5090",
+    "vram_mb": 32768
+  },
+  {
+    "id": 80,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce GTX 1080",
+    "vram_mb": 8192
+  },
+  {
+    "id": 81,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 3080 Ti",
+    "vram_mb": 12288
+  },
+  {
+    "id": 82,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1060",
+    "vram_mb": 6144
+  },
+  {
+    "id": 83,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1070 Ti",
+    "vram_mb": 8192
+  },
+  {
+    "id": 84,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX 2080",
+    "vram_mb": 8192
+  },
+  {
+    "id": 85,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX 2080 SUPER",
+    "vram_mb": 8192
+  },
+  {
+    "id": 86,
+    "grade": 2,
+    "match_name": "AMD Radeon RX 6700 XT",
+    "vram_mb": 12288
+  },
+  {
+    "id": 87,
+    "grade": 2,
+    "match_name": "AMD Radeon RX 6600 XT",
+    "vram_mb": 8192
+  },
+  {
+    "id": 88,
+    "grade": 4,
+    "match_name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "vram_mb": 12288
+  },
+  {
+    "id": 89,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce GTX 1080 Ti",
+    "vram_mb": 11264
+  },
+  {
+    "id": 90,
+    "grade": 1,
+    "match_name": "Intel(R) Arc(TM) 130T GPU (16GB)",
+    "vram_mb": 16384
+  },
+  {
+    "id": 91,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce MX450",
+    "vram_mb": 2048
+  },
+  {
+    "id": 92,
+    "grade": 2,
+    "match_name": "AMD Radeon RX 6750 XT",
+    "vram_mb": 12288
+  },
+  {
+    "id": 93,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 560",
+    "vram_mb": 4096
+  },
+  {
+    "id": 94,
+    "grade": 5,
+    "match_name": "AMD Radeon RX 7900 XT",
+    "vram_mb": 20480
+  },
+  {
+    "id": 95,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 580",
+    "vram_mb": 8192
+  },
+  {
+    "id": 96,
+    "grade": 4,
+    "match_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "vram_mb": 16384
+  },
+  {
+    "id": 97,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1650 SUPER",
+    "vram_mb": 4096
+  },
+  {
+    "id": 98,
+    "grade": 3,
+    "match_name": "Intel(R) Arc(TM) B580 Graphics",
+    "vram_mb": 12288
+  },
+  {
+    "id": 99,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 5600 XT",
+    "vram_mb": 6144
+  },
+  {
+    "id": 100,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 970",
+    "vram_mb": 4096
+  },
+  {
+    "id": 101,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce RTX 2080 Ti",
+    "vram_mb": 11264
+  },
+  {
+    "id": 102,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 650",
+    "vram_mb": 1024
+  },
+  {
+    "id": 103,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 5700",
+    "vram_mb": 8192
+  },
+  {
+    "id": 104,
+    "grade": 3,
+    "match_name": "AMD Radeon RX 6800 XT",
+    "vram_mb": 16384
+  },
+  {
+    "id": 105,
+    "grade": 1,
+    "match_name": "Intel(R) HD Graphics",
+    "vram_mb": 0
+  },
+  {
+    "id": 106,
+    "grade": 1,
+    "match_name": "Intel(R) HD Graphics 4600",
+    "vram_mb": 0
+  },
+  {
+    "id": 107,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce MX250",
+    "vram_mb": 2048
+  },
+  {
+    "id": 108,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 960M",
+    "vram_mb": 4096
+  },
+  {
+    "id": 109,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 2050",
+    "vram_mb": 4096
+  },
+  {
+    "id": 110,
+    "grade": 3,
+    "match_name": "Intel(R) Arc(TM) A750 Graphics",
+    "vram_mb": 8192
+  },
+  {
+    "id": 111,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce MX350",
+    "vram_mb": 2048
+  },
+  {
+    "id": 112,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 470",
+    "vram_mb": 4096
+  },
+  {
+    "id": 113,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 4090 D",
+    "vram_mb": 24576
+  },
+  {
+    "id": 114,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 3090",
+    "vram_mb": 24576
+  },
+  {
+    "id": 115,
+    "grade": 1,
+    "match_name": "Intel(R) UHD Graphics 770",
+    "vram_mb": 0
+  },
+  {
+    "id": 116,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 5090 D",
+    "vram_mb": 24576
+  },
+  {
+    "id": 117,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "vram_mb": 6144
+  },
+  {
+    "id": 118,
+    "grade": 5,
+    "match_name": "AMD Radeon RX 9070",
+    "vram_mb": 16384
+  },
+  {
+    "id": 119,
+    "grade": 3,
+    "match_name": "AMD Radeon Pro VII",
+    "vram_mb": 16384
+  },
+  {
+    "id": 120,
+    "grade": 1,
+    "match_name": "Intel(R) HD Graphics 630",
+    "vram_mb": 0
+  },
+  {
+    "id": 121,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 6600 LE",
+    "vram_mb": 8192
+  },
+  {
+    "id": 122,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+    "vram_mb": 16384
+  },
+  {
+    "id": 123,
+    "grade": 1,
+    "match_name": "AMD Radeon(TM) Vega 8 Graphics",
+    "vram_mb": 0
+  },
+  {
+    "id": 124,
+    "grade": 3,
+    "match_name": "Intel(R) Arc(TM) A770 Graphics",
+    "vram_mb": 16384
+  },
+  {
+    "id": 125,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 660",
+    "vram_mb": 2048
+  },
+  {
+    "id": 126,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 550",
+    "vram_mb": 4096
+  },
+  {
+    "id": 127,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce MX150",
+    "vram_mb": 2048
+  },
+  {
+    "id": 128,
+    "grade": 1,
+    "match_name": "Intel(R) Arc(TM) 140T GPU (16GB)",
+    "vram_mb": 16384
+  },
+  {
+    "id": 129,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+    "vram_mb": 16384
+  },
+  {
+    "id": 130,
+    "grade": 1,
+    "match_name": "Intel(R) HD Graphics 530",
+    "vram_mb": 0
+  },
+  {
+    "id": 131,
+    "grade": 3,
+    "match_name": "AMD Radeon RX 7600",
+    "vram_mb": 8192
+  },
+  {
+    "id": 132,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 710",
+    "vram_mb": 1024
+  },
+  {
+    "id": 133,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1660 Ti with Max-Q Design",
+    "vram_mb": 6144
+  },
+  {
+    "id": 134,
+    "grade": 5,
+    "match_name": "AMD Radeon RX 7900 GRE",
+    "vram_mb": 16384
+  },
+  {
+    "id": 135,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 5500 XT",
+    "vram_mb": 8192
+  },
+  {
+    "id": 136,
+    "grade": 1,
+    "match_name": "Intel(R) UHD Graphics 610",
+    "vram_mb": 0
+  },
+  {
+    "id": 137,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 460",
+    "vram_mb": 2048
+  },
+  {
+    "id": 138,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 950M",
+    "vram_mb": 4096
+  },
+  {
+    "id": 139,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 2060 with Max-Q Design",
+    "vram_mb": 6144
+  },
+  {
+    "id": 140,
+    "grade": 1,
+    "match_name": "Intel(R) HD Graphics 4400",
+    "vram_mb": 0
+  },
+  {
+    "id": 141,
+    "grade": 3,
+    "match_name": "AMD Radeon RX 6800",
+    "vram_mb": 16384
+  },
+  {
+    "id": 142,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 5600 OEM",
+    "vram_mb": 6144
+  },
+  {
+    "id": 143,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce MX330",
+    "vram_mb": 2048
+  },
+  {
+    "id": 144,
+    "grade": 1,
+    "match_name": "Intel(R) UHD Graphics 620",
+    "vram_mb": 0
+  },
+  {
+    "id": 145,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "vram_mb": 24576
+  },
+  {
+    "id": 146,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 740",
+    "vram_mb": 1024
+  },
+  {
+    "id": 147,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 590",
+    "vram_mb": 8192
+  },
+  {
+    "id": 148,
+    "grade": 4,
+    "match_name": "AMD Radeon RX 6950 XT",
+    "vram_mb": 16384
+  },
+  {
+    "id": 149,
+    "grade": 4,
+    "match_name": "AMD Radeon RX 6900 XT",
+    "vram_mb": 16384
+  },
+  {
+    "id": 150,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 550 Ti",
+    "vram_mb": 1024
+  },
+  {
+    "id": 151,
+    "grade": 3,
+    "match_name": "AMD Radeon RX 7600S",
+    "vram_mb": 8192
+  },
+  {
+    "id": 152,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1630",
+    "vram_mb": 4096
+  },
+  {
+    "id": 153,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 760",
+    "vram_mb": 2048
+  },
+  {
+    "id": 154,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 650 Ti",
+    "vram_mb": 1024
+  },
+  {
+    "id": 155,
+    "grade": 1,
+    "match_name": "Intel(R) Arc(TM) A380 Graphics",
+    "vram_mb": 6144
+  },
+  {
+    "id": 156,
+    "grade": 1,
+    "match_name": "AMD Radeon(TM) 760M Graphics",
+    "vram_mb": 0
+  },
+  {
+    "id": 157,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 610",
+    "vram_mb": 1024
+  },
+  {
+    "id": 158,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 6600M",
+    "vram_mb": 8192
+  },
+  {
+    "id": 159,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 3050 4GB Laptop GPU",
+    "vram_mb": 6144
+  },
+  {
+    "id": 160,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce RTX 3080 Ti Laptop GPU",
+    "vram_mb": 16384
+  },
+  {
+    "id": 161,
+    "grade": 1,
+    "match_name": "NVIDIA P106-100",
+    "vram_mb": 6144
+  },
+  {
+    "id": 162,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce MX550",
+    "vram_mb": 2048
+  },
+  {
+    "id": 163,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 940MX",
+    "vram_mb": 4096
+  },
+  {
+    "id": 164,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 2070 with Max-Q Design",
+    "vram_mb": 8192
+  },
+  {
+    "id": 165,
+    "grade": 1,
+    "match_name": "AMD Radeon 880M",
+    "vram_mb": 0
+  },
+  {
+    "id": 166,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 560 XT",
+    "vram_mb": 4096
+  },
+  {
+    "id": 167,
+    "grade": 1,
+    "match_name": "AMD Radeon(TM) 610M",
+    "vram_mb": 0
+  },
+  {
+    "id": 168,
+    "grade": 1,
+    "match_name": "AMD Radeon 860M",
+    "vram_mb": 0
+  },
+  {
+    "id": 169,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce MX110",
+    "vram_mb": 2048
+  },
+  {
+    "id": 170,
+    "grade": 1,
+    "match_name": "NVIDIA CMP 30HX",
+    "vram_mb": 6144
+  },
+  {
+    "id": 171,
+    "grade": 1,
+    "match_name": "AMD Radeon R7 350",
+    "vram_mb": 2048
+  },
+  {
+    "id": 172,
+    "grade": 2,
+    "match_name": "AMD Radeon RX 6700",
+    "vram_mb": 10240
+  },
+  {
+    "id": 173,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 570",
+    "vram_mb": 8192
+  },
+  {
+    "id": 174,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1060 with Max-Q Design",
+    "vram_mb": 6144
+  },
+  {
+    "id": 175,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 850M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 176,
+    "grade": 1,
+    "match_name": "AMD Radeon R9 380",
+    "vram_mb": 4096
+  },
+  {
+    "id": 177,
+    "grade": 2,
+    "match_name": "AMD Radeon RX 6800M",
+    "vram_mb": 12288
+  },
+  {
+    "id": 178,
+    "grade": 1,
+    "match_name": "Intel(R) HD Graphics 610",
+    "vram_mb": 0
+  },
+  {
+    "id": 179,
+    "grade": 1,
+    "match_name": "Intel(R) HD Graphics 4000",
+    "vram_mb": 0
+  },
+  {
+    "id": 180,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTS 450",
+    "vram_mb": 1024
+  },
+  {
+    "id": 181,
+    "grade": 3,
+    "match_name": "AMD Radeon RX 7600M XT",
+    "vram_mb": 8192
+  },
+  {
+    "id": 182,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 630",
+    "vram_mb": 2048
+  },
+  {
+    "id": 183,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce MX230",
+    "vram_mb": 2048
+  },
+  {
+    "id": 184,
+    "grade": 3,
+    "match_name": "AMD Radeon RX 7700S",
+    "vram_mb": 8192
+  },
+  {
+    "id": 185,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro P620",
+    "vram_mb": 2048
+  },
+  {
+    "id": 186,
+    "grade": 5,
+    "match_name": "NVIDIA GeForce RTX 3090 Ti",
+    "vram_mb": 24576
+  },
+  {
+    "id": 187,
+    "grade": 2,
+    "match_name": "Intel(R) Arc(TM) A580 Graphics",
+    "vram_mb": 8192
+  },
+  {
+    "id": 188,
+    "grade": 1,
+    "match_name": "NVIDIA T600 Laptop GPU",
+    "vram_mb": 4096
+  },
+  {
+    "id": 189,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 980",
+    "vram_mb": 4096
+  },
+  {
+    "id": 190,
+    "grade": 1,
+    "match_name": "Intel(R) HD Graphics 620",
+    "vram_mb": 0
+  },
+  {
+    "id": 191,
+    "grade": 1,
+    "match_name": "AMD Radeon 680M",
+    "vram_mb": 0
+  },
+  {
+    "id": 192,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 720",
+    "vram_mb": 1024
+  },
+  {
+    "id": 193,
+    "grade": 1,
+    "match_name": "AMD Radeon(TM) R9 370 series",
+    "vram_mb": 2048
+  },
+  {
+    "id": 194,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 965M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 195,
+    "grade": 1,
+    "match_name": "Intel(R) HD Graphics 520",
+    "vram_mb": 0
+  },
+  {
+    "id": 196,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 840M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 197,
+    "grade": 1,
+    "match_name": "Intel(R) HD Graphics 510",
+    "vram_mb": 0
+  },
+  {
+    "id": 198,
+    "grade": 1,
+    "match_name": "NVIDIA Tesla P4",
+    "vram_mb": 8192
+  },
+  {
+    "id": 199,
+    "grade": 1,
+    "match_name": "AMD Radeon(TM) R7 Graphics",
+    "vram_mb": 0
+  },
+  {
+    "id": 200,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 3050 OEM",
+    "vram_mb": 8192
+  },
+  {
+    "id": 201,
+    "grade": 1,
+    "match_name": "AMD Radeon 530",
+    "vram_mb": 4096
+  },
+  {
+    "id": 202,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce MX130",
+    "vram_mb": 2048
+  },
+  {
+    "id": 203,
+    "grade": 1,
+    "match_name": "AMD Radeon(TM) RX Vega 11 Graphics",
+    "vram_mb": 0
+  },
+  {
+    "id": 204,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX 4050",
+    "vram_mb": 6144
+  },
+  {
+    "id": 205,
+    "grade": 1,
+    "match_name": "Intel(R) Arc(TM) 140V GPU (16GB)",
+    "vram_mb": 16384
+  },
+  {
+    "id": 206,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 970M",
+    "vram_mb": 3072
+  },
+  {
+    "id": 207,
+    "grade": 3,
+    "match_name": "AMD Radeon 8060S",
+    "vram_mb": 0
+  },
+  {
+    "id": 208,
+    "grade": 1,
+    "match_name": "AMD Radeon 890M",
+    "vram_mb": 0
+  },
+  {
+    "id": 209,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 3050 Ti",
+    "vram_mb": 4096
+  },
+  {
+    "id": 210,
+    "grade": 1,
+    "match_name": "AMD Radeon R5 M330",
+    "vram_mb": 4096
+  },
+  {
+    "id": 211,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1650 with Max-Q Design",
+    "vram_mb": 4096
+  },
+  {
+    "id": 212,
+    "grade": 1,
+    "match_name": "Intel(R) UHD Graphics 750",
+    "vram_mb": 0
+  },
+  {
+    "id": 213,
+    "grade": 1,
+    "match_name": "AMD Radeon Pro 5300M",
+    "vram_mb": 4096
+  },
+  {
+    "id": 214,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 980 Ti",
+    "vram_mb": 6144
+  },
+  {
+    "id": 215,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro RTX 3000",
+    "vram_mb": 6144
+  },
+  {
+    "id": 216,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce MX570",
+    "vram_mb": 2048
+  },
+  {
+    "id": 217,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 6400",
+    "vram_mb": 4096
+  },
+  {
+    "id": 218,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX A3000 Laptop GPU",
+    "vram_mb": 6144
+  },
+  {
+    "id": 219,
+    "grade": 1,
+    "match_name": "AMD Radeon (TM) 630",
+    "vram_mb": 2048
+  },
+  {
+    "id": 220,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro P2000",
+    "vram_mb": 5120
+  },
+  {
+    "id": 221,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX TITAN X",
+    "vram_mb": 12288
+  },
+  {
+    "id": 222,
+    "grade": 1,
+    "match_name": "AMD Radeon Pro 5500M",
+    "vram_mb": 8192
+  },
+  {
+    "id": 223,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro P1000",
+    "vram_mb": 4096
+  },
+  {
+    "id": 224,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 820M",
+    "vram_mb": 1024
+  },
+  {
+    "id": 225,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 920MX",
+    "vram_mb": 2048
+  },
+  {
+    "id": 226,
+    "grade": 1,
+    "match_name": "Intel(R) UHD Graphics 710",
+    "vram_mb": 0
+  },
+  {
+    "id": 227,
+    "grade": 1,
+    "match_name": "Intel(R) HD Graphics 3000",
+    "vram_mb": 0
+  },
+  {
+    "id": 228,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 920M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 229,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 705",
+    "vram_mb": 1024
+  },
+  {
+    "id": 230,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 940M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 231,
+    "grade": 1,
+    "match_name": "AMD Radeon R5 220",
+    "vram_mb": 1024
+  },
+  {
+    "id": 232,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1650 Ti with Max-Q Design",
+    "vram_mb": 4096
+  },
+  {
+    "id": 233,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 6700S",
+    "vram_mb": 8192
+  },
+  {
+    "id": 234,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 745",
+    "vram_mb": 4096
+  },
+  {
+    "id": 235,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 610M",
+    "vram_mb": 1024
+  },
+  {
+    "id": 236,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 2080 Super with Max-Q Design",
+    "vram_mb": 8192
+  },
+  {
+    "id": 237,
+    "grade": 2,
+    "match_name": "NVIDIA TITAN Xp",
+    "vram_mb": 12288
+  },
+  {
+    "id": 238,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 770",
+    "vram_mb": 2048
+  },
+  {
+    "id": 239,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 860M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 240,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 2070 Super with Max-Q Design",
+    "vram_mb": 8192
+  },
+  {
+    "id": 241,
+    "grade": 1,
+    "match_name": "Intel(R) HD Graphics 5500",
+    "vram_mb": 0
+  },
+  {
+    "id": 242,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 620",
+    "vram_mb": 1024
+  },
+  {
+    "id": 243,
+    "grade": 1,
+    "match_name": "AMD Radeon R7 Graphics",
+    "vram_mb": 0
+  },
+  {
+    "id": 244,
+    "grade": 1,
+    "match_name": "Intel(R) UHD Graphics 600",
+    "vram_mb": 0
+  },
+  {
+    "id": 245,
+    "grade": 1,
+    "match_name": "Intel(R) HD Graphics 6000",
+    "vram_mb": 0
+  },
+  {
+    "id": 246,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 6800S",
+    "vram_mb": 8192
+  },
+  {
+    "id": 247,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro P2200",
+    "vram_mb": 5120
+  },
+  {
+    "id": 248,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 930MX",
+    "vram_mb": 2048
+  },
+  {
+    "id": 249,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 980M",
+    "vram_mb": 8192
+  },
+  {
+    "id": 250,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 6600S",
+    "vram_mb": 4096
+  },
+  {
+    "id": 251,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX 2080 with Max-Q Design",
+    "vram_mb": 8192
+  },
+  {
+    "id": 252,
+    "grade": 1,
+    "match_name": "AMD Radeon R9 370",
+    "vram_mb": 2048
+  },
+  {
+    "id": 253,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 930M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 254,
+    "grade": 1,
+    "match_name": "AMD Radeon Vega 8 Mobile Graphics",
+    "vram_mb": 0
+  },
+  {
+    "id": 255,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 780M",
+    "vram_mb": 4096
+  },
+  {
+    "id": 256,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 750M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 257,
+    "grade": 1,
+    "match_name": "NVIDIA T400 4GB",
+    "vram_mb": 4096
+  },
+  {
+    "id": 258,
+    "grade": 1,
+    "match_name": "AMD Radeon HD 7560D",
+    "vram_mb": 0
+  },
+  {
+    "id": 259,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 640",
+    "vram_mb": 4096
+  },
+  {
+    "id": 260,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 720M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 261,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 210",
+    "vram_mb": 512
+  },
+  {
+    "id": 262,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 740M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 263,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1050 with Max-Q Design",
+    "vram_mb": 4096
+  },
+  {
+    "id": 264,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 710M",
+    "vram_mb": 1024
+  },
+  {
+    "id": 265,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX 2000 Laptop GPU",
+    "vram_mb": 8192
+  },
+  {
+    "id": 266,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1070 with Max-Q Design",
+    "vram_mb": 8192
+  },
+  {
+    "id": 267,
+    "grade": 1,
+    "match_name": "AMD Radeon HD 6570",
+    "vram_mb": 1024
+  },
+  {
+    "id": 268,
+    "grade": 1,
+    "match_name": "AMD Radeon(TM) Vega 3 Graphics",
+    "vram_mb": 0
+  },
+  {
+    "id": 269,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 1010",
+    "vram_mb": 2048
+  },
+  {
+    "id": 270,
+    "grade": 1,
+    "match_name": "AMD Radeon HD 7670M",
+    "vram_mb": 1024
+  },
+  {
+    "id": 271,
+    "grade": 1,
+    "match_name": "AMD Radeon R7 430",
+    "vram_mb": 2048
+  },
+  {
+    "id": 272,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro K620",
+    "vram_mb": 2048
+  },
+  {
+    "id": 273,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro RTX 4000",
+    "vram_mb": 8192
+  },
+  {
+    "id": 274,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX A2000 Laptop GPU",
+    "vram_mb": 4096
+  },
+  {
+    "id": 275,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro P4000",
+    "vram_mb": 8192
+  },
+  {
+    "id": 276,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro P600",
+    "vram_mb": 2048
+  },
+  {
+    "id": 277,
+    "grade": 1,
+    "match_name": "NVIDIA T600",
+    "vram_mb": 4096
+  },
+  {
+    "id": 278,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce RTX 3060 Frankenstein",
+    "vram_mb": 12288
+  },
+  {
+    "id": 279,
+    "grade": 1,
+    "match_name": "AMD Radeon R7 M440",
+    "vram_mb": 4096
+  },
+  {
+    "id": 280,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 650M",
+    "vram_mb": 1024
+  },
+  {
+    "id": 281,
+    "grade": 1,
+    "match_name": "AMD Radeon R5 M230",
+    "vram_mb": 4096
+  },
+  {
+    "id": 282,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce G210",
+    "vram_mb": 512
+  },
+  {
+    "id": 283,
+    "grade": 5,
+    "match_name": "NVIDIA Quadro T1000",
+    "vram_mb": 4096
+  },
+  {
+    "id": 284,
+    "grade": 1,
+    "match_name": "AMD Radeon 535",
+    "vram_mb": 2048
+  },
+  {
+    "id": 285,
+    "grade": 1,
+    "match_name": "AMD Radeon HD 7570",
+    "vram_mb": 1024
+  },
+  {
+    "id": 286,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 755M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 287,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 430",
+    "vram_mb": 1024
+  },
+  {
+    "id": 288,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX A2000 12GB",
+    "vram_mb": 12288
+  },
+  {
+    "id": 289,
+    "grade": 1,
+    "match_name": "AMD Radeon R7 M260",
+    "vram_mb": 4096
+  },
+  {
+    "id": 290,
+    "grade": 1,
+    "match_name": "AMD Radeon 625",
+    "vram_mb": 2048
+  },
+  {
+    "id": 291,
+    "grade": 1,
+    "match_name": "NVIDIA T1000 8GB",
+    "vram_mb": 4096
+  },
+  {
+    "id": 292,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 660 Ti",
+    "vram_mb": 2048
+  },
+  {
+    "id": 293,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 240",
+    "vram_mb": 1024
+  },
+  {
+    "id": 294,
+    "grade": 5,
+    "match_name": "NVIDIA T1000",
+    "vram_mb": 4096
+  },
+  {
+    "id": 295,
+    "grade": 1,
+    "match_name": "AMD Radeon R7 360",
+    "vram_mb": 2048
+  },
+  {
+    "id": 296,
+    "grade": 1,
+    "match_name": "AMD Radeon HD 6450",
+    "vram_mb": 1024
+  },
+  {
+    "id": 297,
+    "grade": 1,
+    "match_name": "AMD Radeon R5 M430",
+    "vram_mb": 2048
+  },
+  {
+    "id": 298,
+    "grade": 1,
+    "match_name": "AMD Radeon R9 Fury",
+    "vram_mb": 4096
+  },
+  {
+    "id": 299,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 730M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 300,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 605",
+    "vram_mb": 1024
+  },
+  {
+    "id": 301,
+    "grade": 1,
+    "match_name": "AMD Radeon R5 M315",
+    "vram_mb": 4096
+  },
+  {
+    "id": 302,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce RTX A2000",
+    "vram_mb": 6144
+  },
+  {
+    "id": 303,
+    "grade": 1,
+    "match_name": "AMD Radeon R5 M320",
+    "vram_mb": 4096
+  },
+  {
+    "id": 304,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 650 Ti BOOST",
+    "vram_mb": 2048
+  },
+  {
+    "id": 305,
+    "grade": 1,
+    "match_name": "AMD Radeon R5 430",
+    "vram_mb": 2048
+  },
+  {
+    "id": 306,
+    "grade": 1,
+    "match_name": "AMD Radeon R7 M340",
+    "vram_mb": 4096
+  },
+  {
+    "id": 307,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro K2200",
+    "vram_mb": 4096
+  },
+  {
+    "id": 308,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 640",
+    "vram_mb": 2048
+  },
+  {
+    "id": 309,
+    "grade": 1,
+    "match_name": "AMD Radeon 620",
+    "vram_mb": 2048
+  },
+  {
+    "id": 310,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro M1000M",
+    "vram_mb": 4096
+  },
+  {
+    "id": 311,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro P400",
+    "vram_mb": 2048
+  },
+  {
+    "id": 312,
+    "grade": 2,
+    "match_name": "NVIDIA GeForce GTX TITAN Z",
+    "vram_mb": 12288
+  },
+  {
+    "id": 313,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce RTX A4000",
+    "vram_mb": 16384
+  },
+  {
+    "id": 314,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 780 Ti",
+    "vram_mb": 3072
+  },
+  {
+    "id": 315,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 1050 Ti with Max-Q Design",
+    "vram_mb": 4096
+  },
+  {
+    "id": 316,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 780",
+    "vram_mb": 3072
+  },
+  {
+    "id": 317,
+    "grade": 1,
+    "match_name": "AMD Radeon R5 340",
+    "vram_mb": 1024
+  },
+  {
+    "id": 318,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce MX570 A",
+    "vram_mb": 2048
+  },
+  {
+    "id": 319,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 630M",
+    "vram_mb": 1024
+  },
+  {
+    "id": 320,
+    "grade": 1,
+    "match_name": "AMD Radeon R9 390",
+    "vram_mb": 8192
+  },
+  {
+    "id": 321,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 520",
+    "vram_mb": 1024
+  },
+  {
+    "id": 322,
+    "grade": 1,
+    "match_name": "AMD Radeon R7 M265 Series",
+    "vram_mb": 4096
+  },
+  {
+    "id": 323,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 820A",
+    "vram_mb": 2048
+  },
+  {
+    "id": 324,
+    "grade": 1,
+    "match_name": "AMD Radeon HD 5450",
+    "vram_mb": 1024
+  },
+  {
+    "id": 325,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 405",
+    "vram_mb": 1024
+  },
+  {
+    "id": 326,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro K6000",
+    "vram_mb": 12288
+  },
+  {
+    "id": 327,
+    "grade": 1,
+    "match_name": "AMD Radeon HD 7660D",
+    "vram_mb": 0
+  },
+  {
+    "id": 328,
+    "grade": 1,
+    "match_name": "AMD Radeon(TM) Vega 6 Graphics",
+    "vram_mb": 0
+  },
+  {
+    "id": 329,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 640M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 330,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 635M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 331,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 820M",
+    "vram_mb": 1024
+  },
+  {
+    "id": 332,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro M4000",
+    "vram_mb": 8192
+  },
+  {
+    "id": 333,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 220",
+    "vram_mb": 1024
+  },
+  {
+    "id": 334,
+    "grade": 1,
+    "match_name": "AMD Radeon R5 M335",
+    "vram_mb": 4096
+  },
+  {
+    "id": 335,
+    "grade": 3,
+    "match_name": "NVIDIA GeForce GT 520M",
+    "vram_mb": 1024
+  },
+  {
+    "id": 336,
+    "grade": 1,
+    "match_name": "AMD Radeon R5 M240",
+    "vram_mb": 1024
+  },
+  {
+    "id": 337,
+    "grade": 1,
+    "match_name": "AMD Radeon HD 6670",
+    "vram_mb": 1024
+  },
+  {
+    "id": 338,
+    "grade": 1,
+    "match_name": "AMD Radeon R7 370",
+    "vram_mb": 2048
+  },
+  {
+    "id": 339,
+    "grade": 1,
+    "match_name": "NVIDIA P106-090",
+    "vram_mb": 3072
+  },
+  {
+    "id": 340,
+    "grade": 1,
+    "match_name": "AMD Radeon R7 240 Series",
+    "vram_mb": 2048
+  },
+  {
+    "id": 341,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 440",
+    "vram_mb": 1024
+  },
+  {
+    "id": 342,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 765M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 343,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 670",
+    "vram_mb": 2048
+  },
+  {
+    "id": 344,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro K2000",
+    "vram_mb": 2048
+  },
+  {
+    "id": 345,
+    "grade": 1,
+    "match_name": "NVIDIA T400",
+    "vram_mb": 2048
+  },
+  {
+    "id": 346,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 680",
+    "vram_mb": 2048
+  },
+  {
+    "id": 347,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 540M",
+    "vram_mb": 1024
+  },
+  {
+    "id": 348,
+    "grade": 2,
+    "match_name": "NVIDIA Quadro P5000",
+    "vram_mb": 16384
+  },
+  {
+    "id": 349,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 560 Ti",
+    "vram_mb": 1024
+  },
+  {
+    "id": 350,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 560",
+    "vram_mb": 1024
+  },
+  {
+    "id": 351,
+    "grade": 1,
+    "match_name": "AMD Radeon R5 240",
+    "vram_mb": 2048
+  },
+  {
+    "id": 352,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro K4200",
+    "vram_mb": 4096
+  },
+  {
+    "id": 353,
+    "grade": 1,
+    "match_name": "AMD Radeon HD 6300M",
+    "vram_mb": 1024
+  },
+  {
+    "id": 354,
+    "grade": 1,
+    "match_name": "NVIDIA Quadro M2000",
+    "vram_mb": 4096
+  },
+  {
+    "id": 355,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 560 SE",
+    "vram_mb": 1024
+  },
+  {
+    "id": 356,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 9600 GT",
+    "vram_mb": 512
+  },
+  {
+    "id": 357,
+    "grade": 1,
+    "match_name": "AMD Radeon HD 7450",
+    "vram_mb": 1024
+  },
+  {
+    "id": 358,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX 460",
+    "vram_mb": 1024
+  },
+  {
+    "id": 359,
+    "grade": 1,
+    "match_name": "NVIDIA NVS 5400M",
+    "vram_mb": 2048
+  },
+  {
+    "id": 360,
+    "grade": 1,
+    "match_name": "AMD Radeon R9 270 1024SP",
+    "vram_mb": 2048
+  },
+  {
+    "id": 361,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GT 420",
+    "vram_mb": 1024
+  },
+  {
+    "id": 362,
+    "grade": 1,
+    "match_name": "AMD Radeon RX 5700M",
+    "vram_mb": 8192
+  },
+  {
+    "id": 363,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce 9800 GT",
+    "vram_mb": 1024
+  },
+  {
+    "id": 364,
+    "grade": 2,
+    "match_name": "NVIDIA Tesla T10",
+    "vram_mb": 16384
+  },
+  {
+    "id": 365,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTS 250",
+    "vram_mb": 1024
+  },
+  {
+    "id": 366,
+    "grade": 1,
+    "match_name": "NVIDIA GeForce GTX TITAN",
+    "vram_mb": 6144
+  }
+]

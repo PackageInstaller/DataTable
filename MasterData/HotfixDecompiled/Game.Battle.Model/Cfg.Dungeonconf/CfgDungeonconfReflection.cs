@@ -1,0 +1,124 @@
+namespace Cfg.Dungeonconf
+{
+	public static class CfgDungeonconfReflection
+	{
+		private static FileDescriptor descriptor;
+
+		public static FileDescriptor Descriptor => descriptor;
+
+		static CfgDungeonconfReflection()
+		{
+			string[] array = new string[0x663CB294 ^ 1715253903];
+			array[0] = "Chpjb25mL2NmZ19kdW5nZW9uY29uZi5wcm90bxIPY2ZnLmR1bmdlb25jb25m";
+			array[ExprUtility.Xor((-2097817526), (-2097817525))] = "Gh9jb25mL2NmZ19kdW5nZW9uY29uZl9lbnVtLnByb3RvIl0KEkNCYXR0bGVS";
+			array[2] = "ZXN1bHRTY29yZRI4CgxCYXR0bGVSZXN1bHQYASABKA4yIi5jZmcuZHVuZ2Vv";
+			array[3] = "bmNvbmYuRUJhdHRsZVJlc3VsdFR5cGUSDQoFU2NvcmUYAiABKAUiPQoRQ0Jh";
+			array[ExprUtility.Add((2018297415), (-2018297411))] = "dHRsZVN1Z2dlc3Rpb24SEAoIQmF0dGxlSUQYASABKAUSFgoOU3VnZ2VzdGVk";
+			array[5] = "U2NvcmUYAiABKAkiYwoRQ0R1bmdlb25Bd2FyZENvbmYSEQoJRHVuZ2VvbklE";
+			array[6] = "GAEgASgFEjsKCUF3YXJkTGlzdBgCIAMoCzIkLmNmZy5kdW5nZW9uY29uZi5S";
+			array[7] = "ZXdhcmRDb25kaXRpb25CYXNlQgIQACJPChNSZXdhcmRDb25kaXRpb25CYXNl";
+			array[8] = "Ei8KCVB2ZVJld2FyZBgBIAEoCzIaLmNmZy5kdW5nZW9uY29uZi5QdmVSZXdh";
+			array[9] = "cmRIAEIHCgV2YWx1ZSLFAQoJUHZlUmV3YXJkEjgKDEJhdHRsZVJlc3VsdBgB";
+			array[10] = "IAEoDjIiLmNmZy5kdW5nZW9uY29uZi5FQmF0dGxlUmVzdWx0VHlwZRIXCg9V";
+			array[11] = "bmxvY2tTaG9wTGV2ZWwYAiABKAUSFgoOVXNlQ2hhcmFjdGVySUQYAyABKAUS";
+			array[12] = "DwoHQXdhcmRJRBgEIAEoBRISCgpBd2FyZENvdW50GAUgASgFEhYKDkNoYW5n";
+			array[13] = "ZVByZXNzdXJlGAYgASgFEhAKCFJld2FyZElEGAcgASgFIu0BCgxDRHVuZ2Vv";
+			array[ExprUtility.Add((1343776737), (-1343776723))] = "bkNvbmYSEQoJRHVuZ2VvbklEGAEgASgFEisKBFR5cGUYAiABKA4yHS5jZmcu";
+			array[0x7FE0CA88 ^ 2145438343] = "ZHVuZ2VvbmNvbmYuRUR1bmdlb25UeXBlEg8KB0xldmVsSUQYAyABKAUSDQoF";
+			array[16] = "RW5lbXkYBCABKAUSEQoJRXhwbG9zaW9uGAUgASgFEhoKEkludGVydmFsQ29t";
+			array[17] = "bWVudGFyeRgGIAEoBRIWCg5JbnRlcnZhbEJ1YmJsZRgHIAEoBRI2CgpGaW5p";
+			array[18] = "c2hUeXBlGAggASgOMiIuY2ZnLmR1bmdlb25jb25mLkVCYXR0bGVGaW5pc2hU";
+			array[19] = "eXBlIlEKE1RiQmF0dGxlUmVzdWx0U2NvcmUSOgoJZGF0YV9saXN0GAEgAygL";
+			array[ExprUtility.Multiply((-875938825), (1760768908))] = "MiMuY2ZnLmR1bmdlb25jb25mLkNCYXR0bGVSZXN1bHRTY29yZUICEAAiTwoS";
+			array[ExprUtility.Add((-225272162), (225272183))] = "VGJCYXR0bGVTdWdnZXN0aW9uEjkKCWRhdGFfbGlzdBgBIAMoCzIiLmNmZy5k";
+			array[22] = "dW5nZW9uY29uZi5DQmF0dGxlU3VnZ2VzdGlvbkICEAAiTwoSVGJEdW5nZW9u";
+			array[23] = "QXdhcmRDb25mEjkKCWRhdGFfbGlzdBgBIAMoCzIiLmNmZy5kdW5nZW9uY29u";
+			array[24] = "Zi5DRHVuZ2VvbkF3YXJkQ29uZkICEAAiRQoNVGJEdW5nZW9uQ29uZhI0Cglk";
+			array[ExprUtility.Xor((1470916642), (1470916667))] = "YXRhX2xpc3QYASADKAsyHS5jZmcuZHVuZ2VvbmNvbmYuQ0R1bmdlb25Db25m";
+			array[ExprUtility.Add((2138361805), (-2138361779))] = "QgIQAGIGcHJvdG8z";
+			byte[] array2 = Convert.FromBase64String(string.Concat(array));
+			FileDescriptor[] array3 = new FileDescriptor[1];
+			array3[ExprUtility.Multiply((-1691519837), (0))] = CfgDungeonconfEnumReflection.Descriptor;
+			GeneratedClrTypeInfo[] array4 = new GeneratedClrTypeInfo[10];
+			int num = 0;
+			System.Type typeFromHandle = typeof(CBattleResultScore);
+			MessageParser<CBattleResultScore> parser = CBattleResultScore.Parser;
+			string[] array5 = new string[2];
+			array5[0] = "BattleResult";
+			array5[1] = "Score";
+			array4[num] = new GeneratedClrTypeInfo(typeFromHandle, parser, array5, null, null, null, null);
+			int num2 = ExprUtility.Xor((-2097817526), (-2097817525));
+			System.Type typeFromHandle2 = typeof(CBattleSuggestion);
+			MessageParser<CBattleSuggestion> parser2 = CBattleSuggestion.Parser;
+			string[] array6 = new string[2];
+			array6[ExprUtility.Multiply((-1691519837), (0))] = "BattleID";
+			array6[1] = "SuggestedScore";
+			array4[num2] = new GeneratedClrTypeInfo(typeFromHandle2, parser2, array6, null, null, null, null);
+			int num3 = 2;
+			System.Type typeFromHandle3 = typeof(CDungeonAwardConf);
+			MessageParser<CDungeonAwardConf> parser3 = CDungeonAwardConf.Parser;
+			string[] array7 = new string[2];
+			array7[0] = "DungeonID";
+			array7[ExprUtility.Xor((-2097817526), (-2097817525))] = "AwardList";
+			array4[num3] = new GeneratedClrTypeInfo(typeFromHandle3, parser3, array7, null, null, null, null);
+			int num4 = 3;
+			System.Type typeFromHandle4 = typeof(RewardConditionBase);
+			MessageParser<RewardConditionBase> parser4 = RewardConditionBase.Parser;
+			string[] array8 = new string[1];
+			array8[0] = "PveReward";
+			string[] array9 = new string[1];
+			array9[ExprUtility.Multiply((-1691519837), (0))] = "Value";
+			array4[num4] = new GeneratedClrTypeInfo(typeFromHandle4, parser4, array8, array9, null, null, null);
+			int num5 = ExprUtility.Add((2018297415), (-2018297411));
+			System.Type typeFromHandle5 = typeof(PveReward);
+			MessageParser<PveReward> parser5 = PveReward.Parser;
+			string[] array10 = new string[7];
+			array10[0] = "BattleResult";
+			array10[1] = "UnlockShopLevel";
+			array10[2] = "UseCharacterID";
+			array10[3] = "AwardID";
+			array10[4] = "AwardCount";
+			array10[5] = "ChangePressure";
+			array10[6] = "RewardID";
+			array4[num5] = new GeneratedClrTypeInfo(typeFromHandle5, parser5, array10, null, null, null, null);
+			int num6 = 5;
+			System.Type typeFromHandle6 = typeof(CDungeonConf);
+			MessageParser<CDungeonConf> parser6 = Cfg.Dungeonconf.CDungeonConf.Parser;
+			string[] array11 = new string[8];
+			array11[0] = "DungeonID";
+			array11[1] = "Type";
+			array11[2] = "LevelID";
+			array11[3] = "Enemy";
+			array11[4] = "Explosion";
+			array11[5] = "IntervalCommentary";
+			array11[6] = "IntervalBubble";
+			array11[7] = "FinishType";
+			array4[num6] = new GeneratedClrTypeInfo(typeFromHandle6, parser6, array11, null, null, null, null);
+			int num7 = 6;
+			System.Type typeFromHandle7 = typeof(TbBattleResultScore);
+			MessageParser<TbBattleResultScore> parser7 = TbBattleResultScore.Parser;
+			string[] array12 = new string[1];
+			array12[0] = "DataList";
+			array4[num7] = new GeneratedClrTypeInfo(typeFromHandle7, parser7, array12, null, null, null, null);
+			int num8 = 7;
+			System.Type typeFromHandle8 = typeof(TbBattleSuggestion);
+			MessageParser<TbBattleSuggestion> parser8 = TbBattleSuggestion.Parser;
+			string[] array13 = new string[1];
+			array13[0] = "DataList";
+			array4[num8] = new GeneratedClrTypeInfo(typeFromHandle8, parser8, array13, null, null, null, null);
+			int num9 = 8;
+			System.Type typeFromHandle9 = typeof(TbDungeonAwardConf);
+			MessageParser<TbDungeonAwardConf> parser9 = TbDungeonAwardConf.Parser;
+			string[] array14 = new string[ExprUtility.Xor((-2097817526), (-2097817525))];
+			array14[0] = "DataList";
+			array4[num9] = new GeneratedClrTypeInfo(typeFromHandle9, parser9, array14, null, null, null, null);
+			int num10 = 9;
+			System.Type typeFromHandle10 = typeof(TbDungeonConf);
+			MessageParser<TbDungeonConf> parser10 = Cfg.Dungeonconf.TbDungeonConf.Parser;
+			string[] array15 = new string[1];
+			array15[0] = "DataList";
+			array4[num10] = new GeneratedClrTypeInfo(typeFromHandle10, parser10, array15, null, null, null, null);
+			descriptor = FileDescriptor.FromGeneratedCode((array2), (array3), (GeneratedClrTypeInfo)(new GeneratedClrTypeInfo(null, null, array4)));
+		}
+	}
+}

@@ -1,0 +1,854 @@
+[
+  {
+    "configID": 90003001,
+    "StyleID": 1,
+    "name": "七杀",
+    "Icon": "990003009",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>会心\\闪避<End></h></p>\n<p><h>- 初始被动：<重点色1>小星星<End></h>\n战斗开始时，<重点色2>获得@(args:passive/990003001/1/nSmallStarInitCnt|int)<End>层星星，每层<重点色2>+@(args:token/3001/Block|int)<End>自身<重点色1>格挡值<End>与<重点色1>闪避值<End>。</p>\n<p><h>- 战斗定位：<重点色1>输出 / 爆发<End></h></p>\n<p><h>- 推荐站位：<重点色1>1号位<End>、<重点色1>3号位<End></h></p>\n<p><h>- 核心招式：<重点色1>魔瞳降世<End></h>\n第<重点色2>3<End>回合我方行动开始时，无论身处几号位，消耗所有行动值登场释放追击/连携追击，对敌人造成<重点色2>2256%<End>攻击力的<重点色1>直伤<End>伤害。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      3001
+    ],
+    "VideoPath": "Video/SkillVideo/XT_01_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90003001,
+    "StyleID": 2,
+    "name": "破军",
+    "Icon": "990003019",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>破招<End></h></p>\n<p><h>- 初始被动：<重点色1>小黑星<End></h>\n己方队伍每<重点色4>消耗1<End>行动值，<重点色2>获得@(args:passive/990003021/1/fpBlockStarPerAP|int)<End>层黑星，每层黑星使自身攻击力<重点色2>+@(args:token/3002/AtkPct|percent0)<End>。</p>\n<p><h>- 战斗定位：<重点色1>输出 / 连携<End></h></p>\n<p><h>- 推荐站位：<重点色1>2号位<End>、<重点色1>3号位<End></h></p>\n<p><h>- 核心招式：<重点色1>瞳话主义<End></h>\n自身或队友破防对手时，若本场战斗累积消耗的黑星小于<重点色2>3<End>，则消耗所有黑星释放额外<重点色1>追击<End>/<重点色1>连携追击<End>，造成<重点色2>700%<End>攻击力的<重点色1>直伤<End>伤害。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      3002
+    ],
+    "VideoPath": "Video/SkillVideo/XT_02_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90003001,
+    "StyleID": -1,
+    "name": "？？？",
+    "Icon": "",
+    "DefaultPSkillID": [],
+    "ChangeType": 0,
+    "Desc": "",
+    "StyleToken": [],
+    "VideoPath": "",
+    "WWiseID": 0,
+    "SkillIDs": [],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90004001,
+    "StyleID": 1,
+    "name": "心之渊",
+    "Icon": "990004009",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>格挡<End></h></p>\n<p><h>- 初始被动：<重点色1>压力<End></h>\n每损失<重点色2>@(args:passive/990004001/1/fpGuardLossTrgRat|percent0)<End>抗压<重点色2>获得@(args:passive/990004001/1/nGainCnt|int)<End>层脆鲨，每层脆鲨使自身<重点色1>格挡值<End><重点色2>+@(args:token/4001/BlockPct|percent0)<End>，最高不超过<重点色2>100%<End>。</p>\n<p><h>- 战斗定位：<重点色1>承伤 / 恢复<End></h></p>\n<p><h>- 推荐站位：<重点色1>1号位<End></h></p>\n<p><h>- 核心招式：<重点色1>脆鲨，启动！<End></h>\n自身破防时，消耗所有脆鲨释放<重点色1>反击<End>，造成（<重点色2>500%<End>+脆鲨消耗*<重点色2>@(args:=ref(\"passive/990004005/1/fpDmgAddRatio\")*4|percent0)<End>）攻击力的伤害，然后再造成<重点色2>1<End>次<重点色2>125%<End>攻击力的<重点色1>直伤<End>伤害，并恢复自身<重点色1>最大抗压<End><重点色2>@(args:passive/990004005/1/fpBaseHealRatio|percent0)<End>。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      4001
+    ],
+    "VideoPath": "Video/SkillVideo/QH_01_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90004001,
+    "StyleID": 2,
+    "name": "鲨之海",
+    "Icon": "990004019",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>破招<End></h></p>\n<p><h>- 初始被动：<重点色1>鲨意<End></h>\n造成<重点色1>破招<End>与<重点色1>直伤<End>伤害时，<重点色2>获得@(args:passive/990004021/1/fpGainCnt|int)<End>层<重点色1>撕咬<End>。若处于<重点色1>1号位<End>，每层<重点色1>撕咬<End><重点色4>-@(args:=-ref(\"passive/990004021/1/fpDmgReduceRatio\")|percent0)<End>的<重点色1>攻击力<End>，若处于<重点色1>2号位<End>，每层<重点色1>撕咬<End><重点色2>+@(args:token/4002/AtkPct|percent0)<End><重点色1>攻击力<End>。</p>\n<p><h>- 战斗定位：<重点色1>输出 / 连携<End></h></p>\n<p><h>- 推荐站位：<重点色1>2号位<End></h></p>\n<p><h>- 核心招式：<重点色1>冲破桎梏<End></h>\n当自身<重点色1>撕咬<End>层数首次大于等于<重点色2>@(args:passive/990004025/1/fpThCnt|int)<End>层时，释放强大的<重点色1>追击<End>/<重点色1>连携追击<End>，造成<重点色2>550%<End><重点色1>攻击力<End>的<重点色1>直伤<End>伤害。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      4002
+    ],
+    "VideoPath": "Video\\SkillVideo\\QH_02_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90004001,
+    "StyleID": -1,
+    "name": "？？？",
+    "Icon": "",
+    "DefaultPSkillID": [],
+    "ChangeType": 0,
+    "Desc": "",
+    "StyleToken": [],
+    "VideoPath": "",
+    "WWiseID": 0,
+    "SkillIDs": [],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90005001,
+    "StyleID": 1,
+    "name": "铁壁",
+    "Icon": "990005009",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>格挡/闪避<End></h></p>\n<p><h>- 初始被动：<重点色1>蓄势<End></h>\n每<重点色1>闪避<End><重点色2>@(args:passive/990005001/1/EvadePerStack|int)<End>次，<重点色2>获得@(args:passive/990005001/1/TokenGain|int)<End>层<重点色1>内劲<End>，每层<重点色1>内劲<End><重点色2>+@(args:token/5001/Block|int)<End>的自身<重点色1>格挡值<End>。</p>\n<p><h>- 战斗定位：<重点色1>承伤 / 增益<End></h></p>\n<p><h>- 推荐站位：<重点色1>1号位<End></h></p>\n<p><h>- 核心招式：<重点色1>火箭上勾拳<End></h>\n累计<重点色4>消耗@(args:passive/990005005/1/TokenUseCost|int)<End>层<重点色1>内劲<End>后，下一次出手时释放<重点色1>追击<End>，造成<重点色1>攻击力<End><重点色2>1020%<End>的<重点色1>直伤<End>伤害。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      5001
+    ],
+    "VideoPath": "Video/SkillVideo/SB_01_05-1.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90005001,
+    "StyleID": 2,
+    "name": "霸摔",
+    "Icon": "990005019",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>任意<End></h></p>\n<p><h>- 初始被动：<重点色1>攻势<End></h>\n连携攻击/<重点色1>连携追击<End>时，<重点色2>获得@(args:passive/990005021/1/TokenGain|int)<End>层拳势，每层拳势<重点色2>+@(args:token/5002/Crush|int)<End>的全队<重点色1>破招值<End>。</p>\n<p><h>- 战斗定位：<重点色1>控制 / 位移<End></h></p>\n<p><h>- 推荐站位：<重点色1>2号位<End>、<重点色1>3号位<End></h></p>\n<p><h>- 核心招式：<重点色1>霸王摔投<End></h>\n对手<重点色1>2号位<End>抗压首次小于等于（<重点色2>@(args:passive/990005025/1/extraPer|int)%<End>+拳势*<重点色2>@(args:passive/990005025/1/HpPctPerToken|int)%<End>）时，释放追击/连携追击，登场造成<重点色2>300%<End>攻击力的<重点色1>直伤<End>伤害，并强制对方<重点色1>1号位<End>选手退场。\n若对手仅有<重点色2>1<End>名参数选手，则对手抗压首次小于等于（<重点色2>@(args:passive/990005025/1/extraPer|int)%<End>+拳势*<重点色2>@(args:passive/990005025/1/HpPctPerToken|int)%<End>）时，释放<重点色1>追击<End>/<重点色1>连携追击<End>。造成<重点色2>600%<End>攻击力的<重点色1>直伤<End>伤害。\n此招式每场战斗只能释放<重点色2>1<End>次，释放后不再获得拳势。</p>",
+    "StyleToken": [
+      5002
+    ],
+    "VideoPath": "Video/SkillVideo/SB_02_05-1.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90005001,
+    "StyleID": -1,
+    "name": "？？？",
+    "Icon": "",
+    "DefaultPSkillID": [],
+    "ChangeType": 0,
+    "Desc": "",
+    "StyleToken": [],
+    "VideoPath": "",
+    "WWiseID": 0,
+    "SkillIDs": [],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90006001,
+    "StyleID": 1,
+    "name": "战豆",
+    "Icon": "990006009",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>会心 / 破招<End></h></p>\n<p><h>- 初始被动：<重点色1>洞察<End></h>\n自身连携攻击命中敌人时，<重点色2>获得@(args:passive/990006001/1/nGainCnt|int)<End>层宇宙，每个宇宙使全队<重点色1>闪避值<End><重点色2>+@(args:token/6001/Dodge|int)<End>。</p>\n<p><h>- 战斗定位：<重点色1>伤害 / 增益<End></h></p>\n<p><h>- 推荐站位：<重点色1>2号位<End></h></p>\n<p><h>- 核心招式：<重点色1>头脑风暴<End></h>\n自身处于<重点色1>2/3号位<End>且宇宙大于等于<重点色2>@(args:passive/990006005/1/fpThCnt|int)<End>层时，下一次连携攻击改为释放连携追击，造成<重点色2>1100%<End>攻击力的<重点色1>直伤<End>伤害，并且消耗全部宇宙。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      6001
+    ],
+    "VideoPath": "Video/SkillVideo/TD_01_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90006001,
+    "StyleID": 2,
+    "name": "奶豆",
+    "Icon": "990006019",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>闪避<End></h></p>\n<p><h>- 初始被动：<重点色1>试探<End></h>\n每次在<重点色1>1号位<End>登场时，自身<重点色2>获得@(args:passive/990006021/1/nGainCnt|int)<End>层豆蔻，每层使自身<重点色1>闪避值<End><重点色2>+@(args:passive/990006021/1/fpGainPerCnt|int)<End>。</p>\n<p><h>- 战斗定位：<重点色1>承伤 / 位移<End></h></p>\n<p><h>- 推荐站位：<重点色1>1号位<End>、<重点色1>2号位<End></h></p>\n<p><h>- 核心招式：<重点色1>豆破苍穹<End></h>\n自身或队友破防时，登场并恢复全队最大抗压<重点色2>@(args:passive/990006025/1/fpBaseHealRatio|percent0)<End>+豆蔻层数*<重点色2>@(args:passive/990006025/1/fpSelfHealPerRatio|percent0)<End>，最多可<重点色2>恢复65%<End>。\n此招式每场战斗只能释放<重点色2>@(args:passive/990006025/1/nTriggerCnt|int)<End>次。</p>",
+    "StyleToken": [
+      6002
+    ],
+    "VideoPath": "Video/SkillVideo/TD_02_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "Tag": 2,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90006001,
+    "StyleID": -1,
+    "name": "？？？",
+    "Icon": "",
+    "DefaultPSkillID": [],
+    "ChangeType": 0,
+    "Desc": "",
+    "StyleToken": [],
+    "VideoPath": "",
+    "WWiseID": 0,
+    "SkillIDs": [],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90007001,
+    "StyleID": 1,
+    "name": "砥牙",
+    "Icon": "990007009",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>任意<End></h></p>\n<p><h>- 初始被动：<重点色1>牙仙<End></h>\n自身抗压大于<重点色2>0<End>时，牙仙固定跟随<重点色1>1号位<End>选手，并将其受到<重点色2>@(args:passive/990007001/1/fpDmgTransferRatio|percent0)<End>的抗压伤害，翻倍转移到自身。</p>\n<p><h>- 战斗定位：<重点色1>承伤 / 恢复<End></h></p>\n<p><h>- 推荐站位：<重点色1>3号位<End></h></p>\n<p><h>- 核心招式：<重点色1>牙败！<End></h>\n自身抗压首次耗尽时，消耗牙仙登场释放<重点色1>反击<End>/<重点色1>连携追击<End>，造成<重点色2>550%<End>攻击力的<重点色1>直伤<End>伤害，并<重点色2>恢复<End><重点色1>1号位<End><重点色2>100%<End>伤害量的抗压值。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      7001
+    ],
+    "VideoPath": "Video\\SkillVideo\\NLL_01_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Tag": 2,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90007001,
+    "StyleID": 2,
+    "name": "武牙",
+    "Icon": "990007019",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>闪避 / 会心<End></h></p>\n<p><h>- 初始被动：<重点色1>鸣鞘<End></h>\n每次进入<重点色1>1号位<End>时，<重点色2>获得@(args:passive/990007021/1/fpGainCnt|int)<End>层刃魂，每层使自身伤害<重点色2>+@(args:token/7001/AtkMulti|percent1)<End>。</p>\n<p><h>- 战斗定位：<重点色1>输出 / 增益<End></h></p>\n<p><h>- 推荐站位：<重点色1>1号位<End></h></p>\n<p><h>- 核心招式：<重点色1>多动症<End></h>\n每回合我方行动点耗尽时，登场使刃魂层数翻倍。回合<重点色2>3<End>释放此招式时，可额外<重点色2>获得@(args:passive/990007025/1/fpMinApGain|int)<End>行动值。</p>",
+    "StyleToken": [
+      7001
+    ],
+    "VideoPath": "Video\\SkillVideo\\NLL_02_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90007001,
+    "StyleID": -1,
+    "name": "？？？",
+    "Icon": "",
+    "DefaultPSkillID": [],
+    "ChangeType": 0,
+    "Desc": "",
+    "StyleToken": [],
+    "VideoPath": "",
+    "WWiseID": 0,
+    "SkillIDs": [],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90008001,
+    "StyleID": 1,
+    "name": "圣恩",
+    "Icon": "990008009",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>格挡<End></h></p>\n<p><h>- 初始被动：<重点色1>圣衣<End></h>\n自身首次登场时<重点色2>获得@(args:passive/990008001/1/nHolyClothInitCnt|int)<End>层<重点色1>圣衣<End>。受到任意伤害时<重点色4>消耗@(args:passive/990008001/1/fpHolyClothUseCnt|int)<End>层<重点色1>圣衣<End>，<重点色2>减免@(args:passive/990008001/1/fpDmgReduceRatio|percent0)<End>本次伤害。</p>\n<p><h>- 战斗定位：<重点色1>承伤 / 输出<End></h></p>\n<p><h>- 推荐站位：<重点色1>1号位<End></h></p>\n<p><h>- 核心招式：<重点色1>道理裁决<End></h>\n累计<重点色4>消耗@(args:passive/990008005/1/fpHolyClothCostTh|int)<End>层<重点色1>圣衣<End>时，释放<重点色1>反击<End>造成<重点色2>950%<End>的<重点色1>直伤<End>伤害。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      8001
+    ],
+    "VideoPath": "Video/SkillVideo/DAL_01_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90008001,
+    "StyleID": 2,
+    "name": "王道",
+    "Icon": "990008019",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>任意<End></h></p>\n<p><h>- 初始被动：<重点色1>前偶像<End></h>\n<重点色1>1号位<End>选手受到伤害时，<重点色2>@(args:passive/990008021/1/fpTriggerChance|percent0)<End>概率<重点色2>获得@(args:passive/990008021/1/fpGainCnt|int)<End>层闪耀，每层闪耀为<重点色1>1号位<End>角色提供<重点色2>@(args:token/8002/DamageReduce|percent1)<End>减伤。</p>\n<p><h>- 战斗定位：<重点色1>辅助 / 位移<End></h></p>\n<p><h>- 推荐站位：<重点色1>2号位<End>、<重点色1>3号位<End></h></p>\n<p><h>- 核心招式：<重点色1>王道Idol<End></h>\n队伍总闪耀大于等于<重点色2>@(args:passive/990008025/1/fpThCnt|int)<End>层后，队友释放核心招式时自身释放追击，造成<重点色2>600%<End>攻击力的<重点色1>直伤<End>伤害，释放该技能后，<重点色1>闪耀<End>提供的强化效果<重点色2>提升100%<End>。\n此招式每场战斗只能释放<重点色2>@(args:passive/990008025/1/fpExtraAtkLimitCnt|int)<End>次。</p>",
+    "StyleToken": [
+      8002
+    ],
+    "VideoPath": "Video/SkillVideo/DAL_02_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "Tag": 2,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90008001,
+    "StyleID": -1,
+    "name": "？？？",
+    "Icon": "",
+    "DefaultPSkillID": [],
+    "ChangeType": 0,
+    "Desc": "",
+    "StyleToken": [],
+    "VideoPath": "",
+    "WWiseID": 0,
+    "SkillIDs": [],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90009001,
+    "StyleID": 1,
+    "name": "不灭之塔",
+    "Icon": "990009019",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>格挡<End></h></p>\n<p><h>- 初始被动：<重点色1>抗压喵<End></h>\n塔菲<重点色1>闪避<End>强制为<重点色2>0<End>。当自身<重点色1>抗压值<End>百分比大于对手时，获得<重点色1>菲柱喵<End>，基础<重点色1>格挡值<End><重点色2>+@(args:passive/990009031/1/fpGuardAddPct|percent0)<End>；否则（含相等）获得<重点色1>玉玉喵<End>，基础<重点色1>格挡值<End><重点色4>-@(args:passive/990009031/1/fpGuardReducePct|percent0)<End>。</p>\n<p><h>- 战斗定位：<重点色1>承伤 / 输出<End></h></p>\n<p><h>- 推荐站位：<重点色1>1号位<End></h></p>\n<p><h>- 核心招式：<重点色1>打喵拳<End></h>\n若单回合内，敌我双方累计消耗<重点色2>@(args:passive/990009035/1/nThCnt|int)<End>点<重点色1>行动值<End>时自身处于<重点色1>【菲柱喵】<End>状态，则该回合结束时释放<重点色1>追击<End>，造成<重点色2>650%<End><重点色1>攻击力<End>的<重点色1>直伤<End>伤害。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      9002,
+      9003
+    ],
+    "VideoPath": "Video/SkillVideo/TF_02_05-1.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90009001,
+    "StyleID": 2,
+    "name": "至高之塔",
+    "Icon": "990009009",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>任意<End></h></p>\n<p><h>- 初始被动：<重点色1>加油喵<End></h>\n塔菲<重点色1>闪避<End>强制为<重点色2>0<End>，<重点色1>连携值上限<End><重点色2>提高至@(args:=100+ref(\"passive/990009011/1/fpMaxAddAmount\")|int)%<End>，所有招式被<重点色1>【封印】<End>，无法释放。</p>\n<p><h>- 战斗定位：<重点色1>输出 / 爆发<End></h></p>\n<p><h>- 推荐站位：<重点色1>2号位<End></h></p>\n<p><h>- 核心招式：<重点色1>菲神睁眼<End></h>\n自身触发<重点色1>连携攻击<End>时，塔菲会以完全体登场，<重点色2>恢复@(args:passive/990009015/1/fpGainCnt|int)<End>点<重点色1>行动值<End>并解除所有招式与被动的<重点色1>【封印】<End>，持续一回合。</p>",
+    "StyleToken": [
+      9002,
+      9003
+    ],
+    "VideoPath": "Video/SkillVideo/TF_01_05-1.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90009001,
+    "StyleID": -1,
+    "name": "？？？",
+    "Icon": "",
+    "DefaultPSkillID": [],
+    "ChangeType": 0,
+    "Desc": "",
+    "StyleToken": [],
+    "VideoPath": "",
+    "WWiseID": 0,
+    "SkillIDs": [],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90010001,
+    "StyleID": 1,
+    "name": "大馋麂子",
+    "Icon": "990010016",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>会心<End></h></p>\n<p><h>- 初始被动：<重点色1>饥饿<End></h>\n进入战斗时，折原露露<重点色2>获得@(args:passive/990010001/1/nInitCnt|int)<End>层<重点色1>饥饿<End>，每层使<重点色1>会心值<End><重点色2>+@(args:token/10001/Focus|int)<End>。触发<重点色1>会心<End>时，转移<重点色2>@(args:passive/990010001/1/nTransCnt|int)<End>层<重点色1>饥饿<End>给对手。</p>\n<p><h>- 战斗定位：<重点色1>承伤 / 控制<End></h></p>\n<p><h>- 推荐站位：<重点色1>1号位<End></h></p>\n<p><h>- 核心招式：<重点色1>麂不择食<End></h>\n当对手在场角色持有不少于<重点色2>@(args:passive/990010005/1/nEatTh|int)<End>层<重点色1>饥饿<End>时，释放<重点色1>追击<End>吞吃该角色，然后自身当前<重点色1>攻击力<End>与<重点色1>最大抗压<End><重点色4>-@(args:passive/990010005/1/fpNerfRatioAtk|percent0)<End>。\n若对方只有<重点色2>1<End>名角色，则吞吃该角色后马上吐出该角色，造成<重点色2>1140%<End>攻击的伤害。\n此招式每场战斗只能释放<重点色2>@(args:passive/990010005/1/nEatLimit|int)<End>次。</p>",
+    "StyleToken": [
+      10001
+    ],
+    "VideoPath": "Video/SkillVideo/ZYLL_01_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90010001,
+    "StyleID": 2,
+    "name": "好大哥",
+    "Icon": "990010017",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>破招<End></h></p>\n<p><h>- 初始被动：<重点色1>忠肝<End></h>\n自身触发<重点色1>连携攻击<End>与吞吃队友时，<重点色2>获得@(args:passive/990010021/1/nGainCnt|int)<End>层<重点色1>义气<End>，每层使<重点色1>破招值<End><重点色2>+@(args:passive/990010021/1/fpGainPerCnt|int)<End>。</p>\n<p><h>- 战斗定位：<重点色1>输出 / 恢复<End></h></p>\n<p><h>- 推荐站位：<重点色1>2号位<End></h></p>\n<p><h>- 核心招式：<重点色1>吞天食地<End></h>\n吞吃队友时，若已经吞吃过队友，则释放<重点色1>追击<End>，造成<重点色2>650%<End><重点色1>攻击力<End>的<重点色1>直伤<End>伤害。\n该招式每场战斗只能释放<重点色2>1<End>次。\n\n折原露露可通过招式<重点色1>患难相随<End>吞吃队友。\n\n<重点色1>患难相随<End>：自身释放<重点色1>连携攻击<End>时，若自身<重点色1>破招<End>属性是我方中最高，则登场吞吃在场队友，并且自身<重点色1>攻击力<End>/<重点色1>最大抗压<End>/全部<重点色1>对抗属性<End><重点色2>+@(args:passive/990010023/1/fpGainRatio|percent0)<End>。</p>",
+    "StyleToken": [
+      10002
+    ],
+    "VideoPath": "Video/SkillVideo/ZYLL_02_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90010001,
+    "StyleID": -1,
+    "name": "？？？",
+    "Icon": "",
+    "DefaultPSkillID": [],
+    "ChangeType": 0,
+    "Desc": "",
+    "StyleToken": [],
+    "VideoPath": "",
+    "WWiseID": 0,
+    "SkillIDs": [],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90011001,
+    "StyleID": 1,
+    "name": "运筹帷幄",
+    "Icon": "990011017",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>破招/会心<End></h></p>\n<p><h>- 初始被动：<重点色1>长生劫<End></h>\n雪糕在<重点色1>2/3号位<End>时，自身<重点色1>破招<End>/<重点色1>会心<End>属性<重点色4>下降50%<End>，并为<重点色1>1号位<End>角色提供自身<重点色2>25%<End>的<重点色1>破招<End>/<重点色1>会心<End>属性。我方<重点色1>破招<End>/<重点色1>会心<End>时落<重点色1>黑子·策<End>，敌方<重点色1>格挡<End>/<重点色1>闪避<End>时落<重点色1>白子·策<End>。</p>\n<p><h>- 战斗定位：<重点色1>伤害 / 增益<End></h></p>\n<p><h>- 推荐站位：<重点色1>2号位<End>、<重点色1>3号位<End></h></p>\n<p><h>- 核心招式：<重点色1>屠龙<End></h>\n当雪糕出手时，若<重点色1>黑子·策<End>数量首次大于等于<重点色2>@(args:=ref(\"passive/990011025/1/fpThCnt3\")+1|int)<End>时，则雪糕释放<重点色1>连携追击<End>登场，造成<重点色2>1280%<End><重点色1>攻击力<End>的伤害，并消耗全部<重点色1>黑子·策<End>与<重点色1>白子·策<End>。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      11003,
+      11004
+    ],
+    "VideoPath": "Video/SkillVideo/XG_02_05-1.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90011001,
+    "StyleID": 2,
+    "name": "以身入局",
+    "Icon": "990011016",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>闪避/格挡<End></h></p>\n<p><h>- 初始被动：<重点色1>人生如棋<End></h>\n雪糕在<重点色1>1号位<End>时，敌我双方消耗行动值有<重点色2>50%<End>概率触发<重点色1>落子<End>。\n<重点色1>落子<End>：我方触发落<重点色1>白子·御<End>，敌方触发落<重点色1>黑子·御<End>。每枚<重点色1>白子·御<End>使<重点色1>2/3号位<End>角色伤害<重点色2>+@(args:token/11002/SupportAtk|percent0)<End>，每枚<重点色1>黑子·御<End>使<重点色1>1号位<End>角色伤害减免<重点色2>+@(args:token/11001/DamageReduce|percent0)<End>。</p>\n<p><h>- 战斗定位：<重点色1>承伤 / 增益<End></h></p>\n<p><h>- 推荐站位：<重点色1>1号位<End></h></p>\n<p><h>- 核心招式：<重点色1>博弈<End></h>\n雪糕处于<重点色1>1号位<End>时，受到抗压伤害时，该伤害的<重点色2>@(args:=(ref(\"passive/990011005/1/fpDmg2\")+ref(\"passive/990011005/1/fpDmg3\"))/(ref(\"passive/990011005/1/fpDmg1\")+ref(\"passive/990011005/1/fpDmg2\")+ref(\"passive/990011005/1/fpDmg3\"))|percent0)<End>会分流队友，自身承受该伤害的<重点色2>30%<End>。首次破防时，会与<重点色1>3号位<End>队友换位，消耗全部<重点色1>落子<End>，为该队友恢复消耗<重点色1>落子<End>总数*<重点色2>@(args:passive/990011005/1/fpGrdRat1|percent0)<End>的抗压。释放该招式后，雪糕失去<重点色1>人生如棋<End>的被动效果。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      11001,
+      11002
+    ],
+    "VideoPath": "Video/SkillVideo/XG_01_05-1.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90011001,
+    "StyleID": -1,
+    "name": "？？？",
+    "Icon": "",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "",
+    "StyleToken": [],
+    "VideoPath": "",
+    "WWiseID": 0,
+    "SkillIDs": [],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90012001,
+    "StyleID": 1,
+    "name": "怠惰之罪",
+    "Icon": "990012017",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>无<End></h></p>\n<p><h>- 初始被动：<重点色1>慵懒<End></h>\n自身<重点色1>连携攻击<End>/<重点色1>噩梦连击<End>/<重点色1>噩梦连击+<End>命中时，为目标添加<重点色2>@(args:passive/990012021/1/nTokenAddTarget|int)<End>层睡意，每层使目标伤害加成<重点色2>@(args:token/9005/AtkMulti|percent0)<End>。</p>\n<p><h>- 战斗定位：<重点色1>减益 / 斩杀<End></h></p>\n<p><h>- 推荐站位：<重点色1>2号位<End>、<重点色1>3号位<End></h></p>\n<p><h>- 核心招式：<重点色1>梦境收割<End></h>\n第<重点色2>@(args:passive/990012025/1/fTriggerRoundCnt|int)<End>回合结束时，若自身处于<重点色1>1号位<End>，扣除当前同接<重点色2>@(args:passive/990012025/1/fpHpCostSelfRat|percent0)<End>释放追击，造成<重点色2>1350%<End>攻击力的伤害，若对方同接小于等于<重点色2>@(args:passive/990012025/1/fpZhanShaBasicRat|percent0)<End>，则对对方同接造成致命的<重点色1>直伤<End>伤害。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      9005
+    ],
+    "VideoPath": "Video/SkillVideo/ZDJ_02_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90012001,
+    "StyleID": 2,
+    "name": "贪婪之罪",
+    "Icon": "990012016",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>会心 / 破招<End></h></p>\n<p><h>- 初始被动：<重点色1>小恶魔<End></h>\n战斗开始时扣除最大抗压的<重点色2>@(args:passive/990012001/1/fpGrdSelfRat|percent0)<End>，<重点色2>获得@(args:passive/990012001/1/nCntToken|int)<End>层恶魔，每层使自身命中时恢复最大抗压的<重点色2>@(args:passive/990012001/1/fpGrdSelfMul|percent1)<End>。</p>\n<p><h>- 战斗定位：<重点色1>承伤 / 恢复<End></h></p>\n<p><h>- 推荐站位：<重点色1>1号位<End></h></p>\n<p><h>- 核心招式：<重点色1>直面恐惧<End></h>\n我方同接首次小于等于<重点色2>@(args:passive/990012005/1/fpHpSelfRat|percent0)<End>时，若自身处于<重点色1>1号位<End>，则释放追击，造成<重点色2>3<End>段<重点色2>200%<End>攻击力的伤害与<重点色2>1<End>段<重点色2>400%<End>攻击力的直接伤害。若前<重点色2>3<End>段伤害触发过<重点色1>破招<End>，则最后一段直接伤害<重点色2>提升至800%<End>攻击力。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      9004
+    ],
+    "VideoPath": "Video/SkillVideo/ZDJ_01_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90012001,
+    "StyleID": -1,
+    "name": "？？？",
+    "Icon": "",
+    "DefaultPSkillID": [],
+    "ChangeType": 0,
+    "Desc": "",
+    "StyleToken": [],
+    "VideoPath": "",
+    "WWiseID": 0,
+    "SkillIDs": [],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90013001,
+    "StyleID": 1,
+    "name": "傻子前辈",
+    "Icon": "990013009",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>任意<End></h></p>\n<p><h>- 初始被动：<重点色1>可爱豹击<End></h>\n我方开始行动时，<重点色2>获得@(args:passive/990013001/1/Token1|int)<End>或<重点色2>@(args:passive/990013001/1/Token2|int)<End>层<重点色1>豹击率<End>，每层使全队伤害加成<重点色2>+@(args:token/13001/AtkMulti|percent1)<End>。</p>\n<p><h>- 战斗定位：<重点色1>承伤 / 增益<End></h></p>\n<p><h>- 推荐站位：<重点色1>1号位<End></h></p>\n<p><h>- 核心招式：<重点色1>豹豹常数<End></h>\n当<重点色1>豹击率<End>达到<重点色2>@(args:passive/990013005/1/TokenUse|int)<End>层时，释放<重点色1>追击<End>，造成<重点色2>923%<End><重点色1>攻击力<End>的伤害，并且自身获得<重点色1>豹豹常数光环<End>。\n此招式每场战斗只能释放<重点色2>1<End>次。\n\n<重点色1>豹豹常数光环<End>：白神遥在<重点色1>1号位<End>时，双方<重点色1>1号位<End>角色特殊资源的效果全部无效。</p>",
+    "StyleToken": [
+      13001,
+      13004
+    ],
+    "VideoPath": "Video/SkillVideo/BSY_01_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Tag": 2,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90013001,
+    "StyleID": 2,
+    "name": "幸运豹豹",
+    "Icon": "990013019",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>会心 / 破招<End></h></p>\n<p><h>- 初始被动：<重点色1>豹言暴语<End></h>\n敌我双方触发<重点色1>破招<End>/<重点色1>会心<End>时，触发角色<重点色2>获得@(args:passive/990013021/1/fpGainCnt|int)<End>层<重点色1>豹复心<End>。白神遥自身的<重点色1>豹复心<End>，每层使伤害加成<重点色2>+@(args:token/13002/AtkMulti|percent0)<End>。</p>\n<p><h>- 战斗定位：<重点色1>输出 / 连携<End></h></p>\n<p><h>- 推荐站位：<重点色1>2号位<End>、<重点色1>3号位<End></h></p>\n<p><h>- 核心招式：<重点色1>反乳豹宣言<End></h>\n自身的<重点色1>豹复心<End>层数首次大于等于<重点色2>@(args:passive/990013025/1/fpThCnt|int)<End>时，释放<重点色1>连携追击<End>，造成<重点色2>705%<End><重点色1>攻击力<End>的伤害。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      13002
+    ],
+    "VideoPath": "Video/SkillVideo/BSY_02_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90013001,
+    "StyleID": -1,
+    "name": "？？？",
+    "Icon": "",
+    "DefaultPSkillID": [],
+    "ChangeType": 0,
+    "Desc": "",
+    "StyleToken": [],
+    "VideoPath": "",
+    "WWiseID": 0,
+    "SkillIDs": [],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90018001,
+    "StyleID": 1,
+    "name": "不灭之纸",
+    "Icon": "990018016",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>格挡<End></h></p>\n<p><h>- 初始被动：<重点色1>纸历<End></h>\n首次登场时<重点色2>获得@(args:passive/990018001/1/fpGainCnt|int)<End>层真纸棒，每层使<重点色1>格挡值<End><重点色2>+@(args:token/18001/Block|int)<End>。每次受到伤害时<重点色4>扣除@(args:passive/990018001/1/nCostCnt|int)<End>层。</p>\n<p><h>- 战斗定位：<重点色1>承伤 / 恢复<End></h></p>\n<p><h>- 推荐站位：<重点色1>1号位<End></h></p>\n<p><h>- 核心招式：<重点色1>纸争朝夕<End></h>\n每<重点色4>消耗10<End>层真纸棒时，释放<重点色1>反击<End>，造成<重点色2>620%<End>攻击力的伤害，并且恢复自身最大抗压<重点色2>@(args:passive/990018005/1/fpBaseHealRatio|percent0)<End>的抗压。</p>",
+    "StyleToken": [
+      18001
+    ],
+    "VideoPath": "Video/SkillVideo/XXZ_1_2.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90018001,
+    "StyleID": 2,
+    "name": "冲锋之骑",
+    "Icon": "990018017",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>会心<End></h></p>\n<p><h>- 初始被动：<重点色1>骑士精神<End></h>\n己方首次进入破防时，宣小纸<重点色2>获得@(args:passive/990018021/1/nGainCnt|int)<End>层信条。每层使<重点色1>会心值<End><重点色2>+@(args:token/18002/Focus|int)<End>。</p>\n<p><h>- 战斗定位：<重点色1>输出 / 斩杀<End></h></p>\n<p><h>- 推荐站位：<重点色1>2号位<End></h></p>\n<p><h>- 核心招式：<重点色1>骑士对决<End></h>\n本场战斗最后<重点色2>1<End>次行动后，宣小纸登场对对手释放<重点色1>追击<End>/<重点色1>连携追击<End>，造成<重点色2>1200%<End>攻击力的<重点色1>直伤<End>伤害，随后与敌方全部角色依次进行<重点色1>会心<End>属性的对抗，若全部获胜，则消耗全部信条，对最后<重点色2>1<End>个对手造成<重点色2>1200%<End>攻击力+消耗信条层数*<重点色2>140%<End>的<重点色1>直伤<End>伤害。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      18002
+    ],
+    "VideoPath": "Video/SkillVideo/XXZ_2_2.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90018001,
+    "StyleID": -1,
+    "name": "？？？",
+    "Icon": "",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "",
+    "StyleToken": [],
+    "VideoPath": "",
+    "WWiseID": 0,
+    "SkillIDs": [],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90019001,
+    "StyleID": 1,
+    "name": "街斗士",
+    "Icon": "990019029",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "<p><h>- 推荐属性：<重点色1>格挡<End></h></p>\n<p><h>- 初始被动：<重点色1>越战越勇<End></h>\n伊万破防前，每次<重点色1>格挡<End><重点色2>获得@(args:passive/990019001/1/nGainCnt|int)<End>层<重点色1>野火<End>，每层使自身减伤<重点色2>+@(args:token/19001/DamageReduce|percent0)<End></p>\n<p><h>- 战斗定位：<重点色1>承伤 / 连携<End></h></p>\n<p><h>- 推荐站位：<重点色1>1号位<End></h></p>\n<p><h>- 核心招式：<重点色1>易燃易爆<End></h>\n<重点色1>同接<End>首次即将归<重点色2>0<End>时，改为扣至<重点色2>1<End>点，然后伊万释放<重点色1>追击<End>/<重点色1>连携追击<End>，造成<重点色2>550%<End><重点色1>攻击力<End>的<重点色1>直接伤害<End>，每层<重点色1>野火<End>额外造成<重点色2>40%<End>伤害。若此招式没有击败对手队伍，则直接判定我方本场战斗完败。\n此招式每场战斗只能释放<重点色2>1<End>次。</p>",
+    "StyleToken": [
+      19001
+    ],
+    "VideoPath": "Video/SkillVideo/YW_01_05.mp4",
+    "WWiseID": 0,
+    "SkillIDs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Tag": 1,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90019001,
+    "StyleID": -1,
+    "name": "？？？",
+    "Icon": "",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "",
+    "StyleToken": [],
+    "VideoPath": "",
+    "WWiseID": 0,
+    "SkillIDs": [],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  },
+  {
+    "configID": 90019001,
+    "StyleID": -2,
+    "name": "？？？",
+    "Icon": "",
+    "DefaultPSkillID": [
+      990000002,
+      990000003
+    ],
+    "ChangeType": 2,
+    "Desc": "",
+    "StyleToken": [],
+    "VideoPath": "",
+    "WWiseID": 0,
+    "SkillIDs": [],
+    "Tag": 0,
+    "ExtraProfessionTags": []
+  }
+]

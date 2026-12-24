@@ -1,0 +1,90 @@
+[
+  {
+    "Type": 2,
+    "name": "特性",
+    "color": "#C3C3C3FF",
+    "BG": "通用棋盘格2",
+    "LockBG": "通用棋盘格2",
+    "CanUnlock": "通用可解锁",
+    "LockIcon": "无效棋盘格2",
+    "cell_map": {
+      "0": true
+    }
+  },
+  {
+    "Type": 3,
+    "name": "角色",
+    "color": "#008044FF",
+    "BG": "通用棋盘格",
+    "LockBG": "通用棋盘格",
+    "CanUnlock": "通用可解锁",
+    "LockIcon": "无效棋盘格",
+    "cell_map": {
+      "1": true,
+      "6": true
+    }
+  },
+  {
+    "Type": 4,
+    "name": "策略",
+    "color": "#0CCCF2FF",
+    "BG": "通用棋盘格",
+    "LockBG": "通用棋盘格",
+    "CanUnlock": "通用可解锁",
+    "LockIcon": "无效棋盘格",
+    "cell_map": {
+      "2": true
+    }
+  },
+  {
+    "Type": 5,
+    "name": "角色特性",
+    "color": "#C3C3C3FF",
+    "BG": "通用棋盘格",
+    "LockBG": "通用棋盘格",
+    "CanUnlock": "通用可解锁",
+    "LockIcon": "无效棋盘格",
+    "cell_map": {
+      "3": true
+    }
+  },
+  {
+    "Type": 0,
+    "name": "无效",
+    "color": "#000000FF",
+    "BG": "无效棋盘格",
+    "LockBG": "无效棋盘格",
+    "CanUnlock": "通用可解锁",
+    "LockIcon": "无效棋盘格",
+    "cell_map": {}
+  },
+  {
+    "Type": 6,
+    "name": "奥义",
+    "color": "#DF64E0FF",
+    "BG": "通用棋盘格",
+    "LockBG": "通用棋盘格",
+    "CanUnlock": "通用可解锁",
+    "LockIcon": "无效棋盘格",
+    "cell_map": {
+      "5": true
+    }
+  },
+  {
+    "Type": 1,
+    "name": "任意",
+    "color": "#C3C3C3FF",
+    "BG": "通用棋盘格",
+    "LockBG": "锁定格子的底图",
+    "CanUnlock": "通用可解锁",
+    "LockIcon": "锁定样式",
+    "cell_map": {
+      "0": true,
+      "1": true,
+      "2": true,
+      "3": true,
+      "5": true,
+      "6": true
+    }
+  }
+]

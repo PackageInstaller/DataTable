@@ -1,0 +1,108 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7146126164315866703
+  },
+  "m_Name": "CSMSetting",
+  "_platformOverrides": [],
+  "data": {
+    "mainLightRenderingMode": 1,
+    "supportsMainLightShadows": 1,
+    "mainLightShadowmapResolution": 2048,
+    "additionalLightsRenderingMode": 1,
+    "maxAdditionalLightsCount": 8,
+    "supportsAdditionalLightShadows": 1,
+    "additionalLightsShadowmapResolution": 2048,
+    "additionalLightsCookieResolutionPublic": 2048,
+    "shadowDistance": 150.0,
+    "shadowCascadeCount": 4,
+    "supportsSoftShadows": 1
+  },
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "mainLightRenderingMode": 1,
+        "supportsMainLightShadows": 1,
+        "mainLightShadowmapResolution": 4096,
+        "additionalLightsRenderingMode": 1,
+        "maxAdditionalLightsCount": 8,
+        "supportsAdditionalLightShadows": 1,
+        "additionalLightsShadowmapResolution": 2048,
+        "additionalLightsCookieResolutionPublic": 2048,
+        "shadowDistance": 150.0,
+        "shadowCascadeCount": 4,
+        "supportsSoftShadows": 1
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "mainLightRenderingMode": 1,
+        "supportsMainLightShadows": 1,
+        "mainLightShadowmapResolution": 2048,
+        "additionalLightsRenderingMode": 1,
+        "maxAdditionalLightsCount": 8,
+        "supportsAdditionalLightShadows": 1,
+        "additionalLightsShadowmapResolution": 2048,
+        "additionalLightsCookieResolutionPublic": 2048,
+        "shadowDistance": 40.0,
+        "shadowCascadeCount": 2,
+        "supportsSoftShadows": 1
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "mainLightRenderingMode": 1,
+        "supportsMainLightShadows": 1,
+        "mainLightShadowmapResolution": 1024,
+        "additionalLightsRenderingMode": 1,
+        "maxAdditionalLightsCount": 5,
+        "supportsAdditionalLightShadows": 1,
+        "additionalLightsShadowmapResolution": 1024,
+        "additionalLightsCookieResolutionPublic": 1024,
+        "shadowDistance": 40.0,
+        "shadowCascadeCount": 2,
+        "supportsSoftShadows": 1
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "mainLightRenderingMode": 1,
+        "supportsMainLightShadows": 1,
+        "mainLightShadowmapResolution": 1024,
+        "additionalLightsRenderingMode": 0,
+        "maxAdditionalLightsCount": 4,
+        "supportsAdditionalLightShadows": 0,
+        "additionalLightsShadowmapResolution": 1024,
+        "additionalLightsCookieResolutionPublic": 1024,
+        "shadowDistance": 40.0,
+        "shadowCascadeCount": 2,
+        "supportsSoftShadows": 0
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "mainLightRenderingMode": 1,
+        "supportsMainLightShadows": 0,
+        "mainLightShadowmapResolution": 1024,
+        "additionalLightsRenderingMode": 0,
+        "maxAdditionalLightsCount": 4,
+        "supportsAdditionalLightShadows": 0,
+        "additionalLightsShadowmapResolution": 1024,
+        "additionalLightsCookieResolutionPublic": 1024,
+        "shadowDistance": 40.0,
+        "shadowCascadeCount": 1,
+        "supportsSoftShadows": 0
+      }
+    }
+  ]
+}

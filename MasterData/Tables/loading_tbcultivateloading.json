@@ -1,0 +1,101 @@
+[
+  {
+    "LoadingID": 1,
+    "ScriptID": 0,
+    "ScheduleID": 0,
+    "NextStage": 1,
+    "PrevStage": -1,
+    "UIPath": "CultivationDayEntryPanel",
+    "AvailableEnterType": -1,
+    "OverrideSystemLoading": 1,
+    "OverrideSceneLoading": 1
+  },
+  {
+    "LoadingID": 2,
+    "ScriptID": 0,
+    "ScheduleID": 0,
+    "NextStage": 50,
+    "PrevStage": -1,
+    "UIPath": "DayNightSwitchPanel",
+    "AvailableEnterType": -1,
+    "OverrideSystemLoading": 1,
+    "OverrideSceneLoading": 0
+  },
+  {
+    "LoadingID": 3,
+    "ScriptID": 0,
+    "ScheduleID": 0,
+    "NextStage": 91,
+    "PrevStage": -1,
+    "UIPath": "BlackScreenLoadingPanel",
+    "AvailableEnterType": 1,
+    "OverrideSystemLoading": 0,
+    "OverrideSceneLoading": 0
+  },
+  {
+    "LoadingID": 4,
+    "ScriptID": 0,
+    "ScheduleID": 0,
+    "NextStage": 33,
+    "PrevStage": -1,
+    "UIPath": "DayNightLoadingPanel",
+    "AvailableEnterType": -1,
+    "OverrideSystemLoading": 1,
+    "OverrideSceneLoading": 0
+  },
+  {
+    "LoadingID": 5,
+    "ScriptID": 0,
+    "ScheduleID": 0,
+    "NextStage": 30,
+    "PrevStage": -1,
+    "UIPath": "DayNightLoadingPanel",
+    "AvailableEnterType": -1,
+    "OverrideSystemLoading": 1,
+    "OverrideSceneLoading": 0
+  },
+  {
+    "LoadingID": 7,
+    "ScriptID": 0,
+    "ScheduleID": 0,
+    "NextStage": 31,
+    "PrevStage": -1,
+    "UIPath": "DayNightLoadingPanel",
+    "AvailableEnterType": -1,
+    "OverrideSystemLoading": 1,
+    "OverrideSceneLoading": 0
+  },
+  {
+    "LoadingID": 8,
+    "ScriptID": 0,
+    "ScheduleID": 0,
+    "NextStage": 510,
+    "PrevStage": -1,
+    "UIPath": "",
+    "AvailableEnterType": 0,
+    "OverrideSystemLoading": 1,
+    "OverrideSceneLoading": 0
+  },
+  {
+    "LoadingID": 9,
+    "ScriptID": 0,
+    "ScheduleID": 0,
+    "NextStage": 970,
+    "PrevStage": -1,
+    "UIPath": "BlackScreenLoadingPanel",
+    "AvailableEnterType": -1,
+    "OverrideSystemLoading": 1,
+    "OverrideSceneLoading": 1
+  },
+  {
+    "LoadingID": 10,
+    "ScriptID": 0,
+    "ScheduleID": 0,
+    "NextStage": 110,
+    "PrevStage": -1,
+    "UIPath": "BlackScreenLoadingPanel",
+    "AvailableEnterType": -1,
+    "OverrideSystemLoading": 1,
+    "OverrideSceneLoading": 0
+  }
+]

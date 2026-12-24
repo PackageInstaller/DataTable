@@ -1,0 +1,51 @@
+[
+  {
+    "resource_born_effect": "vfx_placehold",
+    "resource_born_anim": "",
+    "show_resource_name": 3.0,
+    "watered_field_fade_duration": 5.0,
+    "watered_duration": 1.5,
+    "sow_anim_id": 1305,
+    "harvest_anim_id": 1001,
+    "harvest_single_hand_anim_id": 1004,
+    "bare_hand_dummy_item_id": 15012,
+    "plant_level_standard": 2,
+    "npc_care_count": 4,
+    "fabricate_create_anim_id": 1001,
+    "fabricate_upgrade_anim_id": 1001,
+    "fabricate_anim_id": 1001,
+    "merchant_buy_num": [
+      1,
+      5
+    ],
+    "home_command_send_duration": 2.0,
+    "level_names": [
+      "LV1",
+      "LV2",
+      "LV3"
+    ],
+    "enduranceCost": 15.0,
+    "normal_walk_speed": 1.7999999998137355,
+    "normal_run_speed": 4.0,
+    "normal_sprint_speed": 6.5,
+    "jump_height": 1.1999999999534339,
+    "jump_gravity": -35.0,
+    "jump_timeout": 0.09999999986030161,
+    "air_speed_rate": 0.0,
+    "enable_jump_curve": false,
+    "jump_cd": 0.39999999990686774,
+    "mouse_rotate_speed": 1.0,
+    "stick_rotate_speed": 80.0,
+    "island_ai": "ai/exploration/Wild_Npc",
+    "pre_input_time": 0.19999999995343387,
+    "friction": 18.0,
+    "sprintT1": 0.09999999986030161,
+    "sprintT2": 0.09999999986030161,
+    "travel_weight": 30.0,
+    "travel_npc_count": 2,
+    "trade_hotsell_rate": 1.5,
+    "travel_currency": 4,
+    "interact_expand_value": 0.75,
+    "puppet_speed": 20.0
+  }
+]

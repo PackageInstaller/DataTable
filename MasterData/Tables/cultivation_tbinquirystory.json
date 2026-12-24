@@ -1,0 +1,495 @@
+[
+  {
+    "ID": 1,
+    "ScriptID": 10001,
+    "StoryTextID": 500001,
+    "UnlockTaskID": 1000151,
+    "InquiryTaskTextID": 500054,
+    "PreStoryID": 7010201,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": []
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 100010625,
+    "EndScheduleID": 100010630
+  },
+  {
+    "ID": 2,
+    "ScriptID": 10001,
+    "StoryTextID": 500002,
+    "UnlockTaskID": 1000152,
+    "InquiryTaskTextID": 500055,
+    "PreStoryID": 7010301,
+    "InquiryRewardList": [],
+    "TimeLimit": 0,
+    "StartScheduleID": 0,
+    "EndScheduleID": 0
+  },
+  {
+    "ID": 3,
+    "ScriptID": 10001,
+    "StoryTextID": 500003,
+    "UnlockTaskID": 1000153,
+    "InquiryTaskTextID": 500056,
+    "PreStoryID": 7010401,
+    "InquiryRewardList": [],
+    "TimeLimit": 0,
+    "StartScheduleID": 0,
+    "EndScheduleID": 0
+  },
+  {
+    "ID": 4,
+    "ScriptID": 10001,
+    "StoryTextID": 500004,
+    "UnlockTaskID": 1000154,
+    "InquiryTaskTextID": 500057,
+    "PreStoryID": 7010501,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.UnlockBoard",
+        "BoardID": 13002
+      }
+    ],
+    "TimeLimit": 0,
+    "StartScheduleID": 0,
+    "EndScheduleID": 0
+  },
+  {
+    "ID": 5,
+    "ScriptID": 10001,
+    "StoryTextID": 500005,
+    "UnlockTaskID": 1000155,
+    "InquiryTaskTextID": 500058,
+    "PreStoryID": 7010701,
+    "InquiryRewardList": [],
+    "TimeLimit": 0,
+    "StartScheduleID": 0,
+    "EndScheduleID": 0
+  },
+  {
+    "ID": 6,
+    "ScriptID": 10001,
+    "StoryTextID": 500006,
+    "UnlockTaskID": 1000156,
+    "InquiryTaskTextID": 500059,
+    "PreStoryID": 7010801,
+    "InquiryRewardList": [],
+    "TimeLimit": 0,
+    "StartScheduleID": 0,
+    "EndScheduleID": 0
+  },
+  {
+    "ID": 11,
+    "ScriptID": 10002,
+    "StoryTextID": 500001,
+    "UnlockTaskID": 1000251,
+    "InquiryTaskTextID": 500077,
+    "PreStoryID": 0,
+    "InquiryRewardList": [],
+    "TimeLimit": 0,
+    "StartScheduleID": 0,
+    "EndScheduleID": 0
+  },
+  {
+    "ID": 12,
+    "ScriptID": 10002,
+    "StoryTextID": 500002,
+    "UnlockTaskID": 1000252,
+    "InquiryTaskTextID": 500078,
+    "PreStoryID": 7010101,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090119,
+          1202090143
+        ]
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 100020627,
+    "EndScheduleID": 100020627
+  },
+  {
+    "ID": 13,
+    "ScriptID": 10002,
+    "StoryTextID": 500003,
+    "UnlockTaskID": 1000253,
+    "InquiryTaskTextID": 500079,
+    "PreStoryID": 7010201,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090104,
+          1202090140
+        ]
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 100020627,
+    "EndScheduleID": 100020627
+  },
+  {
+    "ID": 14,
+    "ScriptID": 10002,
+    "StoryTextID": 500004,
+    "UnlockTaskID": 1000258,
+    "InquiryTaskTextID": 500496,
+    "PreStoryID": 7010302,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090114,
+          1202090136
+        ]
+      },
+      {
+        "$type": "cfg.Cultivation.UnlockBoard",
+        "BoardID": 13001
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 100020627,
+    "EndScheduleID": 100020627
+  },
+  {
+    "ID": 15,
+    "ScriptID": 10002,
+    "StoryTextID": 500005,
+    "UnlockTaskID": 1000254,
+    "InquiryTaskTextID": 500080,
+    "PreStoryID": 7010402,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090100,
+          1202090138
+        ]
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 100020627,
+    "EndScheduleID": 100020627
+  },
+  {
+    "ID": 16,
+    "ScriptID": 10002,
+    "StoryTextID": 500179,
+    "UnlockTaskID": 1000255,
+    "InquiryTaskTextID": 500081,
+    "PreStoryID": 7010501,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090116
+        ]
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 100020630,
+    "EndScheduleID": 100020630
+  },
+  {
+    "ID": 17,
+    "ScriptID": 10002,
+    "StoryTextID": 500006,
+    "UnlockTaskID": 1000256,
+    "InquiryTaskTextID": 500082,
+    "PreStoryID": 7010601,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090127
+        ]
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 100020703,
+    "EndScheduleID": 100020703
+  },
+  {
+    "ID": 21,
+    "ScriptID": 10003,
+    "StoryTextID": 500200,
+    "UnlockTaskID": 1000351,
+    "InquiryTaskTextID": 500301,
+    "PreStoryID": 7020202,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090108,
+          1202090137
+        ]
+      },
+      {
+        "$type": "cfg.Cultivation.UnlockBoard",
+        "BoardID": 13002
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 100030805,
+    "EndScheduleID": 100030805
+  },
+  {
+    "ID": 22,
+    "ScriptID": 10003,
+    "StoryTextID": 500201,
+    "UnlockTaskID": 1000352,
+    "InquiryTaskTextID": 500078,
+    "PreStoryID": 7020303,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090120,
+          1202090113
+        ]
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 100030810,
+    "EndScheduleID": 100030810
+  },
+  {
+    "ID": 23,
+    "ScriptID": 10003,
+    "StoryTextID": 500202,
+    "UnlockTaskID": 1000353,
+    "InquiryTaskTextID": 500079,
+    "PreStoryID": 7020404,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090126,
+          1202090132
+        ]
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 100030811,
+    "EndScheduleID": 100030811
+  },
+  {
+    "ID": 24,
+    "ScriptID": 10003,
+    "StoryTextID": 500203,
+    "UnlockTaskID": 1000354,
+    "InquiryTaskTextID": 500080,
+    "PreStoryID": 7020502,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090124,
+          1202090144
+        ]
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 100030808,
+    "EndScheduleID": 100030808
+  },
+  {
+    "ID": 25,
+    "ScriptID": 10003,
+    "StoryTextID": 500204,
+    "UnlockTaskID": 1000355,
+    "InquiryTaskTextID": 500081,
+    "PreStoryID": 7020607,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090115,
+          1202090102
+        ]
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 100030805,
+    "EndScheduleID": 100030805
+  },
+  {
+    "ID": 26,
+    "ScriptID": 10003,
+    "StoryTextID": 500205,
+    "UnlockTaskID": 1000356,
+    "InquiryTaskTextID": 500082,
+    "PreStoryID": 7020704,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090128
+        ]
+      },
+      {
+        "$type": "cfg.Cultivation.UnlockBoard",
+        "BoardID": 13004
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 100030805,
+    "EndScheduleID": 100030805
+  },
+  {
+    "ID": 31,
+    "ScriptID": 90001,
+    "StoryTextID": 500001,
+    "UnlockTaskID": 9000111,
+    "InquiryTaskTextID": 500077,
+    "PreStoryID": 1001100,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090107,
+          1202090131,
+          1202090103,
+          1202090125
+        ]
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 900010627,
+    "EndScheduleID": 900010628
+  },
+  {
+    "ID": 32,
+    "ScriptID": 90001,
+    "StoryTextID": 500002,
+    "UnlockTaskID": 9000112,
+    "InquiryTaskTextID": 500078,
+    "PreStoryID": 7010301,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090119,
+          1202090143,
+          1202090114,
+          1202090136
+        ]
+      }
+    ],
+    "TimeLimit": 1,
+    "StartScheduleID": 900010623,
+    "EndScheduleID": 900010623
+  },
+  {
+    "ID": 33,
+    "ScriptID": 90001,
+    "StoryTextID": 500003,
+    "UnlockTaskID": 9000113,
+    "InquiryTaskTextID": 500079,
+    "PreStoryID": 7010401,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090104,
+          1202090140
+        ]
+      }
+    ],
+    "TimeLimit": 0,
+    "StartScheduleID": 0,
+    "EndScheduleID": 0
+  },
+  {
+    "ID": 34,
+    "ScriptID": 90001,
+    "StoryTextID": 500004,
+    "UnlockTaskID": 9000117,
+    "InquiryTaskTextID": 500496,
+    "PreStoryID": 7010501,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.UnlockBoard",
+        "BoardID": 13001
+      },
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090100,
+          1202090138
+        ]
+      }
+    ],
+    "TimeLimit": 0,
+    "StartScheduleID": 0,
+    "EndScheduleID": 0
+  },
+  {
+    "ID": 35,
+    "ScriptID": 90001,
+    "StoryTextID": 500005,
+    "UnlockTaskID": 9000114,
+    "InquiryTaskTextID": 500080,
+    "PreStoryID": 7010701,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090116
+        ]
+      }
+    ],
+    "TimeLimit": 0,
+    "StartScheduleID": 0,
+    "EndScheduleID": 0
+  },
+  {
+    "ID": 36,
+    "ScriptID": 90001,
+    "StoryTextID": 500179,
+    "UnlockTaskID": 9000115,
+    "InquiryTaskTextID": 500081,
+    "PreStoryID": 7010801,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090127
+        ]
+      }
+    ],
+    "TimeLimit": 0,
+    "StartScheduleID": 0,
+    "EndScheduleID": 0
+  },
+  {
+    "ID": 37,
+    "ScriptID": 90001,
+    "StoryTextID": 500006,
+    "UnlockTaskID": 9000116,
+    "InquiryTaskTextID": 500082,
+    "PreStoryID": 7010801,
+    "InquiryRewardList": [
+      {
+        "$type": "cfg.Cultivation.StoreNewCard",
+        "CardID": [
+          1202090113,
+          1202090114,
+          1202090124,
+          1202090140,
+          1202090139,
+          1210000001
+        ]
+      }
+    ],
+    "TimeLimit": 0,
+    "StartScheduleID": 0,
+    "EndScheduleID": 0
+  }
+]

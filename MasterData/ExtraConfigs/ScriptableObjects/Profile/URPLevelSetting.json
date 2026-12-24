@@ -1,0 +1,54 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3669827452714824815
+  },
+  "m_Name": "URPLevelSetting",
+  "_platformOverrides": [],
+  "data": {
+    "enable": 0,
+    "urpLevel": 0
+  },
+  "_settingPairs": [
+    {
+      "level": 4,
+      "data": {
+        "enable": 1,
+        "urpLevel": 0
+      }
+    },
+    {
+      "level": 3,
+      "data": {
+        "enable": 1,
+        "urpLevel": 1
+      }
+    },
+    {
+      "level": 2,
+      "data": {
+        "enable": 1,
+        "urpLevel": 2
+      }
+    },
+    {
+      "level": 1,
+      "data": {
+        "enable": 1,
+        "urpLevel": 3
+      }
+    },
+    {
+      "level": 0,
+      "data": {
+        "enable": 1,
+        "urpLevel": 3
+      }
+    }
+  ]
+}

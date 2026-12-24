@@ -1,0 +1,3349 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 1973546788206396805
+  },
+  "m_Name": "CustomSettingMetaConfig",
+  "SharedMetas": [
+    {
+      "type": 2,
+      "cnName": "PerObjectShadow",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 4,
+      "cnName": "体积光",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 5,
+      "cnName": "体积雾",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 15,
+      "cnName": "特效离屏开关",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 16,
+      "cnName": "UpSamplingLevel",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 6,
+      "cnName": "抗锯齿",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "关闭"
+        },
+        {
+          "level": 1,
+          "desc": "FXAA"
+        },
+        {
+          "level": 2,
+          "desc": "MSAA4x"
+        },
+        {
+          "level": 3,
+          "desc": "MSAA8x"
+        },
+        {
+          "level": 4,
+          "desc": "TAA"
+        },
+        {
+          "level": 5,
+          "desc": "TAA_SMAA"
+        },
+        {
+          "level": 6,
+          "desc": "超分"
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 7,
+      "cnName": "渲染缩放",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 8,
+      "cnName": "分辨率",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "720P"
+        },
+        {
+          "level": 1,
+          "desc": "800P"
+        },
+        {
+          "level": 2,
+          "desc": "880P"
+        },
+        {
+          "level": 3,
+          "desc": "1080P"
+        },
+        {
+          "level": 4,
+          "desc": "1080P HD"
+        },
+        {
+          "level": 5,
+          "desc": "2K"
+        },
+        {
+          "level": 6,
+          "desc": "Full"
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 13,
+      "cnName": "镜面反射",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 10,
+      "cnName": "布料系统",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 3,
+      "cnName": "场景阴影",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 11,
+      "cnName": "URPLevel",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 12,
+      "cnName": "辉光",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 14,
+      "cnName": "屏幕空间反射",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 18,
+      "cnName": "LightShaft",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 17,
+      "cnName": "环境光遮蔽",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 23,
+      "cnName": "角色速度线",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "关闭"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "高"
+        }
+      ]
+    },
+    {
+      "type": 19,
+      "cnName": "可变着色率",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "关闭"
+        },
+        {
+          "level": 1,
+          "desc": "开启"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 20,
+      "cnName": "DepthOfField",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 9,
+      "cnName": "Shade LOD",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 21,
+      "cnName": "角色脸部LOD",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "开启"
+        },
+        {
+          "level": 1,
+          "desc": "关闭"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 22,
+      "cnName": "目标帧率",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "30 FPS"
+        },
+        {
+          "level": 1,
+          "desc": "40 FPS"
+        },
+        {
+          "level": 2,
+          "desc": "45 FPS"
+        },
+        {
+          "level": 3,
+          "desc": "60 FPS"
+        },
+        {
+          "level": 4,
+          "desc": "90 FPS"
+        },
+        {
+          "level": 5,
+          "desc": "120 FPS"
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 24,
+      "cnName": "额外光",
+      "levelDescriptions": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        },
+        {
+          "level": 6,
+          "desc": ""
+        },
+        {
+          "level": 7,
+          "desc": ""
+        },
+        {
+          "level": 8,
+          "desc": ""
+        },
+        {
+          "level": 9,
+          "desc": ""
+        }
+      ]
+    }
+  ],
+  "PlatformMetas": [
+    {
+      "type": 2,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "PerObjectShadow",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 2,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "PerObjectShadow",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 2,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "PerObjectShadow",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 4,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "体积光",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 4,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "体积光",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 4,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "体积光",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 5,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "体积雾",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 5,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "体积雾",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 5,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "体积雾",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 15,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "特效离屏开关",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 15,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "特效离屏开关",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 15,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "特效离屏开关",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 16,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "UpSamplingLevel",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 16,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "UpSamplingLevel",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 16,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "UpSamplingLevel",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 6,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 6,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "抗锯齿",
+      "options": [
+        {
+          "level": 0,
+          "desc": "关闭"
+        },
+        {
+          "level": 1,
+          "desc": "FXAA"
+        },
+        {
+          "level": 2,
+          "desc": "MSAA4x"
+        },
+        {
+          "level": 3,
+          "desc": "MSAA8x"
+        },
+        {
+          "level": 4,
+          "desc": "TAA"
+        },
+        {
+          "level": 5,
+          "desc": "TAA_SMAA"
+        },
+        {
+          "level": 6,
+          "desc": "超分"
+        }
+      ]
+    },
+    {
+      "type": 6,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 6,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "抗锯齿",
+      "options": [
+        {
+          "level": 0,
+          "desc": "关闭"
+        },
+        {
+          "level": 1,
+          "desc": "FXAA"
+        },
+        {
+          "level": 2,
+          "desc": "MSAA4x"
+        },
+        {
+          "level": 3,
+          "desc": "MSAA8x"
+        },
+        {
+          "level": 4,
+          "desc": "TAA"
+        },
+        {
+          "level": 5,
+          "desc": "TAA_SMAA"
+        },
+        {
+          "level": 6,
+          "desc": "超分"
+        }
+      ]
+    },
+    {
+      "type": 6,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 6,
+      "excludedLevels": [
+        2,
+        3
+      ],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "抗锯齿",
+      "options": [
+        {
+          "level": 0,
+          "desc": "关闭"
+        },
+        {
+          "level": 1,
+          "desc": "FXAA"
+        },
+        {
+          "level": 4,
+          "desc": "TAA"
+        },
+        {
+          "level": 5,
+          "desc": "TAA_SMAA"
+        },
+        {
+          "level": 6,
+          "desc": "超分"
+        }
+      ]
+    },
+    {
+      "type": 7,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "渲染缩放",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 7,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "渲染缩放",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 7,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "渲染缩放",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 8,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 6,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "分辨率",
+      "options": [
+        {
+          "level": 0,
+          "desc": "720P"
+        },
+        {
+          "level": 1,
+          "desc": "800P"
+        },
+        {
+          "level": 2,
+          "desc": "880P"
+        },
+        {
+          "level": 3,
+          "desc": "1080P"
+        },
+        {
+          "level": 4,
+          "desc": "1080P HD"
+        },
+        {
+          "level": 5,
+          "desc": "2K"
+        },
+        {
+          "level": 6,
+          "desc": "Full"
+        }
+      ]
+    },
+    {
+      "type": 8,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "分辨率",
+      "options": [
+        {
+          "level": 0,
+          "desc": "720P"
+        },
+        {
+          "level": 1,
+          "desc": "800P"
+        },
+        {
+          "level": 2,
+          "desc": "880P"
+        },
+        {
+          "level": 3,
+          "desc": "1080P"
+        },
+        {
+          "level": 4,
+          "desc": "1080P HD"
+        }
+      ]
+    },
+    {
+      "type": 8,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "分辨率",
+      "options": [
+        {
+          "level": 0,
+          "desc": "720P"
+        },
+        {
+          "level": 1,
+          "desc": "800P"
+        },
+        {
+          "level": 2,
+          "desc": "880P"
+        },
+        {
+          "level": 3,
+          "desc": "1080P"
+        },
+        {
+          "level": 4,
+          "desc": "1080P HD"
+        }
+      ]
+    },
+    {
+      "type": 13,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "镜面反射",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 13,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "镜面反射",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 13,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "镜面反射",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 10,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "布料系统",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 10,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "布料系统",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 10,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "布料系统",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 3,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "场景阴影",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 3,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "场景阴影",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 3,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "场景阴影",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 11,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "URPLevel",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 11,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "URPLevel",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 11,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "URPLevel",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 12,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "辉光",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 12,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "辉光",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 12,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "辉光",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 14,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "屏幕空间反射",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 14,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "屏幕空间反射",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 14,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "屏幕空间反射",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 18,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "LightShaft",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 18,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "LightShaft",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 18,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "LightShaft",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 17,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 5,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "环境光遮蔽",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 23,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 2,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "角色速度线",
+      "options": [
+        {
+          "level": 0,
+          "desc": "关闭"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "高"
+        }
+      ]
+    },
+    {
+      "type": 17,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 5,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "环境光遮蔽",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 23,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 2,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "角色速度线",
+      "options": [
+        {
+          "level": 0,
+          "desc": "关闭"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "高"
+        }
+      ]
+    },
+    {
+      "type": 17,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 5,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "环境光遮蔽",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        },
+        {
+          "level": 5,
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "type": 23,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 2,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "角色速度线",
+      "options": [
+        {
+          "level": 0,
+          "desc": "关闭"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "高"
+        }
+      ]
+    },
+    {
+      "type": 19,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 1,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "可变着色率",
+      "options": [
+        {
+          "level": 0,
+          "desc": "关闭"
+        },
+        {
+          "level": 1,
+          "desc": "开启"
+        }
+      ]
+    },
+    {
+      "type": 19,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 1,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "可变着色率",
+      "options": [
+        {
+          "level": 0,
+          "desc": "关闭"
+        },
+        {
+          "level": 1,
+          "desc": "开启"
+        }
+      ]
+    },
+    {
+      "type": 19,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 1,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "可变着色率",
+      "options": [
+        {
+          "level": 0,
+          "desc": "关闭"
+        },
+        {
+          "level": 1,
+          "desc": "开启"
+        }
+      ]
+    },
+    {
+      "type": 20,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "DepthOfField",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 20,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "DepthOfField",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 20,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "DepthOfField",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 9,
+      "platform": 1,
+      "minLevel": 1,
+      "maxLevel": 3,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "Shade LOD",
+      "options": [
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        }
+      ]
+    },
+    {
+      "type": 9,
+      "platform": 2,
+      "minLevel": 1,
+      "maxLevel": 3,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "Shade LOD",
+      "options": [
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        }
+      ]
+    },
+    {
+      "type": 9,
+      "platform": 3,
+      "minLevel": 1,
+      "maxLevel": 3,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "Shade LOD",
+      "options": [
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        }
+      ]
+    },
+    {
+      "type": 21,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 1,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "角色脸部LOD",
+      "options": [
+        {
+          "level": 0,
+          "desc": "开启"
+        },
+        {
+          "level": 1,
+          "desc": "关闭"
+        }
+      ]
+    },
+    {
+      "type": 21,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 1,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "角色脸部LOD",
+      "options": [
+        {
+          "level": 0,
+          "desc": "开启"
+        },
+        {
+          "level": 1,
+          "desc": "关闭"
+        }
+      ]
+    },
+    {
+      "type": 21,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 1,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "角色脸部LOD",
+      "options": [
+        {
+          "level": 0,
+          "desc": "开启"
+        },
+        {
+          "level": 1,
+          "desc": "关闭"
+        }
+      ]
+    },
+    {
+      "type": 22,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 5,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "目标帧率",
+      "options": [
+        {
+          "level": 0,
+          "desc": "30 FPS"
+        },
+        {
+          "level": 1,
+          "desc": "40 FPS"
+        },
+        {
+          "level": 2,
+          "desc": "45 FPS"
+        },
+        {
+          "level": 3,
+          "desc": "60 FPS"
+        },
+        {
+          "level": 4,
+          "desc": "90 FPS"
+        },
+        {
+          "level": 5,
+          "desc": "120 FPS"
+        }
+      ]
+    },
+    {
+      "type": 22,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 5,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "目标帧率",
+      "options": [
+        {
+          "level": 0,
+          "desc": "30 FPS"
+        },
+        {
+          "level": 1,
+          "desc": "40 FPS"
+        },
+        {
+          "level": 2,
+          "desc": "45 FPS"
+        },
+        {
+          "level": 3,
+          "desc": "60 FPS"
+        },
+        {
+          "level": 4,
+          "desc": "90 FPS"
+        },
+        {
+          "level": 5,
+          "desc": "120 FPS"
+        }
+      ]
+    },
+    {
+      "type": 22,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 5,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "目标帧率",
+      "options": [
+        {
+          "level": 0,
+          "desc": "30 FPS"
+        },
+        {
+          "level": 1,
+          "desc": "40 FPS"
+        },
+        {
+          "level": 2,
+          "desc": "45 FPS"
+        },
+        {
+          "level": 3,
+          "desc": "60 FPS"
+        },
+        {
+          "level": 4,
+          "desc": "90 FPS"
+        },
+        {
+          "level": 5,
+          "desc": "120 FPS"
+        }
+      ]
+    },
+    {
+      "type": 24,
+      "platform": 1,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "额外光",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 24,
+      "platform": 2,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "额外光",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    },
+    {
+      "type": 24,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "额外光",
+      "options": [
+        {
+          "level": 0,
+          "desc": "极低"
+        },
+        {
+          "level": 1,
+          "desc": "低"
+        },
+        {
+          "level": 2,
+          "desc": "中"
+        },
+        {
+          "level": 3,
+          "desc": "高"
+        },
+        {
+          "level": 4,
+          "desc": "超高"
+        }
+      ]
+    }
+  ],
+  "TabletPlatformMetas": [
+    {
+      "type": 8,
+      "platform": 3,
+      "minLevel": 0,
+      "maxLevel": 4,
+      "excludedLevels": [
+        4
+      ],
+      "textId": {
+        "mainId": ""
+      },
+      "cnName": "分辨率",
+      "options": [
+        {
+          "level": 0,
+          "desc": "720P"
+        },
+        {
+          "level": 1,
+          "desc": "800P"
+        },
+        {
+          "level": 2,
+          "desc": "880P"
+        },
+        {
+          "level": 3,
+          "desc": "1080P"
+        }
+      ]
+    }
+  ],
+  "GradeMetas": [
+    {
+      "grade": 1,
+      "cnName": "极低",
+      "textId": {
+        "mainId": ""
+      },
+      "hideOnPC": 0,
+      "hideOnAndroid": 1,
+      "hideOnIOS": 1
+    },
+    {
+      "grade": 2,
+      "cnName": "低",
+      "textId": {
+        "mainId": ""
+      },
+      "hideOnPC": 0,
+      "hideOnAndroid": 1,
+      "hideOnIOS": 1
+    },
+    {
+      "grade": 3,
+      "cnName": "中",
+      "textId": {
+        "mainId": ""
+      },
+      "hideOnPC": 0,
+      "hideOnAndroid": 0,
+      "hideOnIOS": 0
+    },
+    {
+      "grade": 4,
+      "cnName": "高",
+      "textId": {
+        "mainId": ""
+      },
+      "hideOnPC": 0,
+      "hideOnAndroid": 0,
+      "hideOnIOS": 0
+    },
+    {
+      "grade": 5,
+      "cnName": "超高",
+      "textId": {
+        "mainId": ""
+      },
+      "hideOnPC": 0,
+      "hideOnAndroid": 0,
+      "hideOnIOS": 0
+    },
+    {
+      "grade": 6,
+      "cnName": "自定义",
+      "textId": {
+        "mainId": ""
+      },
+      "hideOnPC": 0,
+      "hideOnAndroid": 0,
+      "hideOnIOS": 0
+    }
+  ]
+}

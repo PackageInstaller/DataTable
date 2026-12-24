@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "name": "HitBody_L",
+    "desc": "受击挂点-左",
+    "old_bone": "Bip001_Spine2",
+    "bone": "Bip01_Spine2",
+    "pos_x": 0.2999999998137355,
+    "pos_y": 0.0,
+    "pos_z": 0.0,
+    "rot_x": 0.0,
+    "rot_y": 0.0,
+    "rot_z": 0.0
+  },
+  {
+    "id": 2,
+    "name": "HitBody_R",
+    "desc": "受击挂点-右",
+    "old_bone": "Bip001_Spine2",
+    "bone": "Bip01_Spine2",
+    "pos_x": -0.2999999998137355,
+    "pos_y": 0.0,
+    "pos_z": 0.0,
+    "rot_x": 0.0,
+    "rot_y": 0.0,
+    "rot_z": 0.0
+  },
+  {
+    "id": 3,
+    "name": "HitBody_Up",
+    "desc": "受击挂点-头",
+    "old_bone": "Bip001_Head",
+    "bone": "Bip01_Head",
+    "pos_x": 0.0,
+    "pos_y": 0.2999999998137355,
+    "pos_z": 0.0,
+    "rot_x": 0.0,
+    "rot_y": 0.0,
+    "rot_z": 0.0
+  },
+  {
+    "id": 4,
+    "name": "HitBody_Down",
+    "desc": "受击挂点-腹部",
+    "old_bone": "Bip001_Spine",
+    "bone": "Bip01_Spine",
+    "pos_x": 0.0,
+    "pos_y": 0.0,
+    "pos_z": 0.0,
+    "rot_x": 0.0,
+    "rot_y": 0.0,
+    "rot_z": 0.0
+  }
+]

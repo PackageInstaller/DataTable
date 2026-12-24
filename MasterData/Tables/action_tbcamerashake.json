@@ -1,0 +1,778 @@
+[
+  {
+    "id": 0,
+    "CameraShakeConf": []
+  },
+  {
+    "id": 1,
+    "CameraShakeConf": [
+      {
+        "duration": 0.09600000083446503,
+        "dampDuration": 0.20000000298023224,
+        "x_offset": 0.0,
+        "y_offset": 0.0,
+        "z_offset": 4.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 0.0,
+        "z_Rotoffset": 0.0,
+        "profile": "",
+        "enableVCams": []
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "CameraShakeConf": [
+      {
+        "duration": 0.10999999940395355,
+        "dampDuration": 0.30000001192092896,
+        "x_offset": 0.0,
+        "y_offset": 0.0,
+        "z_offset": 2.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 0.0,
+        "z_Rotoffset": 0.0,
+        "profile": "",
+        "enableVCams": []
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "CameraShakeConf": [
+      {
+        "duration": 1.0,
+        "dampDuration": 1.0,
+        "x_offset": 0.0,
+        "y_offset": 100.0,
+        "z_offset": 0.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 0.0,
+        "z_Rotoffset": 0.0,
+        "profile": "",
+        "enableVCams": []
+      }
+    ]
+  },
+  {
+    "id": 1001,
+    "CameraShakeConf": [
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.05000000074505806,
+        "x_offset": 0.0,
+        "y_offset": 0.0,
+        "z_offset": 8.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 0.0,
+        "z_Rotoffset": 100.0,
+        "profile": "",
+        "enableVCams": []
+      }
+    ]
+  },
+  {
+    "id": 1002,
+    "CameraShakeConf": [
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.30000001192092896,
+        "x_offset": 1.0,
+        "y_offset": 1.0,
+        "z_offset": 2.0,
+        "x_Rotoffset": 10.0,
+        "y_Rotoffset": 5.0,
+        "z_Rotoffset": 100.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          0
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.30000001192092896,
+        "x_offset": 1.0,
+        "y_offset": 1.0,
+        "z_offset": 1.0,
+        "x_Rotoffset": 10.0,
+        "y_Rotoffset": 5.0,
+        "z_Rotoffset": 100.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          20
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.30000001192092896,
+        "x_offset": 1.0,
+        "y_offset": 1.0,
+        "z_offset": 2.0,
+        "x_Rotoffset": 10.0,
+        "y_Rotoffset": 5.0,
+        "z_Rotoffset": 100.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1003,
+    "CameraShakeConf": [
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.20000000298023224,
+        "x_offset": 1.0,
+        "y_offset": 1.0,
+        "z_offset": 2.0,
+        "x_Rotoffset": 10.0,
+        "y_Rotoffset": 5.0,
+        "z_Rotoffset": 30.0,
+        "profile": "StShakeBlock.asset",
+        "enableVCams": [
+          0
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.20000000298023224,
+        "x_offset": 1.0,
+        "y_offset": 1.0,
+        "z_offset": 1.0,
+        "x_Rotoffset": 10.0,
+        "y_Rotoffset": 5.0,
+        "z_Rotoffset": 30.0,
+        "profile": "StShakeBlock.asset",
+        "enableVCams": [
+          20
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.20000000298023224,
+        "x_offset": 1.0,
+        "y_offset": 1.0,
+        "z_offset": 2.0,
+        "x_Rotoffset": 10.0,
+        "y_Rotoffset": 5.0,
+        "z_Rotoffset": 30.0,
+        "profile": "StShakeBlock.asset",
+        "enableVCams": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1004,
+    "CameraShakeConf": [
+      {
+        "duration": 0.15000000596046448,
+        "dampDuration": 0.15000000596046448,
+        "x_offset": 0.0,
+        "y_offset": 2.0,
+        "z_offset": 0.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 0.0,
+        "z_Rotoffset": 30.0,
+        "profile": "StShakeBlock.asset",
+        "enableVCams": [
+          0
+        ]
+      },
+      {
+        "duration": 0.15000000596046448,
+        "dampDuration": 0.15000000596046448,
+        "x_offset": 0.0,
+        "y_offset": 2.0,
+        "z_offset": 0.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 0.0,
+        "z_Rotoffset": 30.0,
+        "profile": "StShakeBlock.asset",
+        "enableVCams": [
+          20
+        ]
+      },
+      {
+        "duration": 0.15000000596046448,
+        "dampDuration": 0.15000000596046448,
+        "x_offset": 0.0,
+        "y_offset": 2.0,
+        "z_offset": 0.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 0.0,
+        "z_Rotoffset": 30.0,
+        "profile": "StShakeBlock.asset",
+        "enableVCams": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1005,
+    "CameraShakeConf": [
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.20000000298023224,
+        "x_offset": 1.0,
+        "y_offset": 1.0,
+        "z_offset": 2.0,
+        "x_Rotoffset": 10.0,
+        "y_Rotoffset": 5.0,
+        "z_Rotoffset": 100.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          0
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.20000000298023224,
+        "x_offset": 1.0,
+        "y_offset": 1.0,
+        "z_offset": 1.0,
+        "x_Rotoffset": 10.0,
+        "y_Rotoffset": 5.0,
+        "z_Rotoffset": 100.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          20
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.20000000298023224,
+        "x_offset": 1.0,
+        "y_offset": 1.0,
+        "z_offset": 2.0,
+        "x_Rotoffset": 10.0,
+        "y_Rotoffset": 5.0,
+        "z_Rotoffset": 100.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1006,
+    "CameraShakeConf": [
+      {
+        "duration": 0.029999999329447746,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 0.0,
+        "y_offset": 5.0,
+        "z_offset": 3.0,
+        "x_Rotoffset": 10.0,
+        "y_Rotoffset": 5.0,
+        "z_Rotoffset": 50.0,
+        "profile": "StShakeQuick.asset",
+        "enableVCams": [
+          0
+        ]
+      },
+      {
+        "duration": 0.029999999329447746,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 0.0,
+        "y_offset": 5.0,
+        "z_offset": 3.0,
+        "x_Rotoffset": 10.0,
+        "y_Rotoffset": 5.0,
+        "z_Rotoffset": 50.0,
+        "profile": "StShakeQuick.asset",
+        "enableVCams": [
+          20
+        ]
+      },
+      {
+        "duration": 0.029999999329447746,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 0.0,
+        "y_offset": 5.0,
+        "z_offset": 3.0,
+        "x_Rotoffset": 10.0,
+        "y_Rotoffset": 5.0,
+        "z_Rotoffset": 50.0,
+        "profile": "StShakeQuick.asset",
+        "enableVCams": [
+          12
+        ]
+      },
+      {
+        "duration": 0.029999999329447746,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 0.0,
+        "y_offset": 5.0,
+        "z_offset": 3.0,
+        "x_Rotoffset": 10.0,
+        "y_Rotoffset": 5.0,
+        "z_Rotoffset": 50.0,
+        "profile": "StShakeQuick.asset",
+        "enableVCams": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1007,
+    "CameraShakeConf": [
+      {
+        "duration": 0.019999999552965164,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 0.0,
+        "y_offset": 2.0,
+        "z_offset": 8.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 10.0,
+        "z_Rotoffset": 80.0,
+        "profile": "StShakeQuick.asset",
+        "enableVCams": [
+          0
+        ]
+      },
+      {
+        "duration": 0.019999999552965164,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 0.0,
+        "y_offset": 2.0,
+        "z_offset": 8.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 10.0,
+        "z_Rotoffset": 80.0,
+        "profile": "StShakeQuick.asset",
+        "enableVCams": [
+          20
+        ]
+      },
+      {
+        "duration": 0.019999999552965164,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 0.0,
+        "y_offset": 2.0,
+        "z_offset": 8.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 10.0,
+        "z_Rotoffset": 80.0,
+        "profile": "StShakeQuick.asset",
+        "enableVCams": [
+          12
+        ]
+      },
+      {
+        "duration": 0.019999999552965164,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 0.0,
+        "y_offset": 2.0,
+        "z_offset": 8.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 10.0,
+        "z_Rotoffset": 80.0,
+        "profile": "StShakeQuick.asset",
+        "enableVCams": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1008,
+    "CameraShakeConf": [
+      {
+        "duration": 0.019999999552965164,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 0.0,
+        "y_offset": 4.0,
+        "z_offset": 10.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 15.0,
+        "z_Rotoffset": 100.0,
+        "profile": "StShakeQuick.asset",
+        "enableVCams": [
+          0
+        ]
+      },
+      {
+        "duration": 0.019999999552965164,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 0.0,
+        "y_offset": 4.0,
+        "z_offset": 10.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 15.0,
+        "z_Rotoffset": 100.0,
+        "profile": "StShakeQuick.asset",
+        "enableVCams": [
+          20
+        ]
+      },
+      {
+        "duration": 0.019999999552965164,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 0.0,
+        "y_offset": 4.0,
+        "z_offset": 10.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 15.0,
+        "z_Rotoffset": 100.0,
+        "profile": "StShakeQuick.asset",
+        "enableVCams": [
+          12
+        ]
+      },
+      {
+        "duration": 0.019999999552965164,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 0.0,
+        "y_offset": 4.0,
+        "z_offset": 10.0,
+        "x_Rotoffset": 0.0,
+        "y_Rotoffset": 15.0,
+        "z_Rotoffset": 100.0,
+        "profile": "StShakeQuick.asset",
+        "enableVCams": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1009,
+    "CameraShakeConf": [
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.5,
+        "y_offset": 1.5,
+        "z_offset": 1.5,
+        "x_Rotoffset": 50.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          0
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.5,
+        "y_offset": 1.5,
+        "z_offset": 1.5,
+        "x_Rotoffset": 50.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          20
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.5,
+        "y_offset": 1.5,
+        "z_offset": 1.5,
+        "x_Rotoffset": 50.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          36
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.5,
+        "y_offset": 1.5,
+        "z_offset": 1.5,
+        "x_Rotoffset": 50.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          27
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.5,
+        "y_offset": 1.5,
+        "z_offset": 1.5,
+        "x_Rotoffset": 50.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          25
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.5,
+        "y_offset": 1.5,
+        "z_offset": 1.5,
+        "x_Rotoffset": 50.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          26
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.5,
+        "y_offset": 1.5,
+        "z_offset": 1.5,
+        "x_Rotoffset": 50.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          33
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.5,
+        "y_offset": 1.5,
+        "z_offset": 1.5,
+        "x_Rotoffset": 50.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          34
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.5,
+        "y_offset": 1.5,
+        "z_offset": 1.5,
+        "x_Rotoffset": 50.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1010,
+    "CameraShakeConf": [
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.7999999523162842,
+        "y_offset": 1.7999999523162842,
+        "z_offset": 1.7999999523162842,
+        "x_Rotoffset": 80.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          0
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.7999999523162842,
+        "y_offset": 1.7999999523162842,
+        "z_offset": 1.7999999523162842,
+        "x_Rotoffset": 80.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          20
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.7999999523162842,
+        "y_offset": 1.7999999523162842,
+        "z_offset": 1.7999999523162842,
+        "x_Rotoffset": 80.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          36
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.7999999523162842,
+        "y_offset": 1.7999999523162842,
+        "z_offset": 1.7999999523162842,
+        "x_Rotoffset": 80.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          27
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.7999999523162842,
+        "y_offset": 1.7999999523162842,
+        "z_offset": 1.7999999523162842,
+        "x_Rotoffset": 80.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          25
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.7999999523162842,
+        "y_offset": 1.7999999523162842,
+        "z_offset": 1.7999999523162842,
+        "x_Rotoffset": 80.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          26
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.7999999523162842,
+        "y_offset": 1.7999999523162842,
+        "z_offset": 1.7999999523162842,
+        "x_Rotoffset": 80.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          33
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.7999999523162842,
+        "y_offset": 1.7999999523162842,
+        "z_offset": 1.7999999523162842,
+        "x_Rotoffset": 80.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          34
+        ]
+      },
+      {
+        "duration": 0.10000000149011612,
+        "dampDuration": 0.10000000149011612,
+        "x_offset": 1.7999999523162842,
+        "y_offset": 1.7999999523162842,
+        "z_offset": 1.7999999523162842,
+        "x_Rotoffset": 80.0,
+        "y_Rotoffset": 1.0,
+        "z_Rotoffset": 1.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1011,
+    "CameraShakeConf": [
+      {
+        "duration": 0.20000000298023224,
+        "dampDuration": 0.20000000298023224,
+        "x_offset": 2.5999999046325684,
+        "y_offset": 2.5999999046325684,
+        "z_offset": 2.5999999046325684,
+        "x_Rotoffset": 80.0,
+        "y_Rotoffset": 80.0,
+        "z_Rotoffset": 80.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          0
+        ]
+      },
+      {
+        "duration": 0.20000000298023224,
+        "dampDuration": 0.20000000298023224,
+        "x_offset": 2.5999999046325684,
+        "y_offset": 2.5999999046325684,
+        "z_offset": 2.5999999046325684,
+        "x_Rotoffset": 80.0,
+        "y_Rotoffset": 80.0,
+        "z_Rotoffset": 80.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          20
+        ]
+      },
+      {
+        "duration": 0.20000000298023224,
+        "dampDuration": 0.20000000298023224,
+        "x_offset": 2.5999999046325684,
+        "y_offset": 2.5999999046325684,
+        "z_offset": 2.5999999046325684,
+        "x_Rotoffset": 80.0,
+        "y_Rotoffset": 80.0,
+        "z_Rotoffset": 80.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          34
+        ]
+      },
+      {
+        "duration": 0.20000000298023224,
+        "dampDuration": 0.20000000298023224,
+        "x_offset": 2.5999999046325684,
+        "y_offset": 2.5999999046325684,
+        "z_offset": 2.5999999046325684,
+        "x_Rotoffset": 80.0,
+        "y_Rotoffset": 80.0,
+        "z_Rotoffset": 80.0,
+        "profile": "StShakeSpell.asset",
+        "enableVCams": [
+          2,
+          3
+        ]
+      }
+    ]
+  }
+]

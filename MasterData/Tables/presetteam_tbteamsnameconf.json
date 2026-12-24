@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "Name": "四叶草",
+    "TeamMember": [
+      1,
+      2,
+      6,
+      5
+    ],
+    "selfTeamCheckType": 2,
+    "Icon": "四叶草_大",
+    "IconSmall": "四叶草",
+    "NarrateOnly": false,
+    "IsStoryScriptOnly": 0,
+    "DescriptionTextID": 330000
+  },
+  {
+    "id": 5,
+    "Name": "唱诗班",
+    "TeamMember": [
+      11,
+      16,
+      13,
+      3
+    ],
+    "selfTeamCheckType": 2,
+    "Icon": "唱诗班_大",
+    "IconSmall": "颂歌",
+    "NarrateOnly": false,
+    "IsStoryScriptOnly": 0,
+    "DescriptionTextID": 330002
+  },
+  {
+    "id": 2,
+    "Name": "皮格马利翁",
+    "TeamMember": [
+      2,
+      4,
+      3,
+      6
+    ],
+    "selfTeamCheckType": 2,
+    "Icon": "皮格马利翁_大",
+    "IconSmall": "皮格马利翁",
+    "NarrateOnly": false,
+    "IsStoryScriptOnly": 0,
+    "DescriptionTextID": 330001
+  },
+  {
+    "id": 6,
+    "Name": "自然力量",
+    "TeamMember": [
+      7,
+      10,
+      16
+    ],
+    "selfTeamCheckType": 2,
+    "Icon": "自然力量_大",
+    "IconSmall": "自然力量",
+    "NarrateOnly": false,
+    "IsStoryScriptOnly": 0,
+    "DescriptionTextID": 330003
+  },
+  {
+    "id": 7,
+    "Name": "北风",
+    "TeamMember": [
+      7,
+      16,
+      3,
+      1
+    ],
+    "selfTeamCheckType": 2,
+    "Icon": "北风_大",
+    "IconSmall": "北风",
+    "NarrateOnly": false,
+    "IsStoryScriptOnly": 0,
+    "DescriptionTextID": 330004
+  },
+  {
+    "id": 8,
+    "Name": "旧日",
+    "TeamMember": [
+      5,
+      14,
+      10,
+      11
+    ],
+    "selfTeamCheckType": 2,
+    "Icon": "旧日_大",
+    "IconSmall": "旧日",
+    "NarrateOnly": false,
+    "IsStoryScriptOnly": 0,
+    "DescriptionTextID": 330005
+  },
+  {
+    "id": 9,
+    "Name": "律动",
+    "TeamMember": [
+      1,
+      7,
+      4,
+      14
+    ],
+    "selfTeamCheckType": 2,
+    "Icon": "律动_大",
+    "IconSmall": "律动",
+    "NarrateOnly": false,
+    "IsStoryScriptOnly": 0,
+    "DescriptionTextID": 330006
+  },
+  {
+    "id": 10,
+    "Name": "谜音",
+    "TeamMember": [
+      6,
+      5,
+      13,
+      14
+    ],
+    "selfTeamCheckType": 2,
+    "Icon": "谜音_大",
+    "IconSmall": "谜音",
+    "NarrateOnly": false,
+    "IsStoryScriptOnly": 0,
+    "DescriptionTextID": 330007
+  },
+  {
+    "id": 11,
+    "Name": "纯真",
+    "TeamMember": [
+      4,
+      10,
+      11,
+      13
+    ],
+    "selfTeamCheckType": 2,
+    "Icon": "纯真_大",
+    "IconSmall": "纯真",
+    "NarrateOnly": false,
+    "IsStoryScriptOnly": 0,
+    "DescriptionTextID": 330008
+  },
+  {
+    "id": 999,
+    "Name": "来财",
+    "TeamMember": [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "selfTeamCheckType": 2,
+    "Icon": "来财_大",
+    "IconSmall": "来财",
+    "NarrateOnly": false,
+    "IsStoryScriptOnly": 0,
+    "DescriptionTextID": 330009
+  },
+  {
+    "id": 1000,
+    "Name": "西部之星队",
+    "TeamMember": [
+      1,
+      2
+    ],
+    "selfTeamCheckType": 2,
+    "Icon": "四叶草",
+    "IconSmall": "四叶草",
+    "NarrateOnly": true,
+    "IsStoryScriptOnly": 0,
+    "DescriptionTextID": 0
+  },
+  {
+    "id": 1001,
+    "Name": "Clovers",
+    "TeamMember": [],
+    "selfTeamCheckType": 0,
+    "Icon": "四叶草",
+    "IconSmall": "四叶草",
+    "NarrateOnly": true,
+    "IsStoryScriptOnly": 1,
+    "DescriptionTextID": 0
+  },
+  {
+    "id": 1002,
+    "Name": "Clovers",
+    "TeamMember": [
+      1,
+      2,
+      6,
+      5
+    ],
+    "selfTeamCheckType": 1,
+    "Icon": "四叶草",
+    "IconSmall": "四叶草",
+    "NarrateOnly": true,
+    "IsStoryScriptOnly": 1,
+    "DescriptionTextID": 0
+  }
+]

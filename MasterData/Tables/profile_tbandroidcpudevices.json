@@ -1,0 +1,476 @@
+[
+  {
+    "id": 1,
+    "grade": 0,
+    "CPUNameRegax": "^MSM89(\\d{2})",
+    "CPURegaxValue": 53
+  },
+  {
+    "id": 2,
+    "grade": 0,
+    "CPUNameRegax": "^MT67(\\d{2})",
+    "CPURegaxValue": 64
+  },
+  {
+    "id": 3,
+    "grade": 0,
+    "CPUNameRegax": "^T6(\\d{2})",
+    "CPURegaxValue": 6
+  },
+  {
+    "id": 4,
+    "grade": 1,
+    "CPUNameRegax": "^SM42(\\d+)",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 5,
+    "grade": 1,
+    "CPUNameRegax": "^SM61(\\d+)",
+    "CPURegaxValue": 15
+  },
+  {
+    "id": 6,
+    "grade": 1,
+    "CPUNameRegax": "^SM62(\\d+)",
+    "CPURegaxValue": 25
+  },
+  {
+    "id": 7,
+    "grade": 1,
+    "CPUNameRegax": "^SM7225",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 8,
+    "grade": 1,
+    "CPUNameRegax": "^SDM4(\\d+)",
+    "CPURegaxValue": 50
+  },
+  {
+    "id": 9,
+    "grade": 1,
+    "CPUNameRegax": "^SDM6(\\d+)",
+    "CPURegaxValue": 70
+  },
+  {
+    "id": 10,
+    "grade": 1,
+    "CPUNameRegax": "^SDM7(\\d+)",
+    "CPURegaxValue": 10
+  },
+  {
+    "id": 11,
+    "grade": 1,
+    "CPUNameRegax": "^MT67(\\d+)",
+    "CPURegaxValue": 65
+  },
+  {
+    "id": 12,
+    "grade": 1,
+    "CPUNameRegax": "^MT6853",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 13,
+    "grade": 1,
+    "CPUNameRegax": "^MT8786",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 14,
+    "grade": 1,
+    "CPUNameRegax": "^Kirin7(\\d+)",
+    "CPURegaxValue": 10
+  },
+  {
+    "id": 15,
+    "grade": 1,
+    "CPUNameRegax": "^Kirin9(\\d{2})",
+    "CPURegaxValue": 70
+  },
+  {
+    "id": 16,
+    "grade": 1,
+    "CPUNameRegax": "^T6(\\d+)",
+    "CPURegaxValue": 10
+  },
+  {
+    "id": 1000,
+    "grade": 5,
+    "CPUNameRegax": "^Dimensity9400\\+",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 17,
+    "grade": 2,
+    "CPUNameRegax": "^Dimensity9(\\d+)\\+",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 18,
+    "grade": 2,
+    "CPUNameRegax": "^Dimensity7[0-1](\\d+)",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 19,
+    "grade": 2,
+    "CPUNameRegax": "^Dimensity6(\\d+)",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 20,
+    "grade": 2,
+    "CPUNameRegax": "^Exynos8(\\d+)",
+    "CPURegaxValue": 80
+  },
+  {
+    "id": 21,
+    "grade": 2,
+    "CPUNameRegax": "^Exynos9(\\d+)",
+    "CPURegaxValue": 80
+  },
+  {
+    "id": 22,
+    "grade": 2,
+    "CPUNameRegax": "^HelioG(\\d+)",
+    "CPURegaxValue": 85
+  },
+  {
+    "id": 23,
+    "grade": 2,
+    "CPUNameRegax": "^Kirin8(\\d+)",
+    "CPURegaxValue": 10
+  },
+  {
+    "id": 24,
+    "grade": 2,
+    "CPUNameRegax": "^Kirin98(\\d+)",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 25,
+    "grade": 2,
+    "CPUNameRegax": "^MT683(\\d+)",
+    "CPURegaxValue": 3
+  },
+  {
+    "id": 26,
+    "grade": 2,
+    "CPUNameRegax": "^MT685(\\d+)",
+    "CPURegaxValue": 5
+  },
+  {
+    "id": 27,
+    "grade": 2,
+    "CPUNameRegax": "^MT687(\\d+)",
+    "CPURegaxValue": 3
+  },
+  {
+    "id": 28,
+    "grade": 2,
+    "CPUNameRegax": "^SM43(\\d+)",
+    "CPURegaxValue": 50
+  },
+  {
+    "id": 29,
+    "grade": 2,
+    "CPUNameRegax": "^SM44(\\d+)",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 30,
+    "grade": 2,
+    "CPUNameRegax": "^SM63(\\d+)",
+    "CPURegaxValue": 75
+  },
+  {
+    "id": 31,
+    "grade": 2,
+    "CPUNameRegax": "^SM64(\\d+)",
+    "CPURegaxValue": 50
+  },
+  {
+    "id": 32,
+    "grade": 2,
+    "CPUNameRegax": "^SM7250",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 33,
+    "grade": 2,
+    "CPUNameRegax": "^SM73(\\d+)",
+    "CPURegaxValue": 25
+  },
+  {
+    "id": 34,
+    "grade": 2,
+    "CPUNameRegax": "^SDM66(\\d+)",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 35,
+    "grade": 2,
+    "CPUNameRegax": "^SDM7(\\d+)",
+    "CPURegaxValue": 30
+  },
+  {
+    "id": 36,
+    "grade": 2,
+    "CPUNameRegax": "^UnisocT760",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 37,
+    "grade": 3,
+    "CPUNameRegax": "^Dimensity8[0-2](\\d+)",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 38,
+    "grade": 3,
+    "CPUNameRegax": "^Dimensity7(\\d+)",
+    "CPURegaxValue": 30
+  },
+  {
+    "id": 39,
+    "grade": 3,
+    "CPUNameRegax": "^Dimensity10(\\d+)",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 40,
+    "grade": 3,
+    "CPUNameRegax": "^Kirin80(\\d{2})",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 41,
+    "grade": 3,
+    "CPUNameRegax": "^Kirin90(\\d+)",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 42,
+    "grade": 3,
+    "CPUNameRegax": "^Kirin98(\\d+)",
+    "CPURegaxValue": 5
+  },
+  {
+    "id": 43,
+    "grade": 3,
+    "CPUNameRegax": "^Kirin99(\\d+)",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 44,
+    "grade": 3,
+    "CPUNameRegax": "^MT68(\\d+)",
+    "CPURegaxValue": 77
+  },
+  {
+    "id": 45,
+    "grade": 3,
+    "CPUNameRegax": "^S5E98(\\d+)",
+    "CPURegaxValue": 15
+  },
+  {
+    "id": 46,
+    "grade": 3,
+    "CPUNameRegax": "^SDM765G",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 47,
+    "grade": 3,
+    "CPUNameRegax": "^SDM84(\\d+)",
+    "CPURegaxValue": 5
+  },
+  {
+    "id": 48,
+    "grade": 3,
+    "CPUNameRegax": "^SM6375-AC",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 49,
+    "grade": 3,
+    "CPUNameRegax": "^SM66(\\d+)",
+    "CPURegaxValue": 50
+  },
+  {
+    "id": 50,
+    "grade": 3,
+    "CPUNameRegax": "^SM7250-AB",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 51,
+    "grade": 3,
+    "CPUNameRegax": "^SM7250-AC",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 52,
+    "grade": 3,
+    "CPUNameRegax": "^SM7325-AF",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 53,
+    "grade": 3,
+    "CPUNameRegax": "^SM74(\\d+)",
+    "CPURegaxValue": 35
+  },
+  {
+    "id": 54,
+    "grade": 3,
+    "CPUNameRegax": "^SM75(\\d+)",
+    "CPURegaxValue": 50
+  },
+  {
+    "id": 55,
+    "grade": 3,
+    "CPUNameRegax": "^SM76(\\d+)",
+    "CPURegaxValue": 35
+  },
+  {
+    "id": 56,
+    "grade": 3,
+    "CPUNameRegax": "^SM77(\\d+)",
+    "CPURegaxValue": 50
+  },
+  {
+    "id": 57,
+    "grade": 3,
+    "CPUNameRegax": "^SM81(\\d+)",
+    "CPURegaxValue": 50
+  },
+  {
+    "id": 58,
+    "grade": 3,
+    "CPUNameRegax": "^SM82(\\d+)",
+    "CPURegaxValue": 50
+  },
+  {
+    "id": 59,
+    "grade": 3,
+    "CPUNameRegax": "^SM83(\\d+)",
+    "CPURegaxValue": 50
+  },
+  {
+    "id": 60,
+    "grade": 3,
+    "CPUNameRegax": "^Snapdragon7Gen1",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 61,
+    "grade": 3,
+    "CPUNameRegax": "^TekKompanio1300T",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 62,
+    "grade": 4,
+    "CPUNameRegax": "^Dimensity9(\\d+)\\+",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 63,
+    "grade": 4,
+    "CPUNameRegax": "^Dimensity9[0-3](\\d+)",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 64,
+    "grade": 4,
+    "CPUNameRegax": "^Dimensity8[3-9](\\d+)",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 65,
+    "grade": 4,
+    "CPUNameRegax": "^Exynos98(\\d+)",
+    "CPURegaxValue": 15
+  },
+  {
+    "id": 66,
+    "grade": 4,
+    "CPUNameRegax": "^MT69(\\d+)",
+    "CPURegaxValue": 83
+  },
+  {
+    "id": 67,
+    "grade": 4,
+    "CPUNameRegax": "^SM76(\\d+)",
+    "CPURegaxValue": 75
+  },
+  {
+    "id": 68,
+    "grade": 4,
+    "CPUNameRegax": "^SM84(\\d+)",
+    "CPURegaxValue": 50
+  },
+  {
+    "id": 69,
+    "grade": 4,
+    "CPUNameRegax": "^SM85(\\d+)",
+    "CPURegaxValue": 50
+  },
+  {
+    "id": 70,
+    "grade": 4,
+    "CPUNameRegax": "^SM86(\\d+)",
+    "CPURegaxValue": 35
+  },
+  {
+    "id": 71,
+    "grade": 4,
+    "CPUNameRegax": "^SM87(\\d+)",
+    "CPURegaxValue": 35
+  },
+  {
+    "id": 72,
+    "grade": 5,
+    "CPUNameRegax": "^Dimensity9(\\d+)\\+",
+    "CPURegaxValue": 300
+  },
+  {
+    "id": 73,
+    "grade": 5,
+    "CPUNameRegax": "^Dimensity9[4-9](\\d+)",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 74,
+    "grade": 5,
+    "CPUNameRegax": "^MT699(\\d+)",
+    "CPURegaxValue": 0
+  },
+  {
+    "id": 75,
+    "grade": 5,
+    "CPUNameRegax": "^SM86(\\d+)",
+    "CPURegaxValue": 50
+  },
+  {
+    "id": 76,
+    "grade": 5,
+    "CPUNameRegax": "^SM87(\\d+)",
+    "CPURegaxValue": 50
+  },
+  {
+    "id": 77,
+    "grade": 5,
+    "CPUNameRegax": "^SM88(\\d+)",
+    "CPURegaxValue": 50
+  },
+  {
+    "id": 78,
+    "grade": 5,
+    "CPUNameRegax": "^Xring",
+    "CPURegaxValue": 0
+  }
+]

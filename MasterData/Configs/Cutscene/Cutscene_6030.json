@@ -1,0 +1,600 @@
+{
+  "groups": [
+    {
+      "animationClipData": {
+        "enterTime": 0.0,
+        "clipName": null,
+        "timelineName": null,
+        "actionType": 0,
+        "sortingLayerID": 0,
+        "orderInLayer": 0
+      },
+      "effectClipDatas": [
+        {
+          "enterTime": 3.0333333015441895,
+          "enterFrame": 182,
+          "duration": 7.016666889190674,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Screen.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": true,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 4.5,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Ground.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.6333333253860474,
+          "enterFrame": 38,
+          "duration": 3.866666555404663,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_weapon_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.7333333492279053,
+          "enterFrame": 44,
+          "duration": 3.7666666507720947,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Ground_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 1.0,
+          "enterFrame": 60,
+          "duration": 3.5,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Weapon.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_Weapon_M_dn",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 4.5,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Weapon_mid.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_Weapon_Huanlun_M_011",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 4.5,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Ground_03.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 4.5,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Weapon_up.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_Weapon_M_up",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 4.5,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Weapon_ground.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_Weapon_Huanlun_M_011",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 4.5,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Weapon_ground_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 4.5,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Weapon_down.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_Weapon_M_dn",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 4.5,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Post.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 3.283329963684082,
+          "enterFrame": 197,
+          "duration": 1.216670036315918,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Floor.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 3.049999952316284,
+          "enterFrame": 183,
+          "duration": 1.4500000476837158,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Weapon_end_smoke.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_Weapon_M_dn",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 2.866666555404663,
+          "enterFrame": 172,
+          "duration": 1.6333333253860474,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Screen_02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": true,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.9333333373069763,
+          "enterFrame": 56,
+          "duration": 3.566666603088379,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_flash.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_Weapon_Huanlun_M_011",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 3.049999952316284,
+          "enterFrame": 183,
+          "duration": 1.4500000476837158,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Trail.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_root",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 3.049999952316284,
+          "enterFrame": 183,
+          "duration": 1.4500000476837158,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Weapon_Smoke.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_Weapon_Huanlun_M_011",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 0.0,
+          "enterFrame": 0,
+          "duration": 4.5,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Skybox.prefab",
+          "effectPosMode": 0,
+          "joint": "VFX_root",
+          "lockMask": 9,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        },
+        {
+          "enterTime": 3.450000047683716,
+          "enterFrame": 207,
+          "duration": 1.0499999523162842,
+          "addressablePath": "Effects/Eff_ZheYuanLuLu_10700000_Cutscene_6030_Weapon_mid02.prefab",
+          "effectPosMode": 1,
+          "joint": "VFX_Bone_Gadget_Root_Weapon_Huanlun_M_011",
+          "lockMask": 0,
+          "birthPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "birthScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "uiJointVfx": false,
+          "cameraJointVfx": false,
+          "leaveFrameWhenUnLockAxis": 0,
+          "attactCharacterId": 10700000,
+          "effectOwnerType": 0
+        }
+      ],
+      "sceneClipData": {
+        "enterTime": 0.0,
+        "timelineName": "Cutscene_6030"
+      }
+    }
+  ]
+}

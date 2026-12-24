@@ -1,0 +1,544 @@
+[
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 100001,
+    "name": "增加闪避率",
+    "des": "增加闪避率40",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 100001,
+        "args": [
+          {
+            "$type": "cfg.common.BInt",
+            "name": "ConstantBuffID",
+            "value": 40
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 100002,
+    "name": "指定后续技能",
+    "des": "下次攻击使用技能9000104",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 100002,
+        "args": [
+          {
+            "$type": "cfg.common.BInt",
+            "name": "SkillID",
+            "value": 9000104
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 100003,
+    "name": "强制换人",
+    "des": "下次攻击/防御强制使用换人",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 100003,
+        "args": [
+          {
+            "$type": "cfg.common.BFP",
+            "name": "ChangeCorrection",
+            "value": 10.0
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 3000101,
+    "name": "策略卡-紧急避险",
+    "des": "大幅提升本回合闪避率，连续成功闪避3次后获得4点AP",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 30001,
+        "args": [
+          {
+            "$type": "cfg.common.BInt",
+            "name": "DodgeRate",
+            "value": 8000
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "AddAP",
+            "value": 4
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "LimitTime",
+            "value": 3
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 3000102,
+    "name": "策略卡-绝地反击",
+    "des": "若自身队伍血量小于对手，对抗时偷取对手1-2点AP（最多3次）",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 30002,
+        "args": [
+          {
+            "$type": "cfg.common.BInt",
+            "name": "AddAp",
+            "value": 1
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "AddAp2",
+            "value": 2
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "MaxTrigger",
+            "value": 3
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 3000103,
+    "name": "策略卡-蓄势待发",
+    "des": "本回合攻击消耗的AP翻倍，每次命中为后续每回合增加1点AP（最多4次）",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 30003,
+        "args": [
+          {
+            "$type": "cfg.common.BInt",
+            "name": "AddAP",
+            "value": 1
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "MaxTrigger",
+            "value": 4
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 3000104,
+    "name": "策略卡-恶魔之刃",
+    "des": "小幅提升自身伤害，如果本回合累计造成20%伤害，恢复35%生命值",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 30004,
+        "args": [
+          {
+            "$type": "cfg.common.BInt",
+            "name": "AddAtk",
+            "value": 50
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "HealHp",
+            "value": 35
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "TargetDamage",
+            "value": 20
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 3000105,
+    "name": "策略卡-信手拈来",
+    "des": "每消耗1点AP，恢复4%生命值，每次连续消耗，额外恢复2%生命(最多恢复60%)",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 30005,
+        "args": [
+          {
+            "$type": "cfg.common.BInt",
+            "name": "HpPerAp",
+            "value": 4
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "HpPerApAdd",
+            "value": 2
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "MaxHeal",
+            "value": 60
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 3000106,
+    "name": "策略卡-精准打击",
+    "des": "当AP大于对手时，大幅提升命中率，每次命中小幅增加攻击力（最多8次）",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 30006,
+        "args": [
+          {
+            "$type": "cfg.common.BInt",
+            "name": "MaxCnt",
+            "value": 8
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "AddAtk",
+            "value": 25
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 3000107,
+    "name": "策略卡-无情连打",
+    "des": "对敌人连续两次造成伤害，获得1点AP，小幅增加本回合额外伤害（最多5次）",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 30007,
+        "args": [
+          {
+            "$type": "cfg.common.BInt",
+            "name": "AddAtk",
+            "value": 30
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "AddAP",
+            "value": 1
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "LimitTime",
+            "value": 2
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "MaxTrigger",
+            "value": 5
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 3000108,
+    "name": "策略卡-反击本能",
+    "des": "受到攻击后有概率让自身下一次攻击不消耗AP（最多触发5次）",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 30008,
+        "args": [
+          {
+            "$type": "cfg.common.BFP",
+            "name": "Rate",
+            "value": 0.5
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "AddAP",
+            "value": 1
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "LimitTime",
+            "value": 5
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 3000109,
+    "name": "策略卡-破釜沉舟",
+    "des": "大幅提升受到的耐力伤害，每次格挡大幅增加自身攻击力。",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 30009,
+        "args": [
+          {
+            "$type": "cfg.common.BInt",
+            "name": "AddHurt",
+            "value": 70
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "AddAtk",
+            "value": 35
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 3000110,
+    "name": "策略卡-血战到底",
+    "des": "极大程度降低双方切人攻击防御的概率",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 30010,
+        "args": [
+          {
+            "$type": "cfg.common.BInt",
+            "name": "ChangeAtkMinus",
+            "value": 80
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "ChangeDefMinus",
+            "value": 80
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 3000111,
+    "name": "策略卡-姐妹齐心",
+    "des": "出战角色耐力小于一半时，受到攻击极大概率触发切人防御（最多触发三次）",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 30011,
+        "args": [
+          {
+            "$type": "cfg.common.BFP",
+            "name": "ChangeDefRate",
+            "value": 1.0
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "GuardLess",
+            "value": 50
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "LimitTime",
+            "value": 3
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 3000112,
+    "name": "策略卡-星星之力",
+    "des": "所有技能命中时会附加额外的伤害值，自身剩余血量百分比越低，附加伤害越高",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 30012,
+        "args": [
+          {
+            "$type": "cfg.common.BInt",
+            "name": "DamagePerHp",
+            "value": 100
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "BaseDamage",
+            "value": 50
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  },
+  {
+    "$type": "cfg.buff.CNormalBuff",
+    "id": 3000113,
+    "name": "策略卡-其利断金",
+    "des": "极大概率提升切人与援助攻击的释放概率，且触发时造成的耐力伤害翻倍",
+    "icon": "ISNU_T6",
+    "buff_type": 2,
+    "buff_display_type": 4,
+    "buff_time": -1.0,
+    "overlay_type": {
+      "$type": "cfg.buff.IdExclusive"
+    },
+    "priority": 0,
+    "graph_ids": [
+      {
+        "graph_id": 30013,
+        "args": [
+          {
+            "$type": "cfg.common.BInt",
+            "name": "ChangeAtk",
+            "value": 80
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "SupportAtk",
+            "value": 80
+          },
+          {
+            "$type": "cfg.common.BInt",
+            "name": "GuardAtk",
+            "value": 100
+          }
+        ]
+      }
+    ],
+    "change_list": []
+  }
+]

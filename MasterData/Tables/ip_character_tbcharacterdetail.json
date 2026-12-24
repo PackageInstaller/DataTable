@@ -1,0 +1,374 @@
+[
+  {
+    "ID": 1,
+    "ShortDesc": "我是星瞳，星星的星，闪耀双瞳的瞳！",
+    "TagDesc1": "输出",
+    "TagDesc2": "爆发",
+    "TagDesc3": "",
+    "LongDesc": "在虚环诞生前，星瞳已是“杀戮天使”的测试员，肩负着远超常人的压力。她以“笨鸟先飞”的态度全力备战，从生疏慌张，到战场上冷静精准地完成任务。\n\n然而虚环时代来临，随着天才涌现，测试机体“杀戮天使”已跟不上时代而被淘汰，她也随之离开。但星瞳从未甘心——她仍渴望再次驾驶那台过时的机体，以胜利回应所有质疑。",
+    "CameraController": "Controller/JieSuo/JieSuo_XingTong/AC_JieSuo_XingTong_Camera.overrideController",
+    "SceneProps": [
+      {
+        "Key": "LightGroup",
+        "Prefab": "Lights/CharacterUnlock/LightGroup/JieSuo_XingTong_LightGroup.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_XingTong/AC_JieSuo_XingTong_LightGroup.overrideController"
+      },
+      {
+        "Key": "Volume",
+        "Prefab": "Lights/CharacterUnlock/Volume/JieSuo_XingTong_Volume.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_XingTong/AC_JieSuo_XingTong_Volume.overrideController"
+      },
+      {
+        "Key": "SceneObj",
+        "Prefab": "Lights/CharacterUnlock/SceneObj/JieSuo_XingTong_SceneObj.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_XingTong/AC_JieSuo_XingTong_SceneObj.overrideController"
+      },
+      {
+        "Key": "Dissolve",
+        "Prefab": "Lights/CharacterUnlock/Dissolve/JieSuo_XingTong_Dissolve.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_XingTong/AC_JieSuo_XingTong_Dissolve.overrideController"
+      }
+    ]
+  },
+  {
+    "ID": 2,
+    "ShortDesc": "我是喜欢鲨鱼的女高中生七海Nanami",
+    "TagDesc1": "承伤",
+    "TagDesc2": "恢复",
+    "TagDesc3": "",
+    "LongDesc": "七海是个热爱游戏动漫的内向宅女，柔软的外壳下却藏着一股惊人的力量，总在情绪失控时骤然爆发。她不愿接纳那样的自己，反复与之拉扯挣扎。最终，她选择踏入赛场——为了让这股力量流向它该去的地方，慢慢驯服那头藏在心底的鲨鱼。\n\n电锯轰鸣盖过杂念，战斗令她从惶恐走向专注。可若持续太久，不安便再度浮现。每次登场，都是她在破碎边缘完成的自愈。",
+    "CameraController": "Controller/JieSuo/JieSuo_QiHai/AC_JieSuo_QiHai_Camera.overrideController",
+    "SceneProps": [
+      {
+        "Key": "LightGroup",
+        "Prefab": "Lights/CharacterUnlock/LightGroup/JieSuo_QiHai_LightGroup.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_QiHai/AC_JieSuo_QiHai_LightGroup.overrideController"
+      },
+      {
+        "Key": "Volume",
+        "Prefab": "Lights/CharacterUnlock/Volume/JieSuo_QiHai_Volume.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_QiHai/AC_JieSuo_QiHai_Volume.overrideController"
+      },
+      {
+        "Key": "SceneObj",
+        "Prefab": "Lights/CharacterUnlock/SceneObj/JieSuo_QiHai_SceneObj.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_QiHai/AC_JieSuo_QiHai_SceneObj.overrideController"
+      },
+      {
+        "Key": "Dissolve",
+        "Prefab": "Lights/CharacterUnlock/Dissolve/JieSuo_QiHai_Dissolve.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_QiHai/AC_JieSuo_QiHai_Dissolve.overrideController"
+      }
+    ]
+  },
+  {
+    "ID": 3,
+    "ShortDesc": "我是扇宝，不许用简称叫我！",
+    "TagDesc1": "承伤",
+    "TagDesc2": "增益",
+    "TagDesc3": "",
+    "LongDesc": "力大无穷却肢体不协调，被当做偶像预备役培养却跳不好舞，一朝落选后，扇宝就开始放飞自我。\n\n在街头流浪的日子，反而是她的舒适区。虽然一无所有，但是每天都有新奇的体验。她跟所有人勾肩搭背交朋友，把所有人都能聊成兄弟，直到她发现了虚环。\n在这个赛场上，她能够恣无忌惮地用出自己的全力，再不用担心因为力气太大而闯祸了！",
+    "CameraController": "Controller/JieSuo/JieSuo_ShanBao/AC_JieSuo_ShanBao_Camera.overrideController",
+    "SceneProps": [
+      {
+        "Key": "LightGroup",
+        "Prefab": "Lights/CharacterUnlock/LightGroup/JieSuo_ShanBao_LightGroup.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_ShanBao/AC_JieSuo_ShanBao_LightGroup.overrideController"
+      },
+      {
+        "Key": "Volume",
+        "Prefab": "Lights/CharacterUnlock/Volume/JieSuo_ShanBao_Volume.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_ShanBao/AC_JieSuo_ShanBao_Volume.overrideController"
+      },
+      {
+        "Key": "SceneObj",
+        "Prefab": "Lights/CharacterUnlock/SceneObj/JieSuo_ShanBao_SceneObj.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_ShanBao/AC_JieSuo_ShanBao_SceneObj.overrideController"
+      },
+      {
+        "Key": "Dissolve",
+        "Prefab": "Lights/CharacterUnlock/Dissolve/JieSuo_ShanBao_Dissolve.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_ShanBao/AC_JieSuo_ShanBao_Dissolve.overrideController"
+      }
+    ]
+  },
+  {
+    "ID": 4,
+    "ShortDesc": "我叫恬豆，也是禧运楼的小老板娘哦！",
+    "TagDesc1": "伤害",
+    "TagDesc2": "增益",
+    "TagDesc3": "",
+    "LongDesc": "恬豆天性热烈，爱闹爱演，总将生活视为永不落幕的舞台。然而父亲欠债离去，只留下她和百年老店“禧运楼”。为偿还债务、守住家业，她白天在店里中忙碌，夜晚则化身虚拟偶像登场作战。\n\n她享受着每一次比赛与喝彩，即便落败流泪，第二天依旧黎明即起，揉面蒸糕，入夜再战。在氤氲的烟火与赛场的闪光之间，她正用自己的方式，把现实活成一场热烈而坚韧的演出。",
+    "CameraController": "Controller/JieSuo/JieSuo_TianDou/AC_JieSuo_TianDou_Camera.overrideController",
+    "SceneProps": [
+      {
+        "Key": "LightGroup",
+        "Prefab": "Lights/CharacterUnlock/LightGroup/JieSuo_TianDou_LightGroup.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_TianDou/AC_JieSuo_TianDou_LightGroup.overrideController"
+      },
+      {
+        "Key": "Volume",
+        "Prefab": "Lights/CharacterUnlock/Volume/JieSuo_TianDou_Volume.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_TianDou/AC_JieSuo_TianDou_Volume.overrideController"
+      },
+      {
+        "Key": "SceneObj",
+        "Prefab": "Lights/CharacterUnlock/SceneObj/JieSuo_TianDou_SceneObj.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_TianDou/AC_JieSuo_TianDou_SceneObj.overrideController"
+      },
+      {
+        "Key": "Dissolve",
+        "Prefab": "Lights/CharacterUnlock/Dissolve/JieSuo_TianDou_Dissolve.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_TianDou/AC_JieSuo_TianDou_Dissolve.overrideController"
+      }
+    ]
+  },
+  {
+    "ID": 6,
+    "ShortDesc": "我是你的小可爱Lulu~",
+    "TagDesc1": "承伤",
+    "TagDesc2": "恢复",
+    "TagDesc3": "",
+    "LongDesc": "雫露露天性开朗，对世界充满好奇。她因热爱异乡文化远道而来，却总被“霉运”绊住脚步——找工作被骗，当虚拟偶像后也因口音和笨拙闹出不少让人哭笑不得的意外，甚至磕掉过门牙。\n\n然而一次次碰壁并未扑灭她的热情，反将沮丧转化为战斗中的爆发力。她依然渴望在赛场上证明自己，并相信所有炽热的付出，终会得到世界公正的回响。",
+    "CameraController": "Controller/JieSuo/JieSuo_NaLuLu/AC_JieSuo_NaLuLu_Camera.overrideController",
+    "SceneProps": [
+      {
+        "Key": "LightGroup",
+        "Prefab": "Lights/CharacterUnlock/LightGroup/JieSuo_NaLuLu_LightGroup.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_NaLuLu/AC_JieSuo_NaLuLu_LightGroup.overrideController"
+      },
+      {
+        "Key": "Volume",
+        "Prefab": "Lights/CharacterUnlock/Volume/JieSuo_NaLuLu_Volume.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_NaLuLu/AC_JieSuo_NaLuLu_Volume.overrideController"
+      },
+      {
+        "Key": "SceneObj",
+        "Prefab": "Lights/CharacterUnlock/SceneObj/JieSuo_NaLuLu_SceneObj.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_NaLuLu/AC_JieSuo_NaLuLu_SceneObj.overrideController"
+      },
+      {
+        "Key": "Dissolve",
+        "Prefab": "Lights/CharacterUnlock/Dissolve/JieSuo_NaLuLu_Dissolve.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_NaLuLu/AC_JieSuo_NaLuLu_Dissolve.overrideController"
+      }
+    ]
+  },
+  {
+    "ID": 7,
+    "ShortDesc": "Love~Love~Lovely~",
+    "TagDesc1": "承伤",
+    "TagDesc2": "输出",
+    "TagDesc3": "",
+    "LongDesc": "东爱璃是所有人眼中的完美偶像——阳光、体贴、积极，对朋友更是倾尽所有。然而卸下光环后，她却是连自己也照顾不好的人。她把全部心力都投入工作与朋友身上，对自己却近乎苛待。\n\n她将另一个自己完美地扮演在虚拟舞台上，却也因此逐渐忘记如何真实地生活。直到某天，那些被忽略的疲惫与混乱悄然蔓延，她才开始意识到——或许真正的偶像，也该学会拥抱并不完美的自己。",
+    "CameraController": "Controller/JieSuo/JieSuo_DongAiLi/AC_JieSuo_DongAiLi_Camera.overrideController",
+    "SceneProps": [
+      {
+        "Key": "LightGroup",
+        "Prefab": "Lights/CharacterUnlock/LightGroup/JieSuo_DongAiLi_LightGroup.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_DongAiLi/AC_JieSuo_DongAiLi_LightGroup.overrideController"
+      },
+      {
+        "Key": "Volume",
+        "Prefab": "Lights/CharacterUnlock/Volume/JieSuo_DongAiLi_Volume.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_DongAiLi/AC_JieSuo_DongAiLi_Volume.overrideController"
+      },
+      {
+        "Key": "SceneObj",
+        "Prefab": "Lights/CharacterUnlock/SceneObj/JieSuo_DongAiLi_SceneObj.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_DongAiLi/AC_JieSuo_DongAiLi_SceneObj.overrideController"
+      },
+      {
+        "Key": "Dissolve",
+        "Prefab": "Lights/CharacterUnlock/Dissolve/JieSuo_DongAiLi_Dissolve.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_DongAiLi/AC_JieSuo_DongAiLi_Dissolve.overrideController"
+      }
+    ]
+  },
+  {
+    "ID": 5,
+    "ShortDesc": "关注永雏塔菲喵，关注永雏塔菲谢谢喵！",
+    "TagDesc1": "承伤",
+    "TagDesc2": "输出",
+    "TagDesc3": "",
+    "LongDesc": "塔菲是虚环选手中神秘的独行怪人。她有自己的圈子却总独来独往，身边流传着各种谨慎靠近她的传言。她常对着手偶低语，也会突然发出唐笑，固执地只按自己的判断行事。\n\n可一旦她向你敞开心扉，便会将你视作最重要的人。只是务必记住：成为她的朋友，就绝不能背叛，也永远不要主动离开。",
+    "CameraController": "Controller/JieSuo/JieSuo_TaFei/AC_JieSuo_TaFei_Camera.overrideController",
+    "SceneProps": [
+      {
+        "Key": "LightGroup",
+        "Prefab": "Lights/CharacterUnlock/LightGroup/JieSuo_TaFei_LightGroup.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_TaFei/AC_JieSuo_TaFei_LightGroup.overrideController"
+      },
+      {
+        "Key": "Volume",
+        "Prefab": "Lights/CharacterUnlock/Volume/JieSuo_TaFei_Volume.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_TaFei/AC_JieSuo_TaFei_Volume.overrideController"
+      },
+      {
+        "Key": "SceneObj",
+        "Prefab": "Lights/CharacterUnlock/SceneObj/JieSuo_TaFei_SceneObj.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_TaFei/AC_JieSuo_TaFei_SceneObj.overrideController"
+      },
+      {
+        "Key": "Dissolve",
+        "Prefab": "Lights/CharacterUnlock/Dissolve/JieSuo_TaFei_Dissolve.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_TaFei/AC_JieSuo_TaFei_Dissolve.overrideController"
+      }
+    ]
+  },
+  {
+    "ID": 10,
+    "ShortDesc": "五八、五八三十五！",
+    "TagDesc1": "承伤",
+    "TagDesc2": "增益",
+    "TagDesc3": "",
+    "LongDesc": "白神遥是个大明星，同时也是个天真笨拙的孩子。她的孩子气总被过度呵护，那份想证明自己的心意，最终化为又一次任性的出走。\n\n然而当陌生的街灯亮起，她却开始想念舞台的喧嚣、朋友的温度。原来她并非想要逃离，而是希望以更独立的姿态，回到那个她真正归属的地方——赛场、人群，以及所有她爱的人身边。",
+    "CameraController": "Controller/JieSuo/JieSuo_BaiShenYao/AC_JieSuo_BaiShenYao_Camera.overrideController",
+    "SceneProps": [
+      {
+        "Key": "LightGroup",
+        "Prefab": "Lights/CharacterUnlock/LightGroup/JieSuo_BaiShenYao_LightGroup.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_BaiShenYao/AC_JieSuo_BaiShenYao_LightGroup.overrideController"
+      },
+      {
+        "Key": "Volume",
+        "Prefab": "Lights/CharacterUnlock/Volume/JieSuo_BaiShenYao_Volume.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_BaiShenYao/AC_JieSuo_BaiShenYao_Volume.overrideController"
+      },
+      {
+        "Key": "SceneObj",
+        "Prefab": "Lights/CharacterUnlock/SceneObj/JieSuo_BaiShenYao_SceneObj.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_BaiShenYao/AC_JieSuo_BaiShenYao_SceneObj.overrideController"
+      },
+      {
+        "Key": "Dissolve",
+        "Prefab": "Lights/CharacterUnlock/Dissolve/JieSuo_BaiShenYao_Dissolve.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_BaiShenYao/AC_JieSuo_BaiShenYao_Dissolve.overrideController"
+      }
+    ]
+  },
+  {
+    "ID": 16,
+    "ShortDesc": "你好，这里是一只不仅仅会唱歌的折原露露！",
+    "TagDesc1": "承伤",
+    "TagDesc2": "控制",
+    "TagDesc3": "",
+    "LongDesc": "折原露露原本该因她清亮高亢的嗓音而为人所知，却因为阴差阳错的误会，以豪迈爽朗的“大哥”名扬四方。\n\n为了打破“大哥”的刻板印象，自证萌妹的身份，折原露露毅然踏上了偶像之路。然而她的柔软与亲切，也跟她战场上的张扬狂放一同被大家记住。虽然无法改变自己的外号，但折原露露会告诉你，“大哥”不是一种身份，而是一份责任。",
+    "CameraController": "Controller/JieSuo/JieSuo_ZheYuanLuLu/AC_JieSuo_ZheYuanLuLu_Camera.overrideController",
+    "SceneProps": [
+      {
+        "Key": "LightGroup",
+        "Prefab": "Lights/CharacterUnlock/LightGroup/JieSuo_ZheYuanLuLu_LightGroup.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_ZheYuanLuLu/AC_JieSuo_ZheYuanLuLu_LightGroup.overrideController"
+      },
+      {
+        "Key": "Volume",
+        "Prefab": "Lights/CharacterUnlock/Volume/JieSuo_ZheYuanLuLu_Volume.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_ZheYuanLuLu/AC_JieSuo_ZheYuanLuLu_Volume.overrideController"
+      },
+      {
+        "Key": "SceneObj",
+        "Prefab": "Lights/CharacterUnlock/SceneObj/JieSuo_ZheYuanLuLu_SceneObj.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_ZheYuanLuLu/AC_JieSuo_ZheYuanLuLu_SceneObj.overrideController"
+      },
+      {
+        "Key": "Dissolve",
+        "Prefab": "Lights/CharacterUnlock/Dissolve/JieSuo_ZheYuanLuLu_Dissolve.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_ZheYuanLuLu/AC_JieSuo_ZheYuanLuLu_Dissolve.overrideController"
+      }
+    ]
+  },
+  {
+    "ID": 11,
+    "ShortDesc": "我是光之恶魔早稻叽，是立志给人类带来幸福的恶魔！",
+    "TagDesc1": "承伤",
+    "TagDesc2": "恢复",
+    "TagDesc3": "",
+    "LongDesc": "“我是魔界的光之恶魔，因为心地善良，被流放到人类世界学习“如何迫害人类”，反而发现了人类的美好。——以上就是早稻叽为自己撰写的背景故事。\n\n而现实中的她，是个号称元气却体弱多病，总是在直播间打嗝犯困的女孩。她会柔声细语地给你唱歌，把自己的元气一点点分享给你，也会挥舞着巨大的镰刀，在虚拟世界中为你而战。",
+    "CameraController": "Controller/JieSuo/JieSuo_ZaoDaoJi/AC_JieSuo_ZaoDaoJi_Camera.overrideController",
+    "SceneProps": [
+      {
+        "Key": "LightGroup",
+        "Prefab": "Lights/CharacterUnlock/LightGroup/JieSuo_ZaoDaoJi_LightGroup.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_ZaoDaoJi/AC_JieSuo_ZaoDaoJi_LightGroup.overrideController"
+      },
+      {
+        "Key": "Volume",
+        "Prefab": "Lights/CharacterUnlock/Volume/JieSuo_ZaoDaoJi_Volume.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_ZaoDaoJi/AC_JieSuo_ZaoDaoJi_Volume.overrideController"
+      },
+      {
+        "Key": "SceneObj",
+        "Prefab": "Lights/CharacterUnlock/SceneObj/JieSuo_ZaoDaoJi_SceneObj.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_ZaoDaoJi/AC_JieSuo_ZaoDaoJi_SceneObj.overrideController"
+      },
+      {
+        "Key": "Dissolve",
+        "Prefab": "Lights/CharacterUnlock/Dissolve/JieSuo_ZaoDaoJi_Dissolve.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_ZaoDaoJi/AC_JieSuo_ZaoDaoJi_Dissolve.overrideController"
+      }
+    ]
+  },
+  {
+    "ID": 13,
+    "ShortDesc": "我叫雪糕cheese，会下围棋会打游戏，欢迎来找我玩~",
+    "TagDesc1": "伤害",
+    "TagDesc2": "增益",
+    "TagDesc3": "",
+    "LongDesc": "雪糕聪慧过人，雪糕拜入名门，雪糕修身养性，雪糕逃出师门。作为棋社里被从小重点培养的少年棋手，雪糕cheese却向往着外面的游戏世界。\n\n偷跑出来之后，她在虚环的赛场上找到了自己最喜欢的游戏。闪光、走位、极限反杀，台下山呼海啸般的欢呼。那一刻她突然觉得自己的天赋本就不该被困在这方寸棋盘间，而该站到聚光灯下，让所有人为她喝彩。",
+    "CameraController": "Controller/JieSuo/JieSuo_XueGao/AC_JieSuo_XueGao_Camera.overrideController",
+    "SceneProps": [
+      {
+        "Key": "LightGroup",
+        "Prefab": "Lights/CharacterUnlock/LightGroup/JieSuo_XueGao_LightGroup.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_XueGao/AC_JieSuo_XueGao_LightGroup.overrideController"
+      },
+      {
+        "Key": "Volume",
+        "Prefab": "Lights/CharacterUnlock/Volume/JieSuo_XueGao_Volume.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_XueGao/AC_JieSuo_XueGao_Volume.overrideController"
+      },
+      {
+        "Key": "SceneObj",
+        "Prefab": "Lights/CharacterUnlock/SceneObj/JieSuo_XueGao_SceneObj.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_XueGao/AC_JieSuo_XueGao_SceneObj.overrideController"
+      },
+      {
+        "Key": "Dissolve",
+        "Prefab": "Lights/CharacterUnlock/Dissolve/JieSuo_XueGao_Dissolve.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_XueGao/AC_JieSuo_XueGao_Dissolve.overrideController"
+      }
+    ]
+  },
+  {
+    "ID": 14,
+    "ShortDesc": "纸短情长，不负荣光~我是宣小纸。",
+    "TagDesc1": "承伤",
+    "TagDesc2": "恢复",
+    "TagDesc3": "",
+    "LongDesc": "我的本体是纸人儿——这是宣小纸的自白。她幽默搞笑，却又敏感易哭——这是很多人对宣小纸的印象。\n\n鲜有人知的是，宣小纸一直保守着一个秘密。作为虚环初代选手，她曾与伙伴们一起征战赛场，但随着版本更迭，朋友们相继离开，只剩她一人仍在舞台的阴影中徘徊。她的信念仍然没有消散，她依然愿意像旧日的骑士一样坚守着，擦拭着纸质的盔甲，只等着一个重新战斗的机会。",
+    "CameraController": "Controller/JieSuo/JieSuo_XuanXiaoZhi/AC_JieSuo_XuanXiaoZhi_Camera.overrideController",
+    "SceneProps": [
+      {
+        "Key": "LightGroup",
+        "Prefab": "Lights/CharacterUnlock/LightGroup/JieSuo_XuanXiaoZhi_LightGroup.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_XuanXiaoZhi/AC_JieSuo_XuanXiaoZhi_LightGroup.overrideController"
+      },
+      {
+        "Key": "Volume",
+        "Prefab": "Lights/CharacterUnlock/Volume/JieSuo_XuanXiaoZhi_Volume.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_XuanXiaoZhi/AC_JieSuo_XuanXiaoZhi_Volume.overrideController"
+      },
+      {
+        "Key": "SceneObj",
+        "Prefab": "Lights/CharacterUnlock/SceneObj/JieSuo_XuanXiaoZhi_SceneObj.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_XuanXiaoZhi/AC_JieSuo_XuanXiaoZhi_SceneObj.overrideController"
+      },
+      {
+        "Key": "Dissolve",
+        "Prefab": "Lights/CharacterUnlock/Dissolve/JieSuo_XuanXiaoZhi_Dissolve.prefab",
+        "Controller": "Controller/JieSuo/JieSuo_XuanXiaoZhi/AC_JieSuo_XuanXiaoZhi_Dissolve.overrideController"
+      }
+    ]
+  }
+]
